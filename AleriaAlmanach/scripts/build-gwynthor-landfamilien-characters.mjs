@@ -33,7 +33,8 @@ for (const item of result.records) {
   assert.equal(item.record.identity.worldPersonId, exported.character.identity.worldPersonId);
   assert.equal(item.record.classification.familyStatus, 'linked');
   assert.equal(item.record.classification.families[0].familyId, exported.character.genealogy.sources[0].familyId);
-  assert.equal(item.record.links.firestore.documentIds.length, 1);
+  assert.deepEqual([...new Set(item.record.links.firestore.documentIds)], [item.record.character.id],
+    `Abweichende Laufzeitkennung: ${item.record.character.id}`);
   if (newIds.includes(item.snapshotCharacter.id)) {
     assert.ok(!registry.records.some(row => row.path === item.path), `Fremder Aktenpfad: ${item.path}`);
     await access(new URL(`CharakterDatenbank/${item.path}`, root)).then(() => { throw new Error(`Unregistrierte Akte am Zielpfad: ${item.path}`); }, error => {
