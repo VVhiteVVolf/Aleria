@@ -35,7 +35,12 @@ for (const record of families) {
 
 const newGuardHouseIds = new Set(['haus-brandyddyn', 'haus-curiad', 'haus-caelrith', 'haus-myrgath', 'haus-aelgorn']);
 const serviceFamilyIds = new Set(['haus-caws', 'haus-gofal', 'haus-hwylbren', 'haus-macrell', 'haus-mur', 'haus-penwaig']);
+const newCenyrHouseIds = new Set(['haus-gwlannor']);
+const admittedGuardHouseRevisions = new Map([
+  ['haus-brandyddyn', 6], ['haus-curiad', 6], ['haus-myrgath', 7],
+]);
 const newReleaseHouseIds = new Set([
+  ...newCenyrHouseIds,
   ...newGuardHouseIds, 'haus-aurdden', 'haus-halenrhyd', 'haus-caeffyn', 'haus-ruddgraen', 'glynmor', 'haus-chamois',
   'haus-bwach', 'haus-afelwyn', 'haus-caehelyg', 'haus-cyffiniau', 'haus-gwerfil', ...serviceFamilyIds,
 ]);
@@ -159,7 +164,8 @@ test('Grafschaft erhält ihre 65 historischen Hauskarten und führt die ergänzt
   assert.equal(maerllys.length, 1);
   assert.equal(maerllys[0].imageSrc, '/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Maerllys/maerllys-emblem.png');
   const existingCards = cards.filter(card => !localityIds.has(card.id) && !newGuardHouseIds.has(card.id)
-    && !serviceFamilyIds.has(card.id) && !['melog', 'pert', 'haus-gwernant', 'gwniwr'].includes(card.id))
+    && !serviceFamilyIds.has(card.id) && !newCenyrHouseIds.has(card.id)
+    && !['melog', 'pert', 'haus-gwernant', 'gwniwr'].includes(card.id))
     .map(card => card.id === 'haus-maerllys'
       ? { ...card, imageSrc: '/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Maerllys.png' }
       : card);
@@ -167,7 +173,20 @@ test('Grafschaft erhält ihre 65 historischen Hauskarten und führt die ergänzt
   assert.equal(JSON.stringify(existingCards), JSON.stringify(countyBaseline.cards), 'Original card field order and values remain byte-identical after the exact Maerllys image projection');
   assert.deepEqual(cards.filter(card => localityIds.has(card.id)).map(card => card.id).sort(), [...localityIds].sort());
   assert.equal(localityIds.size, 8);
-  assert.equal(cards.length, countyBaseline.cards.length + localityIds.size + 4 + newGuardHouseIds.size + serviceFamilyIds.size);
+  assert.equal(cards.length, countyBaseline.cards.length + localityIds.size + 4 + newGuardHouseIds.size
+    + serviceFamilyIds.size + newCenyrHouseIds.size);
+  assert.deepEqual(cards.filter(card => newCenyrHouseIds.has(card.id)), [{
+    id: 'haus-gwlannor',
+    name: 'Gwlannor',
+    imageSrc: '/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Gwlannor/gwlannor-emblem-v1.png',
+    imageAlt: 'Wappen Haus Gwlannor',
+    href: '/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-gwlannor',
+    seat: 'Gwynthor',
+    liege: 'Saethwyr',
+    rank: 'Bürgerliches Haus',
+    featured: false,
+    featuredLabel: ''
+  }]);
   assert.deepEqual(cards.filter(card => newGuardHouseIds.has(card.id)).map(card => card.id).sort(), [...newGuardHouseIds].sort());
   const serviceCards = cards.filter(card => serviceFamilyIds.has(card.id));
   assert.deepEqual(serviceCards.map(card => card.id).sort(), [...serviceFamilyIds]);
@@ -247,7 +266,8 @@ test('Originalquellen bleiben archiviert; Vorbereitungen enthalten keine erfunde
       const origin = family.persons.find(person => person.id === source.ancestor);
       assert.ok(origin, content.id);
       assert.equal(content.prepared, false);
-      assert.equal(family.extensions.sourceRevision, source.sourceRevision);
+      const admittedRevision = admittedGuardHouseRevisions.get(content.id) ?? source.sourceRevision;
+      assert.equal(family.extensions.sourceRevision, admittedRevision, content.id);
       assert.ok(content.sections.history.includes('unbekannte Gründerpaar'));
       assert.ok(content.sections.history.includes(origin.name));
       assert.ok(content.sections.history.includes(origin.birth) && content.sections.history.includes(origin.death));
