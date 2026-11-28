@@ -6,7 +6,7 @@
   "assignedTab": "Gwynthor",
   "sourcePath": "Charakter Archiv Exporte/Gwniwr-Maerllys/haus-maerllys/gwenllian-ysgrif.json",
   "character": {
-    "activeImageSetId": "",
+    "activeImageSetId": "standard",
     "age": 72,
     "aliases": [],
     "archived": false,
@@ -151,8 +151,17 @@
     "identity": {
       "worldPersonId": "person--haus-ysgrif--gwenllian-ysgrif"
     },
-    "imageSetSchemaVersion": 0,
-    "imageSets": [],
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-maerllys/gwenllian-ysgrif.png",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
     "imageSetsOverride": false,
     "name": "Gwenllian Ysgrif",
     "origin": "",
