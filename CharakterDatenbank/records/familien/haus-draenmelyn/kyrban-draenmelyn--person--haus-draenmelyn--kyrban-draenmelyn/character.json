@@ -1,0 +1,498 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--haus-draenmelyn--kyrban-draenmelyn",
+  "slug": "kyrban-draenmelyn",
+  "identity": {
+    "name": "Kyrban Draenmelyn",
+    "aliases": [],
+    "worldPersonId": "person--haus-draenmelyn--kyrban-draenmelyn"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-draenmelyn",
+      "label": "Haus Draenmelyn"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-draenmelyn",
+        "familyTitle": "Haus Draenmelyn",
+        "personId": "kyrban-draenmelyn",
+        "worldPersonId": "person--haus-draenmelyn--kyrban-draenmelyn",
+        "houseId": "house-draenmelyn",
+        "houseName": "Haus Draenmelyn",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "",
+        "fingerprint": "{\"name\":\"Kyrban Draenmelyn\",\"title\":\"Bediensteter der Hauskammer\",\"birth\":\"1701\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-draenmelyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-draenmelyn/kyrban-draenmelyn-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"helar-draenmelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--helar-draenmelyn\",\"name\":\"Helar Draenmelyn\"},{\"personId\":\"partner-helar-draenmelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--partner-helar-draenmelyn\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-kyrban-draenmelyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--partner-kyrban-draenmelyn\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"thalena-draenmelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--thalena-draenmelyn\",\"name\":\"Thalena Draenmelyn\"},{\"personId\":\"neddor-draenmelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--neddor-draenmelyn\",\"name\":\"Neddor Draenmelyn\"}]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [],
+    "legacy": {
+      "tabs": [],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--haus-draenmelyn--kyrban-draenmelyn",
+      "documentIds": [
+        "person--haus-draenmelyn--kyrban-draenmelyn",
+        "person--haus-draenmelyn--kyrban-draenmelyn"
+      ],
+      "documents": [
+        {
+          "documentId": "person--haus-draenmelyn--kyrban-draenmelyn",
+          "createdAt": "2026-11-28T16:00:00.000Z",
+          "updatedAt": "2026-11-28T16:00:00.000Z"
+        },
+        {
+          "documentId": "person--haus-draenmelyn--kyrban-draenmelyn",
+          "createdAt": "",
+          "updatedAt": "2026-11-28T16:00:01.000Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-draenmelyn",
+        "personId": "kyrban-draenmelyn",
+        "worldPersonId": "person--haus-draenmelyn--kyrban-draenmelyn",
+        "url": ""
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Cenyr-Standardavatare-20261128/haus-draenmelyn/kyrban-draenmelyn.json",
+    "sourceExportedAt": "2026-11-28T16:00:01.000Z",
+    "sourceUpdatedAt": "2026-11-28T16:00:00.000Z",
+    "sourceDocumentIds": [
+      "person--haus-draenmelyn--kyrban-draenmelyn",
+      "person--haus-draenmelyn--kyrban-draenmelyn"
+    ],
+    "contentHash": "c3178205d6a8ef0e583d39ca086887d0e3197b167bce95c62db1570c7f804e19"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "cenyr-family-branches-20261128"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "name": "Kyrban Draenmelyn",
+        "title": "Bediensteter der Hauskammer",
+        "fraktion": "Haus Draenmelyn",
+        "role": "",
+        "status": "active",
+        "relevance": "",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+        "currentLocation": "",
+        "origin": "",
+        "plotNode": "",
+        "profileLink": "",
+        "playerOwner": "",
+        "bio": "",
+        "aliases": [],
+        "archived": false,
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-draenmelyn/kyrban-draenmelyn-v1.webp",
+        "emotes": [],
+        "emotesOverride": true,
+        "imageSetSchemaVersion": 1,
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-draenmelyn/kyrban-draenmelyn-v1.webp",
+            "emotes": [],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:00.000Z"
+          }
+        ],
+        "activeImageSetId": "standard",
+        "imageSetsOverride": true,
+        "inventory": null,
+        "biography": null,
+        "identity": {
+          "worldPersonId": "person--haus-draenmelyn--kyrban-draenmelyn"
+        },
+        "genealogy": {
+          "worldPersonId": "person--haus-draenmelyn--kyrban-draenmelyn",
+          "sex": "male",
+          "status": "alive",
+          "birth": "1701",
+          "death": "",
+          "houseId": "house-draenmelyn",
+          "houseName": "Haus Draenmelyn",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "sources": [
+            {
+              "familyId": "haus-draenmelyn",
+              "personId": "kyrban-draenmelyn",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-11-28T16:00:00.000Z",
+              "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-draenmelyn&mode=view&person=kyrban-draenmelyn",
+              "fingerprint": "{\"name\":\"Kyrban Draenmelyn\",\"title\":\"Bediensteter der Hauskammer\",\"birth\":\"1701\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-draenmelyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-draenmelyn/kyrban-draenmelyn-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"helar-draenmelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--helar-draenmelyn\",\"name\":\"Helar Draenmelyn\"},{\"personId\":\"partner-helar-draenmelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--partner-helar-draenmelyn\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-kyrban-draenmelyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--partner-kyrban-draenmelyn\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"thalena-draenmelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--thalena-draenmelyn\",\"name\":\"Thalena Draenmelyn\"},{\"personId\":\"neddor-draenmelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--neddor-draenmelyn\",\"name\":\"Neddor Draenmelyn\"}]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "helar-draenmelyn",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "unknown",
+                "worldPersonId": "person--haus-draenmelyn--helar-draenmelyn",
+                "name": "Helar Draenmelyn"
+              },
+              {
+                "personId": "partner-helar-draenmelyn",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "unknown",
+                "worldPersonId": "person--haus-draenmelyn--partner-helar-draenmelyn",
+                "name": "Unbekannte Partnerin"
+              }
+            ],
+            "partners": [
+              {
+                "personId": "partner-kyrban-draenmelyn",
+                "type": "marriage",
+                "status": "active",
+                "certainty": "unknown",
+                "worldPersonId": "person--haus-draenmelyn--partner-kyrban-draenmelyn",
+                "name": "Unbekannte Partnerin"
+              }
+            ],
+            "children": [
+              {
+                "personId": "thalena-draenmelyn",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "unknown",
+                "worldPersonId": "person--haus-draenmelyn--thalena-draenmelyn",
+                "name": "Thalena Draenmelyn"
+              },
+              {
+                "personId": "neddor-draenmelyn",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "unknown",
+                "worldPersonId": "person--haus-draenmelyn--neddor-draenmelyn",
+                "name": "Neddor Draenmelyn"
+              }
+            ]
+          }
+        },
+        "id": "person--haus-draenmelyn--kyrban-draenmelyn",
+        "gender": "male",
+        "age": 39
+      },
+      {
+        "id": "person--haus-draenmelyn--kyrban-draenmelyn",
+        "name": "Kyrban Draenmelyn",
+        "updatedAt": "2026-11-28T16:00:01.000Z",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-draenmelyn/kyrban-draenmelyn-v1.webp",
+            "emotes": [
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-01.webp",
+                "label": "Neutral"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-02.webp",
+                "label": "Freundlich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-03.webp",
+                "label": "Nachdenklich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-04.webp",
+                "label": "Skeptisch"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-05.webp",
+                "label": "Überrascht"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-06.webp",
+                "label": "Genervt"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-07.webp",
+                "label": "Entschlossen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-08.webp",
+                "label": "Verärgert"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-09.webp",
+                "label": "Unsicher"
+              }
+            ],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:01.000Z"
+          }
+        ],
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-01.webp",
+            "label": "Neutral"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-02.webp",
+            "label": "Freundlich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-03.webp",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-04.webp",
+            "label": "Skeptisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-05.webp",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-06.webp",
+            "label": "Genervt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-07.webp",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-08.webp",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-09.webp",
+            "label": "Unsicher"
+          }
+        ],
+        "imageSetSchemaVersion": 1,
+        "activeImageSetId": "standard"
+      }
+    ]
+  },
+  "character": {
+    "name": "Kyrban Draenmelyn",
+    "title": "Bediensteter der Hauskammer",
+    "fraktion": "Haus Draenmelyn",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-draenmelyn/kyrban-draenmelyn-v1.webp",
+    "emotes": [
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-01.webp",
+        "label": "Neutral"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-02.webp",
+        "label": "Freundlich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-03.webp",
+        "label": "Nachdenklich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-04.webp",
+        "label": "Skeptisch"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-05.webp",
+        "label": "Überrascht"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-06.webp",
+        "label": "Genervt"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-07.webp",
+        "label": "Entschlossen"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-08.webp",
+        "label": "Verärgert"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-09.webp",
+        "label": "Unsicher"
+      }
+    ],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-draenmelyn/kyrban-draenmelyn-v1.webp",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-01.webp",
+            "label": "Neutral"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-02.webp",
+            "label": "Freundlich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-03.webp",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-04.webp",
+            "label": "Skeptisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-05.webp",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-06.webp",
+            "label": "Genervt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-07.webp",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-08.webp",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/kyrban-draenmelyn/set-01-v1-09.webp",
+            "label": "Unsicher"
+          }
+        ],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:01.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-draenmelyn--kyrban-draenmelyn"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-draenmelyn--kyrban-draenmelyn",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1701",
+      "death": "",
+      "houseId": "house-draenmelyn",
+      "houseName": "Haus Draenmelyn",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-draenmelyn",
+          "personId": "kyrban-draenmelyn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-draenmelyn&mode=view&person=kyrban-draenmelyn",
+          "fingerprint": "{\"name\":\"Kyrban Draenmelyn\",\"title\":\"Bediensteter der Hauskammer\",\"birth\":\"1701\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-draenmelyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-draenmelyn/kyrban-draenmelyn-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"helar-draenmelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--helar-draenmelyn\",\"name\":\"Helar Draenmelyn\"},{\"personId\":\"partner-helar-draenmelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--partner-helar-draenmelyn\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-kyrban-draenmelyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--partner-kyrban-draenmelyn\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"thalena-draenmelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--thalena-draenmelyn\",\"name\":\"Thalena Draenmelyn\"},{\"personId\":\"neddor-draenmelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--neddor-draenmelyn\",\"name\":\"Neddor Draenmelyn\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "helar-draenmelyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-draenmelyn--helar-draenmelyn",
+            "name": "Helar Draenmelyn"
+          },
+          {
+            "personId": "partner-helar-draenmelyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-draenmelyn--partner-helar-draenmelyn",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-kyrban-draenmelyn",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-draenmelyn--partner-kyrban-draenmelyn",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "thalena-draenmelyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-draenmelyn--thalena-draenmelyn",
+            "name": "Thalena Draenmelyn"
+          },
+          {
+            "personId": "neddor-draenmelyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-draenmelyn--neddor-draenmelyn",
+            "name": "Neddor Draenmelyn"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-draenmelyn--kyrban-draenmelyn",
+    "gender": "male",
+    "age": 39
+  }
+}

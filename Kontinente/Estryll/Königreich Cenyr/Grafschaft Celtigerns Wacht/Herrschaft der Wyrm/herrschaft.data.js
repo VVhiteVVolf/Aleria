@@ -74,9 +74,9 @@
         imageSrc: `${portraitRoot}/haus-wyrm/eiddon-wyrm.jpg`,
         familyId: "haus-wyrm",
       }),
-      data.person("Kämmererin des Ritterfürsten", "Sorcha Wyrm", {
-        imageSrc: `${portraitRoot}/haus-wyrm/sorcha-cein.jpg`,
-        familyId: "haus-wyrm",
+      data.person("Kämmererin des Ritterfürsten", "Mabil Sgwarnog", {
+        imageSrc: `${portraitRoot}/haus-wyrm/mabli-swgarnog.jpg`,
+        familyId: "haus-sgwarnog",
       }),
       data.person("Justiziar des Ritterfürsten", "Derwen Wyrm", {
         imageSrc: `${portraitRoot}/haus-wyrm/derwen-wyrm.jpg`,

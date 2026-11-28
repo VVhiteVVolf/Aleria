@@ -1,0 +1,137 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-myrgath/gwyrhael-myrgath.json",
+  "character": {
+    "name": "Gwyrhael Myrgath",
+    "title": "Erbe · Feldwebel der Haussoldaten der Draig",
+    "fraktion": "Haus Myrgath",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-myrgath/gwyrhael-myrgath-v2.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-myrgath/gwyrhael-myrgath-v2.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-myrgath--gwyrhael-myrgath"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-myrgath--gwyrhael-myrgath",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1699",
+      "death": "",
+      "houseId": "house-myrgath",
+      "houseName": "Haus Myrgath",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-myrgath",
+          "personId": "gwyrhael-myrgath",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-myrgath&mode=view&person=gwyrhael-myrgath",
+          "fingerprint": "{\"name\":\"Gwyrhael Myrgath\",\"title\":\"Erbe · Feldwebel der Haussoldaten der Draig\",\"birth\":\"1699\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-myrgath\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-myrgath/gwyrhael-myrgath-v2.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"tudhelyn-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--tudhelyn-myrgath\",\"name\":\"Tudhelyn Myrgath\"},{\"personId\":\"partner-tudhelyn-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--partner-tudhelyn-myrgath\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-gwyrhael-myrgath\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--partner-gwyrhael-myrgath\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"maelgwy-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--maelgwy-myrgath\",\"name\":\"Maelgwy Myrgath\"},{\"personId\":\"delwra-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--delwra-myrgath\",\"name\":\"Delwra Myrgath\"},{\"personId\":\"iarweth-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--iarweth-myrgath\",\"name\":\"Iarweth Myrgath\"},{\"personId\":\"gweneddra-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--gweneddra-myrgath\",\"name\":\"Gweneddra Myrgath\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "tudhelyn-myrgath",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-myrgath--tudhelyn-myrgath",
+            "name": "Tudhelyn Myrgath"
+          },
+          {
+            "personId": "partner-tudhelyn-myrgath",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-myrgath--partner-tudhelyn-myrgath",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-gwyrhael-myrgath",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-myrgath--partner-gwyrhael-myrgath",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "maelgwy-myrgath",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-myrgath--maelgwy-myrgath",
+            "name": "Maelgwy Myrgath"
+          },
+          {
+            "personId": "delwra-myrgath",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-myrgath--delwra-myrgath",
+            "name": "Delwra Myrgath"
+          },
+          {
+            "personId": "iarweth-myrgath",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-myrgath--iarweth-myrgath",
+            "name": "Iarweth Myrgath"
+          },
+          {
+            "personId": "gweneddra-myrgath",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-myrgath--gweneddra-myrgath",
+            "name": "Gweneddra Myrgath"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-myrgath--gwyrhael-myrgath",
+    "gender": "male",
+    "age": 41
+  }
+}

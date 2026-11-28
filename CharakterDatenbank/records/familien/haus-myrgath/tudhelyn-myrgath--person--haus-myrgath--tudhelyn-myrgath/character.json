@@ -1,0 +1,488 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--haus-myrgath--tudhelyn-myrgath",
+  "slug": "tudhelyn-myrgath",
+  "identity": {
+    "name": "Tudhelyn Myrgath",
+    "aliases": [],
+    "worldPersonId": "person--haus-myrgath--tudhelyn-myrgath"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-myrgath",
+      "label": "Haus Myrgath"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-myrgath",
+        "familyTitle": "Haus Myrgath",
+        "personId": "tudhelyn-myrgath",
+        "worldPersonId": "person--haus-myrgath--tudhelyn-myrgath",
+        "houseId": "house-myrgath",
+        "houseName": "Haus Myrgath",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "",
+        "fingerprint": "{\"name\":\"Tudhelyn Myrgath\",\"title\":\"Oberhaupt · ehemaliger Ritter der Draig\",\"birth\":\"1671\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-myrgath\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-myrgath/tudhelyn-myrgath-v2.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"gwelfawr-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--gwelfawr-myrgath\",\"name\":\"Gwelfawr Myrgath\"},{\"personId\":\"partner-gwelfawr-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--partner-gwelfawr-myrgath\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-tudhelyn-myrgath\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--partner-tudhelyn-myrgath\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"gwyrhael-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--gwyrhael-myrgath\",\"name\":\"Gwyrhael Myrgath\"},{\"personId\":\"braneth-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--braneth-myrgath\",\"name\":\"Braneth Myrgath\"},{\"personId\":\"lleucu-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--lleucu-myrgath\",\"name\":\"Lleucu Myrgath\"},{\"personId\":\"owreid-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--owreid-myrgath\",\"name\":\"Owreid Myrgath\"},{\"personId\":\"hafrenna-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--hafrenna-myrgath\",\"name\":\"Hafrenna Myrgath\"}]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [],
+    "legacy": {
+      "tabs": [],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--haus-myrgath--tudhelyn-myrgath",
+      "documentIds": [
+        "person--haus-myrgath--tudhelyn-myrgath",
+        "person--haus-myrgath--tudhelyn-myrgath"
+      ],
+      "documents": [
+        {
+          "documentId": "person--haus-myrgath--tudhelyn-myrgath",
+          "createdAt": "2026-11-28T16:00:00.000Z",
+          "updatedAt": "2026-11-28T16:00:00.000Z"
+        },
+        {
+          "documentId": "person--haus-myrgath--tudhelyn-myrgath",
+          "createdAt": "",
+          "updatedAt": "2026-11-28T16:00:01.000Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-myrgath",
+        "personId": "tudhelyn-myrgath",
+        "worldPersonId": "person--haus-myrgath--tudhelyn-myrgath",
+        "url": ""
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Cenyr-Standardavatare-20261128/haus-myrgath/tudhelyn-myrgath.json",
+    "sourceExportedAt": "2026-11-28T16:00:01.000Z",
+    "sourceUpdatedAt": "2026-11-28T16:00:00.000Z",
+    "sourceDocumentIds": [
+      "person--haus-myrgath--tudhelyn-myrgath",
+      "person--haus-myrgath--tudhelyn-myrgath"
+    ],
+    "contentHash": "ca5b21566768b9ebd2a25fc93993344f27f772be9a87f1cbd8171dd62ec750e2"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "cenyr-family-branches-20261128"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "name": "Tudhelyn Myrgath",
+        "title": "Oberhaupt · ehemaliger Ritter der Draig",
+        "fraktion": "Haus Myrgath",
+        "role": "",
+        "status": "active",
+        "relevance": "",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+        "currentLocation": "",
+        "origin": "",
+        "plotNode": "",
+        "profileLink": "",
+        "playerOwner": "",
+        "bio": "",
+        "aliases": [],
+        "archived": false,
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-myrgath/tudhelyn-myrgath-v2.webp",
+        "emotes": [],
+        "emotesOverride": true,
+        "imageSetSchemaVersion": 1,
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-myrgath/tudhelyn-myrgath-v2.webp",
+            "emotes": [],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:00.000Z"
+          }
+        ],
+        "activeImageSetId": "standard",
+        "imageSetsOverride": true,
+        "inventory": null,
+        "biography": null,
+        "identity": {
+          "worldPersonId": "person--haus-myrgath--tudhelyn-myrgath"
+        },
+        "genealogy": {
+          "worldPersonId": "person--haus-myrgath--tudhelyn-myrgath",
+          "sex": "male",
+          "status": "alive",
+          "birth": "1671",
+          "death": "",
+          "houseId": "house-myrgath",
+          "houseName": "Haus Myrgath",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "sources": [
+            {
+              "familyId": "haus-myrgath",
+              "personId": "tudhelyn-myrgath",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-11-28T16:00:00.000Z",
+              "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-myrgath&mode=view&person=tudhelyn-myrgath",
+              "fingerprint": "{\"name\":\"Tudhelyn Myrgath\",\"title\":\"Oberhaupt · ehemaliger Ritter der Draig\",\"birth\":\"1671\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-myrgath\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-myrgath/tudhelyn-myrgath-v2.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"gwelfawr-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--gwelfawr-myrgath\",\"name\":\"Gwelfawr Myrgath\"},{\"personId\":\"partner-gwelfawr-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--partner-gwelfawr-myrgath\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-tudhelyn-myrgath\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--partner-tudhelyn-myrgath\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"gwyrhael-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--gwyrhael-myrgath\",\"name\":\"Gwyrhael Myrgath\"},{\"personId\":\"braneth-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--braneth-myrgath\",\"name\":\"Braneth Myrgath\"},{\"personId\":\"lleucu-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--lleucu-myrgath\",\"name\":\"Lleucu Myrgath\"},{\"personId\":\"owreid-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--owreid-myrgath\",\"name\":\"Owreid Myrgath\"},{\"personId\":\"hafrenna-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--hafrenna-myrgath\",\"name\":\"Hafrenna Myrgath\"}]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "gwelfawr-myrgath",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-myrgath--gwelfawr-myrgath",
+                "name": "Gwelfawr Myrgath"
+              },
+              {
+                "personId": "partner-gwelfawr-myrgath",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-myrgath--partner-gwelfawr-myrgath",
+                "name": "Unbekannte Partnerin"
+              }
+            ],
+            "partners": [
+              {
+                "personId": "partner-tudhelyn-myrgath",
+                "type": "marriage",
+                "status": "active",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-myrgath--partner-tudhelyn-myrgath",
+                "name": "Unbekannte Partnerin"
+              }
+            ],
+            "children": [
+              {
+                "personId": "gwyrhael-myrgath",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-myrgath--gwyrhael-myrgath",
+                "name": "Gwyrhael Myrgath"
+              },
+              {
+                "personId": "braneth-myrgath",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-myrgath--braneth-myrgath",
+                "name": "Braneth Myrgath"
+              },
+              {
+                "personId": "lleucu-myrgath",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-myrgath--lleucu-myrgath",
+                "name": "Lleucu Myrgath"
+              },
+              {
+                "personId": "owreid-myrgath",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-myrgath--owreid-myrgath",
+                "name": "Owreid Myrgath"
+              },
+              {
+                "personId": "hafrenna-myrgath",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-myrgath--hafrenna-myrgath",
+                "name": "Hafrenna Myrgath"
+              }
+            ]
+          }
+        },
+        "id": "person--haus-myrgath--tudhelyn-myrgath",
+        "gender": "male",
+        "age": 69
+      },
+      {
+        "id": "person--haus-myrgath--tudhelyn-myrgath",
+        "name": "Tudhelyn Myrgath",
+        "updatedAt": "2026-11-28T16:00:01.000Z",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-myrgath/tudhelyn-myrgath-v2.webp",
+            "emotes": [],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:00.000Z"
+          },
+          {
+            "id": "avatar-cenyr-set-01",
+            "name": "Set 01 · Grundemotionen und Mimik",
+            "emotes": [
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/tudhelyn-myrgath/set-01-v1-01.webp",
+                "label": "Neutral"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/tudhelyn-myrgath/set-01-v1-02.webp",
+                "label": "Freundlich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/tudhelyn-myrgath/set-01-v1-03.webp",
+                "label": "Nachdenklich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/tudhelyn-myrgath/set-01-v1-04.webp",
+                "label": "Skeptisch"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/tudhelyn-myrgath/set-01-v1-05.webp",
+                "label": "Überrascht"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/tudhelyn-myrgath/set-01-v1-06.webp",
+                "label": "Genervt"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/tudhelyn-myrgath/set-01-v1-07.webp",
+                "label": "Entschlossen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/tudhelyn-myrgath/set-01-v1-08.webp",
+                "label": "Verärgert"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/tudhelyn-myrgath/set-01-v1-09.webp",
+                "label": "Unsicher"
+              }
+            ],
+            "portrait": "/Stammbäume/assets/images/portraits/haus-myrgath/tudhelyn-myrgath-v1.webp",
+            "createdAt": "2026-11-28T16:00:01.000Z",
+            "updatedAt": "2026-11-28T16:00:01.000Z"
+          }
+        ],
+        "emotes": [],
+        "imageSetSchemaVersion": 1,
+        "activeImageSetId": "standard"
+      }
+    ]
+  },
+  "character": {
+    "name": "Tudhelyn Myrgath",
+    "title": "Oberhaupt · ehemaliger Ritter der Draig",
+    "fraktion": "Haus Myrgath",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-myrgath/tudhelyn-myrgath-v2.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-myrgath/tudhelyn-myrgath-v2.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      },
+      {
+        "id": "avatar-cenyr-set-01",
+        "name": "Set 01 · Grundemotionen und Mimik",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/tudhelyn-myrgath/set-01-v1-01.webp",
+            "label": "Neutral"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/tudhelyn-myrgath/set-01-v1-02.webp",
+            "label": "Freundlich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/tudhelyn-myrgath/set-01-v1-03.webp",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/tudhelyn-myrgath/set-01-v1-04.webp",
+            "label": "Skeptisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/tudhelyn-myrgath/set-01-v1-05.webp",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/tudhelyn-myrgath/set-01-v1-06.webp",
+            "label": "Genervt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/tudhelyn-myrgath/set-01-v1-07.webp",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/tudhelyn-myrgath/set-01-v1-08.webp",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/tudhelyn-myrgath/set-01-v1-09.webp",
+            "label": "Unsicher"
+          }
+        ],
+        "portrait": "/Stammbäume/assets/images/portraits/haus-myrgath/tudhelyn-myrgath-v1.webp",
+        "createdAt": "2026-11-28T16:00:01.000Z",
+        "updatedAt": "2026-11-28T16:00:01.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-myrgath--tudhelyn-myrgath"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-myrgath--tudhelyn-myrgath",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1671",
+      "death": "",
+      "houseId": "house-myrgath",
+      "houseName": "Haus Myrgath",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-myrgath",
+          "personId": "tudhelyn-myrgath",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-myrgath&mode=view&person=tudhelyn-myrgath",
+          "fingerprint": "{\"name\":\"Tudhelyn Myrgath\",\"title\":\"Oberhaupt · ehemaliger Ritter der Draig\",\"birth\":\"1671\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-myrgath\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-myrgath/tudhelyn-myrgath-v2.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"gwelfawr-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--gwelfawr-myrgath\",\"name\":\"Gwelfawr Myrgath\"},{\"personId\":\"partner-gwelfawr-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--partner-gwelfawr-myrgath\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-tudhelyn-myrgath\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--partner-tudhelyn-myrgath\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"gwyrhael-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--gwyrhael-myrgath\",\"name\":\"Gwyrhael Myrgath\"},{\"personId\":\"braneth-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--braneth-myrgath\",\"name\":\"Braneth Myrgath\"},{\"personId\":\"lleucu-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--lleucu-myrgath\",\"name\":\"Lleucu Myrgath\"},{\"personId\":\"owreid-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--owreid-myrgath\",\"name\":\"Owreid Myrgath\"},{\"personId\":\"hafrenna-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--hafrenna-myrgath\",\"name\":\"Hafrenna Myrgath\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "gwelfawr-myrgath",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-myrgath--gwelfawr-myrgath",
+            "name": "Gwelfawr Myrgath"
+          },
+          {
+            "personId": "partner-gwelfawr-myrgath",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-myrgath--partner-gwelfawr-myrgath",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-tudhelyn-myrgath",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-myrgath--partner-tudhelyn-myrgath",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "gwyrhael-myrgath",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-myrgath--gwyrhael-myrgath",
+            "name": "Gwyrhael Myrgath"
+          },
+          {
+            "personId": "braneth-myrgath",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-myrgath--braneth-myrgath",
+            "name": "Braneth Myrgath"
+          },
+          {
+            "personId": "lleucu-myrgath",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-myrgath--lleucu-myrgath",
+            "name": "Lleucu Myrgath"
+          },
+          {
+            "personId": "owreid-myrgath",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-myrgath--owreid-myrgath",
+            "name": "Owreid Myrgath"
+          },
+          {
+            "personId": "hafrenna-myrgath",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-myrgath--hafrenna-myrgath",
+            "name": "Hafrenna Myrgath"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-myrgath--tudhelyn-myrgath",
+    "gender": "male",
+    "age": 69
+  }
+}

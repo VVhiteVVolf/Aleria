@@ -38,7 +38,7 @@ test('the public directory remains readable if session authentication is unavail
   assert.equal(sent.headers, undefined);
 });
 
-function harness(backend, snapshot = []) {
+function harness(backend, snapshot = [], localDirectory = null) {
   const events = new Map();
   const context = vm.createContext({ console, setTimeout, clearTimeout, queueMicrotask,
     window: { _fb: backend }, document: { addEventListener: (type, handler) => events.set(type, handler),
@@ -49,6 +49,7 @@ function harness(backend, snapshot = []) {
     getCharacterWorldIdentity: record => record.identity?.worldPersonId || '',
     loadCharacterTabData: async () => {},
     loadLocalCharacterDirectoryState: async () => {
+      if (localDirectory) return localDirectory;
       const directory = createLocalCharacterDirectory();
       return { ...directory, loadMissing: async () => {} };
     },
@@ -215,4 +216,120 @@ test('an online avatar override still hydrates its complete local profile on dem
   assert.equal(merged.combatProfile.hitPoints.current, 3);
   await repository.loadFull('online-alias');
   assert.equal(calls.length, 2, 'the full local record is reused');
+});
+
+test('the packaged index supplies search before the online page and reconciles the same person by identity', async () => {
+  const calls = [];
+  const row = {
+    recordId: 'local-row', firestoreDocumentId: 'local-id', firestoreDocumentIds: ['local-id'],
+    worldPersonId: 'world-local', primary: { kind: 'family', label: 'Haus A' }, contentHash: 'registered-hash',
+    path: 'records/familien/haus-a/ada/character.json',
+    directory: { sourceHash: 'registered-hash', fields: {
+      name: 'Ada local', identity: { worldPersonId: 'world-local', privateIdentity: 'omitted' },
+      inventory: { secret: true }, genealogy: { sources: [{ familyId: 'haus-a', personId: 'ada', fingerprint: 'omitted' }] }
+    } }
+  };
+  const local = createLocalCharacterDirectory({ fetch: async url => {
+    calls.push(url.pathname);
+    return { ok: true, json: async () => url.pathname.endsWith('registry.json')
+      ? { schema: 'aleria.character-registry', directoryVersion: 1, charTabs: { tabs: ['Alle', 'Haus A'] }, records: [row] }
+      : { schema: 'aleria.character-record', recordId: row.recordId, character: { id: 'local-id', bio: 'Complete' } } };
+  } });
+  let finish;
+  const online = new Promise(resolve => { finish = resolve; });
+  const savedIds = [];
+  const current = { id: 'online-id', name: 'Ada online', identity: { worldPersonId: 'world-local' } };
+  const { directory } = harness({ loadCharacterDirectoryPage: async () => online,
+    loadCharacters: async ({ ids }) => { savedIds.push(...ids); return [current]; } }, [], local);
+  const loaded = directory.load();
+  await new Promise(resolve => setImmediate(resolve));
+  const visible = directory.getById('local-id');
+  assert.equal(visible.name, 'Ada local');
+  assert.equal(visible.inventory, undefined);
+  assert.equal(visible.identity.privateIdentity, undefined);
+  assert.deepEqual(visible.genealogy.sources, [{ familyId: 'haus-a', personId: 'ada' }]);
+  assert.equal(directory.isComplete(), false);
+  assert.deepEqual(await local.loadTabConfig(), { tabs: ['Alle', 'Haus A'] });
+  assert.equal(calls.length, 1);
+  assert.match(calls[0], /\/CharakterDatenbank\/registry\.json$/u);
+  const opening = directory.ensureRecord('local-id');
+  assert.deepEqual(savedIds, []);
+  finish({ records: [current], nextPageToken: '' });
+  await loaded;
+  assert.deepEqual(Array.from(directory.getRecords(), record => record.id), ['online-id']);
+  assert.equal(directory.getById('online-id').genealogy.houseName, 'Haus A');
+  assert.equal(calls.length, 1);
+  const opened = await opening;
+  assert.equal(opened.id, 'online-id');
+  assert.equal(opened.bio, 'Complete');
+  assert.deepEqual(savedIds, ['online-id']);
+  assert.equal(calls.length, 2);
+});
+
+test('a stale compact row defers to its registered complete local document', async () => {
+  const calls = [];
+  const registry = { schema: 'aleria.character-registry', directoryVersion: 1, records: [{
+    recordId: 'local-row', firestoreDocumentId: 'a', contentHash: 'current',
+    path: 'records/orte/house/ada/character.json', directory: { sourceHash: 'old', fields: { name: 'Old name' } }
+  }] };
+  const local = createLocalCharacterDirectory({ fetch: async url => {
+    calls.push(url.pathname);
+    return { ok: true, json: async () => url.pathname.endsWith('registry.json') ? registry
+      : { schema: 'aleria.character-record', recordId: 'local-row', character: { id: 'a', name: 'Current name' } } };
+  } });
+  assert.equal(await local.loadPackagedSummaries(), null);
+  const list = [];
+  await local.loadMissing([], record => list.push(record));
+  assert.equal(list[0].name, 'Current name');
+  assert.equal(calls.length, 2);
+});
+
+function mixedRegistryFixture(readStaleRecord) {
+  const calls = [];
+  const registry = { schema: 'aleria.character-registry', directoryVersion: 1, records: [
+    { recordId: 'current-row', firestoreDocumentId: 'valid', contentHash: 'new',
+      directory: { sourceHash: 'new', fields: { name: 'Current search row' } } },
+    { recordId: 'stale-row', firestoreDocumentId: 'stale', contentHash: 'new',
+      path: 'records/orte/house/stale/character.json', directory: { sourceHash: 'old', fields: { name: 'Old name' } } }
+  ] };
+  const local = createLocalCharacterDirectory({ fetch: async url => {
+    calls.push(url.pathname);
+    if (url.pathname.endsWith('registry.json')) return { ok: true, json: async () => registry };
+    return readStaleRecord();
+  } });
+  return { calls, local };
+}
+
+test('a partially stale offline index shows valid rows while fetching only the missing full record', async () => {
+  let reply, start;
+  const fileRequested = new Promise(resolve => { start = resolve; });
+  const pendingFile = new Promise(resolve => { reply = resolve; });
+  const { calls, local } = mixedRegistryFixture(() => { start(); return pendingFile; });
+  const { directory, context } = harness({}, [], local);
+  const pending = directory.load();
+  await fileRequested;
+  assert.equal(directory.getById('valid').name, 'Current search row');
+  assert.equal(directory.getById('stale'), null);
+  assert.equal(directory.isComplete(), false);
+  reply({ ok: true, json: async () => ({ schema: 'aleria.character-record',
+    recordId: 'stale-row', character: { id: 'stale', name: 'Restored search row', inventory: { revision: 6 } } }) });
+  await pending;
+  assert.equal(directory.getById('stale').name, 'Restored search row');
+  assert.equal(directory.getById('stale').inventory, undefined);
+  assert.equal(directory.isComplete(), true);
+  assert.equal(context.records.length, 0);
+  assert.equal(calls.length, 2);
+  assert.match(calls[1], /\/records\/orte\/house\/stale\/character\.json$/u);
+});
+
+test('the full snapshot can recover a missing individual file in a partially stale index', async () => {
+  const { calls, local } = mixedRegistryFixture(async () => ({ ok: false }));
+  const { directory } = harness({}, [{ id: 'stale', name: 'Archived search row', bio: 'Full local profile' }], local);
+  await directory.load();
+  assert.equal(directory.isComplete(), true);
+  assert.equal(directory.getById('valid').name, 'Current search row');
+  assert.equal(directory.getById('stale').name, 'Archived search row');
+  assert.equal(directory.getById('stale').bio, undefined);
+  assert.equal((await directory.ensureRecord('stale')).bio, 'Full local profile');
+  assert.equal(calls.length, 2);
 });

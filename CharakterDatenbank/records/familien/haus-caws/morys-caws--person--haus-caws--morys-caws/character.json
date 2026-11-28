@@ -32,7 +32,7 @@
           "Herrschaft der Gafyr"
         ],
         "url": "",
-        "fingerprint": "{\"name\":\"Morys Caws\",\"title\":\"Zweiter Sohn · Küchenmeister des Hauses Gafyr\",\"birth\":\"\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-caws\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caws/morys-caws.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"goronvy-caws\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caws--goronvy-caws\",\"name\":\"Goronvy Caws\"}],\"partners\":[],\"children\":[]}}",
+        "fingerprint": "{\"name\":\"Morys Caws\",\"title\":\"Zweiter Sohn · Küchenmeister des Hauses Gafyr\",\"birth\":\"1693?\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-caws\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caws/morys-caws.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"goronvy-caws\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caws--goronvy-caws\",\"name\":\"Goronvy Caws\"}],\"partners\":[{\"personId\":\"partner-morys-caws\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-caws--partner-morys-caws\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"planung-caws-morys-aelteste-tochter\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-caws--planung-caws-morys-aelteste-tochter\",\"name\":\"Cyreth Caws\"},{\"personId\":\"planung-caws-morys-aelterer-sohn\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-caws--planung-caws-morys-aelterer-sohn\",\"name\":\"Perban Caws\"},{\"personId\":\"planung-caws-kind-von-morys\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-caws--planung-caws-kind-von-morys\",\"name\":\"Helan Caws\"}]}}",
         "score": 1000
       }
     ],
@@ -79,7 +79,7 @@
     "sourceDocumentIds": [
       "person--haus-caws--morys-caws"
     ],
-    "contentHash": "5b59393c03b8665f253c3b810be72154c69be367820ebbe83022e360f424206b"
+    "contentHash": "d26163f25bb475b46ba0453e35e852ad326cfafaa24b216fbc093b62fdbb8e80"
   },
   "local": {
     "notes": "",
@@ -185,7 +185,7 @@
       "worldPersonId": "person--haus-caws--morys-caws",
       "sex": "male",
       "status": "alive",
-      "birth": "",
+      "birth": "1693?",
       "death": "",
       "houseId": "house-caws",
       "houseName": "Familie Caws",
@@ -201,7 +201,7 @@
           "importedAt": "2026-11-27T18:12:03Z",
           "lastSyncedAt": "2026-11-27T18:12:03Z",
           "url": "",
-          "fingerprint": "{\"name\":\"Morys Caws\",\"title\":\"Zweiter Sohn · Küchenmeister des Hauses Gafyr\",\"birth\":\"\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-caws\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caws/morys-caws.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"goronvy-caws\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caws--goronvy-caws\",\"name\":\"Goronvy Caws\"}],\"partners\":[],\"children\":[]}}"
+          "fingerprint": "{\"name\":\"Morys Caws\",\"title\":\"Zweiter Sohn · Küchenmeister des Hauses Gafyr\",\"birth\":\"1693?\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-caws\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caws/morys-caws.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"goronvy-caws\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caws--goronvy-caws\",\"name\":\"Goronvy Caws\"}],\"partners\":[{\"personId\":\"partner-morys-caws\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-caws--partner-morys-caws\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"planung-caws-morys-aelteste-tochter\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-caws--planung-caws-morys-aelteste-tochter\",\"name\":\"Cyreth Caws\"},{\"personId\":\"planung-caws-morys-aelterer-sohn\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-caws--planung-caws-morys-aelterer-sohn\",\"name\":\"Perban Caws\"},{\"personId\":\"planung-caws-kind-von-morys\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-caws--planung-caws-kind-von-morys\",\"name\":\"Helan Caws\"}]}}"
         }
       ],
       "relationships": {
@@ -215,8 +215,42 @@
             "name": "Goronvy Caws"
           }
         ],
-        "partners": [],
-        "children": []
+        "partners": [
+          {
+            "personId": "partner-morys-caws",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-caws--partner-morys-caws",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "planung-caws-morys-aelteste-tochter",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-caws--planung-caws-morys-aelteste-tochter",
+            "name": "Cyreth Caws"
+          },
+          {
+            "personId": "planung-caws-morys-aelterer-sohn",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-caws--planung-caws-morys-aelterer-sohn",
+            "name": "Perban Caws"
+          },
+          {
+            "personId": "planung-caws-kind-von-morys",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-caws--planung-caws-kind-von-morys",
+            "name": "Helan Caws"
+          }
+        ]
       }
     },
     "archived": false,

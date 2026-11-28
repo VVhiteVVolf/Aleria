@@ -1,0 +1,121 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-curiad/maelgris-curiad.json",
+  "character": {
+    "name": "Maelgris Curiad",
+    "title": "Ritter im Dienst des Hauses Draig",
+    "fraktion": "Haus Curiad",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-curiad/maelgris-curiad-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-curiad/maelgris-curiad-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-curiad--maelgris-curiad"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-curiad--maelgris-curiad",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1705",
+      "death": "",
+      "houseId": "house-curiad",
+      "houseName": "Haus Curiad",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-curiad",
+          "personId": "maelgris-curiad",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-curiad&mode=view&person=maelgris-curiad",
+          "fingerprint": "{\"name\":\"Maelgris Curiad\",\"title\":\"Ritter im Dienst des Hauses Draig\",\"birth\":\"1705\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-curiad\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-curiad/maelgris-curiad-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"erwain-curiad\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-curiad--erwain-curiad\",\"name\":\"Erwain Curiad\"},{\"personId\":\"partner-erwain-curiad\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-curiad--partner-erwain-curiad\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-maelgris-curiad\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-curiad--partner-maelgris-curiad\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"rhiwgar-curiad\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-curiad--rhiwgar-curiad\",\"name\":\"Rhiwgar Curiad\"},{\"personId\":\"llinweth-curiad\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-curiad--llinweth-curiad\",\"name\":\"Llinweth Curiad\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "erwain-curiad",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-curiad--erwain-curiad",
+            "name": "Erwain Curiad"
+          },
+          {
+            "personId": "partner-erwain-curiad",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-curiad--partner-erwain-curiad",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-maelgris-curiad",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-curiad--partner-maelgris-curiad",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "rhiwgar-curiad",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-curiad--rhiwgar-curiad",
+            "name": "Rhiwgar Curiad"
+          },
+          {
+            "personId": "llinweth-curiad",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-curiad--llinweth-curiad",
+            "name": "Llinweth Curiad"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-curiad--maelgris-curiad",
+    "gender": "male",
+    "age": 35
+  }
+}

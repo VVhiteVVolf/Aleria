@@ -32,7 +32,7 @@
           "Herrschaft der Saethwyr"
         ],
         "url": "",
-        "fingerprint": "{\"name\":\"Bledri Penwaig\",\"title\":\"\",\"birth\":\"\",\"death\":\"\",\"sex\":\"male\",\"status\":\"unknown\",\"houseId\":\"house-penwaig\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-penwaig/bledri-penwaig.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[]}}",
+        "fingerprint": "{\"name\":\"Bledri Penwaig\",\"title\":\"\",\"birth\":\"1667?\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-penwaig\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-penwaig/bledri-penwaig.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"merfyn-penwaig\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-penwaig--merfyn-penwaig\",\"name\":\"Merfyn Penwaig\"}],\"partners\":[{\"personId\":\"partner-bledri-penwaig\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--partner-bledri-penwaig\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"planung-penwaig-aeltere-schwester-von-mererid\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--planung-penwaig-aeltere-schwester-von-mererid\",\"name\":\"Aveleth Penwaig\"},{\"personId\":\"mererid-penwaig\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-penwaig--mererid-penwaig\",\"name\":\"Mererid Penwaig\"},{\"personId\":\"planung-penwaig-juengere-schwester-von-mererid\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--planung-penwaig-juengere-schwester-von-mererid\",\"name\":\"Sairia Penwaig\"}]}}",
         "score": 1000
       }
     ],
@@ -74,12 +74,12 @@
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
     "sourceArchive": "Charakter Archiv Exporte/Celtigerns Wacht Familien/bledri-penwaig.json",
-    "sourceExportedAt": "2026-11-27T18:12:03Z",
+    "sourceExportedAt": "2026-11-27T21:13:02Z",
     "sourceUpdatedAt": "",
     "sourceDocumentIds": [
       "person--haus-penwaig--bledri-penwaig"
     ],
-    "contentHash": "f419279acb2c6e63a007b7eca2f5926bf91da7f75a9ffb97555dc9b85e05f8c1"
+    "contentHash": "c203aaf2411390d1051ac242639a5867a9c7685aff4e014392c6fdc559992aca"
   },
   "local": {
     "notes": "",
@@ -96,7 +96,7 @@
         "title": "",
         "gender": "male",
         "portrait": "../Stammbäume/assets/images/portraits/haus-penwaig/bledri-penwaig.jpeg",
-        "bio": "Bledri ist als Angehöriger der Penwaigs überliefert. Das Porträt zeigt ihn beim Arbeiten an einem Fischernetz.",
+        "bio": "Bledri ist Merfyns Sohn und Einions Bruder. Mererid ist sein Sohn. Das Porträt zeigt ihn beim Arbeiten an einem Fischernetz.",
         "biography": {
           "schema": "aleria.biography-module",
           "schemaVersion": 1,
@@ -114,7 +114,7 @@
           "biography": {
             "portrait": "../Stammbäume/assets/images/portraits/haus-penwaig/bledri-penwaig.jpeg",
             "biographyTitle": "Biografie",
-            "biographyText": "Bledri ist als Angehöriger der Penwaigs überliefert. Das Porträt zeigt ihn beim Arbeiten an einem Fischernetz.",
+            "biographyText": "Bledri ist Merfyns Sohn und Einions Bruder. Mererid ist sein Sohn. Das Porträt zeigt ihn beim Arbeiten an einem Fischernetz.",
             "documentsTitle": "Stammbaum",
             "documents": [
               {
@@ -141,7 +141,7 @@
     "title": "",
     "gender": "male",
     "portrait": "../Stammbäume/assets/images/portraits/haus-penwaig/bledri-penwaig.jpeg",
-    "bio": "Bledri ist als Angehöriger der Penwaigs überliefert. Das Porträt zeigt ihn beim Arbeiten an einem Fischernetz.",
+    "bio": "Bledri ist Merfyns Sohn und Einions Bruder. Mererid ist sein Sohn. Das Porträt zeigt ihn beim Arbeiten an einem Fischernetz.",
     "biography": {
       "schema": "aleria.biography-module",
       "schemaVersion": 1,
@@ -159,7 +159,7 @@
       "biography": {
         "portrait": "../Stammbäume/assets/images/portraits/haus-penwaig/bledri-penwaig.jpeg",
         "biographyTitle": "Biografie",
-        "biographyText": "Bledri ist als Angehöriger der Penwaigs überliefert. Das Porträt zeigt ihn beim Arbeiten an einem Fischernetz.",
+        "biographyText": "Bledri ist Merfyns Sohn und Einions Bruder. Mererid ist sein Sohn. Das Porträt zeigt ihn beim Arbeiten an einem Fischernetz.",
         "documentsTitle": "Stammbaum",
         "documents": [
           {
@@ -176,8 +176,8 @@
     "genealogy": {
       "worldPersonId": "person--haus-penwaig--bledri-penwaig",
       "sex": "male",
-      "status": "unknown",
-      "birth": "",
+      "status": "alive",
+      "birth": "1667?",
       "death": "",
       "houseId": "house-penwaig",
       "houseName": "Familie Penwaig",
@@ -190,16 +190,59 @@
           "personId": "bledri-penwaig",
           "releaseId": "",
           "publishedAt": "",
-          "importedAt": "2026-11-27T18:12:03Z",
-          "lastSyncedAt": "2026-11-27T18:12:03Z",
+          "importedAt": "2026-11-27T21:13:02Z",
+          "lastSyncedAt": "2026-11-27T21:13:02Z",
           "url": "",
-          "fingerprint": "{\"name\":\"Bledri Penwaig\",\"title\":\"\",\"birth\":\"\",\"death\":\"\",\"sex\":\"male\",\"status\":\"unknown\",\"houseId\":\"house-penwaig\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-penwaig/bledri-penwaig.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[]}}"
+          "fingerprint": "{\"name\":\"Bledri Penwaig\",\"title\":\"\",\"birth\":\"1667?\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-penwaig\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-penwaig/bledri-penwaig.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"merfyn-penwaig\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-penwaig--merfyn-penwaig\",\"name\":\"Merfyn Penwaig\"}],\"partners\":[{\"personId\":\"partner-bledri-penwaig\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--partner-bledri-penwaig\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"planung-penwaig-aeltere-schwester-von-mererid\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--planung-penwaig-aeltere-schwester-von-mererid\",\"name\":\"Aveleth Penwaig\"},{\"personId\":\"mererid-penwaig\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-penwaig--mererid-penwaig\",\"name\":\"Mererid Penwaig\"},{\"personId\":\"planung-penwaig-juengere-schwester-von-mererid\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--planung-penwaig-juengere-schwester-von-mererid\",\"name\":\"Sairia Penwaig\"}]}}"
         }
       ],
       "relationships": {
-        "parents": [],
-        "partners": [],
-        "children": []
+        "parents": [
+          {
+            "personId": "merfyn-penwaig",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-penwaig--merfyn-penwaig",
+            "name": "Merfyn Penwaig"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-bledri-penwaig",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-penwaig--partner-bledri-penwaig",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "planung-penwaig-aeltere-schwester-von-mererid",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-penwaig--planung-penwaig-aeltere-schwester-von-mererid",
+            "name": "Aveleth Penwaig"
+          },
+          {
+            "personId": "mererid-penwaig",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-penwaig--mererid-penwaig",
+            "name": "Mererid Penwaig"
+          },
+          {
+            "personId": "planung-penwaig-juengere-schwester-von-mererid",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-penwaig--planung-penwaig-juengere-schwester-von-mererid",
+            "name": "Sairia Penwaig"
+          }
+        ]
       }
     },
     "archived": false,

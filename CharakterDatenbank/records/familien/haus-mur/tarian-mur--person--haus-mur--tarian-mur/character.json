@@ -32,7 +32,7 @@
           "Herrschaft der Gafyr"
         ],
         "url": "",
-        "fingerprint": "{\"name\":\"Tarian Mur\",\"title\":\"Sohn von Gwaywddur Mur\",\"birth\":\"\",\"death\":\"\",\"sex\":\"male\",\"status\":\"unknown\",\"houseId\":\"house-mur\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-mur/tarian-mur.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"gwaywddur-mur\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-mur--gwaywddur-mur\",\"name\":\"Gwaywddur Mur\"}],\"partners\":[],\"children\":[]}}",
+        "fingerprint": "{\"name\":\"Tarian Mur\",\"title\":\"Sohn von Gwaywddur Mur\",\"birth\":\"1688?\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-mur\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-mur/tarian-mur.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"gwaywddur-mur\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-mur--gwaywddur-mur\",\"name\":\"Gwaywddur Mur\"}],\"partners\":[{\"personId\":\"partner-tarian-mur\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-mur--partner-tarian-mur\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"planung-mur-tarians-aeltere-tochter\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-mur--planung-mur-tarians-aeltere-tochter\",\"name\":\"Gwenae Mur\"},{\"personId\":\"rhydwyn-mur\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--haus-mur--rhydwyn-mur\",\"name\":\"Rhydwyn Mur\"},{\"personId\":\"planung-mur-tarians-zweiter-sohn\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-mur--planung-mur-tarians-zweiter-sohn\",\"name\":\"Gwaedban Mur\"},{\"personId\":\"planung-mur-tarians-juengere-tochter\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-mur--planung-mur-tarians-juengere-tochter\",\"name\":\"Kyrwen Mur\"}]}}",
         "score": 1000
       }
     ],
@@ -79,7 +79,7 @@
     "sourceDocumentIds": [
       "person--haus-mur--tarian-mur"
     ],
-    "contentHash": "9b90ac8a7918711f1cdd5fc25c857190644261a3fd993e9cba833973b2501b4f"
+    "contentHash": "8ba46a44609ae3533cc92221e472ca2e5c372eb2a980738b091edfecc153dcb2"
   },
   "local": {
     "notes": "",
@@ -184,8 +184,8 @@
     "genealogy": {
       "worldPersonId": "person--haus-mur--tarian-mur",
       "sex": "male",
-      "status": "unknown",
-      "birth": "",
+      "status": "alive",
+      "birth": "1688?",
       "death": "",
       "houseId": "house-mur",
       "houseName": "Familie Mur",
@@ -201,7 +201,7 @@
           "importedAt": "2026-11-27T18:12:03Z",
           "lastSyncedAt": "2026-11-27T18:12:03Z",
           "url": "",
-          "fingerprint": "{\"name\":\"Tarian Mur\",\"title\":\"Sohn von Gwaywddur Mur\",\"birth\":\"\",\"death\":\"\",\"sex\":\"male\",\"status\":\"unknown\",\"houseId\":\"house-mur\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-mur/tarian-mur.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"gwaywddur-mur\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-mur--gwaywddur-mur\",\"name\":\"Gwaywddur Mur\"}],\"partners\":[],\"children\":[]}}"
+          "fingerprint": "{\"name\":\"Tarian Mur\",\"title\":\"Sohn von Gwaywddur Mur\",\"birth\":\"1688?\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-mur\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-mur/tarian-mur.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"gwaywddur-mur\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-mur--gwaywddur-mur\",\"name\":\"Gwaywddur Mur\"}],\"partners\":[{\"personId\":\"partner-tarian-mur\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-mur--partner-tarian-mur\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"planung-mur-tarians-aeltere-tochter\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-mur--planung-mur-tarians-aeltere-tochter\",\"name\":\"Gwenae Mur\"},{\"personId\":\"rhydwyn-mur\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--haus-mur--rhydwyn-mur\",\"name\":\"Rhydwyn Mur\"},{\"personId\":\"planung-mur-tarians-zweiter-sohn\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-mur--planung-mur-tarians-zweiter-sohn\",\"name\":\"Gwaedban Mur\"},{\"personId\":\"planung-mur-tarians-juengere-tochter\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-mur--planung-mur-tarians-juengere-tochter\",\"name\":\"Kyrwen Mur\"}]}}"
         }
       ],
       "relationships": {
@@ -215,8 +215,50 @@
             "name": "Gwaywddur Mur"
           }
         ],
-        "partners": [],
-        "children": []
+        "partners": [
+          {
+            "personId": "partner-tarian-mur",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-mur--partner-tarian-mur",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "planung-mur-tarians-aeltere-tochter",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-mur--planung-mur-tarians-aeltere-tochter",
+            "name": "Gwenae Mur"
+          },
+          {
+            "personId": "rhydwyn-mur",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "probable",
+            "worldPersonId": "person--haus-mur--rhydwyn-mur",
+            "name": "Rhydwyn Mur"
+          },
+          {
+            "personId": "planung-mur-tarians-zweiter-sohn",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-mur--planung-mur-tarians-zweiter-sohn",
+            "name": "Gwaedban Mur"
+          },
+          {
+            "personId": "planung-mur-tarians-juengere-tochter",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-mur--planung-mur-tarians-juengere-tochter",
+            "name": "Kyrwen Mur"
+          }
+        ]
       }
     },
     "archived": false,

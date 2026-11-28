@@ -1,0 +1,104 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-pendrwn/gwenith-pendrwn.json",
+  "character": {
+    "name": "Gwenith Pendrwn",
+    "title": "Tante Emyr Pendrwns",
+    "fraktion": "Haus Pendrwn",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-pendrwn/gwenith-pendrwn.png",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-pendrwn/gwenith-pendrwn.png",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-pendrwn--gwenith-pendrwn"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-pendrwn--gwenith-pendrwn",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1693",
+      "death": "",
+      "houseId": "house-pendrwn",
+      "houseName": "Haus Pendrwn",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-pendrwn",
+          "personId": "gwenith-pendrwn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-pendrwn&mode=view&person=gwenith-pendrwn",
+          "fingerprint": "{\"name\":\"Gwenith Pendrwn\",\"title\":\"Tante Emyr Pendrwns\",\"birth\":\"1693\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-pendrwn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-pendrwn/gwenith-pendrwn.png\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"idwal-pendrwn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-pendrwn--idwal-pendrwn\",\"name\":\"Idwal Pendrwn\"},{\"personId\":\"bronwen-spouse-pendrwn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--bronwen-spouse-pendrwn\",\"name\":\"Bronwen\"}],\"partners\":[{\"personId\":\"caradog-draenmelyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-draenmelyn--caradog-draenmelyn\",\"name\":\"Caradog Draenmelyn\"}],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "idwal-pendrwn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-pendrwn--idwal-pendrwn",
+            "name": "Idwal Pendrwn"
+          },
+          {
+            "personId": "bronwen-spouse-pendrwn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--bronwen-spouse-pendrwn",
+            "name": "Bronwen"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "caradog-draenmelyn",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-draenmelyn--caradog-draenmelyn",
+            "name": "Caradog Draenmelyn"
+          }
+        ],
+        "children": []
+      }
+    },
+    "id": "person--haus-pendrwn--gwenith-pendrwn",
+    "gender": "female",
+    "age": 47
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--haus-brandyddyn--eurgain-brandyddyn",
+  "slug": "eurgain-brandyddyn",
+  "identity": {
+    "name": "Eurgain Brândyddyn",
+    "aliases": [],
+    "worldPersonId": "person--haus-brandyddyn--eurgain-brandyddyn"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-brandyddyn",
+      "label": "Haus Brândyddyn"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-brandyddyn",
+        "familyTitle": "Haus Brândyddyn",
+        "personId": "eurgain-brandyddyn",
+        "worldPersonId": "person--haus-brandyddyn--eurgain-brandyddyn",
+        "houseId": "house-brandyddyn",
+        "houseName": "Haus Brândyddyn",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "",
+        "fingerprint": "{\"name\":\"Eurgain Brândyddyn\",\"title\":\"Ritter der Leibgarde\",\"birth\":\"1715\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-brandyddyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brandyddyn/eurgain-brandyddyn.png\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"pellinard-brandyddyn\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brandyddyn--pellinard-brandyddyn\",\"name\":\"Pellinard Brândyddyn\"},{\"personId\":\"ysabel-bronnor\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-bronnor--ysabel-bronnor\",\"name\":\"Ysabel Bronnor\"}],\"partners\":[],\"children\":[]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [],
+    "legacy": {
+      "tabs": [],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--haus-brandyddyn--eurgain-brandyddyn",
+      "documentIds": [
+        "person--haus-brandyddyn--eurgain-brandyddyn"
+      ],
+      "documents": [
+        {
+          "documentId": "person--haus-brandyddyn--eurgain-brandyddyn",
+          "createdAt": "2026-11-28T16:00:00.000Z",
+          "updatedAt": "2026-11-28T16:00:00.000Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-brandyddyn",
+        "personId": "eurgain-brandyddyn",
+        "worldPersonId": "person--haus-brandyddyn--eurgain-brandyddyn",
+        "url": ""
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-brandyddyn/eurgain-brandyddyn.json",
+    "sourceExportedAt": "2026-11-28T16:00:00.000Z",
+    "sourceUpdatedAt": "2026-11-28T16:00:00.000Z",
+    "sourceDocumentIds": [
+      "person--haus-brandyddyn--eurgain-brandyddyn"
+    ],
+    "contentHash": "6a55c3c836240636c8b3162367a2c36d57da9ffb4127b71d2325730eea640416"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "cenyr-family-branches-20261128"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "name": "Eurgain Brândyddyn",
+        "title": "Ritter der Leibgarde",
+        "fraktion": "Haus Brândyddyn",
+        "role": "",
+        "status": "active",
+        "relevance": "",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+        "currentLocation": "",
+        "origin": "",
+        "plotNode": "",
+        "profileLink": "",
+        "playerOwner": "",
+        "bio": "",
+        "aliases": [],
+        "archived": false,
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-brandyddyn/eurgain-brandyddyn.png",
+        "emotes": [],
+        "emotesOverride": true,
+        "imageSetSchemaVersion": 1,
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-brandyddyn/eurgain-brandyddyn.png",
+            "emotes": [],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:00.000Z"
+          }
+        ],
+        "activeImageSetId": "standard",
+        "imageSetsOverride": true,
+        "inventory": null,
+        "biography": null,
+        "identity": {
+          "worldPersonId": "person--haus-brandyddyn--eurgain-brandyddyn"
+        },
+        "genealogy": {
+          "worldPersonId": "person--haus-brandyddyn--eurgain-brandyddyn",
+          "sex": "female",
+          "status": "alive",
+          "birth": "1715",
+          "death": "",
+          "houseId": "house-brandyddyn",
+          "houseName": "Haus Brândyddyn",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "sources": [
+            {
+              "familyId": "haus-brandyddyn",
+              "personId": "eurgain-brandyddyn",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-11-28T16:00:00.000Z",
+              "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-brandyddyn&mode=view&person=eurgain-brandyddyn",
+              "fingerprint": "{\"name\":\"Eurgain Brândyddyn\",\"title\":\"Ritter der Leibgarde\",\"birth\":\"1715\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-brandyddyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brandyddyn/eurgain-brandyddyn.png\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"pellinard-brandyddyn\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brandyddyn--pellinard-brandyddyn\",\"name\":\"Pellinard Brândyddyn\"},{\"personId\":\"ysabel-bronnor\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-bronnor--ysabel-bronnor\",\"name\":\"Ysabel Bronnor\"}],\"partners\":[],\"children\":[]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "pellinard-brandyddyn",
+                "type": "biological",
+                "legitimacy": "unknown",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-brandyddyn--pellinard-brandyddyn",
+                "name": "Pellinard Brândyddyn"
+              },
+              {
+                "personId": "ysabel-bronnor",
+                "type": "biological",
+                "legitimacy": "unknown",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-bronnor--ysabel-bronnor",
+                "name": "Ysabel Bronnor"
+              }
+            ],
+            "partners": [],
+            "children": []
+          }
+        },
+        "id": "person--haus-brandyddyn--eurgain-brandyddyn",
+        "gender": "female",
+        "age": 25
+      }
+    ]
+  },
+  "character": {
+    "name": "Eurgain Brândyddyn",
+    "title": "Ritter der Leibgarde",
+    "fraktion": "Haus Brândyddyn",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-brandyddyn/eurgain-brandyddyn.png",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-brandyddyn/eurgain-brandyddyn.png",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-brandyddyn--eurgain-brandyddyn"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-brandyddyn--eurgain-brandyddyn",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1715",
+      "death": "",
+      "houseId": "house-brandyddyn",
+      "houseName": "Haus Brândyddyn",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-brandyddyn",
+          "personId": "eurgain-brandyddyn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-brandyddyn&mode=view&person=eurgain-brandyddyn",
+          "fingerprint": "{\"name\":\"Eurgain Brândyddyn\",\"title\":\"Ritter der Leibgarde\",\"birth\":\"1715\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-brandyddyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brandyddyn/eurgain-brandyddyn.png\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"pellinard-brandyddyn\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brandyddyn--pellinard-brandyddyn\",\"name\":\"Pellinard Brândyddyn\"},{\"personId\":\"ysabel-bronnor\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-bronnor--ysabel-bronnor\",\"name\":\"Ysabel Bronnor\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "pellinard-brandyddyn",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-brandyddyn--pellinard-brandyddyn",
+            "name": "Pellinard Brândyddyn"
+          },
+          {
+            "personId": "ysabel-bronnor",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-bronnor--ysabel-bronnor",
+            "name": "Ysabel Bronnor"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--haus-brandyddyn--eurgain-brandyddyn",
+    "gender": "female",
+    "age": 25
+  }
+}

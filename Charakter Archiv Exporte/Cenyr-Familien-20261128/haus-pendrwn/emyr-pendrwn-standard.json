@@ -1,0 +1,60 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-pendrwn/emyr-pendrwn-standard.json",
+  "character": {
+    "id": "enB95CcCzvhA5E0jjN1P",
+    "name": "Emyr Pendrwn",
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "https://i.imgur.com/5A59Oo9.jpeg",
+        "emotes": [
+          {
+            "img": "https://i.imgur.com/NIOwG0k.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/E8FhJpF.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/CbuhKF6.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/X6wnu0a.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/SHs5Uqz.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/OX1gysS.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/lH5ig52.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/WXncJuH.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/KA28ffJ.png",
+            "label": ""
+          }
+        ],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "imageSetSchemaVersion": 1,
+    "activeImageSetId": "standard"
+  }
+}

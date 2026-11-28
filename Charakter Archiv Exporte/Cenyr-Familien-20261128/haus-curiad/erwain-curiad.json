@@ -1,0 +1,145 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-curiad/erwain-curiad.json",
+  "character": {
+    "name": "Erwain Curiad",
+    "title": "Ehemaliger Waffenknecht der Draig",
+    "fraktion": "Haus Curiad",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-curiad/erwain-curiad-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-curiad/erwain-curiad-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-curiad--erwain-curiad"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-curiad--erwain-curiad",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1677",
+      "death": "",
+      "houseId": "house-curiad",
+      "houseName": "Haus Curiad",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-curiad",
+          "personId": "erwain-curiad",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-curiad&mode=view&person=erwain-curiad",
+          "fingerprint": "{\"name\":\"Erwain Curiad\",\"title\":\"Ehemaliger Waffenknecht der Draig\",\"birth\":\"1677\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-curiad\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-curiad/erwain-curiad-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"gweryd-curiad\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-curiad--gweryd-curiad\",\"name\":\"Gweryd Curiad\"},{\"personId\":\"partner-gweryd-curiad\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-curiad--partner-gweryd-curiad\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-erwain-curiad\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-curiad--partner-erwain-curiad\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"maelgris-curiad\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-curiad--maelgris-curiad\",\"name\":\"Maelgris Curiad\"},{\"personId\":\"esgwyn-curiad\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-curiad--esgwyn-curiad\",\"name\":\"Esgwyn Curiad\"},{\"personId\":\"gwerdfa-curiad\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-curiad--gwerdfa-curiad\",\"name\":\"Gwerdfa Curiad\"},{\"personId\":\"taelwyd-curiad\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-curiad--taelwyd-curiad\",\"name\":\"Taelwyd Curiad\"},{\"personId\":\"eirweth-curiad\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-curiad--eirweth-curiad\",\"name\":\"Eirweth Curiad\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "gweryd-curiad",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-curiad--gweryd-curiad",
+            "name": "Gweryd Curiad"
+          },
+          {
+            "personId": "partner-gweryd-curiad",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-curiad--partner-gweryd-curiad",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-erwain-curiad",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-curiad--partner-erwain-curiad",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "maelgris-curiad",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-curiad--maelgris-curiad",
+            "name": "Maelgris Curiad"
+          },
+          {
+            "personId": "esgwyn-curiad",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-curiad--esgwyn-curiad",
+            "name": "Esgwyn Curiad"
+          },
+          {
+            "personId": "gwerdfa-curiad",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-curiad--gwerdfa-curiad",
+            "name": "Gwerdfa Curiad"
+          },
+          {
+            "personId": "taelwyd-curiad",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-curiad--taelwyd-curiad",
+            "name": "Taelwyd Curiad"
+          },
+          {
+            "personId": "eirweth-curiad",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-curiad--eirweth-curiad",
+            "name": "Eirweth Curiad"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-curiad--erwain-curiad",
+    "gender": "male",
+    "age": 63
+  }
+}

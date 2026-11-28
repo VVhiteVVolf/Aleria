@@ -1,0 +1,185 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-swyll/emyr-swyll.json",
+  "character": {
+    "name": "Emyr Swyll",
+    "title": "Ältestes überliefertes Oberhaupt des Hauses Swyll",
+    "fraktion": "Haus Swyll",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../AleriaAlmanach/assets/biographies/patrick-20261103/originals/emyr-swyll.png",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../AleriaAlmanach/assets/biographies/patrick-20261103/originals/emyr-swyll.png",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-swyll--emyr-swyll"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-swyll--emyr-swyll",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1663",
+      "death": "",
+      "houseId": "house-swyll",
+      "houseName": "Haus Swyll",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-swyll",
+          "personId": "emyr-swyll",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-swyll&mode=view&person=emyr-swyll",
+          "fingerprint": "{\"name\":\"Emyr Swyll\",\"title\":\"Ältestes überliefertes Oberhaupt des Hauses Swyll\",\"birth\":\"1663\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-swyll\",\"portrait\":\"../AleriaAlmanach/assets/biographies/patrick-20261103/originals/emyr-swyll.png\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"haus-swyll-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--haus-swyll--haus-swyll-gruender\",\"name\":\"??? Swyll\"},{\"personId\":\"haus-swyll-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--haus-swyll--haus-swyll-gruenderin\",\"name\":\"??? Swyll\"}],\"partners\":[{\"personId\":\"tegwen-spouse-swyll\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--tegwen-spouse-swyll\",\"name\":\"Tegwen\"}],\"children\":[{\"personId\":\"eirwen-swyll\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-swyll--eirwen-swyll\",\"name\":\"Eirwen Swyll\"},{\"personId\":\"bronwen-swyll\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-swyll--bronwen-swyll\",\"name\":\"Bronwen Swyll\"},{\"personId\":\"carys-swyll\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-swyll--carys-swyll\",\"name\":\"Carys Swyll\"},{\"personId\":\"owain-swyll\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-swyll--owain-swyll\",\"name\":\"Owain Swyll\"},{\"personId\":\"iestyn-swyll\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-swyll--iestyn-swyll\",\"name\":\"Iestyn Swyll\"},{\"personId\":\"cadfan-swyll\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-swyll--cadfan-swyll\",\"name\":\"Cadfan Swyll\"},{\"personId\":\"rhodri-swyll\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-swyll--rhodri-swyll\",\"name\":\"Rhodri Swyll\"},{\"personId\":\"lleucu-swyll\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-swyll--lleucu-swyll\",\"name\":\"Lleucu Swyll\"},{\"personId\":\"llio-swyll\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-swyll--llio-swyll\",\"name\":\"Llio Swyll\"},{\"personId\":\"nerys-swyll\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-swyll--nerys-swyll\",\"name\":\"Nerys Swyll\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "haus-swyll-gruender",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "probable",
+            "worldPersonId": "person--haus-swyll--haus-swyll-gruender",
+            "name": "??? Swyll"
+          },
+          {
+            "personId": "haus-swyll-gruenderin",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "probable",
+            "worldPersonId": "person--haus-swyll--haus-swyll-gruenderin",
+            "name": "??? Swyll"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "tegwen-spouse-swyll",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--tegwen-spouse-swyll",
+            "name": "Tegwen"
+          }
+        ],
+        "children": [
+          {
+            "personId": "eirwen-swyll",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-swyll--eirwen-swyll",
+            "name": "Eirwen Swyll"
+          },
+          {
+            "personId": "bronwen-swyll",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-swyll--bronwen-swyll",
+            "name": "Bronwen Swyll"
+          },
+          {
+            "personId": "carys-swyll",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-swyll--carys-swyll",
+            "name": "Carys Swyll"
+          },
+          {
+            "personId": "owain-swyll",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-swyll--owain-swyll",
+            "name": "Owain Swyll"
+          },
+          {
+            "personId": "iestyn-swyll",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-swyll--iestyn-swyll",
+            "name": "Iestyn Swyll"
+          },
+          {
+            "personId": "cadfan-swyll",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-swyll--cadfan-swyll",
+            "name": "Cadfan Swyll"
+          },
+          {
+            "personId": "rhodri-swyll",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-swyll--rhodri-swyll",
+            "name": "Rhodri Swyll"
+          },
+          {
+            "personId": "lleucu-swyll",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-swyll--lleucu-swyll",
+            "name": "Lleucu Swyll"
+          },
+          {
+            "personId": "llio-swyll",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-swyll--llio-swyll",
+            "name": "Llio Swyll"
+          },
+          {
+            "personId": "nerys-swyll",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-swyll--nerys-swyll",
+            "name": "Nerys Swyll"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-swyll--emyr-swyll",
+    "gender": "male",
+    "age": 77
+  }
+}

@@ -16,6 +16,7 @@ export function prepareOfficePlan(house, area, definition, appointments) {
       ...(assigned?.site ? { site: assigned.site } : {}),
       ...(assigned?.title ? { title: assigned.title } : {}),
       ...(kind ? { area, kind, placement, templateId: slot.templateId || `r-${slot.id}`, removable: true } : {}),
+      ...(house.removedPosts?.includes(key) ? { defaultRemoved: true } : {}),
     };
   }
 

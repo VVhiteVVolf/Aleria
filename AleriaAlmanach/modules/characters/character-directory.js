@@ -51,40 +51,80 @@ const AleriaCharacterDirectory = (() => {
     }
   }
 
+  async function getLocalSource() {
+    return localSource ||= await loadLocalCharacterDirectoryState();
+  }
+
+  function replaceSummaries(records) {
+    summaries.clear();
+    for (const record of records) summaries.set(String(record.id), record);
+    generation++;
+    repaint();
+  }
+
+  async function loadLocalRows(online, recoverWithSnapshot) {
+    const source = await getLocalSource();
+    const include = record => summaries.set(String(record.id), record);
+    try {
+      await source.loadMissing(online, include);
+    } catch (failure) {
+      if (!recoverWithSnapshot) throw failure;
+      const { database } = await loadLocalCharacterDatabaseState();
+      if (!database?.characters?.length) throw failure;
+      source.loadSnapshot(database.characters);
+      await source.loadMissing(online, include);
+    }
+  }
+
   function load() {
     if (complete || _charactersLoaded) { complete = true; repaint(); return Promise.resolve(); }
     if (request) return request;
     error = '';
     fallbackCount = 0;
+    const online = new Map();
+    let localIndex, additionalRows;
+    const packaged = getLocalSource().then(source => source.loadPackagedSummaries()).then(index => {
+      localIndex = index;
+      if (index) replaceSummaries(index.project([...online.values()]));
+      return index;
+    }).catch(() => null);
+    const fillLocalRows = () => additionalRows ||= loadLocalRows([...online.values()], Boolean(localIndex));
     request = (async () => {
       if (!_fbReady) await waitForFirebaseReady();
       if (!window._fb?.loadCharacterDirectoryPage) {
-        await loadCharacters(); complete = true; return;
+        const index = await packaged;
+        if (index) {
+          if (!index.complete) await fillLocalRows();
+          await loadCharacterTabData();
+        } else await loadCharacters();
+        generation++;
+        complete = true;
+        return;
       }
-      await loadCharacterTabData();
+      const tabs = loadCharacterTabData().then(() => { repaint(); return null; }, failure => failure);
       let pageToken = '';
-      const seenTokens = new Set(), loadedIds = new Set();
+      const seenTokens = new Set();
       do {
         const page = await window._fb.loadCharacterDirectoryPage({ pageToken });
-        for (const record of page.records) { summaries.set(String(record.id), record); loadedIds.add(String(record.id)); }
-        generation++; repaint();
+        for (const record of page.records) online.set(String(record.id), record);
+        replaceSummaries(localIndex ? localIndex.project([...online.values()]) : online.values());
         pageToken = page.nextPageToken;
         if (pageToken && seenTokens.has(pageToken)) throw new Error('Das Figurenverzeichnis konnte nicht vollständig geladen werden.');
         seenTokens.add(pageToken);
         if (pageToken) await new Promise(resolve => setTimeout(resolve, 0));
       } while (pageToken);
-      for (const id of summaries.keys()) if (!loadedIds.has(id)) summaries.delete(id);
-      localSource ||= await loadLocalCharacterDirectoryState();
-      await localSource.loadMissing([...summaries.values()], record => {
-        summaries.set(String(record.id), record); generation++;
-      });
+      if (!(await packaged)?.complete) await fillLocalRows();
+      const tabError = await tabs;
+      if (tabError) throw tabError;
       generation++;
       complete = true;
     })().catch(async failure => {
       error = failure.message;
-      localSource ||= await loadLocalCharacterDirectoryState();
-      const { database } = await loadLocalCharacterDatabaseState();
-      const fallback = localSource.loadSnapshot(database?.characters || []);
+      const source = await getLocalSource();
+      const index = await packaged;
+      if (index && !index.complete) await fillLocalRows().catch(() => {});
+      const fallback = index ? index.project([...online.values()])
+        : source.loadSnapshot((await loadLocalCharacterDatabaseState()).database?.characters || []);
       for (const record of fallback) {
         if (!summaries.has(String(record.id))) summaries.set(String(record.id), record);
       }
@@ -98,23 +138,30 @@ const AleriaCharacterDirectory = (() => {
   }
 
   function ensureRecord(id) {
-    const known = getCharacterById(id);
-    if (known && !needsRecord(id)) return Promise.resolve(known);
-    const key = String(id || '');
+    const summary = getById(id);
+    // A local preview can appear ahead of its online alias. Let the listing
+    // reconcile the identity before an editable profile uses the document ID.
+    if (summary?._packagedDirectorySummary && request) {
+      return request.catch(() => {}).then(() => ensureRecord(id));
+    }
+    const key = String(summary?._directorySummary ? summary.id : id || '');
     if (!key) return Promise.reject(new Error('Keine Figur ausgewählt.'));
+    const known = getCharacterById(key);
+    if (known && !needsRecord(key)) return Promise.resolve(known);
     if (hydration.has(key)) return hydration.get(key);
     patches.set(key, {});
     const pending = (async () => {
+      const source = await getLocalSource().catch(() => null);
       if (!_fbReady) await waitForFirebaseReady();
-      const local = await localSource?.loadFull(key);
+      const [localResult, onlineResult] = await Promise.allSettled([
+        source?.loadFull(key),
+        window._fb?.loadCharacters ? window._fb.loadCharacters({ ids: [key], fromServer: true, throwOnError: true }) : []
+      ]);
+      const local = localResult.value;
       if (!window._fb?.loadCharacters && !local) throw new Error('Das vollständige Charakterprofil ist derzeit nicht erreichbar.');
-      const records = window._fb?.loadCharacters
-        ? await window._fb.loadCharacters({ ids: [key], fromServer: true, throwOnError: true }).catch(failure => {
-          if (!local) throw failure;
-          return [];
-        }) : [];
-      const online = records.find(item => String(item.id) === key);
-      const record = online && local ? await localSource.mergeRecord(online, local) : online || local;
+      if (onlineResult.status === 'rejected' && !local) throw onlineResult.reason;
+      const online = onlineResult.value?.find(item => String(item.id) === key);
+      const record = online && local ? await source.mergeRecord(online, local) : online || local;
       if (!record) throw new Error('Dieses Charakterprofil ist nicht mehr vorhanden.');
       const full = { ...record, ...patches.get(key), id: key };
       if (full.mergeIdentity?.status === 'merged') {
@@ -148,11 +195,19 @@ const AleriaCharacterDirectory = (() => {
       && (summaries.has(String(id)) || !getCharacterById(id) || _characters.some(record => String(record.id) === String(id)));
   }
 
+  const profileLoadingMessage = 'Charakterprofil wird geladen …';
+  function clearProfileLoadingMessage() {
+    const status = document.querySelector('#app-status-toast .app-status-content');
+    if (status?.textContent === profileLoadingMessage) window.dismissAppStatus?.();
+  }
+
   function openProfile(id) {
     const token = ++openToken, source = document.getElementById('char-grid'), tab = _activeTab;
-    showAppStatus('Charakterprofil wird geladen …', 'info');
+    showAppStatus(profileLoadingMessage, 'info');
     void ensureRecord(id).then(record => {
-      if (token === openToken && tab === _activeTab && (!source || source.isConnected)) openCharProfile(record.id);
+      if (token !== openToken) return;
+      clearProfileLoadingMessage();
+      if (tab === _activeTab && (!source || source.isConnected)) openCharProfile(record.id);
     }).catch(failure => { if (token === openToken) showAppStatus(failure.message, 'error'); });
   }
 
@@ -181,7 +236,7 @@ const AleriaCharacterDirectory = (() => {
     queueMicrotask(repaint);
   });
   return Object.freeze({ load, getRecords, getById, ensureRecord, renderStatus, needsRecord, openProfile,
-    cancelOpening: () => { openToken++; },
+    cancelOpening: () => { openToken++; clearProfileLoadingMessage(); },
     remove: id => { const key = String(id); summaries.delete(key); hydratedIds.delete(key); updates.delete(key); generation++; },
     getVisible: () => getRecords().filter(record => !record.archived && record.mergeIdentity?.status !== 'merged'),
     isComplete: () => complete || _charactersLoaded,

@@ -1,0 +1,95 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-gwlannor/neddian-gwlannor.json",
+  "character": {
+    "name": "Neddian Gwlannor",
+    "title": "Gehilfe im Schiffbau",
+    "fraktion": "Haus Gwlannor",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-gwlannor/neddian-gwlannor-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-gwlannor/neddian-gwlannor-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-gwlannor--neddian-gwlannor"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-gwlannor--neddian-gwlannor",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1717",
+      "death": "",
+      "houseId": "house-gwlannor",
+      "houseName": "Haus Gwlannor",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-gwlannor",
+          "personId": "neddian-gwlannor",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-gwlannor&mode=view&person=neddian-gwlannor",
+          "fingerprint": "{\"name\":\"Neddian Gwlannor\",\"title\":\"Gehilfe im Schiffbau\",\"birth\":\"1717\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-gwlannor\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-gwlannor/neddian-gwlannor-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"saithor-gwlannor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gwlannor--saithor-gwlannor\",\"name\":\"Saithor Gwlannor\"},{\"personId\":\"partner-saithor-gwlannor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gwlannor--partner-saithor-gwlannor\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "saithor-gwlannor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gwlannor--saithor-gwlannor",
+            "name": "Saithor Gwlannor"
+          },
+          {
+            "personId": "partner-saithor-gwlannor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gwlannor--partner-saithor-gwlannor",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--haus-gwlannor--neddian-gwlannor",
+    "gender": "male",
+    "age": 23
+  }
+}

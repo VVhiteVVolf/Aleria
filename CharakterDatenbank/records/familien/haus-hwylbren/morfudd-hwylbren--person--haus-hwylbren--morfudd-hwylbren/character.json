@@ -32,7 +32,7 @@
           "Herrschaft der Saethwyr"
         ],
         "url": "",
-        "fingerprint": "{\"name\":\"Morfudd Hwylbren\",\"title\":\"\",\"birth\":\"\",\"death\":\"\",\"sex\":\"female\",\"status\":\"unknown\",\"houseId\":\"house-hwylbren\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-hwylbren/morfudd-hwylbren.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[]}}",
+        "fingerprint": "{\"name\":\"Morfudd Hwylbren\",\"title\":\"\",\"birth\":\"1663?\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-hwylbren\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-hwylbren/morfudd-hwylbren.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"planung-hwylbren-morfudds-vater\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-hwylbren--planung-hwylbren-morfudds-vater\",\"name\":\"Lleuwyn Hwylbren\"},{\"personId\":\"partner-planung-hwylbren-morfudds-vater\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-hwylbren--partner-planung-hwylbren-morfudds-vater\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-morfudd-hwylbren\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-hwylbren--partner-morfudd-hwylbren\",\"name\":\"Unbekannter Partner\"}],\"children\":[{\"personId\":\"gwrgan-hwylbren\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-hwylbren--gwrgan-hwylbren\",\"name\":\"Gwrgan Hwylbren\"},{\"personId\":\"planung-hwylbren-gwrgans-aeltere-schwester\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-hwylbren--planung-hwylbren-gwrgans-aeltere-schwester\",\"name\":\"Iwrwen Hwylbren\"},{\"personId\":\"planung-hwylbren-gwrgans-juengere-schwester\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-hwylbren--planung-hwylbren-gwrgans-juengere-schwester\",\"name\":\"Nerena Hwylbren\"}]}}",
         "score": 1000
       }
     ],
@@ -74,12 +74,12 @@
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
     "sourceArchive": "Charakter Archiv Exporte/Celtigerns Wacht Familien/morfudd-hwylbren.json",
-    "sourceExportedAt": "2026-11-27T18:12:03Z",
+    "sourceExportedAt": "2026-11-27T21:13:02Z",
     "sourceUpdatedAt": "",
     "sourceDocumentIds": [
       "person--haus-hwylbren--morfudd-hwylbren"
     ],
-    "contentHash": "d0aae4d8b4008d44e3210fecf9e4251ab02291937e9af529ba91b1f29f931189"
+    "contentHash": "63e27a70b1d24b04264a8dc499fc69b0428a472ebda7cfcced495cf88c1a4375"
   },
   "local": {
     "notes": "",
@@ -96,7 +96,7 @@
         "title": "",
         "gender": "female",
         "portrait": "../Stammbäume/assets/images/portraits/haus-hwylbren/morfudd-hwylbren.jpeg",
-        "bio": "Morfudd ist als Angehörige der Hwylbrens überliefert. Ihr Porträt zeigt sie bei einer Näharbeit am Segeltuch.",
+        "bio": "Morfudd ist Gwrgans Mutter und Heulwens Großmutter. Ihr Porträt zeigt sie bei einer Näharbeit am Segeltuch.",
         "biography": {
           "schema": "aleria.biography-module",
           "schemaVersion": 1,
@@ -114,7 +114,7 @@
           "biography": {
             "portrait": "../Stammbäume/assets/images/portraits/haus-hwylbren/morfudd-hwylbren.jpeg",
             "biographyTitle": "Biografie",
-            "biographyText": "Morfudd ist als Angehörige der Hwylbrens überliefert. Ihr Porträt zeigt sie bei einer Näharbeit am Segeltuch.",
+            "biographyText": "Morfudd ist Gwrgans Mutter und Heulwens Großmutter. Ihr Porträt zeigt sie bei einer Näharbeit am Segeltuch.",
             "documentsTitle": "Stammbaum",
             "documents": [
               {
@@ -141,7 +141,7 @@
     "title": "",
     "gender": "female",
     "portrait": "../Stammbäume/assets/images/portraits/haus-hwylbren/morfudd-hwylbren.jpeg",
-    "bio": "Morfudd ist als Angehörige der Hwylbrens überliefert. Ihr Porträt zeigt sie bei einer Näharbeit am Segeltuch.",
+    "bio": "Morfudd ist Gwrgans Mutter und Heulwens Großmutter. Ihr Porträt zeigt sie bei einer Näharbeit am Segeltuch.",
     "biography": {
       "schema": "aleria.biography-module",
       "schemaVersion": 1,
@@ -159,7 +159,7 @@
       "biography": {
         "portrait": "../Stammbäume/assets/images/portraits/haus-hwylbren/morfudd-hwylbren.jpeg",
         "biographyTitle": "Biografie",
-        "biographyText": "Morfudd ist als Angehörige der Hwylbrens überliefert. Ihr Porträt zeigt sie bei einer Näharbeit am Segeltuch.",
+        "biographyText": "Morfudd ist Gwrgans Mutter und Heulwens Großmutter. Ihr Porträt zeigt sie bei einer Näharbeit am Segeltuch.",
         "documentsTitle": "Stammbaum",
         "documents": [
           {
@@ -176,8 +176,8 @@
     "genealogy": {
       "worldPersonId": "person--haus-hwylbren--morfudd-hwylbren",
       "sex": "female",
-      "status": "unknown",
-      "birth": "",
+      "status": "alive",
+      "birth": "1663?",
       "death": "",
       "houseId": "house-hwylbren",
       "houseName": "Familie Hwylbren",
@@ -190,16 +190,67 @@
           "personId": "morfudd-hwylbren",
           "releaseId": "",
           "publishedAt": "",
-          "importedAt": "2026-11-27T18:12:03Z",
-          "lastSyncedAt": "2026-11-27T18:12:03Z",
+          "importedAt": "2026-11-27T21:13:02Z",
+          "lastSyncedAt": "2026-11-27T21:13:02Z",
           "url": "",
-          "fingerprint": "{\"name\":\"Morfudd Hwylbren\",\"title\":\"\",\"birth\":\"\",\"death\":\"\",\"sex\":\"female\",\"status\":\"unknown\",\"houseId\":\"house-hwylbren\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-hwylbren/morfudd-hwylbren.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[]}}"
+          "fingerprint": "{\"name\":\"Morfudd Hwylbren\",\"title\":\"\",\"birth\":\"1663?\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-hwylbren\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-hwylbren/morfudd-hwylbren.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"planung-hwylbren-morfudds-vater\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-hwylbren--planung-hwylbren-morfudds-vater\",\"name\":\"Lleuwyn Hwylbren\"},{\"personId\":\"partner-planung-hwylbren-morfudds-vater\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-hwylbren--partner-planung-hwylbren-morfudds-vater\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-morfudd-hwylbren\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-hwylbren--partner-morfudd-hwylbren\",\"name\":\"Unbekannter Partner\"}],\"children\":[{\"personId\":\"gwrgan-hwylbren\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-hwylbren--gwrgan-hwylbren\",\"name\":\"Gwrgan Hwylbren\"},{\"personId\":\"planung-hwylbren-gwrgans-aeltere-schwester\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-hwylbren--planung-hwylbren-gwrgans-aeltere-schwester\",\"name\":\"Iwrwen Hwylbren\"},{\"personId\":\"planung-hwylbren-gwrgans-juengere-schwester\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-hwylbren--planung-hwylbren-gwrgans-juengere-schwester\",\"name\":\"Nerena Hwylbren\"}]}}"
         }
       ],
       "relationships": {
-        "parents": [],
-        "partners": [],
-        "children": []
+        "parents": [
+          {
+            "personId": "planung-hwylbren-morfudds-vater",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-hwylbren--planung-hwylbren-morfudds-vater",
+            "name": "Lleuwyn Hwylbren"
+          },
+          {
+            "personId": "partner-planung-hwylbren-morfudds-vater",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-hwylbren--partner-planung-hwylbren-morfudds-vater",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-morfudd-hwylbren",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-hwylbren--partner-morfudd-hwylbren",
+            "name": "Unbekannter Partner"
+          }
+        ],
+        "children": [
+          {
+            "personId": "gwrgan-hwylbren",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-hwylbren--gwrgan-hwylbren",
+            "name": "Gwrgan Hwylbren"
+          },
+          {
+            "personId": "planung-hwylbren-gwrgans-aeltere-schwester",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-hwylbren--planung-hwylbren-gwrgans-aeltere-schwester",
+            "name": "Iwrwen Hwylbren"
+          },
+          {
+            "personId": "planung-hwylbren-gwrgans-juengere-schwester",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-hwylbren--planung-hwylbren-gwrgans-juengere-schwester",
+            "name": "Nerena Hwylbren"
+          }
+        ]
       }
     },
     "archived": false,

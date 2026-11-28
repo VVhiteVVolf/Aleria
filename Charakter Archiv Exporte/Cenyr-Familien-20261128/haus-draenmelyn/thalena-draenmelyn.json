@@ -1,0 +1,95 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-draenmelyn/thalena-draenmelyn.json",
+  "character": {
+    "name": "Thalena Draenmelyn",
+    "title": "Lernt Nähen und Hausdienst",
+    "fraktion": "Haus Draenmelyn",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-draenmelyn/thalena-draenmelyn-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-draenmelyn/thalena-draenmelyn-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-draenmelyn--thalena-draenmelyn"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-draenmelyn--thalena-draenmelyn",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1727",
+      "death": "",
+      "houseId": "house-draenmelyn",
+      "houseName": "Haus Draenmelyn",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-draenmelyn",
+          "personId": "thalena-draenmelyn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-draenmelyn&mode=view&person=thalena-draenmelyn",
+          "fingerprint": "{\"name\":\"Thalena Draenmelyn\",\"title\":\"Lernt Nähen und Hausdienst\",\"birth\":\"1727\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-draenmelyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-draenmelyn/thalena-draenmelyn-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"kyrban-draenmelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--kyrban-draenmelyn\",\"name\":\"Kyrban Draenmelyn\"},{\"personId\":\"partner-kyrban-draenmelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--partner-kyrban-draenmelyn\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "kyrban-draenmelyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-draenmelyn--kyrban-draenmelyn",
+            "name": "Kyrban Draenmelyn"
+          },
+          {
+            "personId": "partner-kyrban-draenmelyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-draenmelyn--partner-kyrban-draenmelyn",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--haus-draenmelyn--thalena-draenmelyn",
+    "gender": "female",
+    "age": 13
+  }
+}

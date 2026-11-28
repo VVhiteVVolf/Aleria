@@ -6,7 +6,7 @@ import {PREPARATIONS,PREPARATION_GROUPS,filterPreparations} from '../overview/pr
 import {renderOverview,renderPreparationSections} from '../overview/overview-render.mjs';
 const root=new URL('../../',import.meta.url),preview=new URL('../',import.meta.url);
 
-test('the overview includes every existing open workshop and excludes admitted land pages',async()=>{
+test('the overview includes every preparation entrance and groups the admitted land drafts separately',async()=>{
  const admitted=new Set(realms.map(realm=>realm.id));
  const uathneach=JSON.parse(await readFile(new URL('Kontinente/modules/uathneach/pages.source.json',root),'utf8'));
  assert(uathneach.pages.some(page=>page.id==='fuerstentum-uathneach'));
@@ -16,9 +16,14 @@ test('the overview includes every existing open workshop and excludes admitted l
   if(!entry.isDirectory()||['shared','tests','overview'].includes(entry.name))continue;
   try{await access(new URL(entry.name+'/index.html',preview));workshops.push(entry.name.toLocaleLowerCase('de'));}catch{}
  }
- const pending=workshops.filter(id=>!admitted.has(id)).sort();
- assert.deepEqual(PREPARATIONS.map(entry=>entry.id).sort(),pending);
- assert(PREPARATIONS.every(entry=>!admitted.has(entry.id)));
+ assert.deepEqual(PREPARATIONS.map(entry=>entry.id).sort(),workshops.sort());
+ assert.deepEqual(PREPARATIONS.filter(entry=>entry.group==='archive').map(entry=>entry.id).sort(),[...admitted].sort());
+ const concepts=PREPARATIONS.find(entry=>entry.group==='concepts');
+ assert.equal(concepts.href,'./Figurenwerkstatt/');
+ assert.equal(concepts.name,'Entwurfswerkstatt');
+ const cenyr=PREPARATIONS.find(entry=>entry.group==='administration');
+ assert.equal(cenyr.href,'./Herrschaftsverwaltung/Cenyr/');
+ assert.equal(cenyr.scopeLinks.length,4);
 });
 
 test('all overview page and crest links resolve to the current local country assets',async()=>{
@@ -46,6 +51,12 @@ test('search combines terms and restores all workshops after clearing',()=>{
  assert.deepEqual(filterPreparations(PREPARATIONS,'ARGENTUM').map(entry=>entry.id).sort(),['calidaria','leukonia','sylvarant']);
  assert.deepEqual(filterPreparations(PREPARATIONS,'Pharaonische FAMILIE').map(entry=>entry.id),['kemetara']);
  assert.deepEqual(filterPreparations(PREPARATIONS,'Vardentia').map(entry=>entry.id),['sylvarant']);
+ assert.deepEqual(filterPreparations(PREPARATIONS,'großherzogtum','archive').map(entry=>entry.id),['aldingen']);
+ assert.deepEqual(filterPreparations(PREPARATIONS,'haus gefahrten','concepts').map(entry=>entry.id),['figurenwerkstatt']);
+ for(const query of ['Ortswerkstatt','Fraktionswerkstatt','Kreaturen','Gegenstände']){
+  assert.deepEqual(filterPreparations(PREPARATIONS,query).map(entry=>entry.id),['figurenwerkstatt']);
+ }
+ assert.deepEqual(filterPreparations(PREPARATIONS,'Aldingen','concepts'),[]);
 });
 
 test('the renderer escapes display data and has no inline event handlers',()=>{

@@ -1,0 +1,410 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--haus-myrgath--cethwra-myrgath",
+  "slug": "cethwra-myrgath",
+  "identity": {
+    "name": "Cethwra Myrgath",
+    "aliases": [],
+    "worldPersonId": "person--haus-myrgath--cethwra-myrgath"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-myrgath",
+      "label": "Haus Myrgath"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-myrgath",
+        "familyTitle": "Haus Myrgath",
+        "personId": "cethwra-myrgath",
+        "worldPersonId": "person--haus-myrgath--cethwra-myrgath",
+        "houseId": "house-myrgath",
+        "houseName": "Haus Myrgath",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "",
+        "fingerprint": "{\"name\":\"Cethwra Myrgath\",\"title\":\"\",\"birth\":\"1701\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-myrgath\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-myrgath/cethwra-myrgath-v2.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[\"Wegverheiratet\"],\"relationships\":{\"parents\":[{\"personId\":\"gwaedar-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--gwaedar-myrgath\",\"name\":\"Gwaedar Myrgath\"},{\"personId\":\"partner-gwaedar-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--partner-gwaedar-myrgath\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-cethwra-myrgath\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--partner-cethwra-myrgath\",\"name\":\"Unbekannter Partner\"}],\"children\":[]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [],
+    "legacy": {
+      "tabs": [],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--haus-myrgath--cethwra-myrgath",
+      "documentIds": [
+        "person--haus-myrgath--cethwra-myrgath",
+        "person--haus-myrgath--cethwra-myrgath"
+      ],
+      "documents": [
+        {
+          "documentId": "person--haus-myrgath--cethwra-myrgath",
+          "createdAt": "2026-11-28T16:00:00.000Z",
+          "updatedAt": "2026-11-28T16:00:00.000Z"
+        },
+        {
+          "documentId": "person--haus-myrgath--cethwra-myrgath",
+          "createdAt": "",
+          "updatedAt": "2026-11-28T16:00:01.000Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-myrgath",
+        "personId": "cethwra-myrgath",
+        "worldPersonId": "person--haus-myrgath--cethwra-myrgath",
+        "url": ""
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Cenyr-Standardavatare-20261128/haus-myrgath/cethwra-myrgath.json",
+    "sourceExportedAt": "2026-11-28T16:00:01.000Z",
+    "sourceUpdatedAt": "2026-11-28T16:00:00.000Z",
+    "sourceDocumentIds": [
+      "person--haus-myrgath--cethwra-myrgath",
+      "person--haus-myrgath--cethwra-myrgath"
+    ],
+    "contentHash": "b7ed6c83dd394aa18b4e4ce641b0c1494806ca3c408fa016d611f98aed569059"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "cenyr-family-branches-20261128"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "name": "Cethwra Myrgath",
+        "title": "",
+        "fraktion": "Haus Myrgath",
+        "role": "",
+        "status": "active",
+        "relevance": "",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+        "currentLocation": "",
+        "origin": "",
+        "plotNode": "",
+        "profileLink": "",
+        "playerOwner": "",
+        "bio": "",
+        "aliases": [],
+        "archived": false,
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-myrgath/cethwra-myrgath-v2.webp",
+        "emotes": [],
+        "emotesOverride": true,
+        "imageSetSchemaVersion": 1,
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-myrgath/cethwra-myrgath-v2.webp",
+            "emotes": [],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:00.000Z"
+          }
+        ],
+        "activeImageSetId": "standard",
+        "imageSetsOverride": true,
+        "inventory": null,
+        "biography": null,
+        "identity": {
+          "worldPersonId": "person--haus-myrgath--cethwra-myrgath"
+        },
+        "genealogy": {
+          "worldPersonId": "person--haus-myrgath--cethwra-myrgath",
+          "sex": "female",
+          "status": "alive",
+          "birth": "1701",
+          "death": "",
+          "houseId": "house-myrgath",
+          "houseName": "Haus Myrgath",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [
+            "Wegverheiratet"
+          ],
+          "sources": [
+            {
+              "familyId": "haus-myrgath",
+              "personId": "cethwra-myrgath",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-11-28T16:00:00.000Z",
+              "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-myrgath&mode=view&person=cethwra-myrgath",
+              "fingerprint": "{\"name\":\"Cethwra Myrgath\",\"title\":\"\",\"birth\":\"1701\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-myrgath\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-myrgath/cethwra-myrgath-v2.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[\"Wegverheiratet\"],\"relationships\":{\"parents\":[{\"personId\":\"gwaedar-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--gwaedar-myrgath\",\"name\":\"Gwaedar Myrgath\"},{\"personId\":\"partner-gwaedar-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--partner-gwaedar-myrgath\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-cethwra-myrgath\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--partner-cethwra-myrgath\",\"name\":\"Unbekannter Partner\"}],\"children\":[]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "gwaedar-myrgath",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-myrgath--gwaedar-myrgath",
+                "name": "Gwaedar Myrgath"
+              },
+              {
+                "personId": "partner-gwaedar-myrgath",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-myrgath--partner-gwaedar-myrgath",
+                "name": "Unbekannte Partnerin"
+              }
+            ],
+            "partners": [
+              {
+                "personId": "partner-cethwra-myrgath",
+                "type": "marriage",
+                "status": "active",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-myrgath--partner-cethwra-myrgath",
+                "name": "Unbekannter Partner"
+              }
+            ],
+            "children": []
+          }
+        },
+        "id": "person--haus-myrgath--cethwra-myrgath",
+        "gender": "female",
+        "age": 39
+      },
+      {
+        "id": "person--haus-myrgath--cethwra-myrgath",
+        "name": "Cethwra Myrgath",
+        "updatedAt": "2026-11-28T16:00:01.000Z",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-myrgath/cethwra-myrgath-v2.webp",
+            "emotes": [],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:00.000Z"
+          },
+          {
+            "id": "avatar-cenyr-set-01",
+            "name": "Set 01 · Grundemotionen und Mimik",
+            "emotes": [
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/cethwra-myrgath/set-01-v1-01.webp",
+                "label": "Neutral"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/cethwra-myrgath/set-01-v1-02.webp",
+                "label": "Freundlich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/cethwra-myrgath/set-01-v1-03.webp",
+                "label": "Nachdenklich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/cethwra-myrgath/set-01-v1-04.webp",
+                "label": "Skeptisch"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/cethwra-myrgath/set-01-v1-05.webp",
+                "label": "Überrascht"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/cethwra-myrgath/set-01-v1-06.webp",
+                "label": "Genervt"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/cethwra-myrgath/set-01-v1-07.webp",
+                "label": "Entschlossen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/cethwra-myrgath/set-01-v1-08.webp",
+                "label": "Verärgert"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/cethwra-myrgath/set-01-v1-09.webp",
+                "label": "Unsicher"
+              }
+            ],
+            "portrait": "/Stammbäume/assets/images/portraits/haus-myrgath/cethwra-myrgath-v1.webp",
+            "createdAt": "2026-11-28T16:00:01.000Z",
+            "updatedAt": "2026-11-28T16:00:01.000Z"
+          }
+        ],
+        "emotes": [],
+        "imageSetSchemaVersion": 1,
+        "activeImageSetId": "standard"
+      }
+    ]
+  },
+  "character": {
+    "name": "Cethwra Myrgath",
+    "title": "",
+    "fraktion": "Haus Myrgath",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-myrgath/cethwra-myrgath-v2.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-myrgath/cethwra-myrgath-v2.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      },
+      {
+        "id": "avatar-cenyr-set-01",
+        "name": "Set 01 · Grundemotionen und Mimik",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/cethwra-myrgath/set-01-v1-01.webp",
+            "label": "Neutral"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/cethwra-myrgath/set-01-v1-02.webp",
+            "label": "Freundlich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/cethwra-myrgath/set-01-v1-03.webp",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/cethwra-myrgath/set-01-v1-04.webp",
+            "label": "Skeptisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/cethwra-myrgath/set-01-v1-05.webp",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/cethwra-myrgath/set-01-v1-06.webp",
+            "label": "Genervt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/cethwra-myrgath/set-01-v1-07.webp",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/cethwra-myrgath/set-01-v1-08.webp",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-myrgath/cethwra-myrgath/set-01-v1-09.webp",
+            "label": "Unsicher"
+          }
+        ],
+        "portrait": "/Stammbäume/assets/images/portraits/haus-myrgath/cethwra-myrgath-v1.webp",
+        "createdAt": "2026-11-28T16:00:01.000Z",
+        "updatedAt": "2026-11-28T16:00:01.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-myrgath--cethwra-myrgath"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-myrgath--cethwra-myrgath",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1701",
+      "death": "",
+      "houseId": "house-myrgath",
+      "houseName": "Haus Myrgath",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [
+        "Wegverheiratet"
+      ],
+      "sources": [
+        {
+          "familyId": "haus-myrgath",
+          "personId": "cethwra-myrgath",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-myrgath&mode=view&person=cethwra-myrgath",
+          "fingerprint": "{\"name\":\"Cethwra Myrgath\",\"title\":\"\",\"birth\":\"1701\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-myrgath\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-myrgath/cethwra-myrgath-v2.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[\"Wegverheiratet\"],\"relationships\":{\"parents\":[{\"personId\":\"gwaedar-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--gwaedar-myrgath\",\"name\":\"Gwaedar Myrgath\"},{\"personId\":\"partner-gwaedar-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--partner-gwaedar-myrgath\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-cethwra-myrgath\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--partner-cethwra-myrgath\",\"name\":\"Unbekannter Partner\"}],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "gwaedar-myrgath",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-myrgath--gwaedar-myrgath",
+            "name": "Gwaedar Myrgath"
+          },
+          {
+            "personId": "partner-gwaedar-myrgath",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-myrgath--partner-gwaedar-myrgath",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-cethwra-myrgath",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-myrgath--partner-cethwra-myrgath",
+            "name": "Unbekannter Partner"
+          }
+        ],
+        "children": []
+      }
+    },
+    "id": "person--haus-myrgath--cethwra-myrgath",
+    "gender": "female",
+    "age": 39
+  }
+}

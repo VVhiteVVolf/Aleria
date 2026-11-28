@@ -1,0 +1,446 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--haus-braglas--iwra-braglas",
+  "slug": "iwra-braglas",
+  "identity": {
+    "name": "Iwra Braglas",
+    "aliases": [],
+    "worldPersonId": "person--haus-braglas--iwra-braglas"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-braglas",
+      "label": "Haus Braglas"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-braglas",
+        "familyTitle": "Haus Braglas",
+        "personId": "iwra-braglas",
+        "worldPersonId": "person--haus-braglas--iwra-braglas",
+        "houseId": "house-braglas",
+        "houseName": "Haus Braglas",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "",
+        "fingerprint": "{\"name\":\"Iwra Braglas\",\"title\":\"Arbeitet an Fassreifen\",\"birth\":\"1723\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-braglas\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-braglas/iwra-braglas-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"oenban-braglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-braglas--oenban-braglas\",\"name\":\"Oenban Braglas\"},{\"personId\":\"partner-oenban-braglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-braglas--partner-oenban-braglas\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[],\"children\":[]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [],
+    "legacy": {
+      "tabs": [],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--haus-braglas--iwra-braglas",
+      "documentIds": [
+        "person--haus-braglas--iwra-braglas",
+        "person--haus-braglas--iwra-braglas"
+      ],
+      "documents": [
+        {
+          "documentId": "person--haus-braglas--iwra-braglas",
+          "createdAt": "2026-11-28T16:00:00.000Z",
+          "updatedAt": "2026-11-28T16:00:00.000Z"
+        },
+        {
+          "documentId": "person--haus-braglas--iwra-braglas",
+          "createdAt": "",
+          "updatedAt": "2026-11-28T16:00:01.000Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-braglas",
+        "personId": "iwra-braglas",
+        "worldPersonId": "person--haus-braglas--iwra-braglas",
+        "url": ""
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Cenyr-Standardavatare-20261128/haus-braglas/iwra-braglas.json",
+    "sourceExportedAt": "2026-11-28T16:00:01.000Z",
+    "sourceUpdatedAt": "2026-11-28T16:00:00.000Z",
+    "sourceDocumentIds": [
+      "person--haus-braglas--iwra-braglas",
+      "person--haus-braglas--iwra-braglas"
+    ],
+    "contentHash": "c4ce3d006e29258da7b7f3f8a7a9ec0f69f7e4e3dc5c61a7c8d7ae8ab112bc54"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "cenyr-family-branches-20261128"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "name": "Iwra Braglas",
+        "title": "Arbeitet an Fassreifen",
+        "fraktion": "Haus Braglas",
+        "role": "",
+        "status": "active",
+        "relevance": "",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+        "currentLocation": "",
+        "origin": "",
+        "plotNode": "",
+        "profileLink": "",
+        "playerOwner": "",
+        "bio": "",
+        "aliases": [],
+        "archived": false,
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-braglas/iwra-braglas-v1.webp",
+        "emotes": [],
+        "emotesOverride": true,
+        "imageSetSchemaVersion": 1,
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-braglas/iwra-braglas-v1.webp",
+            "emotes": [],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:00.000Z"
+          }
+        ],
+        "activeImageSetId": "standard",
+        "imageSetsOverride": true,
+        "inventory": null,
+        "biography": null,
+        "identity": {
+          "worldPersonId": "person--haus-braglas--iwra-braglas"
+        },
+        "genealogy": {
+          "worldPersonId": "person--haus-braglas--iwra-braglas",
+          "sex": "female",
+          "status": "alive",
+          "birth": "1723",
+          "death": "",
+          "houseId": "house-braglas",
+          "houseName": "Haus Braglas",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "sources": [
+            {
+              "familyId": "haus-braglas",
+              "personId": "iwra-braglas",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-11-28T16:00:00.000Z",
+              "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-braglas&mode=view&person=iwra-braglas",
+              "fingerprint": "{\"name\":\"Iwra Braglas\",\"title\":\"Arbeitet an Fassreifen\",\"birth\":\"1723\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-braglas\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-braglas/iwra-braglas-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"oenban-braglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-braglas--oenban-braglas\",\"name\":\"Oenban Braglas\"},{\"personId\":\"partner-oenban-braglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-braglas--partner-oenban-braglas\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[],\"children\":[]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "oenban-braglas",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "unknown",
+                "worldPersonId": "person--haus-braglas--oenban-braglas",
+                "name": "Oenban Braglas"
+              },
+              {
+                "personId": "partner-oenban-braglas",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "unknown",
+                "worldPersonId": "person--haus-braglas--partner-oenban-braglas",
+                "name": "Unbekannte Partnerin"
+              }
+            ],
+            "partners": [],
+            "children": []
+          }
+        },
+        "id": "person--haus-braglas--iwra-braglas",
+        "gender": "female",
+        "age": 17
+      },
+      {
+        "id": "person--haus-braglas--iwra-braglas",
+        "name": "Iwra Braglas",
+        "updatedAt": "2026-11-28T16:00:01.000Z",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-braglas/iwra-braglas-v1.webp",
+            "emotes": [
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-01.webp",
+                "label": "Neutral"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-02.webp",
+                "label": "Freundlich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-03.webp",
+                "label": "Nachdenklich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-04.webp",
+                "label": "Skeptisch"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-05.webp",
+                "label": "Überrascht"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-06.webp",
+                "label": "Genervt"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-07.webp",
+                "label": "Entschlossen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-08.webp",
+                "label": "Verärgert"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-09.webp",
+                "label": "Unsicher"
+              }
+            ],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:01.000Z"
+          }
+        ],
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-01.webp",
+            "label": "Neutral"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-02.webp",
+            "label": "Freundlich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-03.webp",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-04.webp",
+            "label": "Skeptisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-05.webp",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-06.webp",
+            "label": "Genervt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-07.webp",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-08.webp",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-09.webp",
+            "label": "Unsicher"
+          }
+        ],
+        "imageSetSchemaVersion": 1,
+        "activeImageSetId": "standard"
+      }
+    ]
+  },
+  "character": {
+    "name": "Iwra Braglas",
+    "title": "Arbeitet an Fassreifen",
+    "fraktion": "Haus Braglas",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-braglas/iwra-braglas-v1.webp",
+    "emotes": [
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-01.webp",
+        "label": "Neutral"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-02.webp",
+        "label": "Freundlich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-03.webp",
+        "label": "Nachdenklich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-04.webp",
+        "label": "Skeptisch"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-05.webp",
+        "label": "Überrascht"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-06.webp",
+        "label": "Genervt"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-07.webp",
+        "label": "Entschlossen"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-08.webp",
+        "label": "Verärgert"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-09.webp",
+        "label": "Unsicher"
+      }
+    ],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-braglas/iwra-braglas-v1.webp",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-01.webp",
+            "label": "Neutral"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-02.webp",
+            "label": "Freundlich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-03.webp",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-04.webp",
+            "label": "Skeptisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-05.webp",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-06.webp",
+            "label": "Genervt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-07.webp",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-08.webp",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-braglas/iwra-braglas/set-01-v1-09.webp",
+            "label": "Unsicher"
+          }
+        ],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:01.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-braglas--iwra-braglas"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-braglas--iwra-braglas",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1723",
+      "death": "",
+      "houseId": "house-braglas",
+      "houseName": "Haus Braglas",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-braglas",
+          "personId": "iwra-braglas",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-braglas&mode=view&person=iwra-braglas",
+          "fingerprint": "{\"name\":\"Iwra Braglas\",\"title\":\"Arbeitet an Fassreifen\",\"birth\":\"1723\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-braglas\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-braglas/iwra-braglas-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"oenban-braglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-braglas--oenban-braglas\",\"name\":\"Oenban Braglas\"},{\"personId\":\"partner-oenban-braglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-braglas--partner-oenban-braglas\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "oenban-braglas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-braglas--oenban-braglas",
+            "name": "Oenban Braglas"
+          },
+          {
+            "personId": "partner-oenban-braglas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-braglas--partner-oenban-braglas",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--haus-braglas--iwra-braglas",
+    "gender": "female",
+    "age": 17
+  }
+}

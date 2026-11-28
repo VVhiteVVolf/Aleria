@@ -1,12 +1,7 @@
 // Read-only, field-masked register pages. Full character documents remain owned
 // by the existing SDK gateway; these projections must never become save data.
-export const CHARACTER_DIRECTORY_FIELDS = Object.freeze([
-  'name', 'title', 'portrait', 'aliases', 'fraktion', 'faction', 'role', 'status',
-  'relevance', 'taxonomyPath', 'currentLocation', 'origin', 'plotNode', 'playerOwner', 'birth', 'birthYear',
-  'playedBy', 'player', 'archived', 'createdAt', 'updatedAt', 'identity', 'mergeIdentity',
-  'genealogy.worldPersonId', 'genealogy.houseId', 'genealogy.houseName',
-  'genealogy.birth', 'genealogy.death', 'genealogy.sources', 'localRecord.firestoreDocumentIds'
-]);
+import { CHARACTER_DIRECTORY_FIELDS, projectCharacterDirectoryRecord } from './character-directory-fields.mjs';
+export { CHARACTER_DIRECTORY_FIELDS } from './character-directory-fields.mjs';
 
 function decodeValue(value) {
   if ('nullValue' in value) return null;
@@ -39,8 +34,8 @@ export function createCharacterDirectoryReader({ projectId, getIdToken, fetch: r
     if (payload.error || (payload.documents && !Array.isArray(payload.documents))) {
       throw new Error('Das Figurenverzeichnis enthält keine lesbare Antwort.');
     }
-    return { records: (payload.documents || []).map(document => ({
-      ...decodeFields(document.fields), id: document.name.split('/').at(-1), _directorySummary: true
+    return { records: (payload.documents || []).map(document => projectCharacterDirectoryRecord({
+      ...decodeFields(document.fields), id: document.name.split('/').at(-1)
     })), nextPageToken: String(payload.nextPageToken || '') };
   };
 }

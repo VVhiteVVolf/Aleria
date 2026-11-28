@@ -1,0 +1,464 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--haus-tonnarth--eira-tonnarth",
+  "slug": "eira-tonnarth",
+  "identity": {
+    "name": "Eira Tonnarth",
+    "aliases": [],
+    "worldPersonId": "person--haus-tonnarth--eira-tonnarth"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-tonnarth",
+      "label": "Haus Tonnarth"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-tonnarth",
+        "familyTitle": "Haus Tonnarth",
+        "personId": "eira-tonnarth",
+        "worldPersonId": "person--haus-tonnarth--eira-tonnarth",
+        "houseId": "house-tonnarth",
+        "houseName": "Haus Tonnarth",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "",
+        "fingerprint": "{\"name\":\"Eira Tonnarth\",\"title\":\"\",\"birth\":\"1665\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-tonnarth\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-tonnarth/eira-tonnarth-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"haus-tonnarth-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--haus-tonnarth--haus-tonnarth-gruender\",\"name\":\"??? Tonnarth\"},{\"personId\":\"haus-tonnarth-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--haus-tonnarth--haus-tonnarth-gruenderin\",\"name\":\"??? Tonnarth\"}],\"partners\":[{\"personId\":\"unknown-spouse-eira-tonnarth\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-unbekannt-great-aunt-eira-tonnarth--unknown-spouse-eira-tonnarth\",\"name\":\"Unbekannter Ehemann\"}],\"children\":[]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [],
+    "legacy": {
+      "tabs": [],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--haus-tonnarth--eira-tonnarth",
+      "documentIds": [
+        "person--haus-tonnarth--eira-tonnarth",
+        "person--haus-tonnarth--eira-tonnarth"
+      ],
+      "documents": [
+        {
+          "documentId": "person--haus-tonnarth--eira-tonnarth",
+          "createdAt": "2026-11-28T16:00:00.000Z",
+          "updatedAt": "2026-11-28T16:00:00.000Z"
+        },
+        {
+          "documentId": "person--haus-tonnarth--eira-tonnarth",
+          "createdAt": "",
+          "updatedAt": "2026-11-28T16:00:01.000Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-tonnarth",
+        "personId": "eira-tonnarth",
+        "worldPersonId": "person--haus-tonnarth--eira-tonnarth",
+        "url": ""
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Cenyr-Standardavatare-20261128/haus-tonnarth/eira-tonnarth.json",
+    "sourceExportedAt": "2026-11-28T16:00:01.000Z",
+    "sourceUpdatedAt": "2026-11-28T16:00:00.000Z",
+    "sourceDocumentIds": [
+      "person--haus-tonnarth--eira-tonnarth",
+      "person--haus-tonnarth--eira-tonnarth"
+    ],
+    "contentHash": "5a8474150f0ff699b54e351c09e4aec393cf8efe572e21da6372b73aece8d3cd"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "cenyr-family-branches-20261128"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "name": "Eira Tonnarth",
+        "title": "",
+        "fraktion": "Haus Tonnarth",
+        "role": "",
+        "status": "active",
+        "relevance": "",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+        "currentLocation": "",
+        "origin": "",
+        "plotNode": "",
+        "profileLink": "",
+        "playerOwner": "",
+        "bio": "",
+        "aliases": [],
+        "archived": false,
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-tonnarth/eira-tonnarth-v1.webp",
+        "emotes": [],
+        "emotesOverride": true,
+        "imageSetSchemaVersion": 1,
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-tonnarth/eira-tonnarth-v1.webp",
+            "emotes": [],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:00.000Z"
+          }
+        ],
+        "activeImageSetId": "standard",
+        "imageSetsOverride": true,
+        "inventory": null,
+        "biography": null,
+        "identity": {
+          "worldPersonId": "person--haus-tonnarth--eira-tonnarth"
+        },
+        "genealogy": {
+          "worldPersonId": "person--haus-tonnarth--eira-tonnarth",
+          "sex": "female",
+          "status": "alive",
+          "birth": "1665",
+          "death": "",
+          "houseId": "house-tonnarth",
+          "houseName": "Haus Tonnarth",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "sources": [
+            {
+              "familyId": "haus-tonnarth",
+              "personId": "eira-tonnarth",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-11-28T16:00:00.000Z",
+              "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-tonnarth&mode=view&person=eira-tonnarth",
+              "fingerprint": "{\"name\":\"Eira Tonnarth\",\"title\":\"\",\"birth\":\"1665\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-tonnarth\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-tonnarth/eira-tonnarth-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"haus-tonnarth-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--haus-tonnarth--haus-tonnarth-gruender\",\"name\":\"??? Tonnarth\"},{\"personId\":\"haus-tonnarth-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--haus-tonnarth--haus-tonnarth-gruenderin\",\"name\":\"??? Tonnarth\"}],\"partners\":[{\"personId\":\"unknown-spouse-eira-tonnarth\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-unbekannt-great-aunt-eira-tonnarth--unknown-spouse-eira-tonnarth\",\"name\":\"Unbekannter Ehemann\"}],\"children\":[]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "haus-tonnarth-gruender",
+                "type": "claimed",
+                "legitimacy": "unknown",
+                "certainty": "probable",
+                "worldPersonId": "person--haus-tonnarth--haus-tonnarth-gruender",
+                "name": "??? Tonnarth"
+              },
+              {
+                "personId": "haus-tonnarth-gruenderin",
+                "type": "claimed",
+                "legitimacy": "unknown",
+                "certainty": "probable",
+                "worldPersonId": "person--haus-tonnarth--haus-tonnarth-gruenderin",
+                "name": "??? Tonnarth"
+              }
+            ],
+            "partners": [
+              {
+                "personId": "unknown-spouse-eira-tonnarth",
+                "type": "marriage",
+                "status": "active",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-unbekannt-great-aunt-eira-tonnarth--unknown-spouse-eira-tonnarth",
+                "name": "Unbekannter Ehemann"
+              }
+            ],
+            "children": []
+          }
+        },
+        "id": "person--haus-tonnarth--eira-tonnarth",
+        "gender": "female",
+        "age": 75
+      },
+      {
+        "id": "person--haus-tonnarth--eira-tonnarth",
+        "name": "Eira Tonnarth",
+        "updatedAt": "2026-11-28T16:00:01.000Z",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-tonnarth/eira-tonnarth-v1.webp",
+            "emotes": [
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-01.webp",
+                "label": "Neutral"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-02.webp",
+                "label": "Freundlich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-03.webp",
+                "label": "Nachdenklich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-04.webp",
+                "label": "Skeptisch"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-05.webp",
+                "label": "Überrascht"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-06.webp",
+                "label": "Genervt"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-07.webp",
+                "label": "Entschlossen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-08.webp",
+                "label": "Verärgert"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-09.webp",
+                "label": "Unsicher"
+              }
+            ],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:01.000Z"
+          }
+        ],
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-01.webp",
+            "label": "Neutral"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-02.webp",
+            "label": "Freundlich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-03.webp",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-04.webp",
+            "label": "Skeptisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-05.webp",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-06.webp",
+            "label": "Genervt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-07.webp",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-08.webp",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-09.webp",
+            "label": "Unsicher"
+          }
+        ],
+        "imageSetSchemaVersion": 1,
+        "activeImageSetId": "standard"
+      }
+    ]
+  },
+  "character": {
+    "name": "Eira Tonnarth",
+    "title": "",
+    "fraktion": "Haus Tonnarth",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-tonnarth/eira-tonnarth-v1.webp",
+    "emotes": [
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-01.webp",
+        "label": "Neutral"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-02.webp",
+        "label": "Freundlich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-03.webp",
+        "label": "Nachdenklich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-04.webp",
+        "label": "Skeptisch"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-05.webp",
+        "label": "Überrascht"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-06.webp",
+        "label": "Genervt"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-07.webp",
+        "label": "Entschlossen"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-08.webp",
+        "label": "Verärgert"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-09.webp",
+        "label": "Unsicher"
+      }
+    ],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-tonnarth/eira-tonnarth-v1.webp",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-01.webp",
+            "label": "Neutral"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-02.webp",
+            "label": "Freundlich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-03.webp",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-04.webp",
+            "label": "Skeptisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-05.webp",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-06.webp",
+            "label": "Genervt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-07.webp",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-08.webp",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-tonnarth/eira-tonnarth/set-01-v1-09.webp",
+            "label": "Unsicher"
+          }
+        ],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:01.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-tonnarth--eira-tonnarth"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-tonnarth--eira-tonnarth",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1665",
+      "death": "",
+      "houseId": "house-tonnarth",
+      "houseName": "Haus Tonnarth",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-tonnarth",
+          "personId": "eira-tonnarth",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-tonnarth&mode=view&person=eira-tonnarth",
+          "fingerprint": "{\"name\":\"Eira Tonnarth\",\"title\":\"\",\"birth\":\"1665\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-tonnarth\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-tonnarth/eira-tonnarth-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"haus-tonnarth-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--haus-tonnarth--haus-tonnarth-gruender\",\"name\":\"??? Tonnarth\"},{\"personId\":\"haus-tonnarth-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--haus-tonnarth--haus-tonnarth-gruenderin\",\"name\":\"??? Tonnarth\"}],\"partners\":[{\"personId\":\"unknown-spouse-eira-tonnarth\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-unbekannt-great-aunt-eira-tonnarth--unknown-spouse-eira-tonnarth\",\"name\":\"Unbekannter Ehemann\"}],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "haus-tonnarth-gruender",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "probable",
+            "worldPersonId": "person--haus-tonnarth--haus-tonnarth-gruender",
+            "name": "??? Tonnarth"
+          },
+          {
+            "personId": "haus-tonnarth-gruenderin",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "probable",
+            "worldPersonId": "person--haus-tonnarth--haus-tonnarth-gruenderin",
+            "name": "??? Tonnarth"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "unknown-spouse-eira-tonnarth",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-unbekannt-great-aunt-eira-tonnarth--unknown-spouse-eira-tonnarth",
+            "name": "Unbekannter Ehemann"
+          }
+        ],
+        "children": []
+      }
+    },
+    "id": "person--haus-tonnarth--eira-tonnarth",
+    "gender": "female",
+    "age": 75
+  }
+}

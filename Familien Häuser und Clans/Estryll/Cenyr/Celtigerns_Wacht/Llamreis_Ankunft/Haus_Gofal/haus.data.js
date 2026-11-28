@@ -85,7 +85,7 @@ window.HAEUSER_DATA = {
   },
   "images": {
     "haus-wappen": {
-      "src": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Gofal/gofal-emblem.png",
+      "src": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Gofal/gofal-emblem-v2.png",
       "alt": "Wappen von Familie Gofal",
       "format": "square"
     },

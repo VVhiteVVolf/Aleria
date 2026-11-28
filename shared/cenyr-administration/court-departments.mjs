@@ -1,6 +1,6 @@
 import { prepareOfficePlan } from './office-plan-assembly.mjs';
 import { officeIcon } from './office-icons.mjs';
-import { geographicKey } from '../world-directory/geographic-key.mjs';
+import { officePlaceKey } from './local-offices.mjs';
 import { rankOf } from './scopes.mjs';
 
 const group = (id, title, icon, posts, description = '') => ({ id, title, icon, posts, description });
@@ -57,7 +57,7 @@ function militaryGroups(guard) {
 
 function houseMusterSites(places) {
   return places.map(({ name }) => ({
-    key: `hof-hausmacht/hauptmann-${geographicKey(name)}`, name, type: 'station', placements: troopGroups,
+    key: `hof-hausmacht/hauptmann-${officePlaceKey(name)}`, name, type: 'station', placements: troopGroups,
   }));
 }
 

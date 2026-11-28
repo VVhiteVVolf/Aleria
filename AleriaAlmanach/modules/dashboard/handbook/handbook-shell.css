@@ -1,0 +1,402 @@
+@font-face {
+  font-family: 'Handbuch Cormorant';
+  src: url('../../../public/assets/archive-handbook/fonts/cormorant-garamond-latin.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 600 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Handbuch Source Serif';
+  src: url('../../../public/assets/archive-handbook/fonts/source-serif-4-latin.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400 650;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Handbuch Source Serif';
+  src: url('../../../public/assets/archive-handbook/fonts/source-serif-4-latin-italic.woff2') format('woff2');
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+
+.almanach-design-switch {
+  min-height: 2.75rem;
+  width: fit-content;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.3rem 0.8rem;
+  margin-top: 0.65rem;
+  border: 1px solid var(--almanach-brass);
+  border-radius: 2px;
+  color: var(--almanach-ink);
+  background: var(--almanach-paper);
+  font: 600 0.8rem/1.3 system-ui, sans-serif;
+  text-decoration: none;
+}
+
+.almanach-design-switch:hover { background: var(--almanach-green-soft); }
+.almanach-design-switch:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+
+@media (min-width: 761px) {
+  .almanach-header > .almanach-design-switch {
+    position: absolute;
+    inset: 0.9rem 1.3rem auto auto;
+    margin: 0;
+  }
+}
+
+.almanach-app[data-almanach-design="handbook"] {
+  --handbook-display: 'Handbuch Cormorant', Georgia, serif;
+  --handbook-text: 'Handbuch Source Serif', Georgia, serif;
+  --handbook-ui: system-ui, sans-serif;
+  --handbook-cover: #2a1c1c;
+  --handbook-cover-raised: #39272a;
+  --handbook-cover-hover: #503437;
+  --handbook-wine: #642f2e;
+  --handbook-rim: #886b48;
+  --handbook-rule: #61463b;
+  --handbook-brass: #d8b978;
+  --handbook-light: #f2e4c6;
+  --handbook-light-muted: #c9b995;
+  --handbook-page: #eaddc2;
+  --handbook-panel: #f3e7cd;
+  --handbook-sepia: #9c7c50;
+  --handbook-paper-art: url('../../../public/assets/archive-handbook/kartenseite-v1.webp');
+  --handbook-signs: url('../../../public/assets/archive-handbook/kapitelzeichen-v1.webp');
+  --almanach-paper: #f1e4c9;
+  --almanach-background: #d9c7a3;
+  --almanach-ink: #302619;
+  --almanach-muted: #574630;
+  --almanach-brass: #8c6b3c;
+  --almanach-line: #b9a17a;
+  --almanach-green: var(--handbook-wine);
+  --almanach-green-soft: #ecddca;
+  background: radial-gradient(ellipse at 48% 12%, #4e342a 0%, var(--handbook-cover) 64%);
+}
+
+[data-almanach-design="handbook"] .almanach-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  grid-template-areas: "title view account";
+  align-items: center;
+  gap: 0.6rem 1.45rem;
+  padding: 0.95rem clamp(0.8rem, 3vw, 3rem);
+  border-bottom: 3px double var(--handbook-rim);
+  background: linear-gradient(170deg, #452c2d, #2a1c1c 65%, #221717);
+  color: var(--handbook-light);
+  text-align: left;
+}
+
+[data-almanach-design="handbook"] .almanach-header::before,
+[data-almanach-design="handbook"] :is(.header-pre, .header-subtitle, .header-divider) {
+  display: none;
+}
+
+[data-almanach-design="handbook"] .almanach-header h1 {
+  grid-area: title;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  width: fit-content;
+  min-width: 0;
+  color: var(--handbook-light);
+  font: 700 clamp(2rem, 3.4vw, 3.2rem)/0.95 var(--handbook-display);
+  letter-spacing: 0.025em;
+  text-wrap: balance;
+}
+
+[data-almanach-design="handbook"] .almanach-header h1::before {
+  content: '';
+  flex: 0 0 3rem;
+  width: 3rem;
+  height: 3rem;
+  background: var(--handbook-signs) 0 0 / 300% 200% no-repeat;
+}
+
+[data-almanach-design="handbook"] .almanach-header .almanach-design-switch {
+  grid-area: view;
+  position: relative;
+  inset: auto;
+  margin: 0;
+  border-color: var(--handbook-rim);
+  background: transparent;
+  color: var(--handbook-light);
+}
+
+[data-almanach-design="handbook"] .almanach-header [data-role="almanach-account"] {
+  grid-area: account;
+  min-width: 0;
+}
+
+[data-almanach-design="handbook"] .almanach-header :is(.account-entry-points, .account-profile-entry) {
+  width: fit-content;
+  max-width: 100%;
+  margin: 0;
+  justify-content: start;
+}
+
+[data-almanach-design="handbook"] .account-profile-entry > small {
+  color: var(--handbook-light-muted);
+}
+
+[data-almanach-design="handbook"] .almanach-header .account-open.account-image-button {
+  min-height: 2.75rem;
+  width: auto;
+  padding: 0.3rem 0.8rem;
+  border: 1px solid var(--handbook-rim);
+  border-radius: 2px;
+  background: var(--handbook-cover-raised);
+  color: var(--handbook-light);
+  filter: none;
+  transform: none;
+  font: 600 0.8rem/1.3 var(--handbook-ui);
+}
+
+[data-almanach-design="handbook"] .almanach-header .account-open img { display: none; }
+[data-almanach-design="handbook"] .almanach-header .account-open::after { content: attr(aria-label); }
+
+[data-almanach-design="handbook"] .almanach-header :is(.account-open.account-image-button, .almanach-design-switch):hover {
+  background: var(--handbook-cover-hover);
+  border-color: var(--handbook-brass);
+}
+
+[data-almanach-design="handbook"] .gallery-tabs {
+  background: var(--handbook-cover);
+  border-bottom: 3px double var(--handbook-rim);
+  box-shadow: 0 0.25rem 0.7rem rgb(20 17 11 / 17%);
+}
+
+[data-almanach-design="handbook"] :is(.gallery-tab-btn, .archive-area-toggle, .archive-tab-scroll) {
+  color: var(--handbook-light-muted);
+}
+
+[data-almanach-design="handbook"] :is(.gallery-tab-btn, .archive-area-toggle) {
+  font: 650 0.72rem/1.3 var(--handbook-ui);
+  letter-spacing: 0.04em;
+}
+
+[data-almanach-design="handbook"] .gallery-tab-btn:is(.active, :hover) {
+  background: var(--handbook-cover-raised);
+  color: var(--handbook-light);
+  border-bottom-color: var(--handbook-brass);
+}
+
+[data-almanach-design="handbook"] .archive-area-toggle {
+  background: var(--handbook-cover-raised);
+  border-color: var(--handbook-rim);
+  color: var(--handbook-light);
+}
+
+[data-almanach-design="handbook"] .archive-area-toggle[aria-expanded="true"] {
+  background: var(--handbook-cover-hover);
+  border-color: var(--handbook-brass);
+}
+
+[data-almanach-design="handbook"] :is(.almanach-header, .gallery-tabs, #left-sidebar)
+  :is(.account-open, .almanach-design-switch, .gallery-tab-btn, .archive-area-toggle, .archive-tab-scroll, .almanach-left-register):focus-visible {
+  outline: 2px solid var(--handbook-brass);
+  outline-offset: -3px;
+}
+
+[data-almanach-design="handbook"] .almanach-header h1:focus-visible {
+  outline: 2px solid var(--handbook-brass);
+  outline-offset: 3px;
+}
+
+[data-almanach-design="handbook"] .page-layout {
+  max-width: 105rem;
+  width: 100%;
+  background: var(--handbook-cover);
+}
+
+[data-almanach-design="handbook"] #main-content {
+  padding: clamp(0.9rem, 2.2vw, 2rem) clamp(0.75rem, 2.2vw, 2rem) 2.75rem;
+  background: var(--handbook-page);
+  font-family: var(--handbook-text);
+}
+
+[data-almanach-design="handbook"] #left-sidebar {
+  background: linear-gradient(95deg, var(--handbook-cover-raised), var(--handbook-cover));
+  border-color: var(--handbook-rim);
+  color: var(--handbook-light);
+  box-shadow: none;
+}
+
+[data-almanach-design="handbook"] .almanach-left-sidebar-head {
+  padding: 0.85rem 0.7rem;
+  background: var(--handbook-cover);
+  border-color: var(--handbook-rim);
+  text-align: left;
+}
+
+[data-almanach-design="handbook"] .almanach-left-sidebar-head span { display: none; }
+[data-almanach-design="handbook"] .almanach-left-sidebar-head strong {
+  color: var(--handbook-brass);
+  font: 700 1.2rem/1.05 var(--handbook-display);
+  letter-spacing: 0.015em;
+  text-transform: none;
+}
+
+[data-almanach-design="handbook"] .almanach-left-registers { gap: 0.4rem; }
+
+[data-almanach-design="handbook"] .almanach-left-register {
+  min-height: 2.95rem;
+  grid-template-columns: 1.85rem minmax(0, 1fr);
+  gap: 0.55rem;
+  justify-items: start;
+  padding: 0.4rem 0.5rem;
+  border-radius: 2px 0 0 2px;
+  color: var(--handbook-light-muted);
+  text-align: left;
+}
+
+[data-almanach-design="handbook"] .almanach-left-register.active {
+  border-color: var(--handbook-rule);
+  background: var(--handbook-cover-raised);
+}
+
+[data-almanach-design="handbook"] .almanach-left-register:is(.is-current, .active:hover) {
+  border-color: var(--handbook-rim);
+  background: var(--handbook-cover-hover);
+}
+
+[data-almanach-design="handbook"] .almanach-left-register.is-current {
+  box-shadow: inset 3px 0 0 var(--handbook-brass);
+}
+
+[data-almanach-design="handbook"] .almanach-left-register img {
+  width: 1.85rem;
+  height: 1.85rem;
+  filter: saturate(0.7);
+}
+
+[data-almanach-design="handbook"] .almanach-left-register .almanach-left-register-copy strong {
+  max-inline-size: none;
+  color: var(--handbook-light);
+  overflow-wrap: anywhere;
+  font: 600 0.79rem/1.25 var(--handbook-ui);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+[data-almanach-design="handbook"] .almanach-left-register-copy small { display: none; }
+
+[data-almanach-design="handbook"] #sidebar {
+  width: clamp(13.5rem, 16.5vw, 17rem);
+  border-color: var(--handbook-sepia);
+  background: linear-gradient(96deg, #e1d0a9, #efe2c5 20%);
+  color: var(--almanach-ink);
+  font-family: var(--handbook-text);
+}
+
+[data-almanach-design="handbook"] .sidebar-title {
+  color: var(--almanach-green);
+  font: 700 0.73rem/1.4 var(--handbook-ui);
+  letter-spacing: 0.085em;
+}
+
+[data-almanach-design="handbook"] .archive-toolbar {
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 0.3rem 1rem;
+  padding: 0 0 0.85rem;
+  margin: 0 0 0.85rem;
+  border-color: var(--almanach-line);
+}
+
+[data-almanach-design="handbook"] .archive-toolbar-label {
+  font: 700 clamp(1.1rem, 1.8vw, 1.55rem)/1.1 var(--handbook-display);
+}
+
+[data-almanach-design="handbook"] .archive-search-input {
+  min-height: 2.85rem;
+  padding-block: 0.55rem;
+  background: #f7ecd4;
+  border-color: var(--handbook-sepia);
+  font: 400 1rem/1.3 var(--handbook-text);
+}
+
+[data-almanach-design="handbook"] .archive-search-input:focus {
+  background: #fff6e3;
+  border-color: var(--almanach-green);
+}
+
+[data-almanach-design="handbook"] .archive-search-input:placeholder-shown {
+  padding-inline-end: 0.9rem;
+  text-overflow: ellipsis;
+}
+
+[data-almanach-design="handbook"] .archive-search-meta {
+  grid-column: 2;
+  font: 400 0.82rem/1.35 var(--handbook-text);
+}
+
+[data-almanach-design="handbook"] .archive-toolbar:has(.archive-search-clear:disabled) .archive-search-meta {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+[data-almanach-design="handbook"] #firebase-sync-status {
+  left: auto;
+  right: max(0.65rem, env(safe-area-inset-right));
+  bottom: max(0.65rem, env(safe-area-inset-bottom));
+}
+
+@media (min-width: 1101px) {
+  [data-almanach-design="handbook"] #left-sidebar {
+    width: clamp(10.75rem, 12vw, 13rem);
+    flex-basis: clamp(10.75rem, 12vw, 13rem);
+  }
+}
+
+@media (max-width: 1100px) {
+  [data-almanach-design="handbook"] .almanach-left-registers { padding: 0.45rem 0.7rem; }
+  [data-almanach-design="handbook"] .almanach-left-register[data-register-compact] {
+    flex: 0 0 auto;
+    min-width: 0;
+    width: auto;
+  }
+  [data-almanach-design="handbook"] .almanach-left-register[data-register-compact] img {
+    width: 1.75rem;
+    height: 1.75rem;
+  }
+  [data-almanach-design="handbook"] .almanach-left-register[data-register-compact] .almanach-left-register-copy small {
+    display: none;
+  }
+}
+
+@media (max-width: 860px) {
+  [data-almanach-design="handbook"] .page-layout { gap: 0; }
+  [data-almanach-design="handbook"] #sidebar {
+    width: auto;
+    margin: 0;
+    border-top: 3px double var(--handbook-sepia);
+  }
+  [data-almanach-design="handbook"] .archive-toolbar { grid-template-columns: minmax(0, 1fr); }
+  [data-almanach-design="handbook"] .archive-search-meta { grid-column: 1; }
+}
+
+@media (max-width: 760px) {
+  [data-almanach-design="handbook"] .almanach-header {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: "title title" "account view";
+    padding: 0.6rem 0.72rem;
+    gap: 0.25rem 0.4rem;
+  }
+  [data-almanach-design="handbook"] .almanach-header h1 { font-size: clamp(1.85rem, 7vw, 2.45rem); }
+  [data-almanach-design="handbook"] .almanach-header h1::before { width: 2.25rem; height: 2.25rem; flex-basis: 2.25rem; }
+  [data-almanach-design="handbook"] .almanach-header :is(.account-open.account-image-button, .almanach-design-switch) {
+    padding-inline: 0.48rem;
+    font-size: 0.72rem;
+  }
+  [data-almanach-design="handbook"] .gallery-tabs { gap: 0.18rem 0.35rem; padding-block: 0.3rem; }
+  [data-almanach-design="handbook"] .gallery-tab-btn { font-size: 0.66rem; }
+  [data-almanach-design="handbook"] .archive-search-input:placeholder-shown { font-size: 0.94rem; }
+}

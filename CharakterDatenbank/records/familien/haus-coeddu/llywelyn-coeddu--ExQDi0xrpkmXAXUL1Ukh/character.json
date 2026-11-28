@@ -75,6 +75,7 @@
       "documentId": "ExQDi0xrpkmXAXUL1Ukh",
       "documentIds": [
         "ExQDi0xrpkmXAXUL1Ukh",
+        "ExQDi0xrpkmXAXUL1Ukh",
         "ExQDi0xrpkmXAXUL1Ukh"
       ],
       "documents": [
@@ -87,6 +88,10 @@
           "documentId": "ExQDi0xrpkmXAXUL1Ukh",
           "createdAt": "",
           "updatedAt": "2026-09-27T20:57:00.056Z"
+        },
+        {
+          "documentId": "ExQDi0xrpkmXAXUL1Ukh",
+          "createdAt": ""
         }
       ]
     },
@@ -108,14 +113,15 @@
   },
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
-    "sourceArchive": "Charakter Archiv Exporte/aleria-charakterarchiv-2026-09-04-01-59-49.json",
-    "sourceExportedAt": "2026-10-12T22:24:41.567Z",
+    "sourceArchive": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-coeddu/llywelyn-coeddu-standard.json",
+    "sourceExportedAt": "2026-11-28T16:00:00.000Z",
     "sourceUpdatedAt": "2026-09-27T20:57:00.056Z",
     "sourceDocumentIds": [
       "ExQDi0xrpkmXAXUL1Ukh",
+      "ExQDi0xrpkmXAXUL1Ukh",
       "ExQDi0xrpkmXAXUL1Ukh"
     ],
-    "contentHash": "d52eab748e39511de59cca7fcde0b5f79997252259fa3de4bc7a1cadb0ab8e44"
+    "contentHash": "de06931ab5b83cfdd4acff590dcf9e4a918275251f4b8fb7dc0a7e921048b8ed"
   },
   "local": {
     "notes": "",
@@ -860,6 +866,22 @@
             "footer": "Personenakte · Llywelyn Coeddu · Haus Coeddu"
           }
         }
+      },
+      {
+        "id": "ExQDi0xrpkmXAXUL1Ukh",
+        "name": "Llywelyn Coeddu",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "https://i.imgur.com/7rTmKk9.png",
+            "emotes": [],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:00.000Z"
+          }
+        ],
+        "imageSetSchemaVersion": 1,
+        "activeImageSetId": "standard"
       }
     ]
   },
@@ -1587,6 +1609,18 @@
       "portraitFit": "cover"
     },
     "emotes": [],
-    "emotesOverride": true
+    "emotesOverride": true,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "https://i.imgur.com/7rTmKk9.png",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "imageSetSchemaVersion": 1,
+    "activeImageSetId": "standard"
   }
 }

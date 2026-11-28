@@ -1,0 +1,95 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/craigddu/avelwen-craigddu.json",
+  "character": {
+    "name": "Avelwen Craigddu",
+    "title": "Kind des Baumeisterzweigs",
+    "fraktion": "Haus Craigddu",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-craigddu/avelwen-craigddu-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-craigddu/avelwen-craigddu-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--craigddu--avelwen-craigddu"
+    },
+    "genealogy": {
+      "worldPersonId": "person--craigddu--avelwen-craigddu",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1732",
+      "death": "",
+      "houseId": "house-craigddu",
+      "houseName": "Haus Craigddu",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "craigddu",
+          "personId": "avelwen-craigddu",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=craigddu&mode=view&person=avelwen-craigddu",
+          "fingerprint": "{\"name\":\"Avelwen Craigddu\",\"title\":\"Kind des Baumeisterzweigs\",\"birth\":\"1732\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-craigddu\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-craigddu/avelwen-craigddu-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"rhydric-craigddu\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--craigddu--rhydric-craigddu\",\"name\":\"Rhydric Craigddu\"},{\"personId\":\"maelena-craigddu\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--craigddu--maelena-craigddu\",\"name\":\"Maelena\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "rhydric-craigddu",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--craigddu--rhydric-craigddu",
+            "name": "Rhydric Craigddu"
+          },
+          {
+            "personId": "maelena-craigddu",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--craigddu--maelena-craigddu",
+            "name": "Maelena"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--craigddu--avelwen-craigddu",
+    "gender": "female",
+    "age": 8
+  }
+}

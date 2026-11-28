@@ -15,18 +15,19 @@ export const HOUSE_CONTENT = {
   "showMotto": false,
   "prepared": false,
   "registerPage": true,
-  "biographySourceRevision": 6,
+  "biographySourceRevision": 7,
   "biographyPreviousDefaultFingerprints": [
     "3003:a901ad8d:a5e6fdbb",
     "2223:5a8fd8ce:2d6090ec",
     "2237:9f388769:e74117ff",
-    "3425:4b60914f:81ca0081"
+    "3425:4b60914f:81ca0081",
+    "3270:90b2e9e6:5dc9af94"
   ],
   "biographyIntroTitle": "Über das Haus",
   "biographyHistoryTitle": "Geschichte",
   "biographySummary": {
-    "overview": "Die Coeddu sind ein kriegerisches Bürgerhaus aus Gwynthor mit einer beliebten Waffenschmiede. Seit Generationen dienen Angehörige als Wachen und Waffenknechte, vereinzelt auch als Ritter, den Draigs. Das Handwerk und der persönliche Waffendienst stehen nebeneinander.",
-    "history": "Brenric Coeddu diente im Großen Krieg unter Sir Maredudd. Gelenk- und Fußbeschwerden führten zunächst zum Rückzug aus dem Felddienst. Heute dient er den Draigs als persönlicher Ritter und Kriegswart der Aufklärung: Unter Sir Maredudd wertet er Meldungen aus, führt Lagekarten und ordnet Boten- sowie Signalberichte in Abstimmung mit Efael. Mit Gweneth hat er die Kinder Rhydian, Llywelyn, Maelwen und Thalor. Llywelyn ist Waffenknecht und mit Catrin Craigddu verheiratet; ihr Sohn heißt Ellian.",
+    "overview": "Kriegerisches Bürgerhaus aus Gwynthor im Dienst der Draig. Brenrics Linie stellt Waffenknechte und Ritter. Der Zweig seines Vetters Dyrban führt die Waffenschmiede und versieht ebenfalls Wachdienst.",
+    "history": "Brenric Coeddu diente im Großen Krieg unter Sir Maredudd. Gelenk- und Fußbeschwerden führten zunächst zum Rückzug aus dem Felddienst. Heute dient er den Draigs als persönlicher Ritter und Kriegswart der Aufklärung: Unter Sir Maredudd wertet er Meldungen aus, führt Lagekarten und ordnet Boten- sowie Signalberichte in Abstimmung mit Efael. Mit Gweneth hat er die Kinder Rhydian, Llywelyn, Maelwen und Thalor. Llywelyn ist Waffenknecht und mit Catrin Craigddu verheiratet; ihr Sohn heißt Ellian.\n\nNeben Brenric führt die Linie seines Vetters Dyrban weiter. Dyrban fiel 1720 im Großen Krieg. Maelyrs Haushalt führt die Waffenschmiede. Neddban und Firan dienen den Draig im Wachdienst beziehungsweise als Ritter.",
     "character": "Llywelyns Freundschaft mit Hywel Craigddu und die Ehe mit dessen Schwester Catrin verbinden die beiden Bürgerhäuser. Maelwens Ehe mit Tiberian Raves führt in den kaufmännischen Familienkreis. Brenrics neues Amt ist eine persönliche Aufgabe im Dienst der Draigs; Haus Coeddu bleibt bürgerlich.",
     "holdings": "Die Waffenschmiede ist als Familienbetrieb belegt. Tätigkeiten einzelner Angehöriger in anderen Betrieben bleiben eigenständige Arbeitsverbindungen."
   },
@@ -107,8 +108,8 @@ export const HOUSE_CONTENT = {
     "enemies": ""
   },
   "sections": {
-    "overview": "Die Coeddu sind ein kriegerisches Bürgerhaus aus Gwynthor mit einer beliebten Waffenschmiede. Seit Generationen dienen Angehörige als Wachen und Waffenknechte, vereinzelt auch als Ritter, den Draigs. Das Handwerk und der persönliche Waffendienst stehen nebeneinander.",
-    "history": "Brenric Coeddu diente im Großen Krieg unter Sir Maredudd. Gelenk- und Fußbeschwerden führten zunächst zum Rückzug aus dem Felddienst. Heute dient er den Draigs als persönlicher Ritter und Kriegswart der Aufklärung: Unter Sir Maredudd wertet er Meldungen aus, führt Lagekarten und ordnet Boten- sowie Signalberichte in Abstimmung mit Efael. Mit Gweneth hat er die Kinder Rhydian, Llywelyn, Maelwen und Thalor. Llywelyn ist Waffenknecht und mit Catrin Craigddu verheiratet; ihr Sohn heißt Ellian.",
+    "overview": "Kriegerisches Bürgerhaus aus Gwynthor im Dienst der Draig. Brenrics Linie stellt Waffenknechte und Ritter. Der Zweig seines Vetters Dyrban führt die Waffenschmiede und versieht ebenfalls Wachdienst.",
+    "history": "Brenric Coeddu diente im Großen Krieg unter Sir Maredudd. Gelenk- und Fußbeschwerden führten zunächst zum Rückzug aus dem Felddienst. Heute dient er den Draigs als persönlicher Ritter und Kriegswart der Aufklärung: Unter Sir Maredudd wertet er Meldungen aus, führt Lagekarten und ordnet Boten- sowie Signalberichte in Abstimmung mit Efael. Mit Gweneth hat er die Kinder Rhydian, Llywelyn, Maelwen und Thalor. Llywelyn ist Waffenknecht und mit Catrin Craigddu verheiratet; ihr Sohn heißt Ellian.\n\nNeben Brenric führt die Linie seines Vetters Dyrban weiter. Dyrban fiel 1720 im Großen Krieg. Maelyrs Haushalt führt die Waffenschmiede. Neddban und Firan dienen den Draig im Wachdienst beziehungsweise als Ritter.",
     "traditions": "Besondere Hausbräuche sind bislang nicht überliefert.",
     "knighthood": "Die Familie gehört dem bürgerlichen Stand an. Persönliche Dienststellungen einzelner Angehöriger sind in der Familienakte verzeichnet.",
     "succession": "Der aktuelle Familienkreis und die belegten Verbindungen stehen in der bestehenden Stammbaumakte. Eine nicht überlieferte Erb- oder Amtsfolge wird nicht ergänzt.",
@@ -172,7 +173,7 @@ export const HOUSE_CONTENT = {
   "currentHead": "",
   "firstHeir": "",
   "headsNote": "Belegte Aufgaben im heutigen Familienkreis; keine erfundene historische Amtsfolge.",
-  "contentVersion": "20261107-brenric-aufklaerung-v1",
+  "contentVersion": "20261128-familienzweige",
   "omitMilitaryProfile": true,
   "biographyManagedExternally": false,
   "illustrationCategory": "Bürgerliche Hausdarstellung",

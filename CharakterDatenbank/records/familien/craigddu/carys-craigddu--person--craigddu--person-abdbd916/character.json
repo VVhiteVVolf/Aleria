@@ -1,0 +1,446 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--craigddu--person-abdbd916",
+  "slug": "carys-craigddu",
+  "identity": {
+    "name": "Carys Craigddu",
+    "aliases": [],
+    "worldPersonId": "person--craigddu--person-abdbd916"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "craigddu",
+      "label": "Haus Craigddu"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "craigddu",
+        "familyTitle": "Haus Craigddu",
+        "personId": "person-abdbd916",
+        "worldPersonId": "person--craigddu--person-abdbd916",
+        "houseId": "house-craigddu",
+        "houseName": "Haus Craigddu",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "",
+        "fingerprint": "{\"name\":\"Carys Craigddu\",\"title\":\"\",\"birth\":\"1728\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-craigddu\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-craigddu/person-abdbd916-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-28b0e0a3\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--craigddu--person-28b0e0a3\",\"name\":\"Hywel Craigddu\"},{\"personId\":\"person-0774c56b\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--gwniwr--person-cf831497\",\"name\":\"Eleri\"}],\"partners\":[],\"children\":[]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [],
+    "legacy": {
+      "tabs": [],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--craigddu--person-abdbd916",
+      "documentIds": [
+        "person--craigddu--person-abdbd916",
+        "person--craigddu--person-abdbd916"
+      ],
+      "documents": [
+        {
+          "documentId": "person--craigddu--person-abdbd916",
+          "createdAt": "2026-11-28T16:00:00.000Z",
+          "updatedAt": "2026-11-28T16:00:00.000Z"
+        },
+        {
+          "documentId": "person--craigddu--person-abdbd916",
+          "createdAt": "",
+          "updatedAt": "2026-11-28T16:00:01.000Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "craigddu",
+        "personId": "person-abdbd916",
+        "worldPersonId": "person--craigddu--person-abdbd916",
+        "url": ""
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Cenyr-Standardavatare-20261128/craigddu/carys-craigddu.json",
+    "sourceExportedAt": "2026-11-28T16:00:01.000Z",
+    "sourceUpdatedAt": "2026-11-28T16:00:00.000Z",
+    "sourceDocumentIds": [
+      "person--craigddu--person-abdbd916",
+      "person--craigddu--person-abdbd916"
+    ],
+    "contentHash": "750e0e9cbb8e1ad35785172b21b64892a3a6b170de7bb54f471e34e9db7fa150"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "cenyr-family-branches-20261128"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "name": "Carys Craigddu",
+        "title": "",
+        "fraktion": "Haus Craigddu",
+        "role": "",
+        "status": "active",
+        "relevance": "",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+        "currentLocation": "",
+        "origin": "",
+        "plotNode": "",
+        "profileLink": "",
+        "playerOwner": "",
+        "bio": "",
+        "aliases": [],
+        "archived": false,
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-craigddu/person-abdbd916-v1.webp",
+        "emotes": [],
+        "emotesOverride": true,
+        "imageSetSchemaVersion": 1,
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-craigddu/person-abdbd916-v1.webp",
+            "emotes": [],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:00.000Z"
+          }
+        ],
+        "activeImageSetId": "standard",
+        "imageSetsOverride": true,
+        "inventory": null,
+        "biography": null,
+        "identity": {
+          "worldPersonId": "person--craigddu--person-abdbd916"
+        },
+        "genealogy": {
+          "worldPersonId": "person--craigddu--person-abdbd916",
+          "sex": "female",
+          "status": "alive",
+          "birth": "1728",
+          "death": "",
+          "houseId": "house-craigddu",
+          "houseName": "Haus Craigddu",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "sources": [
+            {
+              "familyId": "craigddu",
+              "personId": "person-abdbd916",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-11-28T16:00:00.000Z",
+              "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=craigddu&mode=view&person=person-abdbd916",
+              "fingerprint": "{\"name\":\"Carys Craigddu\",\"title\":\"\",\"birth\":\"1728\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-craigddu\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-craigddu/person-abdbd916-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-28b0e0a3\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--craigddu--person-28b0e0a3\",\"name\":\"Hywel Craigddu\"},{\"personId\":\"person-0774c56b\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--gwniwr--person-cf831497\",\"name\":\"Eleri\"}],\"partners\":[],\"children\":[]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "person-28b0e0a3",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--craigddu--person-28b0e0a3",
+                "name": "Hywel Craigddu"
+              },
+              {
+                "personId": "person-0774c56b",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--gwniwr--person-cf831497",
+                "name": "Eleri"
+              }
+            ],
+            "partners": [],
+            "children": []
+          }
+        },
+        "id": "person--craigddu--person-abdbd916",
+        "gender": "female",
+        "age": 12
+      },
+      {
+        "id": "person--craigddu--person-abdbd916",
+        "name": "Carys Craigddu",
+        "updatedAt": "2026-11-28T16:00:01.000Z",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-craigddu/person-abdbd916-v1.webp",
+            "emotes": [
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-01.webp",
+                "label": "Neutral"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-02.webp",
+                "label": "Freundlich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-03.webp",
+                "label": "Nachdenklich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-04.webp",
+                "label": "Skeptisch"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-05.webp",
+                "label": "Überrascht"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-06.webp",
+                "label": "Genervt"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-07.webp",
+                "label": "Entschlossen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-08.webp",
+                "label": "Verärgert"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-09.webp",
+                "label": "Unsicher"
+              }
+            ],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:01.000Z"
+          }
+        ],
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-01.webp",
+            "label": "Neutral"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-02.webp",
+            "label": "Freundlich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-03.webp",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-04.webp",
+            "label": "Skeptisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-05.webp",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-06.webp",
+            "label": "Genervt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-07.webp",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-08.webp",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-09.webp",
+            "label": "Unsicher"
+          }
+        ],
+        "imageSetSchemaVersion": 1,
+        "activeImageSetId": "standard"
+      }
+    ]
+  },
+  "character": {
+    "name": "Carys Craigddu",
+    "title": "",
+    "fraktion": "Haus Craigddu",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-craigddu/person-abdbd916-v1.webp",
+    "emotes": [
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-01.webp",
+        "label": "Neutral"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-02.webp",
+        "label": "Freundlich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-03.webp",
+        "label": "Nachdenklich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-04.webp",
+        "label": "Skeptisch"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-05.webp",
+        "label": "Überrascht"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-06.webp",
+        "label": "Genervt"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-07.webp",
+        "label": "Entschlossen"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-08.webp",
+        "label": "Verärgert"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-09.webp",
+        "label": "Unsicher"
+      }
+    ],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-craigddu/person-abdbd916-v1.webp",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-01.webp",
+            "label": "Neutral"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-02.webp",
+            "label": "Freundlich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-03.webp",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-04.webp",
+            "label": "Skeptisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-05.webp",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-06.webp",
+            "label": "Genervt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-07.webp",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-08.webp",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/craigddu/carys-craigddu/set-01-v1-09.webp",
+            "label": "Unsicher"
+          }
+        ],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:01.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--craigddu--person-abdbd916"
+    },
+    "genealogy": {
+      "worldPersonId": "person--craigddu--person-abdbd916",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1728",
+      "death": "",
+      "houseId": "house-craigddu",
+      "houseName": "Haus Craigddu",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "craigddu",
+          "personId": "person-abdbd916",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=craigddu&mode=view&person=person-abdbd916",
+          "fingerprint": "{\"name\":\"Carys Craigddu\",\"title\":\"\",\"birth\":\"1728\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-craigddu\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-craigddu/person-abdbd916-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-28b0e0a3\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--craigddu--person-28b0e0a3\",\"name\":\"Hywel Craigddu\"},{\"personId\":\"person-0774c56b\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--gwniwr--person-cf831497\",\"name\":\"Eleri\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "person-28b0e0a3",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--craigddu--person-28b0e0a3",
+            "name": "Hywel Craigddu"
+          },
+          {
+            "personId": "person-0774c56b",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--gwniwr--person-cf831497",
+            "name": "Eleri"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--craigddu--person-abdbd916",
+    "gender": "female",
+    "age": 12
+  }
+}

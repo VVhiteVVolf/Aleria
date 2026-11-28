@@ -1,0 +1,23 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-ysgrif/gwenllian-ysgrif-standard.json",
+  "character": {
+    "id": "person--haus-ysgrif--gwenllian-ysgrif",
+    "name": "Gwenllian Ysgrif",
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-maerllys/gwenllian-ysgrif.png",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "imageSetSchemaVersion": 1,
+    "activeImageSetId": "standard"
+  }
+}

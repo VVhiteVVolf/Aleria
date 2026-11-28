@@ -93,8 +93,8 @@ window.HAEUSER_DATA = {
   },
   "showMotto": false,
   "sections": {
-    "overview": "Haus Tonnarth ist eine bürgerliche Familie aus Gwynthor mit mehreren Seitenlinien. Ihre jüngste Generation gruppiert sich um Llewarch und seine Geschwister. Die Familiengeschichte berührt sowohl die Maerllys als auch das Umfeld der Krummen Kanne und der Tiefenwyrm.",
-    "history": "Idris und Lowri gehören zur ältesten bekannten Generation. Ihr Sohn Cadell ist mit Ceridwen verheiratet und Vater der Geschwister Iorwerth, Llewarch, Gwenllian, Elowen und Rhys. Cadells Bruder Madoc heiratete Rhoswen Maerllys. Aus Gareths früherer Beziehung mit Mair ging Caradog hervor.",
+    "overview": "Gwynthorer Dienerhaus. Die Tonnarth stellen seit Generationen Kammerdiener, Zofen und Bedienstete im Haushalt der Draig.",
+    "history": "Idris und Lowri gehören zur ältesten bekannten Generation. Ihr Sohn Cadell ist mit Ceridwen verheiratet und Vater der Geschwister Iorwerth, Llewarch, Gwenllian, Elowen und Rhys. Cadells Bruder Madoc heiratete Rhoswen Maerllys. Aus Gareths früherer Beziehung mit Mair ging Caradog hervor.\n\nDie Familie stellt den Draig Kammerdiener, Zofen und andere Bedienstete. Cadells Kinder sind in Hauskammer und Wäschekammer tätig. Madoc und Rhoswen haben neben Bryn, Emrys und Aled auch Nereth und Neddian.",
     "traditions": "Besondere Hausbräuche sind bislang nicht überliefert.",
     "knighthood": "Die Familie gehört dem bürgerlichen Stand an. Persönliche Dienststellungen einzelner Angehöriger sind in der Familienakte verzeichnet.",
     "succession": "Der aktuelle Familienkreis und die belegten Verbindungen stehen in der bestehenden Stammbaumakte. Eine nicht überlieferte Erb- oder Amtsfolge wird nicht ergänzt.",
@@ -134,7 +134,7 @@ window.HAEUSER_DATA = {
       "format": "portrait"
     },
     "hof-offices-8": {
-      "src": "../Stammbäume/https://i.imgur.com/LK3q0UI.png",
+      "src": "https://i.imgur.com/LK3q0UI.png",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-tonnarth&mode=view&person=caradog-bastard-tonnarth",
       "alt": "Caradog Tonnarth",
       "format": "portrait"

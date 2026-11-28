@@ -76,6 +76,7 @@
       "documentIds": [
         "XVeiNvgFfsmtomLuIjcA",
         "XVeiNvgFfsmtomLuIjcA",
+        "XVeiNvgFfsmtomLuIjcA",
         "XVeiNvgFfsmtomLuIjcA"
       ],
       "documents": [
@@ -93,6 +94,10 @@
           "documentId": "XVeiNvgFfsmtomLuIjcA",
           "createdAt": "",
           "updatedAt": "2026-11-08T16:10:00.000Z"
+        },
+        {
+          "documentId": "XVeiNvgFfsmtomLuIjcA",
+          "createdAt": ""
         }
       ]
     },
@@ -114,15 +119,16 @@
   },
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
-    "sourceArchive": "Charakter Archiv Exporte/Gwniwr-Maerllys/gwniwr/person-e847aa96.json",
-    "sourceExportedAt": "2026-11-08T16:10:00.000Z",
+    "sourceArchive": "Charakter Archiv Exporte/Cenyr-Familien-20261128/craigddu/person-28b0e0a3-standard.json",
+    "sourceExportedAt": "2026-11-28T16:00:00.000Z",
     "sourceUpdatedAt": "2026-11-08T16:10:00.000Z",
     "sourceDocumentIds": [
       "XVeiNvgFfsmtomLuIjcA",
       "XVeiNvgFfsmtomLuIjcA",
+      "XVeiNvgFfsmtomLuIjcA",
       "XVeiNvgFfsmtomLuIjcA"
     ],
-    "contentHash": "074991eb06fe992cfe574e50e8ad70845c2ed4246e986ac8a83da9213d911a84"
+    "contentHash": "3ab5634d6270b7afc6b07d277f1e4fcdca08a807d96c4a60b2a824f902a74398"
   },
   "local": {
     "notes": "",
@@ -1082,6 +1088,22 @@
             ]
           }
         }
+      },
+      {
+        "id": "XVeiNvgFfsmtomLuIjcA",
+        "name": "Hywel Craigddu",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "https://i.imgur.com/8Y1N3SA.png",
+            "emotes": [],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:00.000Z"
+          }
+        ],
+        "imageSetSchemaVersion": 1,
+        "activeImageSetId": "standard"
       }
     ]
   },
@@ -1725,6 +1747,18 @@
         }
       ],
       "hitpoints": "TP / Zustand"
-    }
+    },
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "https://i.imgur.com/8Y1N3SA.png",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "imageSetSchemaVersion": 1,
+    "activeImageSetId": "standard"
   }
 }

@@ -56,8 +56,8 @@ window.HAEUSER_DATA = {
     "highestTitle": "Bürgerliche Familie",
     "rank": "Bürgerliche Familie",
     "houseType": "Bürgerliches Haus",
-    "seat": "Ziegenhof im Herrschaftsgebiet der Gafyr",
-    "affiliation": "Ziegenzucht und Käserei im Gebiet der Gafyr"
+    "seat": "Gwaulwyn",
+    "affiliation": "Bürgerfamilie aus Gwaulwyn unter Haus Gafyr"
   },
   "hiddenProfileGroups": [
     "military"
@@ -68,15 +68,15 @@ window.HAEUSER_DATA = {
   },
   "showMotto": false,
   "sections": {
-    "overview": "Wohlhabende Bürgerfamilie mit eigenem Ziegenhof und Käserei im Herrschaftsgebiet der Gafyr. Goronvy Caws ist Familienoberhaupt und Käsemeister.",
+    "overview": "Die wohlhabende Bürgerfamilie Caws stammt aus Gwaulwyn im Herrschaftsgebiet der Gafyr und besitzt einen Ziegenhof mit Käserei. Familienoberhaupt und Käsemeister Goronvy Caws ist Bürgermeister von Gwaulwyn.",
     "traditions": "Die Caws gelten als lebensfroh und gastfreundlich. Auch mit dem Erfolg ihrer Käserei sind sie den ländlichen Wurzeln und dem Familienhandwerk verbunden geblieben.",
     "holdings": "Zum Familienbesitz gehören ein eigener Ziegenhof und eine angeschlossene Käserei. Dort ist Bedwyr, Goronvys ältester Sohn, tätig. Der genaue Standort des Hofes ist offen.",
-    "conflictsAlliances": "Ziegenzucht und Käserei im Gebiet der Gafyr.",
+    "conflictsAlliances": "Bürgerfamilie aus Gwaulwyn unter Haus Gafyr.",
     "values": "Familienrezepte, Gastfreundschaft und die Verbundenheit mit dem ländlichen Handwerk prägen das Hausleben.",
     "historicalFigures": "Die Porträts führen zu den Personenakten im Stammbaum.",
-    "history": "Seit Generationen widmen sich die Caws der Ziegenzucht und Käseherstellung. Ihr Ziegenkäse ist über das Herrschaftsgebiet der Gafyr hinaus geschätzt. Die Familie verdankt ihren Wohlstand der handwerklichen Erfahrung und den über Generationen weitergegebenen Rezepten.",
+    "history": "Die Caws stammen wie die Bwach aus Gwaulwyn. Seit Generationen widmen sie sich der Ziegenzucht und Käseherstellung. Ihr Ziegenkäse ist über das Herrschaftsgebiet der Gafyr hinaus geschätzt. Die Familie verdankt ihren Wohlstand der handwerklichen Erfahrung und den über Generationen weitergegebenen Rezepten.",
     "cultureReligion": "Das Siegel zeigt eine Ziege und Käse auf dunkelblauem Grund. In den Porträts ist das Zeichen auch auf der Kleidung der Familie zu sehen.",
-    "court": "Der Käsemeister Goronvy Caws ist Familienoberhaupt. Sein ältester Sohn Bedwyr lebt im Umfeld des Hofes. Morys, sein zweiter Sohn, dient Haus Gafyr als Küchenmeister. Eirwyn ist Bedwyrs Tochter.",
+    "court": "Der Käsemeister Goronvy Caws ist Familienoberhaupt und Bürgermeister von Gwaulwyn. Sein ältester Sohn Bedwyr lebt im Umfeld des Hofes. Morys, sein zweiter Sohn, dient Haus Gafyr als Küchenmeister. Eirwyn ist Bedwyrs Tochter.",
     "familyTree": "Der Stammbaum zeigt die bekannten Angehörigen und die belegten Familienverbindungen. Ältere Generationen bleiben offen."
   },
   "sectionTitles": {
@@ -85,7 +85,7 @@ window.HAEUSER_DATA = {
   },
   "images": {
     "haus-wappen": {
-      "src": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Caws/caws-emblem.jpeg",
+      "src": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Caws/caws-emblem-v2.png",
       "alt": "Wappen von Familie Caws",
       "format": "square"
     },
@@ -141,7 +141,7 @@ window.HAEUSER_DATA = {
         "entries": [
           {
             "name": "Goronvy Caws",
-            "role": "Familienoberhaupt · Käsemeister",
+            "role": "Familienoberhaupt · Käsemeister · Bürgermeister von Gwaulwyn",
             "detail": "",
             "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-caws&mode=view&person=goronvy-caws",
             "imageKey": "hof-heads-1"
@@ -157,9 +157,9 @@ window.HAEUSER_DATA = {
     "entries": [
       {
         "group": "Überlieferte Familienmitglieder",
-        "role": "Familienoberhaupt · Käsemeister",
+        "role": "Familienoberhaupt · Käsemeister · Bürgermeister von Gwaulwyn",
         "name": "Goronvy Caws",
-        "description": "Goronvy Caws führt die Familie und ist Käsemeister. Bedwyr und Morys sind seine Söhne, Eirwyn ist seine Enkelin.",
+        "description": "Goronvy Caws führt die Familie, ist Käsemeister und amtiert als Bürgermeister von Gwaulwyn. Bedwyr und Morys sind seine Söhne, Eirwyn ist seine Enkelin.",
         "imageKey": "haus-figur-1"
       },
       {

@@ -2,7 +2,7 @@ import { MAX_ROLE_BATCH, ROLE_KINDS } from '../../shared/cenyr-administration/of
 import { suitableLocalities } from '../../shared/cenyr-administration/local-offices.mjs';
 import { indexAppointments, locateOfficePosts } from '../../shared/cenyr-administration/office-appointments.mjs';
 import { customKey, migrateFormerPost, migrateStoredPosts } from './draft-post-migration.mjs';
-import { applyPostTitles, importTitleOverrides, MAX_TITLE_LENGTH, updateTitleOverrides, validTitleKeys } from './draft-office-titles.mjs';
+import { applyPostTitles, importTitleOverrides, MAX_TITLE_LENGTH, postTitleKey, updateTitleOverrides, validTitleKeys } from './draft-office-titles.mjs';
 import { applyDraftAuthority, importAuthorityChoices, validateAuthorityChoice } from './draft-local-authority.mjs';
 import { isPersonReference, migrateSharedAssignments, readAssignmentNames, readPreviousOccupants, rememberedPerson, serializeAssignmentNames } from './draft-assignment-references.mjs';
 import { CAMRUISGE_SCOPE } from '../../shared/cenyr-administration/camruisge-plan.mjs';
@@ -76,7 +76,9 @@ export function createAssemblyState(houses, free, { storage, treeCandidates = ne
   let persisted = Boolean(storage);
 
   function allPosts(scope, source) {
-    const posts = new Map(scope.posts);
+    // Keep explicit older edits to a removed optional post actionable.
+    const posts = new Map([...scope.posts].filter(([key, post]) => !post.defaultRemoved
+      || Object.hasOwn(source.assignments, key) || Object.hasOwn(source.titles, postTitleKey(key))));
     for (const key of source.removed) posts.delete(key);
     for (const post of source.posts) {
       const key = customKey(post);
@@ -167,7 +169,8 @@ export function createAssemblyState(houses, free, { storage, treeCandidates = ne
         if (key) assignments.push([key, id]);
       }
       posts.push(...formerPosts.map(post => validatePost(post, scope.plans)));
-      const source = { ...emptyHouse(), posts, removed, applicants, assignments: Object.fromEntries(assignments) };
+      const source = { ...emptyHouse(), posts, removed, applicants, assignments: Object.fromEntries(assignments),
+        titles: input.titles ?? {} };
       const available = allPosts(scope, source);
       source.assignmentNames = readAssignmentNames(input.assignmentNames);
       source.previousOccupants = readPreviousOccupants(input.previousOccupants, source.assignments, available);

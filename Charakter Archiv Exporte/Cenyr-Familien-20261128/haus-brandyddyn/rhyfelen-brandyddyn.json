@@ -1,0 +1,106 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-brandyddyn/rhyfelen-brandyddyn.json",
+  "character": {
+    "name": "Rhyfelen Brândyddyn",
+    "title": "",
+    "fraktion": "Haus Brândyddyn",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-brandyddyn/rhyfelen-brandyddyn-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-brandyddyn/rhyfelen-brandyddyn-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-brandyddyn--rhyfelen-brandyddyn"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-brandyddyn--rhyfelen-brandyddyn",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1704",
+      "death": "",
+      "houseId": "house-brandyddyn",
+      "houseName": "Haus Brândyddyn",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [
+        "Wegverheiratet"
+      ],
+      "sources": [
+        {
+          "familyId": "haus-brandyddyn",
+          "personId": "rhyfelen-brandyddyn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-brandyddyn&mode=view&person=rhyfelen-brandyddyn",
+          "fingerprint": "{\"name\":\"Rhyfelen Brândyddyn\",\"title\":\"\",\"birth\":\"1704\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-brandyddyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brandyddyn/rhyfelen-brandyddyn-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[\"Wegverheiratet\"],\"relationships\":{\"parents\":[{\"personId\":\"eilwarth-brandyddyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brandyddyn--eilwarth-brandyddyn\",\"name\":\"Eilwarth Brândyddyn\"},{\"personId\":\"partner-eilwarth-brandyddyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brandyddyn--partner-eilwarth-brandyddyn\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-rhyfelen-brandyddyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brandyddyn--partner-rhyfelen-brandyddyn\",\"name\":\"Unbekannter Partner\"}],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "eilwarth-brandyddyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-brandyddyn--eilwarth-brandyddyn",
+            "name": "Eilwarth Brândyddyn"
+          },
+          {
+            "personId": "partner-eilwarth-brandyddyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-brandyddyn--partner-eilwarth-brandyddyn",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-rhyfelen-brandyddyn",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-brandyddyn--partner-rhyfelen-brandyddyn",
+            "name": "Unbekannter Partner"
+          }
+        ],
+        "children": []
+      }
+    },
+    "id": "person--haus-brandyddyn--rhyfelen-brandyddyn",
+    "gender": "female",
+    "age": 36
+  }
+}

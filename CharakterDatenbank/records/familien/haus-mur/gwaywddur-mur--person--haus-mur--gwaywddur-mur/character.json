@@ -32,7 +32,7 @@
           "Herrschaft der Gafyr"
         ],
         "url": "",
-        "fingerprint": "{\"name\":\"Gwaywddur Mur\",\"title\":\"Familienoberhaupt · Hauptmann im Dienst des Hauses Gafyr\",\"birth\":\"\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-mur\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-mur/gwaywddur-mur.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[{\"personId\":\"tarian-mur\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-mur--tarian-mur\",\"name\":\"Tarian Mur\"}]}}",
+        "fingerprint": "{\"name\":\"Gwaywddur Mur\",\"title\":\"Familienoberhaupt · Hauptmann im Dienst des Hauses Gafyr\",\"birth\":\"1662?\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-mur\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-mur/gwaywddur-mur.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"planung-mur-gwaywddurs-vater\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-mur--planung-mur-gwaywddurs-vater\",\"name\":\"Rhydar Mur\"},{\"personId\":\"partner-planung-mur-gwaywddurs-vater\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-mur--partner-planung-mur-gwaywddurs-vater\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-gwaywddur-mur\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-mur--partner-gwaywddur-mur\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"tarian-mur\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-mur--tarian-mur\",\"name\":\"Tarian Mur\"},{\"personId\":\"planung-mur-tarians-gefallener-bruder\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-mur--planung-mur-tarians-gefallener-bruder\",\"name\":\"Helwyn Mur\"},{\"personId\":\"planung-mur-tarians-schwester\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-mur--planung-mur-tarians-schwester\",\"name\":\"Cyria Mur\"},{\"personId\":\"planung-mur-tarians-juengerer-bruder\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-mur--planung-mur-tarians-juengerer-bruder\",\"name\":\"Firor Mur\"}]}}",
         "score": 1000
       }
     ],
@@ -79,7 +79,7 @@
     "sourceDocumentIds": [
       "person--haus-mur--gwaywddur-mur"
     ],
-    "contentHash": "7f377451f47ab2acf16d94ad9a35b7ca47fd5bf0aa62ed768c32f2b592099394"
+    "contentHash": "0e5e1fca968b22f4a18fd43668fd06ffa9dff5d60272b3afe7bb2ca61d7bc642"
   },
   "local": {
     "notes": "",
@@ -185,7 +185,7 @@
       "worldPersonId": "person--haus-mur--gwaywddur-mur",
       "sex": "male",
       "status": "alive",
-      "birth": "",
+      "birth": "1662?",
       "death": "",
       "houseId": "house-mur",
       "houseName": "Familie Mur",
@@ -201,12 +201,38 @@
           "importedAt": "2026-11-27T18:12:03Z",
           "lastSyncedAt": "2026-11-27T18:12:03Z",
           "url": "",
-          "fingerprint": "{\"name\":\"Gwaywddur Mur\",\"title\":\"Familienoberhaupt · Hauptmann im Dienst des Hauses Gafyr\",\"birth\":\"\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-mur\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-mur/gwaywddur-mur.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[{\"personId\":\"tarian-mur\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-mur--tarian-mur\",\"name\":\"Tarian Mur\"}]}}"
+          "fingerprint": "{\"name\":\"Gwaywddur Mur\",\"title\":\"Familienoberhaupt · Hauptmann im Dienst des Hauses Gafyr\",\"birth\":\"1662?\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-mur\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-mur/gwaywddur-mur.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"planung-mur-gwaywddurs-vater\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-mur--planung-mur-gwaywddurs-vater\",\"name\":\"Rhydar Mur\"},{\"personId\":\"partner-planung-mur-gwaywddurs-vater\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-mur--partner-planung-mur-gwaywddurs-vater\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-gwaywddur-mur\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-mur--partner-gwaywddur-mur\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"tarian-mur\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-mur--tarian-mur\",\"name\":\"Tarian Mur\"},{\"personId\":\"planung-mur-tarians-gefallener-bruder\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-mur--planung-mur-tarians-gefallener-bruder\",\"name\":\"Helwyn Mur\"},{\"personId\":\"planung-mur-tarians-schwester\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-mur--planung-mur-tarians-schwester\",\"name\":\"Cyria Mur\"},{\"personId\":\"planung-mur-tarians-juengerer-bruder\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-mur--planung-mur-tarians-juengerer-bruder\",\"name\":\"Firor Mur\"}]}}"
         }
       ],
       "relationships": {
-        "parents": [],
-        "partners": [],
+        "parents": [
+          {
+            "personId": "planung-mur-gwaywddurs-vater",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-mur--planung-mur-gwaywddurs-vater",
+            "name": "Rhydar Mur"
+          },
+          {
+            "personId": "partner-planung-mur-gwaywddurs-vater",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-mur--partner-planung-mur-gwaywddurs-vater",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-gwaywddur-mur",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-mur--partner-gwaywddur-mur",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
         "children": [
           {
             "personId": "tarian-mur",
@@ -215,6 +241,30 @@
             "certainty": "confirmed",
             "worldPersonId": "person--haus-mur--tarian-mur",
             "name": "Tarian Mur"
+          },
+          {
+            "personId": "planung-mur-tarians-gefallener-bruder",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-mur--planung-mur-tarians-gefallener-bruder",
+            "name": "Helwyn Mur"
+          },
+          {
+            "personId": "planung-mur-tarians-schwester",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-mur--planung-mur-tarians-schwester",
+            "name": "Cyria Mur"
+          },
+          {
+            "personId": "planung-mur-tarians-juengerer-bruder",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-mur--planung-mur-tarians-juengerer-bruder",
+            "name": "Firor Mur"
           }
         ]
       }

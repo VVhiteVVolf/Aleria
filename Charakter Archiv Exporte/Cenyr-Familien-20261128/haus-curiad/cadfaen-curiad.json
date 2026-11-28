@@ -1,0 +1,113 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-curiad/cadfaen-curiad.json",
+  "character": {
+    "name": "Cadfaen Curiad",
+    "title": "Waffenknecht der Draig",
+    "fraktion": "Haus Curiad",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-curiad/cadfaen-curiad-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-curiad/cadfaen-curiad-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-curiad--cadfaen-curiad"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-curiad--cadfaen-curiad",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1707",
+      "death": "",
+      "houseId": "house-curiad",
+      "houseName": "Haus Curiad",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-curiad",
+          "personId": "cadfaen-curiad",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-curiad&mode=view&person=cadfaen-curiad",
+          "fingerprint": "{\"name\":\"Cadfaen Curiad\",\"title\":\"Waffenknecht der Draig\",\"birth\":\"1707\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-curiad\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-curiad/cadfaen-curiad-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"marared-curiad\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-curiad--marared-curiad\",\"name\":\"Marared Curiad\"},{\"personId\":\"partner-marared-curiad\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-curiad--partner-marared-curiad\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-cadfaen-curiad\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-curiad--partner-cadfaen-curiad\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"melynra-curiad\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-curiad--melynra-curiad\",\"name\":\"Melynra Curiad\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "marared-curiad",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-curiad--marared-curiad",
+            "name": "Marared Curiad"
+          },
+          {
+            "personId": "partner-marared-curiad",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-curiad--partner-marared-curiad",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-cadfaen-curiad",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-curiad--partner-cadfaen-curiad",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "melynra-curiad",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-curiad--melynra-curiad",
+            "name": "Melynra Curiad"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-curiad--cadfaen-curiad",
+    "gender": "male",
+    "age": 33
+  }
+}

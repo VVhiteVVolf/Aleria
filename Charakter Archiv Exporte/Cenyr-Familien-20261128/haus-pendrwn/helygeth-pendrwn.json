@@ -1,0 +1,104 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-pendrwn/helygeth-pendrwn.json",
+  "character": {
+    "name": "Helygeth Pendrwn",
+    "title": "Frühere Händlerin im Vorratsgeschäft",
+    "fraktion": "Haus Pendrwn",
+    "role": "",
+    "status": "dead",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-pendrwn/helygeth-pendrwn-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-pendrwn/helygeth-pendrwn-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-pendrwn--helygeth-pendrwn"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-pendrwn--helygeth-pendrwn",
+      "sex": "female",
+      "status": "dead",
+      "birth": "1658",
+      "death": "1718",
+      "houseId": "house-pendrwn",
+      "houseName": "Haus Pendrwn",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-pendrwn",
+          "personId": "helygeth-pendrwn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-pendrwn&mode=view&person=helygeth-pendrwn",
+          "fingerprint": "{\"name\":\"Helygeth Pendrwn\",\"title\":\"Frühere Händlerin im Vorratsgeschäft\",\"birth\":\"1658\",\"death\":\"1718\",\"sex\":\"female\",\"status\":\"dead\",\"houseId\":\"house-pendrwn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-pendrwn/helygeth-pendrwn-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"haus-pendrwn-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-pendrwn--haus-pendrwn-gruender\",\"name\":\"??? Pendrwn\"},{\"personId\":\"haus-pendrwn-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-pendrwn--haus-pendrwn-gruenderin\",\"name\":\"??? Pendrwn\"}],\"partners\":[{\"personId\":\"partner-helygeth-pendrwn\",\"type\":\"marriage\",\"status\":\"ended\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-pendrwn--partner-helygeth-pendrwn\",\"name\":\"Unbekannter Partner\"}],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "haus-pendrwn-gruender",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-pendrwn--haus-pendrwn-gruender",
+            "name": "??? Pendrwn"
+          },
+          {
+            "personId": "haus-pendrwn-gruenderin",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-pendrwn--haus-pendrwn-gruenderin",
+            "name": "??? Pendrwn"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-helygeth-pendrwn",
+            "type": "marriage",
+            "status": "ended",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-pendrwn--partner-helygeth-pendrwn",
+            "name": "Unbekannter Partner"
+          }
+        ],
+        "children": []
+      }
+    },
+    "id": "person--haus-pendrwn--helygeth-pendrwn",
+    "gender": "female",
+    "age": 60
+  }
+}

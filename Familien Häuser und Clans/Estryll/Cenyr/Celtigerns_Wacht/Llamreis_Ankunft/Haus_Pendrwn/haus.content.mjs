@@ -15,12 +15,12 @@ export const HOUSE_CONTENT = {
   "showMotto": false,
   "prepared": false,
   "registerPage": true,
-  "biographySourceRevision": 4,
+  "biographySourceRevision": 5,
   "biographyIntroTitle": "Über das Haus",
   "biographyHistoryTitle": "Geschichte",
   "biographySummary": {
-    "overview": "Haus Pendrwn ist eine bürgerliche Gwynthorer Familie, deren greifbare Geschichte mit Idwals Generation beginnt. Ein wichtiger Teil ihres heutigen Lebens ist der Gemischtwarenhandel Zum Vollen Korb. Neben dem Familiengeschäft bestehen enge persönliche Verbindungen zu Swyll und Draenmelyn.",
-    "history": "Idwal Pendrwn führt den Vollen Korb zusammen mit seinem ältesten Sohn Cadwgan. Cadwgans Gemahlin Mabli betreut die Tageskasse und den Haushaltsbedarf; Rhun nimmt Waren an und liefert aus, während Tesni verkauft und Bestellungen aufnimmt. Meilyrs Ehe mit Eirwen Swyll führt die jüngere Linie um Emyr fort. Die Generationen vor Idwal sind nicht einzeln bekannt.",
+    "overview": "Gwynthorer Händlerfamilie. Idwals Linie führt den Vollen Korb. Sein jüngerer Bruder Lleueth und dessen Kinder bauen Einkauf, Fracht und Bestellgeschäfte aus.",
+    "history": "Idwal Pendrwn führt den Vollen Korb zusammen mit seinem ältesten Sohn Cadwgan. Cadwgans Gemahlin Mabli betreut die Tageskasse und den Haushaltsbedarf; Rhun nimmt Waren an und liefert aus, während Tesni verkauft und Bestellungen aufnimmt. Meilyrs Ehe mit Eirwen Swyll führt die jüngere Linie um Emyr fort. Die Generationen vor Idwal sind nicht einzeln bekannt.\n\nIdwals Bruder Lleueth ist Emyrs Großonkel. Seine Söhne Saithar und Maelban führen Bestellgeschäfte, Vorratseinkauf und Fracht neben dem Vollen Korb von Idwals Linie. Ihre Kinder nehmen im Kontor und in der Warenannahme erste Aufgaben auf.",
     "character": "Sorgfalt bei Mengen, Rechnungen und Waren bestimmt den Alltag des belegten Familienbetriebs. Andere Angehörige bleiben mit eigenen Lebenswegen Teil des Hauses; aus ihrem Namen folgt keine automatische Mitarbeit im Laden.",
     "holdings": "Der Volle Korb bildet die belegte geschäftliche Grundlage. Das Haus unterhält eine direkte Lieferbeziehung zum Markt der Fortuna. Arbeitsplätze und Lieferverbindungen anderer Angehöriger bedeuten keinen zusätzlichen Familienbesitz.",
     "relations": "Meilyr Pendrwn ist mit Eirwen Swyll verheiratet. Seine Schwester Gwenith heiratete Caradog Draenmelyn. Beide Verbindungen bleiben in den bestehenden Familienakten zusammengeführt."
@@ -102,8 +102,8 @@ export const HOUSE_CONTENT = {
     "enemies": ""
   },
   "sections": {
-    "overview": "Haus Pendrwn ist eine bürgerliche Gwynthorer Familie, deren greifbare Geschichte mit Idwals Generation beginnt. Ein wichtiger Teil ihres heutigen Lebens ist der Gemischtwarenhandel Zum Vollen Korb. Neben dem Familiengeschäft bestehen enge persönliche Verbindungen zu Swyll und Draenmelyn.",
-    "history": "Idwal Pendrwn führt den Vollen Korb zusammen mit seinem ältesten Sohn Cadwgan. Cadwgans Gemahlin Mabli betreut die Tageskasse und den Haushaltsbedarf; Rhun nimmt Waren an und liefert aus, während Tesni verkauft und Bestellungen aufnimmt. Meilyrs Ehe mit Eirwen Swyll führt die jüngere Linie um Emyr fort. Die Generationen vor Idwal sind nicht einzeln bekannt.",
+    "overview": "Gwynthorer Händlerfamilie. Idwals Linie führt den Vollen Korb. Sein jüngerer Bruder Lleueth und dessen Kinder bauen Einkauf, Fracht und Bestellgeschäfte aus.",
+    "history": "Idwal Pendrwn führt den Vollen Korb zusammen mit seinem ältesten Sohn Cadwgan. Cadwgans Gemahlin Mabli betreut die Tageskasse und den Haushaltsbedarf; Rhun nimmt Waren an und liefert aus, während Tesni verkauft und Bestellungen aufnimmt. Meilyrs Ehe mit Eirwen Swyll führt die jüngere Linie um Emyr fort. Die Generationen vor Idwal sind nicht einzeln bekannt.\n\nIdwals Bruder Lleueth ist Emyrs Großonkel. Seine Söhne Saithar und Maelban führen Bestellgeschäfte, Vorratseinkauf und Fracht neben dem Vollen Korb von Idwals Linie. Ihre Kinder nehmen im Kontor und in der Warenannahme erste Aufgaben auf.",
     "traditions": "Besondere Hausbräuche sind bislang nicht überliefert.",
     "knighthood": "Die Familie gehört dem bürgerlichen Stand an. Persönliche Dienststellungen einzelner Angehöriger sind in der Familienakte verzeichnet.",
     "succession": "Der aktuelle Familienkreis und die belegten Verbindungen stehen in der bestehenden Stammbaumakte. Eine nicht überlieferte Erb- oder Amtsfolge wird nicht ergänzt.",
@@ -208,12 +208,13 @@ export const HOUSE_CONTENT = {
   "currentHead": "Idwal Pendrwn",
   "firstHeir": "",
   "headsNote": "Belegte Aufgaben im heutigen Familienkreis; keine erfundene historische Amtsfolge.",
-  "contentVersion": "20261024-housebio-v1",
+  "contentVersion": "20261128-familienzweige",
   "omitMilitaryProfile": true,
   "biographyManagedExternally": false,
   "illustrationCategory": "Bürgerliche Hausdarstellung",
   "biographyPreviousDefaultFingerprints": [
-    "1733:31ecdfef:c2a2641"
+    "1733:31ecdfef:c2a2641",
+    "3425:7021e661:72f2c27"
   ],
   "headsTitle": "Familienführung und Haushalt",
   "officesTitle": "Angehörige und Aufgaben"

@@ -24,7 +24,7 @@ test('both families and counterpart trees remain valid and renderable',()=>{
 test('historical Maerllys origin uses house links without invented ancestors',()=>{
  assert.equal(g.cadetBranches.find(b=>b.targetFamilyId==='haus-maerllys').parentPartnershipId,g.lineage.founderPartnershipId);
  assert.equal(m.lineage.originHouse.targetFamilyId,'gwniwr');assert.equal(m.lineage.originHouse.enabled,true);
- assert.equal(m.persons.length,19);assert.equal(m.timeJumps.length,2);assert.equal(m.extensions.sourceRevision>=10,true);
+ assert.equal(m.persons.length,33);assert.equal(m.timeJumps.length,2);assert.equal(m.extensions.sourceRevision>=10,true);
  assert.deepEqual(g.parentages,original.parentages);
 });
 test('the explicit later origin-house field upgrades saved trees without reopening their genealogy',()=>{
@@ -50,7 +50,7 @@ test('Hywel and Eleri have one world identity across both families and seven chi
 });
 test('all Maerllys named people have portraits and shared people reuse those portraits',async()=>{
  const named=m.persons.filter(p=>!p.name.includes('?')&&!p.name.startsWith('Unbekannt'));
- assert.equal(named.length,16);assert.ok(named.every(p=>p.portrait));
+ assert.equal(named.length,26);assert.ok(named.every(p=>p.portrait));
  for(const p of named){for(const r of FAMILY_REGISTRY.filter(r=>['haus-swyll','haus-ysgrif','haus-falchdyn','haus-tonnarth'].includes(r.id))){
    const other=r.family.persons.find(o=>o.worldPersonId===p.worldPersonId);if(other)assert.equal(other.portrait,p.portrait,p.id);
  }}

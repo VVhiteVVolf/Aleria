@@ -35,7 +35,7 @@ export const HOUSE_BIOGRAPHY = {
     ]
   ],
   "house": {
-    "crestImage": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Macrell/macrell-emblem.jpeg",
+    "crestImage": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Macrell/macrell-emblem-v2.png",
     "sideWidth": 100,
     "connectionPortraitHeight": 80,
     "connectionTextOffset": 0,
@@ -67,7 +67,7 @@ export const HOUSE_BIOGRAPHY = {
     "documentsTitle": "Mehr über das Haus",
     "documents": [
       {
-        "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Macrell/macrell-emblem.jpeg",
+        "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Macrell/macrell-emblem-v2.png",
         "title": "Haus Macrell · vollständige Hausseite",
         "text": "Chronik, Besitz, Wappen und Hof mit verlinkten Portraits.",
         "link": "../Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-macrell"

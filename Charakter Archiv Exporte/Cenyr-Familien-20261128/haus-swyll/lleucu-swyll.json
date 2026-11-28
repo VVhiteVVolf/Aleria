@@ -1,0 +1,112 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-swyll/lleucu-swyll.json",
+  "character": {
+    "name": "Lleucu Swyll",
+    "title": "Reederin · Mitglied des Marktes der Fortuna",
+    "fraktion": "Haus Swyll",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../AleriaAlmanach/assets/gwynthor-erbstreit/portraits/lleucu-swyll.png",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../AleriaAlmanach/assets/gwynthor-erbstreit/portraits/lleucu-swyll.png",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-swyll--lleucu-swyll"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-swyll--lleucu-swyll",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1702",
+      "death": "",
+      "houseId": "house-swyll",
+      "houseName": "Haus Swyll",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-swyll",
+          "personId": "lleucu-swyll",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-swyll&mode=view&person=lleucu-swyll",
+          "fingerprint": "{\"name\":\"Lleucu Swyll\",\"title\":\"Reederin · Mitglied des Marktes der Fortuna\",\"birth\":\"1702\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-swyll\",\"portrait\":\"../AleriaAlmanach/assets/gwynthor-erbstreit/portraits/lleucu-swyll.png\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"emyr-swyll\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-swyll--emyr-swyll\",\"name\":\"Emyr Swyll\"},{\"personId\":\"tegwen-spouse-swyll\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--tegwen-spouse-swyll\",\"name\":\"Tegwen\"}],\"partners\":[{\"personId\":\"gwrgan-cochdon\",\"type\":\"marriage\",\"status\":\"ended\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-cochdon--gwrgan-cochdon\",\"name\":\"Gwrgan Cochdon\"},{\"personId\":\"eifion-twyllod\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-twyllod--eifion-twyllod\",\"name\":\"Eifion Twyllod\"}],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "emyr-swyll",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-swyll--emyr-swyll",
+            "name": "Emyr Swyll"
+          },
+          {
+            "personId": "tegwen-spouse-swyll",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--tegwen-spouse-swyll",
+            "name": "Tegwen"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "gwrgan-cochdon",
+            "type": "marriage",
+            "status": "ended",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-cochdon--gwrgan-cochdon",
+            "name": "Gwrgan Cochdon"
+          },
+          {
+            "personId": "eifion-twyllod",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-twyllod--eifion-twyllod",
+            "name": "Eifion Twyllod"
+          }
+        ],
+        "children": []
+      }
+    },
+    "id": "person--haus-swyll--lleucu-swyll",
+    "gender": "female",
+    "age": 38
+  }
+}

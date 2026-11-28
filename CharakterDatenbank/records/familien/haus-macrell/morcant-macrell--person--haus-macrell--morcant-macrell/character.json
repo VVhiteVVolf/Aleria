@@ -32,7 +32,7 @@
           "Herrschaft der Saethwyr"
         ],
         "url": "",
-        "fingerprint": "{\"name\":\"Morcant Macrell\",\"title\":\"\",\"birth\":\"\",\"death\":\"\",\"sex\":\"male\",\"status\":\"unknown\",\"houseId\":\"house-macrell\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-macrell/morcant-macrell.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[]}}",
+        "fingerprint": "{\"name\":\"Morcant Macrell\",\"title\":\"\",\"birth\":\"1661?\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-macrell\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-macrell/morcant-macrell.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"planung-macrell-morcants-vater\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-macrell--planung-macrell-morcants-vater\",\"name\":\"Gwaedian Macrell\"},{\"personId\":\"partner-planung-macrell-morcants-vater\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-macrell--partner-planung-macrell-morcants-vater\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-morcant-macrell\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-macrell--partner-morcant-macrell\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"madoc-macrell\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-macrell--madoc-macrell\",\"name\":\"Madoc Macrell\"},{\"personId\":\"planung-macrell-madocs-schwester\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-macrell--planung-macrell-madocs-schwester\",\"name\":\"Maelia Macrell\"},{\"personId\":\"planung-macrell-madocs-gefallener-bruder\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-macrell--planung-macrell-madocs-gefallener-bruder\",\"name\":\"Brenyr Macrell\"},{\"personId\":\"planung-macrell-madocs-juengerer-bruder\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-macrell--planung-macrell-madocs-juengerer-bruder\",\"name\":\"Kyror Macrell\"}]}}",
         "score": 1000
       }
     ],
@@ -74,12 +74,12 @@
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
     "sourceArchive": "Charakter Archiv Exporte/Celtigerns Wacht Familien/morcant-macrell.json",
-    "sourceExportedAt": "2026-11-27T18:12:03Z",
+    "sourceExportedAt": "2026-11-27T21:13:02Z",
     "sourceUpdatedAt": "",
     "sourceDocumentIds": [
       "person--haus-macrell--morcant-macrell"
     ],
-    "contentHash": "c8f8763566495f152705c94050110881080e0812f6715aa026ecbc1ec776e740"
+    "contentHash": "7af6a32b43fde6dbb713ec00ea35f5a12392b9119a1f06bd6db0ce565b21cfc8"
   },
   "local": {
     "notes": "",
@@ -96,7 +96,7 @@
         "title": "",
         "gender": "male",
         "portrait": "../Stammbäume/assets/images/portraits/haus-macrell/morcant-macrell.jpeg",
-        "bio": "Morcant ist als Angehöriger des Hauses Macrell überliefert. Ein Amt und seine genaue Stellung in der Familienlinie sind offen.",
+        "bio": "Morcant ist Madocs Vater und Nerys’ Großvater. Sein genaues Amt im Haus Macrell ist offen.",
         "biography": {
           "schema": "aleria.biography-module",
           "schemaVersion": 1,
@@ -114,7 +114,7 @@
           "biography": {
             "portrait": "../Stammbäume/assets/images/portraits/haus-macrell/morcant-macrell.jpeg",
             "biographyTitle": "Biografie",
-            "biographyText": "Morcant ist als Angehöriger des Hauses Macrell überliefert. Ein Amt und seine genaue Stellung in der Familienlinie sind offen.",
+            "biographyText": "Morcant ist Madocs Vater und Nerys’ Großvater. Sein genaues Amt im Haus Macrell ist offen.",
             "documentsTitle": "Stammbaum",
             "documents": [
               {
@@ -141,7 +141,7 @@
     "title": "",
     "gender": "male",
     "portrait": "../Stammbäume/assets/images/portraits/haus-macrell/morcant-macrell.jpeg",
-    "bio": "Morcant ist als Angehöriger des Hauses Macrell überliefert. Ein Amt und seine genaue Stellung in der Familienlinie sind offen.",
+    "bio": "Morcant ist Madocs Vater und Nerys’ Großvater. Sein genaues Amt im Haus Macrell ist offen.",
     "biography": {
       "schema": "aleria.biography-module",
       "schemaVersion": 1,
@@ -159,7 +159,7 @@
       "biography": {
         "portrait": "../Stammbäume/assets/images/portraits/haus-macrell/morcant-macrell.jpeg",
         "biographyTitle": "Biografie",
-        "biographyText": "Morcant ist als Angehöriger des Hauses Macrell überliefert. Ein Amt und seine genaue Stellung in der Familienlinie sind offen.",
+        "biographyText": "Morcant ist Madocs Vater und Nerys’ Großvater. Sein genaues Amt im Haus Macrell ist offen.",
         "documentsTitle": "Stammbaum",
         "documents": [
           {
@@ -176,8 +176,8 @@
     "genealogy": {
       "worldPersonId": "person--haus-macrell--morcant-macrell",
       "sex": "male",
-      "status": "unknown",
-      "birth": "",
+      "status": "alive",
+      "birth": "1661?",
       "death": "",
       "houseId": "house-macrell",
       "houseName": "Haus Macrell",
@@ -190,16 +190,75 @@
           "personId": "morcant-macrell",
           "releaseId": "",
           "publishedAt": "",
-          "importedAt": "2026-11-27T18:12:03Z",
-          "lastSyncedAt": "2026-11-27T18:12:03Z",
+          "importedAt": "2026-11-27T21:13:02Z",
+          "lastSyncedAt": "2026-11-27T21:13:02Z",
           "url": "",
-          "fingerprint": "{\"name\":\"Morcant Macrell\",\"title\":\"\",\"birth\":\"\",\"death\":\"\",\"sex\":\"male\",\"status\":\"unknown\",\"houseId\":\"house-macrell\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-macrell/morcant-macrell.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[]}}"
+          "fingerprint": "{\"name\":\"Morcant Macrell\",\"title\":\"\",\"birth\":\"1661?\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-macrell\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-macrell/morcant-macrell.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"planung-macrell-morcants-vater\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-macrell--planung-macrell-morcants-vater\",\"name\":\"Gwaedian Macrell\"},{\"personId\":\"partner-planung-macrell-morcants-vater\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-macrell--partner-planung-macrell-morcants-vater\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-morcant-macrell\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-macrell--partner-morcant-macrell\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"madoc-macrell\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-macrell--madoc-macrell\",\"name\":\"Madoc Macrell\"},{\"personId\":\"planung-macrell-madocs-schwester\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-macrell--planung-macrell-madocs-schwester\",\"name\":\"Maelia Macrell\"},{\"personId\":\"planung-macrell-madocs-gefallener-bruder\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-macrell--planung-macrell-madocs-gefallener-bruder\",\"name\":\"Brenyr Macrell\"},{\"personId\":\"planung-macrell-madocs-juengerer-bruder\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-macrell--planung-macrell-madocs-juengerer-bruder\",\"name\":\"Kyror Macrell\"}]}}"
         }
       ],
       "relationships": {
-        "parents": [],
-        "partners": [],
-        "children": []
+        "parents": [
+          {
+            "personId": "planung-macrell-morcants-vater",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-macrell--planung-macrell-morcants-vater",
+            "name": "Gwaedian Macrell"
+          },
+          {
+            "personId": "partner-planung-macrell-morcants-vater",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-macrell--partner-planung-macrell-morcants-vater",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-morcant-macrell",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-macrell--partner-morcant-macrell",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "madoc-macrell",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-macrell--madoc-macrell",
+            "name": "Madoc Macrell"
+          },
+          {
+            "personId": "planung-macrell-madocs-schwester",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-macrell--planung-macrell-madocs-schwester",
+            "name": "Maelia Macrell"
+          },
+          {
+            "personId": "planung-macrell-madocs-gefallener-bruder",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-macrell--planung-macrell-madocs-gefallener-bruder",
+            "name": "Brenyr Macrell"
+          },
+          {
+            "personId": "planung-macrell-madocs-juengerer-bruder",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-macrell--planung-macrell-madocs-juengerer-bruder",
+            "name": "Kyror Macrell"
+          }
+        ]
       }
     },
     "archived": false,

@@ -1,0 +1,446 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--haus-swyll--neddeth-swyll",
+  "slug": "neddeth-swyll",
+  "identity": {
+    "name": "Neddeth Swyll",
+    "aliases": [],
+    "worldPersonId": "person--haus-swyll--neddeth-swyll"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-swyll",
+      "label": "Haus Swyll"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-swyll",
+        "familyTitle": "Haus Swyll",
+        "personId": "neddeth-swyll",
+        "worldPersonId": "person--haus-swyll--neddeth-swyll",
+        "houseId": "house-swyll",
+        "houseName": "Haus Swyll",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "",
+        "fingerprint": "{\"name\":\"Neddeth Swyll\",\"title\":\"Früher Hofschreiber\",\"birth\":\"1660\",\"death\":\"1717\",\"sex\":\"male\",\"status\":\"dead\",\"houseId\":\"house-swyll\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-swyll/neddeth-swyll-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"haus-swyll-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-swyll--haus-swyll-gruender\",\"name\":\"??? Swyll\"},{\"personId\":\"haus-swyll-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-swyll--haus-swyll-gruenderin\",\"name\":\"??? Swyll\"}],\"partners\":[],\"children\":[]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [],
+    "legacy": {
+      "tabs": [],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--haus-swyll--neddeth-swyll",
+      "documentIds": [
+        "person--haus-swyll--neddeth-swyll",
+        "person--haus-swyll--neddeth-swyll"
+      ],
+      "documents": [
+        {
+          "documentId": "person--haus-swyll--neddeth-swyll",
+          "createdAt": "2026-11-28T16:00:00.000Z",
+          "updatedAt": "2026-11-28T16:00:00.000Z"
+        },
+        {
+          "documentId": "person--haus-swyll--neddeth-swyll",
+          "createdAt": "",
+          "updatedAt": "2026-11-28T16:00:01.000Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-swyll",
+        "personId": "neddeth-swyll",
+        "worldPersonId": "person--haus-swyll--neddeth-swyll",
+        "url": ""
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Cenyr-Standardavatare-20261128/haus-swyll/neddeth-swyll.json",
+    "sourceExportedAt": "2026-11-28T16:00:01.000Z",
+    "sourceUpdatedAt": "2026-11-28T16:00:00.000Z",
+    "sourceDocumentIds": [
+      "person--haus-swyll--neddeth-swyll",
+      "person--haus-swyll--neddeth-swyll"
+    ],
+    "contentHash": "938b1ce855ed72fb54ffe74cadbc8bcbf57d243ac35fb5fc8fe4e2deb70a9702"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "cenyr-family-branches-20261128"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "name": "Neddeth Swyll",
+        "title": "Früher Hofschreiber",
+        "fraktion": "Haus Swyll",
+        "role": "",
+        "status": "dead",
+        "relevance": "",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+        "currentLocation": "",
+        "origin": "",
+        "plotNode": "",
+        "profileLink": "",
+        "playerOwner": "",
+        "bio": "",
+        "aliases": [],
+        "archived": false,
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-swyll/neddeth-swyll-v1.webp",
+        "emotes": [],
+        "emotesOverride": true,
+        "imageSetSchemaVersion": 1,
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-swyll/neddeth-swyll-v1.webp",
+            "emotes": [],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:00.000Z"
+          }
+        ],
+        "activeImageSetId": "standard",
+        "imageSetsOverride": true,
+        "inventory": null,
+        "biography": null,
+        "identity": {
+          "worldPersonId": "person--haus-swyll--neddeth-swyll"
+        },
+        "genealogy": {
+          "worldPersonId": "person--haus-swyll--neddeth-swyll",
+          "sex": "male",
+          "status": "dead",
+          "birth": "1660",
+          "death": "1717",
+          "houseId": "house-swyll",
+          "houseName": "Haus Swyll",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "sources": [
+            {
+              "familyId": "haus-swyll",
+              "personId": "neddeth-swyll",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-11-28T16:00:00.000Z",
+              "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-swyll&mode=view&person=neddeth-swyll",
+              "fingerprint": "{\"name\":\"Neddeth Swyll\",\"title\":\"Früher Hofschreiber\",\"birth\":\"1660\",\"death\":\"1717\",\"sex\":\"male\",\"status\":\"dead\",\"houseId\":\"house-swyll\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-swyll/neddeth-swyll-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"haus-swyll-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-swyll--haus-swyll-gruender\",\"name\":\"??? Swyll\"},{\"personId\":\"haus-swyll-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-swyll--haus-swyll-gruenderin\",\"name\":\"??? Swyll\"}],\"partners\":[],\"children\":[]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "haus-swyll-gruender",
+                "type": "claimed",
+                "legitimacy": "unknown",
+                "certainty": "unknown",
+                "worldPersonId": "person--haus-swyll--haus-swyll-gruender",
+                "name": "??? Swyll"
+              },
+              {
+                "personId": "haus-swyll-gruenderin",
+                "type": "claimed",
+                "legitimacy": "unknown",
+                "certainty": "unknown",
+                "worldPersonId": "person--haus-swyll--haus-swyll-gruenderin",
+                "name": "??? Swyll"
+              }
+            ],
+            "partners": [],
+            "children": []
+          }
+        },
+        "id": "person--haus-swyll--neddeth-swyll",
+        "gender": "male",
+        "age": 57
+      },
+      {
+        "id": "person--haus-swyll--neddeth-swyll",
+        "name": "Neddeth Swyll",
+        "updatedAt": "2026-11-28T16:00:01.000Z",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-swyll/neddeth-swyll-v1.webp",
+            "emotes": [
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-01.webp",
+                "label": "Neutral"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-02.webp",
+                "label": "Freundlich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-03.webp",
+                "label": "Nachdenklich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-04.webp",
+                "label": "Skeptisch"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-05.webp",
+                "label": "Überrascht"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-06.webp",
+                "label": "Genervt"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-07.webp",
+                "label": "Entschlossen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-08.webp",
+                "label": "Verärgert"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-09.webp",
+                "label": "Unsicher"
+              }
+            ],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:01.000Z"
+          }
+        ],
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-01.webp",
+            "label": "Neutral"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-02.webp",
+            "label": "Freundlich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-03.webp",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-04.webp",
+            "label": "Skeptisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-05.webp",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-06.webp",
+            "label": "Genervt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-07.webp",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-08.webp",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-09.webp",
+            "label": "Unsicher"
+          }
+        ],
+        "imageSetSchemaVersion": 1,
+        "activeImageSetId": "standard"
+      }
+    ]
+  },
+  "character": {
+    "name": "Neddeth Swyll",
+    "title": "Früher Hofschreiber",
+    "fraktion": "Haus Swyll",
+    "role": "",
+    "status": "dead",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-swyll/neddeth-swyll-v1.webp",
+    "emotes": [
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-01.webp",
+        "label": "Neutral"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-02.webp",
+        "label": "Freundlich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-03.webp",
+        "label": "Nachdenklich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-04.webp",
+        "label": "Skeptisch"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-05.webp",
+        "label": "Überrascht"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-06.webp",
+        "label": "Genervt"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-07.webp",
+        "label": "Entschlossen"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-08.webp",
+        "label": "Verärgert"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-09.webp",
+        "label": "Unsicher"
+      }
+    ],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-swyll/neddeth-swyll-v1.webp",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-01.webp",
+            "label": "Neutral"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-02.webp",
+            "label": "Freundlich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-03.webp",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-04.webp",
+            "label": "Skeptisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-05.webp",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-06.webp",
+            "label": "Genervt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-07.webp",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-08.webp",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-swyll/neddeth-swyll/set-01-v1-09.webp",
+            "label": "Unsicher"
+          }
+        ],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:01.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-swyll--neddeth-swyll"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-swyll--neddeth-swyll",
+      "sex": "male",
+      "status": "dead",
+      "birth": "1660",
+      "death": "1717",
+      "houseId": "house-swyll",
+      "houseName": "Haus Swyll",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-swyll",
+          "personId": "neddeth-swyll",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-swyll&mode=view&person=neddeth-swyll",
+          "fingerprint": "{\"name\":\"Neddeth Swyll\",\"title\":\"Früher Hofschreiber\",\"birth\":\"1660\",\"death\":\"1717\",\"sex\":\"male\",\"status\":\"dead\",\"houseId\":\"house-swyll\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-swyll/neddeth-swyll-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"haus-swyll-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-swyll--haus-swyll-gruender\",\"name\":\"??? Swyll\"},{\"personId\":\"haus-swyll-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-swyll--haus-swyll-gruenderin\",\"name\":\"??? Swyll\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "haus-swyll-gruender",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-swyll--haus-swyll-gruender",
+            "name": "??? Swyll"
+          },
+          {
+            "personId": "haus-swyll-gruenderin",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-swyll--haus-swyll-gruenderin",
+            "name": "??? Swyll"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--haus-swyll--neddeth-swyll",
+    "gender": "male",
+    "age": 57
+  }
+}

@@ -53,13 +53,16 @@ export function officialRole(slot, source = {}, cast = true, scopeId) {
 export function officialGroups(plan, originalGroups = [], roleFor = officialRole) {
   const originals = new Map(originalGroups.map(group => [group.id, group]));
   const roles = new Map(originalGroups.flatMap(group => group.roles).map(role => [role.id, role]));
-  const mapped = plan.sections.filter(section => section.slots.length).map((section, index) => ({
+  const sections = plan.sections.map(section => ({
+    ...section, slots: section.slots.filter(slot => !slot.defaultRemoved),
+  })).filter(section => section.slots.length);
+  const mapped = sections.map((section, index) => ({
     id: section.id || geographicKey(section.title) || `section-${index + 1}`,
     title: section.title, description: section.description, icon: section.icon,
     kind: section.core ? 'core' : originals.get(section.id)?.kind || (/Adjutant|Kanzlei/u.test(section.title) ? 'adjutant' : 'service'),
     roles: section.slots.map(slot => roleFor(slot, roles.get(slot.id))),
   }));
-  const remaining = plan.slots.filter(slot => slot.kind && !slot.placement);
+  const remaining = plan.slots.filter(slot => slot.kind && !slot.placement && !slot.defaultRemoved);
   return mapped.concat(LOWER_ROLE_KINDS.flatMap(kind => {
     const slots = remaining.filter(slot => slot.kind === kind);
     return slots.length ? [{

@@ -93,8 +93,8 @@ window.HAEUSER_DATA = {
   },
   "showMotto": false,
   "sections": {
-    "overview": "Die Draenmelyn gehören zu den kleinen Bürgerfamilien Gwynthors. Seit Generationen stehen ihre Angehörigen als Diener und Bedienstete im Haushalt der Draigs. Ihre Stellung beruht auf diesem persönlichen Dienst, nicht auf einem eigenen Adelstitel.",
-    "history": "Ifor und Nest, später Afan und Elen sowie Meurig und Catrin gehören zu den überlieferten Generationen. Der Dienst im Grafenhaushalt setzt sich bis zu Taliesin, Myfanwy und deren Geschwistern fort. Caradog schlug als Söldner einen anderen Weg ein; seine Ehe mit Gwenith Pendrwn verband die Familie mit den Pendrwn.",
+    "overview": "Gwynthorer Dienerhaus im Dienst der Draig. Ifor ist Untervogt und sein Vetter Helar Registermeister der Vogtei. Die jüngeren Linien stellen Kammerdiener, Zofen und Bedienstete.",
+    "history": "Ifor und Nest, später Afan und Elen sowie Meurig und Catrin gehören zu den überlieferten Generationen. Der Dienst im Grafenhaushalt setzt sich bis zu Taliesin, Myfanwy und deren Geschwistern fort. Caradog schlug als Söldner einen anderen Weg ein; seine Ehe mit Gwenith Pendrwn verband die Familie mit den Pendrwn.\n\nIfor ist Untervogt des Hauses Draig. Sein Vetter Helar betreut als Registermeister die Güter- und Rechtsbücher der Vogtei. Die Kinder beider Linien arbeiten als Zofen, Kammerdiener und Bedienstete im Haushalt der Draig.",
     "traditions": "Besondere Hausbräuche sind bislang nicht überliefert.",
     "knighthood": "Die Familie gehört dem bürgerlichen Stand an. Persönliche Dienststellungen einzelner Angehöriger sind in der Familienakte verzeichnet.",
     "succession": "Der aktuelle Familienkreis und die belegten Verbindungen stehen in der bestehenden Stammbaumakte. Eine nicht überlieferte Erb- oder Amtsfolge wird nicht ergänzt.",
@@ -127,14 +127,26 @@ window.HAEUSER_DATA = {
       "alt": "Herrschaftsbanner von Celtigerns Wacht",
       "format": "square"
     },
-    "hof-offices-7": {
+    "hof-heads-1": {
+      "src": "../AleriaAlmanach/assets/biographies/patrick-20261103/originals/ifor-draenmelyn.png",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-draenmelyn&mode=view&person=ifor-draenmelyn",
+      "alt": "Ifor Draenmelyn",
+      "format": "portrait"
+    },
+    "hof-offices-1": {
+      "src": "../Stammbäume/assets/images/portraits/haus-draenmelyn/helar-draenmelyn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-draenmelyn&mode=view&person=helar-draenmelyn",
+      "alt": "Helar Draenmelyn",
+      "format": "portrait"
+    },
+    "hof-offices-8": {
       "src": "../Stammbäume/assets/images/portraits/haus-pendrwn/gwenith-pendrwn.png",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-draenmelyn&mode=view&person=gwenith-pendrwn",
       "alt": "Gwenith Pendrwn",
       "format": "portrait"
     },
-    "hof-offices-8": {
-      "src": "../Stammbäume/https://i.imgur.com/cyJqlDG.png",
+    "hof-offices-9": {
+      "src": "https://i.imgur.com/cyJqlDG.png",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-draenmelyn&mode=view&person=rhiannon-draenmelyn",
       "alt": "Rhiannon Draenmelyn",
       "format": "portrait"
@@ -149,10 +161,10 @@ window.HAEUSER_DATA = {
         "entries": [
           {
             "name": "Ifor Draenmelyn",
-            "role": "Altgedienter Hausdiener der Draigs",
-            "detail": "Altgedienter Hausdiener der Draigs",
+            "role": "Untervogt des Hauses Draig",
+            "detail": "Vertritt den Vogt in den ihm übertragenen Angelegenheiten.",
             "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-draenmelyn&mode=view&person=ifor-draenmelyn",
-            "imageKey": ""
+            "imageKey": "hof-heads-1"
           }
         ]
       },
@@ -160,6 +172,13 @@ window.HAEUSER_DATA = {
         "id": "offices",
         "title": "Angehörige und Aufgaben",
         "entries": [
+          {
+            "name": "Helar Draenmelyn",
+            "role": "Registermeister der Vogtei",
+            "detail": "Führt die Güter-, Rechts- und Auftragsregister unter dem Vogt des Hauses Draig.",
+            "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-draenmelyn&mode=view&person=helar-draenmelyn",
+            "imageKey": "hof-offices-1"
+          },
           {
             "name": "Nest",
             "role": "Altgediente Bedienstete im Draig-Haushalt",
@@ -207,14 +226,14 @@ window.HAEUSER_DATA = {
             "role": "Tante Emyr Pendrwns",
             "detail": "Tante Emyr Pendrwns",
             "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-draenmelyn&mode=view&person=gwenith-pendrwn",
-            "imageKey": "hof-offices-7"
+            "imageKey": "hof-offices-8"
           },
           {
             "name": "Rhiannon Draenmelyn",
             "role": "Bedienstete des Hauses Draig",
             "detail": "Bedienstete des Hauses Draig",
             "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-draenmelyn&mode=view&person=rhiannon-draenmelyn",
-            "imageKey": "hof-offices-8"
+            "imageKey": "hof-offices-9"
           }
         ]
       }

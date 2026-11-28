@@ -1,0 +1,145 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-coeddu/maelyr-coeddu.json",
+  "character": {
+    "name": "Maelyr Coeddu",
+    "title": "Waffenschmied",
+    "fraktion": "Haus Coeddu",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-coeddu/maelyr-coeddu-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-coeddu/maelyr-coeddu-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-coeddu--maelyr-coeddu"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-coeddu--maelyr-coeddu",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1694",
+      "death": "",
+      "houseId": "house-coeddu",
+      "houseName": "Haus Coeddu",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-coeddu",
+          "personId": "maelyr-coeddu",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-coeddu&mode=view&person=maelyr-coeddu",
+          "fingerprint": "{\"name\":\"Maelyr Coeddu\",\"title\":\"Waffenschmied\",\"birth\":\"1694\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-coeddu\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-coeddu/maelyr-coeddu-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"dyrban-coeddu\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-coeddu--dyrban-coeddu\",\"name\":\"Dyrban Coeddu\"},{\"personId\":\"partner-dyrban-coeddu\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-coeddu--partner-dyrban-coeddu\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-maelyr-coeddu\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-coeddu--partner-maelyr-coeddu\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"ellwen-coeddu\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-coeddu--ellwen-coeddu\",\"name\":\"Ellwen Coeddu\"},{\"personId\":\"cyrban-coeddu\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-coeddu--cyrban-coeddu\",\"name\":\"Cyrban Coeddu\"},{\"personId\":\"saireth-coeddu\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-coeddu--saireth-coeddu\",\"name\":\"Saireth Coeddu\"},{\"personId\":\"thalban-coeddu\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-coeddu--thalban-coeddu\",\"name\":\"Thalban Coeddu\"},{\"personId\":\"dynwen-coeddu\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-coeddu--dynwen-coeddu\",\"name\":\"Dynwen Coeddu\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "dyrban-coeddu",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-coeddu--dyrban-coeddu",
+            "name": "Dyrban Coeddu"
+          },
+          {
+            "personId": "partner-dyrban-coeddu",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-coeddu--partner-dyrban-coeddu",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-maelyr-coeddu",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-coeddu--partner-maelyr-coeddu",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "ellwen-coeddu",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-coeddu--ellwen-coeddu",
+            "name": "Ellwen Coeddu"
+          },
+          {
+            "personId": "cyrban-coeddu",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-coeddu--cyrban-coeddu",
+            "name": "Cyrban Coeddu"
+          },
+          {
+            "personId": "saireth-coeddu",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-coeddu--saireth-coeddu",
+            "name": "Saireth Coeddu"
+          },
+          {
+            "personId": "thalban-coeddu",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-coeddu--thalban-coeddu",
+            "name": "Thalban Coeddu"
+          },
+          {
+            "personId": "dynwen-coeddu",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-coeddu--dynwen-coeddu",
+            "name": "Dynwen Coeddu"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-coeddu--maelyr-coeddu",
+    "gender": "male",
+    "age": 46
+  }
+}

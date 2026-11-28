@@ -1,0 +1,113 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-braglas/thaleth-braglas.json",
+  "character": {
+    "name": "Thaleth Braglas",
+    "title": "Meister für Fassreifen und Gebinde",
+    "fraktion": "Haus Braglas",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-braglas/thaleth-braglas-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-braglas/thaleth-braglas-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-braglas--thaleth-braglas"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-braglas--thaleth-braglas",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1698",
+      "death": "",
+      "houseId": "house-braglas",
+      "houseName": "Haus Braglas",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-braglas",
+          "personId": "thaleth-braglas",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-braglas&mode=view&person=thaleth-braglas",
+          "fingerprint": "{\"name\":\"Thaleth Braglas\",\"title\":\"Meister für Fassreifen und Gebinde\",\"birth\":\"1698\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-braglas\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-braglas/thaleth-braglas-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"iwrban-braglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-braglas--iwrban-braglas\",\"name\":\"Iwrban Braglas\"},{\"personId\":\"partner-iwrban-braglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-braglas--partner-iwrban-braglas\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-thaleth-braglas\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-braglas--partner-thaleth-braglas\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"dyran-braglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-braglas--dyran-braglas\",\"name\":\"Dyran Braglas\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "iwrban-braglas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-braglas--iwrban-braglas",
+            "name": "Iwrban Braglas"
+          },
+          {
+            "personId": "partner-iwrban-braglas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-braglas--partner-iwrban-braglas",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-thaleth-braglas",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-braglas--partner-thaleth-braglas",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "dyran-braglas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-braglas--dyran-braglas",
+            "name": "Dyran Braglas"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-braglas--thaleth-braglas",
+    "gender": "male",
+    "age": 42
+  }
+}

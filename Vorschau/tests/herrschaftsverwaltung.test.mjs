@@ -21,6 +21,7 @@ import { OFFICE_CAST } from '../../shared/cenyr-administration/office-cast.gener
 import { locateOfficePosts, officePlanPath } from '../../shared/cenyr-administration/office-appointments.mjs';
 import { settlementDefinition } from '../../shared/cenyr-administration/settlement-government.mjs';
 import { buildSettlementOfficePlans } from '../../shared/cenyr-administration/settlement-plans.mjs';
+import { reviewedStaff } from '../Herrschaftsverwaltung/scripts/celtigerns-wacht-staff.mjs';
 
 const roster = JSON.parse(await readFile(new URL('../Herrschaftsverwaltung/roster.generated.json', import.meta.url), 'utf8'));
 const houses = roster.houses.map(house => ({ ...house, plans: buildOfficePlans(house) }));
@@ -91,7 +92,7 @@ test('county leadership and the cathedral preserve their original offices and kn
 });
 
 test('localities govern the exact number of deacons, judges, rent masters and cell leaders', () => {
-  const deacons = { saethwyr: 4, gafyr: 5, wyrm: 4, draig: 3, 'arthus-streben': 11, 'gwendolyns-ufer': 11, 'rhonwens-traenen': 9 };
+  const deacons = { saethwyr: 5, gafyr: 5, wyrm: 4, draig: 3, 'arthus-streben': 11, 'gwendolyns-ufer': 11, 'rhonwens-traenen': 9 };
   for (const house of houses) {
     assert.equal(house.plans.klerus.localities.length, deacons[house.id]);
     for (const area of ['gerichtsbarkeit', 'finanzen', 'spionage']) {
@@ -270,6 +271,7 @@ test('Gafyr und Saethwyr haben ihre neuen Familien als Bewerber und belegte Hofd
     ['gafyr', 'hof/zofe', 'Luned Gofal'],
     ['gafyr', 'hof-vogt/zofenstelle', 'Eluned Gofal'],
     ['gafyr', 'hof/kueche', 'Morys Caws'],
+    ['gafyr', 'hof/vogt', 'Mared Gofal'],
     ['saethwyr', 'hof/vogt', 'Merfyn Penwaig'],
   ]) {
     assert.equal(draft.positions(scope).get(key).occupant, idFor(name), name);
@@ -281,12 +283,82 @@ test('Gafyr und Saethwyr haben ihre neuen Familien als Bewerber und belegte Hofd
     .filter(template => template.id === 'r-zofenstelle');
   assert.deepEqual(maidTemplates.map(template => template.title), ['Zofe']);
   assert.equal(people.get(idFor('Merfyn Penwaig')).age, 99);
-  assert.equal(draft.positions('gafyr').get('hof/vogt').occupant, null);
   assert.equal(houses.find(house => house.id === 'gafyr').candidates.find(row => row.id === idFor('Mared Gofal')).kind, 'family');
-  draft.assign('gafyr', 'hof/vogt', idFor('Mared Gofal'));
-  assert.equal(draft.positions('gafyr').get('hof/vogt').occupant, idFor('Mared Gofal'));
   assert.match(saethwyr.candidates.find(row => row.id === idFor('Nerys Macrell')).detail, /Arian Saethwyr/);
   assert(!saethwyr.staff.some(row => row.holder === idFor('Nerys Macrell')));
+});
+
+test('Der Lehenswart Ruprecht von Hochreuth und Bürgermeister Goronvy Caws haben getrennte Ämter in Gwaulwyn', () => {
+  const gafyr = houses.find(house => house.id === 'gafyr');
+  const id = idFor('Ruprecht von Hochreuth');
+  assert.equal(id, 'person--haus-von-hochreuth--ruprecht-von-hochreuth');
+  const contact = gafyr.contacts.find(row => row.seat === 'Gwaulwyn' && row.title === 'Lehenswart');
+  assert.equal(contact.id, id);
+  assert.equal(gafyr.plans['ortsrat-gwaulwyn'].head.holder, id);
+  assert.equal(gafyr.plans['ortsrat-gwaulwyn'].head.title, 'Lehenswart von Gwaulwyn');
+  const draft = createAssemblyState(houses, roster.free);
+  assert.equal(draft.positions('gafyr').get(lehenswartKey('Gwaulwyn')).occupant, id);
+  const mayor = gafyr.contacts.find(row => row.seat === 'Gwaulwyn' && row.title === 'Bürgermeister');
+  assert.equal(mayor.id, idFor('Goronvy Caws'));
+  assert.match(mayor.note, /früher unter Haus Bwach/);
+  assert.equal(draft.positions('gafyr').get('ortsrat-gwaulwyn/buergermeister').occupant, mayor.id);
+  const native = buildOfficePlans(OFFICE_CAST.houses.find(house => house.id === 'gafyr'))['ortsrat-gwaulwyn'];
+  assert.equal(native.head.holder, id);
+  assert.equal(native.slots.find(post => post.key === 'ortsrat-gwaulwyn/buergermeister').holder, mayor.id);
+});
+
+test('Die neuen Besetzungen sind in Werkstatt und regulären Amtsplänen wirksam', () => {
+  const state = createAssemblyState(houses, roster.free);
+  const native = new Map(OFFICE_CAST.houses.map(house => [house.id, locateOfficePosts(buildOfficePlans(house))]));
+  const officialPeople = new Set(OFFICE_CAST.people.map(person => person.id));
+  for (const [scope, { assignments, removed = [] }] of Object.entries(reviewedStaff)) {
+    const positions = state.positions(scope);
+    for (const [key, id] of Object.entries(assignments)) {
+      assert.equal(positions.get(key).occupant, id, key);
+      assert.equal(native.get(scope).get(key).post.holder, id, key);
+      assert(officialPeople.has(id), id);
+    }
+    for (const key of removed) {
+      assert(!positions.has(key), key);
+      assert(native.get(scope).get(key).post.defaultRemoved, key);
+    }
+  }
+  for (const [scope, key, name] of [
+    ['saethwyr', 'lehenswarte/lehenswart-glastraeth', 'Morgaine Chwedonol'],
+    ['wyrm', 'finanzen/leitung', 'Mabil Sgwarnog'],
+    ['wyrm', 'finanzen/vorraete', 'Sorcha Wyrm'],
+    ['draig', 'lehenswarte/lehenswart-mwynfaen', 'Hrolf Wolfshorn'],
+  ]) {
+    assert.equal(state.positions(scope).get(key).occupant, idFor(name));
+    assert.equal(native.get(scope).get(key).post.holder, idFor(name));
+  }
+  assert.equal(state.positions('saethwyr').get('spionage/leitung').occupant, null);
+  assert(saethwyr.candidates.some(candidate => candidate.id === idFor('Arawn')));
+  const military = officialCouncil('herrschaft-gafyr', 'militaer');
+  assert(!military.groups.flatMap(group => group.roles).some(role => role.id === 'wachoffizier'));
+});
+
+test('Ein älterer Entwurf kann die gestrichenen Zusatzstellen weiterhin bearbeiten', () => {
+  const state = createAssemblyState(houses, roster.free);
+  const old = JSON.parse(state.serialize());
+  old.houses.gafyr.assignments['militaer/wachoffizier'] = idFor('Rhyderch Tlawd');
+  old.houses.draig.titles[postTitleKey('diplomatie/grenzgesandter')] = 'Gesandter am Grenzweg';
+  state.importDraft(JSON.stringify(old));
+  assert.equal(state.positions('gafyr').get('militaer/wachoffizier').occupant, idFor('Rhyderch Tlawd'));
+  assert.equal(state.positions('draig').get('diplomatie/grenzgesandter').title, 'Gesandter am Grenzweg');
+});
+
+test('Caer Gwaunhir nutzt als Burgsiedlung die bestehenden Amtskennungen', () => {
+  const name = 'Caer Gwaunhir';
+  const key = lehenswartKey(name);
+  assert.equal(key, lehenswartKey('Tŵr Gwaunhir'));
+  assert.deepEqual(saethwyr.places.find(place => place.name === name), { name, type: 'Burgsiedlung' });
+  const local = saethwyr.plans['ortsrat-twrgwaunhir'];
+  assert.equal(local.head.key, key);
+  assert.equal(local.head.title, 'Lehenswart von Caer Gwaunhir');
+  assert.equal(local.head.authority.role, 'lehenswart');
+  assert.equal(saethwyr.plans.militaer.slots.find(post => post.key === 'militaer/wacht-gwaunhir').title, 'Hauptmann der Wache von Caer Gwaunhir');
+  assert(saethwyr.plans.klerus.slots.some(post => post.title === 'Diakon von Caer Gwaunhir'));
 });
 
 test('appointing a councillor changes only the chosen post and supports undo and voluntary release', () => {
@@ -734,7 +806,7 @@ test('v5 imports preserve former armory assignments and release the removed lady
   const saved = old.houses.saethwyr;
   saved.posts.push({ area: 'hof-hofdame', id: 'old-page', kind: 'service', title: 'Page der Hofdame', description: '', templateId: 'r-gehilfe' });
   Object.assign(saved.assignments, { 'hof-waffen/gehilfe': imogen,
-    'hof-hofdame/gehilfe-2': shadow, 'hof-hofdame/extra-old-page': idFor('Arian Saethwyr') });
+    'hof-hofdame/gehilfe-2': idFor('Anwyll Saethwyr'), 'hof-hofdame/extra-old-page': idFor('Arian Saethwyr') });
   draft.importDraft(JSON.stringify(old));
   const positions = draft.positions('saethwyr');
   assert.equal(positions.get('hof-waffen/extra-alt-gehilfe').occupant, imogen);

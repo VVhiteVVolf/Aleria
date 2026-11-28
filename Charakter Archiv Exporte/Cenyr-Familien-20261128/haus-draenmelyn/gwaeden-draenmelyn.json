@@ -1,0 +1,137 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-draenmelyn/gwaeden-draenmelyn.json",
+  "character": {
+    "name": "Gwaeden Draenmelyn",
+    "title": "Kammerdiener des Hauses Draig",
+    "fraktion": "Haus Draenmelyn",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-draenmelyn/gwaeden-draenmelyn-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-draenmelyn/gwaeden-draenmelyn-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-draenmelyn--gwaeden-draenmelyn"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-draenmelyn--gwaeden-draenmelyn",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1695",
+      "death": "",
+      "houseId": "house-draenmelyn",
+      "houseName": "Haus Draenmelyn",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-draenmelyn",
+          "personId": "gwaeden-draenmelyn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-draenmelyn&mode=view&person=gwaeden-draenmelyn",
+          "fingerprint": "{\"name\":\"Gwaeden Draenmelyn\",\"title\":\"Kammerdiener des Hauses Draig\",\"birth\":\"1695\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-draenmelyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-draenmelyn/gwaeden-draenmelyn-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"helar-draenmelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--helar-draenmelyn\",\"name\":\"Helar Draenmelyn\"},{\"personId\":\"partner-helar-draenmelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--partner-helar-draenmelyn\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-gwaeden-draenmelyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--partner-gwaeden-draenmelyn\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"lleirena-draenmelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--lleirena-draenmelyn\",\"name\":\"Lleirena Draenmelyn\"},{\"personId\":\"saithen-draenmelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--saithen-draenmelyn\",\"name\":\"Saithen Draenmelyn\"},{\"personId\":\"cyrin-draenmelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--cyrin-draenmelyn\",\"name\":\"Cyrin Draenmelyn\"},{\"personId\":\"peran-draenmelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--peran-draenmelyn\",\"name\":\"Peran Draenmelyn\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "helar-draenmelyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-draenmelyn--helar-draenmelyn",
+            "name": "Helar Draenmelyn"
+          },
+          {
+            "personId": "partner-helar-draenmelyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-draenmelyn--partner-helar-draenmelyn",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-gwaeden-draenmelyn",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-draenmelyn--partner-gwaeden-draenmelyn",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "lleirena-draenmelyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-draenmelyn--lleirena-draenmelyn",
+            "name": "Lleirena Draenmelyn"
+          },
+          {
+            "personId": "saithen-draenmelyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-draenmelyn--saithen-draenmelyn",
+            "name": "Saithen Draenmelyn"
+          },
+          {
+            "personId": "cyrin-draenmelyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-draenmelyn--cyrin-draenmelyn",
+            "name": "Cyrin Draenmelyn"
+          },
+          {
+            "personId": "peran-draenmelyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-draenmelyn--peran-draenmelyn",
+            "name": "Peran Draenmelyn"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-draenmelyn--gwaeden-draenmelyn",
+    "gender": "male",
+    "age": 45
+  }
+}

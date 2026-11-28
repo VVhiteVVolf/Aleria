@@ -1,0 +1,121 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/craigddu/craigddu-gruender.json",
+  "character": {
+    "name": "Iestyn Craigddu",
+    "title": "Vater von Hywel und Catrin",
+    "fraktion": "Haus Craigddu",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-craigddu/iestyn-craigddu.png",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-craigddu/iestyn-craigddu.png",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--craigddu--craigddu-gruender"
+    },
+    "genealogy": {
+      "worldPersonId": "person--craigddu--craigddu-gruender",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1680",
+      "death": "",
+      "houseId": "house-craigddu",
+      "houseName": "Haus Craigddu",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "craigddu",
+          "personId": "craigddu-gruender",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=craigddu&mode=view&person=craigddu-gruender",
+          "fingerprint": "{\"name\":\"Iestyn Craigddu\",\"title\":\"Vater von Hywel und Catrin\",\"birth\":\"1680\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-craigddu\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-craigddu/iestyn-craigddu.png\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"craigddu-ursprung-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--craigddu--craigddu-ursprung-gruender\",\"name\":\"Unbekannter Gründer\"},{\"personId\":\"craigddu-ursprung-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--craigddu--craigddu-ursprung-gruenderin\",\"name\":\"Unbekannte Gründerin\"}],\"partners\":[{\"personId\":\"craigddu-gruenderin\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--craigddu--craigddu-gruenderin\",\"name\":\"Mared Craigddu\"}],\"children\":[{\"personId\":\"person-28b0e0a3\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--craigddu--person-28b0e0a3\",\"name\":\"Hywel Craigddu\"},{\"personId\":\"person-bc7dd4e8\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--craigddu--person-bc7dd4e8\",\"name\":\"Catrin Craigddu\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "craigddu-ursprung-gruender",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--craigddu--craigddu-ursprung-gruender",
+            "name": "Unbekannter Gründer"
+          },
+          {
+            "personId": "craigddu-ursprung-gruenderin",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--craigddu--craigddu-ursprung-gruenderin",
+            "name": "Unbekannte Gründerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "craigddu-gruenderin",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--craigddu--craigddu-gruenderin",
+            "name": "Mared Craigddu"
+          }
+        ],
+        "children": [
+          {
+            "personId": "person-28b0e0a3",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--craigddu--person-28b0e0a3",
+            "name": "Hywel Craigddu"
+          },
+          {
+            "personId": "person-bc7dd4e8",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--craigddu--person-bc7dd4e8",
+            "name": "Catrin Craigddu"
+          }
+        ]
+      }
+    },
+    "id": "person--craigddu--craigddu-gruender",
+    "gender": "male",
+    "age": 60
+  }
+}

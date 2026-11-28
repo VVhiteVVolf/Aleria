@@ -59,6 +59,7 @@
       "collection": "characters",
       "documentId": "Dwi7u3D1W7IuOKxsQmKf",
       "documentIds": [
+        "Dwi7u3D1W7IuOKxsQmKf",
         "Dwi7u3D1W7IuOKxsQmKf"
       ],
       "documents": [
@@ -66,6 +67,10 @@
           "documentId": "Dwi7u3D1W7IuOKxsQmKf",
           "createdAt": "2026-07-26T20:27:14.286Z",
           "updatedAt": "2026-07-27T13:01:48.603Z"
+        },
+        {
+          "documentId": "Dwi7u3D1W7IuOKxsQmKf",
+          "createdAt": ""
         }
       ]
     },
@@ -81,13 +86,14 @@
   },
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
-    "sourceArchive": "Charakter Archiv Exporte/aleria-charakterarchiv-2026-09-04-01-59-49.json",
-    "sourceExportedAt": "2026-10-12T22:24:41.567Z",
+    "sourceArchive": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-ysgrif/floyd-ysgrif-standard.json",
+    "sourceExportedAt": "2026-11-28T16:00:00.000Z",
     "sourceUpdatedAt": "2026-07-27T13:01:48.603Z",
     "sourceDocumentIds": [
+      "Dwi7u3D1W7IuOKxsQmKf",
       "Dwi7u3D1W7IuOKxsQmKf"
     ],
-    "contentHash": "1a24bdd8b7bc78e2e61b3d034ee2739da988160ab326453d6ce1712a2da75733"
+    "contentHash": "b75681cf5dff29eb554efe44dc67efbac61088a3f3a22592aaeab2a2131badc7"
   },
   "local": {
     "notes": "",
@@ -693,6 +699,91 @@
         "currentLocation": "",
         "relevance": "",
         "taxonomyPath": ""
+      },
+      {
+        "id": "Dwi7u3D1W7IuOKxsQmKf",
+        "name": "Floyd Ysgrif",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "https://i.imgur.com/s7u4l7G.png",
+            "emotes": [
+              {
+                "img": "https://i.imgur.com/02DeggL.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/OmUbIoR.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/wtaTUoe.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/Vfc9Zi5.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/gPslZGv.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/opAGYgX.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/KdZOPKC.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/OU6oBlE.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/h5a04U4.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/x1AXiVi.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/X6JcjMt.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/J7k2orO.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/cYuSKOE.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/Zn6gNkf.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/lcqGouW.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/ZSO3A63.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/KembGNM.png",
+                "label": ""
+              }
+            ],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:00.000Z"
+          }
+        ],
+        "imageSetSchemaVersion": 1,
+        "activeImageSetId": "standard"
       }
     ]
   },
@@ -1321,6 +1412,87 @@
     },
     "currentLocation": "",
     "relevance": "",
-    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor"
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "https://i.imgur.com/s7u4l7G.png",
+        "emotes": [
+          {
+            "img": "https://i.imgur.com/02DeggL.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/OmUbIoR.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/wtaTUoe.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/Vfc9Zi5.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/gPslZGv.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/opAGYgX.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/KdZOPKC.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/OU6oBlE.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/h5a04U4.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/x1AXiVi.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/X6JcjMt.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/J7k2orO.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/cYuSKOE.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/Zn6gNkf.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/lcqGouW.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/ZSO3A63.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/KembGNM.png",
+            "label": ""
+          }
+        ],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "imageSetSchemaVersion": 1,
+    "activeImageSetId": "standard"
   }
 }

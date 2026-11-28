@@ -4,6 +4,7 @@ export const PERSONAL_SERVICE = {
     ['haus-chamois', 'dyror-chamois', 'Dyror', 'Waffenknecht der Gafyr'],
   ],
   wyrm: [
+    ['haus-wyrm', 'sorcha-cein', 'Sorcha Wyrm', 'Dienst in der Kämmerei des Hauses Wyrm'],
     ['glynmor', 'person-2a5e7890', 'Emlyn Glynmor', 'Vogt des Hauses Wyrm'],
     ['glynmor', 'person-64064dfd', 'Eleri Glynmor', 'Küchenmeisterin des Hauses Wyrm'],
     ['glynmor', 'person-d665a54d', 'Meera Glynmor', 'Zofe von Rianna Wyrm'],
@@ -49,8 +50,11 @@ export const STAFF = {
   ],
 };
 
-export const TERRITORIAL_NAME_NOTES = {
-  'saethwyr/Glastraeth': 'Die Herrschaftsseite führt Gwenhwyfar, die Hauschronik nennt Morgaine Chwedonol als gegenwärtige Lehenswartin.',
+export const FORMER_COUNCILLORS = {
+  saethwyr: [{
+    area: 'spionage', name: 'Arawn', imageSrc: 'https://i.imgur.com/7yB9PR6.png',
+    detail: 'Bisheriger Schatten des Ritterfürsten',
+  }],
 };
 
 export const COURT_NAME_NOTES = {

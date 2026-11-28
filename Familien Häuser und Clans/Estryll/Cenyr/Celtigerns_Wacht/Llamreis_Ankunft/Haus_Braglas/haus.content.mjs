@@ -15,14 +15,15 @@ export const HOUSE_CONTENT = {
   "showMotto": false,
   "prepared": false,
   "registerPage": true,
-  "biographySourceRevision": 3,
+  "biographySourceRevision": 4,
   "biographyIntroTitle": "Über das Haus",
   "biographyHistoryTitle": "Geschichte",
   "biographySummary": {
-    "overview": "Die Braglas sind eine kleine Bürgerfamilie in Gwynthor. Ihre bekannte Überlieferung beginnt mit Ifor und Morfydd und verzweigt sich in Cadfans Hauptlinie und Bryns Familie. Das Zeichen zeigt ein Fass zwischen Ähren; ein bestimmter Familienbetrieb ist bisher nicht festgelegt.",
-    "history": "Cadfan und Tegwen sind die Eltern Geraints, Emyrs und Nerys’. Cadfans Bruder Bryn heiratete Anwen Aelmor; ihre Söhne heißen Madoc und Iestyn. Meurig blieb unverheiratet und kinderlos. Elens wegverheiratete Linie ist ohne bekanntes Zielhaus überliefert.",
-    "character": "Die jüngeren Angehörigen sind unverheiratet; ihre weiteren Lebenswege bleiben offen. Beruf, Hausbesitz und Motto sind noch nicht belegt.",
-    "relations": "Die Ehe Bryns mit Anwen begründet die bekannte Verbindung zum Bürgerhaus Aelmor."
+    "overview": "Wohlhabendes Gwynthorer Böttcherhaus. Die Braglas fertigen Fässer und andere Transportgebinde für Handel und Lagerhaltung.",
+    "history": "Die wohlhabenden Braglas fertigen Fässer und andere Transportgebinde. Neben Ifors Linie arbeitet die Familie seines Bruders Iwrban in der Böttcherei. Oenban führt den Haushalt mit fünf Töchtern. Thaleth betreut Reifung und Gebinde.",
+    "character": "Wohlhabendes Gwynthorer Böttcherhaus. Die Braglas fertigen Fässer und andere Transportgebinde für Handel und Lagerhaltung.",
+    "relations": "Die Ehe Bryns mit Anwen begründet die bekannte Verbindung zum Bürgerhaus Aelmor.",
+    "holdings": "Wohlhabendes Gwynthorer Böttcherhaus. Die Braglas fertigen Fässer und andere Transportgebinde für Handel und Lagerhaltung."
   },
   "placeholders": {
     "male": "../Stammbäume/assets/images/placeholders/male.png",
@@ -92,7 +93,7 @@ export const HOUSE_CONTENT = {
     "milestoneOne": "",
     "milestoneTwo": "",
     "people": "",
-    "wealth": "",
+    "wealth": "Wohlhabend",
     "religion": "",
     "patronDeities": "",
     "origin": "",
@@ -101,15 +102,15 @@ export const HOUSE_CONTENT = {
     "enemies": ""
   },
   "sections": {
-    "overview": "Die Braglas sind eine kleine Bürgerfamilie in Gwynthor. Ihre bekannte Überlieferung beginnt mit Ifor und Morfydd und verzweigt sich in Cadfans Hauptlinie und Bryns Familie. Das Zeichen zeigt ein Fass zwischen Ähren; ein bestimmter Familienbetrieb ist bisher nicht festgelegt.",
-    "history": "Cadfan und Tegwen sind die Eltern Geraints, Emyrs und Nerys’. Cadfans Bruder Bryn heiratete Anwen Aelmor; ihre Söhne heißen Madoc und Iestyn. Meurig blieb unverheiratet und kinderlos. Elens wegverheiratete Linie ist ohne bekanntes Zielhaus überliefert.",
+    "overview": "Wohlhabendes Gwynthorer Böttcherhaus. Die Braglas fertigen Fässer und andere Transportgebinde für Handel und Lagerhaltung.",
+    "history": "Die wohlhabenden Braglas fertigen Fässer und andere Transportgebinde. Neben Ifors Linie arbeitet die Familie seines Bruders Iwrban in der Böttcherei. Oenban führt den Haushalt mit fünf Töchtern. Thaleth betreut Reifung und Gebinde.",
     "traditions": "Besondere Hausbräuche sind bislang nicht überliefert.",
     "knighthood": "Die Familie gehört dem bürgerlichen Stand an. Persönliche Dienststellungen einzelner Angehöriger sind in der Familienakte verzeichnet.",
     "succession": "Der aktuelle Familienkreis und die belegten Verbindungen stehen in der bestehenden Stammbaumakte. Eine nicht überlieferte Erb- oder Amtsfolge wird nicht ergänzt.",
-    "holdings": "Eigene Besitzungen und Betriebe sind bisher nicht gesondert belegt.",
+    "holdings": "Wohlhabendes Gwynthorer Böttcherhaus. Die Braglas fertigen Fässer und andere Transportgebinde für Handel und Lagerhaltung.",
     "cultureReligion": "Eine besondere religiöse Überlieferung des Hauses ist bislang nicht beschrieben.",
     "conflictsAlliances": "Die Ehe Bryns mit Anwen begründet die bekannte Verbindung zum Bürgerhaus Aelmor.",
-    "values": "Die jüngeren Angehörigen sind unverheiratet; ihre weiteren Lebenswege bleiben offen. Beruf, Hausbesitz und Motto sind noch nicht belegt.",
+    "values": "Wohlhabendes Gwynthorer Böttcherhaus. Die Braglas fertigen Fässer und andere Transportgebinde für Handel und Lagerhaltung.",
     "court": "Der Familienhaushalt und seine belegten Aufgaben sind unten aufgeführt. Ein adliger Hofstaat gehört nicht zur Überlieferung.",
     "familyTree": "Die bestehende Familienakte ist hier eingebettet. Personen, Beziehungen und Quellenlücken bleiben dort erhalten; das Hauswappen öffnet die Hausbiografie.",
     "historicalFigures": "Weitere historische Persönlichkeiten sind bisher nicht namentlich ausgearbeitet."
@@ -175,12 +176,13 @@ export const HOUSE_CONTENT = {
   "currentHead": "Ifor Braglas",
   "firstHeir": "",
   "headsNote": "Belegte Aufgaben im heutigen Familienkreis; keine erfundene historische Amtsfolge.",
-  "contentVersion": "20261024-housebio-v1",
+  "contentVersion": "20261128-familienzweige",
   "omitMilitaryProfile": true,
   "biographyManagedExternally": false,
   "illustrationCategory": "Bürgerliche Hausdarstellung",
   "biographyPreviousDefaultFingerprints": [
-    "1733:b2a9f4d3:52dee3e5"
+    "1733:b2a9f4d3:52dee3e5",
+    "2790:2ec94e77:6f934545"
   ],
   "headsTitle": "Familienführung und Haushalt",
   "officesTitle": "Angehörige und Aufgaben"

@@ -1,0 +1,278 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T21:30:00.000Z",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "sourcePath": "Charakter Archiv Exporte/Avatarsets-20261128/tirfelyn-hof/rannveig.json",
+  "character": {
+    "id": "person--tirfelyn-hof--rannveig",
+    "name": "Rannveig",
+    "updatedAt": "2026-11-28T21:30:00.000Z",
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "/AleriaAlmanach/assets/gwynthor-landfamilien/portraits/bedienstete/rannveig-v1.png",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-01-v1-01.webp",
+            "label": "Neutral"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-01-v1-02.webp",
+            "label": "Freundlich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-01-v1-03.webp",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-01-v1-04.webp",
+            "label": "Skeptisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-01-v1-05.webp",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-01-v1-06.webp",
+            "label": "Genervt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-01-v1-07.webp",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-01-v1-08.webp",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-01-v1-09.webp",
+            "label": "Unsicher"
+          }
+        ],
+        "updatedAt": "2026-11-28T21:30:00.000Z"
+      },
+      {
+        "id": "avatar-tirfelyn-hof-set-02",
+        "name": "Set 02 · Gespräch und Kommunikation",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-02-v1-01.webp",
+            "label": "Redend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-02-v1-02.webp",
+            "label": "Gedanke"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-02-v1-03.webp",
+            "label": "Zuflüsternd"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-02-v1-04.webp",
+            "label": "Schelmisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-02-v1-05.webp",
+            "label": "Rufen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-02-v1-06.webp",
+            "label": "Verkünden"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-02-v1-07.webp",
+            "label": "Schreiend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-02-v1-08.webp",
+            "label": "Flirtend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-02-v1-09.webp",
+            "label": "Zeigend"
+          }
+        ],
+        "portrait": "/AleriaAlmanach/assets/gwynthor-landfamilien/portraits/bedienstete/rannveig-v1.png",
+        "createdAt": "2026-11-28T21:30:00.000Z",
+        "updatedAt": "2026-11-28T21:30:00.000Z"
+      },
+      {
+        "id": "avatar-tirfelyn-hof-set-03",
+        "name": "Set 03 · Zusätzliche Emotionen",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-03-v1-01.webp",
+            "label": "Verlegen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-03-v1-02.webp",
+            "label": "Überheblich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-03-v1-03.webp",
+            "label": "Fassungslos"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-03-v1-04.webp",
+            "label": "Verschmitzt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-03-v1-05.webp",
+            "label": "Triumphierend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-03-v1-06.webp",
+            "label": "Traurig"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-03-v1-07.webp",
+            "label": "Angewidert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-03-v1-08.webp",
+            "label": "Bittend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-03-v1-09.webp",
+            "label": "Schadenfroh"
+          }
+        ],
+        "portrait": "/AleriaAlmanach/assets/gwynthor-landfamilien/portraits/bedienstete/rannveig-v1.png",
+        "createdAt": "2026-11-28T21:30:00.000Z",
+        "updatedAt": "2026-11-28T21:30:00.000Z"
+      },
+      {
+        "id": "avatar-tirfelyn-hof-set-13",
+        "name": "Set 13 · Aufgebrachte Reaktionen und Gestiken",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-13-v1-01.webp",
+            "label": "Genervt aufgebracht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-13-v1-02.webp",
+            "label": "Entrüstet"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-13-v1-03.webp",
+            "label": "Explosiv wütend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-13-v1-04.webp",
+            "label": "Empört verletzt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-13-v1-05.webp",
+            "label": "Befehlend aufgebrach"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-13-v1-06.webp",
+            "label": "Sarkastisch aufgebra"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-13-v1-07.webp",
+            "label": "Aufgebracht suchend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-13-v1-08.webp",
+            "label": "Dramatisch resignier"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-13-v1-09.webp",
+            "label": "Kampfbereit aufgebra"
+          }
+        ],
+        "portrait": "/AleriaAlmanach/assets/gwynthor-landfamilien/portraits/bedienstete/rannveig-v1.png",
+        "createdAt": "2026-11-28T21:30:00.000Z",
+        "updatedAt": "2026-11-28T21:30:00.000Z"
+      },
+      {
+        "id": "avatar-tirfelyn-hof-set-16",
+        "name": "Set 16 · Trauer und Trost",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-16-v1-01.webp",
+            "label": "Still trauernd"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-16-v1-02.webp",
+            "label": "Tränen zurückhaltend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-16-v1-03.webp",
+            "label": "Weinend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-16-v1-04.webp",
+            "label": "Sprachlos erschütter"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-16-v1-05.webp",
+            "label": "Eine Leere begreifen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-16-v1-06.webp",
+            "label": "Trost suchend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-16-v1-07.webp",
+            "label": "Trost anbietend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-16-v1-08.webp",
+            "label": "Sich wieder fassend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-16-v1-09.webp",
+            "label": "Wehmütig erinnernd"
+          }
+        ],
+        "portrait": "/AleriaAlmanach/assets/gwynthor-landfamilien/portraits/bedienstete/rannveig-v1.png",
+        "createdAt": "2026-11-28T21:30:00.000Z",
+        "updatedAt": "2026-11-28T21:30:00.000Z"
+      }
+    ],
+    "emotes": [
+      {
+        "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-01-v1-01.webp",
+        "label": "Neutral"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-01-v1-02.webp",
+        "label": "Freundlich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-01-v1-03.webp",
+        "label": "Nachdenklich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-01-v1-04.webp",
+        "label": "Skeptisch"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-01-v1-05.webp",
+        "label": "Überrascht"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-01-v1-06.webp",
+        "label": "Genervt"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-01-v1-07.webp",
+        "label": "Entschlossen"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-01-v1-08.webp",
+        "label": "Verärgert"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/tirfelyn-hof/avatars/rannveig/set-01-v1-09.webp",
+        "label": "Unsicher"
+      }
+    ],
+    "imageSetSchemaVersion": 1,
+    "activeImageSetId": "standard"
+  }
+}

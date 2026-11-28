@@ -32,7 +32,7 @@
           "Herrschaft der Gafyr"
         ],
         "url": "",
-        "fingerprint": "{\"name\":\"Goronvy Caws\",\"title\":\"Familienoberhaupt · Käsemeister\",\"birth\":\"\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-caws\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caws/goronvy-caws.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[{\"personId\":\"bedwyr-caws\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caws--bedwyr-caws\",\"name\":\"Bedwyr Caws\"},{\"personId\":\"morys-caws\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caws--morys-caws\",\"name\":\"Morys Caws\"}]}}",
+        "fingerprint": "{\"name\":\"Goronvy Caws\",\"title\":\"Familienoberhaupt · Käsemeister · Bürgermeister von Gwaulwyn\",\"birth\":\"1664?\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-caws\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caws/goronvy-caws.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"planung-caws-goronvys-vater\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-caws--planung-caws-goronvys-vater\",\"name\":\"Brenian Caws\"},{\"personId\":\"partner-planung-caws-goronvys-vater\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-caws--partner-planung-caws-goronvys-vater\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-goronvy-caws\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-caws--partner-goronvy-caws\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"bedwyr-caws\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caws--bedwyr-caws\",\"name\":\"Bedwyr Caws\"},{\"personId\":\"morys-caws\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caws--morys-caws\",\"name\":\"Morys Caws\"},{\"personId\":\"planung-caws-bedwyrs-schwester\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-caws--planung-caws-bedwyrs-schwester\",\"name\":\"Gwenys Caws\"},{\"personId\":\"planung-caws-bedwyrs-juengerer-bruder\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-caws--planung-caws-bedwyrs-juengerer-bruder\",\"name\":\"Neddian Caws\"}]}}",
         "score": 1000
       }
     ],
@@ -74,12 +74,12 @@
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
     "sourceArchive": "Charakter Archiv Exporte/Celtigerns Wacht Familien/goronvy-caws.json",
-    "sourceExportedAt": "2026-11-27T18:12:03Z",
+    "sourceExportedAt": "2026-11-27T20:36:45Z",
     "sourceUpdatedAt": "",
     "sourceDocumentIds": [
       "person--haus-caws--goronvy-caws"
     ],
-    "contentHash": "0e1071cddf556ad60c964757fe73b2107696d72f7f39e2ff09a9bae4d392eeca"
+    "contentHash": "7171ba05eea359c6eebc6f32ff2619e7aa36bd1c7c1a02876c5e66ee7e667e73"
   },
   "local": {
     "notes": "",
@@ -93,10 +93,10 @@
       {
         "id": "person--haus-caws--goronvy-caws",
         "name": "Goronvy Caws",
-        "title": "Familienoberhaupt · Käsemeister",
+        "title": "Familienoberhaupt · Käsemeister · Bürgermeister von Gwaulwyn",
         "gender": "male",
         "portrait": "../Stammbäume/assets/images/portraits/haus-caws/goronvy-caws.jpeg",
-        "bio": "Goronvy Caws führt die Familie und ist Käsemeister. Bedwyr und Morys sind seine Söhne, Eirwyn ist seine Enkelin.",
+        "bio": "Goronvy Caws führt die Familie, ist Käsemeister und amtiert als Bürgermeister von Gwaulwyn. Bedwyr und Morys sind seine Söhne, Eirwyn ist seine Enkelin.",
         "biography": {
           "schema": "aleria.biography-module",
           "schemaVersion": 1,
@@ -112,13 +112,13 @@
             },
             {
               "label": "Einordnung",
-              "value": "Familienoberhaupt · Käsemeister"
+              "value": "Familienoberhaupt · Käsemeister · Bürgermeister von Gwaulwyn"
             }
           ],
           "biography": {
             "portrait": "../Stammbäume/assets/images/portraits/haus-caws/goronvy-caws.jpeg",
-            "biographyTitle": "Familienoberhaupt · Käsemeister",
-            "biographyText": "Goronvy Caws führt die Familie und ist Käsemeister. Bedwyr und Morys sind seine Söhne, Eirwyn ist seine Enkelin.",
+            "biographyTitle": "Familienoberhaupt · Käsemeister · Bürgermeister von Gwaulwyn",
+            "biographyText": "Goronvy Caws führt die Familie, ist Käsemeister und amtiert als Bürgermeister von Gwaulwyn. Bedwyr und Morys sind seine Söhne, Eirwyn ist seine Enkelin.",
             "documentsTitle": "Stammbaum",
             "documents": [
               {
@@ -142,10 +142,10 @@
   "character": {
     "id": "person--haus-caws--goronvy-caws",
     "name": "Goronvy Caws",
-    "title": "Familienoberhaupt · Käsemeister",
+    "title": "Familienoberhaupt · Käsemeister · Bürgermeister von Gwaulwyn",
     "gender": "male",
     "portrait": "../Stammbäume/assets/images/portraits/haus-caws/goronvy-caws.jpeg",
-    "bio": "Goronvy Caws führt die Familie und ist Käsemeister. Bedwyr und Morys sind seine Söhne, Eirwyn ist seine Enkelin.",
+    "bio": "Goronvy Caws führt die Familie, ist Käsemeister und amtiert als Bürgermeister von Gwaulwyn. Bedwyr und Morys sind seine Söhne, Eirwyn ist seine Enkelin.",
     "biography": {
       "schema": "aleria.biography-module",
       "schemaVersion": 1,
@@ -161,13 +161,13 @@
         },
         {
           "label": "Einordnung",
-          "value": "Familienoberhaupt · Käsemeister"
+          "value": "Familienoberhaupt · Käsemeister · Bürgermeister von Gwaulwyn"
         }
       ],
       "biography": {
         "portrait": "../Stammbäume/assets/images/portraits/haus-caws/goronvy-caws.jpeg",
-        "biographyTitle": "Familienoberhaupt · Käsemeister",
-        "biographyText": "Goronvy Caws führt die Familie und ist Käsemeister. Bedwyr und Morys sind seine Söhne, Eirwyn ist seine Enkelin.",
+        "biographyTitle": "Familienoberhaupt · Käsemeister · Bürgermeister von Gwaulwyn",
+        "biographyText": "Goronvy Caws führt die Familie, ist Käsemeister und amtiert als Bürgermeister von Gwaulwyn. Bedwyr und Morys sind seine Söhne, Eirwyn ist seine Enkelin.",
         "documentsTitle": "Stammbaum",
         "documents": [
           {
@@ -185,7 +185,7 @@
       "worldPersonId": "person--haus-caws--goronvy-caws",
       "sex": "male",
       "status": "alive",
-      "birth": "",
+      "birth": "1664?",
       "death": "",
       "houseId": "house-caws",
       "houseName": "Familie Caws",
@@ -198,15 +198,41 @@
           "personId": "goronvy-caws",
           "releaseId": "",
           "publishedAt": "",
-          "importedAt": "2026-11-27T18:12:03Z",
-          "lastSyncedAt": "2026-11-27T18:12:03Z",
+          "importedAt": "2026-11-27T20:36:45Z",
+          "lastSyncedAt": "2026-11-27T20:36:45Z",
           "url": "",
-          "fingerprint": "{\"name\":\"Goronvy Caws\",\"title\":\"Familienoberhaupt · Käsemeister\",\"birth\":\"\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-caws\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caws/goronvy-caws.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[{\"personId\":\"bedwyr-caws\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caws--bedwyr-caws\",\"name\":\"Bedwyr Caws\"},{\"personId\":\"morys-caws\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caws--morys-caws\",\"name\":\"Morys Caws\"}]}}"
+          "fingerprint": "{\"name\":\"Goronvy Caws\",\"title\":\"Familienoberhaupt · Käsemeister · Bürgermeister von Gwaulwyn\",\"birth\":\"1664?\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-caws\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caws/goronvy-caws.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"planung-caws-goronvys-vater\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-caws--planung-caws-goronvys-vater\",\"name\":\"Brenian Caws\"},{\"personId\":\"partner-planung-caws-goronvys-vater\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-caws--partner-planung-caws-goronvys-vater\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-goronvy-caws\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-caws--partner-goronvy-caws\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"bedwyr-caws\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caws--bedwyr-caws\",\"name\":\"Bedwyr Caws\"},{\"personId\":\"morys-caws\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caws--morys-caws\",\"name\":\"Morys Caws\"},{\"personId\":\"planung-caws-bedwyrs-schwester\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-caws--planung-caws-bedwyrs-schwester\",\"name\":\"Gwenys Caws\"},{\"personId\":\"planung-caws-bedwyrs-juengerer-bruder\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-caws--planung-caws-bedwyrs-juengerer-bruder\",\"name\":\"Neddian Caws\"}]}}"
         }
       ],
       "relationships": {
-        "parents": [],
-        "partners": [],
+        "parents": [
+          {
+            "personId": "planung-caws-goronvys-vater",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-caws--planung-caws-goronvys-vater",
+            "name": "Brenian Caws"
+          },
+          {
+            "personId": "partner-planung-caws-goronvys-vater",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-caws--partner-planung-caws-goronvys-vater",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-goronvy-caws",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-caws--partner-goronvy-caws",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
         "children": [
           {
             "personId": "bedwyr-caws",
@@ -223,6 +249,22 @@
             "certainty": "confirmed",
             "worldPersonId": "person--haus-caws--morys-caws",
             "name": "Morys Caws"
+          },
+          {
+            "personId": "planung-caws-bedwyrs-schwester",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-caws--planung-caws-bedwyrs-schwester",
+            "name": "Gwenys Caws"
+          },
+          {
+            "personId": "planung-caws-bedwyrs-juengerer-bruder",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-caws--planung-caws-bedwyrs-juengerer-bruder",
+            "name": "Neddian Caws"
           }
         ]
       }

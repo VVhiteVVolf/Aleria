@@ -1,0 +1,120 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-myrgath/gwelfawr-myrgath.json",
+  "character": {
+    "name": "Gwelfawr Myrgath",
+    "title": "",
+    "fraktion": "Haus Myrgath",
+    "role": "",
+    "status": "dead",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-myrgath/gwelfawr-myrgath-v2.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-myrgath/gwelfawr-myrgath-v2.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-myrgath--gwelfawr-myrgath"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-myrgath--gwelfawr-myrgath",
+      "sex": "male",
+      "status": "dead",
+      "birth": "1638",
+      "death": "1717",
+      "houseId": "house-myrgath",
+      "houseName": "Haus Myrgath",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-myrgath",
+          "personId": "gwelfawr-myrgath",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-myrgath&mode=view&person=gwelfawr-myrgath",
+          "fingerprint": "{\"name\":\"Gwelfawr Myrgath\",\"title\":\"\",\"birth\":\"1638\",\"death\":\"1717\",\"sex\":\"male\",\"status\":\"dead\",\"houseId\":\"house-myrgath\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-myrgath/gwelfawr-myrgath-v2.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"partner-gwelfawr-myrgath\",\"type\":\"marriage\",\"status\":\"ended\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--partner-gwelfawr-myrgath\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"gwaedar-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--gwaedar-myrgath\",\"name\":\"Gwaedar Myrgath\"},{\"personId\":\"tudhelyn-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--tudhelyn-myrgath\",\"name\":\"Tudhelyn Myrgath\"},{\"personId\":\"awrwen-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--awrwen-myrgath\",\"name\":\"Awrwen Myrgath\"},{\"personId\":\"maelban-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-myrgath--maelban-myrgath\",\"name\":\"Maelban Myrgath\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [],
+        "partners": [
+          {
+            "personId": "partner-gwelfawr-myrgath",
+            "type": "marriage",
+            "status": "ended",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-myrgath--partner-gwelfawr-myrgath",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "gwaedar-myrgath",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-myrgath--gwaedar-myrgath",
+            "name": "Gwaedar Myrgath"
+          },
+          {
+            "personId": "tudhelyn-myrgath",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-myrgath--tudhelyn-myrgath",
+            "name": "Tudhelyn Myrgath"
+          },
+          {
+            "personId": "awrwen-myrgath",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-myrgath--awrwen-myrgath",
+            "name": "Awrwen Myrgath"
+          },
+          {
+            "personId": "maelban-myrgath",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-myrgath--maelban-myrgath",
+            "name": "Maelban Myrgath"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-myrgath--gwelfawr-myrgath",
+    "gender": "male",
+    "age": 79
+  }
+}

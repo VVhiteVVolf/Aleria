@@ -51,6 +51,7 @@
       "collection": "characters",
       "documentId": "person--haus-tonnarth--caradog-bastard-tonnarth",
       "documentIds": [
+        "person--haus-tonnarth--caradog-bastard-tonnarth",
         "person--haus-tonnarth--caradog-bastard-tonnarth"
       ],
       "documents": [
@@ -58,6 +59,10 @@
           "documentId": "person--haus-tonnarth--caradog-bastard-tonnarth",
           "createdAt": "2026-09-06T03:18:40.327Z",
           "updatedAt": "2026-09-06T03:18:40.327Z"
+        },
+        {
+          "documentId": "person--haus-tonnarth--caradog-bastard-tonnarth",
+          "createdAt": ""
         }
       ]
     },
@@ -73,13 +78,14 @@
   },
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
-    "sourceArchive": "Charakter Archiv Exporte/aleria-charakterarchiv-2026-09-04-01-59-49.json",
-    "sourceExportedAt": "2026-10-12T22:24:41.567Z",
+    "sourceArchive": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-tonnarth/caradog-bastard-tonnarth-standard.json",
+    "sourceExportedAt": "2026-11-28T16:00:00.000Z",
     "sourceUpdatedAt": "2026-09-06T03:18:40.327Z",
     "sourceDocumentIds": [
+      "person--haus-tonnarth--caradog-bastard-tonnarth",
       "person--haus-tonnarth--caradog-bastard-tonnarth"
     ],
-    "contentHash": "9be68e279d0b8a901c94510f3fa80325e401e8bed4f96208440da9d2a344fbb4"
+    "contentHash": "db246789d5eb8725a235f99d16e6366354a89bcd71a74b3d2a3dd994aa2aa8ae"
   },
   "local": {
     "notes": "",
@@ -327,6 +333,22 @@
         "imageSets": [],
         "aliases": [],
         "updatedAt": "2026-09-06T03:18:40.327Z"
+      },
+      {
+        "id": "person--haus-tonnarth--caradog-bastard-tonnarth",
+        "name": "Caradog Tonnarth",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "https://i.imgur.com/LK3q0UI.png",
+            "emotes": [],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:00.000Z"
+          }
+        ],
+        "imageSetSchemaVersion": 1,
+        "activeImageSetId": "standard"
       }
     ]
   },
@@ -336,7 +358,7 @@
     "fraktion": "Haus Tonnarth",
     "name": "Caradog Tonnarth",
     "role": "Schreiber & Adjutant",
-    "activeImageSetId": "",
+    "activeImageSetId": "standard",
     "playerOwner": "",
     "createdAt": "2026-09-06T03:18:40.327Z",
     "genealogy": {
@@ -562,10 +584,19 @@
         "footer": "Personenakte · Caradog Tonnarth"
       }
     },
-    "imageSetSchemaVersion": 0,
+    "imageSetSchemaVersion": 1,
     "inventory": null,
     "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
-    "imageSets": [],
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "https://i.imgur.com/LK3q0UI.png",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
     "aliases": [],
     "updatedAt": "2026-09-06T03:18:40.327Z"
   }

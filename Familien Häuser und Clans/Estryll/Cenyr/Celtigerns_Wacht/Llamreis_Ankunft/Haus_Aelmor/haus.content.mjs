@@ -15,14 +15,15 @@ export const HOUSE_CONTENT = {
   "showMotto": false,
   "prepared": false,
   "registerPage": true,
-  "biographySourceRevision": 3,
+  "biographySourceRevision": 4,
   "biographyIntroTitle": "Über das Haus",
   "biographyHistoryTitle": "Geschichte",
   "biographySummary": {
-    "overview": "Haus Aelmor gehört zu den kleinen Bürgerfamilien Gwynthors. Die überlieferten Generationen führen von Bledri und Nest über Goronwy und Catrin bis zu Owain, Rhodri und Tegan. Das Familienzeichen trägt ein Schiffsmotiv; eine bestimmte berufliche Tradition ist daraus bislang nicht gesichert.",
-    "history": "Bledri ist das älteste namentlich überlieferte Oberhaupt. Goronwy führt die Hauptlinie fort. Seine Schwester Anwen heiratete Bryn Braglas und verbindet so beide Familien; Madoc blieb unverheiratet und kinderlos. Die jüngeren Aelmor haben noch keine festgelegten Ehen oder Verlobungen.",
-    "character": "Das Haus ist als bürgerlicher Familienverband fassbar. Ein eigener Betrieb, Vermögensstand und religiöse Sonderbräuche sind bisher nicht ausgearbeitet. Das Bild greift die Farben des vorhandenen Zeichens auf.",
-    "relations": "Die Verbindung zu Braglas besteht durch Anwen Aelmor und Bryn Braglas."
+    "overview": "Wohlhabendes und angesehenes Gwynthorer Handelshaus im Dienst der Saethwyr. Die Aelmor bauen Handelsschiffe und führen Kontore für Bauaufträge, Handelsfracht und Schiffszubehör.",
+    "history": "Bledris älteste Linie führt über Goronwy. Anwen Aelmor und Bryn Braglas verbinden die Häuser. Oenrics Linie leitet den Bau von Handelsschiffen. Saithians Nachkommen führen das Frachtkontor und beschaffen Bauholz und Schiffszubehör.",
+    "character": "Wohlhabendes und angesehenes Gwynthorer Handelshaus im Dienst der Saethwyr. Die Aelmor bauen Handelsschiffe und führen Kontore für Bauaufträge, Handelsfracht und Schiffszubehör.",
+    "relations": "Die Aelmor dienen den Saethwyr und sind durch die Ehe von Anwen und Bryn mit den Braglas verbunden.",
+    "holdings": "Wohlhabendes und angesehenes Gwynthorer Handelshaus im Dienst der Saethwyr. Die Aelmor bauen Handelsschiffe und führen Kontore für Bauaufträge, Handelsfracht und Schiffszubehör."
   },
   "placeholders": {
     "male": "../Stammbäume/assets/images/placeholders/male.png",
@@ -31,8 +32,14 @@ export const HOUSE_CONTENT = {
   "allies": [
     {
       "name": "Haus Draig",
-      "detail": "Lehnsherr",
+      "detail": "Lehnsherr in Gwynthor",
       "image": "../Stammbäume/assets/images/houses/Llamreis Ankunft/haus-draig.png",
+      "imageFormat": "square"
+    },
+    {
+      "name": "Haus Saethwyr",
+      "detail": "Dienstherr",
+      "image": "../Stammbäume/assets/images/houses/Llamreis Ankunft/haus-saethwyr.png",
       "imageFormat": "square"
     }
   ],
@@ -80,7 +87,7 @@ export const HOUSE_CONTENT = {
     "motto": "",
     "quoteAuthor": "",
     "seat": "Gwynthor",
-    "affiliation": "Haus Draig",
+    "affiliation": "Gwynthor · Dienst für Haus Saethwyr",
     "liege": "Haus Draig",
     "patron": "",
     "knightingPatron": "",
@@ -92,7 +99,7 @@ export const HOUSE_CONTENT = {
     "milestoneOne": "",
     "milestoneTwo": "",
     "people": "",
-    "wealth": "",
+    "wealth": "Wohlhabend",
     "religion": "",
     "patronDeities": "",
     "origin": "",
@@ -101,15 +108,15 @@ export const HOUSE_CONTENT = {
     "enemies": ""
   },
   "sections": {
-    "overview": "Haus Aelmor gehört zu den kleinen Bürgerfamilien Gwynthors. Die überlieferten Generationen führen von Bledri und Nest über Goronwy und Catrin bis zu Owain, Rhodri und Tegan. Das Familienzeichen trägt ein Schiffsmotiv; eine bestimmte berufliche Tradition ist daraus bislang nicht gesichert.",
-    "history": "Bledri ist das älteste namentlich überlieferte Oberhaupt. Goronwy führt die Hauptlinie fort. Seine Schwester Anwen heiratete Bryn Braglas und verbindet so beide Familien; Madoc blieb unverheiratet und kinderlos. Die jüngeren Aelmor haben noch keine festgelegten Ehen oder Verlobungen.",
+    "overview": "Wohlhabendes und angesehenes Gwynthorer Handelshaus im Dienst der Saethwyr. Die Aelmor bauen Handelsschiffe und führen Kontore für Bauaufträge, Handelsfracht und Schiffszubehör.",
+    "history": "Bledris älteste Linie führt über Goronwy. Anwen Aelmor und Bryn Braglas verbinden die Häuser. Oenrics Linie leitet den Bau von Handelsschiffen. Saithians Nachkommen führen das Frachtkontor und beschaffen Bauholz und Schiffszubehör.",
     "traditions": "Besondere Hausbräuche sind bislang nicht überliefert.",
     "knighthood": "Die Familie gehört dem bürgerlichen Stand an. Persönliche Dienststellungen einzelner Angehöriger sind in der Familienakte verzeichnet.",
     "succession": "Der aktuelle Familienkreis und die belegten Verbindungen stehen in der bestehenden Stammbaumakte. Eine nicht überlieferte Erb- oder Amtsfolge wird nicht ergänzt.",
-    "holdings": "Eigene Besitzungen und Betriebe sind bisher nicht gesondert belegt.",
+    "holdings": "Wohlhabendes und angesehenes Gwynthorer Handelshaus im Dienst der Saethwyr. Die Aelmor bauen Handelsschiffe und führen Kontore für Bauaufträge, Handelsfracht und Schiffszubehör.",
     "cultureReligion": "Eine besondere religiöse Überlieferung des Hauses ist bislang nicht beschrieben.",
-    "conflictsAlliances": "Die Verbindung zu Braglas besteht durch Anwen Aelmor und Bryn Braglas.",
-    "values": "Das Haus ist als bürgerlicher Familienverband fassbar. Ein eigener Betrieb, Vermögensstand und religiöse Sonderbräuche sind bisher nicht ausgearbeitet. Das Bild greift die Farben des vorhandenen Zeichens auf.",
+    "conflictsAlliances": "Die Aelmor dienen den Saethwyr und sind durch die Ehe von Anwen und Bryn mit den Braglas verbunden.",
+    "values": "Wohlhabendes und angesehenes Gwynthorer Handelshaus im Dienst der Saethwyr. Die Aelmor bauen Handelsschiffe und führen Kontore für Bauaufträge, Handelsfracht und Schiffszubehör.",
     "court": "Der Familienhaushalt und seine belegten Aufgaben sind unten aufgeführt. Ein adliger Hofstaat gehört nicht zur Überlieferung.",
     "familyTree": "Die bestehende Familienakte ist hier eingebettet. Personen, Beziehungen und Quellenlücken bleiben dort erhalten; das Hauswappen öffnet die Hausbiografie.",
     "historicalFigures": "Weitere historische Persönlichkeiten sind bisher nicht namentlich ausgearbeitet."
@@ -175,12 +182,13 @@ export const HOUSE_CONTENT = {
   "currentHead": "Bledri Aelmor",
   "firstHeir": "",
   "headsNote": "Belegte Aufgaben im heutigen Familienkreis; keine erfundene historische Amtsfolge.",
-  "contentVersion": "20261024-housebio-v1",
+  "contentVersion": "20261128-familienzweige",
   "omitMilitaryProfile": true,
   "biographyManagedExternally": false,
   "illustrationCategory": "Bürgerliche Hausdarstellung",
   "biographyPreviousDefaultFingerprints": [
-    "1725:902c7891:3510a7bb"
+    "1725:902c7891:3510a7bb",
+    "2906:3f02bd11:bc97f3ef"
   ],
   "headsTitle": "Familienführung und Haushalt",
   "officesTitle": "Angehörige und Aufgaben"

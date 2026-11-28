@@ -1,5 +1,11 @@
 import { geographicKey } from '../world-directory/geographic-key.mjs';
 
+export function officePlaceKey(name) {
+  const key = geographicKey(name);
+  // Saved post and department references predate the name Caer Gwaunhir.
+  return key === 'caergwaunhir' ? 'twrgwaunhir' : key;
+}
+
 const offices = {
   gerichtsbarkeit: {
     id: 'landrichter', title: 'Landrichter', heading: 'Landrichter der Orte', icon: 'justice',
@@ -24,7 +30,7 @@ export function localOfficeSection(area, places) {
   return {
     id, title, icon, description,
     slots: places.map(({ name }) => ({
-      id: `${id}-${geographicKey(name)}`, title: `${office.title} von ${name}`, description: office.duty, place: name,
+      id: `${id}-${officePlaceKey(name)}`, title: `${office.title} von ${name}`, description: office.duty, place: name,
     })),
   };
 }
@@ -36,7 +42,7 @@ export function deaconSection(places, description = '') {
   return {
     title: 'Diakone der Siedlungen', icon: 'faith', description,
     slots: places.filter(isSettlement).map(({ name }) => ({
-      id: `diakon-${geographicKey(name)}`, title: `Diakon von ${name}`, place: name,
+      id: `diakon-${officePlaceKey(name)}`, title: `Diakon von ${name}`, place: name,
       description: `Leitet die Ortskirche in ${name} und berichtet an die zuständige kirchliche Leitung.`,
     })),
   };

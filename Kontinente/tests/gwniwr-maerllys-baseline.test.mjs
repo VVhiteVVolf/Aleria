@@ -1,3 +1,4 @@
+import { projectReviewedCenyrSource } from './support/reviewed-cenyr-family-source.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -8,7 +9,7 @@ import {projectReviewedTailoringSource} from './support/tailoring-family-baselin
 import {protectedAlbicFamilies,reviewHash} from './support/albic-review-baseline.mjs';
 import {projectReviewedFamilyRevisions} from './support/reviewed-family-revisions.mjs';
 const current=id=>structuredClone(FAMILY_REGISTRY.find(record=>record.id===id));
-const afterDynamic=id=>{const record=current(id),provenance=getRegisteredSourceMetadataProvenance(id);if(provenance.fields.length)applyFamilyMetadataReview(record,{familyId:id,...provenance});return record;};
+const afterDynamic=id=>{const record=projectReviewedCenyrSource(current(id)),provenance=getRegisteredSourceMetadataProvenance(id);if(provenance.fields.length)applyFamilyMetadataReview(record,{familyId:id,...provenance});return record;};
 const at=(object,segments)=>segments.reduce((value,key)=>key.startsWith('@')?value.find(row=>row.id===key.slice(1)):value[key],object);
 
 test('later family revisions preserve exact predecessors and reject unrelated prose, edges and migration metadata',()=>{

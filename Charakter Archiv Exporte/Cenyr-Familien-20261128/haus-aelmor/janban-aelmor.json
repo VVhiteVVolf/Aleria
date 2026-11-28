@@ -1,0 +1,95 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-aelmor/janban-aelmor.json",
+  "character": {
+    "name": "Janban Aelmor",
+    "title": "Lernt Wareneinkauf",
+    "fraktion": "Haus Aelmor",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-aelmor/janban-aelmor-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-aelmor/janban-aelmor-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-aelmor--janban-aelmor"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-aelmor--janban-aelmor",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1726",
+      "death": "",
+      "houseId": "house-aelmor",
+      "houseName": "Haus Aelmor",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-aelmor",
+          "personId": "janban-aelmor",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-aelmor&mode=view&person=janban-aelmor",
+          "fingerprint": "{\"name\":\"Janban Aelmor\",\"title\":\"Lernt Wareneinkauf\",\"birth\":\"1726\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-aelmor\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-aelmor/janban-aelmor-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"cyror-aelmor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-aelmor--cyror-aelmor\",\"name\":\"Cyror Aelmor\"},{\"personId\":\"partner-cyror-aelmor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-aelmor--partner-cyror-aelmor\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "cyror-aelmor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-aelmor--cyror-aelmor",
+            "name": "Cyror Aelmor"
+          },
+          {
+            "personId": "partner-cyror-aelmor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-aelmor--partner-cyror-aelmor",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--haus-aelmor--janban-aelmor",
+    "gender": "male",
+    "age": 14
+  }
+}

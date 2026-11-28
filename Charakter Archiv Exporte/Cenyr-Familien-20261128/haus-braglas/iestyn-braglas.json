@@ -1,0 +1,97 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-braglas/iestyn-braglas.json",
+  "character": {
+    "name": "Iestyn Braglas",
+    "title": "Jüngerer Sohn Bryn Braglas’ und Anwen Aelmors",
+    "fraktion": "Haus Braglas",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-braglas/iestyn-braglas-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-braglas/iestyn-braglas-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-braglas--iestyn-braglas"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-braglas--iestyn-braglas",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1728",
+      "death": "",
+      "houseId": "house-braglas",
+      "houseName": "Haus Braglas",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [
+        "12 Jahre"
+      ],
+      "sources": [
+        {
+          "familyId": "haus-braglas",
+          "personId": "iestyn-braglas",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-braglas&mode=view&person=iestyn-braglas",
+          "fingerprint": "{\"name\":\"Iestyn Braglas\",\"title\":\"Jüngerer Sohn Bryn Braglas’ und Anwen Aelmors\",\"birth\":\"1728\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-braglas\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-braglas/iestyn-braglas-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[\"12 Jahre\"],\"relationships\":{\"parents\":[{\"personId\":\"bryn-braglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-braglas--bryn-braglas\",\"name\":\"Bryn Braglas\"},{\"personId\":\"anwen-aelmor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-aelmor--anwen-aelmor\",\"name\":\"Anwen Aelmor\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "bryn-braglas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-braglas--bryn-braglas",
+            "name": "Bryn Braglas"
+          },
+          {
+            "personId": "anwen-aelmor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-aelmor--anwen-aelmor",
+            "name": "Anwen Aelmor"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--haus-braglas--iestyn-braglas",
+    "gender": "male",
+    "age": 12
+  }
+}

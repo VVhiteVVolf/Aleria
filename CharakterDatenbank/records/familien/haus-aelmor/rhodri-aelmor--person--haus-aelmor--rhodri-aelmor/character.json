@@ -51,6 +51,7 @@
       "collection": "characters",
       "documentId": "person--haus-aelmor--rhodri-aelmor",
       "documentIds": [
+        "person--haus-aelmor--rhodri-aelmor",
         "person--haus-aelmor--rhodri-aelmor"
       ],
       "documents": [
@@ -58,6 +59,10 @@
           "documentId": "person--haus-aelmor--rhodri-aelmor",
           "createdAt": "2026-09-06T03:18:40.327Z",
           "updatedAt": "2026-09-06T03:18:40.327Z"
+        },
+        {
+          "documentId": "person--haus-aelmor--rhodri-aelmor",
+          "createdAt": ""
         }
       ]
     },
@@ -73,13 +78,14 @@
   },
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
-    "sourceArchive": "Charakter Archiv Exporte/aleria-charakterarchiv-2026-09-04-01-59-49.json",
-    "sourceExportedAt": "2026-10-12T22:24:41.567Z",
+    "sourceArchive": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-aelmor/rhodri-aelmor-standard.json",
+    "sourceExportedAt": "2026-11-28T16:00:00.000Z",
     "sourceUpdatedAt": "2026-09-06T03:18:40.327Z",
     "sourceDocumentIds": [
+      "person--haus-aelmor--rhodri-aelmor",
       "person--haus-aelmor--rhodri-aelmor"
     ],
-    "contentHash": "c52224c0847c243d1e50ebfea4460c1c54ad05f2a4fb2583c3db42c9fa21a658"
+    "contentHash": "5c9429490e809697b32f89f405881e395c9e786c1bb356c19e26c1ef2db1ac11"
   },
   "local": {
     "notes": "",
@@ -322,12 +328,28 @@
           }
         },
         "fraktion": "Haus Aelmor"
+      },
+      {
+        "id": "person--haus-aelmor--rhodri-aelmor",
+        "name": "Rhodri Aelmor",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "https://i.imgur.com/RE5WMSF.png",
+            "emotes": [],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:00.000Z"
+          }
+        ],
+        "imageSetSchemaVersion": 1,
+        "activeImageSetId": "standard"
       }
     ]
   },
   "character": {
     "id": "person--haus-aelmor--rhodri-aelmor",
-    "activeImageSetId": "",
+    "activeImageSetId": "standard",
     "genealogy": {
       "worldPersonId": "person--haus-aelmor--rhodri-aelmor",
       "sex": "male",
@@ -382,11 +404,20 @@
     "role": "Wachmeister",
     "relevance": "",
     "createdAt": "2026-09-06T03:18:40.327Z",
-    "imageSets": [],
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "https://i.imgur.com/RE5WMSF.png",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
     "emotes": [],
     "profileLink": "",
     "playerOwner": "",
-    "imageSetSchemaVersion": 0,
+    "imageSetSchemaVersion": 1,
     "title": "Wachmeister der Tiefenwyrm",
     "imageSetsOverride": false,
     "aliases": [],

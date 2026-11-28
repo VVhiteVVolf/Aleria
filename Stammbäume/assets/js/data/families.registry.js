@@ -69,6 +69,7 @@ import { HOUSE_LOTHAIRE_FAMILY } from './house-lothaire-family.js';
 import { HOUSE_VALERUS_FAMILY } from './house-valerus-family.js';
 import { GWYNTHOR_SMALL_HOUSEHOLD_FAMILIES } from './gwynthor-small-households.js';
 import { CELTIGERNS_WACHT_SERVICE_FAMILIES } from './celtigerns-wacht-families/family-records.js';
+import { HOUSE_GWLANNOR_BRANCH_BASE, withCenyrFamilyBranches } from './cenyr-family-branches/expansion.js';
 import { GWYNTHOR_ERBSTREIT_FAMILIES } from './gwynthor-erbstreit/family-records.js';
 import { GWYNTHOR_FLEISCHSAMMLER_FAMILIES } from './gwynthor-fleischsammler/family-records.js';
 import { SEPT_CNEACAIL_FAMILY } from './sept-cneacail-family.js';
@@ -166,6 +167,7 @@ function familyRecord({ id, title, family, type = 'dynasty', listing = 'listed',
   family = withAcceptedRealmPlacement(family);
   const previousPlacement = withAcceptedRealmPlacement(withReviewedAlbicPlacement(previousMetadata));
   metadataProvenance[id] = sourceMetadataProvenance(previousPlacement, family);
+  family = withCenyrFamilyBranches(family);
   const folderPath = Object.freeze(createFolderPathFromHouseProfile(family.document.houseProfile));
   const additionalPlacements = additionalPlacementsFor(family, territorialPlacements);
   return Object.freeze({
@@ -452,6 +454,7 @@ export const FAMILY_REGISTRY = Object.freeze([
   familyRecord({ id: 'haus-lothaire', title: 'Haus Lothaire', family: HOUSE_LOTHAIRE_FAMILY, type: 'commoner' }),
   familyRecord({ id: 'haus-valerus', title: 'Haus Valerus', family: HOUSE_VALERUS_FAMILY, type: 'commoner' }),
   ...GWYNTHOR_SMALL_HOUSEHOLD_FAMILIES.map(family => familyRecord({ id: family.document.id, title: family.document.title, family, type: 'commoner' })),
+  familyRecord({ id: 'haus-gwlannor', title: 'Haus Gwlannor', family: HOUSE_GWLANNOR_BRANCH_BASE, type: 'commoner' }),
   ...CELTIGERNS_WACHT_SERVICE_FAMILIES.map(family => familyRecord({
     id: family.document.id,
     title: family.document.title,

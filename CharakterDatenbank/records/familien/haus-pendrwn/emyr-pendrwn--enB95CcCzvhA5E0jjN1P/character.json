@@ -59,6 +59,7 @@
       "collection": "characters",
       "documentId": "enB95CcCzvhA5E0jjN1P",
       "documentIds": [
+        "enB95CcCzvhA5E0jjN1P",
         "enB95CcCzvhA5E0jjN1P"
       ],
       "documents": [
@@ -66,6 +67,10 @@
           "documentId": "enB95CcCzvhA5E0jjN1P",
           "createdAt": "2026-07-27T02:42:26.708Z",
           "updatedAt": "2026-07-27T15:13:21.179Z"
+        },
+        {
+          "documentId": "enB95CcCzvhA5E0jjN1P",
+          "createdAt": ""
         }
       ]
     },
@@ -81,13 +86,14 @@
   },
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
-    "sourceArchive": "Charakter Archiv Exporte/aleria-charakterarchiv-2026-09-04-01-59-49.json",
-    "sourceExportedAt": "2026-10-12T22:24:41.567Z",
+    "sourceArchive": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-pendrwn/emyr-pendrwn-standard.json",
+    "sourceExportedAt": "2026-11-28T16:00:00.000Z",
     "sourceUpdatedAt": "2026-07-27T15:13:21.179Z",
     "sourceDocumentIds": [
+      "enB95CcCzvhA5E0jjN1P",
       "enB95CcCzvhA5E0jjN1P"
     ],
-    "contentHash": "ffa938b36422540bce759443ced05dec420898bb47e293b912cf0ec7eeddc98d"
+    "contentHash": "4637fe80217b2b2f7141d2877c074c22976863d97d99a4bdc16928f28b850f1f"
   },
   "local": {
     "notes": "",
@@ -661,6 +667,59 @@
         "playerOwner": "",
         "currentLocation": "",
         "archived": false
+      },
+      {
+        "id": "enB95CcCzvhA5E0jjN1P",
+        "name": "Emyr Pendrwn",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "https://i.imgur.com/5A59Oo9.jpeg",
+            "emotes": [
+              {
+                "img": "https://i.imgur.com/NIOwG0k.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/E8FhJpF.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/CbuhKF6.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/X6wnu0a.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/SHs5Uqz.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/OX1gysS.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/lH5ig52.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/WXncJuH.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/KA28ffJ.png",
+                "label": ""
+              }
+            ],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:00.000Z"
+          }
+        ],
+        "imageSetSchemaVersion": 1,
+        "activeImageSetId": "standard"
       }
     ]
   },
@@ -1257,6 +1316,55 @@
     "createdAt": "2026-07-27T02:42:26.708Z",
     "playerOwner": "",
     "currentLocation": "",
-    "archived": false
+    "archived": false,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "https://i.imgur.com/5A59Oo9.jpeg",
+        "emotes": [
+          {
+            "img": "https://i.imgur.com/NIOwG0k.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/E8FhJpF.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/CbuhKF6.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/X6wnu0a.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/SHs5Uqz.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/OX1gysS.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/lH5ig52.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/WXncJuH.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/KA28ffJ.png",
+            "label": ""
+          }
+        ],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "imageSetSchemaVersion": 1,
+    "activeImageSetId": "standard"
   }
 }

@@ -1,3 +1,4 @@
+import { projectReviewedCenyrSource } from './support/reviewed-cenyr-family-source.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { FAMILY_REGISTRY } from '../../Stammbäume/assets/js/data/families.registry.js';
@@ -51,9 +52,9 @@ test('inherited metadata admission never exempts family content or other familie
       record => { record.family.persons[0].name = 'Unapproved'; },
       record => { record.family.parentages.pop(); }
     ]) {
-      const record = current(id);
+      const record = projectReviewedCenyrSource(current(id));
       mutate(record);
-      assert.throws(() => protectedAlbicFamilies([record]), /approved-gwynthor-family/, id);
+      assert.throws(() => protectedAlbicFamilies([record], value => value), /approved-gwynthor-family/, id);
     }
   }
   const unreviewed = current('haus-swyll');

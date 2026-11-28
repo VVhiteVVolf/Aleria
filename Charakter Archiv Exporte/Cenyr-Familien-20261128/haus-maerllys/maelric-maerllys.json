@@ -1,0 +1,121 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-maerllys/maelric-maerllys.json",
+  "character": {
+    "name": "Maelric Maerllys",
+    "title": "Bediensteter der Hauskammer",
+    "fraktion": "Haus Maerllys",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-maerllys/maelric-maerllys-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-maerllys/maelric-maerllys-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-maerllys--maelric-maerllys"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-maerllys--maelric-maerllys",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1701",
+      "death": "",
+      "houseId": "house-maerllys",
+      "houseName": "Haus Maerllys",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-maerllys",
+          "personId": "maelric-maerllys",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-maerllys&mode=view&person=maelric-maerllys",
+          "fingerprint": "{\"name\":\"Maelric Maerllys\",\"title\":\"Bediensteter der Hauskammer\",\"birth\":\"1701\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-maerllys\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-maerllys/maelric-maerllys-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"ellban-maerllys\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-maerllys--ellban-maerllys\",\"name\":\"Ellban Maerllys\"},{\"personId\":\"partner-ellban-maerllys\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-maerllys--partner-ellban-maerllys\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-maelric-maerllys\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-maerllys--partner-maelric-maerllys\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"helygin-maerllys\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-maerllys--helygin-maerllys\",\"name\":\"Helygin Maerllys\"},{\"personId\":\"ellric-maerllys\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-maerllys--ellric-maerllys\",\"name\":\"Ellric Maerllys\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "ellban-maerllys",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-maerllys--ellban-maerllys",
+            "name": "Ellban Maerllys"
+          },
+          {
+            "personId": "partner-ellban-maerllys",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-maerllys--partner-ellban-maerllys",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-maelric-maerllys",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-maerllys--partner-maelric-maerllys",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "helygin-maerllys",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-maerllys--helygin-maerllys",
+            "name": "Helygin Maerllys"
+          },
+          {
+            "personId": "ellric-maerllys",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-maerllys--ellric-maerllys",
+            "name": "Ellric Maerllys"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-maerllys--maelric-maerllys",
+    "gender": "male",
+    "age": 39
+  }
+}

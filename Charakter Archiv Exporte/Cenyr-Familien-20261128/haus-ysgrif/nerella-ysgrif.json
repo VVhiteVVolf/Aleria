@@ -1,0 +1,95 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-ysgrif/nerella-ysgrif.json",
+  "character": {
+    "name": "Nerella Ysgrif",
+    "title": "Lernt Buchführung",
+    "fraktion": "Haus Ysgrif",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-ysgrif/nerella-ysgrif-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-ysgrif/nerella-ysgrif-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-ysgrif--nerella-ysgrif"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-ysgrif--nerella-ysgrif",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1728",
+      "death": "",
+      "houseId": "house-ysgrif",
+      "houseName": "Haus Ysgrif",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-ysgrif",
+          "personId": "nerella-ysgrif",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-ysgrif&mode=view&person=nerella-ysgrif",
+          "fingerprint": "{\"name\":\"Nerella Ysgrif\",\"title\":\"Lernt Buchführung\",\"birth\":\"1728\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-ysgrif\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-ysgrif/nerella-ysgrif-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"abaelban-ysgrif\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-ysgrif--abaelban-ysgrif\",\"name\":\"Abaelban Ysgrif\"},{\"personId\":\"partner-abaelban-ysgrif\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-ysgrif--partner-abaelban-ysgrif\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "abaelban-ysgrif",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-ysgrif--abaelban-ysgrif",
+            "name": "Abaelban Ysgrif"
+          },
+          {
+            "personId": "partner-abaelban-ysgrif",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-ysgrif--partner-abaelban-ysgrif",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--haus-ysgrif--nerella-ysgrif",
+    "gender": "female",
+    "age": 12
+  }
+}

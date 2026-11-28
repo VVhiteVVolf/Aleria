@@ -1,0 +1,464 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--haus-aelmor--lleirena-aelmor",
+  "slug": "lleirena-aelmor",
+  "identity": {
+    "name": "Lleirena Aelmor",
+    "aliases": [],
+    "worldPersonId": "person--haus-aelmor--lleirena-aelmor"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-aelmor",
+      "label": "Haus Aelmor"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-aelmor",
+        "familyTitle": "Haus Aelmor",
+        "personId": "lleirena-aelmor",
+        "worldPersonId": "person--haus-aelmor--lleirena-aelmor",
+        "houseId": "house-aelmor",
+        "houseName": "Haus Aelmor",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "",
+        "fingerprint": "{\"name\":\"Lleirena Aelmor\",\"title\":\"Kaufmännische Buchhalterin\",\"birth\":\"1702\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-aelmor\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-aelmor/lleirena-aelmor-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"saithian-aelmor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-aelmor--saithian-aelmor\",\"name\":\"Saithian Aelmor\"},{\"personId\":\"partner-saithian-aelmor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-aelmor--partner-saithian-aelmor\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-lleirena-aelmor\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-aelmor--partner-lleirena-aelmor\",\"name\":\"Unbekannter Partner\"}],\"children\":[]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [],
+    "legacy": {
+      "tabs": [],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--haus-aelmor--lleirena-aelmor",
+      "documentIds": [
+        "person--haus-aelmor--lleirena-aelmor",
+        "person--haus-aelmor--lleirena-aelmor"
+      ],
+      "documents": [
+        {
+          "documentId": "person--haus-aelmor--lleirena-aelmor",
+          "createdAt": "2026-11-28T16:00:00.000Z",
+          "updatedAt": "2026-11-28T16:00:00.000Z"
+        },
+        {
+          "documentId": "person--haus-aelmor--lleirena-aelmor",
+          "createdAt": "",
+          "updatedAt": "2026-11-28T16:00:01.000Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-aelmor",
+        "personId": "lleirena-aelmor",
+        "worldPersonId": "person--haus-aelmor--lleirena-aelmor",
+        "url": ""
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Cenyr-Standardavatare-20261128/haus-aelmor/lleirena-aelmor.json",
+    "sourceExportedAt": "2026-11-28T16:00:01.000Z",
+    "sourceUpdatedAt": "2026-11-28T16:00:00.000Z",
+    "sourceDocumentIds": [
+      "person--haus-aelmor--lleirena-aelmor",
+      "person--haus-aelmor--lleirena-aelmor"
+    ],
+    "contentHash": "f85e33d865b2638986c54fab5923de8fe03bd6d0c2e5b28c7c37b4253d46abb9"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "cenyr-family-branches-20261128"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "name": "Lleirena Aelmor",
+        "title": "Kaufmännische Buchhalterin",
+        "fraktion": "Haus Aelmor",
+        "role": "",
+        "status": "active",
+        "relevance": "",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+        "currentLocation": "",
+        "origin": "",
+        "plotNode": "",
+        "profileLink": "",
+        "playerOwner": "",
+        "bio": "",
+        "aliases": [],
+        "archived": false,
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-aelmor/lleirena-aelmor-v1.webp",
+        "emotes": [],
+        "emotesOverride": true,
+        "imageSetSchemaVersion": 1,
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-aelmor/lleirena-aelmor-v1.webp",
+            "emotes": [],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:00.000Z"
+          }
+        ],
+        "activeImageSetId": "standard",
+        "imageSetsOverride": true,
+        "inventory": null,
+        "biography": null,
+        "identity": {
+          "worldPersonId": "person--haus-aelmor--lleirena-aelmor"
+        },
+        "genealogy": {
+          "worldPersonId": "person--haus-aelmor--lleirena-aelmor",
+          "sex": "female",
+          "status": "alive",
+          "birth": "1702",
+          "death": "",
+          "houseId": "house-aelmor",
+          "houseName": "Haus Aelmor",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "sources": [
+            {
+              "familyId": "haus-aelmor",
+              "personId": "lleirena-aelmor",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-11-28T16:00:00.000Z",
+              "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-aelmor&mode=view&person=lleirena-aelmor",
+              "fingerprint": "{\"name\":\"Lleirena Aelmor\",\"title\":\"Kaufmännische Buchhalterin\",\"birth\":\"1702\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-aelmor\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-aelmor/lleirena-aelmor-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"saithian-aelmor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-aelmor--saithian-aelmor\",\"name\":\"Saithian Aelmor\"},{\"personId\":\"partner-saithian-aelmor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-aelmor--partner-saithian-aelmor\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-lleirena-aelmor\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-aelmor--partner-lleirena-aelmor\",\"name\":\"Unbekannter Partner\"}],\"children\":[]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "saithian-aelmor",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "unknown",
+                "worldPersonId": "person--haus-aelmor--saithian-aelmor",
+                "name": "Saithian Aelmor"
+              },
+              {
+                "personId": "partner-saithian-aelmor",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "unknown",
+                "worldPersonId": "person--haus-aelmor--partner-saithian-aelmor",
+                "name": "Unbekannte Partnerin"
+              }
+            ],
+            "partners": [
+              {
+                "personId": "partner-lleirena-aelmor",
+                "type": "marriage",
+                "status": "active",
+                "certainty": "unknown",
+                "worldPersonId": "person--haus-aelmor--partner-lleirena-aelmor",
+                "name": "Unbekannter Partner"
+              }
+            ],
+            "children": []
+          }
+        },
+        "id": "person--haus-aelmor--lleirena-aelmor",
+        "gender": "female",
+        "age": 38
+      },
+      {
+        "id": "person--haus-aelmor--lleirena-aelmor",
+        "name": "Lleirena Aelmor",
+        "updatedAt": "2026-11-28T16:00:01.000Z",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-aelmor/lleirena-aelmor-v1.webp",
+            "emotes": [
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-01.webp",
+                "label": "Neutral"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-02.webp",
+                "label": "Freundlich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-03.webp",
+                "label": "Nachdenklich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-04.webp",
+                "label": "Skeptisch"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-05.webp",
+                "label": "Überrascht"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-06.webp",
+                "label": "Genervt"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-07.webp",
+                "label": "Entschlossen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-08.webp",
+                "label": "Verärgert"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-09.webp",
+                "label": "Unsicher"
+              }
+            ],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:01.000Z"
+          }
+        ],
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-01.webp",
+            "label": "Neutral"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-02.webp",
+            "label": "Freundlich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-03.webp",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-04.webp",
+            "label": "Skeptisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-05.webp",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-06.webp",
+            "label": "Genervt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-07.webp",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-08.webp",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-09.webp",
+            "label": "Unsicher"
+          }
+        ],
+        "imageSetSchemaVersion": 1,
+        "activeImageSetId": "standard"
+      }
+    ]
+  },
+  "character": {
+    "name": "Lleirena Aelmor",
+    "title": "Kaufmännische Buchhalterin",
+    "fraktion": "Haus Aelmor",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-aelmor/lleirena-aelmor-v1.webp",
+    "emotes": [
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-01.webp",
+        "label": "Neutral"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-02.webp",
+        "label": "Freundlich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-03.webp",
+        "label": "Nachdenklich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-04.webp",
+        "label": "Skeptisch"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-05.webp",
+        "label": "Überrascht"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-06.webp",
+        "label": "Genervt"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-07.webp",
+        "label": "Entschlossen"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-08.webp",
+        "label": "Verärgert"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-09.webp",
+        "label": "Unsicher"
+      }
+    ],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-aelmor/lleirena-aelmor-v1.webp",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-01.webp",
+            "label": "Neutral"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-02.webp",
+            "label": "Freundlich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-03.webp",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-04.webp",
+            "label": "Skeptisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-05.webp",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-06.webp",
+            "label": "Genervt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-07.webp",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-08.webp",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-aelmor/lleirena-aelmor/set-01-v1-09.webp",
+            "label": "Unsicher"
+          }
+        ],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:01.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-aelmor--lleirena-aelmor"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-aelmor--lleirena-aelmor",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1702",
+      "death": "",
+      "houseId": "house-aelmor",
+      "houseName": "Haus Aelmor",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-aelmor",
+          "personId": "lleirena-aelmor",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-aelmor&mode=view&person=lleirena-aelmor",
+          "fingerprint": "{\"name\":\"Lleirena Aelmor\",\"title\":\"Kaufmännische Buchhalterin\",\"birth\":\"1702\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-aelmor\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-aelmor/lleirena-aelmor-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"saithian-aelmor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-aelmor--saithian-aelmor\",\"name\":\"Saithian Aelmor\"},{\"personId\":\"partner-saithian-aelmor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-aelmor--partner-saithian-aelmor\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-lleirena-aelmor\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-aelmor--partner-lleirena-aelmor\",\"name\":\"Unbekannter Partner\"}],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "saithian-aelmor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-aelmor--saithian-aelmor",
+            "name": "Saithian Aelmor"
+          },
+          {
+            "personId": "partner-saithian-aelmor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-aelmor--partner-saithian-aelmor",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-lleirena-aelmor",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-aelmor--partner-lleirena-aelmor",
+            "name": "Unbekannter Partner"
+          }
+        ],
+        "children": []
+      }
+    },
+    "id": "person--haus-aelmor--lleirena-aelmor",
+    "gender": "female",
+    "age": 38
+  }
+}

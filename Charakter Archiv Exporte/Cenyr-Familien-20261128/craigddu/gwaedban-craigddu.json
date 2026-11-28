@@ -1,0 +1,95 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/craigddu/gwaedban-craigddu.json",
+  "character": {
+    "name": "Gwaedban Craigddu",
+    "title": "Junger Baumeister der Gwynthorer Gilde",
+    "fraktion": "Haus Craigddu",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-craigddu/gwaedban-craigddu-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-craigddu/gwaedban-craigddu-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--craigddu--gwaedban-craigddu"
+    },
+    "genealogy": {
+      "worldPersonId": "person--craigddu--gwaedban-craigddu",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1717",
+      "death": "",
+      "houseId": "house-craigddu",
+      "houseName": "Haus Craigddu",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "craigddu",
+          "personId": "gwaedban-craigddu",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=craigddu&mode=view&person=gwaedban-craigddu",
+          "fingerprint": "{\"name\":\"Gwaedban Craigddu\",\"title\":\"Junger Baumeister der Gwynthorer Gilde\",\"birth\":\"1717\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-craigddu\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-craigddu/gwaedban-craigddu-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"cyran-craigddu\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--craigddu--cyran-craigddu\",\"name\":\"Cyran Craigddu\"},{\"personId\":\"lleira-craigddu\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--craigddu--lleira-craigddu\",\"name\":\"Lleira\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "cyran-craigddu",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--craigddu--cyran-craigddu",
+            "name": "Cyran Craigddu"
+          },
+          {
+            "personId": "lleira-craigddu",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--craigddu--lleira-craigddu",
+            "name": "Lleira"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--craigddu--gwaedban-craigddu",
+    "gender": "male",
+    "age": 23
+  }
+}

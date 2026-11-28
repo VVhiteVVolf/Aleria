@@ -32,7 +32,7 @@
           "Herrschaft der Gafyr"
         ],
         "url": "",
-        "fingerprint": "{\"name\":\"Bedwyr Caws\",\"title\":\"Ältester Sohn · Ziegenhof\",\"birth\":\"\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-caws\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caws/bedwyr-caws.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"goronvy-caws\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caws--goronvy-caws\",\"name\":\"Goronvy Caws\"}],\"partners\":[],\"children\":[{\"personId\":\"eirwyn-caws\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caws--eirwyn-caws\",\"name\":\"Eirwyn Caws\"}]}}",
+        "fingerprint": "{\"name\":\"Bedwyr Caws\",\"title\":\"Ältester Sohn · Ziegenhof\",\"birth\":\"1690?\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-caws\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caws/bedwyr-caws.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"goronvy-caws\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caws--goronvy-caws\",\"name\":\"Goronvy Caws\"}],\"partners\":[{\"personId\":\"partner-bedwyr-caws\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-caws--partner-bedwyr-caws\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"planung-caws-bedwyrs-aelteste-tochter\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-caws--planung-caws-bedwyrs-aelteste-tochter\",\"name\":\"Gwenwen Caws\"},{\"personId\":\"planung-caws-bedwyrs-sohn\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-caws--planung-caws-bedwyrs-sohn\",\"name\":\"Janan Caws\"},{\"personId\":\"eirwyn-caws\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caws--eirwyn-caws\",\"name\":\"Eirwyn Caws\"},{\"personId\":\"planung-caws-zweite-tochter-auf-dem-hof\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-caws--planung-caws-zweite-tochter-auf-dem-hof\",\"name\":\"Saira Caws\"},{\"personId\":\"planung-caws-dritte-tochter-auf-dem-hof\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-caws--planung-caws-dritte-tochter-auf-dem-hof\",\"name\":\"Jannin Caws\"}]}}",
         "score": 1000
       }
     ],
@@ -79,7 +79,7 @@
     "sourceDocumentIds": [
       "person--haus-caws--bedwyr-caws"
     ],
-    "contentHash": "bcb08f6922058ce54ee4bd68f3bdac0ff99cf4c659f381a07e5ba2539b07cac4"
+    "contentHash": "e16482ac8ae02aca9a4413557059e88e1e33a2e91a917d1b094f3050984af300"
   },
   "local": {
     "notes": "",
@@ -185,7 +185,7 @@
       "worldPersonId": "person--haus-caws--bedwyr-caws",
       "sex": "male",
       "status": "alive",
-      "birth": "",
+      "birth": "1690?",
       "death": "",
       "houseId": "house-caws",
       "houseName": "Familie Caws",
@@ -201,7 +201,7 @@
           "importedAt": "2026-11-27T18:12:03Z",
           "lastSyncedAt": "2026-11-27T18:12:03Z",
           "url": "",
-          "fingerprint": "{\"name\":\"Bedwyr Caws\",\"title\":\"Ältester Sohn · Ziegenhof\",\"birth\":\"\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-caws\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caws/bedwyr-caws.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"goronvy-caws\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caws--goronvy-caws\",\"name\":\"Goronvy Caws\"}],\"partners\":[],\"children\":[{\"personId\":\"eirwyn-caws\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caws--eirwyn-caws\",\"name\":\"Eirwyn Caws\"}]}}"
+          "fingerprint": "{\"name\":\"Bedwyr Caws\",\"title\":\"Ältester Sohn · Ziegenhof\",\"birth\":\"1690?\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-caws\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caws/bedwyr-caws.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"goronvy-caws\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caws--goronvy-caws\",\"name\":\"Goronvy Caws\"}],\"partners\":[{\"personId\":\"partner-bedwyr-caws\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-caws--partner-bedwyr-caws\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"planung-caws-bedwyrs-aelteste-tochter\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-caws--planung-caws-bedwyrs-aelteste-tochter\",\"name\":\"Gwenwen Caws\"},{\"personId\":\"planung-caws-bedwyrs-sohn\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-caws--planung-caws-bedwyrs-sohn\",\"name\":\"Janan Caws\"},{\"personId\":\"eirwyn-caws\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caws--eirwyn-caws\",\"name\":\"Eirwyn Caws\"},{\"personId\":\"planung-caws-zweite-tochter-auf-dem-hof\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-caws--planung-caws-zweite-tochter-auf-dem-hof\",\"name\":\"Saira Caws\"},{\"personId\":\"planung-caws-dritte-tochter-auf-dem-hof\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-caws--planung-caws-dritte-tochter-auf-dem-hof\",\"name\":\"Jannin Caws\"}]}}"
         }
       ],
       "relationships": {
@@ -215,8 +215,33 @@
             "name": "Goronvy Caws"
           }
         ],
-        "partners": [],
+        "partners": [
+          {
+            "personId": "partner-bedwyr-caws",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-caws--partner-bedwyr-caws",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
         "children": [
+          {
+            "personId": "planung-caws-bedwyrs-aelteste-tochter",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-caws--planung-caws-bedwyrs-aelteste-tochter",
+            "name": "Gwenwen Caws"
+          },
+          {
+            "personId": "planung-caws-bedwyrs-sohn",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-caws--planung-caws-bedwyrs-sohn",
+            "name": "Janan Caws"
+          },
           {
             "personId": "eirwyn-caws",
             "type": "biological",
@@ -224,6 +249,22 @@
             "certainty": "confirmed",
             "worldPersonId": "person--haus-caws--eirwyn-caws",
             "name": "Eirwyn Caws"
+          },
+          {
+            "personId": "planung-caws-zweite-tochter-auf-dem-hof",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-caws--planung-caws-zweite-tochter-auf-dem-hof",
+            "name": "Saira Caws"
+          },
+          {
+            "personId": "planung-caws-dritte-tochter-auf-dem-hof",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-caws--planung-caws-dritte-tochter-auf-dem-hof",
+            "name": "Jannin Caws"
           }
         ]
       }

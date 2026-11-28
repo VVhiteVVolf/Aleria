@@ -1,8 +1,9 @@
 import { geographicKey } from '../world-directory/geographic-key.mjs';
+import { officePlaceKey } from './local-offices.mjs';
 import { classifyLocalAuthority, createLocalAuthority, GUILD_LEASE, localAuthorityTitle } from './local-authority.mjs';
 import { watchOfficeId } from './military-organization.mjs';
 
-export const settlementDepartmentId = name => 'ortsrat-' + geographicKey(name);
+export const settlementDepartmentId = name => 'ortsrat-' + officePlaceKey(name);
 
 // These places already have their own territorial administration.
 const establishedSeats = new Set(['gwynthor', 'rhosmere', 'abergwint', 'castellbryn', 'aberllan', 'oilean']);
@@ -73,17 +74,16 @@ const recordedCouncils = {
   llysfaen: ['Glyn', 'Jernigan', 'Blevins', 'Talfryn', 'Crewe'],
   craithglyn: ['Tynged', 'Lloed', 'Tarw'],
 };
-const additionalOffices = {
-  bronhir: { diplomatie: [office('buergermeister', 'Bürgermeister von Bronhir',
-    'Vertritt die Gemeinde in weltlichen Angelegenheiten neben dem Lehenswart.', { icon: 'coordination' })] },
-};
+const mayorPost = (name, contact = {}) => office('buergermeister', `${contact.title || 'Bürgermeister'} von ${name}`,
+  'Vertritt die Gemeinde in weltlichen Angelegenheiten neben dem Lehenswart.',
+  { icon: 'coordination', holder: contact.id, note: contact.note });
 
-export function settlementDefinition(place, { authority, template = false } = {}) {
+export function settlementDefinition(place, { authority, mayor, template = false } = {}) {
   const normalized = { ...place, type: String(place.type || '').replaceAll('-', ' ') };
   const profile = settlementProfile(normalized, authority, { template });
   if (!profile) return null;
   const { name } = normalized;
-  const key = geographicKey(name);
+  const key = officePlaceKey(name);
   const office = authority || createLocalAuthority(normalized, null, 'der zuständigen Herrschaft');
   if (!authority && profile.kind === 'military' && !militaryLeaders.has(office.role)) office.role = 'hauptmann';
   if (!authority && profile.kind === 'civic' && office.kind === 'open') office.role = 'buergermeister';
@@ -91,6 +91,7 @@ export function settlementDefinition(place, { authority, template = false } = {}
   const [council, member, count, duty] = councilDefaults[profile.kind];
   const families = recordedCouncils[key];
   const councilTitle = council === 'Ortsrat' && profile.label === 'Stadtherrschaft' ? 'Stadtrat' : council;
+  const municipalLead = mayor || key === 'bronhir' ? mayorPost(name, mayor) : null;
   const references = {
     wache: 'militaer/' + watchOfficeId(name),
     diakon: 'klerus/diakon-' + key,
@@ -99,7 +100,8 @@ export function settlementDefinition(place, { authority, template = false } = {}
     meldestelle: 'spionage/zelle-' + key,
   };
   const government = governmentAreas.flatMap(({ id, title, icon, roles, jurisdiction }) => {
-    const slots = [...(additionalOffices[key]?.[id] || []), ...(roles[profile.kind] || [])];
+    const slots = [...(roles[profile.kind] || [])];
+    if (id === 'diplomatie' && municipalLead) slots.unshift(municipalLead);
     if (id === 'militaer' && separateWatch) slots.push(captain);
     if (!slots.length) return [];
     return [{ id: `ortsregierung-${id}`, title, icon, slots: slots.map(slot => ({

@@ -1,0 +1,129 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-ysgrif/idris-ysgrif.json",
+  "character": {
+    "name": "Idris Ysgrif",
+    "title": "Ältestes überliefertes Oberhaupt des Hauses Ysgrif",
+    "fraktion": "Haus Ysgrif",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-ysgrif/idris-ysgrif-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-ysgrif/idris-ysgrif-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-ysgrif--idris-ysgrif"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-ysgrif--idris-ysgrif",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1666",
+      "death": "",
+      "houseId": "house-ysgrif",
+      "houseName": "Haus Ysgrif",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-ysgrif",
+          "personId": "idris-ysgrif",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-ysgrif&mode=view&person=idris-ysgrif",
+          "fingerprint": "{\"name\":\"Idris Ysgrif\",\"title\":\"Ältestes überliefertes Oberhaupt des Hauses Ysgrif\",\"birth\":\"1666\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-ysgrif\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-ysgrif/idris-ysgrif-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"haus-ysgrif-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--haus-ysgrif--haus-ysgrif-gruender\",\"name\":\"??? Ysgrif\"},{\"personId\":\"haus-ysgrif-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--haus-ysgrif--haus-ysgrif-gruenderin\",\"name\":\"??? Ysgrif\"}],\"partners\":[{\"personId\":\"efa-spouse-ysgrif\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--efa-spouse-ysgrif\",\"name\":\"Efa\"}],\"children\":[{\"personId\":\"aneirin-ysgrif\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-ysgrif--aneirin-ysgrif\",\"name\":\"Aneirin Ysgrif\"},{\"personId\":\"bryn-ysgrif\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-ysgrif--bryn-ysgrif\",\"name\":\"Bryn Ysgrif\"},{\"personId\":\"madoc-ysgrif\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-ysgrif--madoc-ysgrif\",\"name\":\"Madoc Ysgrif\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "haus-ysgrif-gruender",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "probable",
+            "worldPersonId": "person--haus-ysgrif--haus-ysgrif-gruender",
+            "name": "??? Ysgrif"
+          },
+          {
+            "personId": "haus-ysgrif-gruenderin",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "probable",
+            "worldPersonId": "person--haus-ysgrif--haus-ysgrif-gruenderin",
+            "name": "??? Ysgrif"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "efa-spouse-ysgrif",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--efa-spouse-ysgrif",
+            "name": "Efa"
+          }
+        ],
+        "children": [
+          {
+            "personId": "aneirin-ysgrif",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-ysgrif--aneirin-ysgrif",
+            "name": "Aneirin Ysgrif"
+          },
+          {
+            "personId": "bryn-ysgrif",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-ysgrif--bryn-ysgrif",
+            "name": "Bryn Ysgrif"
+          },
+          {
+            "personId": "madoc-ysgrif",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-ysgrif--madoc-ysgrif",
+            "name": "Madoc Ysgrif"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-ysgrif--idris-ysgrif",
+    "gender": "male",
+    "age": 74
+  }
+}

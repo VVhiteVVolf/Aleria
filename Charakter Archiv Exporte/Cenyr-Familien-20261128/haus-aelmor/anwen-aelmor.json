@@ -1,0 +1,104 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-aelmor/anwen-aelmor.json",
+  "character": {
+    "name": "Anwen Aelmor",
+    "title": "An Haus Braglas verheiratete Aelmor",
+    "fraktion": "Haus Aelmor",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-aelmor/anwen-aelmor-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-aelmor/anwen-aelmor-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-aelmor--anwen-aelmor"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-aelmor--anwen-aelmor",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1696",
+      "death": "",
+      "houseId": "house-aelmor",
+      "houseName": "Haus Aelmor",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-aelmor",
+          "personId": "anwen-aelmor",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-aelmor&mode=view&person=anwen-aelmor",
+          "fingerprint": "{\"name\":\"Anwen Aelmor\",\"title\":\"An Haus Braglas verheiratete Aelmor\",\"birth\":\"1696\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-aelmor\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-aelmor/anwen-aelmor-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"bledri-aelmor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-aelmor--bledri-aelmor\",\"name\":\"Bledri Aelmor\"},{\"personId\":\"nest-spouse-aelmor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--nest-spouse-aelmor\",\"name\":\"Nest\"}],\"partners\":[{\"personId\":\"bryn-braglas\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-braglas--bryn-braglas\",\"name\":\"Bryn Braglas\"}],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "bledri-aelmor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-aelmor--bledri-aelmor",
+            "name": "Bledri Aelmor"
+          },
+          {
+            "personId": "nest-spouse-aelmor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--nest-spouse-aelmor",
+            "name": "Nest"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "bryn-braglas",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-braglas--bryn-braglas",
+            "name": "Bryn Braglas"
+          }
+        ],
+        "children": []
+      }
+    },
+    "id": "person--haus-aelmor--anwen-aelmor",
+    "gender": "female",
+    "age": 44
+  }
+}

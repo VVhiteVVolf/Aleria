@@ -1,4 +1,4 @@
-import { geographicKey } from '../world-directory/geographic-key.mjs';
+import { officePlaceKey } from './local-offices.mjs';
 
 export const CENYR_MARSHAL_DUTY = 'Der Marschall ist der oberste militärische Amtsträger seiner Herrschaft. Er befehligt ihre Ortswachen und führt das Heer gemeinsam mit den ihm unterstellten Kommandanten der Hausmacht. Die Befehlsgewalt gegenüber einem anderen Adelshaus richtet sich nach Lehnsrang und Aufgebot.';
 
@@ -26,7 +26,7 @@ export function repeatableNavalPost(slot, template) {
     templateId: template.id, templateTitle: template.title, templateDescription: template.description };
 }
 
-export const watchOfficeId = name => 'wacht-' + geographicKey(name).replace(/^twr/u, '');
+export const watchOfficeId = name => 'wacht-' + officePlaceKey(name).replace(/^twr/u, '');
 
 export function watchSection(places, reportsTo, overrides = {}) {
   return {

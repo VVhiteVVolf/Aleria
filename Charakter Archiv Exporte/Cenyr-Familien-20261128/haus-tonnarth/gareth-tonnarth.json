@@ -1,0 +1,113 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-tonnarth/gareth-tonnarth.json",
+  "character": {
+    "name": "Gareth Tonnarth",
+    "title": "Lediger Onkel Llewarchs",
+    "fraktion": "Haus Tonnarth",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-tonnarth/gareth-tonnarth-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-tonnarth/gareth-tonnarth-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-tonnarth--gareth-tonnarth"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-tonnarth--gareth-tonnarth",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1695",
+      "death": "",
+      "houseId": "house-tonnarth",
+      "houseName": "Haus Tonnarth",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-tonnarth",
+          "personId": "gareth-tonnarth",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-tonnarth&mode=view&person=gareth-tonnarth",
+          "fingerprint": "{\"name\":\"Gareth Tonnarth\",\"title\":\"Lediger Onkel Llewarchs\",\"birth\":\"1695\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-tonnarth\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-tonnarth/gareth-tonnarth-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"idris-tonnarth\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-tonnarth--idris-tonnarth\",\"name\":\"Idris Tonnarth\"},{\"personId\":\"lowri-spouse-tonnarth\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--lowri-spouse-tonnarth\",\"name\":\"Lowri\"}],\"partners\":[{\"personId\":\"mair-affair-tonnarth\",\"type\":\"affair\",\"status\":\"ended\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--mair-affair-tonnarth\",\"name\":\"Mair\"}],\"children\":[{\"personId\":\"caradog-bastard-tonnarth\",\"type\":\"biological\",\"legitimacy\":\"legitimized\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-tonnarth--caradog-bastard-tonnarth\",\"name\":\"Caradog Tonnarth\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "idris-tonnarth",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-tonnarth--idris-tonnarth",
+            "name": "Idris Tonnarth"
+          },
+          {
+            "personId": "lowri-spouse-tonnarth",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--lowri-spouse-tonnarth",
+            "name": "Lowri"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "mair-affair-tonnarth",
+            "type": "affair",
+            "status": "ended",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--mair-affair-tonnarth",
+            "name": "Mair"
+          }
+        ],
+        "children": [
+          {
+            "personId": "caradog-bastard-tonnarth",
+            "type": "biological",
+            "legitimacy": "legitimized",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-tonnarth--caradog-bastard-tonnarth",
+            "name": "Caradog Tonnarth"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-tonnarth--gareth-tonnarth",
+    "gender": "male",
+    "age": 45
+  }
+}

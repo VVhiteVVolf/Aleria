@@ -32,7 +32,7 @@
           "Herrschaft der Saethwyr"
         ],
         "url": "",
-        "fingerprint": "{\"name\":\"Merfyn Penwaig\",\"title\":\"Vogt des Hauses Saethwyr\",\"birth\":\"\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-penwaig\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-penwaig/merfyn-penwaig.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[]}}",
+        "fingerprint": "{\"name\":\"Merfyn Penwaig\",\"title\":\"Vogt des Hauses Saethwyr\",\"birth\":\"1641\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-penwaig\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-penwaig/merfyn-penwaig.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"planung-penwaig-alter-fischer\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--planung-penwaig-alter-fischer\",\"name\":\"Neddwyn Penwaig\"},{\"personId\":\"partner-planung-penwaig-alter-fischer\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--partner-planung-penwaig-alter-fischer\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-merfyn-penwaig\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--partner-merfyn-penwaig\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"einion-penwaig\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-penwaig--einion-penwaig\",\"name\":\"Einion Penwaig\"},{\"personId\":\"bledri-penwaig\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-penwaig--bledri-penwaig\",\"name\":\"Bledri Penwaig\"},{\"personId\":\"planung-penwaig-erste-tochter-von-merfyn\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--planung-penwaig-erste-tochter-von-merfyn\",\"name\":\"Ellys Penwaig\"},{\"personId\":\"planung-penwaig-zweite-tochter-von-merfyn\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--planung-penwaig-zweite-tochter-von-merfyn\",\"name\":\"Helygena Penwaig\"},{\"personId\":\"planung-penwaig-dritte-tochter-von-merfyn\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--planung-penwaig-dritte-tochter-von-merfyn\",\"name\":\"Kyrae Penwaig\"}]}}",
         "score": 1000
       }
     ],
@@ -74,12 +74,12 @@
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
     "sourceArchive": "Charakter Archiv Exporte/Celtigerns Wacht Familien/merfyn-penwaig.json",
-    "sourceExportedAt": "2026-11-27T18:12:03Z",
+    "sourceExportedAt": "2026-11-27T21:13:02Z",
     "sourceUpdatedAt": "",
     "sourceDocumentIds": [
       "person--haus-penwaig--merfyn-penwaig"
     ],
-    "contentHash": "c6aea3916c2b9647f918d5c92bc59c083be6e7f5ae6dbd6691383ffbf2372d89"
+    "contentHash": "1673530bcedd0d576ce972ecd393eab9ef6b9ee468c2374075274d491de23849"
   },
   "local": {
     "notes": "",
@@ -96,7 +96,7 @@
         "title": "Vogt des Hauses Saethwyr",
         "gender": "male",
         "portrait": "../Stammbäume/assets/images/portraits/haus-penwaig/merfyn-penwaig.jpeg",
-        "bio": "Merfyn ist laut Bildbeschriftung 99 Jahre alt und amtierender Vogt des Hauses Saethwyr.",
+        "bio": "Merfyn ist der Vater von Einion und Bledri und der Großvater von Mererid. Die Bildbeschriftung nennt ihn als 99-jährigen Vogt des Hauses Saethwyr. Patricks Fließtext schreibt Alter und Amt Einion zu.",
         "biography": {
           "schema": "aleria.biography-module",
           "schemaVersion": 1,
@@ -122,7 +122,7 @@
           "biography": {
             "portrait": "../Stammbäume/assets/images/portraits/haus-penwaig/merfyn-penwaig.jpeg",
             "biographyTitle": "Vogt des Hauses Saethwyr",
-            "biographyText": "Merfyn ist laut Bildbeschriftung 99 Jahre alt und amtierender Vogt des Hauses Saethwyr.",
+            "biographyText": "Merfyn ist der Vater von Einion und Bledri und der Großvater von Mererid. Die Bildbeschriftung nennt ihn als 99-jährigen Vogt des Hauses Saethwyr. Patricks Fließtext schreibt Alter und Amt Einion zu.",
             "documentsTitle": "Stammbaum",
             "documents": [
               {
@@ -150,7 +150,7 @@
     "title": "Vogt des Hauses Saethwyr",
     "gender": "male",
     "portrait": "../Stammbäume/assets/images/portraits/haus-penwaig/merfyn-penwaig.jpeg",
-    "bio": "Merfyn ist laut Bildbeschriftung 99 Jahre alt und amtierender Vogt des Hauses Saethwyr.",
+    "bio": "Merfyn ist der Vater von Einion und Bledri und der Großvater von Mererid. Die Bildbeschriftung nennt ihn als 99-jährigen Vogt des Hauses Saethwyr. Patricks Fließtext schreibt Alter und Amt Einion zu.",
     "biography": {
       "schema": "aleria.biography-module",
       "schemaVersion": 1,
@@ -176,7 +176,7 @@
       "biography": {
         "portrait": "../Stammbäume/assets/images/portraits/haus-penwaig/merfyn-penwaig.jpeg",
         "biographyTitle": "Vogt des Hauses Saethwyr",
-        "biographyText": "Merfyn ist laut Bildbeschriftung 99 Jahre alt und amtierender Vogt des Hauses Saethwyr.",
+        "biographyText": "Merfyn ist der Vater von Einion und Bledri und der Großvater von Mererid. Die Bildbeschriftung nennt ihn als 99-jährigen Vogt des Hauses Saethwyr. Patricks Fließtext schreibt Alter und Amt Einion zu.",
         "documentsTitle": "Stammbaum",
         "documents": [
           {
@@ -194,7 +194,7 @@
       "worldPersonId": "person--haus-penwaig--merfyn-penwaig",
       "sex": "male",
       "status": "alive",
-      "birth": "",
+      "birth": "1641",
       "death": "",
       "houseId": "house-penwaig",
       "houseName": "Familie Penwaig",
@@ -207,16 +207,83 @@
           "personId": "merfyn-penwaig",
           "releaseId": "",
           "publishedAt": "",
-          "importedAt": "2026-11-27T18:12:03Z",
-          "lastSyncedAt": "2026-11-27T18:12:03Z",
+          "importedAt": "2026-11-27T21:13:02Z",
+          "lastSyncedAt": "2026-11-27T21:13:02Z",
           "url": "",
-          "fingerprint": "{\"name\":\"Merfyn Penwaig\",\"title\":\"Vogt des Hauses Saethwyr\",\"birth\":\"\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-penwaig\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-penwaig/merfyn-penwaig.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[]}}"
+          "fingerprint": "{\"name\":\"Merfyn Penwaig\",\"title\":\"Vogt des Hauses Saethwyr\",\"birth\":\"1641\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-penwaig\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-penwaig/merfyn-penwaig.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"planung-penwaig-alter-fischer\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--planung-penwaig-alter-fischer\",\"name\":\"Neddwyn Penwaig\"},{\"personId\":\"partner-planung-penwaig-alter-fischer\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--partner-planung-penwaig-alter-fischer\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-merfyn-penwaig\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--partner-merfyn-penwaig\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"einion-penwaig\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-penwaig--einion-penwaig\",\"name\":\"Einion Penwaig\"},{\"personId\":\"bledri-penwaig\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-penwaig--bledri-penwaig\",\"name\":\"Bledri Penwaig\"},{\"personId\":\"planung-penwaig-erste-tochter-von-merfyn\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--planung-penwaig-erste-tochter-von-merfyn\",\"name\":\"Ellys Penwaig\"},{\"personId\":\"planung-penwaig-zweite-tochter-von-merfyn\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--planung-penwaig-zweite-tochter-von-merfyn\",\"name\":\"Helygena Penwaig\"},{\"personId\":\"planung-penwaig-dritte-tochter-von-merfyn\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--planung-penwaig-dritte-tochter-von-merfyn\",\"name\":\"Kyrae Penwaig\"}]}}"
         }
       ],
       "relationships": {
-        "parents": [],
-        "partners": [],
-        "children": []
+        "parents": [
+          {
+            "personId": "planung-penwaig-alter-fischer",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-penwaig--planung-penwaig-alter-fischer",
+            "name": "Neddwyn Penwaig"
+          },
+          {
+            "personId": "partner-planung-penwaig-alter-fischer",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-penwaig--partner-planung-penwaig-alter-fischer",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-merfyn-penwaig",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-penwaig--partner-merfyn-penwaig",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "einion-penwaig",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-penwaig--einion-penwaig",
+            "name": "Einion Penwaig"
+          },
+          {
+            "personId": "bledri-penwaig",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-penwaig--bledri-penwaig",
+            "name": "Bledri Penwaig"
+          },
+          {
+            "personId": "planung-penwaig-erste-tochter-von-merfyn",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-penwaig--planung-penwaig-erste-tochter-von-merfyn",
+            "name": "Ellys Penwaig"
+          },
+          {
+            "personId": "planung-penwaig-zweite-tochter-von-merfyn",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-penwaig--planung-penwaig-zweite-tochter-von-merfyn",
+            "name": "Helygena Penwaig"
+          },
+          {
+            "personId": "planung-penwaig-dritte-tochter-von-merfyn",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-penwaig--planung-penwaig-dritte-tochter-von-merfyn",
+            "name": "Kyrae Penwaig"
+          }
+        ]
       }
     },
     "age": 99,

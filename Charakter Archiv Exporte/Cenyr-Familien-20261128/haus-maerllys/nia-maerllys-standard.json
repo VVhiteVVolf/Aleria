@@ -1,0 +1,56 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-maerllys/nia-maerllys-standard.json",
+  "character": {
+    "id": "qN5et9e7KaWlIPTSrsXt",
+    "name": "Nia Maerllys",
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "https://i.imgur.com/TY1Vpop.png",
+        "emotes": [
+          {
+            "img": "https://i.imgur.com/JH1X26H.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/WLuZSKD.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/EuLCix3.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/AQTWDBA.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/QKJKMGH.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/tvunqj2.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/VzGaAhQ.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/TiyTSTu.png",
+            "label": ""
+          }
+        ],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "imageSetSchemaVersion": 1,
+    "activeImageSetId": "standard"
+  }
+}

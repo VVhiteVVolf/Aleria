@@ -152,7 +152,10 @@ function applyAlmanachDashboardSceneActivity(sections = []) {
   discovery?.classList.remove('archive-dashboard-panel-full');
   list.innerHTML = buildArchiveDashboardSceneCards(sections, { activityOnly: true });
   if (count) {
-    count.textContent = `${activeCount} aktive Szene${activeCount === 1 ? '' : 'n'}`;
+    const shown = list.childElementCount;
+    count.textContent = shown < activeCount
+      ? `${shown} von ${activeCount} aktiven Szenen`
+      : `${activeCount} aktive Szene${activeCount === 1 ? '' : 'n'}`;
     count.hidden = !activeCount;
   }
   if (typeof refreshArchiveDashboardHeroActions === 'function') {

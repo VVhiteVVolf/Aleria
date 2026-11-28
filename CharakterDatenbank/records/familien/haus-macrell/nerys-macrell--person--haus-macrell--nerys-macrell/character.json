@@ -32,7 +32,7 @@
           "Herrschaft der Saethwyr"
         ],
         "url": "",
-        "fingerprint": "{\"name\":\"Nerys Macrell\",\"title\":\"An Bord von Arian Saethwyr\",\"birth\":\"\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-macrell\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-macrell/nerys-macrell.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[]}}",
+        "fingerprint": "{\"name\":\"Nerys Macrell\",\"title\":\"An Bord von Arian Saethwyr\",\"birth\":\"1716?\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-macrell\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-macrell/nerys-macrell.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"madoc-macrell\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-macrell--madoc-macrell\",\"name\":\"Madoc Macrell\"}],\"partners\":[],\"children\":[]}}",
         "score": 1000
       }
     ],
@@ -74,12 +74,12 @@
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
     "sourceArchive": "Charakter Archiv Exporte/Celtigerns Wacht Familien/nerys-macrell.json",
-    "sourceExportedAt": "2026-11-27T18:12:03Z",
+    "sourceExportedAt": "2026-11-27T21:13:02Z",
     "sourceUpdatedAt": "",
     "sourceDocumentIds": [
       "person--haus-macrell--nerys-macrell"
     ],
-    "contentHash": "2fa5297c8dd667573ad054d5ffeac84d543e7cf8e905fe82031fc8dade878b21"
+    "contentHash": "9da21825151ffe433da48dc2b822c4a25ba570ad3cedcbd31c6e5d776047a797"
   },
   "local": {
     "notes": "",
@@ -96,7 +96,7 @@
         "title": "An Bord von Arian Saethwyr",
         "gender": "female",
         "portrait": "../Stammbäume/assets/images/portraits/haus-macrell/nerys-macrell.jpeg",
-        "bio": "Nerys wird Arians Schiff zugeordnet. Arian Saethwyr ist die Kapitänin des bestehenden Schiffskommandos. Nerys’ genauer Bordposten ist offen.",
+        "bio": "Nerys ist Madocs Tochter und Morcants Enkelin. Sie ist an Bord von Kapitänin Arian Saethwyrs Schiff. Ihr genauer Bordposten ist offen.",
         "biography": {
           "schema": "aleria.biography-module",
           "schemaVersion": 1,
@@ -118,7 +118,7 @@
           "biography": {
             "portrait": "../Stammbäume/assets/images/portraits/haus-macrell/nerys-macrell.jpeg",
             "biographyTitle": "An Bord von Arian Saethwyr",
-            "biographyText": "Nerys wird Arians Schiff zugeordnet. Arian Saethwyr ist die Kapitänin des bestehenden Schiffskommandos. Nerys’ genauer Bordposten ist offen.",
+            "biographyText": "Nerys ist Madocs Tochter und Morcants Enkelin. Sie ist an Bord von Kapitänin Arian Saethwyrs Schiff. Ihr genauer Bordposten ist offen.",
             "documentsTitle": "Stammbaum",
             "documents": [
               {
@@ -145,7 +145,7 @@
     "title": "An Bord von Arian Saethwyr",
     "gender": "female",
     "portrait": "../Stammbäume/assets/images/portraits/haus-macrell/nerys-macrell.jpeg",
-    "bio": "Nerys wird Arians Schiff zugeordnet. Arian Saethwyr ist die Kapitänin des bestehenden Schiffskommandos. Nerys’ genauer Bordposten ist offen.",
+    "bio": "Nerys ist Madocs Tochter und Morcants Enkelin. Sie ist an Bord von Kapitänin Arian Saethwyrs Schiff. Ihr genauer Bordposten ist offen.",
     "biography": {
       "schema": "aleria.biography-module",
       "schemaVersion": 1,
@@ -167,7 +167,7 @@
       "biography": {
         "portrait": "../Stammbäume/assets/images/portraits/haus-macrell/nerys-macrell.jpeg",
         "biographyTitle": "An Bord von Arian Saethwyr",
-        "biographyText": "Nerys wird Arians Schiff zugeordnet. Arian Saethwyr ist die Kapitänin des bestehenden Schiffskommandos. Nerys’ genauer Bordposten ist offen.",
+        "biographyText": "Nerys ist Madocs Tochter und Morcants Enkelin. Sie ist an Bord von Kapitänin Arian Saethwyrs Schiff. Ihr genauer Bordposten ist offen.",
         "documentsTitle": "Stammbaum",
         "documents": [
           {
@@ -185,7 +185,7 @@
       "worldPersonId": "person--haus-macrell--nerys-macrell",
       "sex": "female",
       "status": "alive",
-      "birth": "",
+      "birth": "1716?",
       "death": "",
       "houseId": "house-macrell",
       "houseName": "Haus Macrell",
@@ -198,14 +198,23 @@
           "personId": "nerys-macrell",
           "releaseId": "",
           "publishedAt": "",
-          "importedAt": "2026-11-27T18:12:03Z",
-          "lastSyncedAt": "2026-11-27T18:12:03Z",
+          "importedAt": "2026-11-27T21:13:02Z",
+          "lastSyncedAt": "2026-11-27T21:13:02Z",
           "url": "",
-          "fingerprint": "{\"name\":\"Nerys Macrell\",\"title\":\"An Bord von Arian Saethwyr\",\"birth\":\"\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-macrell\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-macrell/nerys-macrell.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[]}}"
+          "fingerprint": "{\"name\":\"Nerys Macrell\",\"title\":\"An Bord von Arian Saethwyr\",\"birth\":\"1716?\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-macrell\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-macrell/nerys-macrell.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"madoc-macrell\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-macrell--madoc-macrell\",\"name\":\"Madoc Macrell\"}],\"partners\":[],\"children\":[]}}"
         }
       ],
       "relationships": {
-        "parents": [],
+        "parents": [
+          {
+            "personId": "madoc-macrell",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-macrell--madoc-macrell",
+            "name": "Madoc Macrell"
+          }
+        ],
         "partners": [],
         "children": []
       }

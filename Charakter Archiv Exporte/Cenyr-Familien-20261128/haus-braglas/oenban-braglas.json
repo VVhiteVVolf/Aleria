@@ -1,0 +1,145 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-braglas/oenban-braglas.json",
+  "character": {
+    "name": "Oenban Braglas",
+    "title": "Böttchermeister",
+    "fraktion": "Haus Braglas",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-braglas/oenban-braglas-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-braglas/oenban-braglas-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-braglas--oenban-braglas"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-braglas--oenban-braglas",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1695",
+      "death": "",
+      "houseId": "house-braglas",
+      "houseName": "Haus Braglas",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-braglas",
+          "personId": "oenban-braglas",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-braglas&mode=view&person=oenban-braglas",
+          "fingerprint": "{\"name\":\"Oenban Braglas\",\"title\":\"Böttchermeister\",\"birth\":\"1695\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-braglas\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-braglas/oenban-braglas-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"iwrban-braglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-braglas--iwrban-braglas\",\"name\":\"Iwrban Braglas\"},{\"personId\":\"partner-iwrban-braglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-braglas--partner-iwrban-braglas\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-oenban-braglas\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-braglas--partner-oenban-braglas\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"avelena-braglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-braglas--avelena-braglas\",\"name\":\"Avelena Braglas\"},{\"personId\":\"iwra-braglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-braglas--iwra-braglas\",\"name\":\"Iwra Braglas\"},{\"personId\":\"thalae-braglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-braglas--thalae-braglas\",\"name\":\"Thalae Braglas\"},{\"personId\":\"janneth-braglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-braglas--janneth-braglas\",\"name\":\"Janneth Braglas\"},{\"personId\":\"oenella-braglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-braglas--oenella-braglas\",\"name\":\"Oenella Braglas\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "iwrban-braglas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-braglas--iwrban-braglas",
+            "name": "Iwrban Braglas"
+          },
+          {
+            "personId": "partner-iwrban-braglas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-braglas--partner-iwrban-braglas",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-oenban-braglas",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-braglas--partner-oenban-braglas",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "avelena-braglas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-braglas--avelena-braglas",
+            "name": "Avelena Braglas"
+          },
+          {
+            "personId": "iwra-braglas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-braglas--iwra-braglas",
+            "name": "Iwra Braglas"
+          },
+          {
+            "personId": "thalae-braglas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-braglas--thalae-braglas",
+            "name": "Thalae Braglas"
+          },
+          {
+            "personId": "janneth-braglas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-braglas--janneth-braglas",
+            "name": "Janneth Braglas"
+          },
+          {
+            "personId": "oenella-braglas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-braglas--oenella-braglas",
+            "name": "Oenella Braglas"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-braglas--oenban-braglas",
+    "gender": "male",
+    "age": 45
+  }
+}

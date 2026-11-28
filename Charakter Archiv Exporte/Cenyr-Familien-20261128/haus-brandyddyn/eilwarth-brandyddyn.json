@@ -1,0 +1,145 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-brandyddyn/eilwarth-brandyddyn.json",
+  "character": {
+    "name": "Eilwarth Brândyddyn",
+    "title": "Waffenmeister der Brândyddyn",
+    "fraktion": "Haus Brândyddyn",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-brandyddyn/eilwarth-brandyddyn-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-brandyddyn/eilwarth-brandyddyn-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-brandyddyn--eilwarth-brandyddyn"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-brandyddyn--eilwarth-brandyddyn",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1671",
+      "death": "",
+      "houseId": "house-brandyddyn",
+      "houseName": "Haus Brândyddyn",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-brandyddyn",
+          "personId": "eilwarth-brandyddyn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-brandyddyn&mode=view&person=eilwarth-brandyddyn",
+          "fingerprint": "{\"name\":\"Eilwarth Brândyddyn\",\"title\":\"Waffenmeister der Brândyddyn\",\"birth\":\"1671\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-brandyddyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brandyddyn/eilwarth-brandyddyn-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"rhychwyn-brandyddyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brandyddyn--rhychwyn-brandyddyn\",\"name\":\"Rhychwyn Brândyddyn\"},{\"personId\":\"partner-rhychwyn-brandyddyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brandyddyn--partner-rhychwyn-brandyddyn\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-eilwarth-brandyddyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brandyddyn--partner-eilwarth-brandyddyn\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"brithwal-brandyddyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brandyddyn--brithwal-brandyddyn\",\"name\":\"Brithwal Brândyddyn\"},{\"personId\":\"maelweth-brandyddyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brandyddyn--maelweth-brandyddyn\",\"name\":\"Maelweth Brândyddyn\"},{\"personId\":\"aerwych-brandyddyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brandyddyn--aerwych-brandyddyn\",\"name\":\"Aerwych Brândyddyn\"},{\"personId\":\"rhyfelen-brandyddyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brandyddyn--rhyfelen-brandyddyn\",\"name\":\"Rhyfelen Brândyddyn\"},{\"personId\":\"gweirlun-brandyddyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brandyddyn--gweirlun-brandyddyn\",\"name\":\"Gweirlun Brândyddyn\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "rhychwyn-brandyddyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-brandyddyn--rhychwyn-brandyddyn",
+            "name": "Rhychwyn Brândyddyn"
+          },
+          {
+            "personId": "partner-rhychwyn-brandyddyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-brandyddyn--partner-rhychwyn-brandyddyn",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-eilwarth-brandyddyn",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-brandyddyn--partner-eilwarth-brandyddyn",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "brithwal-brandyddyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-brandyddyn--brithwal-brandyddyn",
+            "name": "Brithwal Brândyddyn"
+          },
+          {
+            "personId": "maelweth-brandyddyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-brandyddyn--maelweth-brandyddyn",
+            "name": "Maelweth Brândyddyn"
+          },
+          {
+            "personId": "aerwych-brandyddyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-brandyddyn--aerwych-brandyddyn",
+            "name": "Aerwych Brândyddyn"
+          },
+          {
+            "personId": "rhyfelen-brandyddyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-brandyddyn--rhyfelen-brandyddyn",
+            "name": "Rhyfelen Brândyddyn"
+          },
+          {
+            "personId": "gweirlun-brandyddyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-brandyddyn--gweirlun-brandyddyn",
+            "name": "Gweirlun Brândyddyn"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-brandyddyn--eilwarth-brandyddyn",
+    "gender": "male",
+    "age": 69
+  }
+}

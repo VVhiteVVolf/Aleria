@@ -1,0 +1,129 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-aelmor/bledri-aelmor.json",
+  "character": {
+    "name": "Bledri Aelmor",
+    "title": "Ältestes überliefertes Oberhaupt des Hauses Aelmor",
+    "fraktion": "Haus Aelmor",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-aelmor/bledri-aelmor-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-aelmor/bledri-aelmor-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-aelmor--bledri-aelmor"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-aelmor--bledri-aelmor",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1663",
+      "death": "",
+      "houseId": "house-aelmor",
+      "houseName": "Haus Aelmor",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-aelmor",
+          "personId": "bledri-aelmor",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-aelmor&mode=view&person=bledri-aelmor",
+          "fingerprint": "{\"name\":\"Bledri Aelmor\",\"title\":\"Ältestes überliefertes Oberhaupt des Hauses Aelmor\",\"birth\":\"1663\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-aelmor\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-aelmor/bledri-aelmor-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"haus-aelmor-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--haus-aelmor--haus-aelmor-gruender\",\"name\":\"??? Aelmor\"},{\"personId\":\"haus-aelmor-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--haus-aelmor--haus-aelmor-gruenderin\",\"name\":\"??? Aelmor\"}],\"partners\":[{\"personId\":\"nest-spouse-aelmor\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--nest-spouse-aelmor\",\"name\":\"Nest\"}],\"children\":[{\"personId\":\"goronwy-aelmor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-aelmor--goronwy-aelmor\",\"name\":\"Goronwy Aelmor\"},{\"personId\":\"madoc-aelmor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-aelmor--madoc-aelmor\",\"name\":\"Madoc Aelmor\"},{\"personId\":\"anwen-aelmor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-aelmor--anwen-aelmor\",\"name\":\"Anwen Aelmor\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "haus-aelmor-gruender",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "probable",
+            "worldPersonId": "person--haus-aelmor--haus-aelmor-gruender",
+            "name": "??? Aelmor"
+          },
+          {
+            "personId": "haus-aelmor-gruenderin",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "probable",
+            "worldPersonId": "person--haus-aelmor--haus-aelmor-gruenderin",
+            "name": "??? Aelmor"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "nest-spouse-aelmor",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--nest-spouse-aelmor",
+            "name": "Nest"
+          }
+        ],
+        "children": [
+          {
+            "personId": "goronwy-aelmor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-aelmor--goronwy-aelmor",
+            "name": "Goronwy Aelmor"
+          },
+          {
+            "personId": "madoc-aelmor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-aelmor--madoc-aelmor",
+            "name": "Madoc Aelmor"
+          },
+          {
+            "personId": "anwen-aelmor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-aelmor--anwen-aelmor",
+            "name": "Anwen Aelmor"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-aelmor--bledri-aelmor",
+    "gender": "male",
+    "age": 77
+  }
+}

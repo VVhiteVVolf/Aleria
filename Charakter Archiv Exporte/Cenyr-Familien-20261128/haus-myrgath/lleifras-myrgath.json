@@ -1,0 +1,95 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-myrgath/lleifras-myrgath.json",
+  "character": {
+    "name": "Lleifras Myrgath",
+    "title": "",
+    "fraktion": "Haus Myrgath",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-myrgath/lleifras-myrgath-v2.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-myrgath/lleifras-myrgath-v2.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-myrgath--lleifras-myrgath"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-myrgath--lleifras-myrgath",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1731",
+      "death": "",
+      "houseId": "house-myrgath",
+      "houseName": "Haus Myrgath",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-myrgath",
+          "personId": "lleifras-myrgath",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-myrgath&mode=view&person=lleifras-myrgath",
+          "fingerprint": "{\"name\":\"Lleifras Myrgath\",\"title\":\"\",\"birth\":\"1731\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-myrgath\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-myrgath/lleifras-myrgath-v2.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"erydwyn-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--erydwyn-myrgath\",\"name\":\"Erydwyn Myrgath\"},{\"personId\":\"partner-erydwyn-myrgath\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-myrgath--partner-erydwyn-myrgath\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "erydwyn-myrgath",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-myrgath--erydwyn-myrgath",
+            "name": "Erydwyn Myrgath"
+          },
+          {
+            "personId": "partner-erydwyn-myrgath",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-myrgath--partner-erydwyn-myrgath",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--haus-myrgath--lleifras-myrgath",
+    "gender": "male",
+    "age": 9
+  }
+}

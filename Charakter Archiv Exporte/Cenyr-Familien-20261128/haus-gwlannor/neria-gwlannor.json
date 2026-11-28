@@ -1,0 +1,104 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-gwlannor/neria-gwlannor.json",
+  "character": {
+    "name": "Neria Gwlannor",
+    "title": "Wegverheiratete Tochter des Werftmeisters",
+    "fraktion": "Haus Gwlannor",
+    "role": "",
+    "status": "dead",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-gwlannor/neria-gwlannor-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-gwlannor/neria-gwlannor-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-gwlannor--neria-gwlannor"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-gwlannor--neria-gwlannor",
+      "sex": "female",
+      "status": "dead",
+      "birth": "1668",
+      "death": "1729",
+      "houseId": "house-gwlannor",
+      "houseName": "Haus Gwlannor",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-gwlannor",
+          "personId": "neria-gwlannor",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-gwlannor&mode=view&person=neria-gwlannor",
+          "fingerprint": "{\"name\":\"Neria Gwlannor\",\"title\":\"Wegverheiratete Tochter des Werftmeisters\",\"birth\":\"1668\",\"death\":\"1729\",\"sex\":\"female\",\"status\":\"dead\",\"houseId\":\"house-gwlannor\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-gwlannor/neria-gwlannor-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"maelric-gwlannor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gwlannor--maelric-gwlannor\",\"name\":\"Maelric Gwlannor\"},{\"personId\":\"partner-maelric-gwlannor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gwlannor--partner-maelric-gwlannor\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-neria-gwlannor\",\"type\":\"marriage\",\"status\":\"ended\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gwlannor--partner-neria-gwlannor\",\"name\":\"Unbekannter Partner\"}],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "maelric-gwlannor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gwlannor--maelric-gwlannor",
+            "name": "Maelric Gwlannor"
+          },
+          {
+            "personId": "partner-maelric-gwlannor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gwlannor--partner-maelric-gwlannor",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-neria-gwlannor",
+            "type": "marriage",
+            "status": "ended",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gwlannor--partner-neria-gwlannor",
+            "name": "Unbekannter Partner"
+          }
+        ],
+        "children": []
+      }
+    },
+    "id": "person--haus-gwlannor--neria-gwlannor",
+    "gender": "female",
+    "age": 61
+  }
+}

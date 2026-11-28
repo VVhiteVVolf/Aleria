@@ -51,6 +51,7 @@
       "collection": "characters",
       "documentId": "person--haus-draenmelyn--afan-draenmelyn",
       "documentIds": [
+        "person--haus-draenmelyn--afan-draenmelyn",
         "person--haus-draenmelyn--afan-draenmelyn"
       ],
       "documents": [
@@ -58,6 +59,10 @@
           "documentId": "person--haus-draenmelyn--afan-draenmelyn",
           "createdAt": "2026-09-03T23:48:45.051Z",
           "updatedAt": "2026-09-03T23:48:45.051Z"
+        },
+        {
+          "documentId": "person--haus-draenmelyn--afan-draenmelyn",
+          "createdAt": ""
         }
       ]
     },
@@ -73,13 +78,14 @@
   },
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
-    "sourceArchive": "Charakter Archiv Exporte/aleria-charakterarchiv-2026-09-04-01-59-49.json",
-    "sourceExportedAt": "2026-10-12T22:24:41.567Z",
+    "sourceArchive": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-draenmelyn/afan-draenmelyn-standard.json",
+    "sourceExportedAt": "2026-11-28T16:00:00.000Z",
     "sourceUpdatedAt": "2026-09-03T23:48:45.051Z",
     "sourceDocumentIds": [
+      "person--haus-draenmelyn--afan-draenmelyn",
       "person--haus-draenmelyn--afan-draenmelyn"
     ],
-    "contentHash": "9a6b28ec34e1d0cd6c634ebf877db71f7695f30ae135317213461f28b704b604"
+    "contentHash": "df068a5947684273d523ea4e8fc18bbb8a9c857ff8c4e00fcff1aaf937af970c"
   },
   "local": {
     "notes": "",
@@ -200,11 +206,27 @@
         "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
         "title": "Hausdiener der Draigs",
         "updatedAt": "2026-09-03T23:48:45.051Z"
+      },
+      {
+        "id": "person--haus-draenmelyn--afan-draenmelyn",
+        "name": "Afan Draenmelyn",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "https://i.imgur.com/yu4DXTn.png",
+            "emotes": [],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:00.000Z"
+          }
+        ],
+        "imageSetSchemaVersion": 1,
+        "activeImageSetId": "standard"
       }
     ]
   },
   "character": {
-    "activeImageSetId": "",
+    "activeImageSetId": "standard",
     "aliases": [],
     "archived": false,
     "bio": "",
@@ -298,8 +320,17 @@
     "identity": {
       "worldPersonId": "person--haus-draenmelyn--afan-draenmelyn"
     },
-    "imageSets": [],
-    "imageSetSchemaVersion": 0,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "https://i.imgur.com/yu4DXTn.png",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "imageSetSchemaVersion": 1,
     "imageSetsOverride": false,
     "inventory": null,
     "name": "Afan Draenmelyn",

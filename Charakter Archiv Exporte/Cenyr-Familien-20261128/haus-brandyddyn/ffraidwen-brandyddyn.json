@@ -1,0 +1,106 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-brandyddyn/ffraidwen-brandyddyn.json",
+  "character": {
+    "name": "Ffraidwen Brândyddyn",
+    "title": "",
+    "fraktion": "Haus Brândyddyn",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-brandyddyn/ffraidwen-brandyddyn-v1.png",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-brandyddyn/ffraidwen-brandyddyn-v1.png",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-brandyddyn--ffraidwen-brandyddyn"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-brandyddyn--ffraidwen-brandyddyn",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1692",
+      "death": "",
+      "houseId": "house-brandyddyn",
+      "houseName": "Haus Brândyddyn",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [
+        "Wegverheiratet"
+      ],
+      "sources": [
+        {
+          "familyId": "haus-brandyddyn",
+          "personId": "ffraidwen-brandyddyn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-brandyddyn&mode=view&person=ffraidwen-brandyddyn",
+          "fingerprint": "{\"name\":\"Ffraidwen Brândyddyn\",\"title\":\"\",\"birth\":\"1692\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-brandyddyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brandyddyn/ffraidwen-brandyddyn-v1.png\",\"portraitPlaceholder\":\"auto\",\"tags\":[\"Wegverheiratet\"],\"relationships\":{\"parents\":[{\"personId\":\"ceredryn-brandyddyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brandyddyn--ceredryn-brandyddyn\",\"name\":\"Ceredryn Brândyddyn\"},{\"personId\":\"partner-ceredryn-brandyddyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brandyddyn--partner-ceredryn-brandyddyn\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-ffraidwen-brandyddyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brandyddyn--partner-ffraidwen-brandyddyn\",\"name\":\"Unbekannter Partner\"}],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "ceredryn-brandyddyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-brandyddyn--ceredryn-brandyddyn",
+            "name": "Ceredryn Brândyddyn"
+          },
+          {
+            "personId": "partner-ceredryn-brandyddyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-brandyddyn--partner-ceredryn-brandyddyn",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-ffraidwen-brandyddyn",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-brandyddyn--partner-ffraidwen-brandyddyn",
+            "name": "Unbekannter Partner"
+          }
+        ],
+        "children": []
+      }
+    },
+    "id": "person--haus-brandyddyn--ffraidwen-brandyddyn",
+    "gender": "female",
+    "age": 48
+  }
+}

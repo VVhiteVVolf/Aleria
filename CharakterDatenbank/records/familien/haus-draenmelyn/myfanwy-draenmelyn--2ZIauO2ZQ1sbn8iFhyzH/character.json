@@ -59,6 +59,7 @@
       "collection": "characters",
       "documentId": "2ZIauO2ZQ1sbn8iFhyzH",
       "documentIds": [
+        "2ZIauO2ZQ1sbn8iFhyzH",
         "2ZIauO2ZQ1sbn8iFhyzH"
       ],
       "documents": [
@@ -66,6 +67,10 @@
           "documentId": "2ZIauO2ZQ1sbn8iFhyzH",
           "createdAt": "",
           "updatedAt": "2026-09-04T01:52:08.014Z"
+        },
+        {
+          "documentId": "2ZIauO2ZQ1sbn8iFhyzH",
+          "createdAt": ""
         }
       ]
     },
@@ -81,13 +86,14 @@
   },
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
-    "sourceArchive": "Charakter Archiv Exporte/aleria-charakterarchiv-2026-09-04-01-59-49.json",
-    "sourceExportedAt": "2026-10-12T22:24:41.567Z",
+    "sourceArchive": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-draenmelyn/myfanwy-draenmelyn-standard.json",
+    "sourceExportedAt": "2026-11-28T16:00:00.000Z",
     "sourceUpdatedAt": "2026-09-04T01:52:08.014Z",
     "sourceDocumentIds": [
+      "2ZIauO2ZQ1sbn8iFhyzH",
       "2ZIauO2ZQ1sbn8iFhyzH"
     ],
-    "contentHash": "dcd29dc0d126a0c3c46f5cd3d04d28cd05871274bed61d1bf9eeb15ed7119d36"
+    "contentHash": "7cdbf43b45e9b0ed0bcc5dc1d390b974a8b87ad94219e7570863711b007e6857"
   },
   "local": {
     "notes": "",
@@ -834,6 +840,59 @@
         "status": "active",
         "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
         "updatedAt": "2026-09-04T01:52:08.014Z"
+      },
+      {
+        "id": "2ZIauO2ZQ1sbn8iFhyzH",
+        "name": "Myfanwy Draenmelyn",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "https://i.imgur.com/03YDRX5.png",
+            "emotes": [
+              {
+                "img": "https://i.imgur.com/GBuXVrq.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/wP5W3EO.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/Ae2IioC.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/yEemNAG.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/NuViqT3.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/I2kocxS.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/LPibYnV.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/0jKKldW.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/WIwgcdp.png",
+                "label": ""
+              }
+            ],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:00.000Z"
+          }
+        ],
+        "imageSetSchemaVersion": 1,
+        "activeImageSetId": "standard"
       }
     ]
   },
@@ -1573,6 +1632,55 @@
     "role": "Persönliche Zofe · Hofbedienstete",
     "status": "active",
     "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
-    "updatedAt": "2026-09-04T01:52:08.014Z"
+    "updatedAt": "2026-09-04T01:52:08.014Z",
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "https://i.imgur.com/03YDRX5.png",
+        "emotes": [
+          {
+            "img": "https://i.imgur.com/GBuXVrq.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/wP5W3EO.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/Ae2IioC.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/yEemNAG.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/NuViqT3.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/I2kocxS.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/LPibYnV.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/0jKKldW.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/WIwgcdp.png",
+            "label": ""
+          }
+        ],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "imageSetSchemaVersion": 1,
+    "activeImageSetId": "standard"
   }
 }

@@ -32,7 +32,7 @@
           "Herrschaft der Gafyr"
         ],
         "url": "",
-        "fingerprint": "{\"name\":\"Eluned Gofal\",\"title\":\"Zofe des Hauses Gafyr\",\"birth\":\"\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-gofal\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-gofal/eluned-gofal.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[]}}",
+        "fingerprint": "{\"name\":\"Eluned Gofal\",\"title\":\"Zofe des Hauses Gafyr\",\"birth\":\"1720?\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-gofal\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-gofal/eluned-gofal.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"mared-gofal\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--haus-gofal--mared-gofal\",\"name\":\"Mared Gofal\"}],\"partners\":[],\"children\":[]}}",
         "score": 1000
       }
     ],
@@ -79,7 +79,7 @@
     "sourceDocumentIds": [
       "person--haus-gofal--eluned-gofal"
     ],
-    "contentHash": "48bb5b174c4616b7496a62161196db01d814192ba639d0315cffd5bb7a6d702a"
+    "contentHash": "bfa3c6b76aa4c25cf6f71618c2ea2812546b9f524891b58007732a0fb39d1cdb"
   },
   "local": {
     "notes": "",
@@ -185,7 +185,7 @@
       "worldPersonId": "person--haus-gofal--eluned-gofal",
       "sex": "female",
       "status": "alive",
-      "birth": "",
+      "birth": "1720?",
       "death": "",
       "houseId": "house-gofal",
       "houseName": "Familie Gofal",
@@ -201,11 +201,20 @@
           "importedAt": "2026-11-27T18:12:03Z",
           "lastSyncedAt": "2026-11-27T18:12:03Z",
           "url": "",
-          "fingerprint": "{\"name\":\"Eluned Gofal\",\"title\":\"Zofe des Hauses Gafyr\",\"birth\":\"\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-gofal\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-gofal/eluned-gofal.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[]}}"
+          "fingerprint": "{\"name\":\"Eluned Gofal\",\"title\":\"Zofe des Hauses Gafyr\",\"birth\":\"1720?\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-gofal\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-gofal/eluned-gofal.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"mared-gofal\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--haus-gofal--mared-gofal\",\"name\":\"Mared Gofal\"}],\"partners\":[],\"children\":[]}}"
         }
       ],
       "relationships": {
-        "parents": [],
+        "parents": [
+          {
+            "personId": "mared-gofal",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "probable",
+            "worldPersonId": "person--haus-gofal--mared-gofal",
+            "name": "Mared Gofal"
+          }
+        ],
         "partners": [],
         "children": []
       }

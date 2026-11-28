@@ -1,16 +1,8 @@
 /* Owns the tab strip, overflow controls and the complete area chooser. */
 const AleriaArchiveNavigation = (() => {
   let unmount = () => {};
-  const tools = [
-    ['new-module', '+ Modul', 'Neues Modul anlegen'],
-    ['import-module', 'Import', 'Modul importieren, exportieren oder Backup verwalten'],
-    ['open-module-stamp', 'Stempel', 'Bestehendes Modul kopieren und als eigenständige Kopie einsetzen'],
-    ['create-module-section', '+ Reiter', 'Neuen großen Modul-Reiter erstellen'],
-    ['toggle-archive-manage', 'Verwalten', 'Reiter, Pfade und Modulpositionen verwalten'],
-    ['open-icon-directory', 'Icons', 'Icon-Verzeichnis aus dem Projektordner öffnen']
-  ];
 
-  function render(sections, { activeTab = 'Alle', toolsExpanded = false } = {}) {
+  function render(sections, { activeTab = 'Alle' } = {}) {
     const primaryRegisterTabs = new Set(['Alle', 'Charaktere', 'Kreaturen']);
     const tabs = ['Alle', ...new Set(sections.map(section => section.tab || section.key).filter(tab => tab && !primaryRegisterTabs.has(tab)))];
     return `
@@ -27,12 +19,6 @@ const AleriaArchiveNavigation = (() => {
           <div class="archive-area-panel-head"><strong>Weltpfade</strong><button type="button" data-archive-navigation="close-areas" aria-label="Bereichsauswahl schließen">×</button></div>
           <button class="archive-area-home" type="button" data-archive-action="switch-tab" data-tab="Alle">Zur Übersicht <span aria-hidden="true">↗</span></button>
           <div class="archive-area-grid">${buildArchiveDashboardSectionCards(sections)}</div>
-        </div>
-      </div>
-      <div class="gallery-tab-group gallery-tab-group-tools${toolsExpanded ? ' is-expanded' : ''}" aria-label="Archivwerkzeuge">
-        <button class="gallery-tab-btn gallery-tab-edit-toggle${toolsExpanded ? ' active' : ''}" type="button" data-archive-action="toggle-archive-tools" aria-label="Bearbeitungswerkzeuge anzeigen" aria-expanded="${toolsExpanded}">Bearbeiten</button>
-        <div class="gallery-tab-tool-actions" aria-label="Bearbeitungswerkzeuge">
-          ${tools.map(([action, label, title]) => `<button class="gallery-tab-btn gallery-tab-add gallery-tab-tool" type="button" data-archive-action="${action}" title="${title}" aria-label="${title}">${label}</button>`).join('')}
         </div>
       </div>`;
   }
@@ -84,7 +70,6 @@ const AleriaArchiveNavigation = (() => {
         strip.scrollBy({ left: direction * Math.max(160, strip.clientWidth * 0.75), behavior: reducedMotion.matches ? 'auto' : 'smooth' });
       }
       if (event.target.closest('[data-archive-action="switch-tab"]')) closeAreas();
-      if (event.target.closest('[data-archive-action="toggle-archive-tools"]')) requestAnimationFrame(updateOverflow);
     }, { signal });
     document.addEventListener('pointerdown', event => {
       if (!panel.contains(event.target) && !toggle.contains(event.target)) closeAreas();

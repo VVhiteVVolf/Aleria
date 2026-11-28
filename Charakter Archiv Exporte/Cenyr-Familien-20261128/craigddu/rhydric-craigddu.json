@@ -1,0 +1,137 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/craigddu/rhydric-craigddu.json",
+  "character": {
+    "name": "Rhydric Craigddu",
+    "title": "Baumeister in Gwynthors Baumeistergilde",
+    "fraktion": "Haus Craigddu",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-craigddu/rhydric-craigddu-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-craigddu/rhydric-craigddu-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--craigddu--rhydric-craigddu"
+    },
+    "genealogy": {
+      "worldPersonId": "person--craigddu--rhydric-craigddu",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1702",
+      "death": "",
+      "houseId": "house-craigddu",
+      "houseName": "Haus Craigddu",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "craigddu",
+          "personId": "rhydric-craigddu",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=craigddu&mode=view&person=rhydric-craigddu",
+          "fingerprint": "{\"name\":\"Rhydric Craigddu\",\"title\":\"Baumeister in Gwynthors Baumeistergilde\",\"birth\":\"1702\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-craigddu\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-craigddu/rhydric-craigddu-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"brenwyn-craigddu\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--craigddu--brenwyn-craigddu\",\"name\":\"Brenwyn Craigddu\"},{\"personId\":\"helyga-craigddu\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--craigddu--helyga-craigddu\",\"name\":\"Helyga\"}],\"partners\":[{\"personId\":\"maelena-craigddu\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--craigddu--maelena-craigddu\",\"name\":\"Maelena\"}],\"children\":[{\"personId\":\"ellor-craigddu\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--craigddu--ellor-craigddu\",\"name\":\"Ellor Craigddu\"},{\"personId\":\"sairwen-craigddu\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--craigddu--sairwen-craigddu\",\"name\":\"Sairwen Craigddu\"},{\"personId\":\"avelwen-craigddu\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--craigddu--avelwen-craigddu\",\"name\":\"Avelwen Craigddu\"},{\"personId\":\"neddian-craigddu\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--craigddu--neddian-craigddu\",\"name\":\"Neddian Craigddu\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "brenwyn-craigddu",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--craigddu--brenwyn-craigddu",
+            "name": "Brenwyn Craigddu"
+          },
+          {
+            "personId": "helyga-craigddu",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--craigddu--helyga-craigddu",
+            "name": "Helyga"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "maelena-craigddu",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--craigddu--maelena-craigddu",
+            "name": "Maelena"
+          }
+        ],
+        "children": [
+          {
+            "personId": "ellor-craigddu",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--craigddu--ellor-craigddu",
+            "name": "Ellor Craigddu"
+          },
+          {
+            "personId": "sairwen-craigddu",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--craigddu--sairwen-craigddu",
+            "name": "Sairwen Craigddu"
+          },
+          {
+            "personId": "avelwen-craigddu",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--craigddu--avelwen-craigddu",
+            "name": "Avelwen Craigddu"
+          },
+          {
+            "personId": "neddian-craigddu",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--craigddu--neddian-craigddu",
+            "name": "Neddian Craigddu"
+          }
+        ]
+      }
+    },
+    "id": "person--craigddu--rhydric-craigddu",
+    "gender": "male",
+    "age": 38
+  }
+}

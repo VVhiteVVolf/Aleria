@@ -82,7 +82,6 @@ let _archiveSectionMatchCount = 0;
 let _archiveEntrySectionMatchCount = 0;
 const _archiveEntrySearchCache = new Map();
 let _archiveManageMode = false;
-let _archiveToolsExpanded = false;
 const _archivePathByTab = new Map();
 
 function invalidateArchiveSearchCache() {
@@ -217,18 +216,6 @@ function handleArchiveActionClick(event) {
   if (action === 'open-module-stamp') {
     event.preventDefault();
     openModuleStampDialog(trigger.dataset.sourceEntryId || '');
-    return;
-  }
-  if (action === 'toggle-archive-tools') {
-    event.preventDefault();
-    _archiveToolsExpanded = !_archiveToolsExpanded;
-    document.querySelectorAll('.gallery-tab-group-tools').forEach(group => {
-      group.classList.toggle('is-expanded', _archiveToolsExpanded);
-    });
-    document.querySelectorAll('[data-archive-action="toggle-archive-tools"]').forEach(button => {
-      button.classList.toggle('active', _archiveToolsExpanded);
-      button.setAttribute('aria-expanded', _archiveToolsExpanded ? 'true' : 'false');
-    });
     return;
   }
   if (action === 'create-module-section') {
@@ -598,9 +585,7 @@ function renderAll() {
   main.innerHTML = '';
   tabsNav.innerHTML = '';
 
-  tabsNav.innerHTML = AleriaArchiveNavigation.render(sections, {
-    activeTab: _activeTab, toolsExpanded: _archiveToolsExpanded
-  });
+  tabsNav.innerHTML = AleriaArchiveNavigation.render(sections, { activeTab: _activeTab });
 
   const toolbar = document.createElement('div');
   toolbar.className = 'archive-toolbar';

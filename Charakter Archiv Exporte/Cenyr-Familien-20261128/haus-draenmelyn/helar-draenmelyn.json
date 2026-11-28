@@ -1,0 +1,129 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-draenmelyn/helar-draenmelyn.json",
+  "character": {
+    "name": "Helar Draenmelyn",
+    "title": "Registermeister der Vogtei des Hauses Draig",
+    "fraktion": "Haus Draenmelyn",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-draenmelyn/helar-draenmelyn-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-draenmelyn/helar-draenmelyn-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-draenmelyn--helar-draenmelyn"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-draenmelyn--helar-draenmelyn",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1669",
+      "death": "",
+      "houseId": "house-draenmelyn",
+      "houseName": "Haus Draenmelyn",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-draenmelyn",
+          "personId": "helar-draenmelyn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-draenmelyn&mode=view&person=helar-draenmelyn",
+          "fingerprint": "{\"name\":\"Helar Draenmelyn\",\"title\":\"Registermeister der Vogtei des Hauses Draig\",\"birth\":\"1669\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-draenmelyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-draenmelyn/helar-draenmelyn-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"haus-draenmelyn-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--haus-draenmelyn-gruender\",\"name\":\"??? Draenmelyn\"},{\"personId\":\"haus-draenmelyn-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--haus-draenmelyn-gruenderin\",\"name\":\"??? Draenmelyn\"}],\"partners\":[{\"personId\":\"partner-helar-draenmelyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--partner-helar-draenmelyn\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"gwaeden-draenmelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--gwaeden-draenmelyn\",\"name\":\"Gwaeden Draenmelyn\"},{\"personId\":\"brenae-draenmelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--brenae-draenmelyn\",\"name\":\"Brenae Draenmelyn\"},{\"personId\":\"kyrban-draenmelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--kyrban-draenmelyn\",\"name\":\"Kyrban Draenmelyn\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "haus-draenmelyn-gruender",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-draenmelyn--haus-draenmelyn-gruender",
+            "name": "??? Draenmelyn"
+          },
+          {
+            "personId": "haus-draenmelyn-gruenderin",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-draenmelyn--haus-draenmelyn-gruenderin",
+            "name": "??? Draenmelyn"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-helar-draenmelyn",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-draenmelyn--partner-helar-draenmelyn",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "gwaeden-draenmelyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-draenmelyn--gwaeden-draenmelyn",
+            "name": "Gwaeden Draenmelyn"
+          },
+          {
+            "personId": "brenae-draenmelyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-draenmelyn--brenae-draenmelyn",
+            "name": "Brenae Draenmelyn"
+          },
+          {
+            "personId": "kyrban-draenmelyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-draenmelyn--kyrban-draenmelyn",
+            "name": "Kyrban Draenmelyn"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-draenmelyn--helar-draenmelyn",
+    "gender": "male",
+    "age": 71
+  }
+}

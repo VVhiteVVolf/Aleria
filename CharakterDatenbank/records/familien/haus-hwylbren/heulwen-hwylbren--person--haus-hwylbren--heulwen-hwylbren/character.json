@@ -32,7 +32,7 @@
           "Herrschaft der Saethwyr"
         ],
         "url": "",
-        "fingerprint": "{\"name\":\"Heulwen Hwylbren\",\"title\":\"\",\"birth\":\"\",\"death\":\"\",\"sex\":\"female\",\"status\":\"unknown\",\"houseId\":\"house-hwylbren\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-hwylbren/heulwen-hwylbren.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[]}}",
+        "fingerprint": "{\"name\":\"Heulwen Hwylbren\",\"title\":\"\",\"birth\":\"1719?\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-hwylbren\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-hwylbren/heulwen-hwylbren.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"gwrgan-hwylbren\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-hwylbren--gwrgan-hwylbren\",\"name\":\"Gwrgan Hwylbren\"}],\"partners\":[],\"children\":[]}}",
         "score": 1000
       }
     ],
@@ -74,12 +74,12 @@
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
     "sourceArchive": "Charakter Archiv Exporte/Celtigerns Wacht Familien/heulwen-hwylbren.json",
-    "sourceExportedAt": "2026-11-27T18:12:03Z",
+    "sourceExportedAt": "2026-11-27T21:13:02Z",
     "sourceUpdatedAt": "",
     "sourceDocumentIds": [
       "person--haus-hwylbren--heulwen-hwylbren"
     ],
-    "contentHash": "fb8cd376ce6ca990e4f3e26a831dd4da6c128be4e8d9a60cd7cc00d709039c04"
+    "contentHash": "5086519dc9d223fd1a1b2df8e4efe2fc622c3b9a6c6a27e31b5e6e3c88c91b11"
   },
   "local": {
     "notes": "",
@@ -96,7 +96,7 @@
         "title": "",
         "gender": "female",
         "portrait": "../Stammbäume/assets/images/portraits/haus-hwylbren/heulwen-hwylbren.jpeg",
-        "bio": "Heulwen ist als Angehörige der Hwylbrens überliefert. Ihr Porträt zeigt sie bei einer heraldischen Stickarbeit.",
+        "bio": "Heulwen ist Gwrgans Tochter und Morfudds Enkelin. Ihr Porträt zeigt sie bei einer heraldischen Stickarbeit.",
         "biography": {
           "schema": "aleria.biography-module",
           "schemaVersion": 1,
@@ -114,7 +114,7 @@
           "biography": {
             "portrait": "../Stammbäume/assets/images/portraits/haus-hwylbren/heulwen-hwylbren.jpeg",
             "biographyTitle": "Biografie",
-            "biographyText": "Heulwen ist als Angehörige der Hwylbrens überliefert. Ihr Porträt zeigt sie bei einer heraldischen Stickarbeit.",
+            "biographyText": "Heulwen ist Gwrgans Tochter und Morfudds Enkelin. Ihr Porträt zeigt sie bei einer heraldischen Stickarbeit.",
             "documentsTitle": "Stammbaum",
             "documents": [
               {
@@ -141,7 +141,7 @@
     "title": "",
     "gender": "female",
     "portrait": "../Stammbäume/assets/images/portraits/haus-hwylbren/heulwen-hwylbren.jpeg",
-    "bio": "Heulwen ist als Angehörige der Hwylbrens überliefert. Ihr Porträt zeigt sie bei einer heraldischen Stickarbeit.",
+    "bio": "Heulwen ist Gwrgans Tochter und Morfudds Enkelin. Ihr Porträt zeigt sie bei einer heraldischen Stickarbeit.",
     "biography": {
       "schema": "aleria.biography-module",
       "schemaVersion": 1,
@@ -159,7 +159,7 @@
       "biography": {
         "portrait": "../Stammbäume/assets/images/portraits/haus-hwylbren/heulwen-hwylbren.jpeg",
         "biographyTitle": "Biografie",
-        "biographyText": "Heulwen ist als Angehörige der Hwylbrens überliefert. Ihr Porträt zeigt sie bei einer heraldischen Stickarbeit.",
+        "biographyText": "Heulwen ist Gwrgans Tochter und Morfudds Enkelin. Ihr Porträt zeigt sie bei einer heraldischen Stickarbeit.",
         "documentsTitle": "Stammbaum",
         "documents": [
           {
@@ -176,8 +176,8 @@
     "genealogy": {
       "worldPersonId": "person--haus-hwylbren--heulwen-hwylbren",
       "sex": "female",
-      "status": "unknown",
-      "birth": "",
+      "status": "alive",
+      "birth": "1719?",
       "death": "",
       "houseId": "house-hwylbren",
       "houseName": "Familie Hwylbren",
@@ -190,14 +190,23 @@
           "personId": "heulwen-hwylbren",
           "releaseId": "",
           "publishedAt": "",
-          "importedAt": "2026-11-27T18:12:03Z",
-          "lastSyncedAt": "2026-11-27T18:12:03Z",
+          "importedAt": "2026-11-27T21:13:02Z",
+          "lastSyncedAt": "2026-11-27T21:13:02Z",
           "url": "",
-          "fingerprint": "{\"name\":\"Heulwen Hwylbren\",\"title\":\"\",\"birth\":\"\",\"death\":\"\",\"sex\":\"female\",\"status\":\"unknown\",\"houseId\":\"house-hwylbren\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-hwylbren/heulwen-hwylbren.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[]}}"
+          "fingerprint": "{\"name\":\"Heulwen Hwylbren\",\"title\":\"\",\"birth\":\"1719?\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-hwylbren\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-hwylbren/heulwen-hwylbren.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"gwrgan-hwylbren\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-hwylbren--gwrgan-hwylbren\",\"name\":\"Gwrgan Hwylbren\"}],\"partners\":[],\"children\":[]}}"
         }
       ],
       "relationships": {
-        "parents": [],
+        "parents": [
+          {
+            "personId": "gwrgan-hwylbren",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-hwylbren--gwrgan-hwylbren",
+            "name": "Gwrgan Hwylbren"
+          }
+        ],
         "partners": [],
         "children": []
       }

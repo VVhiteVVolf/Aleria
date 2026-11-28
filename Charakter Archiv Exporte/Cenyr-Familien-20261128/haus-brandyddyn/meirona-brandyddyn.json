@@ -1,0 +1,106 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-brandyddyn/meirona-brandyddyn.json",
+  "character": {
+    "name": "Meirona Brândyddyn",
+    "title": "",
+    "fraktion": "Haus Brândyddyn",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-brandyddyn/meirona-brandyddyn-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-brandyddyn/meirona-brandyddyn-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-brandyddyn--meirona-brandyddyn"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-brandyddyn--meirona-brandyddyn",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1668",
+      "death": "",
+      "houseId": "house-brandyddyn",
+      "houseName": "Haus Brândyddyn",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [
+        "Wegverheiratet"
+      ],
+      "sources": [
+        {
+          "familyId": "haus-brandyddyn",
+          "personId": "meirona-brandyddyn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-brandyddyn&mode=view&person=meirona-brandyddyn",
+          "fingerprint": "{\"name\":\"Meirona Brândyddyn\",\"title\":\"\",\"birth\":\"1668\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-brandyddyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brandyddyn/meirona-brandyddyn-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[\"Wegverheiratet\"],\"relationships\":{\"parents\":[{\"personId\":\"rhychwyn-brandyddyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brandyddyn--rhychwyn-brandyddyn\",\"name\":\"Rhychwyn Brândyddyn\"},{\"personId\":\"partner-rhychwyn-brandyddyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brandyddyn--partner-rhychwyn-brandyddyn\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-meirona-brandyddyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brandyddyn--partner-meirona-brandyddyn\",\"name\":\"Unbekannter Partner\"}],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "rhychwyn-brandyddyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-brandyddyn--rhychwyn-brandyddyn",
+            "name": "Rhychwyn Brândyddyn"
+          },
+          {
+            "personId": "partner-rhychwyn-brandyddyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-brandyddyn--partner-rhychwyn-brandyddyn",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-meirona-brandyddyn",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-brandyddyn--partner-meirona-brandyddyn",
+            "name": "Unbekannter Partner"
+          }
+        ],
+        "children": []
+      }
+    },
+    "id": "person--haus-brandyddyn--meirona-brandyddyn",
+    "gender": "female",
+    "age": 72
+  }
+}

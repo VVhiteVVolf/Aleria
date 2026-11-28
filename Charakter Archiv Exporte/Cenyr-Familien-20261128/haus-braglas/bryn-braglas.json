@@ -1,0 +1,121 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-braglas/bryn-braglas.json",
+  "character": {
+    "name": "Bryn Braglas",
+    "title": "Bruder Cadfan Braglas’",
+    "fraktion": "Haus Braglas",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-braglas/bryn-braglas-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-braglas/bryn-braglas-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-braglas--bryn-braglas"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-braglas--bryn-braglas",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1692",
+      "death": "",
+      "houseId": "house-braglas",
+      "houseName": "Haus Braglas",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-braglas",
+          "personId": "bryn-braglas",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-braglas&mode=view&person=bryn-braglas",
+          "fingerprint": "{\"name\":\"Bryn Braglas\",\"title\":\"Bruder Cadfan Braglas’\",\"birth\":\"1692\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-braglas\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-braglas/bryn-braglas-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"ifor-braglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-braglas--ifor-braglas\",\"name\":\"Ifor Braglas\"},{\"personId\":\"morfydd-spouse-braglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--morfydd-spouse-braglas\",\"name\":\"Morfydd\"}],\"partners\":[{\"personId\":\"anwen-aelmor\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-aelmor--anwen-aelmor\",\"name\":\"Anwen Aelmor\"}],\"children\":[{\"personId\":\"madoc-braglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-braglas--madoc-braglas\",\"name\":\"Madoc Braglas\"},{\"personId\":\"iestyn-braglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-braglas--iestyn-braglas\",\"name\":\"Iestyn Braglas\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "ifor-braglas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-braglas--ifor-braglas",
+            "name": "Ifor Braglas"
+          },
+          {
+            "personId": "morfydd-spouse-braglas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--morfydd-spouse-braglas",
+            "name": "Morfydd"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "anwen-aelmor",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-aelmor--anwen-aelmor",
+            "name": "Anwen Aelmor"
+          }
+        ],
+        "children": [
+          {
+            "personId": "madoc-braglas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-braglas--madoc-braglas",
+            "name": "Madoc Braglas"
+          },
+          {
+            "personId": "iestyn-braglas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-braglas--iestyn-braglas",
+            "name": "Iestyn Braglas"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-braglas--bryn-braglas",
+    "gender": "male",
+    "age": 48
+  }
+}

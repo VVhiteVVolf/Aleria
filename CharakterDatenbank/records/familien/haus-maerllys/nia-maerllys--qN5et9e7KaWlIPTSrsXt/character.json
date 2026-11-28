@@ -60,6 +60,7 @@
       "documentId": "qN5et9e7KaWlIPTSrsXt",
       "documentIds": [
         "qN5et9e7KaWlIPTSrsXt",
+        "qN5et9e7KaWlIPTSrsXt",
         "qN5et9e7KaWlIPTSrsXt"
       ],
       "documents": [
@@ -72,6 +73,10 @@
           "documentId": "qN5et9e7KaWlIPTSrsXt",
           "createdAt": "",
           "updatedAt": "2026-11-08T16:10:00.000Z"
+        },
+        {
+          "documentId": "qN5et9e7KaWlIPTSrsXt",
+          "createdAt": ""
         }
       ]
     },
@@ -87,14 +92,15 @@
   },
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
-    "sourceArchive": "Charakter Archiv Exporte/Gwniwr-Maerllys/haus-maerllys/nia-maerllys.json",
-    "sourceExportedAt": "2026-11-08T16:10:00.000Z",
+    "sourceArchive": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-maerllys/nia-maerllys-standard.json",
+    "sourceExportedAt": "2026-11-28T16:00:00.000Z",
     "sourceUpdatedAt": "2026-11-08T16:10:00.000Z",
     "sourceDocumentIds": [
       "qN5et9e7KaWlIPTSrsXt",
+      "qN5et9e7KaWlIPTSrsXt",
       "qN5et9e7KaWlIPTSrsXt"
     ],
-    "contentHash": "208af772472835d5e455e33e387ad42358970fd8ce5e6e8fcc1c5f65af46c970"
+    "contentHash": "30cc1297004a718c9cca8e1c853dd0668fda2e04b939c1f8a77d088dc015a9aa"
   },
   "local": {
     "notes": "",
@@ -766,6 +772,55 @@
             ]
           }
         }
+      },
+      {
+        "id": "qN5et9e7KaWlIPTSrsXt",
+        "name": "Nia Maerllys",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "https://i.imgur.com/TY1Vpop.png",
+            "emotes": [
+              {
+                "img": "https://i.imgur.com/JH1X26H.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/WLuZSKD.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/EuLCix3.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/AQTWDBA.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/QKJKMGH.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/tvunqj2.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/VzGaAhQ.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/TiyTSTu.png",
+                "label": ""
+              }
+            ],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:00.000Z"
+          }
+        ],
+        "imageSetSchemaVersion": 1,
+        "activeImageSetId": "standard"
       }
     ]
   },
@@ -1403,6 +1458,51 @@
           }
         ]
       }
-    }
+    },
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "https://i.imgur.com/TY1Vpop.png",
+        "emotes": [
+          {
+            "img": "https://i.imgur.com/JH1X26H.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/WLuZSKD.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/EuLCix3.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/AQTWDBA.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/QKJKMGH.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/tvunqj2.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/VzGaAhQ.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/TiyTSTu.png",
+            "label": ""
+          }
+        ],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "imageSetSchemaVersion": 1,
+    "activeImageSetId": "standard"
   }
 }

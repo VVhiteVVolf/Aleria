@@ -32,7 +32,7 @@
           "Herrschaft der Saethwyr"
         ],
         "url": "",
-        "fingerprint": "{\"name\":\"Mererid Penwaig\",\"title\":\"\",\"birth\":\"\",\"death\":\"\",\"sex\":\"male\",\"status\":\"unknown\",\"houseId\":\"house-penwaig\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-penwaig/mererid-penwaig.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[]}}",
+        "fingerprint": "{\"name\":\"Mererid Penwaig\",\"title\":\"\",\"birth\":\"1693?\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-penwaig\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-penwaig/mererid-penwaig.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"bledri-penwaig\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-penwaig--bledri-penwaig\",\"name\":\"Bledri Penwaig\"}],\"partners\":[{\"personId\":\"partner-mererid-penwaig\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--partner-mererid-penwaig\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"planung-penwaig-mererids-aelteste-tochter\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--planung-penwaig-mererids-aelteste-tochter\",\"name\":\"Dynae Penwaig\"},{\"personId\":\"planung-penwaig-mererids-aeltester-sohn\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--planung-penwaig-mererids-aeltester-sohn\",\"name\":\"Oenen Penwaig\"},{\"personId\":\"planung-penwaig-aelteres-kind-von-mererid\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--planung-penwaig-aelteres-kind-von-mererid\",\"name\":\"Oenia Penwaig\"},{\"personId\":\"planung-penwaig-juengeres-kind-von-mererid\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--planung-penwaig-juengeres-kind-von-mererid\",\"name\":\"Saithor Penwaig\"}]}}",
         "score": 1000
       }
     ],
@@ -74,12 +74,12 @@
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
     "sourceArchive": "Charakter Archiv Exporte/Celtigerns Wacht Familien/mererid-penwaig.json",
-    "sourceExportedAt": "2026-11-27T18:12:03Z",
+    "sourceExportedAt": "2026-11-27T21:13:02Z",
     "sourceUpdatedAt": "",
     "sourceDocumentIds": [
       "person--haus-penwaig--mererid-penwaig"
     ],
-    "contentHash": "62aa1b110f60059de51499d3d99e3f7d880841447d9e99b7820eeda4fcf60775"
+    "contentHash": "b7a1b92d953561a7b00b0570b33c1319ac24b1829897b34a63a460f3e5d06a38"
   },
   "local": {
     "notes": "",
@@ -96,7 +96,7 @@
         "title": "",
         "gender": "male",
         "portrait": "../Stammbäume/assets/images/portraits/haus-penwaig/mererid-penwaig.jpeg",
-        "bio": "Mererid ist als Angehöriger der Penwaigs überliefert. Das Porträt zeigt ihn mit einem Buch am Hafen. Sein Beruf ist offen.",
+        "bio": "Mererid ist Bledris Sohn und Merfyns Enkel. Das Porträt zeigt ihn mit einem Buch am Hafen. Sein Beruf ist offen.",
         "biography": {
           "schema": "aleria.biography-module",
           "schemaVersion": 1,
@@ -114,7 +114,7 @@
           "biography": {
             "portrait": "../Stammbäume/assets/images/portraits/haus-penwaig/mererid-penwaig.jpeg",
             "biographyTitle": "Biografie",
-            "biographyText": "Mererid ist als Angehöriger der Penwaigs überliefert. Das Porträt zeigt ihn mit einem Buch am Hafen. Sein Beruf ist offen.",
+            "biographyText": "Mererid ist Bledris Sohn und Merfyns Enkel. Das Porträt zeigt ihn mit einem Buch am Hafen. Sein Beruf ist offen.",
             "documentsTitle": "Stammbaum",
             "documents": [
               {
@@ -141,7 +141,7 @@
     "title": "",
     "gender": "male",
     "portrait": "../Stammbäume/assets/images/portraits/haus-penwaig/mererid-penwaig.jpeg",
-    "bio": "Mererid ist als Angehöriger der Penwaigs überliefert. Das Porträt zeigt ihn mit einem Buch am Hafen. Sein Beruf ist offen.",
+    "bio": "Mererid ist Bledris Sohn und Merfyns Enkel. Das Porträt zeigt ihn mit einem Buch am Hafen. Sein Beruf ist offen.",
     "biography": {
       "schema": "aleria.biography-module",
       "schemaVersion": 1,
@@ -159,7 +159,7 @@
       "biography": {
         "portrait": "../Stammbäume/assets/images/portraits/haus-penwaig/mererid-penwaig.jpeg",
         "biographyTitle": "Biografie",
-        "biographyText": "Mererid ist als Angehöriger der Penwaigs überliefert. Das Porträt zeigt ihn mit einem Buch am Hafen. Sein Beruf ist offen.",
+        "biographyText": "Mererid ist Bledris Sohn und Merfyns Enkel. Das Porträt zeigt ihn mit einem Buch am Hafen. Sein Beruf ist offen.",
         "documentsTitle": "Stammbaum",
         "documents": [
           {
@@ -176,8 +176,8 @@
     "genealogy": {
       "worldPersonId": "person--haus-penwaig--mererid-penwaig",
       "sex": "male",
-      "status": "unknown",
-      "birth": "",
+      "status": "alive",
+      "birth": "1693?",
       "death": "",
       "houseId": "house-penwaig",
       "houseName": "Familie Penwaig",
@@ -190,16 +190,67 @@
           "personId": "mererid-penwaig",
           "releaseId": "",
           "publishedAt": "",
-          "importedAt": "2026-11-27T18:12:03Z",
-          "lastSyncedAt": "2026-11-27T18:12:03Z",
+          "importedAt": "2026-11-27T21:13:02Z",
+          "lastSyncedAt": "2026-11-27T21:13:02Z",
           "url": "",
-          "fingerprint": "{\"name\":\"Mererid Penwaig\",\"title\":\"\",\"birth\":\"\",\"death\":\"\",\"sex\":\"male\",\"status\":\"unknown\",\"houseId\":\"house-penwaig\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-penwaig/mererid-penwaig.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[]}}"
+          "fingerprint": "{\"name\":\"Mererid Penwaig\",\"title\":\"\",\"birth\":\"1693?\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-penwaig\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-penwaig/mererid-penwaig.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"bledri-penwaig\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-penwaig--bledri-penwaig\",\"name\":\"Bledri Penwaig\"}],\"partners\":[{\"personId\":\"partner-mererid-penwaig\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--partner-mererid-penwaig\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"planung-penwaig-mererids-aelteste-tochter\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--planung-penwaig-mererids-aelteste-tochter\",\"name\":\"Dynae Penwaig\"},{\"personId\":\"planung-penwaig-mererids-aeltester-sohn\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--planung-penwaig-mererids-aeltester-sohn\",\"name\":\"Oenen Penwaig\"},{\"personId\":\"planung-penwaig-aelteres-kind-von-mererid\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--planung-penwaig-aelteres-kind-von-mererid\",\"name\":\"Oenia Penwaig\"},{\"personId\":\"planung-penwaig-juengeres-kind-von-mererid\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--planung-penwaig-juengeres-kind-von-mererid\",\"name\":\"Saithor Penwaig\"}]}}"
         }
       ],
       "relationships": {
-        "parents": [],
-        "partners": [],
-        "children": []
+        "parents": [
+          {
+            "personId": "bledri-penwaig",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-penwaig--bledri-penwaig",
+            "name": "Bledri Penwaig"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-mererid-penwaig",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-penwaig--partner-mererid-penwaig",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "planung-penwaig-mererids-aelteste-tochter",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-penwaig--planung-penwaig-mererids-aelteste-tochter",
+            "name": "Dynae Penwaig"
+          },
+          {
+            "personId": "planung-penwaig-mererids-aeltester-sohn",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-penwaig--planung-penwaig-mererids-aeltester-sohn",
+            "name": "Oenen Penwaig"
+          },
+          {
+            "personId": "planung-penwaig-aelteres-kind-von-mererid",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-penwaig--planung-penwaig-aelteres-kind-von-mererid",
+            "name": "Oenia Penwaig"
+          },
+          {
+            "personId": "planung-penwaig-juengeres-kind-von-mererid",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-penwaig--planung-penwaig-juengeres-kind-von-mererid",
+            "name": "Saithor Penwaig"
+          }
+        ]
       }
     },
     "archived": false,

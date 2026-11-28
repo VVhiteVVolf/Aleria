@@ -13,6 +13,9 @@ if (extra.length || !['--write', '--check'].includes(mode)) {
 }
 const root = new URL('../../', import.meta.url);
 const exportedAt = '2026-11-27T18:12:03Z';
+const updatedExports = { 'goronvy-caws': '2026-11-27T20:36:45Z' };
+const confirmedFamilyBios = new Set(['haus-penwaig', 'haus-macrell', 'haus-hwylbren']);
+const confirmedOn = '2026-11-27T21:13:02Z';
 const feature = CELTIGERNS_WACHT_FAMILY_SOURCE;
 const readJson = async path => JSON.parse(await readFile(new URL(path, root), 'utf8'));
 
@@ -29,18 +32,12 @@ const exports = CELTIGERNS_WACHT_SERVICE_FAMILIES.flatMap(family =>
   family.persons.filter(person => person.extensions.authoredSource === feature).map(person => {
     const portrait = `../Stammbäume/${person.portrait}`;
     const age = person.extensions.portraitAge;
-    const ageLabel = age === undefined ? person.extensions.ageEstimate : `${age} Jahre`;
+    const module = person.extensions.biographyModule;
     const biography = sanitizeCharacterBiographyForFirestore({ biography: {
-      schema: 'aleria.biography-module',
-      schemaVersion: 1,
-      pageTitle: person.name,
-      stats: [['Name', person.name], ['Familie', family.document.title],
-        ...(person.title ? [['Einordnung', person.title]] : []),
-        ...(ageLabel ? [['Alter', ageLabel]] : [])],
+      ...module,
       biography: {
         portrait,
-        biographyTitle: person.title || 'Biografie',
-        biographyText: person.notes,
+        ...module.biography,
         documentsTitle: 'Stammbaum',
         documents: [{
           title: family.document.title,
@@ -52,7 +49,7 @@ const exports = CELTIGERNS_WACHT_SERVICE_FAMILIES.flatMap(family =>
     return {
       type: 'aleria-character',
       version: 1,
-      exportedAt,
+      exportedAt: confirmedFamilyBios.has(family.document.id) ? confirmedOn : updatedExports[person.id] || exportedAt,
       sourcePath: `Charakter Archiv Exporte/Celtigerns Wacht Familien/${person.id}.json`,
       character: {
         id: person.worldPersonId,

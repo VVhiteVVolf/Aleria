@@ -1,0 +1,95 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-gwlannor/rhewae-gwlannor.json",
+  "character": {
+    "name": "Rhewae Gwlannor",
+    "title": "Arbeitet im Lagerkontor",
+    "fraktion": "Haus Gwlannor",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-gwlannor/rhewae-gwlannor-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-gwlannor/rhewae-gwlannor-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-gwlannor--rhewae-gwlannor"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-gwlannor--rhewae-gwlannor",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1721",
+      "death": "",
+      "houseId": "house-gwlannor",
+      "houseName": "Haus Gwlannor",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-gwlannor",
+          "personId": "rhewae-gwlannor",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-gwlannor&mode=view&person=rhewae-gwlannor",
+          "fingerprint": "{\"name\":\"Rhewae Gwlannor\",\"title\":\"Arbeitet im Lagerkontor\",\"birth\":\"1721\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-gwlannor\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-gwlannor/rhewae-gwlannor-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"gwaedeth-gwlannor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gwlannor--gwaedeth-gwlannor\",\"name\":\"Gwaedeth Gwlannor\"},{\"personId\":\"partner-gwaedeth-gwlannor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gwlannor--partner-gwaedeth-gwlannor\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "gwaedeth-gwlannor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gwlannor--gwaedeth-gwlannor",
+            "name": "Gwaedeth Gwlannor"
+          },
+          {
+            "personId": "partner-gwaedeth-gwlannor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gwlannor--partner-gwaedeth-gwlannor",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--haus-gwlannor--rhewae-gwlannor",
+    "gender": "female",
+    "age": 19
+  }
+}

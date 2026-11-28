@@ -1,3 +1,4 @@
+import { projectReviewedCenyrSource } from './reviewed-cenyr-family-source.mjs';
 import { createHash } from 'node:crypto';
 import assert from 'node:assert/strict';
 import { isDeepStrictEqual } from 'node:util';
@@ -24,9 +25,9 @@ import { projectReviewedHouseCorrections } from './reviewed-house-correction-pro
 
 export const reviewHash = value => createHash('sha256').update(JSON.stringify(value)).digest('hex');
 
-export function protectedAlbicFamilies(records) {
+export function protectedAlbicFamilies(records, prepare = projectReviewedCenyrSource) {
   return records.map(record => {
-    let copy = structuredClone(record);
+    let copy = structuredClone(prepare(record));
     // Migration versions remain source-owned. Admit only the exact metadata
     // produced by the canonical wrapper pipeline, then retain the explicit
     // pre-existing versions for the historical content proof.

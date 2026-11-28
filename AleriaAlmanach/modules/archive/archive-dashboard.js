@@ -137,7 +137,8 @@ function getArchiveDashboardScenes(sections = [], options = {}) {
 }
 
 function buildArchiveDashboardSceneCards(sections = [], options = {}) {
-  const scenes = getArchiveDashboardScenes(sections, options).slice(0, 4);
+  const limit = options.activityOnly ? 12 : 4;
+  const scenes = getArchiveDashboardScenes(sections, options).slice(0, limit);
   return scenes.map(item => {
     const image = getArchiveDashboardEntryImage(item.entry);
     const activity = typeof getAlmanachDashboardSceneActivity === 'function'
@@ -362,7 +363,7 @@ function renderArchiveDashboard(sections = []) {
             ${buildArchiveDashboardQuickCards(sections)}
           </div>
         </section>
-        <section class="archive-dashboard-panel archive-dashboard-panel-scenes archive-dashboard-panel-wide" data-dashboard-scenes-panel>
+        <section class="archive-dashboard-panel archive-dashboard-panel-scenes archive-dashboard-panel-full" data-dashboard-scenes-panel>
           <div class="archive-dashboard-panel-head">
             <div>
               <div class="archive-dashboard-kicker">Szenenchronik</div>

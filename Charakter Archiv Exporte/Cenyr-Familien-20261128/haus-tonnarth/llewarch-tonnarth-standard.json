@@ -1,0 +1,60 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-tonnarth/llewarch-tonnarth-standard.json",
+  "character": {
+    "id": "Wrp54tDjahx8Re77rweq",
+    "name": "Llewarch Tonnarth",
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "https://i.imgur.com/YXLDnVs.png",
+        "emotes": [
+          {
+            "img": "https://i.imgur.com/vAFUcWu.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/UnqlrtN.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/OOUAhnF.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/PjlhhqM.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/JzIASWx.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/q3bsEFL.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/Rxz7Eov.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/2ppRl9A.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/5XG0PTq.png",
+            "label": ""
+          }
+        ],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "imageSetSchemaVersion": 1,
+    "activeImageSetId": "standard"
+  }
+}

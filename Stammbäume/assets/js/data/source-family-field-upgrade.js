@@ -9,6 +9,21 @@ export function sourceManagedFields(extensions = {}, fields, revision) {
   };
 }
 
+export function replaceSourceManagedFieldValues(entity, fields, revision, knownPreviousValues = {}) {
+  const extensions = entity.extensions || {};
+  const previous = { ...extensions.registryManagedFieldPreviousValues };
+  for (const field of Object.keys(fields)) {
+    previous[field] = [...(previous[field] || []), entity[field], ...(knownPreviousValues[field] || [])];
+  }
+  return {
+    ...entity,
+    ...fields,
+    extensions: sourceManagedFields({
+      ...extensions, registryManagedFieldPreviousValues: previous
+    }, Object.keys(fields), revision)
+  };
+}
+
 /** Keep existing metadata ownership separate from a later biography revision. */
 export function preserveSourceMetadataBoundaries(family, revision = Number(family.extensions.sourceRevision) || 0) {
   const extensions = { ...family.extensions };

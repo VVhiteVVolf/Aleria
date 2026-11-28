@@ -18,14 +18,15 @@ import { HOUSE_CONTENT as arwyddCourt } from '../../../Familien Häuser und Clan
 import { houseOfficeFor } from '../../../Familien Häuser und Clans/modules/court/house-office-catalog.mjs';
 import { geographicKey } from '../../../shared/world-directory/geographic-key.mjs';
 import { CENYR_ADMINISTRATION_SCOPES } from '../../../shared/cenyr-administration/scopes.mjs';
-import { recordedLocalOffice, WATCH_AND_LOCAL_ADMINISTRATION } from '../../../shared/cenyr-administration/local-authority.mjs';
-import { PERSONAL_SERVICE, SERVICE_HOUSES, FREE_HOUSES, OTHER_SERVICE, STAFF, TERRITORIAL_NAME_NOTES, COURT_NAME_NOTES,
+import { isLocalAuthorityContact, recordedLocalOffice, WATCH_AND_LOCAL_ADMINISTRATION } from '../../../shared/cenyr-administration/local-authority.mjs';
+import { PERSONAL_SERVICE, SERVICE_HOUSES, FREE_HOUSES, OTHER_SERVICE, STAFF, FORMER_COUNCILLORS, COURT_NAME_NOTES,
   COURT_STAFF_POSITIONS, SETTLEMENT_APPOINTMENT_SOURCES } from './roster-sources.mjs';
 import { buildCountyRoster } from './county-roster.mjs';
 import { buildTreeCandidateIndex } from './tree-candidate-index.mjs';
 import { readAlmanacAppointments } from './almanac-appointments.mjs';
 import { buildKingdomPlanning } from './kingdom-planning.mjs';
 import { createRosterPortraitSources } from './roster-portrait-sources.mjs';
+import { addReviewedAppointments } from './reviewed-appointments.mjs';
 
 const root = new URL('../../../', import.meta.url);
 const output = new URL('../roster.generated.json', import.meta.url);
@@ -145,9 +146,10 @@ function localPlaces(domain, includeCenter) {
   return [...new Map(named.map(place => [geographicKey(place.name), place])).values()];
 }
 
-const regionalIdentities = {
+const councilIdentities = {
   'gwendolyns-ufer/finanzen': ['haus-gwyvern', 'olwen-wyrm'],
   'gwendolyns-ufer/diplomatie': ['haus-gwyvern', 'jeannae-aderyn'],
+  'wyrm/finanzen': ['haus-wyrm', 'mabli-swgarnog'],
 };
 const regionalWorldIds = {
   'gwendolyns-ufer/klerus': 'person--celtigerns-wacht--gwenydd-anghof',
@@ -191,20 +193,24 @@ function addHouse(profile) {
   const offices = Object.fromEntries(Object.entries(council.offices).map(([area, official]) => {
     const member = members.find(item => item.office === official.title);
     if (!member || official.name !== (isNamed(member.name) ? member.name : '')) throw new Error(`Ratsregister abgleichen: ${scope}/${area}`);
-    const identity = regionalIdentities[`${scope}/${area}`];
+    const identity = councilIdentities[`${scope}/${area}`];
     const worldPersonId = regionalWorldIds[`${scope}/${area}`];
     const archive = worldPersonId && almanac.index.get(worldPersonId);
-    const family = identity?.[0] || member.familyId;
+    const family = member.familyId || identity?.[0];
     const id = identity ? exactPerson(...identity, member.name) : addNamedMember(scope, {
       ...member, imageSrc: official.portrait, worldPersonId, ...(archive ? { href: almanacHref(archive.id) } : {}),
     }, area);
     admit(id, family === ownId ? 'house' : 'service', directory.get(family)?.name || '', 'Belegtes Ratsamt');
     return [area, { title: official.title, holder: id, ...(member.note ? { note: member.note } : {}) }];
   }));
+  for (const member of FORMER_COUNCILLORS[scope] || []) {
+    if (!offices[member.area] || offices[member.area].holder) throw new Error(`Freigabe für ${scope}/${member.area} prüfen.`);
+    admit(addNamedMember(scope, member, member.area), 'service', '', member.detail);
+  }
   const contacts = vassalGroups.flatMap(group => group.members).map(member => {
     const id = addNamedMember(scope, member, `ort/${normalizePersonName(member.seat).replace(/ /g, '-')}`);
     admit(id, 'service', directory.get(member.familyId)?.name || '', `${member.office} · ${member.seat}`);
-    return { id, title: member.office, seat: member.seat, note: TERRITORIAL_NAME_NOTES[`${scope}/${member.seat}`] || member.note };
+    return { id, title: member.office, seat: member.seat, note: member.note };
   });
   const staff = (STAFF[scope] || []).map(([area, slot, familyId, personId, name]) => {
     const holder = exactPerson(familyId, personId, name);
@@ -294,7 +300,7 @@ for (const house of houses) {
   }
 }
 const assigned = new Set(houses.flatMap(house => house.candidates.map(person => person.id)));
-const free = [...FREE_HOUSES].flatMap(id => {
+const freeCandidates = [...FREE_HOUSES].flatMap(id => {
   const record = registry.get(id);
   if (!directory.has(id) || record.houseProfile.liegeHouseId || record.houseProfile.liegeHouseName) {
     throw new Error(`Freien Bürgerpool erneut prüfen: ${id}`);
@@ -303,11 +309,14 @@ const free = [...FREE_HOUSES].flatMap(id => {
     .map(person => ({ id: addFamilyPerson(record, person), kind: 'free', family: directory.get(id).name }));
 });
 const tree = buildTreeCandidateIndex(FAMILY_REGISTRY, { isLiving, addFamilyPerson });
+const appointed = addReviewedAppointments(houses, people, tree);
+const free = freeCandidates.filter(candidate => !appointed.has(candidate.id));
 const projection = { year: ALERIA_CURRENT_YEAR, houses, free, tree, people: [...people.values()].sort(byName) };
 const serialized = JSON.stringify(projection, null, 2) + '\n';
 const nativeHouses = houses.map(({ candidates, enrolled, fiefContacts = [], ...house }) => {
-  const watchOffices = fiefContacts.filter(contact => recordedLocalOffice(contact.title) === WATCH_AND_LOCAL_ADMINISTRATION);
-  return watchOffices.length ? { ...house, fiefContacts: watchOffices } : house;
+  const localContacts = fiefContacts.filter(contact => recordedLocalOffice(contact.title) === WATCH_AND_LOCAL_ADMINISTRATION
+    || (isLocalAuthorityContact(contact) && house.places.some(place => place.name === contact.seat)));
+  return localContacts.length ? { ...house, fiefContacts: localContacts } : house;
 });
 const nativeIds = new Set(nativeHouses.flatMap(house => [house.ruler, ...house.staff.map(slot => slot.holder),
   ...Object.values(house.offices).map(office => office.holder), ...house.contacts.map(contact => contact.id),

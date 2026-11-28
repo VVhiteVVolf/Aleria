@@ -1,0 +1,137 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-tonnarth/idris-tonnarth.json",
+  "character": {
+    "name": "Idris Tonnarth",
+    "title": "Ältestes überliefertes Oberhaupt des Hauses Tonnarth",
+    "fraktion": "Haus Tonnarth",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-tonnarth/idris-tonnarth-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-tonnarth/idris-tonnarth-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-tonnarth--idris-tonnarth"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-tonnarth--idris-tonnarth",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1663",
+      "death": "",
+      "houseId": "house-tonnarth",
+      "houseName": "Haus Tonnarth",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-tonnarth",
+          "personId": "idris-tonnarth",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-tonnarth&mode=view&person=idris-tonnarth",
+          "fingerprint": "{\"name\":\"Idris Tonnarth\",\"title\":\"Ältestes überliefertes Oberhaupt des Hauses Tonnarth\",\"birth\":\"1663\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-tonnarth\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-tonnarth/idris-tonnarth-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"haus-tonnarth-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--haus-tonnarth--haus-tonnarth-gruender\",\"name\":\"??? Tonnarth\"},{\"personId\":\"haus-tonnarth-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--haus-tonnarth--haus-tonnarth-gruenderin\",\"name\":\"??? Tonnarth\"}],\"partners\":[{\"personId\":\"lowri-spouse-tonnarth\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--lowri-spouse-tonnarth\",\"name\":\"Lowri\"}],\"children\":[{\"personId\":\"cadell-tonnarth\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-tonnarth--cadell-tonnarth\",\"name\":\"Cadell Tonnarth\"},{\"personId\":\"anwen-tonnarth\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-tonnarth--anwen-tonnarth\",\"name\":\"Anwen Tonnarth\"},{\"personId\":\"madoc-tonnarth\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-tonnarth--madoc-tonnarth\",\"name\":\"Madoc Tonnarth\"},{\"personId\":\"gareth-tonnarth\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-tonnarth--gareth-tonnarth\",\"name\":\"Gareth Tonnarth\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "haus-tonnarth-gruender",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "probable",
+            "worldPersonId": "person--haus-tonnarth--haus-tonnarth-gruender",
+            "name": "??? Tonnarth"
+          },
+          {
+            "personId": "haus-tonnarth-gruenderin",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "probable",
+            "worldPersonId": "person--haus-tonnarth--haus-tonnarth-gruenderin",
+            "name": "??? Tonnarth"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "lowri-spouse-tonnarth",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--lowri-spouse-tonnarth",
+            "name": "Lowri"
+          }
+        ],
+        "children": [
+          {
+            "personId": "cadell-tonnarth",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-tonnarth--cadell-tonnarth",
+            "name": "Cadell Tonnarth"
+          },
+          {
+            "personId": "anwen-tonnarth",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-tonnarth--anwen-tonnarth",
+            "name": "Anwen Tonnarth"
+          },
+          {
+            "personId": "madoc-tonnarth",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-tonnarth--madoc-tonnarth",
+            "name": "Madoc Tonnarth"
+          },
+          {
+            "personId": "gareth-tonnarth",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-tonnarth--gareth-tonnarth",
+            "name": "Gareth Tonnarth"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-tonnarth--idris-tonnarth",
+    "gender": "male",
+    "age": 77
+  }
+}

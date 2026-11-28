@@ -44,6 +44,30 @@ test('Jede lokale Partnerschaft hat einen getrennten Knoten und die Kinder häng
   const route = createFamilyChartNativeLinkRoute({ source: [{ data: { id: 'a' } }, { data: { id: 'b' } }], target: { data: { id: 'child' } } }, positions, 'vertical', [], nodes);
   assert.deepEqual(route.route[0], nodes.find(node => node.secondId === 'b').exit);
 });
+
+test('Ein Kind mit einem belegten Elternteil nutzt den gemeinsamen Anschluss seiner eingetragenen Ehe', () => {
+  const family = {
+    persons: ['known', 'spouse', 'first', 'second', 'other'].map(id => ({ id })),
+    partnerships: [{ id: 'marriage', type: 'marriage', participantIds: ['known', 'spouse'],
+      extensions: { chartAlignChildGroupBelowParentPair: true } }],
+    parentages: [
+      { id: 'first-link', childId: 'first', parentIds: ['known'], partnershipId: 'marriage', certainty: 'probable' },
+      { id: 'second-link', childId: 'second', parentIds: ['known', 'spouse'], partnershipId: 'marriage' },
+      { id: 'other-link', childId: 'other', parentIds: ['known'] }
+    ]
+  };
+  const original = structuredClone(family);
+  const chart = toFamilyChartData(family);
+  const parents = (graph, id) => graph.data.find(card => card.id === id).rels.parents;
+  assert.deepEqual(parents(chart, 'first'), ['known', 'spouse']);
+  assert.deepEqual(parents(chart, 'second'), ['known', 'spouse']);
+  assert.deepEqual(parents(chart, 'other'), ['known']);
+  assert.equal(chart.getParentageLine('first').partnershipId, 'marriage');
+  assert.deepEqual(family, original);
+
+  family.partnerships[0].visibility = 'secret';
+  assert.deepEqual(parents(toFamilyChartData(family, { publicOnly: true }), 'first'), ['known']);
+});
 test('Zeitangaben und Status stammen aus der Partnerschaft; eine Ehereihenfolge wird nicht erfunden', () => {
   assert.deepEqual(presentPartnership({ type: 'marriage', status: 'ended', start: '1700', end: '1710' }), { label: 'Ehe', status: 'Beendet', period: '1700–1710' });
   assert.equal(presentPartnership({ type: 'affair', start: '????' }).period, '');

@@ -14,6 +14,14 @@ const ALMANACH_LEFT_REGISTER_ITEMS = [
     archiveTab: 'Charaktere'
   },
   {
+    key: 'vorbereitungen',
+    label: 'Vorbereitungen',
+    note: 'Entwurfswerkstatt, Länder und Herrschaften',
+    icon: 'Vorbereitungen-v2.webp',
+    href: '../Vorschau/index.html',
+    compact: true
+  },
+  {
     key: 'kreaturen',
     label: 'Kreaturen',
     note: 'Monster, NSCs und Gegner-Vorlagen',

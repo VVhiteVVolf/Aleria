@@ -15,12 +15,12 @@ export const HOUSE_CONTENT = {
   "showMotto": false,
   "prepared": false,
   "registerPage": true,
-  "biographySourceRevision": 12,
+  "biographySourceRevision": 13,
   "biographyIntroTitle": "Über das Haus",
   "biographyHistoryTitle": "Geschichte",
   "biographySummary": {
-    "overview": "Die Swyll sind eine weit verzweigte Bürgerfamilie aus Gwynthor. Ihre jüngste Generation umfasst Meredith, ihren älteren Bruder Gareth und die jüngere Schwester Rhydwen. Das Haus steht durch mehrere Ehen in enger Verbindung mit anderen Bürgerfamilien der Stadt.",
-    "history": "Emyr Swyll und Tegwen gehören zur ältesten namentlich überlieferten Generation. Unter ihren Nachkommen verbinden Eirwen und Bronwen das Haus mit Pendrwn und Maerllys. Iestyns Ehe mit Rhiannon Draenmelyn führt zu Gareth, Meredith und Rhydwen. Der Krieg hinterließ Verluste: Cadfan fiel 1719, Madryn 1720; beide hinterließen weder Ehefrau noch Kinder.",
+    "overview": "Gwynthorer Beamten- und Dienerhaus mit Schreibern, Zofen und Hofbediensteten. Unter Emyrs und Madryns Kindern reichen die Linien bis zu Merediths Generation.",
+    "history": "Emyr und Tegwen führen die ältere Hauptlinie. Ihre Kinder verbinden die Swyll mit Pendrwn, Maerllys und Draenmelyn. Cadfan fiel 1719 im Krieg. Emyrs jüngerer Bruder Madryn überlebte den Großen Krieg. Sein Zweig führt über Oeneth, Neria und Brenban bis zu deren Kindern. Rhodri, Lleucus Zwillingsbruder, lebt als reisender Fechter und Abenteurer.",
     "character": "Die Familiengeschichte umfasst Haupt- und Seitenlinien sowie Rhodris nicht eheliche Kinder Carwyn und Lowri. Ein gemeinsamer Beruf, ein bestimmter Betrieb und ein verbindliches Hausmotto sind bisher nicht belegt.",
     "relations": "Die Ehen mit Draenmelyn, Pendrwn und Maerllys gehören zum belegten Familiennetz. Für mehrere wegverheiratete Frauen sind die Zielhäuser noch unbekannt."
   },
@@ -101,8 +101,8 @@ export const HOUSE_CONTENT = {
     "enemies": ""
   },
   "sections": {
-    "overview": "Die Swyll sind eine weit verzweigte Bürgerfamilie aus Gwynthor. Ihre jüngste Generation umfasst Meredith, ihren älteren Bruder Gareth und die jüngere Schwester Rhydwen. Das Haus steht durch mehrere Ehen in enger Verbindung mit anderen Bürgerfamilien der Stadt.",
-    "history": "Emyr Swyll und Tegwen gehören zur ältesten namentlich überlieferten Generation. Unter ihren Nachkommen verbinden Eirwen und Bronwen das Haus mit Pendrwn und Maerllys. Iestyns Ehe mit Rhiannon Draenmelyn führt zu Gareth, Meredith und Rhydwen. Der Krieg hinterließ Verluste: Cadfan fiel 1719, Madryn 1720; beide hinterließen weder Ehefrau noch Kinder.",
+    "overview": "Gwynthorer Beamten- und Dienerhaus mit Schreibern, Zofen und Hofbediensteten. Unter Emyrs und Madryns Kindern reichen die Linien bis zu Merediths Generation.",
+    "history": "Emyr und Tegwen führen die ältere Hauptlinie. Ihre Kinder verbinden die Swyll mit Pendrwn, Maerllys und Draenmelyn. Cadfan fiel 1719 im Krieg. Emyrs jüngerer Bruder Madryn überlebte den Großen Krieg. Sein Zweig führt über Oeneth, Neria und Brenban bis zu deren Kindern. Rhodri, Lleucus Zwillingsbruder, lebt als reisender Fechter und Abenteurer.",
     "traditions": "Besondere Hausbräuche sind bislang nicht überliefert.",
     "knighthood": "Die Familie gehört dem bürgerlichen Stand an. Persönliche Dienststellungen einzelner Angehöriger sind in der Familienakte verzeichnet.",
     "succession": "Der aktuelle Familienkreis und die belegten Verbindungen stehen in der bestehenden Stammbaumakte. Eine nicht überlieferte Erb- oder Amtsfolge wird nicht ergänzt.",
@@ -179,16 +179,16 @@ export const HOUSE_CONTENT = {
       "familyId": "haus-swyll",
       "name": "Rhiannon Draenmelyn",
       "role": "Bedienstete des Hauses Draig",
-      "image": "../Stammbäume/https://i.imgur.com/cyJqlDG.png",
+      "image": "https://i.imgur.com/cyJqlDG.png",
       "detail": "Bedienstete des Hauses Draig"
     },
     {
       "id": "rhodri-swyll",
       "familyId": "haus-swyll",
       "name": "Rhodri Swyll",
-      "role": "Lebemann des Hauses Swyll",
-      "image": "",
-      "detail": "Lebemann des Hauses Swyll"
+      "role": "Abenteurer, Degenfechter und Lebemann",
+      "image": "../Stammbäume/assets/images/portraits/haus-swyll/rhodri-swyll-v1.webp",
+      "detail": "Merediths Onkel und Lleucus Zwillingsbruder zieht als gewandter Abenteurer und Degenfechter umher. Carwyn und Lowri stammen aus seiner früheren Verbindung mit Morwen."
     },
     {
       "id": "morwen-affair-swyll",
@@ -197,19 +197,18 @@ export const HOUSE_CONTENT = {
       "role": "Affäre Rhodri Swylls",
       "image": "",
       "detail": "Affäre Rhodri Swylls"
+    },
+    {
+      "id": "madryn-swyll",
+      "name": "Madryn Swyll",
+      "familyId": "haus-swyll",
+      "role": "Ehemaliger Kanzleiverwalter · Großonkel Merediths",
+      "detail": "Emyrs jüngerer Bruder überlebte den Großen Krieg. Im Jahr 1740 lebt er in Gwynthor und ist Vater von Oeneth, Neria und Brenban.",
+      "image": "../Stammbäume/assets/images/portraits/haus-swyll/madryn-swyll-v1.webp"
     }
   ],
   "figuresTitle": "Prägende historische Persönlichkeiten",
   "figures": [
-    {
-      "id": "madryn-swyll",
-      "familyId": "haus-swyll",
-      "name": "Madryn Swyll",
-      "role": "Im Krieg gefallener Großonkel",
-      "image": "",
-      "detail": "Im Krieg gefallener Großonkel",
-      "description": "Merediths Großonkel; fiel 1720 im Krieg und hinterließ weder Ehefrau noch Kinder."
-    },
     {
       "id": "cadfan-swyll",
       "familyId": "haus-swyll",
@@ -226,12 +225,13 @@ export const HOUSE_CONTENT = {
   "currentHead": "Emyr Swyll",
   "firstHeir": "",
   "headsNote": "Belegte Aufgaben im heutigen Familienkreis; keine erfundene historische Amtsfolge.",
-  "contentVersion": "20261024-housebio-v1",
+  "contentVersion": "20261128-familienzweige",
   "omitMilitaryProfile": true,
   "biographyManagedExternally": false,
   "illustrationCategory": "Bürgerliche Hausdarstellung",
   "biographyPreviousDefaultFingerprints": [
-    "1749:46e266c5:9da98dcf"
+    "1749:46e266c5:9da98dcf",
+    "2988:ae2612a4:bd4cb0ea"
   ],
   "headsTitle": "Familienführung und Haushalt",
   "officesTitle": "Angehörige und Aufgaben"

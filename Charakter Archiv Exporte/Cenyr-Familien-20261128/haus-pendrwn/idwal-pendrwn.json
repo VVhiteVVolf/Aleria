@@ -1,0 +1,129 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-pendrwn/idwal-pendrwn.json",
+  "character": {
+    "name": "Idwal Pendrwn",
+    "title": "Oberhaupt des Hauses Pendrwn · Mitinhaber des Vollen Korbs",
+    "fraktion": "Haus Pendrwn",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-pendrwn/idwal-pendrwn.png",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-pendrwn/idwal-pendrwn.png",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-pendrwn--idwal-pendrwn"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-pendrwn--idwal-pendrwn",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1661",
+      "death": "",
+      "houseId": "house-pendrwn",
+      "houseName": "Haus Pendrwn",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-pendrwn",
+          "personId": "idwal-pendrwn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-pendrwn&mode=view&person=idwal-pendrwn",
+          "fingerprint": "{\"name\":\"Idwal Pendrwn\",\"title\":\"Oberhaupt des Hauses Pendrwn · Mitinhaber des Vollen Korbs\",\"birth\":\"1661\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-pendrwn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-pendrwn/idwal-pendrwn.png\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"haus-pendrwn-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--haus-pendrwn--haus-pendrwn-gruender\",\"name\":\"??? Pendrwn\"},{\"personId\":\"haus-pendrwn-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--haus-pendrwn--haus-pendrwn-gruenderin\",\"name\":\"??? Pendrwn\"}],\"partners\":[{\"personId\":\"bronwen-spouse-pendrwn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--bronwen-spouse-pendrwn\",\"name\":\"Bronwen\"}],\"children\":[{\"personId\":\"cadwgan-pendrwn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-pendrwn--cadwgan-pendrwn\",\"name\":\"Cadwgan Pendrwn\"},{\"personId\":\"meilyr-pendrwn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-pendrwn--meilyr-pendrwn\",\"name\":\"Meilyr Pendrwn\"},{\"personId\":\"gwenith-pendrwn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-pendrwn--gwenith-pendrwn\",\"name\":\"Gwenith Pendrwn\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "haus-pendrwn-gruender",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "probable",
+            "worldPersonId": "person--haus-pendrwn--haus-pendrwn-gruender",
+            "name": "??? Pendrwn"
+          },
+          {
+            "personId": "haus-pendrwn-gruenderin",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "probable",
+            "worldPersonId": "person--haus-pendrwn--haus-pendrwn-gruenderin",
+            "name": "??? Pendrwn"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "bronwen-spouse-pendrwn",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--bronwen-spouse-pendrwn",
+            "name": "Bronwen"
+          }
+        ],
+        "children": [
+          {
+            "personId": "cadwgan-pendrwn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-pendrwn--cadwgan-pendrwn",
+            "name": "Cadwgan Pendrwn"
+          },
+          {
+            "personId": "meilyr-pendrwn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-pendrwn--meilyr-pendrwn",
+            "name": "Meilyr Pendrwn"
+          },
+          {
+            "personId": "gwenith-pendrwn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-pendrwn--gwenith-pendrwn",
+            "name": "Gwenith Pendrwn"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-pendrwn--idwal-pendrwn",
+    "gender": "male",
+    "age": 79
+  }
+}

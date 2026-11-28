@@ -15,17 +15,18 @@ export const HOUSE_CONTENT = {
   "showMotto": false,
   "prepared": false,
   "registerPage": true,
-  "biographySourceRevision": 4,
+  "biographySourceRevision": 5,
   "biographyPreviousDefaultFingerprints": [
     "2205:74add61f:9445a595",
     "2219:4f81d6c8:9e4d9aa6",
-    "3363:a0a9eea9:db8a1cdb"
+    "3363:a0a9eea9:db8a1cdb",
+    "2926:734a627e:8a06b18c"
   ],
   "biographyIntroTitle": "Über das Haus",
   "biographyHistoryTitle": "Geschichte",
   "biographySummary": {
-    "overview": "Die Craigddu sind eine Baumeisterfamilie und ein kriegerisches Bürgerhaus Gwynthors. Aus ihren Reihen gingen Wachen, Waffenknechte und einzelne Ritter im Dienst der Draigs hervor. Mehrere Angehörige arbeiten weiterhin in der örtlichen Baumeistergilde.",
-    "history": "Die jüngere Überlieferung verzweigt sich unter den Brüdern Brenwyn, Iestyn und Cyran. Brenwyn und sein Sohn Rhydric arbeiten als Baumeister, während Cyran, Maelor und Thalwyn im Wachdienst stehen. Iestyns Kinder sind Hywel und Catrin.",
+    "overview": "Gwynthorer Baumeister- und Kriegerhaus. Brenwyns und Cyrans Zweige arbeiten in der Baukunst. Weitere Angehörige dienen den Draig als Wachen, Waffenknechte und vereinzelt als Ritter.",
+    "history": "Brenwyn und sein Sohn Rhydric arbeiten in der Baumeistergilde. Cyran kehrte nach seinem Waffendienst zum Bauhandwerk zurück. Seine Kinder Gwaedban und Thala arbeiten am Bauplatz und an den Plänen. Die übrigen Wachen und Waffenknechte der Familie stehen weiter im Dienst der Draig.",
     "character": "Hywel ist Waffenknecht, Llywelyn Coeddus bester Freund und mit Eleri Vater von sieben Töchtern. Catrins Ehe mit Llywelyn verbindet Craigddu und Coeddu. Die Familie bewahrt ihre bürgerliche Stellung neben dem generationslangen Dienst für Draig.",
     "holdings": "Die Tätigkeit in Gwynthors Baumeistergilde ist belegt; sie macht die Gilde nicht zum Besitz der Familie. Weitere eigene Betriebe sind nicht benannt."
   },
@@ -106,8 +107,8 @@ export const HOUSE_CONTENT = {
     "enemies": ""
   },
   "sections": {
-    "overview": "Die Craigddu sind eine Baumeisterfamilie und ein kriegerisches Bürgerhaus Gwynthors. Aus ihren Reihen gingen Wachen, Waffenknechte und einzelne Ritter im Dienst der Draigs hervor. Mehrere Angehörige arbeiten weiterhin in der örtlichen Baumeistergilde.",
-    "history": "Die jüngere Überlieferung verzweigt sich unter den Brüdern Brenwyn, Iestyn und Cyran. Brenwyn und sein Sohn Rhydric arbeiten als Baumeister, während Cyran, Maelor und Thalwyn im Wachdienst stehen. Iestyns Kinder sind Hywel und Catrin.",
+    "overview": "Gwynthorer Baumeister- und Kriegerhaus. Brenwyns und Cyrans Zweige arbeiten in der Baukunst. Weitere Angehörige dienen den Draig als Wachen, Waffenknechte und vereinzelt als Ritter.",
+    "history": "Brenwyn und sein Sohn Rhydric arbeiten in der Baumeistergilde. Cyran kehrte nach seinem Waffendienst zum Bauhandwerk zurück. Seine Kinder Gwaedban und Thala arbeiten am Bauplatz und an den Plänen. Die übrigen Wachen und Waffenknechte der Familie stehen weiter im Dienst der Draig.",
     "traditions": "Besondere Hausbräuche sind bislang nicht überliefert.",
     "knighthood": "Die Familie gehört dem bürgerlichen Stand an. Persönliche Dienststellungen einzelner Angehöriger sind in der Familienakte verzeichnet.",
     "succession": "Der aktuelle Familienkreis und die belegten Verbindungen stehen in der bestehenden Stammbaumakte. Eine nicht überlieferte Erb- oder Amtsfolge wird nicht ergänzt.",
@@ -203,7 +204,7 @@ export const HOUSE_CONTENT = {
   "currentHead": "",
   "firstHeir": "",
   "headsNote": "Belegte Aufgaben im heutigen Familienkreis; keine erfundene historische Amtsfolge.",
-  "contentVersion": "20261024-housebio-v1",
+  "contentVersion": "20261128-familienzweige",
   "omitMilitaryProfile": true,
   "biographyManagedExternally": false,
   "illustrationCategory": "Bürgerliche Hausdarstellung",

@@ -51,6 +51,7 @@
       "collection": "characters",
       "documentId": "person--haus-draenmelyn--ifor-draenmelyn",
       "documentIds": [
+        "person--haus-draenmelyn--ifor-draenmelyn",
         "person--haus-draenmelyn--ifor-draenmelyn"
       ],
       "documents": [
@@ -58,6 +59,10 @@
           "documentId": "person--haus-draenmelyn--ifor-draenmelyn",
           "createdAt": "2026-09-03T23:48:44.106Z",
           "updatedAt": "2026-09-03T23:48:44.106Z"
+        },
+        {
+          "documentId": "person--haus-draenmelyn--ifor-draenmelyn",
+          "createdAt": ""
         }
       ]
     },
@@ -73,13 +78,14 @@
   },
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
-    "sourceArchive": "Charakter Archiv Exporte/aleria-charakterarchiv-2026-09-04-01-59-49.json",
-    "sourceExportedAt": "2026-10-12T22:24:41.567Z",
+    "sourceArchive": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-draenmelyn/ifor-draenmelyn-standard.json",
+    "sourceExportedAt": "2026-11-28T16:00:00.000Z",
     "sourceUpdatedAt": "2026-09-03T23:48:44.106Z",
     "sourceDocumentIds": [
+      "person--haus-draenmelyn--ifor-draenmelyn",
       "person--haus-draenmelyn--ifor-draenmelyn"
     ],
-    "contentHash": "72ed5abf584cac9e2150ca6f21d6cc8132790b8df983f4e3ebb96b203ffd748b"
+    "contentHash": "9e629667438ed573c83c04e08bcdd2f9a90b78c484394dc23f8d729c737bcd45"
   },
   "local": {
     "notes": "",
@@ -208,11 +214,27 @@
         "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
         "title": "Altgedienter Hausdiener der Draigs",
         "updatedAt": "2026-09-03T23:48:44.106Z"
+      },
+      {
+        "id": "person--haus-draenmelyn--ifor-draenmelyn",
+        "name": "Ifor Draenmelyn",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "https://i.imgur.com/6YW06jU.png",
+            "emotes": [],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:00.000Z"
+          }
+        ],
+        "imageSetSchemaVersion": 1,
+        "activeImageSetId": "standard"
       }
     ]
   },
   "character": {
-    "activeImageSetId": "",
+    "activeImageSetId": "standard",
     "aliases": [],
     "archived": false,
     "bio": "",
@@ -314,8 +336,17 @@
     "identity": {
       "worldPersonId": "person--haus-draenmelyn--ifor-draenmelyn"
     },
-    "imageSets": [],
-    "imageSetSchemaVersion": 0,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "https://i.imgur.com/6YW06jU.png",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "imageSetSchemaVersion": 1,
     "imageSetsOverride": false,
     "inventory": null,
     "name": "Ifor Draenmelyn",

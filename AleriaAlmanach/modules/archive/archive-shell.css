@@ -44,19 +44,6 @@
     scrollbar-width: thin;
     padding-bottom: 0.08rem;
   }
-  .gallery-tab-group-tools {
-    flex-wrap: nowrap;
-    padding-left: 0.65rem;
-    border-left: 1px solid var(--almanach-line);
-  }
-  .gallery-tab-tool-actions {
-    display: none;
-    align-items: stretch;
-    gap: 0.25rem;
-  }
-  .gallery-tab-group-tools.is-expanded .gallery-tab-tool-actions {
-    display: flex;
-  }
   .gallery-tab-btn {
     font-family: 'Cinzel', serif;
     min-height: 2.75rem;
@@ -85,28 +72,6 @@
     color: var(--almanach-green);
     background: var(--almanach-green-soft);
     box-shadow: none;
-  }
-  .gallery-tab-btn.gallery-tab-add {
-    opacity: 1;
-    color: var(--almanach-muted);
-    background: transparent;
-    border-color: var(--almanach-line);
-  }
-  .gallery-tab-btn.gallery-tab-add:hover {
-    opacity: 1;
-    color: var(--gold);
-    border-color: rgba(139,105,20,0.36);
-  }
-  .gallery-tab-edit-toggle {
-    min-width: 7.6rem;
-  }
-  .gallery-tab-edit-toggle::after {
-    content: '▾';
-    margin-left: 0.45rem;
-    font-size: 0.62rem;
-  }
-  .gallery-tab-edit-toggle.active::after {
-    content: '▴';
   }
 
   .archive-toolbar {
@@ -211,17 +176,8 @@
       gap: 0.35rem;
     }
 
-    .gallery-tab-group-main,
-.gallery-tab-group-tools {
-      overflow-x: auto;
+    .gallery-tab-group-main {
       flex-wrap: nowrap;
-    }
-
-    .gallery-tab-group-tools {
-      padding-top: 0;
-      padding-left: 0.35rem;
-      border-top: 0;
-      border-left: 1px solid var(--almanach-line);
     }
 
     .gallery-tab-btn {
@@ -249,15 +205,12 @@
   }
 .almanach-header > * { position: relative; }
 .archive-search-icon { position: absolute; left: 1rem; width: 1.1rem; height: 1.1rem; color: var(--almanach-muted); pointer-events: none; }
-.gallery-tab-group-tools.is-expanded { max-width: min(68vw, 44rem); }
-.gallery-tab-group-tools.is-expanded .gallery-tab-tool-actions { overflow-x: auto; }
 .gallery-tab-btn:focus-visible, .archive-search-clear:focus-visible { outline: 2px solid var(--almanach-green); outline-offset: -3px; }
 @media (max-width: 760px) {
   .almanach-header { padding: 1.2rem 1rem; }
   .almanach-header::before { left: -6rem; opacity: 0.12; }
   .header-pre { font-size: 0.65rem; letter-spacing: 0.1em; }
   .header-subtitle { max-width: 25rem; margin-inline: auto; font-size: 0.8rem; }
-  .gallery-tab-edit-toggle { min-width: 0; }
   .archive-search-input { padding-left: 2.4rem; font-size: 1rem; }
 }
 @media (prefers-reduced-motion: reduce) {

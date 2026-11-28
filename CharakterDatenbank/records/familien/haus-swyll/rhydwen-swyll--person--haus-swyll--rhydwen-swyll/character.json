@@ -51,6 +51,7 @@
       "collection": "characters",
       "documentId": "person--haus-swyll--rhydwen-swyll",
       "documentIds": [
+        "person--haus-swyll--rhydwen-swyll",
         "person--haus-swyll--rhydwen-swyll"
       ],
       "documents": [
@@ -58,6 +59,10 @@
           "documentId": "person--haus-swyll--rhydwen-swyll",
           "createdAt": "2026-10-18T14:09:06.794Z",
           "updatedAt": "2026-10-18T14:09:06.794Z"
+        },
+        {
+          "documentId": "person--haus-swyll--rhydwen-swyll",
+          "createdAt": ""
         }
       ]
     },
@@ -73,13 +78,14 @@
   },
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
-    "sourceArchive": "Charakter Archiv Exporte/rhydwen-swyll-familienabgleich-2026-10-18.json",
-    "sourceExportedAt": "2026-10-18T14:09:06.794Z",
+    "sourceArchive": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-swyll/rhydwen-swyll-standard.json",
+    "sourceExportedAt": "2026-11-28T16:00:00.000Z",
     "sourceUpdatedAt": "2026-10-18T14:09:06.794Z",
     "sourceDocumentIds": [
+      "person--haus-swyll--rhydwen-swyll",
       "person--haus-swyll--rhydwen-swyll"
     ],
-    "contentHash": "421c3a1aaceacf8deb9a68aa6f75fa9bf8cbb4dc983257619a01711c4a86b3f6"
+    "contentHash": "2fc2866cc368f4bde1c5f976e9b0a06e162ee95d52973c5de60d38a54799d9ac"
   },
   "local": {
     "notes": "",
@@ -273,6 +279,22 @@
         "emotes": [],
         "emotesOverride": false,
         "imageSetsOverride": false
+      },
+      {
+        "id": "person--haus-swyll--rhydwen-swyll",
+        "name": "Rhydwen Swyll",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "https://i.imgur.com/NR8HKxj.png",
+            "emotes": [],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:00.000Z"
+          }
+        ],
+        "imageSetSchemaVersion": 1,
+        "activeImageSetId": "standard"
       }
     ]
   },
@@ -454,9 +476,18 @@
     "updatedAt": "2026-10-18T14:09:06.794Z",
     "aliases": [],
     "archived": false,
-    "imageSets": [],
-    "imageSetSchemaVersion": 0,
-    "activeImageSetId": "",
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "https://i.imgur.com/NR8HKxj.png",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "imageSetSchemaVersion": 1,
+    "activeImageSetId": "standard",
     "emotes": [],
     "emotesOverride": false,
     "imageSetsOverride": false

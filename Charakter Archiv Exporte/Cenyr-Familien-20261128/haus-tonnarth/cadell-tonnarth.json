@@ -1,0 +1,145 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-tonnarth/cadell-tonnarth.json",
+  "character": {
+    "name": "Cadell Tonnarth",
+    "title": "Kammerdiener des Hauses Draig · Vater Llewarchs",
+    "fraktion": "Haus Tonnarth",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-tonnarth/cadell-tonnarth-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-tonnarth/cadell-tonnarth-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-tonnarth--cadell-tonnarth"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-tonnarth--cadell-tonnarth",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1688",
+      "death": "",
+      "houseId": "house-tonnarth",
+      "houseName": "Haus Tonnarth",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-tonnarth",
+          "personId": "cadell-tonnarth",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-tonnarth&mode=view&person=cadell-tonnarth",
+          "fingerprint": "{\"name\":\"Cadell Tonnarth\",\"title\":\"Kammerdiener des Hauses Draig · Vater Llewarchs\",\"birth\":\"1688\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-tonnarth\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-tonnarth/cadell-tonnarth-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"idris-tonnarth\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-tonnarth--idris-tonnarth\",\"name\":\"Idris Tonnarth\"},{\"personId\":\"lowri-spouse-tonnarth\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--lowri-spouse-tonnarth\",\"name\":\"Lowri\"}],\"partners\":[{\"personId\":\"ceridwen-spouse-tonnarth\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--ceridwen-spouse-tonnarth\",\"name\":\"Ceridwen\"}],\"children\":[{\"personId\":\"iorwerth-tonnarth\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-tonnarth--iorwerth-tonnarth\",\"name\":\"Iorwerth Tonnarth\"},{\"personId\":\"llewarch-tonnarth\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-tonnarth--llewarch-tonnarth\",\"name\":\"Llewarch Tonnarth\"},{\"personId\":\"gwenllian-tonnarth\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-tonnarth--gwenllian-tonnarth\",\"name\":\"Gwenllian Tonnarth\"},{\"personId\":\"elowen-tonnarth\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-tonnarth--elowen-tonnarth\",\"name\":\"Elowen Tonnarth\"},{\"personId\":\"rhys-tonnarth\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-tonnarth--rhys-tonnarth\",\"name\":\"Rhys Tonnarth\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "idris-tonnarth",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-tonnarth--idris-tonnarth",
+            "name": "Idris Tonnarth"
+          },
+          {
+            "personId": "lowri-spouse-tonnarth",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--lowri-spouse-tonnarth",
+            "name": "Lowri"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "ceridwen-spouse-tonnarth",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--ceridwen-spouse-tonnarth",
+            "name": "Ceridwen"
+          }
+        ],
+        "children": [
+          {
+            "personId": "iorwerth-tonnarth",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-tonnarth--iorwerth-tonnarth",
+            "name": "Iorwerth Tonnarth"
+          },
+          {
+            "personId": "llewarch-tonnarth",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-tonnarth--llewarch-tonnarth",
+            "name": "Llewarch Tonnarth"
+          },
+          {
+            "personId": "gwenllian-tonnarth",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-tonnarth--gwenllian-tonnarth",
+            "name": "Gwenllian Tonnarth"
+          },
+          {
+            "personId": "elowen-tonnarth",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-tonnarth--elowen-tonnarth",
+            "name": "Elowen Tonnarth"
+          },
+          {
+            "personId": "rhys-tonnarth",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-tonnarth--rhys-tonnarth",
+            "name": "Rhys Tonnarth"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-tonnarth--cadell-tonnarth",
+    "gender": "male",
+    "age": 52
+  }
+}

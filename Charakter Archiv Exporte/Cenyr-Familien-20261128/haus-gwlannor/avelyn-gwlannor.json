@@ -1,0 +1,104 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-gwlannor/avelyn-gwlannor.json",
+  "character": {
+    "name": "Avelyn Gwlannor",
+    "title": "Händlerin für Schiffsbedarf",
+    "fraktion": "Haus Gwlannor",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-gwlannor/avelyn-gwlannor-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-gwlannor/avelyn-gwlannor-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-gwlannor--avelyn-gwlannor"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-gwlannor--avelyn-gwlannor",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1697",
+      "death": "",
+      "houseId": "house-gwlannor",
+      "houseName": "Haus Gwlannor",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-gwlannor",
+          "personId": "avelyn-gwlannor",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-gwlannor&mode=view&person=avelyn-gwlannor",
+          "fingerprint": "{\"name\":\"Avelyn Gwlannor\",\"title\":\"Händlerin für Schiffsbedarf\",\"birth\":\"1697\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-gwlannor\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-gwlannor/avelyn-gwlannor-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"peran-gwlannor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gwlannor--peran-gwlannor\",\"name\":\"Peran Gwlannor\"},{\"personId\":\"partner-peran-gwlannor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gwlannor--partner-peran-gwlannor\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-avelyn-gwlannor\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gwlannor--partner-avelyn-gwlannor\",\"name\":\"Unbekannter Partner\"}],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "peran-gwlannor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gwlannor--peran-gwlannor",
+            "name": "Peran Gwlannor"
+          },
+          {
+            "personId": "partner-peran-gwlannor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gwlannor--partner-peran-gwlannor",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-avelyn-gwlannor",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gwlannor--partner-avelyn-gwlannor",
+            "name": "Unbekannter Partner"
+          }
+        ],
+        "children": []
+      }
+    },
+    "id": "person--haus-gwlannor--avelyn-gwlannor",
+    "gender": "female",
+    "age": 43
+  }
+}

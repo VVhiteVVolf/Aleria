@@ -1,0 +1,129 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-braglas/iwrban-braglas.json",
+  "character": {
+    "name": "Iwrban Braglas",
+    "title": "Böttchermeister",
+    "fraktion": "Haus Braglas",
+    "role": "",
+    "status": "dead",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-braglas/iwrban-braglas-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-braglas/iwrban-braglas-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-braglas--iwrban-braglas"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-braglas--iwrban-braglas",
+      "sex": "male",
+      "status": "dead",
+      "birth": "1669",
+      "death": "1729",
+      "houseId": "house-braglas",
+      "houseName": "Haus Braglas",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-braglas",
+          "personId": "iwrban-braglas",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-braglas&mode=view&person=iwrban-braglas",
+          "fingerprint": "{\"name\":\"Iwrban Braglas\",\"title\":\"Böttchermeister\",\"birth\":\"1669\",\"death\":\"1729\",\"sex\":\"male\",\"status\":\"dead\",\"houseId\":\"house-braglas\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-braglas/iwrban-braglas-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"haus-braglas-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-braglas--haus-braglas-gruender\",\"name\":\"??? Braglas\"},{\"personId\":\"haus-braglas-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-braglas--haus-braglas-gruenderin\",\"name\":\"??? Braglas\"}],\"partners\":[{\"personId\":\"partner-iwrban-braglas\",\"type\":\"marriage\",\"status\":\"ended\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-braglas--partner-iwrban-braglas\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"oenban-braglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-braglas--oenban-braglas\",\"name\":\"Oenban Braglas\"},{\"personId\":\"thaleth-braglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-braglas--thaleth-braglas\",\"name\":\"Thaleth Braglas\"},{\"personId\":\"cyrin-braglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-braglas--cyrin-braglas\",\"name\":\"Cyrin Braglas\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "haus-braglas-gruender",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-braglas--haus-braglas-gruender",
+            "name": "??? Braglas"
+          },
+          {
+            "personId": "haus-braglas-gruenderin",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-braglas--haus-braglas-gruenderin",
+            "name": "??? Braglas"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-iwrban-braglas",
+            "type": "marriage",
+            "status": "ended",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-braglas--partner-iwrban-braglas",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "oenban-braglas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-braglas--oenban-braglas",
+            "name": "Oenban Braglas"
+          },
+          {
+            "personId": "thaleth-braglas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-braglas--thaleth-braglas",
+            "name": "Thaleth Braglas"
+          },
+          {
+            "personId": "cyrin-braglas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-braglas--cyrin-braglas",
+            "name": "Cyrin Braglas"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-braglas--iwrban-braglas",
+    "gender": "male",
+    "age": 60
+  }
+}

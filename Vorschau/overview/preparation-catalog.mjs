@@ -1,13 +1,36 @@
-/** Open country workshops and stand-alone planning tools. */
+/** Main entrances for draft workshops and the earlier preparation pages. */
 export const PREPARATION_GROUPS = Object.freeze([
-  Object.freeze({id:'concepts',title:'Konzepte',eyebrow:'Entwurfsmappe',description:'Bearbeitbare Konzepte für Figuren, Häuser, Orte, Fraktionen, Kreaturen und Gegenstände.'}),
-  Object.freeze({id:'realms',title:'Länder, Völker und Stadtrepubliken',eyebrow:'Eigenständige Werkstätten',description:'Geschichte, Gesellschaft, Wappen und die politische Ordnung stehen hier zur gemeinsamen Ausarbeitung.'}),
-  Object.freeze({id:'argentum',title:'Kaiserreich Argentum',eyebrow:'Drei Provinzen · ein Kaiserreich',description:'Leukonia, Vardentia und Calidaria werden als Provinzen desselben Reiches vorbereitet.'}),
-  Object.freeze({id:'administration',title:'Verwaltung und Ratsämter',eyebrow:'Königreich Cenyr',description:'Besetzungsentwürfe für die Krone, die Grafschaften und ihre Herrschaften.'}),
+  {id:'concepts',label:'Konzepte',title:'Konzepte'},
+  {id:'realms',label:'Länder & Völker',title:'Länder, Völker und Stadtrepubliken',description:'Werkstätten für Geschichte, Gesellschaft, Wappen und politische Ordnung.'},
+  {id:'argentum',label:'Argentum',title:'Kaiserreich Argentum',description:'Leukonia, Vardentia und Calidaria sind drei Provinzen desselben Reiches.'},
+  {id:'administration',label:'Verwaltung',title:'Verwaltung und Ratsämter',description:'Besetzungsentwürfe für Cenyrs Krone, Grafschaften und Herrschaften.'},
+  {id:'archive',label:'Frühere Entwürfe',title:'Frühere Länderentwürfe',description:'Die Vorbereitungshauptseiten der bereits in den Kontinentatlas übernommenen Länder.'},
 ]);
 
+const earlierRealms = [
+  ['Aeldrunmar', 'Königreich Aeldrunmar', 'aeldrunmar/aeldrunmar.webp'],
+  ['Aldingen', 'Großherzogtum Aldingen', 'aldingen/aldingen.webp'],
+  ['Brevanor', 'Königreich Brevanor', 'brevanor/brevanor.webp'],
+  ['Deitheach', 'Fürstentum Deitheach', 'deitheach/deitheach.webp'],
+  ['Goldmund', 'Herzogtum Goldmund', 'goldmund/goldmund.webp'],
+  ['Iathneach', 'Fürstentum Iathneach', 'iathneach/iathneach.webp'],
+  ['Moinneach', 'Fürstentum Moinneach', 'moinneach/moinneach.png'],
+  ['Talyndor', 'Königreich Talyndor', 'talyndor/talyndor.webp'],
+  ['Triarchie', 'Triarchie · Besetztes Lothir', '', '../shared/cenyr-administration/assets/icons/territory.webp'],
+  ['Uathneach', 'Fürstentum Uathneach', '', './Uathneach/assets/uathneach.webp'],
+  ['Weisenfluh', 'Königreich Weisenfluh', 'weisenfluh/weisenfluh.webp']
+].map(([folder, name, crest, image]) => ({
+  id: folder.toLowerCase(), folder, name, group: 'archive', kind: 'Übernommen',
+  image: image || `../Stammbäume/assets/images/houses/accepted-realms/${crest}`
+}));
+
 export const PREPARATIONS = Object.freeze([
-  {id:'figurenwerkstatt',name:'Entwurfswerkstatt',folder:'Figurenwerkstatt',group:'concepts',kind:'Sechs Vorlagen',image:'../IconOrdner/ReiterIcons/Vorbereitungen-v2.webp',summary:'Bildvarianten vergleichen, Entwürfe verknüpfen und Entscheidungen festhalten. Mit sechs Musterentwürfen und dem Orts-Pitch für Caer Ysgellfor.',keywords:'Charakter Figur Familie Ort Fraktion Kreatur Gegenstand'},
+  {
+    id:'figurenwerkstatt',name:'Entwurfswerkstatt',folder:'Figurenwerkstatt',group:'concepts',
+    kind:'Sechs Vorlagen',image:'../IconOrdner/ReiterIcons/Vorbereitungen-v2.webp',
+    summary:'Figuren, Häuser, Orte, Fraktionen, Kreaturen und Gegenstände in einer Mappe entwerfen. Bildvarianten vergleichen, Entwürfe verknüpfen und Entscheidungen festhalten. Mit sechs Musterentwürfen und dem Orts-Pitch für Caer Ysgellfor.',
+    keywords:'Charakter Persönlichkeit Traits Haus Familie Wappen Gefährten Ortswerkstatt Fraktionswerkstatt Kreaturenwerkstatt Gegenstandsentwurf Item Planung Caer Ysgellfor Orts-Pitch'
+  },
   {id:'adharath',name:'Adharath · Dúinreach',folder:'Adharath',group:'realms',kind:'Nomadenvolk',crest:'assets/emblems/previews/realm-duinreach.webp',summary:'Zwölf wandernde albische Stämme bewahren das Erbe des verlorenen Fürstentums Dúinreach.'},
   {id:'blutstadt',name:'Die Blutstadt',folder:'Blutstadt',group:'realms',kind:'Stadt und Inselherrschaften',crest:'assets/crests/blutstadt.webp',summary:'Die ehemalige Kaiserstadt zwischen Alerischer Kirche, Gilden und mächtigen Bürgerhäusern.'},
   {id:'ishtaran',name:'Ishtaran',folder:'Ishtaran',group:'realms',kind:'Sultanat',crest:'assets/emblems/previews/source-07.webp',summary:'Das Erbe Maghneachs, die Dualität und die Häuser der Steppen- und Reiterkultur.'},
@@ -26,10 +49,20 @@ export const PREPARATIONS = Object.freeze([
     {id:'gwendolyns-ufer',name:'Baronie Gwendolyns Ufer'},
     {id:'rhonwens-traenen',name:'Ritterfürstentum Rhonwens Tränen'},
   ]},
+  ...earlierRealms,
 ].map(entry=>Object.freeze({...entry,href:`./${entry.folder}/${entry.route||''}`,image:entry.image||`./${entry.folder}/${entry.crest}`})));
 
-const searchable=value=>String(value??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('de');
-export function filterPreparations(entries,query=''){
-  const terms=searchable(query).trim().split(/\s+/).filter(Boolean);
-  return entries.filter(entry=>terms.every(term=>searchable(`${entry.name} ${entry.kind} ${entry.summary} ${entry.keywords||''} ${entry.scopeLinks?.map(link=>link.name).join(' ')||''} ${entry.group==='argentum'?'Kaiserreich Argentum':''}`).includes(term)));
+const searchable = value => String(value ?? '').normalize('NFD').replace(/\p{Diacritic}/gu, '').toLocaleLowerCase('de').replace(/ß/g, 'ss');
+
+export function filterPreparations(entries, query = '', group = 'all') {
+  const terms = searchable(query).trim().split(/\s+/).filter(Boolean);
+  return entries.filter(entry => {
+    if (group !== 'all' && entry.group !== group) return false;
+    const haystack = searchable([
+      entry.name, entry.kind, entry.summary, entry.keywords,
+      ...(entry.scopeLinks?.map(link => link.name) || []),
+      entry.group === 'argentum' ? 'Kaiserreich Argentum' : ''
+    ].join(' '));
+    return terms.every(term => haystack.includes(term));
+  });
 }

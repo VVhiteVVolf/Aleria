@@ -78,6 +78,7 @@
       "collection": "characters",
       "documentId": "person--haus-tonnarth--madoc-tonnarth",
       "documentIds": [
+        "person--haus-tonnarth--madoc-tonnarth",
         "person--haus-tonnarth--madoc-tonnarth"
       ],
       "documents": [
@@ -85,6 +86,10 @@
           "documentId": "person--haus-tonnarth--madoc-tonnarth",
           "createdAt": "2026-11-08T16:10:00.000Z",
           "updatedAt": "2026-11-08T16:10:00.000Z"
+        },
+        {
+          "documentId": "person--haus-tonnarth--madoc-tonnarth",
+          "createdAt": ""
         }
       ]
     },
@@ -106,13 +111,14 @@
   },
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
-    "sourceArchive": "Charakter Archiv Exporte/Gwniwr-Maerllys/haus-maerllys/madoc-tonnarth.json",
-    "sourceExportedAt": "2026-11-08T16:10:00.000Z",
+    "sourceArchive": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-tonnarth/madoc-tonnarth-standard.json",
+    "sourceExportedAt": "2026-11-28T16:00:00.000Z",
     "sourceUpdatedAt": "2026-11-08T16:10:00.000Z",
     "sourceDocumentIds": [
+      "person--haus-tonnarth--madoc-tonnarth",
       "person--haus-tonnarth--madoc-tonnarth"
     ],
-    "contentHash": "192f2ca08fd06822ad1ad781e99d2d928440893f724350ca4345ce32a54f93d1"
+    "contentHash": "244794f55884f5cace155c5f238fe9b4f9dedda28e8b5be16b5f31f063e7b4fd"
   },
   "local": {
     "notes": "",
@@ -292,11 +298,27 @@
         "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
         "title": "Onkel Llewarch Tonnarths",
         "updatedAt": "2026-11-08T16:10:00.000Z"
+      },
+      {
+        "id": "person--haus-tonnarth--madoc-tonnarth",
+        "name": "Madoc Tonnarth",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-maerllys/madoc-tonnarth.png",
+            "emotes": [],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:00.000Z"
+          }
+        ],
+        "imageSetSchemaVersion": 1,
+        "activeImageSetId": "standard"
       }
     ]
   },
   "character": {
-    "activeImageSetId": "",
+    "activeImageSetId": "standard",
     "age": 48,
     "aliases": [],
     "archived": false,
@@ -449,8 +471,17 @@
     "identity": {
       "worldPersonId": "person--haus-tonnarth--madoc-tonnarth"
     },
-    "imageSetSchemaVersion": 0,
-    "imageSets": [],
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-maerllys/madoc-tonnarth.png",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
     "imageSetsOverride": false,
     "name": "Madoc Tonnarth",
     "origin": "",

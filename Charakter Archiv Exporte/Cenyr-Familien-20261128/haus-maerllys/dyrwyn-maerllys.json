@@ -1,0 +1,137 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-maerllys/dyrwyn-maerllys.json",
+  "character": {
+    "name": "Dyrwyn Maerllys",
+    "title": "Kammerdiener",
+    "fraktion": "Haus Maerllys",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-maerllys/dyrwyn-maerllys-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-maerllys/dyrwyn-maerllys-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-maerllys--dyrwyn-maerllys"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-maerllys--dyrwyn-maerllys",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1694",
+      "death": "",
+      "houseId": "house-maerllys",
+      "houseName": "Haus Maerllys",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-maerllys",
+          "personId": "dyrwyn-maerllys",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-maerllys&mode=view&person=dyrwyn-maerllys",
+          "fingerprint": "{\"name\":\"Dyrwyn Maerllys\",\"title\":\"Kammerdiener\",\"birth\":\"1694\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-maerllys\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-maerllys/dyrwyn-maerllys-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"ellban-maerllys\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-maerllys--ellban-maerllys\",\"name\":\"Ellban Maerllys\"},{\"personId\":\"partner-ellban-maerllys\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-maerllys--partner-ellban-maerllys\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-dyrwyn-maerllys\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-maerllys--partner-dyrwyn-maerllys\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"oenwen-maerllys\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-maerllys--oenwen-maerllys\",\"name\":\"Oenwen Maerllys\"},{\"personId\":\"brenyr-maerllys\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-maerllys--brenyr-maerllys\",\"name\":\"Brenyr Maerllys\"},{\"personId\":\"firwen-maerllys\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-maerllys--firwen-maerllys\",\"name\":\"Firwen Maerllys\"},{\"personId\":\"ellin-maerllys\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-maerllys--ellin-maerllys\",\"name\":\"Ellin Maerllys\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "ellban-maerllys",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-maerllys--ellban-maerllys",
+            "name": "Ellban Maerllys"
+          },
+          {
+            "personId": "partner-ellban-maerllys",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-maerllys--partner-ellban-maerllys",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-dyrwyn-maerllys",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-maerllys--partner-dyrwyn-maerllys",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "oenwen-maerllys",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-maerllys--oenwen-maerllys",
+            "name": "Oenwen Maerllys"
+          },
+          {
+            "personId": "brenyr-maerllys",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-maerllys--brenyr-maerllys",
+            "name": "Brenyr Maerllys"
+          },
+          {
+            "personId": "firwen-maerllys",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-maerllys--firwen-maerllys",
+            "name": "Firwen Maerllys"
+          },
+          {
+            "personId": "ellin-maerllys",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-maerllys--ellin-maerllys",
+            "name": "Ellin Maerllys"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-maerllys--dyrwyn-maerllys",
+    "gender": "male",
+    "age": 46
+  }
+}

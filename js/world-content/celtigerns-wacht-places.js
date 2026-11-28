@@ -198,7 +198,7 @@
     define("mwyncairn", "Mwyncairn", "Bergbausiedlung", "gafyr"),
     define("carregfael", "Carregfael", "Bergbausiedlung", "gafyr"),
 
-    define("twr-gwaunhir", "Tŵr Gwaunhir", "Turm", "saethwyr"),
+    define("twr-gwaunhir", "Caer Gwaunhir", "Burgsiedlung", "saethwyr"),
     define("morfaen", "Morfaen", "Hafensiedlung", "saethwyr"),
     define("glastraeth", "Glastraeth", "Hafensiedlung", "saethwyr"),
     define("llysfael", "Llysfael", "Bauernsiedlung", "saethwyr"),

@@ -59,6 +59,7 @@
       "collection": "characters",
       "documentId": "person--haus-maerllys--cadfan-maerllys",
       "documentIds": [
+        "person--haus-maerllys--cadfan-maerllys",
         "person--haus-maerllys--cadfan-maerllys"
       ],
       "documents": [
@@ -66,6 +67,10 @@
           "documentId": "person--haus-maerllys--cadfan-maerllys",
           "createdAt": "2026-11-08T16:10:00.000Z",
           "updatedAt": "2026-11-08T16:10:00.000Z"
+        },
+        {
+          "documentId": "person--haus-maerllys--cadfan-maerllys",
+          "createdAt": ""
         }
       ]
     },
@@ -81,13 +86,14 @@
   },
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
-    "sourceArchive": "Charakter Archiv Exporte/Gwniwr-Maerllys/haus-maerllys/cadfan-maerllys.json",
-    "sourceExportedAt": "2026-11-08T16:10:00.000Z",
+    "sourceArchive": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-maerllys/cadfan-maerllys-standard.json",
+    "sourceExportedAt": "2026-11-28T16:00:00.000Z",
     "sourceUpdatedAt": "2026-11-08T16:10:00.000Z",
     "sourceDocumentIds": [
+      "person--haus-maerllys--cadfan-maerllys",
       "person--haus-maerllys--cadfan-maerllys"
     ],
-    "contentHash": "15277f70601f522cf2a5e2405d9ba68588ed98db0094f14d69edad7411024b76"
+    "contentHash": "60fa4b71c98e2286672ab3b9ab517ee4b21246b53658cccfd011815974274fc5"
   },
   "local": {
     "notes": "",
@@ -233,11 +239,27 @@
         "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
         "title": "Ältestes überliefertes Oberhaupt des Hauses Maerllys",
         "updatedAt": "2026-11-08T16:10:00.000Z"
+      },
+      {
+        "id": "person--haus-maerllys--cadfan-maerllys",
+        "name": "Cadfan Maerllys",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-maerllys/cadfan-maerllys.png",
+            "emotes": [],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:00.000Z"
+          }
+        ],
+        "imageSetSchemaVersion": 1,
+        "activeImageSetId": "standard"
       }
     ]
   },
   "character": {
-    "activeImageSetId": "",
+    "activeImageSetId": "standard",
     "age": 78,
     "aliases": [],
     "archived": false,
@@ -356,8 +378,17 @@
     "identity": {
       "worldPersonId": "person--haus-maerllys--cadfan-maerllys"
     },
-    "imageSetSchemaVersion": 0,
-    "imageSets": [],
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-maerllys/cadfan-maerllys.png",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
     "imageSetsOverride": false,
     "name": "Cadfan Maerllys",
     "origin": "",

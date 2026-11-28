@@ -32,7 +32,7 @@
           "Herrschaft der Saethwyr"
         ],
         "url": "",
-        "fingerprint": "{\"name\":\"Einion Penwaig\",\"title\":\"\",\"birth\":\"\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-penwaig\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-penwaig/einion-penwaig.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[]}}",
+        "fingerprint": "{\"name\":\"Einion Penwaig\",\"title\":\"\",\"birth\":\"1667?\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-penwaig\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-penwaig/einion-penwaig.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"merfyn-penwaig\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-penwaig--merfyn-penwaig\",\"name\":\"Merfyn Penwaig\"}],\"partners\":[{\"personId\":\"partner-einion-penwaig\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--partner-einion-penwaig\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"planung-penwaig-erster-sohn-von-einion\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--planung-penwaig-erster-sohn-von-einion\",\"name\":\"Rhyden Penwaig\"},{\"personId\":\"planung-penwaig-zweiter-sohn-von-einion\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--planung-penwaig-zweiter-sohn-von-einion\",\"name\":\"Oenwyn Penwaig\"},{\"personId\":\"planung-penwaig-tochter-von-einion\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--planung-penwaig-tochter-von-einion\",\"name\":\"Maelae Penwaig\"}]}}",
         "score": 1000
       }
     ],
@@ -74,12 +74,12 @@
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
     "sourceArchive": "Charakter Archiv Exporte/Celtigerns Wacht Familien/einion-penwaig.json",
-    "sourceExportedAt": "2026-11-27T18:12:03Z",
+    "sourceExportedAt": "2026-11-27T21:13:02Z",
     "sourceUpdatedAt": "",
     "sourceDocumentIds": [
       "person--haus-penwaig--einion-penwaig"
     ],
-    "contentHash": "eb2baf4d753cc73012e3be7fdfa24f1d48d975312912d34366206aca1ddbc656"
+    "contentHash": "2dbba2314809b24dda248728b8db79abdeaca751f4eb81a6a28886c44012437d"
   },
   "local": {
     "notes": "",
@@ -96,7 +96,7 @@
         "title": "",
         "gender": "male",
         "portrait": "../Stammbäume/assets/images/portraits/haus-penwaig/einion-penwaig.jpeg",
-        "bio": "Die Bildbeschriftung führt Einion als Angehörigen der Familie in seinen Siebzigern. Sein heutiges Amt und seine nähere Verwandtschaft sind offen.",
+        "bio": "Einion ist Merfyns Sohn und Bledris Bruder. Die Bildbeschriftung führt ihn in seinen Siebzigern. Patricks Fließtext nennt ihn als 99-jährigen Vogt des Hauses Saethwyr.",
         "biography": {
           "schema": "aleria.biography-module",
           "schemaVersion": 1,
@@ -118,7 +118,7 @@
           "biography": {
             "portrait": "../Stammbäume/assets/images/portraits/haus-penwaig/einion-penwaig.jpeg",
             "biographyTitle": "Biografie",
-            "biographyText": "Die Bildbeschriftung führt Einion als Angehörigen der Familie in seinen Siebzigern. Sein heutiges Amt und seine nähere Verwandtschaft sind offen.",
+            "biographyText": "Einion ist Merfyns Sohn und Bledris Bruder. Die Bildbeschriftung führt ihn in seinen Siebzigern. Patricks Fließtext nennt ihn als 99-jährigen Vogt des Hauses Saethwyr.",
             "documentsTitle": "Stammbaum",
             "documents": [
               {
@@ -145,7 +145,7 @@
     "title": "",
     "gender": "male",
     "portrait": "../Stammbäume/assets/images/portraits/haus-penwaig/einion-penwaig.jpeg",
-    "bio": "Die Bildbeschriftung führt Einion als Angehörigen der Familie in seinen Siebzigern. Sein heutiges Amt und seine nähere Verwandtschaft sind offen.",
+    "bio": "Einion ist Merfyns Sohn und Bledris Bruder. Die Bildbeschriftung führt ihn in seinen Siebzigern. Patricks Fließtext nennt ihn als 99-jährigen Vogt des Hauses Saethwyr.",
     "biography": {
       "schema": "aleria.biography-module",
       "schemaVersion": 1,
@@ -167,7 +167,7 @@
       "biography": {
         "portrait": "../Stammbäume/assets/images/portraits/haus-penwaig/einion-penwaig.jpeg",
         "biographyTitle": "Biografie",
-        "biographyText": "Die Bildbeschriftung führt Einion als Angehörigen der Familie in seinen Siebzigern. Sein heutiges Amt und seine nähere Verwandtschaft sind offen.",
+        "biographyText": "Einion ist Merfyns Sohn und Bledris Bruder. Die Bildbeschriftung führt ihn in seinen Siebzigern. Patricks Fließtext nennt ihn als 99-jährigen Vogt des Hauses Saethwyr.",
         "documentsTitle": "Stammbaum",
         "documents": [
           {
@@ -185,7 +185,7 @@
       "worldPersonId": "person--haus-penwaig--einion-penwaig",
       "sex": "male",
       "status": "alive",
-      "birth": "",
+      "birth": "1667?",
       "death": "",
       "houseId": "house-penwaig",
       "houseName": "Familie Penwaig",
@@ -198,16 +198,59 @@
           "personId": "einion-penwaig",
           "releaseId": "",
           "publishedAt": "",
-          "importedAt": "2026-11-27T18:12:03Z",
-          "lastSyncedAt": "2026-11-27T18:12:03Z",
+          "importedAt": "2026-11-27T21:13:02Z",
+          "lastSyncedAt": "2026-11-27T21:13:02Z",
           "url": "",
-          "fingerprint": "{\"name\":\"Einion Penwaig\",\"title\":\"\",\"birth\":\"\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-penwaig\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-penwaig/einion-penwaig.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[]}}"
+          "fingerprint": "{\"name\":\"Einion Penwaig\",\"title\":\"\",\"birth\":\"1667?\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-penwaig\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-penwaig/einion-penwaig.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"merfyn-penwaig\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-penwaig--merfyn-penwaig\",\"name\":\"Merfyn Penwaig\"}],\"partners\":[{\"personId\":\"partner-einion-penwaig\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--partner-einion-penwaig\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"planung-penwaig-erster-sohn-von-einion\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--planung-penwaig-erster-sohn-von-einion\",\"name\":\"Rhyden Penwaig\"},{\"personId\":\"planung-penwaig-zweiter-sohn-von-einion\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--planung-penwaig-zweiter-sohn-von-einion\",\"name\":\"Oenwyn Penwaig\"},{\"personId\":\"planung-penwaig-tochter-von-einion\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-penwaig--planung-penwaig-tochter-von-einion\",\"name\":\"Maelae Penwaig\"}]}}"
         }
       ],
       "relationships": {
-        "parents": [],
-        "partners": [],
-        "children": []
+        "parents": [
+          {
+            "personId": "merfyn-penwaig",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-penwaig--merfyn-penwaig",
+            "name": "Merfyn Penwaig"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-einion-penwaig",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-penwaig--partner-einion-penwaig",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "planung-penwaig-erster-sohn-von-einion",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-penwaig--planung-penwaig-erster-sohn-von-einion",
+            "name": "Rhyden Penwaig"
+          },
+          {
+            "personId": "planung-penwaig-zweiter-sohn-von-einion",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-penwaig--planung-penwaig-zweiter-sohn-von-einion",
+            "name": "Oenwyn Penwaig"
+          },
+          {
+            "personId": "planung-penwaig-tochter-von-einion",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-penwaig--planung-penwaig-tochter-von-einion",
+            "name": "Maelae Penwaig"
+          }
+        ]
       }
     },
     "archived": false,

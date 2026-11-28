@@ -8,7 +8,7 @@ export const HOUSE_BIOGRAPHY = {
   "imageWidth": 38,
   "imageSquare": false,
   "imageTall": true,
-  "description": "Wohlhabende Bürgerfamilie mit eigenem Ziegenhof und Käserei im Herrschaftsgebiet der Gafyr. Goronvy Caws ist Familienoberhaupt und Käsemeister.",
+  "description": "Die wohlhabende Bürgerfamilie Caws stammt aus Gwaulwyn im Herrschaftsgebiet der Gafyr und besitzt einen Ziegenhof mit Käserei. Familienoberhaupt und Käsemeister Goronvy Caws ist Bürgermeister von Gwaulwyn.",
   "quote": "",
   "quoteBy": "",
   "commentSequence": [],
@@ -23,7 +23,7 @@ export const HOUSE_BIOGRAPHY = {
     ],
     [
       "Stammsitz",
-      "Ziegenhof im Herrschaftsgebiet der Gafyr"
+      "Gwaulwyn"
     ],
     [
       "Grafschaft",
@@ -35,19 +35,20 @@ export const HOUSE_BIOGRAPHY = {
     ]
   ],
   "house": {
-    "crestImage": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Caws/caws-emblem.jpeg",
+    "crestImage": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Caws/caws-emblem-v2.png",
     "sideWidth": 100,
     "connectionPortraitHeight": 80,
     "connectionTextOffset": 0,
     "biographyTitle": "Über die Familie",
-    "biographyText": "Wohlhabende Bürgerfamilie mit eigenem Ziegenhof und Käserei im Herrschaftsgebiet der Gafyr. Goronvy Caws ist Familienoberhaupt und Käsemeister.",
+    "biographyText": "Die wohlhabende Bürgerfamilie Caws stammt aus Gwaulwyn im Herrschaftsgebiet der Gafyr und besitzt einen Ziegenhof mit Käserei. Familienoberhaupt und Käsemeister Goronvy Caws ist Bürgermeister von Gwaulwyn.",
     "abilitiesTitle": "Einfluss und Aufgaben",
     "abilities": [
       "Ziegenzucht und Käseproduktion",
+      "Goronvy Caws als Bürgermeister von Gwaulwyn",
       "Morys Caws als Küchenmeister des Hauses Gafyr"
     ],
     "historyTitle": "Geschichte",
-    "historyText": "Die Caws verbinden Ziegenzucht und Käsehandwerk seit Generationen. Ihr Käse ist auch außerhalb des Herrschaftsgebiets geschätzt.",
+    "historyText": "Die Caws stammen wie die Bwach aus Gwaulwyn. Sie verbinden Ziegenzucht und Käsehandwerk seit Generationen. Ihr Käse ist auch außerhalb des Herrschaftsgebiets geschätzt.",
     "worksTitle": "Prägende Ereignisse",
     "works": [],
     "extraSections": [
@@ -73,7 +74,7 @@ export const HOUSE_BIOGRAPHY = {
     "documentsTitle": "Mehr über das Haus",
     "documents": [
       {
-        "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Caws/caws-emblem.jpeg",
+        "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Caws/caws-emblem-v2.png",
         "title": "Familie Caws · vollständige Hausseite",
         "text": "Familiengeschichte, Lebensgrundlage und verlinkte Angehörige.",
         "link": "../Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-caws"
@@ -81,7 +82,7 @@ export const HOUSE_BIOGRAPHY = {
       {
         "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/haus-gafyr.png",
         "title": "Haus Gafyr",
-        "text": "Ziegenzucht und Käserei im Gebiet der Gafyr",
+        "text": "Bürgerfamilie aus Gwaulwyn unter Haus Gafyr",
         "link": "../Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-gafyr"
       }
     ],

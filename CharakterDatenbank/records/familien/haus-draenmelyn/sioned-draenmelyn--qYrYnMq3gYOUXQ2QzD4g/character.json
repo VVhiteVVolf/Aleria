@@ -53,6 +53,7 @@
       "collection": "characters",
       "documentId": "qYrYnMq3gYOUXQ2QzD4g",
       "documentIds": [
+        "qYrYnMq3gYOUXQ2QzD4g",
         "qYrYnMq3gYOUXQ2QzD4g"
       ],
       "documents": [
@@ -60,6 +61,10 @@
           "documentId": "qYrYnMq3gYOUXQ2QzD4g",
           "createdAt": "2026-07-27T12:59:07.277Z",
           "updatedAt": "2026-09-02T20:19:29.894Z"
+        },
+        {
+          "documentId": "qYrYnMq3gYOUXQ2QzD4g",
+          "createdAt": ""
         }
       ]
     },
@@ -75,13 +80,14 @@
   },
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
-    "sourceArchive": "Charakter Archiv Exporte/aleria-charakterarchiv-2026-09-04-01-59-49.json",
-    "sourceExportedAt": "2026-10-12T22:24:41.567Z",
+    "sourceArchive": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-draenmelyn/sioned-draenmelyn-standard.json",
+    "sourceExportedAt": "2026-11-28T16:00:00.000Z",
     "sourceUpdatedAt": "2026-09-02T20:19:29.894Z",
     "sourceDocumentIds": [
+      "qYrYnMq3gYOUXQ2QzD4g",
       "qYrYnMq3gYOUXQ2QzD4g"
     ],
-    "contentHash": "c11d5d3cd4bbbe1ad45fc2587faf2475489751ba2dca3fa9bd2459359410765f"
+    "contentHash": "070bdbe246c9398dab3eec05c6a802b96c55911ed59680002a1404c0aeb7e5b6"
   },
   "local": {
     "notes": "",
@@ -723,6 +729,59 @@
           "recordId": "character--qYrYnMq3gYOUXQ2QzD4g",
           "schemaVersion": 1
         }
+      },
+      {
+        "id": "qYrYnMq3gYOUXQ2QzD4g",
+        "name": "Sioned Draenmelyn",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "https://i.imgur.com/qgOcm4w.png",
+            "emotes": [
+              {
+                "img": "https://i.imgur.com/P08q3Mg.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/Qt4XSww.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/Pp2bv6h.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/PIwCE9C.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/8SEqLt7.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/VQdJcol.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/LZv28Ms.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/pfOldie.png",
+                "label": ""
+              },
+              {
+                "img": "https://i.imgur.com/A9C3FPx.png",
+                "label": ""
+              }
+            ],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:00.000Z"
+          }
+        ],
+        "imageSetSchemaVersion": 1,
+        "activeImageSetId": "standard"
       }
     ]
   },
@@ -1357,6 +1416,55 @@
       "path": "records/familien/haus-draenmelyn/sioned-draenmelyn--qYrYnMq3gYOUXQ2QzD4g/character.json",
       "recordId": "character--qYrYnMq3gYOUXQ2QzD4g",
       "schemaVersion": 1
-    }
+    },
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "https://i.imgur.com/qgOcm4w.png",
+        "emotes": [
+          {
+            "img": "https://i.imgur.com/P08q3Mg.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/Qt4XSww.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/Pp2bv6h.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/PIwCE9C.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/8SEqLt7.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/VQdJcol.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/LZv28Ms.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/pfOldie.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/A9C3FPx.png",
+            "label": ""
+          }
+        ],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "imageSetSchemaVersion": 1,
+    "activeImageSetId": "standard"
   }
 }

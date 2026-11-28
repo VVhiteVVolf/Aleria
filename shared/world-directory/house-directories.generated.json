@@ -819,6 +819,15 @@
             "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-celynfor",
             "familyId": "haus-celynfor",
             "emblem": "/Stammbäume/../AleriaAlmanach/assets/gwynthor-heime/celynfor/wappen.png"
+          },
+          {
+            "name": "Haus Gwlannor",
+            "rank": "Bürgerlich",
+            "seat": "Gwynthor",
+            "liege": "",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-gwlannor",
+            "familyId": "haus-gwlannor",
+            "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Gwlannor/gwlannor-emblem-v1.png"
           }
         ]
       }
@@ -1332,6 +1341,20 @@
             "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-bwach",
             "familyId": "haus-bwach",
             "emblem": "/AleriaAlmanach/assets/schwarze-zitteraale/groups/icons/familie-bwch-v3.png"
+          }
+        ]
+      },
+      {
+        "title": "Bürgerliche Häuser",
+        "items": [
+          {
+            "name": "Familie Caws",
+            "rank": "Bürgerliche Familie",
+            "seat": "Gwaulwyn",
+            "liege": "",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-caws",
+            "familyId": "haus-caws",
+            "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Caws/caws-emblem-v2.png"
           }
         ]
       }
@@ -6766,7 +6789,7 @@
           {
             "id": "haus-macrell",
             "name": "Macrell",
-            "imageSrc": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Macrell/macrell-emblem.jpeg",
+            "imageSrc": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Macrell/macrell-emblem-v2.png",
             "imageAlt": "Wappen Haus Macrell",
             "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-macrell",
             "seat": "",
@@ -7214,7 +7237,7 @@
           {
             "id": "haus-mur",
             "name": "Mur",
-            "imageSrc": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Mur/mur-emblem.jpeg",
+            "imageSrc": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Mur/mur-emblem-v2.png",
             "imageAlt": "Wappen Haus Mur",
             "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-mur",
             "seat": "",
@@ -7226,7 +7249,7 @@
           {
             "id": "haus-gofal",
             "name": "Gofal",
-            "imageSrc": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Gofal/gofal-emblem.png",
+            "imageSrc": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Gofal/gofal-emblem-v2.png",
             "imageAlt": "Wappen Haus Gofal",
             "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-gofal",
             "seat": "",
@@ -7238,10 +7261,10 @@
           {
             "id": "haus-caws",
             "name": "Caws",
-            "imageSrc": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Caws/caws-emblem.jpeg",
+            "imageSrc": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Caws/caws-emblem-v2.png",
             "imageAlt": "Wappen Haus Caws",
             "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-caws",
-            "seat": "Ziegenhof im Gebiet der Gafyr",
+            "seat": "Gwaulwyn",
             "liege": "",
             "rank": "Bürgerliche Familie",
             "featured": false,
@@ -7250,7 +7273,7 @@
           {
             "id": "haus-penwaig",
             "name": "Penwaig",
-            "imageSrc": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Penwaig/penwaig-emblem.jpeg",
+            "imageSrc": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Penwaig/penwaig-emblem-v2.png",
             "imageAlt": "Wappen Haus Penwaig",
             "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-penwaig",
             "seat": "",
@@ -7262,12 +7285,24 @@
           {
             "id": "haus-hwylbren",
             "name": "Hwylbren",
-            "imageSrc": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Hwylbren/hwylbren-emblem.jpeg",
+            "imageSrc": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Hwylbren/hwylbren-emblem-v2.png",
             "imageAlt": "Wappen Haus Hwylbren",
             "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-hwylbren",
             "seat": "",
             "liege": "",
             "rank": "Bürgerliche Familie",
+            "featured": false,
+            "featuredLabel": ""
+          },
+          {
+            "id": "haus-gwlannor",
+            "name": "Gwlannor",
+            "imageSrc": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Gwlannor/gwlannor-emblem-v1.png",
+            "imageAlt": "Wappen Haus Gwlannor",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-gwlannor",
+            "seat": "Gwynthor",
+            "liege": "Saethwyr",
+            "rank": "Bürgerliches Haus",
             "featured": false,
             "featuredLabel": ""
           },

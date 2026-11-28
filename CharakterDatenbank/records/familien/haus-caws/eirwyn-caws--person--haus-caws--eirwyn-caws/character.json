@@ -32,7 +32,7 @@
           "Herrschaft der Gafyr"
         ],
         "url": "",
-        "fingerprint": "{\"name\":\"Eirwyn Caws\",\"title\":\"Tochter von Bedwyr Caws\",\"birth\":\"\",\"death\":\"\",\"sex\":\"female\",\"status\":\"unknown\",\"houseId\":\"house-caws\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caws/eirwyn-caws.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"bedwyr-caws\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caws--bedwyr-caws\",\"name\":\"Bedwyr Caws\"}],\"partners\":[],\"children\":[]}}",
+        "fingerprint": "{\"name\":\"Eirwyn Caws\",\"title\":\"Tochter von Bedwyr Caws\",\"birth\":\"1719?\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-caws\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caws/eirwyn-caws.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"bedwyr-caws\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caws--bedwyr-caws\",\"name\":\"Bedwyr Caws\"}],\"partners\":[],\"children\":[]}}",
         "score": 1000
       }
     ],
@@ -79,7 +79,7 @@
     "sourceDocumentIds": [
       "person--haus-caws--eirwyn-caws"
     ],
-    "contentHash": "86423964535669e4640fbcca319b2bd30d18c419536c05ef80719623b15ae16c"
+    "contentHash": "15c2145c7593dcf42d0f0b52168d555bbf01e64105d74da9c8b34856f454913a"
   },
   "local": {
     "notes": "",
@@ -184,8 +184,8 @@
     "genealogy": {
       "worldPersonId": "person--haus-caws--eirwyn-caws",
       "sex": "female",
-      "status": "unknown",
-      "birth": "",
+      "status": "alive",
+      "birth": "1719?",
       "death": "",
       "houseId": "house-caws",
       "houseName": "Familie Caws",
@@ -201,7 +201,7 @@
           "importedAt": "2026-11-27T18:12:03Z",
           "lastSyncedAt": "2026-11-27T18:12:03Z",
           "url": "",
-          "fingerprint": "{\"name\":\"Eirwyn Caws\",\"title\":\"Tochter von Bedwyr Caws\",\"birth\":\"\",\"death\":\"\",\"sex\":\"female\",\"status\":\"unknown\",\"houseId\":\"house-caws\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caws/eirwyn-caws.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"bedwyr-caws\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caws--bedwyr-caws\",\"name\":\"Bedwyr Caws\"}],\"partners\":[],\"children\":[]}}"
+          "fingerprint": "{\"name\":\"Eirwyn Caws\",\"title\":\"Tochter von Bedwyr Caws\",\"birth\":\"1719?\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-caws\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caws/eirwyn-caws.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"bedwyr-caws\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caws--bedwyr-caws\",\"name\":\"Bedwyr Caws\"}],\"partners\":[],\"children\":[]}}"
         }
       ],
       "relationships": {

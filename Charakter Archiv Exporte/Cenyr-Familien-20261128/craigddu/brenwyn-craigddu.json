@@ -1,0 +1,121 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/craigddu/brenwyn-craigddu.json",
+  "character": {
+    "name": "Brenwyn Craigddu",
+    "title": "Baumeister in Gwynthors Baumeistergilde",
+    "fraktion": "Haus Craigddu",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-craigddu/brenwyn-craigddu-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-craigddu/brenwyn-craigddu-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--craigddu--brenwyn-craigddu"
+    },
+    "genealogy": {
+      "worldPersonId": "person--craigddu--brenwyn-craigddu",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1676",
+      "death": "",
+      "houseId": "house-craigddu",
+      "houseName": "Haus Craigddu",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "craigddu",
+          "personId": "brenwyn-craigddu",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=craigddu&mode=view&person=brenwyn-craigddu",
+          "fingerprint": "{\"name\":\"Brenwyn Craigddu\",\"title\":\"Baumeister in Gwynthors Baumeistergilde\",\"birth\":\"1676\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-craigddu\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-craigddu/brenwyn-craigddu-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"craigddu-ursprung-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--craigddu--craigddu-ursprung-gruender\",\"name\":\"Unbekannter Gründer\"},{\"personId\":\"craigddu-ursprung-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--craigddu--craigddu-ursprung-gruenderin\",\"name\":\"Unbekannte Gründerin\"}],\"partners\":[{\"personId\":\"helyga-craigddu\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--craigddu--helyga-craigddu\",\"name\":\"Helyga\"}],\"children\":[{\"personId\":\"rhydric-craigddu\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--craigddu--rhydric-craigddu\",\"name\":\"Rhydric Craigddu\"},{\"personId\":\"maelor-craigddu\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--craigddu--maelor-craigddu\",\"name\":\"Maelor Craigddu\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "craigddu-ursprung-gruender",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--craigddu--craigddu-ursprung-gruender",
+            "name": "Unbekannter Gründer"
+          },
+          {
+            "personId": "craigddu-ursprung-gruenderin",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--craigddu--craigddu-ursprung-gruenderin",
+            "name": "Unbekannte Gründerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "helyga-craigddu",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--craigddu--helyga-craigddu",
+            "name": "Helyga"
+          }
+        ],
+        "children": [
+          {
+            "personId": "rhydric-craigddu",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--craigddu--rhydric-craigddu",
+            "name": "Rhydric Craigddu"
+          },
+          {
+            "personId": "maelor-craigddu",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--craigddu--maelor-craigddu",
+            "name": "Maelor Craigddu"
+          }
+        ]
+      }
+    },
+    "id": "person--craigddu--brenwyn-craigddu",
+    "gender": "male",
+    "age": 64
+  }
+}

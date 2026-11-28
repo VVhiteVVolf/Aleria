@@ -78,6 +78,7 @@
       "collection": "characters",
       "documentId": "person--haus-swyll--bronwen-swyll",
       "documentIds": [
+        "person--haus-swyll--bronwen-swyll",
         "person--haus-swyll--bronwen-swyll"
       ],
       "documents": [
@@ -85,6 +86,10 @@
           "documentId": "person--haus-swyll--bronwen-swyll",
           "createdAt": "2026-11-08T16:10:00.000Z",
           "updatedAt": "2026-11-08T16:10:00.000Z"
+        },
+        {
+          "documentId": "person--haus-swyll--bronwen-swyll",
+          "createdAt": ""
         }
       ]
     },
@@ -106,13 +111,14 @@
   },
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
-    "sourceArchive": "Charakter Archiv Exporte/Gwniwr-Maerllys/haus-maerllys/bronwen-swyll.json",
-    "sourceExportedAt": "2026-11-08T16:10:00.000Z",
+    "sourceArchive": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-swyll/bronwen-swyll-standard.json",
+    "sourceExportedAt": "2026-11-28T16:00:00.000Z",
     "sourceUpdatedAt": "2026-11-08T16:10:00.000Z",
     "sourceDocumentIds": [
+      "person--haus-swyll--bronwen-swyll",
       "person--haus-swyll--bronwen-swyll"
     ],
-    "contentHash": "7bb033629ca03f4b6c81318500bf55f5d6f79ad270ed84e36aab9daf8af7f8fb"
+    "contentHash": "727813ba35985f244a57392047ec8f8e6972fdec220544873415864004153518"
   },
   "local": {
     "notes": "",
@@ -292,11 +298,27 @@
         "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
         "title": "Anprobe und Qualitätskontrolle · Naht & Siegel",
         "updatedAt": "2026-11-08T16:10:00.000Z"
+      },
+      {
+        "id": "person--haus-swyll--bronwen-swyll",
+        "name": "Bronwen Swyll",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-maerllys/bronwen-swyll.png",
+            "emotes": [],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:00.000Z"
+          }
+        ],
+        "imageSetSchemaVersion": 1,
+        "activeImageSetId": "standard"
       }
     ]
   },
   "character": {
-    "activeImageSetId": "",
+    "activeImageSetId": "standard",
     "age": 49,
     "aliases": [],
     "archived": false,
@@ -449,8 +471,17 @@
     "identity": {
       "worldPersonId": "person--haus-swyll--bronwen-swyll"
     },
-    "imageSetSchemaVersion": 0,
-    "imageSets": [],
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-maerllys/bronwen-swyll.png",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
     "imageSetsOverride": false,
     "name": "Bronwen Swyll",
     "origin": "",

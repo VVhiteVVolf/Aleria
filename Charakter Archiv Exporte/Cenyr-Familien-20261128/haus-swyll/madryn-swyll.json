@@ -1,0 +1,129 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-swyll/madryn-swyll.json",
+  "character": {
+    "name": "Madryn Swyll",
+    "title": "Ehemaliger Kanzleiverwalter · Großonkel Merediths",
+    "fraktion": "Haus Swyll",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-swyll/madryn-swyll-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-swyll/madryn-swyll-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-swyll--madryn-swyll"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-swyll--madryn-swyll",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1669",
+      "death": "",
+      "houseId": "house-swyll",
+      "houseName": "Haus Swyll",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-swyll",
+          "personId": "madryn-swyll",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-swyll&mode=view&person=madryn-swyll",
+          "fingerprint": "{\"name\":\"Madryn Swyll\",\"title\":\"Ehemaliger Kanzleiverwalter · Großonkel Merediths\",\"birth\":\"1669\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-swyll\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-swyll/madryn-swyll-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"haus-swyll-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--haus-swyll--haus-swyll-gruender\",\"name\":\"??? Swyll\"},{\"personId\":\"haus-swyll-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--haus-swyll--haus-swyll-gruenderin\",\"name\":\"??? Swyll\"}],\"partners\":[{\"personId\":\"partner-madryn-swyll\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-swyll--partner-madryn-swyll\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"oeneth-swyll\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-swyll--oeneth-swyll\",\"name\":\"Oeneth Swyll\"},{\"personId\":\"neria-swyll\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-swyll--neria-swyll\",\"name\":\"Neria Swyll\"},{\"personId\":\"brenban-swyll\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-swyll--brenban-swyll\",\"name\":\"Brenban Swyll\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "haus-swyll-gruender",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "probable",
+            "worldPersonId": "person--haus-swyll--haus-swyll-gruender",
+            "name": "??? Swyll"
+          },
+          {
+            "personId": "haus-swyll-gruenderin",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "probable",
+            "worldPersonId": "person--haus-swyll--haus-swyll-gruenderin",
+            "name": "??? Swyll"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-madryn-swyll",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-swyll--partner-madryn-swyll",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "oeneth-swyll",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-swyll--oeneth-swyll",
+            "name": "Oeneth Swyll"
+          },
+          {
+            "personId": "neria-swyll",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-swyll--neria-swyll",
+            "name": "Neria Swyll"
+          },
+          {
+            "personId": "brenban-swyll",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-swyll--brenban-swyll",
+            "name": "Brenban Swyll"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-swyll--madryn-swyll",
+    "gender": "male",
+    "age": 71
+  }
+}

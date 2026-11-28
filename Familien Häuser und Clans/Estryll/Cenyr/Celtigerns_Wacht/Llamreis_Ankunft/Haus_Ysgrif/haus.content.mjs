@@ -15,12 +15,12 @@ export const HOUSE_CONTENT = {
   "showMotto": false,
   "prepared": false,
   "registerPage": true,
-  "biographySourceRevision": 6,
+  "biographySourceRevision": 7,
   "biographyIntroTitle": "Über das Haus",
   "biographyHistoryTitle": "Geschichte",
   "biographySummary": {
-    "overview": "Haus Ysgrif gehört zum bürgerlichen Familienkreis Gwynthors. Seine jüngere Überlieferung führt bis zu Floyd, seinen Schwestern und den drei Söhnen seines Onkels Bryn. Bücher und Schriftrolle prägen das Familienzeichen.",
-    "history": "Idris und Efa sind die älteste namentlich bekannte Generation. Idris’ Schwester Gwenllian heiratete Owain Maerllys. Aneirin und Catrin führen die Hauptlinie mit Floyd, Mair und Eleri fort; Bryn und Elen begründen die Vetternlinie mit Cadell, Huw und Emrys. Madoc ging als Söldner eigene Wege und blieb ohne Ehe und Kinder.",
+    "overview": "Bürgerliches Schreiber- und Gelehrtenhaus aus Gwynthor. Idris’ Linie und der Zweig seines jüngeren Bruders Rhydeth wirken in Kanzleien und Schreibstuben.",
+    "history": "Idris und Efa sind die älteste namentlich bekannte Generation. Idris’ Schwester Gwenllian heiratete Owain Maerllys. Aneirin und Catrin führen die Hauptlinie mit Floyd, Mair und Eleri fort; Bryn und Elen begründen die Vetternlinie mit Cadell, Huw und Emrys. Madoc ging als Söldner eigene Wege und blieb ohne Ehe und Kinder.\n\nRhydeth, Idris’ jüngerer Bruder, begründete die neue Nebenlinie. Abaelban und Neddar setzen seine Arbeit in Schreibstube, Kanzlei und Unterricht fort. Ihre Kinder lernen Lesen, Rechnen und das Führen von Büchern.",
     "character": "Floyds und der anderen jungen Angehörigen Lebenswege bleiben offen. Das Schriftmotiv ist als Hauszeichen belegt; daraus werden weder ein Familienbetrieb noch allgemeine Ämter abgeleitet.",
     "relations": "Die gesicherte Eheverbindung zu Maerllys geht auf Gwenllian und Owain zurück."
   },
@@ -101,8 +101,8 @@ export const HOUSE_CONTENT = {
     "enemies": ""
   },
   "sections": {
-    "overview": "Haus Ysgrif gehört zum bürgerlichen Familienkreis Gwynthors. Seine jüngere Überlieferung führt bis zu Floyd, seinen Schwestern und den drei Söhnen seines Onkels Bryn. Bücher und Schriftrolle prägen das Familienzeichen.",
-    "history": "Idris und Efa sind die älteste namentlich bekannte Generation. Idris’ Schwester Gwenllian heiratete Owain Maerllys. Aneirin und Catrin führen die Hauptlinie mit Floyd, Mair und Eleri fort; Bryn und Elen begründen die Vetternlinie mit Cadell, Huw und Emrys. Madoc ging als Söldner eigene Wege und blieb ohne Ehe und Kinder.",
+    "overview": "Bürgerliches Schreiber- und Gelehrtenhaus aus Gwynthor. Idris’ Linie und der Zweig seines jüngeren Bruders Rhydeth wirken in Kanzleien und Schreibstuben.",
+    "history": "Idris und Efa sind die älteste namentlich bekannte Generation. Idris’ Schwester Gwenllian heiratete Owain Maerllys. Aneirin und Catrin führen die Hauptlinie mit Floyd, Mair und Eleri fort; Bryn und Elen begründen die Vetternlinie mit Cadell, Huw und Emrys. Madoc ging als Söldner eigene Wege und blieb ohne Ehe und Kinder.\n\nRhydeth, Idris’ jüngerer Bruder, begründete die neue Nebenlinie. Abaelban und Neddar setzen seine Arbeit in Schreibstube, Kanzlei und Unterricht fort. Ihre Kinder lernen Lesen, Rechnen und das Führen von Büchern.",
     "traditions": "Besondere Hausbräuche sind bislang nicht überliefert.",
     "knighthood": "Die Familie gehört dem bürgerlichen Stand an. Persönliche Dienststellungen einzelner Angehöriger sind in der Familienakte verzeichnet.",
     "succession": "Der aktuelle Familienkreis und die belegten Verbindungen stehen in der bestehenden Stammbaumakte. Eine nicht überlieferte Erb- oder Amtsfolge wird nicht ergänzt.",
@@ -191,12 +191,13 @@ export const HOUSE_CONTENT = {
   "currentHead": "Idris Ysgrif",
   "firstHeir": "",
   "headsNote": "Belegte Aufgaben im heutigen Familienkreis; keine erfundene historische Amtsfolge.",
-  "contentVersion": "20261024-housebio-v1",
+  "contentVersion": "20261128-familienzweige",
   "omitMilitaryProfile": true,
   "biographyManagedExternally": false,
   "illustrationCategory": "Bürgerliche Hausdarstellung",
   "biographyPreviousDefaultFingerprints": [
-    "1725:acdc8f2d:21cb2aaf"
+    "1725:acdc8f2d:21cb2aaf",
+    "2786:2b4ddaba:af024558"
   ],
   "headsTitle": "Familienführung und Haushalt",
   "officesTitle": "Angehörige und Aufgaben"

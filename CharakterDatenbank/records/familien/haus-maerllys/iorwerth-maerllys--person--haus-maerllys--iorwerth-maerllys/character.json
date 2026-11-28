@@ -78,6 +78,7 @@
       "collection": "characters",
       "documentId": "person--haus-maerllys--iorwerth-maerllys",
       "documentIds": [
+        "person--haus-maerllys--iorwerth-maerllys",
         "person--haus-maerllys--iorwerth-maerllys"
       ],
       "documents": [
@@ -85,6 +86,10 @@
           "documentId": "person--haus-maerllys--iorwerth-maerllys",
           "createdAt": "2026-11-08T16:10:00.000Z",
           "updatedAt": "2026-11-08T16:10:00.000Z"
+        },
+        {
+          "documentId": "person--haus-maerllys--iorwerth-maerllys",
+          "createdAt": ""
         }
       ]
     },
@@ -106,13 +111,14 @@
   },
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
-    "sourceArchive": "Charakter Archiv Exporte/Gwniwr-Maerllys/haus-maerllys/iorwerth-maerllys.json",
-    "sourceExportedAt": "2026-11-08T16:10:00.000Z",
+    "sourceArchive": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-maerllys/iorwerth-maerllys-standard.json",
+    "sourceExportedAt": "2026-11-28T16:00:00.000Z",
     "sourceUpdatedAt": "2026-11-08T16:10:00.000Z",
     "sourceDocumentIds": [
+      "person--haus-maerllys--iorwerth-maerllys",
       "person--haus-maerllys--iorwerth-maerllys"
     ],
-    "contentHash": "0768eb3af8102c54a148c782be6b62abee8a4672d65183504f7934dab39fa4be"
+    "contentHash": "673ae892813bd86fce4e76759023fe5c51d3c9d104d060ac888c08e934802c27"
   },
   "local": {
     "notes": "",
@@ -292,11 +298,27 @@
         "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
         "title": "Schneidermeister · Leitung von Naht & Siegel",
         "updatedAt": "2026-11-08T16:10:00.000Z"
+      },
+      {
+        "id": "person--haus-maerllys--iorwerth-maerllys",
+        "name": "Iorwerth Maerllys",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-maerllys/iorwerth-maerllys.png",
+            "emotes": [],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:00.000Z"
+          }
+        ],
+        "imageSetSchemaVersion": 1,
+        "activeImageSetId": "standard"
       }
     ]
   },
   "character": {
-    "activeImageSetId": "",
+    "activeImageSetId": "standard",
     "age": 51,
     "aliases": [],
     "archived": false,
@@ -449,8 +471,17 @@
     "identity": {
       "worldPersonId": "person--haus-maerllys--iorwerth-maerllys"
     },
-    "imageSetSchemaVersion": 0,
-    "imageSets": [],
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-maerllys/iorwerth-maerllys.png",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
     "imageSetsOverride": false,
     "name": "Iorwerth Maerllys",
     "origin": "",

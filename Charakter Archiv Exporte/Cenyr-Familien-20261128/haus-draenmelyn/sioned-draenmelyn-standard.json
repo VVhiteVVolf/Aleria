@@ -1,0 +1,60 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-draenmelyn/sioned-draenmelyn-standard.json",
+  "character": {
+    "id": "qYrYnMq3gYOUXQ2QzD4g",
+    "name": "Sioned Draenmelyn",
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "https://i.imgur.com/qgOcm4w.png",
+        "emotes": [
+          {
+            "img": "https://i.imgur.com/P08q3Mg.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/Qt4XSww.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/Pp2bv6h.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/PIwCE9C.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/8SEqLt7.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/VQdJcol.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/LZv28Ms.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/pfOldie.png",
+            "label": ""
+          },
+          {
+            "img": "https://i.imgur.com/A9C3FPx.png",
+            "label": ""
+          }
+        ],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "imageSetSchemaVersion": 1,
+    "activeImageSetId": "standard"
+  }
+}

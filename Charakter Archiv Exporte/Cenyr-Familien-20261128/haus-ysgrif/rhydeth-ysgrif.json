@@ -1,0 +1,129 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-ysgrif/rhydeth-ysgrif.json",
+  "character": {
+    "name": "Rhydeth Ysgrif",
+    "title": "Schreiber und Lehrer der Schreibkunst",
+    "fraktion": "Haus Ysgrif",
+    "role": "",
+    "status": "dead",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-ysgrif/rhydeth-ysgrif-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-ysgrif/rhydeth-ysgrif-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-ysgrif--rhydeth-ysgrif"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-ysgrif--rhydeth-ysgrif",
+      "sex": "male",
+      "status": "dead",
+      "birth": "1669",
+      "death": "1731",
+      "houseId": "house-ysgrif",
+      "houseName": "Haus Ysgrif",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-ysgrif",
+          "personId": "rhydeth-ysgrif",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-ysgrif&mode=view&person=rhydeth-ysgrif",
+          "fingerprint": "{\"name\":\"Rhydeth Ysgrif\",\"title\":\"Schreiber und Lehrer der Schreibkunst\",\"birth\":\"1669\",\"death\":\"1731\",\"sex\":\"male\",\"status\":\"dead\",\"houseId\":\"house-ysgrif\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-ysgrif/rhydeth-ysgrif-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"haus-ysgrif-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-ysgrif--haus-ysgrif-gruender\",\"name\":\"??? Ysgrif\"},{\"personId\":\"haus-ysgrif-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-ysgrif--haus-ysgrif-gruenderin\",\"name\":\"??? Ysgrif\"}],\"partners\":[{\"personId\":\"partner-rhydeth-ysgrif\",\"type\":\"marriage\",\"status\":\"ended\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-ysgrif--partner-rhydeth-ysgrif\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"abaelban-ysgrif\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-ysgrif--abaelban-ysgrif\",\"name\":\"Abaelban Ysgrif\"},{\"personId\":\"neddar-ysgrif\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-ysgrif--neddar-ysgrif\",\"name\":\"Neddar Ysgrif\"},{\"personId\":\"perda-ysgrif\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-ysgrif--perda-ysgrif\",\"name\":\"Perda Ysgrif\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "haus-ysgrif-gruender",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-ysgrif--haus-ysgrif-gruender",
+            "name": "??? Ysgrif"
+          },
+          {
+            "personId": "haus-ysgrif-gruenderin",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-ysgrif--haus-ysgrif-gruenderin",
+            "name": "??? Ysgrif"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-rhydeth-ysgrif",
+            "type": "marriage",
+            "status": "ended",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-ysgrif--partner-rhydeth-ysgrif",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "abaelban-ysgrif",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-ysgrif--abaelban-ysgrif",
+            "name": "Abaelban Ysgrif"
+          },
+          {
+            "personId": "neddar-ysgrif",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-ysgrif--neddar-ysgrif",
+            "name": "Neddar Ysgrif"
+          },
+          {
+            "personId": "perda-ysgrif",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-ysgrif--perda-ysgrif",
+            "name": "Perda Ysgrif"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-ysgrif--rhydeth-ysgrif",
+    "gender": "male",
+    "age": 62
+  }
+}

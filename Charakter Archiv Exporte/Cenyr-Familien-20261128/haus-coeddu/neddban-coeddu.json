@@ -1,0 +1,129 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-coeddu/neddban-coeddu.json",
+  "character": {
+    "name": "Neddban Coeddu",
+    "title": "Waffenknecht der Draig",
+    "fraktion": "Haus Coeddu",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-coeddu/neddban-coeddu-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-coeddu/neddban-coeddu-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-coeddu--neddban-coeddu"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-coeddu--neddban-coeddu",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1698",
+      "death": "",
+      "houseId": "house-coeddu",
+      "houseName": "Haus Coeddu",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-coeddu",
+          "personId": "neddban-coeddu",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-coeddu&mode=view&person=neddban-coeddu",
+          "fingerprint": "{\"name\":\"Neddban Coeddu\",\"title\":\"Waffenknecht der Draig\",\"birth\":\"1698\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-coeddu\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-coeddu/neddban-coeddu-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"dyrban-coeddu\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-coeddu--dyrban-coeddu\",\"name\":\"Dyrban Coeddu\"},{\"personId\":\"partner-dyrban-coeddu\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-coeddu--partner-dyrban-coeddu\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-neddban-coeddu\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-coeddu--partner-neddban-coeddu\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"saithan-coeddu\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-coeddu--saithan-coeddu\",\"name\":\"Saithan Coeddu\"},{\"personId\":\"helygeth-coeddu\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-coeddu--helygeth-coeddu\",\"name\":\"Helygeth Coeddu\"},{\"personId\":\"peran-coeddu\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-coeddu--peran-coeddu\",\"name\":\"Peran Coeddu\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "dyrban-coeddu",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-coeddu--dyrban-coeddu",
+            "name": "Dyrban Coeddu"
+          },
+          {
+            "personId": "partner-dyrban-coeddu",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-coeddu--partner-dyrban-coeddu",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-neddban-coeddu",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-coeddu--partner-neddban-coeddu",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "saithan-coeddu",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-coeddu--saithan-coeddu",
+            "name": "Saithan Coeddu"
+          },
+          {
+            "personId": "helygeth-coeddu",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-coeddu--helygeth-coeddu",
+            "name": "Helygeth Coeddu"
+          },
+          {
+            "personId": "peran-coeddu",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-coeddu--peran-coeddu",
+            "name": "Peran Coeddu"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-coeddu--neddban-coeddu",
+    "gender": "male",
+    "age": 42
+  }
+}

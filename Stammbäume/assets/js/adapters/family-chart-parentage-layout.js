@@ -35,3 +35,18 @@ export function applyUnpartneredParentLayoutPairs({ parentages, chartById, pairM
   }
   return diagnostics;
 }
+// An explicit marriage supplies the chart anchor even when only one parent
+// is named in the source. This projection never adds a genealogical parent.
+export function anchorParentageAtMarriage(parentage, partnership) {
+  if (parentage.type !== 'biological'
+    || ['illegitimate', 'legitimized'].includes(parentage.legitimacy)
+    || parentage.parentIds.length !== 1
+    || parentage.extensions?.timeJumpId
+    || partnership?.type !== 'marriage'
+    || partnership.participantIds.length !== 2
+    || !partnership.participantIds.includes(parentage.parentIds[0])
+    || partnership.participantIds.includes(parentage.childId)) {
+    return parentage;
+  }
+  return { ...parentage, parentIds: partnership.participantIds };
+}

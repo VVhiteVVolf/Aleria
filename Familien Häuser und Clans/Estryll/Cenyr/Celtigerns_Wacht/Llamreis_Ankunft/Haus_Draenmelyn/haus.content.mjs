@@ -15,12 +15,12 @@ export const HOUSE_CONTENT = {
   "showMotto": false,
   "prepared": false,
   "registerPage": true,
-  "biographySourceRevision": 10,
+  "biographySourceRevision": 11,
   "biographyIntroTitle": "Über das Haus",
   "biographyHistoryTitle": "Geschichte",
   "biographySummary": {
-    "overview": "Die Draenmelyn gehören zu den kleinen Bürgerfamilien Gwynthors. Seit Generationen stehen ihre Angehörigen als Diener und Bedienstete im Haushalt der Draigs. Ihre Stellung beruht auf diesem persönlichen Dienst, nicht auf einem eigenen Adelstitel.",
-    "history": "Ifor und Nest, später Afan und Elen sowie Meurig und Catrin gehören zu den überlieferten Generationen. Der Dienst im Grafenhaushalt setzt sich bis zu Taliesin, Myfanwy und deren Geschwistern fort. Caradog schlug als Söldner einen anderen Weg ein; seine Ehe mit Gwenith Pendrwn verband die Familie mit den Pendrwn.",
+    "overview": "Gwynthorer Dienerhaus im Dienst der Draig. Ifor ist Untervogt und sein Vetter Helar Registermeister der Vogtei. Die jüngeren Linien stellen Kammerdiener, Zofen und Bedienstete.",
+    "history": "Ifor und Nest, später Afan und Elen sowie Meurig und Catrin gehören zu den überlieferten Generationen. Der Dienst im Grafenhaushalt setzt sich bis zu Taliesin, Myfanwy und deren Geschwistern fort. Caradog schlug als Söldner einen anderen Weg ein; seine Ehe mit Gwenith Pendrwn verband die Familie mit den Pendrwn.\n\nIfor ist Untervogt des Hauses Draig. Sein Vetter Helar betreut als Registermeister die Güter- und Rechtsbücher der Vogtei. Die Kinder beider Linien arbeiten als Zofen, Kammerdiener und Bedienstete im Haushalt der Draig.",
     "character": "Das Haus ist Teil des eng verflochtenen bürgerlichen Familienkreises Gwynthors. Rhiannons Ehe mit Iestyn Swyll und Caradogs Verbindung zu Gwenith Pendrwn führen in benachbarte Bürgerhäuser. Ein eigener Leitspruch und ein genauer Gründungszeitpunkt sind nicht überliefert.",
     "relations": "Draig: Dienst im gräflichen Haushalt. Swyll: Rhiannon Draenmelyn und Iestyn Swyll. Pendrwn: Caradog Draenmelyn und Gwenith Pendrwn."
   },
@@ -101,8 +101,8 @@ export const HOUSE_CONTENT = {
     "enemies": ""
   },
   "sections": {
-    "overview": "Die Draenmelyn gehören zu den kleinen Bürgerfamilien Gwynthors. Seit Generationen stehen ihre Angehörigen als Diener und Bedienstete im Haushalt der Draigs. Ihre Stellung beruht auf diesem persönlichen Dienst, nicht auf einem eigenen Adelstitel.",
-    "history": "Ifor und Nest, später Afan und Elen sowie Meurig und Catrin gehören zu den überlieferten Generationen. Der Dienst im Grafenhaushalt setzt sich bis zu Taliesin, Myfanwy und deren Geschwistern fort. Caradog schlug als Söldner einen anderen Weg ein; seine Ehe mit Gwenith Pendrwn verband die Familie mit den Pendrwn.",
+    "overview": "Gwynthorer Dienerhaus im Dienst der Draig. Ifor ist Untervogt und sein Vetter Helar Registermeister der Vogtei. Die jüngeren Linien stellen Kammerdiener, Zofen und Bedienstete.",
+    "history": "Ifor und Nest, später Afan und Elen sowie Meurig und Catrin gehören zu den überlieferten Generationen. Der Dienst im Grafenhaushalt setzt sich bis zu Taliesin, Myfanwy und deren Geschwistern fort. Caradog schlug als Söldner einen anderen Weg ein; seine Ehe mit Gwenith Pendrwn verband die Familie mit den Pendrwn.\n\nIfor ist Untervogt des Hauses Draig. Sein Vetter Helar betreut als Registermeister die Güter- und Rechtsbücher der Vogtei. Die Kinder beider Linien arbeiten als Zofen, Kammerdiener und Bedienstete im Haushalt der Draig.",
     "traditions": "Besondere Hausbräuche sind bislang nicht überliefert.",
     "knighthood": "Die Familie gehört dem bürgerlichen Stand an. Persönliche Dienststellungen einzelner Angehöriger sind in der Familienakte verzeichnet.",
     "succession": "Der aktuelle Familienkreis und die belegten Verbindungen stehen in der bestehenden Stammbaumakte. Eine nicht überlieferte Erb- oder Amtsfolge wird nicht ergänzt.",
@@ -127,13 +127,21 @@ export const HOUSE_CONTENT = {
       "id": "ifor-draenmelyn",
       "familyId": "haus-draenmelyn",
       "name": "Ifor Draenmelyn",
-      "role": "Altgedienter Hausdiener der Draigs",
-      "image": "",
-      "detail": "Altgedienter Hausdiener der Draigs"
+      "role": "Untervogt des Hauses Draig",
+      "image": "../AleriaAlmanach/assets/biographies/patrick-20261103/originals/ifor-draenmelyn.png",
+      "detail": "Vertritt den Vogt in den ihm übertragenen Angelegenheiten."
     }
   ],
   "heirs": [],
   "offices": [
+    {
+      "id": "helar-draenmelyn",
+      "familyId": "haus-draenmelyn",
+      "name": "Helar Draenmelyn",
+      "role": "Registermeister der Vogtei",
+      "image": "../Stammbäume/assets/images/portraits/haus-draenmelyn/helar-draenmelyn-v1.webp",
+      "detail": "Führt die Güter-, Rechts- und Auftragsregister unter dem Vogt des Hauses Draig."
+    },
     {
       "id": "nest-spouse-draenmelyn",
       "familyId": "haus-draenmelyn",
@@ -195,7 +203,7 @@ export const HOUSE_CONTENT = {
       "familyId": "haus-draenmelyn",
       "name": "Rhiannon Draenmelyn",
       "role": "Bedienstete des Hauses Draig",
-      "image": "../Stammbäume/https://i.imgur.com/cyJqlDG.png",
+      "image": "https://i.imgur.com/cyJqlDG.png",
       "detail": "Bedienstete des Hauses Draig"
     }
   ],
@@ -207,12 +215,13 @@ export const HOUSE_CONTENT = {
   "currentHead": "Ifor Draenmelyn",
   "firstHeir": "",
   "headsNote": "Belegte Aufgaben im heutigen Familienkreis; keine erfundene historische Amtsfolge.",
-  "contentVersion": "20261024-housebio-v1",
+  "contentVersion": "20261128-familienzweige",
   "omitMilitaryProfile": true,
   "biographyManagedExternally": false,
   "illustrationCategory": "Bürgerliche Hausdarstellung",
   "biographyPreviousDefaultFingerprints": [
-    "1939:46cb30fd:82e3fd77"
+    "1939:46cb30fd:82e3fd77",
+    "3001:edca1b48:83f317ba"
   ],
   "headsTitle": "Familienführung und Haushalt",
   "officesTitle": "Angehörige und Aufgaben"

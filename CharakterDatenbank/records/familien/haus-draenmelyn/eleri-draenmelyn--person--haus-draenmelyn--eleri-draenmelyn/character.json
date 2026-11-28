@@ -51,6 +51,7 @@
       "collection": "characters",
       "documentId": "person--haus-draenmelyn--eleri-draenmelyn",
       "documentIds": [
+        "person--haus-draenmelyn--eleri-draenmelyn",
         "person--haus-draenmelyn--eleri-draenmelyn"
       ],
       "documents": [
@@ -58,6 +59,10 @@
           "documentId": "person--haus-draenmelyn--eleri-draenmelyn",
           "createdAt": "2026-09-03T23:48:47.970Z",
           "updatedAt": "2026-09-03T23:48:47.970Z"
+        },
+        {
+          "documentId": "person--haus-draenmelyn--eleri-draenmelyn",
+          "createdAt": ""
         }
       ]
     },
@@ -73,13 +78,14 @@
   },
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
-    "sourceArchive": "Charakter Archiv Exporte/aleria-charakterarchiv-2026-09-04-01-59-49.json",
-    "sourceExportedAt": "2026-10-12T22:24:41.567Z",
+    "sourceArchive": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-draenmelyn/eleri-draenmelyn-standard.json",
+    "sourceExportedAt": "2026-11-28T16:00:00.000Z",
     "sourceUpdatedAt": "2026-09-03T23:48:47.970Z",
     "sourceDocumentIds": [
+      "person--haus-draenmelyn--eleri-draenmelyn",
       "person--haus-draenmelyn--eleri-draenmelyn"
     ],
-    "contentHash": "762f2d5a8690d93fd62dcfacc5c9b227ab8a641be7b9f457ffe8f4b721cd0a59"
+    "contentHash": "774c8bbe19c388ed592162ca70a4b19fc965d209e09646791484a631fcd96b2c"
   },
   "local": {
     "notes": "",
@@ -166,11 +172,28 @@
         "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
         "title": "Junge Bedienstete des Hauses Draig",
         "updatedAt": "2026-09-03T23:48:47.970Z"
+      },
+      {
+        "id": "person--haus-draenmelyn--eleri-draenmelyn",
+        "name": "Eleri Draenmelyn",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-draenmelyn/eleri-draenmelyn-v1.webp",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-draenmelyn/eleri-draenmelyn-v1.webp",
+            "emotes": [],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:00.000Z"
+          }
+        ],
+        "imageSetSchemaVersion": 1,
+        "activeImageSetId": "standard"
       }
     ]
   },
   "character": {
-    "activeImageSetId": "",
+    "activeImageSetId": "standard",
     "aliases": [],
     "archived": false,
     "bio": "",
@@ -230,15 +253,24 @@
     "identity": {
       "worldPersonId": "person--haus-draenmelyn--eleri-draenmelyn"
     },
-    "imageSets": [],
-    "imageSetSchemaVersion": 0,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-draenmelyn/eleri-draenmelyn-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "imageSetSchemaVersion": 1,
     "imageSetsOverride": false,
     "inventory": null,
     "name": "Eleri Draenmelyn",
     "origin": "",
     "playerOwner": "",
     "plotNode": "",
-    "portrait": null,
+    "portrait": "../Stammbäume/assets/images/portraits/haus-draenmelyn/eleri-draenmelyn-v1.webp",
     "profileLink": "",
     "relevance": "",
     "role": "",

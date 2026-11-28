@@ -40,7 +40,7 @@ import {
 } from './family-chart-parentage-group.js';
 import { createFamilyChartPersonAppearancePlan } from './family-chart-person-appearance-router.js';
 import { createFamilyChartAppearanceLayout } from './family-chart-appearance-layout.js';
-import { applyUnpartneredParentLayoutPairs } from './family-chart-parentage-layout.js';
+import { anchorParentageAtMarriage, applyUnpartneredParentLayoutPairs } from './family-chart-parentage-layout.js';
 import { completeFamilyChartPartnerTraversal } from './family-chart-partner-traversal.js';
 import {
   insertTimeJumpAsSerialBarrier,
@@ -758,14 +758,21 @@ function prepareFamilyChart(input, options = {}) {
   const parentageLines = new Map();
   const selectedParentageByChild = new Map();
   const parentagesByChild = new Map();
+  const visiblePartnerships = family.partnerships.filter(partnership => (
+    !options.publicOnly || partnership.visibility === 'public'
+  ));
+  const visibleParentages = family.parentages.filter(parentage => (
+    !options.publicOnly || parentage.visibility === 'public'
+  ));
+  const visiblePartnershipById = new Map(visiblePartnerships.map(partnership => [partnership.id, partnership]));
 
-  family.parentages.forEach(parentage => {
-    if (options.publicOnly && parentage.visibility !== 'public') return;
+  visibleParentages.forEach(parentage => {
     if (!parentagesByChild.has(parentage.childId)) parentagesByChild.set(parentage.childId, []);
     parentagesByChild.get(parentage.childId).push(parentage);
   });
   parentagesByChild.forEach((parentages, childId) => {
-    selectedParentageByChild.set(childId, selectPrimaryParentage(parentages, personById.get(childId)));
+    const primary = selectPrimaryParentage(parentages, personById.get(childId));
+    selectedParentageByChild.set(childId, anchorParentageAtMarriage(primary, visiblePartnershipById.get(primary.partnershipId)));
   });
 
   family.persons.forEach(person => {
@@ -778,10 +785,6 @@ function prepareFamilyChart(input, options = {}) {
     ));
   });
 
-  const visiblePartnerships = family.partnerships.filter(partnership => (
-    !options.publicOnly || partnership.visibility === 'public'
-  ));
-  const visiblePartnershipById = new Map(visiblePartnerships.map(partnership => [partnership.id, partnership]));
   const appearancePlan = createFamilyChartPersonAppearancePlan({
     partnerships: visiblePartnerships,
     personById,
@@ -812,11 +815,14 @@ function prepareFamilyChart(input, options = {}) {
     ))
   }));
   const parentageGroupPlan = createFamilyChartParentageGroupPlan(selectedParentageByChild);
-  const layoutSource = options.publicOnly ? {
+  const layoutSource = {
     ...family,
     partnerships: visiblePartnerships,
-    parentages: [...parentagesByChild.values()].flat()
-  } : family;
+    parentages: visibleParentages.map(parentage => {
+      const selected = selectedParentageByChild.get(parentage.childId);
+      return selected.id === parentage.id ? selected : parentage;
+    })
+  };
   const appearanceLayout = createFamilyChartAppearanceLayout(layoutSource, appearancePlan);
   const conversionPartnerAlignmentPlan = createFamilyChartPartnerAlignmentPlan(appearanceLayout);
   const conversionDescendantAlignmentPlan = createFamilyChartDescendantAlignmentPlan(appearanceLayout);

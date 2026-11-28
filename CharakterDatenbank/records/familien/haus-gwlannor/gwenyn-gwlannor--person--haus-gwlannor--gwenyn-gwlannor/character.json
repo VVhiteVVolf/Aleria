@@ -1,0 +1,446 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--haus-gwlannor--gwenyn-gwlannor",
+  "slug": "gwenyn-gwlannor",
+  "identity": {
+    "name": "Gwenyn Gwlannor",
+    "aliases": [],
+    "worldPersonId": "person--haus-gwlannor--gwenyn-gwlannor"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-gwlannor",
+      "label": "Haus Gwlannor"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-gwlannor",
+        "familyTitle": "Haus Gwlannor",
+        "personId": "gwenyn-gwlannor",
+        "worldPersonId": "person--haus-gwlannor--gwenyn-gwlannor",
+        "houseId": "house-gwlannor",
+        "houseName": "Haus Gwlannor",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "",
+        "fingerprint": "{\"name\":\"Gwenyn Gwlannor\",\"title\":\"Lernt Schiffbauzeichnung\",\"birth\":\"1725\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-gwlannor\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-gwlannor/gwenyn-gwlannor-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"kyran-gwlannor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gwlannor--kyran-gwlannor\",\"name\":\"Kyran Gwlannor\"},{\"personId\":\"partner-kyran-gwlannor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gwlannor--partner-kyran-gwlannor\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[],\"children\":[]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [],
+    "legacy": {
+      "tabs": [],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--haus-gwlannor--gwenyn-gwlannor",
+      "documentIds": [
+        "person--haus-gwlannor--gwenyn-gwlannor",
+        "person--haus-gwlannor--gwenyn-gwlannor"
+      ],
+      "documents": [
+        {
+          "documentId": "person--haus-gwlannor--gwenyn-gwlannor",
+          "createdAt": "2026-11-28T16:00:00.000Z",
+          "updatedAt": "2026-11-28T16:00:00.000Z"
+        },
+        {
+          "documentId": "person--haus-gwlannor--gwenyn-gwlannor",
+          "createdAt": "",
+          "updatedAt": "2026-11-28T16:00:01.000Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-gwlannor",
+        "personId": "gwenyn-gwlannor",
+        "worldPersonId": "person--haus-gwlannor--gwenyn-gwlannor",
+        "url": ""
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Cenyr-Standardavatare-20261128/haus-gwlannor/gwenyn-gwlannor.json",
+    "sourceExportedAt": "2026-11-28T16:00:01.000Z",
+    "sourceUpdatedAt": "2026-11-28T16:00:00.000Z",
+    "sourceDocumentIds": [
+      "person--haus-gwlannor--gwenyn-gwlannor",
+      "person--haus-gwlannor--gwenyn-gwlannor"
+    ],
+    "contentHash": "2c83e984438ef840da35ac9bf1fad1ecaaf74867be122290edc58b11e70c0a03"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "cenyr-family-branches-20261128"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "name": "Gwenyn Gwlannor",
+        "title": "Lernt Schiffbauzeichnung",
+        "fraktion": "Haus Gwlannor",
+        "role": "",
+        "status": "active",
+        "relevance": "",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+        "currentLocation": "",
+        "origin": "",
+        "plotNode": "",
+        "profileLink": "",
+        "playerOwner": "",
+        "bio": "",
+        "aliases": [],
+        "archived": false,
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-gwlannor/gwenyn-gwlannor-v1.webp",
+        "emotes": [],
+        "emotesOverride": true,
+        "imageSetSchemaVersion": 1,
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-gwlannor/gwenyn-gwlannor-v1.webp",
+            "emotes": [],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:00.000Z"
+          }
+        ],
+        "activeImageSetId": "standard",
+        "imageSetsOverride": true,
+        "inventory": null,
+        "biography": null,
+        "identity": {
+          "worldPersonId": "person--haus-gwlannor--gwenyn-gwlannor"
+        },
+        "genealogy": {
+          "worldPersonId": "person--haus-gwlannor--gwenyn-gwlannor",
+          "sex": "female",
+          "status": "alive",
+          "birth": "1725",
+          "death": "",
+          "houseId": "house-gwlannor",
+          "houseName": "Haus Gwlannor",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "sources": [
+            {
+              "familyId": "haus-gwlannor",
+              "personId": "gwenyn-gwlannor",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-11-28T16:00:00.000Z",
+              "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-gwlannor&mode=view&person=gwenyn-gwlannor",
+              "fingerprint": "{\"name\":\"Gwenyn Gwlannor\",\"title\":\"Lernt Schiffbauzeichnung\",\"birth\":\"1725\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-gwlannor\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-gwlannor/gwenyn-gwlannor-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"kyran-gwlannor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gwlannor--kyran-gwlannor\",\"name\":\"Kyran Gwlannor\"},{\"personId\":\"partner-kyran-gwlannor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gwlannor--partner-kyran-gwlannor\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[],\"children\":[]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "kyran-gwlannor",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "unknown",
+                "worldPersonId": "person--haus-gwlannor--kyran-gwlannor",
+                "name": "Kyran Gwlannor"
+              },
+              {
+                "personId": "partner-kyran-gwlannor",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "unknown",
+                "worldPersonId": "person--haus-gwlannor--partner-kyran-gwlannor",
+                "name": "Unbekannte Partnerin"
+              }
+            ],
+            "partners": [],
+            "children": []
+          }
+        },
+        "id": "person--haus-gwlannor--gwenyn-gwlannor",
+        "gender": "female",
+        "age": 15
+      },
+      {
+        "id": "person--haus-gwlannor--gwenyn-gwlannor",
+        "name": "Gwenyn Gwlannor",
+        "updatedAt": "2026-11-28T16:00:01.000Z",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-gwlannor/gwenyn-gwlannor-v1.webp",
+            "emotes": [
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-01.webp",
+                "label": "Neutral"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-02.webp",
+                "label": "Freundlich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-03.webp",
+                "label": "Nachdenklich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-04.webp",
+                "label": "Skeptisch"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-05.webp",
+                "label": "Überrascht"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-06.webp",
+                "label": "Genervt"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-07.webp",
+                "label": "Entschlossen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-08.webp",
+                "label": "Verärgert"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-09.webp",
+                "label": "Unsicher"
+              }
+            ],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:01.000Z"
+          }
+        ],
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-01.webp",
+            "label": "Neutral"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-02.webp",
+            "label": "Freundlich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-03.webp",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-04.webp",
+            "label": "Skeptisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-05.webp",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-06.webp",
+            "label": "Genervt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-07.webp",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-08.webp",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-09.webp",
+            "label": "Unsicher"
+          }
+        ],
+        "imageSetSchemaVersion": 1,
+        "activeImageSetId": "standard"
+      }
+    ]
+  },
+  "character": {
+    "name": "Gwenyn Gwlannor",
+    "title": "Lernt Schiffbauzeichnung",
+    "fraktion": "Haus Gwlannor",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-gwlannor/gwenyn-gwlannor-v1.webp",
+    "emotes": [
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-01.webp",
+        "label": "Neutral"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-02.webp",
+        "label": "Freundlich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-03.webp",
+        "label": "Nachdenklich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-04.webp",
+        "label": "Skeptisch"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-05.webp",
+        "label": "Überrascht"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-06.webp",
+        "label": "Genervt"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-07.webp",
+        "label": "Entschlossen"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-08.webp",
+        "label": "Verärgert"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-09.webp",
+        "label": "Unsicher"
+      }
+    ],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-gwlannor/gwenyn-gwlannor-v1.webp",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-01.webp",
+            "label": "Neutral"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-02.webp",
+            "label": "Freundlich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-03.webp",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-04.webp",
+            "label": "Skeptisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-05.webp",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-06.webp",
+            "label": "Genervt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-07.webp",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-08.webp",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-gwlannor/gwenyn-gwlannor/set-01-v1-09.webp",
+            "label": "Unsicher"
+          }
+        ],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:01.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-gwlannor--gwenyn-gwlannor"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-gwlannor--gwenyn-gwlannor",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1725",
+      "death": "",
+      "houseId": "house-gwlannor",
+      "houseName": "Haus Gwlannor",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-gwlannor",
+          "personId": "gwenyn-gwlannor",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-gwlannor&mode=view&person=gwenyn-gwlannor",
+          "fingerprint": "{\"name\":\"Gwenyn Gwlannor\",\"title\":\"Lernt Schiffbauzeichnung\",\"birth\":\"1725\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-gwlannor\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-gwlannor/gwenyn-gwlannor-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"kyran-gwlannor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gwlannor--kyran-gwlannor\",\"name\":\"Kyran Gwlannor\"},{\"personId\":\"partner-kyran-gwlannor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gwlannor--partner-kyran-gwlannor\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "kyran-gwlannor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gwlannor--kyran-gwlannor",
+            "name": "Kyran Gwlannor"
+          },
+          {
+            "personId": "partner-kyran-gwlannor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gwlannor--partner-kyran-gwlannor",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--haus-gwlannor--gwenyn-gwlannor",
+    "gender": "female",
+    "age": 15
+  }
+}

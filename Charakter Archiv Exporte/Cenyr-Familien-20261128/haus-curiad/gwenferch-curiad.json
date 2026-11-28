@@ -1,0 +1,106 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-curiad/gwenferch-curiad.json",
+  "character": {
+    "name": "Gwenferch Curiad",
+    "title": "",
+    "fraktion": "Haus Curiad",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-curiad/gwenferch-curiad-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-curiad/gwenferch-curiad-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-curiad--gwenferch-curiad"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-curiad--gwenferch-curiad",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1699",
+      "death": "",
+      "houseId": "house-curiad",
+      "houseName": "Haus Curiad",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [
+        "Wegverheiratet"
+      ],
+      "sources": [
+        {
+          "familyId": "haus-curiad",
+          "personId": "gwenferch-curiad",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-curiad&mode=view&person=gwenferch-curiad",
+          "fingerprint": "{\"name\":\"Gwenferch Curiad\",\"title\":\"\",\"birth\":\"1699\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-curiad\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-curiad/gwenferch-curiad-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[\"Wegverheiratet\"],\"relationships\":{\"parents\":[{\"personId\":\"marared-curiad\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-curiad--marared-curiad\",\"name\":\"Marared Curiad\"},{\"personId\":\"partner-marared-curiad\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-curiad--partner-marared-curiad\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-gwenferch-curiad\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-curiad--partner-gwenferch-curiad\",\"name\":\"Unbekannter Partner\"}],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "marared-curiad",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-curiad--marared-curiad",
+            "name": "Marared Curiad"
+          },
+          {
+            "personId": "partner-marared-curiad",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-curiad--partner-marared-curiad",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-gwenferch-curiad",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-curiad--partner-gwenferch-curiad",
+            "name": "Unbekannter Partner"
+          }
+        ],
+        "children": []
+      }
+    },
+    "id": "person--haus-curiad--gwenferch-curiad",
+    "gender": "female",
+    "age": 41
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-curiad/gweryd-curiad.json",
+  "character": {
+    "name": "Gweryd Curiad",
+    "title": "",
+    "fraktion": "Haus Curiad",
+    "role": "",
+    "status": "dead",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-curiad/gweryd-curiad-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-curiad/gweryd-curiad-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-curiad--gweryd-curiad"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-curiad--gweryd-curiad",
+      "sex": "male",
+      "status": "dead",
+      "birth": "1640",
+      "death": "1724",
+      "houseId": "house-curiad",
+      "houseName": "Haus Curiad",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-curiad",
+          "personId": "gweryd-curiad",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-curiad&mode=view&person=gweryd-curiad",
+          "fingerprint": "{\"name\":\"Gweryd Curiad\",\"title\":\"\",\"birth\":\"1640\",\"death\":\"1724\",\"sex\":\"male\",\"status\":\"dead\",\"houseId\":\"house-curiad\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-curiad/gweryd-curiad-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"partner-gweryd-curiad\",\"type\":\"marriage\",\"status\":\"ended\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-curiad--partner-gweryd-curiad\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"clydwen-curiad\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-curiad--clydwen-curiad\",\"name\":\"Clydwen Curiad\"},{\"personId\":\"marared-curiad\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-curiad--marared-curiad\",\"name\":\"Marared Curiad\"},{\"personId\":\"erwain-curiad\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-curiad--erwain-curiad\",\"name\":\"Erwain Curiad\"},{\"personId\":\"tudraig-curiad\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-curiad--tudraig-curiad\",\"name\":\"Tudraig Curiad\"},{\"personId\":\"kyrar-curiad\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-curiad--kyrar-curiad\",\"name\":\"Kyrar Curiad\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [],
+        "partners": [
+          {
+            "personId": "partner-gweryd-curiad",
+            "type": "marriage",
+            "status": "ended",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-curiad--partner-gweryd-curiad",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "clydwen-curiad",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-curiad--clydwen-curiad",
+            "name": "Clydwen Curiad"
+          },
+          {
+            "personId": "marared-curiad",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-curiad--marared-curiad",
+            "name": "Marared Curiad"
+          },
+          {
+            "personId": "erwain-curiad",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-curiad--erwain-curiad",
+            "name": "Erwain Curiad"
+          },
+          {
+            "personId": "tudraig-curiad",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-curiad--tudraig-curiad",
+            "name": "Tudraig Curiad"
+          },
+          {
+            "personId": "kyrar-curiad",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-curiad--kyrar-curiad",
+            "name": "Kyrar Curiad"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-curiad--gweryd-curiad",
+    "gender": "male",
+    "age": 84
+  }
+}

@@ -1,5 +1,4 @@
-import { geographicKey } from '../world-directory/geographic-key.mjs';
-import { deaconSection } from './local-offices.mjs';
+import { deaconSection, officePlaceKey } from './local-offices.mjs';
 
 const personnel = [
   ['haushofmeister', 'Haushofmeister des Vikariats', 1, 'Ordnet den Haushalt und die Dienste bei Besuchsreisen.', 'coordination'],
@@ -50,7 +49,7 @@ export function buildVicariatePlan(house) {
     })));
   const retired = {
     ...oldRoles,
-    ...Object.fromEntries(house.places.map(({ name }) => [`seelsorge-${geographicKey(name)}`, `Kirchendienst · ${name}`])),
+    ...Object.fromEntries(house.places.map(({ name }) => [`seelsorge-${officePlaceKey(name)}`, `Kirchendienst · ${name}`])),
   };
   return {
     sections: [

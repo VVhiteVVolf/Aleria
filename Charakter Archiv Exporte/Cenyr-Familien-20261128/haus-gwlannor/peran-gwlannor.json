@@ -1,0 +1,137 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-gwlannor/peran-gwlannor.json",
+  "character": {
+    "name": "Peran Gwlannor",
+    "title": "Kaufmann und Schiffsbauer",
+    "fraktion": "Haus Gwlannor",
+    "role": "",
+    "status": "dead",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-gwlannor/peran-gwlannor-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-gwlannor/peran-gwlannor-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-gwlannor--peran-gwlannor"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-gwlannor--peran-gwlannor",
+      "sex": "male",
+      "status": "dead",
+      "birth": "1665",
+      "death": "1730",
+      "houseId": "house-gwlannor",
+      "houseName": "Haus Gwlannor",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-gwlannor",
+          "personId": "peran-gwlannor",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-gwlannor&mode=view&person=peran-gwlannor",
+          "fingerprint": "{\"name\":\"Peran Gwlannor\",\"title\":\"Kaufmann und Schiffsbauer\",\"birth\":\"1665\",\"death\":\"1730\",\"sex\":\"male\",\"status\":\"dead\",\"houseId\":\"house-gwlannor\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-gwlannor/peran-gwlannor-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"maelric-gwlannor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gwlannor--maelric-gwlannor\",\"name\":\"Maelric Gwlannor\"},{\"personId\":\"partner-maelric-gwlannor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gwlannor--partner-maelric-gwlannor\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-peran-gwlannor\",\"type\":\"marriage\",\"status\":\"ended\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gwlannor--partner-peran-gwlannor\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"saithor-gwlannor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gwlannor--saithor-gwlannor\",\"name\":\"Saithor Gwlannor\"},{\"personId\":\"gwaedeth-gwlannor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gwlannor--gwaedeth-gwlannor\",\"name\":\"Gwaedeth Gwlannor\"},{\"personId\":\"avelyn-gwlannor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gwlannor--avelyn-gwlannor\",\"name\":\"Avelyn Gwlannor\"},{\"personId\":\"dyrian-gwlannor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gwlannor--dyrian-gwlannor\",\"name\":\"Dyrian Gwlannor\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "maelric-gwlannor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gwlannor--maelric-gwlannor",
+            "name": "Maelric Gwlannor"
+          },
+          {
+            "personId": "partner-maelric-gwlannor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gwlannor--partner-maelric-gwlannor",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-peran-gwlannor",
+            "type": "marriage",
+            "status": "ended",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gwlannor--partner-peran-gwlannor",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "saithor-gwlannor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gwlannor--saithor-gwlannor",
+            "name": "Saithor Gwlannor"
+          },
+          {
+            "personId": "gwaedeth-gwlannor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gwlannor--gwaedeth-gwlannor",
+            "name": "Gwaedeth Gwlannor"
+          },
+          {
+            "personId": "avelyn-gwlannor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gwlannor--avelyn-gwlannor",
+            "name": "Avelyn Gwlannor"
+          },
+          {
+            "personId": "dyrian-gwlannor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gwlannor--dyrian-gwlannor",
+            "name": "Dyrian Gwlannor"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-gwlannor--peran-gwlannor",
+    "gender": "male",
+    "age": 65
+  }
+}

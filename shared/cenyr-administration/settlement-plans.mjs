@@ -1,4 +1,6 @@
 import { geographicKey } from '../world-directory/geographic-key.mjs';
+import { officePlaceKey } from './local-offices.mjs';
+import { recordedLocalOffice } from './local-authority.mjs';
 import { officeIcon } from './office-icons.mjs';
 import { prepareOfficePlan } from './office-plan-assembly.mjs';
 import { LEHENSWARTE_ID } from './lehenswarte-plan.mjs';
@@ -8,7 +10,7 @@ import { settlementOfficeStaff } from './settlement-office-staff.mjs';
 export function buildSettlementOfficePlans(house, definition, appointments = new Map(), { head, standing = new Map() } = {}) {
   const { id, place, type, kind, government, council, garrison } = definition;
   const settlement = { name: place, type, kind };
-  const departmentId = role => `ortsamt-${geographicKey(place)}--${role}`;
+  const departmentId = role => `ortsamt-${officePlaceKey(place)}--${role}`;
   const branchPost = (slot, incumbent) => ({
     ...slot, ...incumbent,
     icon: slot.icon, jurisdiction: slot.jurisdiction,
@@ -51,10 +53,14 @@ export function buildSettlementPlans(house, plans, appointments) {
   const parent = plans[LEHENSWARTE_ID];
   if (!parent) return {};
   const standing = new Map(Object.values(plans).flatMap(plan => plan.slots.map(slot => [slot.key, slot])));
+  const mayors = new Map([...(house.contacts || []), ...(house.fiefContacts || [])]
+    .filter(contact => !contact.scope && recordedLocalOffice(contact.title) === 'buergermeister')
+    .map(contact => [officePlaceKey(contact.seat), contact]));
   const result = {};
   for (const head of parent.slots) {
     if (!head.authority || geographicKey(head.place) === geographicKey(house.governmentSeat)) continue;
-    const definition = settlementDefinition({ name: head.place, type: head.authority.type }, { authority: head.authority });
+    const mayor = head.authority.role === 'lehenswart' ? mayors.get(officePlaceKey(head.place)) : undefined;
+    const definition = settlementDefinition({ name: head.place, type: head.authority.type }, { authority: head.authority, mayor });
     if (!definition) continue;
     head.department = definition.id;
     Object.assign(result, buildSettlementOfficePlans(house, definition, appointments, { head, standing }));

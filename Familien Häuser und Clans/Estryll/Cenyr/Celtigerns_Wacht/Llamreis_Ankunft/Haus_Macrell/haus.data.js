@@ -85,7 +85,7 @@ window.HAEUSER_DATA = {
   },
   "images": {
     "haus-wappen": {
-      "src": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Macrell/macrell-emblem.jpeg",
+      "src": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Macrell/macrell-emblem-v2.png",
       "alt": "Wappen von Haus Macrell",
       "format": "square"
     },
@@ -132,21 +132,21 @@ window.HAEUSER_DATA = {
         "group": "Überlieferte Familienmitglieder",
         "role": "Familienmitglied",
         "name": "Morcant Macrell",
-        "description": "Morcant ist als Angehöriger des Hauses Macrell überliefert. Ein Amt und seine genaue Stellung in der Familienlinie sind offen.",
+        "description": "Morcant ist Madocs Vater und Nerys’ Großvater. Sein genaues Amt im Haus Macrell ist offen.",
         "imageKey": "haus-figur-1"
       },
       {
         "group": "Überlieferte Familienmitglieder",
         "role": "Familienmitglied",
         "name": "Madoc Macrell",
-        "description": "Madoc ist als Angehöriger des Hauses Macrell überliefert. Die Vorlage zeigt ihn mit einer Seekarte an Bord.",
+        "description": "Madoc ist Morcants Sohn und Nerys’ Vater. Die Vorlage zeigt ihn mit einer Seekarte an Bord.",
         "imageKey": "haus-figur-2"
       },
       {
         "group": "Überlieferte Familienmitglieder",
         "role": "An Bord von Arian Saethwyr",
         "name": "Nerys Macrell",
-        "description": "Nerys wird Arians Schiff zugeordnet. Arian Saethwyr ist die Kapitänin des bestehenden Schiffskommandos. Nerys’ genauer Bordposten ist offen.",
+        "description": "Nerys ist Madocs Tochter und Morcants Enkelin. Sie ist an Bord von Kapitänin Arian Saethwyrs Schiff. Ihr genauer Bordposten ist offen.",
         "imageKey": "haus-figur-3"
       }
     ],

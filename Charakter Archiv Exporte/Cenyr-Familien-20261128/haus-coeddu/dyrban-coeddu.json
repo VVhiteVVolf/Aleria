@@ -1,0 +1,137 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-coeddu/dyrban-coeddu.json",
+  "character": {
+    "name": "Dyrban Coeddu",
+    "title": "Waffenknecht der Draig · 1720 gefallen",
+    "fraktion": "Haus Coeddu",
+    "role": "",
+    "status": "dead",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-coeddu/dyrban-coeddu-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-coeddu/dyrban-coeddu-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-coeddu--dyrban-coeddu"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-coeddu--dyrban-coeddu",
+      "sex": "male",
+      "status": "dead",
+      "birth": "1668",
+      "death": "1720",
+      "houseId": "house-coeddu",
+      "houseName": "Haus Coeddu",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-coeddu",
+          "personId": "dyrban-coeddu",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-coeddu&mode=view&person=dyrban-coeddu",
+          "fingerprint": "{\"name\":\"Dyrban Coeddu\",\"title\":\"Waffenknecht der Draig · 1720 gefallen\",\"birth\":\"1668\",\"death\":\"1720\",\"sex\":\"male\",\"status\":\"dead\",\"houseId\":\"house-coeddu\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-coeddu/dyrban-coeddu-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"haus-coeddu-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-coeddu--haus-coeddu-gruender\",\"name\":\"Unbekannter Gründer\"},{\"personId\":\"haus-coeddu-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-coeddu--haus-coeddu-gruenderin\",\"name\":\"Unbekannte Gründerin\"}],\"partners\":[{\"personId\":\"partner-dyrban-coeddu\",\"type\":\"marriage\",\"status\":\"ended\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-coeddu--partner-dyrban-coeddu\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"maelyr-coeddu\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-coeddu--maelyr-coeddu\",\"name\":\"Maelyr Coeddu\"},{\"personId\":\"neddban-coeddu\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-coeddu--neddban-coeddu\",\"name\":\"Neddban Coeddu\"},{\"personId\":\"perdin-coeddu\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-coeddu--perdin-coeddu\",\"name\":\"Perdin Coeddu\"},{\"personId\":\"firan-coeddu\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-coeddu--firan-coeddu\",\"name\":\"Firan Coeddu\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "haus-coeddu-gruender",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-coeddu--haus-coeddu-gruender",
+            "name": "Unbekannter Gründer"
+          },
+          {
+            "personId": "haus-coeddu-gruenderin",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-coeddu--haus-coeddu-gruenderin",
+            "name": "Unbekannte Gründerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-dyrban-coeddu",
+            "type": "marriage",
+            "status": "ended",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-coeddu--partner-dyrban-coeddu",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "maelyr-coeddu",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-coeddu--maelyr-coeddu",
+            "name": "Maelyr Coeddu"
+          },
+          {
+            "personId": "neddban-coeddu",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-coeddu--neddban-coeddu",
+            "name": "Neddban Coeddu"
+          },
+          {
+            "personId": "perdin-coeddu",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-coeddu--perdin-coeddu",
+            "name": "Perdin Coeddu"
+          },
+          {
+            "personId": "firan-coeddu",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-coeddu--firan-coeddu",
+            "name": "Firan Coeddu"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-coeddu--dyrban-coeddu",
+    "gender": "male",
+    "age": 52
+  }
+}

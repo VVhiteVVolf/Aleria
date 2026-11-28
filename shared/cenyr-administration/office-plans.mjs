@@ -10,7 +10,7 @@ import { buildCourtDepartments } from './court-departments.mjs';
 import { prepareOfficePlan } from './office-plan-assembly.mjs';
 import { buildRegionalChurchPlan } from './regional-church-plan.mjs';
 import { countyOfficeDefinition } from './county-office-plans.mjs';
-import { localOfficeSection } from './local-offices.mjs';
+import { localOfficeSection, officePlaceKey } from './local-offices.mjs';
 import { buildLehenswartePlan, LEHENSWARTE_ID } from './lehenswarte-plan.mjs';
 import { CENYR_MARSHAL_DUTY, FLOTILLA_ROLE, RETIRED_WATCH_MARSHAL, SEA_CAPTAIN_ROLE,
   repeatableNavalPost, watchSection, watchServiceSection } from './military-organization.mjs';
@@ -200,7 +200,7 @@ const civilSections = {
     ])),
     localOfficeSection('finanzen', house.places),
     { title: 'Örtliche Abgabenstellen', icon: 'money', slots: house.places.map(({ name, type }) => {
-      const id = geographicKey(name);
+      const id = officePlaceKey(name);
       const title = type === 'Hafensiedlung' ? 'Hafenzöllner' : 'Abgabenwart';
       return { id: `rente-${id}`, title, templateId: `r-${geographicKey(title)}`, site: `finanzen/rentmeister-${id}`,
         description: 'Führt die örtlichen Abgabenbelege und liefert sie an das Rentamt.' };

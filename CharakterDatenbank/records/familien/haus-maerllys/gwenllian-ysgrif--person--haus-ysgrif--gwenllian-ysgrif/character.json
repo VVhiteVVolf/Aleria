@@ -78,6 +78,7 @@
       "collection": "characters",
       "documentId": "person--haus-ysgrif--gwenllian-ysgrif",
       "documentIds": [
+        "person--haus-ysgrif--gwenllian-ysgrif",
         "person--haus-ysgrif--gwenllian-ysgrif"
       ],
       "documents": [
@@ -85,6 +86,10 @@
           "documentId": "person--haus-ysgrif--gwenllian-ysgrif",
           "createdAt": "2026-11-08T16:10:00.000Z",
           "updatedAt": "2026-11-08T16:10:00.000Z"
+        },
+        {
+          "documentId": "person--haus-ysgrif--gwenllian-ysgrif",
+          "createdAt": ""
         }
       ]
     },
@@ -106,13 +111,14 @@
   },
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
-    "sourceArchive": "Charakter Archiv Exporte/Gwniwr-Maerllys/haus-maerllys/gwenllian-ysgrif.json",
-    "sourceExportedAt": "2026-11-08T16:10:00.000Z",
+    "sourceArchive": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-ysgrif/gwenllian-ysgrif-standard.json",
+    "sourceExportedAt": "2026-11-28T16:00:00.000Z",
     "sourceUpdatedAt": "2026-11-08T16:10:00.000Z",
     "sourceDocumentIds": [
+      "person--haus-ysgrif--gwenllian-ysgrif",
       "person--haus-ysgrif--gwenllian-ysgrif"
     ],
-    "contentHash": "e23a5ee199c7956d7e6949ab09845947aec5ed7030da7fa1d7254839e7e4d212"
+    "contentHash": "c69fb62b4fbc3676e44bc59c60fa9949bedd637d34f47f0d5277b57c893c325d"
   },
   "local": {
     "notes": "",
@@ -284,11 +290,27 @@
         "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
         "title": "An Haus Maerllys verheiratete Ysgrif",
         "updatedAt": "2026-11-08T16:10:00.000Z"
+      },
+      {
+        "id": "person--haus-ysgrif--gwenllian-ysgrif",
+        "name": "Gwenllian Ysgrif",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-maerllys/gwenllian-ysgrif.png",
+            "emotes": [],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:00.000Z"
+          }
+        ],
+        "imageSetSchemaVersion": 1,
+        "activeImageSetId": "standard"
       }
     ]
   },
   "character": {
-    "activeImageSetId": "",
+    "activeImageSetId": "standard",
     "age": 72,
     "aliases": [],
     "archived": false,
@@ -433,8 +455,17 @@
     "identity": {
       "worldPersonId": "person--haus-ysgrif--gwenllian-ysgrif"
     },
-    "imageSetSchemaVersion": 0,
-    "imageSets": [],
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-maerllys/gwenllian-ysgrif.png",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
     "imageSetsOverride": false,
     "name": "Gwenllian Ysgrif",
     "origin": "",

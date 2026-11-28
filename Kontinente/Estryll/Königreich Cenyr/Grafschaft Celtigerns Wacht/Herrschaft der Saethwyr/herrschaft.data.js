@@ -34,19 +34,19 @@
       }),
       data.family("Macrell", {
         familyId: "haus-macrell", housePage: "kleinehaeuser.html",
-        imageSrc: `${houseRoot}/Ritterliche/Macrell/macrell-emblem.jpeg`,
+        imageSrc: `${houseRoot}/Ritterliche/Macrell/macrell-emblem-v2.png`,
         rank: "Einfache Ritterfamilie",
       }),
     ]),
     data.familySection("Bürgerliche Familien", [
       data.family("Penwaig", {
         familyId: "haus-penwaig", housePage: "kleinehaeuser.html",
-        imageSrc: `${houseRoot}/Bürgerliche/Gwynthor/Penwaig/penwaig-emblem.jpeg`,
+        imageSrc: `${houseRoot}/Bürgerliche/Gwynthor/Penwaig/penwaig-emblem-v2.png`,
         rank: "Bürgerliche Familie",
       }),
       data.family("Hwylbren", {
         familyId: "haus-hwylbren", housePage: "kleinehaeuser.html",
-        imageSrc: `${houseRoot}/Bürgerliche/Gwynthor/Hwylbren/hwylbren-emblem.jpeg`,
+        imageSrc: `${houseRoot}/Bürgerliche/Gwynthor/Hwylbren/hwylbren-emblem-v2.png`,
         rank: "Bürgerliche Familie",
       }),
     ]),
@@ -74,9 +74,7 @@
         imageSrc: `${portraitRoot}/haus-saethwyr/morwenna-gwyvern.jpg`,
         familyId: "haus-saethwyr",
       }),
-      data.person("Schatten des Ritterfürsten", "Arawn", {
-        imageSrc: "https://i.imgur.com/7yB9PR6.png",
-      }),
+      data.person("Schatten des Ritterfürsten", "...", { note: "Zuvor war Arawn im Amt." }),
       data.person("Herold des Ritterfürsten", "Anwyll Saethwyr", {
         imageSrc: `${portraitRoot}/haus-saethwyr/anwyll-saethwyr.jpg`,
         familyId: "haus-saethwyr",
@@ -98,10 +96,10 @@
 
   const vassalGroups = Object.freeze([
     data.personGroup("Vasallen und Amtsträger", [
-      data.person("Vasall", "...", { seat: "Tŵr Gwaunhir" }),
+      data.person("Lehenswart", "...", { seat: "Caer Gwaunhir" }),
       data.person("Vasall", "...", { seat: "Morfaen" }),
-      data.person("Lehenswartin", "Gwenhwyfar Chwedonol", {
-        imageSrc: `${portraitRoot}/haus-chwedlonol/gwenhwyfar-chwedlonol.jpg`,
+      data.person("Lehenswartin", "Morgaine Chwedonol", {
+        imageSrc: `${portraitRoot}/haus-chwedlonol/morgaine-chwedlonol.jpg`,
         familyId: "haus-chwedlonol",
         seat: "Glastraeth",
       }),
@@ -126,7 +124,7 @@
         Object.freeze({
           title: "Siedlungen und Orte",
           places: Object.freeze([
-            data.place("Tŵr Gwaunhir", "Turm", "Turm.png"),
+            data.place("Caer Gwaunhir", "Burgsiedlung", "Burgsiedlung.png"),
             data.place("Morfaen", "Hafensiedlung", "Hafensiedlung.png"),
             data.place("Glastraeth", "Hafensiedlung", "Hafensiedlung.png"),
             data.place("Llysfael", "Bauernsiedlung", "Bauernsiedlung.png"),

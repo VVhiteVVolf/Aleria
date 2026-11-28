@@ -1,15 +1,15 @@
 {
   "type": "aleria-character",
   "version": 1,
-  "exportedAt": "2026-11-27T18:12:03Z",
+  "exportedAt": "2026-11-27T20:36:45Z",
   "sourcePath": "Charakter Archiv Exporte/Celtigerns Wacht Familien/goronvy-caws.json",
   "character": {
     "id": "person--haus-caws--goronvy-caws",
     "name": "Goronvy Caws",
-    "title": "Familienoberhaupt · Käsemeister",
+    "title": "Familienoberhaupt · Käsemeister · Bürgermeister von Gwaulwyn",
     "gender": "male",
     "portrait": "../Stammbäume/assets/images/portraits/haus-caws/goronvy-caws.jpeg",
-    "bio": "Goronvy Caws führt die Familie und ist Käsemeister. Bedwyr und Morys sind seine Söhne, Eirwyn ist seine Enkelin.",
+    "bio": "Goronvy Caws führt die Familie, ist Käsemeister und amtiert als Bürgermeister von Gwaulwyn. Bedwyr und Morys sind seine Söhne, Eirwyn ist seine Enkelin.",
     "biography": {
       "schema": "aleria.biography-module",
       "schemaVersion": 1,
@@ -25,13 +25,13 @@
         },
         {
           "label": "Einordnung",
-          "value": "Familienoberhaupt · Käsemeister"
+          "value": "Familienoberhaupt · Käsemeister · Bürgermeister von Gwaulwyn"
         }
       ],
       "biography": {
         "portrait": "../Stammbäume/assets/images/portraits/haus-caws/goronvy-caws.jpeg",
-        "biographyTitle": "Familienoberhaupt · Käsemeister",
-        "biographyText": "Goronvy Caws führt die Familie und ist Käsemeister. Bedwyr und Morys sind seine Söhne, Eirwyn ist seine Enkelin.",
+        "biographyTitle": "Familienoberhaupt · Käsemeister · Bürgermeister von Gwaulwyn",
+        "biographyText": "Goronvy Caws führt die Familie, ist Käsemeister und amtiert als Bürgermeister von Gwaulwyn. Bedwyr und Morys sind seine Söhne, Eirwyn ist seine Enkelin.",
         "documentsTitle": "Stammbaum",
         "documents": [
           {

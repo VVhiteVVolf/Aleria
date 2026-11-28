@@ -20527,7 +20527,7 @@ window.KONTINENTE_REGISTRY = [
     type: "Grafschaft",
     page: "Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht/Grafschaft Celtigerns Wacht.html",
     data: "Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht/grafschaft.data.js?v=20261127-dienstfamilien",
-    contentSource: "Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht/celtigerns-wacht-grafschaft.inline-export.json?v=camruisge-20261124",
+    contentSource: "Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht/celtigerns-wacht-grafschaft.inline-export.json?v=gwaunhir-20261128",
     contentPolicy: {
       blockedLinkHosts: ["animexx.de"],
       linkReplacements: {

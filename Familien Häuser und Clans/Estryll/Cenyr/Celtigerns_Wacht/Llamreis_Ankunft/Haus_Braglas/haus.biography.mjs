@@ -8,7 +8,7 @@ export const HOUSE_BIOGRAPHY = {
   "imageWidth": 38,
   "imageSquare": false,
   "imageTall": true,
-  "description": "Die Braglas sind eine kleine Bürgerfamilie in Gwynthor. Ihre bekannte Überlieferung beginnt mit Ifor und Morfydd und verzweigt sich in Cadfans Hauptlinie und Bryns Familie. Das Zeichen zeigt ein Fass zwischen Ähren; ein bestimmter Familienbetrieb ist bisher nicht festgelegt.",
+  "description": "Wohlhabendes Gwynthorer Böttcherhaus. Die Braglas fertigen Fässer und andere Transportgebinde für Handel und Lagerhaltung.",
   "quote": "",
   "quoteBy": "",
   "commentSequence": [],
@@ -44,11 +44,11 @@ export const HOUSE_BIOGRAPHY = {
     "connectionPortraitHeight": 80,
     "connectionTextOffset": 0,
     "biographyTitle": "Über das Haus",
-    "biographyText": "Die Braglas sind eine kleine Bürgerfamilie in Gwynthor. Ihre bekannte Überlieferung beginnt mit Ifor und Morfydd und verzweigt sich in Cadfans Hauptlinie und Bryns Familie. Das Zeichen zeigt ein Fass zwischen Ähren; ein bestimmter Familienbetrieb ist bisher nicht festgelegt.",
+    "biographyText": "Wohlhabendes Gwynthorer Böttcherhaus. Die Braglas fertigen Fässer und andere Transportgebinde für Handel und Lagerhaltung.",
     "abilitiesTitle": "Einfluss und Aufgaben",
     "abilities": [],
     "historyTitle": "Geschichte",
-    "historyText": "Cadfan und Tegwen sind die Eltern Geraints, Emyrs und Nerys’. Cadfans Bruder Bryn heiratete Anwen Aelmor; ihre Söhne heißen Madoc und Iestyn. Meurig blieb unverheiratet und kinderlos. Elens wegverheiratete Linie ist ohne bekanntes Zielhaus überliefert.",
+    "historyText": "Die wohlhabenden Braglas fertigen Fässer und andere Transportgebinde. Neben Ifors Linie arbeitet die Familie seines Bruders Iwrban in der Böttcherei. Oenban führt den Haushalt mit fünf Töchtern. Thaleth betreut Reifung und Gebinde.",
     "worksTitle": "Prägende Ereignisse",
     "works": [],
     "extraSections": [
@@ -56,7 +56,13 @@ export const HOUSE_BIOGRAPHY = {
         "position": "afterWorks",
         "mode": "text",
         "title": "Werte und Stellung",
-        "text": "Die jüngeren Angehörigen sind unverheiratet; ihre weiteren Lebenswege bleiben offen. Beruf, Hausbesitz und Motto sind noch nicht belegt."
+        "text": "Wohlhabendes Gwynthorer Böttcherhaus. Die Braglas fertigen Fässer und andere Transportgebinde für Handel und Lagerhaltung."
+      },
+      {
+        "position": "afterWorks",
+        "mode": "text",
+        "title": "Besitz und Lebensgrundlage",
+        "text": "Wohlhabendes Gwynthorer Böttcherhaus. Die Braglas fertigen Fässer und andere Transportgebinde für Handel und Lagerhaltung."
       },
       {
         "position": "afterWorks",

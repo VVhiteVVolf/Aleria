@@ -32,7 +32,7 @@
           "Herrschaft der Gafyr"
         ],
         "url": "",
-        "fingerprint": "{\"name\":\"Luned Gofal\",\"title\":\"Oberste Zofe des Hauses Gafyr\",\"birth\":\"\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-gofal\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-gofal/luned-gofal.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[]}}",
+        "fingerprint": "{\"name\":\"Luned Gofal\",\"title\":\"Oberste Zofe des Hauses Gafyr\",\"birth\":\"1667?\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-gofal\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-gofal/luned-gofal.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"planung-gofal-luneds-vater\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gofal--planung-gofal-luneds-vater\",\"name\":\"Ellar Gofal\"},{\"personId\":\"partner-planung-gofal-luneds-vater\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gofal--partner-planung-gofal-luneds-vater\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[],\"children\":[]}}",
         "score": 1000
       }
     ],
@@ -79,7 +79,7 @@
     "sourceDocumentIds": [
       "person--haus-gofal--luned-gofal"
     ],
-    "contentHash": "09ec037995f5617a8313dbfe55b7f1eeecaa087a3f97e7eb74776fb381cee485"
+    "contentHash": "cd38a876772bd4458cb56af6cdbb3223ee467cb098be5dbf10f7d605edd7c8d0"
   },
   "local": {
     "notes": "",
@@ -185,7 +185,7 @@
       "worldPersonId": "person--haus-gofal--luned-gofal",
       "sex": "female",
       "status": "alive",
-      "birth": "",
+      "birth": "1667?",
       "death": "",
       "houseId": "house-gofal",
       "houseName": "Familie Gofal",
@@ -201,11 +201,28 @@
           "importedAt": "2026-11-27T18:12:03Z",
           "lastSyncedAt": "2026-11-27T18:12:03Z",
           "url": "",
-          "fingerprint": "{\"name\":\"Luned Gofal\",\"title\":\"Oberste Zofe des Hauses Gafyr\",\"birth\":\"\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-gofal\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-gofal/luned-gofal.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[]}}"
+          "fingerprint": "{\"name\":\"Luned Gofal\",\"title\":\"Oberste Zofe des Hauses Gafyr\",\"birth\":\"1667?\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-gofal\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-gofal/luned-gofal.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"planung-gofal-luneds-vater\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gofal--planung-gofal-luneds-vater\",\"name\":\"Ellar Gofal\"},{\"personId\":\"partner-planung-gofal-luneds-vater\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gofal--partner-planung-gofal-luneds-vater\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[],\"children\":[]}}"
         }
       ],
       "relationships": {
-        "parents": [],
+        "parents": [
+          {
+            "personId": "planung-gofal-luneds-vater",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gofal--planung-gofal-luneds-vater",
+            "name": "Ellar Gofal"
+          },
+          {
+            "personId": "partner-planung-gofal-luneds-vater",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gofal--partner-planung-gofal-luneds-vater",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
         "partners": [],
         "children": []
       }

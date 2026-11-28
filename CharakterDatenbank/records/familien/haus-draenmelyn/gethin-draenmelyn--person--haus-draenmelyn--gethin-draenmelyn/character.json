@@ -51,6 +51,7 @@
       "collection": "characters",
       "documentId": "person--haus-draenmelyn--gethin-draenmelyn",
       "documentIds": [
+        "person--haus-draenmelyn--gethin-draenmelyn",
         "person--haus-draenmelyn--gethin-draenmelyn"
       ],
       "documents": [
@@ -58,6 +59,10 @@
           "documentId": "person--haus-draenmelyn--gethin-draenmelyn",
           "createdAt": "2026-09-03T23:48:47.043Z",
           "updatedAt": "2026-09-03T23:48:47.043Z"
+        },
+        {
+          "documentId": "person--haus-draenmelyn--gethin-draenmelyn",
+          "createdAt": ""
         }
       ]
     },
@@ -73,13 +78,14 @@
   },
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
-    "sourceArchive": "Charakter Archiv Exporte/aleria-charakterarchiv-2026-09-04-01-59-49.json",
-    "sourceExportedAt": "2026-10-12T22:24:41.567Z",
+    "sourceArchive": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-draenmelyn/gethin-draenmelyn-standard.json",
+    "sourceExportedAt": "2026-11-28T16:00:00.000Z",
     "sourceUpdatedAt": "2026-09-03T23:48:47.043Z",
     "sourceDocumentIds": [
+      "person--haus-draenmelyn--gethin-draenmelyn",
       "person--haus-draenmelyn--gethin-draenmelyn"
     ],
-    "contentHash": "33098b11ebcc2b01ae58a930356937f9859750ad40e6abdd55c46a75b0a53cee"
+    "contentHash": "535e93bd03ba39ff64562ab8c207f235e31609e2a9c996788a797b7159f9b189"
   },
   "local": {
     "notes": "",
@@ -166,11 +172,27 @@
         "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
         "title": "Junger Bediensteter des Hauses Draig",
         "updatedAt": "2026-09-03T23:48:47.043Z"
+      },
+      {
+        "id": "person--haus-draenmelyn--gethin-draenmelyn",
+        "name": "Gethin Draenmelyn",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "https://i.imgur.com/IEHF8TV.png",
+            "emotes": [],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:00.000Z"
+          }
+        ],
+        "imageSetSchemaVersion": 1,
+        "activeImageSetId": "standard"
       }
     ]
   },
   "character": {
-    "activeImageSetId": "",
+    "activeImageSetId": "standard",
     "aliases": [],
     "archived": false,
     "bio": "",
@@ -230,8 +252,17 @@
     "identity": {
       "worldPersonId": "person--haus-draenmelyn--gethin-draenmelyn"
     },
-    "imageSets": [],
-    "imageSetSchemaVersion": 0,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "https://i.imgur.com/IEHF8TV.png",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "imageSetSchemaVersion": 1,
     "imageSetsOverride": false,
     "inventory": null,
     "name": "Gethin Draenmelyn",

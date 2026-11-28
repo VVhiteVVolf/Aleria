@@ -32,7 +32,7 @@
           "Herrschaft der Saethwyr"
         ],
         "url": "",
-        "fingerprint": "{\"name\":\"Madoc Macrell\",\"title\":\"\",\"birth\":\"\",\"death\":\"\",\"sex\":\"male\",\"status\":\"unknown\",\"houseId\":\"house-macrell\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-macrell/madoc-macrell.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[]}}",
+        "fingerprint": "{\"name\":\"Madoc Macrell\",\"title\":\"\",\"birth\":\"1687?\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-macrell\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-macrell/madoc-macrell.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"morcant-macrell\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-macrell--morcant-macrell\",\"name\":\"Morcant Macrell\"}],\"partners\":[{\"personId\":\"partner-madoc-macrell\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-macrell--partner-madoc-macrell\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"planung-macrell-nerys-aelterer-bruder\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-macrell--planung-macrell-nerys-aelterer-bruder\",\"name\":\"Abaelar Macrell\"},{\"personId\":\"nerys-macrell\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-macrell--nerys-macrell\",\"name\":\"Nerys Macrell\"},{\"personId\":\"planung-macrell-nerys-mittlere-schwester\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-macrell--planung-macrell-nerys-mittlere-schwester\",\"name\":\"Rheweth Macrell\"},{\"personId\":\"planung-macrell-nerys-bruder\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-macrell--planung-macrell-nerys-bruder\",\"name\":\"Helyr Macrell\"},{\"personId\":\"planung-macrell-nerys-schwester\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-macrell--planung-macrell-nerys-schwester\",\"name\":\"Sairella Macrell\"}]}}",
         "score": 1000
       }
     ],
@@ -74,12 +74,12 @@
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
     "sourceArchive": "Charakter Archiv Exporte/Celtigerns Wacht Familien/madoc-macrell.json",
-    "sourceExportedAt": "2026-11-27T18:12:03Z",
+    "sourceExportedAt": "2026-11-27T21:13:02Z",
     "sourceUpdatedAt": "",
     "sourceDocumentIds": [
       "person--haus-macrell--madoc-macrell"
     ],
-    "contentHash": "758643d80311f5cc5e182c7936cc9aba97397f4597f918604aa93a4e9dfc74d7"
+    "contentHash": "c9f8784bf339572c8cd00640f87258e8fc9212b9e6589284567c42ae9ac67213"
   },
   "local": {
     "notes": "",
@@ -96,7 +96,7 @@
         "title": "",
         "gender": "male",
         "portrait": "../Stammbäume/assets/images/portraits/haus-macrell/madoc-macrell.jpeg",
-        "bio": "Madoc ist als Angehöriger des Hauses Macrell überliefert. Die Vorlage zeigt ihn mit einer Seekarte an Bord.",
+        "bio": "Madoc ist Morcants Sohn und Nerys’ Vater. Die Vorlage zeigt ihn mit einer Seekarte an Bord.",
         "biography": {
           "schema": "aleria.biography-module",
           "schemaVersion": 1,
@@ -114,7 +114,7 @@
           "biography": {
             "portrait": "../Stammbäume/assets/images/portraits/haus-macrell/madoc-macrell.jpeg",
             "biographyTitle": "Biografie",
-            "biographyText": "Madoc ist als Angehöriger des Hauses Macrell überliefert. Die Vorlage zeigt ihn mit einer Seekarte an Bord.",
+            "biographyText": "Madoc ist Morcants Sohn und Nerys’ Vater. Die Vorlage zeigt ihn mit einer Seekarte an Bord.",
             "documentsTitle": "Stammbaum",
             "documents": [
               {
@@ -141,7 +141,7 @@
     "title": "",
     "gender": "male",
     "portrait": "../Stammbäume/assets/images/portraits/haus-macrell/madoc-macrell.jpeg",
-    "bio": "Madoc ist als Angehöriger des Hauses Macrell überliefert. Die Vorlage zeigt ihn mit einer Seekarte an Bord.",
+    "bio": "Madoc ist Morcants Sohn und Nerys’ Vater. Die Vorlage zeigt ihn mit einer Seekarte an Bord.",
     "biography": {
       "schema": "aleria.biography-module",
       "schemaVersion": 1,
@@ -159,7 +159,7 @@
       "biography": {
         "portrait": "../Stammbäume/assets/images/portraits/haus-macrell/madoc-macrell.jpeg",
         "biographyTitle": "Biografie",
-        "biographyText": "Madoc ist als Angehöriger des Hauses Macrell überliefert. Die Vorlage zeigt ihn mit einer Seekarte an Bord.",
+        "biographyText": "Madoc ist Morcants Sohn und Nerys’ Vater. Die Vorlage zeigt ihn mit einer Seekarte an Bord.",
         "documentsTitle": "Stammbaum",
         "documents": [
           {
@@ -176,8 +176,8 @@
     "genealogy": {
       "worldPersonId": "person--haus-macrell--madoc-macrell",
       "sex": "male",
-      "status": "unknown",
-      "birth": "",
+      "status": "alive",
+      "birth": "1687?",
       "death": "",
       "houseId": "house-macrell",
       "houseName": "Haus Macrell",
@@ -190,16 +190,75 @@
           "personId": "madoc-macrell",
           "releaseId": "",
           "publishedAt": "",
-          "importedAt": "2026-11-27T18:12:03Z",
-          "lastSyncedAt": "2026-11-27T18:12:03Z",
+          "importedAt": "2026-11-27T21:13:02Z",
+          "lastSyncedAt": "2026-11-27T21:13:02Z",
           "url": "",
-          "fingerprint": "{\"name\":\"Madoc Macrell\",\"title\":\"\",\"birth\":\"\",\"death\":\"\",\"sex\":\"male\",\"status\":\"unknown\",\"houseId\":\"house-macrell\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-macrell/madoc-macrell.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[]}}"
+          "fingerprint": "{\"name\":\"Madoc Macrell\",\"title\":\"\",\"birth\":\"1687?\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-macrell\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-macrell/madoc-macrell.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"morcant-macrell\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-macrell--morcant-macrell\",\"name\":\"Morcant Macrell\"}],\"partners\":[{\"personId\":\"partner-madoc-macrell\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-macrell--partner-madoc-macrell\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"planung-macrell-nerys-aelterer-bruder\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-macrell--planung-macrell-nerys-aelterer-bruder\",\"name\":\"Abaelar Macrell\"},{\"personId\":\"nerys-macrell\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-macrell--nerys-macrell\",\"name\":\"Nerys Macrell\"},{\"personId\":\"planung-macrell-nerys-mittlere-schwester\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-macrell--planung-macrell-nerys-mittlere-schwester\",\"name\":\"Rheweth Macrell\"},{\"personId\":\"planung-macrell-nerys-bruder\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-macrell--planung-macrell-nerys-bruder\",\"name\":\"Helyr Macrell\"},{\"personId\":\"planung-macrell-nerys-schwester\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-macrell--planung-macrell-nerys-schwester\",\"name\":\"Sairella Macrell\"}]}}"
         }
       ],
       "relationships": {
-        "parents": [],
-        "partners": [],
-        "children": []
+        "parents": [
+          {
+            "personId": "morcant-macrell",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-macrell--morcant-macrell",
+            "name": "Morcant Macrell"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-madoc-macrell",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-macrell--partner-madoc-macrell",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "planung-macrell-nerys-aelterer-bruder",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-macrell--planung-macrell-nerys-aelterer-bruder",
+            "name": "Abaelar Macrell"
+          },
+          {
+            "personId": "nerys-macrell",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-macrell--nerys-macrell",
+            "name": "Nerys Macrell"
+          },
+          {
+            "personId": "planung-macrell-nerys-mittlere-schwester",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-macrell--planung-macrell-nerys-mittlere-schwester",
+            "name": "Rheweth Macrell"
+          },
+          {
+            "personId": "planung-macrell-nerys-bruder",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-macrell--planung-macrell-nerys-bruder",
+            "name": "Helyr Macrell"
+          },
+          {
+            "personId": "planung-macrell-nerys-schwester",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-macrell--planung-macrell-nerys-schwester",
+            "name": "Sairella Macrell"
+          }
+        ]
       }
     },
     "archived": false,

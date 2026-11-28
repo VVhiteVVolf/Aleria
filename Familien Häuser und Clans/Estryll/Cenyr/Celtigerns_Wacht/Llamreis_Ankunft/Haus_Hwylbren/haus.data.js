@@ -85,7 +85,7 @@ window.HAEUSER_DATA = {
   },
   "images": {
     "haus-wappen": {
-      "src": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Hwylbren/hwylbren-emblem.jpeg",
+      "src": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Hwylbren/hwylbren-emblem-v2.png",
       "alt": "Wappen von Familie Hwylbren",
       "format": "square"
     },
@@ -132,21 +132,21 @@ window.HAEUSER_DATA = {
         "group": "Überlieferte Familienmitglieder",
         "role": "Familienmitglied",
         "name": "Morfudd Hwylbren",
-        "description": "Morfudd ist als Angehörige der Hwylbrens überliefert. Ihr Porträt zeigt sie bei einer Näharbeit am Segeltuch.",
+        "description": "Morfudd ist Gwrgans Mutter und Heulwens Großmutter. Ihr Porträt zeigt sie bei einer Näharbeit am Segeltuch.",
         "imageKey": "haus-figur-1"
       },
       {
         "group": "Überlieferte Familienmitglieder",
         "role": "Familienmitglied",
         "name": "Gwrgan Hwylbren",
-        "description": "Gwrgan ist als Angehöriger der Hwylbrens überliefert. Sein Porträt zeigt ihn mit einem Zirkel über dem Entwurf eines Segels.",
+        "description": "Gwrgan ist Morfudds Sohn und Heulwens Vater. Sein Porträt zeigt ihn mit einem Zirkel über dem Entwurf eines Segels.",
         "imageKey": "haus-figur-2"
       },
       {
         "group": "Überlieferte Familienmitglieder",
         "role": "Familienmitglied",
         "name": "Heulwen Hwylbren",
-        "description": "Heulwen ist als Angehörige der Hwylbrens überliefert. Ihr Porträt zeigt sie bei einer heraldischen Stickarbeit.",
+        "description": "Heulwen ist Gwrgans Tochter und Morfudds Enkelin. Ihr Porträt zeigt sie bei einer heraldischen Stickarbeit.",
         "imageKey": "haus-figur-3"
       }
     ],

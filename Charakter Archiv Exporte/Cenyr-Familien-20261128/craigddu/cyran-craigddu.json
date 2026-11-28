@@ -1,0 +1,129 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/craigddu/cyran-craigddu.json",
+  "character": {
+    "name": "Cyran Craigddu",
+    "title": "Baumeister · ehemaliger Waffenknecht der Draig",
+    "fraktion": "Haus Craigddu",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-craigddu/cyran-craigddu-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-craigddu/cyran-craigddu-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--craigddu--cyran-craigddu"
+    },
+    "genealogy": {
+      "worldPersonId": "person--craigddu--cyran-craigddu",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1683",
+      "death": "",
+      "houseId": "house-craigddu",
+      "houseName": "Haus Craigddu",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "craigddu",
+          "personId": "cyran-craigddu",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=craigddu&mode=view&person=cyran-craigddu",
+          "fingerprint": "{\"name\":\"Cyran Craigddu\",\"title\":\"Baumeister · ehemaliger Waffenknecht der Draig\",\"birth\":\"1683\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-craigddu\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-craigddu/cyran-craigddu-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"craigddu-ursprung-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--craigddu--craigddu-ursprung-gruender\",\"name\":\"Unbekannter Gründer\"},{\"personId\":\"craigddu-ursprung-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--craigddu--craigddu-ursprung-gruenderin\",\"name\":\"Unbekannte Gründerin\"}],\"partners\":[{\"personId\":\"lleira-craigddu\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--craigddu--lleira-craigddu\",\"name\":\"Lleira\"}],\"children\":[{\"personId\":\"thalwyn-craigddu\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--craigddu--thalwyn-craigddu\",\"name\":\"Thalwyn Craigddu\"},{\"personId\":\"gwaedban-craigddu\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--craigddu--gwaedban-craigddu\",\"name\":\"Gwaedban Craigddu\"},{\"personId\":\"thala-craigddu\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--craigddu--thala-craigddu\",\"name\":\"Thala Craigddu\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "craigddu-ursprung-gruender",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--craigddu--craigddu-ursprung-gruender",
+            "name": "Unbekannter Gründer"
+          },
+          {
+            "personId": "craigddu-ursprung-gruenderin",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--craigddu--craigddu-ursprung-gruenderin",
+            "name": "Unbekannte Gründerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "lleira-craigddu",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--craigddu--lleira-craigddu",
+            "name": "Lleira"
+          }
+        ],
+        "children": [
+          {
+            "personId": "thalwyn-craigddu",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--craigddu--thalwyn-craigddu",
+            "name": "Thalwyn Craigddu"
+          },
+          {
+            "personId": "gwaedban-craigddu",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--craigddu--gwaedban-craigddu",
+            "name": "Gwaedban Craigddu"
+          },
+          {
+            "personId": "thala-craigddu",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--craigddu--thala-craigddu",
+            "name": "Thala Craigddu"
+          }
+        ]
+      }
+    },
+    "id": "person--craigddu--cyran-craigddu",
+    "gender": "male",
+    "age": 57
+  }
+}

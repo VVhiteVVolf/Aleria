@@ -1,5 +1,4 @@
 /* Overflow and the full area chooser supplement the existing theme tabs. */
-.gallery-tabs { grid-template-columns: minmax(0, 1fr) auto auto; }
 .archive-tab-scroller { display: grid; grid-template-columns: minmax(0, 1fr); min-width: 0; align-items: stretch; }
 .archive-tab-scroller.has-overflow { grid-template-columns: 2rem minmax(0, 1fr) 2rem; }
 .archive-tab-scroll { padding: 0; border: 0; background: transparent; color: var(--almanach-green); font: 1.4rem 'EB Garamond', serif; cursor: pointer; }
@@ -19,11 +18,6 @@
 .archive-area-panel [aria-current="page"] { border-color: var(--almanach-green); background: var(--almanach-green-soft); }
 .gallery-tabs :is(.archive-tab-scroll, .archive-area-toggle, .archive-area-panel button):focus-visible { outline: 2px solid var(--almanach-green); outline-offset: -3px; }
 @media (max-width: 760px) {
-  .gallery-tabs { grid-template-columns: minmax(0, 1fr) auto; }
-  .archive-tab-scroller { grid-column: 1 / -1; }
-  .archive-area-toggle { min-height: 2.75rem; }
-  .gallery-tab-group-tools { justify-self: end; border-left: 0; }
-  .gallery-tab-group-tools.is-expanded { max-width: 62vw; }
   .archive-area-panel { right: 0.6rem; width: calc(100vw - 1.2rem); padding: 0.8rem; }
 }
 @media (max-width: 440px) { .archive-area-grid { grid-template-columns: 1fr; } }

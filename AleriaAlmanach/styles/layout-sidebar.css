@@ -183,6 +183,11 @@
       white-space: normal;
     }
 
+    .almanach-left-register[data-register-key="vorbereitungen"] strong {
+      font-size: 0.615rem;
+      letter-spacing: 0.01em;
+    }
+
   }
 
   @media (max-width: 1100px) {
@@ -242,6 +247,14 @@
 
     .almanach-left-register[data-register-compact] .almanach-left-register-copy small {
       display: block;
+    }
+
+    .almanach-left-register[data-register-key="vorbereitungen"] {
+      min-width: 13rem;
+    }
+
+    .almanach-left-register[data-register-key="vorbereitungen"] .almanach-left-register-copy strong {
+      font-size: 0.72rem;
     }
   }
   #main-content {

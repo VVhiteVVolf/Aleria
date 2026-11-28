@@ -97,6 +97,7 @@
       "documentIds": [
         "person--haus-maerllys--gwenora-maerllys",
         "person--haus-maerllys--gwenora-maerllys",
+        "person--haus-maerllys--gwenora-maerllys",
         "person--haus-maerllys--gwenora-maerllys"
       ],
       "documents": [
@@ -109,6 +110,10 @@
           "documentId": "person--haus-maerllys--gwenora-maerllys",
           "createdAt": "",
           "updatedAt": "2026-11-08T16:10:00.000Z"
+        },
+        {
+          "documentId": "person--haus-maerllys--gwenora-maerllys",
+          "createdAt": ""
         }
       ]
     },
@@ -136,15 +141,16 @@
   },
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
-    "sourceArchive": "Charakter Archiv Exporte/Gwniwr-Maerllys/haus-maerllys/gwenora-maerllys.json",
-    "sourceExportedAt": "2026-11-08T16:10:00.000Z",
+    "sourceArchive": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-maerllys/gwenora-maerllys-standard.json",
+    "sourceExportedAt": "2026-11-28T16:00:00.000Z",
     "sourceUpdatedAt": "2026-11-08T16:10:00.000Z",
     "sourceDocumentIds": [
       "person--haus-maerllys--gwenora-maerllys",
       "person--haus-maerllys--gwenora-maerllys",
+      "person--haus-maerllys--gwenora-maerllys",
       "person--haus-maerllys--gwenora-maerllys"
     ],
-    "contentHash": "726b403526f4c722cb8767fdb4225f5d2073dbf50c321eba3339893021848240"
+    "contentHash": "fd12486ed23f94cf322c01f35f33927fdff60ad5c274fad88bbae4deb326d12b"
   },
   "local": {
     "notes": "",
@@ -391,6 +397,22 @@
         },
         "name": "Gwenora Maerllys",
         "updatedAt": "2026-11-08T16:10:00.000Z"
+      },
+      {
+        "id": "person--haus-maerllys--gwenora-maerllys",
+        "name": "Gwenora Maerllys",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "./assets/goettliche-eleganz/portraits/gwenora-v2.png",
+            "emotes": [],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:00.000Z"
+          }
+        ],
+        "imageSetSchemaVersion": 1,
+        "activeImageSetId": "standard"
       }
     ]
   },
@@ -409,9 +431,18 @@
     "portrait": "./assets/goettliche-eleganz/portraits/gwenora-v2.png",
     "emotes": [],
     "emotesOverride": false,
-    "imageSetSchemaVersion": 0,
-    "imageSets": [],
-    "activeImageSetId": "",
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "./assets/goettliche-eleganz/portraits/gwenora-v2.png",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
     "imageSetsOverride": false,
     "identity": {
       "worldPersonId": "person--haus-maerllys--gwenora-maerllys"

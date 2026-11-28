@@ -93,8 +93,8 @@ window.HAEUSER_DATA = {
   },
   "showMotto": false,
   "sections": {
-    "overview": "Die Swyll sind eine weit verzweigte Bürgerfamilie aus Gwynthor. Ihre jüngste Generation umfasst Meredith, ihren älteren Bruder Gareth und die jüngere Schwester Rhydwen. Das Haus steht durch mehrere Ehen in enger Verbindung mit anderen Bürgerfamilien der Stadt.",
-    "history": "Emyr Swyll und Tegwen gehören zur ältesten namentlich überlieferten Generation. Unter ihren Nachkommen verbinden Eirwen und Bronwen das Haus mit Pendrwn und Maerllys. Iestyns Ehe mit Rhiannon Draenmelyn führt zu Gareth, Meredith und Rhydwen. Der Krieg hinterließ Verluste: Cadfan fiel 1719, Madryn 1720; beide hinterließen weder Ehefrau noch Kinder.",
+    "overview": "Gwynthorer Beamten- und Dienerhaus mit Schreibern, Zofen und Hofbediensteten. Unter Emyrs und Madryns Kindern reichen die Linien bis zu Merediths Generation.",
+    "history": "Emyr und Tegwen führen die ältere Hauptlinie. Ihre Kinder verbinden die Swyll mit Pendrwn, Maerllys und Draenmelyn. Cadfan fiel 1719 im Krieg. Emyrs jüngerer Bruder Madryn überlebte den Großen Krieg. Sein Zweig führt über Oeneth, Neria und Brenban bis zu deren Kindern. Rhodri, Lleucus Zwillingsbruder, lebt als reisender Fechter und Abenteurer.",
     "traditions": "Besondere Hausbräuche sind bislang nicht überliefert.",
     "knighthood": "Die Familie gehört dem bürgerlichen Stand an. Persönliche Dienststellungen einzelner Angehöriger sind in der Familienakte verzeichnet.",
     "succession": "Der aktuelle Familienkreis und die belegten Verbindungen stehen in der bestehenden Stammbaumakte. Eine nicht überlieferte Erb- oder Amtsfolge wird nicht ergänzt.",
@@ -134,9 +134,21 @@ window.HAEUSER_DATA = {
       "format": "portrait"
     },
     "hof-offices-6": {
-      "src": "../Stammbäume/https://i.imgur.com/cyJqlDG.png",
+      "src": "https://i.imgur.com/cyJqlDG.png",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-swyll&mode=view&person=rhiannon-draenmelyn",
       "alt": "Rhiannon Draenmelyn",
+      "format": "portrait"
+    },
+    "hof-offices-7": {
+      "src": "../Stammbäume/assets/images/portraits/haus-swyll/rhodri-swyll-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-swyll&mode=view&person=rhodri-swyll",
+      "alt": "Rhodri Swyll",
+      "format": "portrait"
+    },
+    "hof-offices-9": {
+      "src": "../Stammbäume/assets/images/portraits/haus-swyll/madryn-swyll-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-swyll&mode=view&person=madryn-swyll",
+      "alt": "Madryn Swyll",
       "format": "portrait"
     }
   },
@@ -204,10 +216,10 @@ window.HAEUSER_DATA = {
           },
           {
             "name": "Rhodri Swyll",
-            "role": "Lebemann des Hauses Swyll",
-            "detail": "Lebemann des Hauses Swyll",
+            "role": "Abenteurer, Degenfechter und Lebemann",
+            "detail": "Merediths Onkel und Lleucus Zwillingsbruder zieht als gewandter Abenteurer und Degenfechter umher. Carwyn und Lowri stammen aus seiner früheren Verbindung mit Morwen.",
             "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-swyll&mode=view&person=rhodri-swyll",
-            "imageKey": ""
+            "imageKey": "hof-offices-7"
           },
           {
             "name": "Morwen",
@@ -215,6 +227,13 @@ window.HAEUSER_DATA = {
             "detail": "Affäre Rhodri Swylls",
             "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-swyll&mode=view&person=morwen-affair-swyll",
             "imageKey": ""
+          },
+          {
+            "name": "Madryn Swyll",
+            "role": "Ehemaliger Kanzleiverwalter · Großonkel Merediths",
+            "detail": "Emyrs jüngerer Bruder überlebte den Großen Krieg. Im Jahr 1740 lebt er in Gwynthor und ist Vater von Oeneth, Neria und Brenban.",
+            "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-swyll&mode=view&person=madryn-swyll",
+            "imageKey": "hof-offices-9"
           }
         ]
       }
@@ -227,17 +246,10 @@ window.HAEUSER_DATA = {
     "entries": [
       {
         "group": "Prägende historische Persönlichkeiten",
-        "role": "Im Krieg gefallener Großonkel",
-        "name": "Madryn Swyll",
-        "description": "Merediths Großonkel; fiel 1720 im Krieg und hinterließ weder Ehefrau noch Kinder.",
-        "imageKey": "haus-figur-1"
-      },
-      {
-        "group": "Prägende historische Persönlichkeiten",
         "role": "Im Krieg gefallener Onkel",
         "name": "Cadfan Swyll",
         "description": "Merediths Onkel; fiel 1719 im Krieg, unverheiratet und ohne Kinder.",
-        "imageKey": "haus-figur-2"
+        "imageKey": "haus-figur-1"
       }
     ]
   },

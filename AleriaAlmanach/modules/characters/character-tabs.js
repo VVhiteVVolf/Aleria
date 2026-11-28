@@ -45,8 +45,8 @@ function loadLocalCharacterDatabaseState() {
 }
 
 async function loadLocalCharacterDirectoryState() {
-  const module = await import('./character-directory-local.mjs?v=20261124-register-search');
-  return module.createLocalCharacterDirectory();
+  const module = await import('./character-directory-local.mjs?v=20261128-register-load-v2');
+  return module.getLocalCharacterDirectory();
 }
 
 function loadCharacters() {
@@ -109,10 +109,13 @@ async function completeCanonicalCharacterRecords(records, previousRecords) {
   return result;
 }
 
-async function loadCharacterTabData() {
+async function loadCharacterTabData(localConfig = null) {
   if (_charTabsLoaded) return;
   const onlineSaved = window._fb?.loadCharTabs ? await window._fb.loadCharTabs() : null;
-  const saved = onlineSaved?.tabs ? onlineSaved : (await loadLocalCharacterDatabaseState()).database?.charTabs;
+  const packaged = onlineSaved?.tabs || localConfig?.tabs ? localConfig : await loadLocalCharacterDirectoryState()
+    .then(directory => directory.loadTabConfig()).catch(() => null);
+  const saved = onlineSaved?.tabs ? onlineSaved
+    : packaged?.tabs ? packaged : (await loadLocalCharacterDatabaseState()).database?.charTabs;
   if (saved?.tabs) {
     _charTabs = saved.tabs;
     _charTabMap = saved.map || {};
@@ -176,7 +179,7 @@ async function loadCharacterRegisterData() {
   _characters = preserveCharacterUpdatesDuringLoad(completedCharacters, previousRecords);
   _charactersLoaded = true;
 
-  await loadCharacterTabData();
+  await loadCharacterTabData(localState.database?.charTabs);
 
   renderCharSubtabs();
   renderCharGrid();

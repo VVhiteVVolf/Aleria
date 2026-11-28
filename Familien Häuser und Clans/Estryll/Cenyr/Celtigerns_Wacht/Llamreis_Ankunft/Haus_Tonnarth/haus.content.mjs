@@ -15,12 +15,12 @@ export const HOUSE_CONTENT = {
   "showMotto": false,
   "prepared": false,
   "registerPage": true,
-  "biographySourceRevision": 5,
+  "biographySourceRevision": 6,
   "biographyIntroTitle": "Über das Haus",
   "biographyHistoryTitle": "Geschichte",
   "biographySummary": {
-    "overview": "Haus Tonnarth ist eine bürgerliche Familie aus Gwynthor mit mehreren Seitenlinien. Ihre jüngste Generation gruppiert sich um Llewarch und seine Geschwister. Die Familiengeschichte berührt sowohl die Maerllys als auch das Umfeld der Krummen Kanne und der Tiefenwyrm.",
-    "history": "Idris und Lowri gehören zur ältesten bekannten Generation. Ihr Sohn Cadell ist mit Ceridwen verheiratet und Vater der Geschwister Iorwerth, Llewarch, Gwenllian, Elowen und Rhys. Cadells Bruder Madoc heiratete Rhoswen Maerllys. Aus Gareths früherer Beziehung mit Mair ging Caradog hervor.",
+    "overview": "Gwynthorer Dienerhaus. Die Tonnarth stellen seit Generationen Kammerdiener, Zofen und Bedienstete im Haushalt der Draig.",
+    "history": "Idris und Lowri gehören zur ältesten bekannten Generation. Ihr Sohn Cadell ist mit Ceridwen verheiratet und Vater der Geschwister Iorwerth, Llewarch, Gwenllian, Elowen und Rhys. Cadells Bruder Madoc heiratete Rhoswen Maerllys. Aus Gareths früherer Beziehung mit Mair ging Caradog hervor.\n\nDie Familie stellt den Draig Kammerdiener, Zofen und andere Bedienstete. Cadells Kinder sind in Hauskammer und Wäschekammer tätig. Madoc und Rhoswen haben neben Bryn, Emrys und Aled auch Nereth und Neddian.",
     "character": "Mair arbeitet als Rechnungsführerin der Krummen Kanne; Caradog führt Idwals Logbuch und unterstützt die Schriftführung der Tiefenwyrm. Diese persönlichen Aufgaben machen weder Gasthaus noch Schiff zum Besitz der Tonnarth. Ein gemeinsamer Hausbetrieb ist nicht überliefert.",
     "relations": "Madoc und Rhoswen verbinden Tonnarth mit Maerllys. Mairs späterer Lebenskreis um Aedan Dubhdarach bleibt von Gareths beendeter Beziehung getrennt."
   },
@@ -101,8 +101,8 @@ export const HOUSE_CONTENT = {
     "enemies": ""
   },
   "sections": {
-    "overview": "Haus Tonnarth ist eine bürgerliche Familie aus Gwynthor mit mehreren Seitenlinien. Ihre jüngste Generation gruppiert sich um Llewarch und seine Geschwister. Die Familiengeschichte berührt sowohl die Maerllys als auch das Umfeld der Krummen Kanne und der Tiefenwyrm.",
-    "history": "Idris und Lowri gehören zur ältesten bekannten Generation. Ihr Sohn Cadell ist mit Ceridwen verheiratet und Vater der Geschwister Iorwerth, Llewarch, Gwenllian, Elowen und Rhys. Cadells Bruder Madoc heiratete Rhoswen Maerllys. Aus Gareths früherer Beziehung mit Mair ging Caradog hervor.",
+    "overview": "Gwynthorer Dienerhaus. Die Tonnarth stellen seit Generationen Kammerdiener, Zofen und Bedienstete im Haushalt der Draig.",
+    "history": "Idris und Lowri gehören zur ältesten bekannten Generation. Ihr Sohn Cadell ist mit Ceridwen verheiratet und Vater der Geschwister Iorwerth, Llewarch, Gwenllian, Elowen und Rhys. Cadells Bruder Madoc heiratete Rhoswen Maerllys. Aus Gareths früherer Beziehung mit Mair ging Caradog hervor.\n\nDie Familie stellt den Draig Kammerdiener, Zofen und andere Bedienstete. Cadells Kinder sind in Hauskammer und Wäschekammer tätig. Madoc und Rhoswen haben neben Bryn, Emrys und Aled auch Nereth und Neddian.",
     "traditions": "Besondere Hausbräuche sind bislang nicht überliefert.",
     "knighthood": "Die Familie gehört dem bürgerlichen Stand an. Persönliche Dienststellungen einzelner Angehöriger sind in der Familienakte verzeichnet.",
     "succession": "Der aktuelle Familienkreis und die belegten Verbindungen stehen in der bestehenden Stammbaumakte. Eine nicht überlieferte Erb- oder Amtsfolge wird nicht ergänzt.",
@@ -195,7 +195,7 @@ export const HOUSE_CONTENT = {
       "familyId": "haus-tonnarth",
       "name": "Caradog Tonnarth",
       "role": "Schreiber & Adjutant der Tiefenwyrm",
-      "image": "../Stammbäume/https://i.imgur.com/LK3q0UI.png",
+      "image": "https://i.imgur.com/LK3q0UI.png",
       "detail": "Schreiber & Adjutant der Tiefenwyrm"
     }
   ],
@@ -207,12 +207,13 @@ export const HOUSE_CONTENT = {
   "currentHead": "Idris Tonnarth",
   "firstHeir": "",
   "headsNote": "Belegte Aufgaben im heutigen Familienkreis; keine erfundene historische Amtsfolge.",
-  "contentVersion": "20261024-housebio-v1",
+  "contentVersion": "20261128-familienzweige",
   "omitMilitaryProfile": true,
   "biographyManagedExternally": false,
   "illustrationCategory": "Bürgerliche Hausdarstellung",
   "biographyPreviousDefaultFingerprints": [
-    "1741:aba1b335:1a6f51bf"
+    "1741:aba1b335:1a6f51bf",
+    "3016:8715a6e4:c65bcd9a"
   ],
   "headsTitle": "Familienführung und Haushalt",
   "officesTitle": "Angehörige und Aufgaben"

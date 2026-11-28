@@ -190,8 +190,8 @@ export default [
       },
       "spionage": {
         "title": "Schatten des Ritterfürsten",
-        "name": "Arawn",
-        "portrait": "/Kontinente/modules/administration/assets/portraits/arawn.png"
+        "name": "",
+        "portrait": ""
       },
       "diplomatie": {
         "title": "Herold des Ritterfürsten",
@@ -234,8 +234,8 @@ export default [
       },
       "finanzen": {
         "title": "Kämmererin des Ritterfürsten",
-        "name": "Sorcha Wyrm",
-        "portrait": "/Stammbäume/assets/images/portraits/haus-wyrm/sorcha-cein.jpg"
+        "name": "Mabil Sgwarnog",
+        "portrait": "/Stammbäume/assets/images/portraits/haus-wyrm/mabli-swgarnog.jpg"
       },
       "spionage": {
         "title": "Schatten des Ritterfürsten",

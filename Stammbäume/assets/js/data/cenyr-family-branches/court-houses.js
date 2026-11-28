@@ -1,0 +1,142 @@
+// Members are listed as [given name, sex, birth year, work, death year].
+export const courtHouses = {
+  'haus-ysgrif': {
+    revision: 8,
+    description: 'Bürgerliches Schreiber- und Gelehrtenhaus aus Gwynthor. Idris’ Linie und der Zweig seines jüngeren Bruders Rhydeth wirken in Kanzleien und Schreibstuben.',
+    roots: ['Rhydeth'],
+    members: [
+      ['Rhydeth', 'male', 1669, 'Schreiber und Lehrer der Schreibkunst', 1731],
+      ['Abaelban', 'male', 1695, 'Kanzleigelehrter'],
+      ['Neddar', 'male', 1699, 'Schreiber und Buchkundiger'],
+      ['Perda', 'female', 1702, 'Lehrerin für Lesen und Schreiben'],
+      ['Avelin', 'female', 1721, 'Kopistin'],
+      ['Iwren', 'male', 1723, 'Gehilfe in der Schreibstube'],
+      ['Nerella', 'female', 1728, 'Lernt Buchführung'],
+      ['Lleuban', 'male', 1726, 'Lernt Schrift und Rechnen'],
+      ['Cyrwen', 'female', 1733, 'Kind des Hauses'],
+    ],
+    households: [
+      ['Rhydeth', 1695, ['Abaelban', 'Neddar', 'Perda']],
+      ['Abaelban', 1721, ['Avelin', 'Iwren', 'Nerella']],
+      ['Neddar', 1725, ['Lleuban', 'Cyrwen']],
+      ['Perda', 1731, []],
+    ],
+    people: {
+      'aneirin-ysgrif': { title: 'Schreiber und Lehrer · Vater Floyds' },
+      'bryn-ysgrif': { title: 'Kanzleischreiber · Vater dreier Söhne' },
+    },
+    notes: 'Rhydeth ist Idris’ jüngerer Bruder. Seine Kinder und Enkel pflegen Schrift, Unterricht und Kanzleidienst.',
+  },
+  'haus-tonnarth': {
+    revision: 7,
+    roots: ['Avelia'],
+    description: 'Gwynthorer Dienerhaus. Die Tonnarth stellen seit Generationen Kammerdiener, Zofen und Bedienstete im Haushalt der Draig.',
+    members: [
+      ['Nereth', 'female', 1723, 'Lernt den Kammerdienst der Draig'],
+      ['Neddian', 'male', 1731, 'Kind des Hauses'],
+      ['Avelia', 'female', 1659, 'Frühere Zofe der Draig', 1716],
+    ],
+    children: { 'marriage-madoc-tonnarth-rhoswen-maerllys': ['Nereth', 'Neddian'] },
+    households: [['Avelia', 1686, []]],
+    people: {
+      'cadell-tonnarth': { title: 'Kammerdiener des Hauses Draig · Vater Llewarchs' },
+      'iorwerth-tonnarth': { title: 'Kammerdiener des Hauses Draig' },
+      'gwenllian-tonnarth': { title: 'Zofe im Haushalt der Draig' },
+      'elowen-tonnarth': { title: 'Gehilfin in der Wäschekammer' },
+      'bryn-tonnarth': { title: 'Bediensteter der Draig · Vetter Llewarchs' },
+    },
+    notes: 'Madocs und Rhoswens Haushalt hat neben Bryn, Emrys und Aled nun die Tochter Nereth und den jüngsten Sohn Neddian. Cadells Zweig ist besonders im Kammerdienst tätig.',
+  },
+  'haus-swyll': {
+    revision: 18,
+    roots: ['Neddeth'],
+    description: 'Gwynthorer Beamten- und Dienerhaus mit Schreibern, Zofen und Hofbediensteten. Unter Emyrs und Madryns Kindern reichen die Linien bis zu Merediths Generation.',
+    members: [
+      ['Oeneth', 'male', 1695, 'Güterbuchschreiber im Hofdienst'],
+      ['Neria', 'female', 1699, 'Hofzofe'],
+      ['Brenban', 'male', 1700, 'Kammerdiener und Terminschreiber'],
+      ['Helygae', 'female', 1721, 'Hilfsschreiberin'],
+      ['Rhydan', 'male', 1723, 'Lernt den Hofdienst'],
+      ['Sairae', 'female', 1731, 'Kind des Hauses'],
+      ['Janric', 'male', 1726, 'Lernt am Schreibpult'],
+      ['Rhewae', 'female', 1730, 'Kind des Hauses'],
+      ['Perdae', 'female', 1734, 'Jüngste Tochter des Zweigs'],
+      ['Neddeth', 'male', 1660, 'Früher Hofschreiber', 1717],
+    ],
+    households: [
+      ['madryn-swyll', 1695, ['Oeneth', 'Neria', 'Brenban']],
+      ['Oeneth', 1721, ['Helygae', 'Rhydan', 'Sairae']],
+      ['Brenban', 1726, ['Janric', 'Rhewae', 'Perdae']],
+      ['Neria', 1730, []],
+    ],
+    people: {
+      'madryn-swyll': {
+        death: '', status: 'alive', title: 'Ehemaliger Kanzleiverwalter · Großonkel Merediths',
+        notes: 'Emyrs jüngerer Bruder überlebte den Großen Krieg. Im Jahr 1740 lebt er in Gwynthor und ist Vater von Oeneth, Neria und Brenban.'
+      },
+      'rhodri-swyll': {
+        title: 'Abenteurer, Degenfechter und Lebemann',
+        notes: 'Merediths Onkel und Lleucus Zwillingsbruder zieht als gewandter Abenteurer und Degenfechter umher. Carwyn und Lowri stammen aus seiner früheren Verbindung mit Morwen.'
+      },
+    },
+    sourceNoteEdit: ['sein Bruder Madryn fiel 1720 kinderlos im Krieg.', 'sein Bruder Madryn überlebte den Großen Krieg.'],
+    notes: 'Madryn lebt nach der Nutzerkorrektur und seine zwei Söhne setzen den Kanzlei- und Kammerdienst fort. Rhodri führt das Leben eines reisenden Fechters und Abenteurers.',
+  },
+  'haus-maerllys': {
+    revision: 14,
+    roots: ['Ellban'],
+    gap: 'gap-maerllys-to-1662',
+    description: 'Gwynthorer Schneider- und Dienerhaus. Naht & Siegel fertigt Livreen. Im Zweig von Cadfans und Owains Vetter Ellban überwiegen Kammerdienst und Zofendienst.',
+    members: [
+      ['Ellban', 'male', 1668, 'Ehemaliger Kammerdiener'],
+      ['Dyrwyn', 'male', 1694, 'Kammerdiener'],
+      ['Gwena', 'female', 1698, 'Zofe'],
+      ['Maelric', 'male', 1701, 'Bediensteter der Hauskammer'],
+      ['Oenwen', 'female', 1721, 'Junge Zofe'],
+      ['Brenyr', 'male', 1724, 'Lernt Kammerdienst'],
+      ['Firwen', 'female', 1728, 'Lernt die Arbeit an Hausleinen'],
+      ['Ellin', 'female', 1733, 'Kind des Hauses'],
+      ['Helygin', 'female', 1729, 'Kind des Hauses'],
+      ['Ellric', 'male', 1732, 'Kind des Hauses'],
+    ],
+    households: [
+      ['Ellban', 1694, ['Dyrwyn', 'Gwena', 'Maelric']],
+      ['Dyrwyn', 1720, ['Oenwen', 'Brenyr', 'Firwen', 'Ellin']],
+      ['Maelric', 1727, ['Helygin', 'Ellric']],
+      ['Gwena', 1725, []],
+    ],
+    sourceNoteEdit: ['während die drei Kinder ausschließlich', 'während die Kinder ausschließlich'],
+    notes: 'Ellban ist der Vetter der Brüder Cadfan und Owain. Die Eltern der älteren Verwandtschaft liegen in der Überlieferungslücke. Ellbans Zweig lebt stärker vom Dienst in den Hauskammern als von der Schneiderei.',
+  },
+  'haus-draenmelyn': {
+    revision: 11,
+    roots: ['Abaelor', 'Helar'],
+    description: 'Gwynthorer Dienerhaus im Dienst der Draig. Ifor ist Untervogt und sein Vetter Helar Registermeister der Vogtei. Die jüngeren Linien stellen Kammerdiener, Zofen und Bedienstete.',
+    members: [
+      ['Helar', 'male', 1669, 'Registermeister der Vogtei des Hauses Draig'],
+      ['Gwaeden', 'male', 1695, 'Kammerdiener des Hauses Draig'],
+      ['Brenae', 'female', 1699, 'Zofe im Haushalt der Draig'],
+      ['Kyrban', 'male', 1701, 'Bediensteter der Hauskammer'],
+      ['Lleirena', 'female', 1721, 'Junge Zofe der Draig'],
+      ['Saithen', 'male', 1723, 'Gehilfe im Kammerdienst'],
+      ['Cyrin', 'female', 1726, 'Lernt den Hausdienst'],
+      ['Peran', 'male', 1732, 'Kind des Hauses'],
+      ['Thalena', 'female', 1727, 'Lernt Nähen und Hausdienst'],
+      ['Neddor', 'male', 1732, 'Kind des Hauses'],
+      ['Abaelor', 'male', 1662, 'Früher Kammerdiener der Draig', 1725],
+    ],
+    households: [
+      ['Helar', 1695, ['Gwaeden', 'Brenae', 'Kyrban']],
+      ['Gwaeden', 1721, ['Lleirena', 'Saithen', 'Cyrin', 'Peran']],
+      ['Kyrban', 1727, ['Thalena', 'Neddor']],
+      ['Brenae', 1727, []],
+    ],
+    people: {
+      'ifor-draenmelyn': {
+        title: 'Untervogt des Hauses Draig',
+        notes: 'Altgedienter Hausdiener und heute Untervogt unter dem Vogt der Draig. Sein Vetter Helar führt als Registermeister die Güter- und Rechtsbücher der Vogtei.'
+      },
+    },
+    notes: 'Ifor und Helar sind Vettern. Ihre nicht einzeln bekannten Eltern bleiben im Zeitsprung. Beide haben hohe Stellen unter dem Vogt und zwei Generationen von Angehörigen im Hausdienst.',
+  },
+};

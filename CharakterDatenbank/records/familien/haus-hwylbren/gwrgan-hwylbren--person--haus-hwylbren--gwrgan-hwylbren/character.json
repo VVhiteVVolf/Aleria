@@ -32,7 +32,7 @@
           "Herrschaft der Saethwyr"
         ],
         "url": "",
-        "fingerprint": "{\"name\":\"Gwrgan Hwylbren\",\"title\":\"\",\"birth\":\"\",\"death\":\"\",\"sex\":\"male\",\"status\":\"unknown\",\"houseId\":\"house-hwylbren\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-hwylbren/gwrgan-hwylbren.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[]}}",
+        "fingerprint": "{\"name\":\"Gwrgan Hwylbren\",\"title\":\"\",\"birth\":\"1689?\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-hwylbren\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-hwylbren/gwrgan-hwylbren.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"morfudd-hwylbren\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-hwylbren--morfudd-hwylbren\",\"name\":\"Morfudd Hwylbren\"}],\"partners\":[{\"personId\":\"partner-gwrgan-hwylbren\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-hwylbren--partner-gwrgan-hwylbren\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"planung-hwylbren-heulwens-erster-bruder\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-hwylbren--planung-hwylbren-heulwens-erster-bruder\",\"name\":\"Rhydban Hwylbren\"},{\"personId\":\"planung-hwylbren-heulwens-zweiter-bruder\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-hwylbren--planung-hwylbren-heulwens-zweiter-bruder\",\"name\":\"Lleuor Hwylbren\"},{\"personId\":\"heulwen-hwylbren\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-hwylbren--heulwen-hwylbren\",\"name\":\"Heulwen Hwylbren\"}]}}",
         "score": 1000
       }
     ],
@@ -74,12 +74,12 @@
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
     "sourceArchive": "Charakter Archiv Exporte/Celtigerns Wacht Familien/gwrgan-hwylbren.json",
-    "sourceExportedAt": "2026-11-27T18:12:03Z",
+    "sourceExportedAt": "2026-11-27T21:13:02Z",
     "sourceUpdatedAt": "",
     "sourceDocumentIds": [
       "person--haus-hwylbren--gwrgan-hwylbren"
     ],
-    "contentHash": "759c455ae8c4f3807c8f1956281b33eec7463171b05aa5cb2797bfd574aa0fd8"
+    "contentHash": "9eeb0dd3e93d64a3fe44274f2a1b2d28ecfa4c92b927544b71807c97ea04048d"
   },
   "local": {
     "notes": "",
@@ -96,7 +96,7 @@
         "title": "",
         "gender": "male",
         "portrait": "../Stammbäume/assets/images/portraits/haus-hwylbren/gwrgan-hwylbren.jpeg",
-        "bio": "Gwrgan ist als Angehöriger der Hwylbrens überliefert. Sein Porträt zeigt ihn mit einem Zirkel über dem Entwurf eines Segels.",
+        "bio": "Gwrgan ist Morfudds Sohn und Heulwens Vater. Sein Porträt zeigt ihn mit einem Zirkel über dem Entwurf eines Segels.",
         "biography": {
           "schema": "aleria.biography-module",
           "schemaVersion": 1,
@@ -114,7 +114,7 @@
           "biography": {
             "portrait": "../Stammbäume/assets/images/portraits/haus-hwylbren/gwrgan-hwylbren.jpeg",
             "biographyTitle": "Biografie",
-            "biographyText": "Gwrgan ist als Angehöriger der Hwylbrens überliefert. Sein Porträt zeigt ihn mit einem Zirkel über dem Entwurf eines Segels.",
+            "biographyText": "Gwrgan ist Morfudds Sohn und Heulwens Vater. Sein Porträt zeigt ihn mit einem Zirkel über dem Entwurf eines Segels.",
             "documentsTitle": "Stammbaum",
             "documents": [
               {
@@ -141,7 +141,7 @@
     "title": "",
     "gender": "male",
     "portrait": "../Stammbäume/assets/images/portraits/haus-hwylbren/gwrgan-hwylbren.jpeg",
-    "bio": "Gwrgan ist als Angehöriger der Hwylbrens überliefert. Sein Porträt zeigt ihn mit einem Zirkel über dem Entwurf eines Segels.",
+    "bio": "Gwrgan ist Morfudds Sohn und Heulwens Vater. Sein Porträt zeigt ihn mit einem Zirkel über dem Entwurf eines Segels.",
     "biography": {
       "schema": "aleria.biography-module",
       "schemaVersion": 1,
@@ -159,7 +159,7 @@
       "biography": {
         "portrait": "../Stammbäume/assets/images/portraits/haus-hwylbren/gwrgan-hwylbren.jpeg",
         "biographyTitle": "Biografie",
-        "biographyText": "Gwrgan ist als Angehöriger der Hwylbrens überliefert. Sein Porträt zeigt ihn mit einem Zirkel über dem Entwurf eines Segels.",
+        "biographyText": "Gwrgan ist Morfudds Sohn und Heulwens Vater. Sein Porträt zeigt ihn mit einem Zirkel über dem Entwurf eines Segels.",
         "documentsTitle": "Stammbaum",
         "documents": [
           {
@@ -176,8 +176,8 @@
     "genealogy": {
       "worldPersonId": "person--haus-hwylbren--gwrgan-hwylbren",
       "sex": "male",
-      "status": "unknown",
-      "birth": "",
+      "status": "alive",
+      "birth": "1689?",
       "death": "",
       "houseId": "house-hwylbren",
       "houseName": "Familie Hwylbren",
@@ -190,16 +190,59 @@
           "personId": "gwrgan-hwylbren",
           "releaseId": "",
           "publishedAt": "",
-          "importedAt": "2026-11-27T18:12:03Z",
-          "lastSyncedAt": "2026-11-27T18:12:03Z",
+          "importedAt": "2026-11-27T21:13:02Z",
+          "lastSyncedAt": "2026-11-27T21:13:02Z",
           "url": "",
-          "fingerprint": "{\"name\":\"Gwrgan Hwylbren\",\"title\":\"\",\"birth\":\"\",\"death\":\"\",\"sex\":\"male\",\"status\":\"unknown\",\"houseId\":\"house-hwylbren\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-hwylbren/gwrgan-hwylbren.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[]}}"
+          "fingerprint": "{\"name\":\"Gwrgan Hwylbren\",\"title\":\"\",\"birth\":\"1689?\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-hwylbren\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-hwylbren/gwrgan-hwylbren.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"morfudd-hwylbren\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-hwylbren--morfudd-hwylbren\",\"name\":\"Morfudd Hwylbren\"}],\"partners\":[{\"personId\":\"partner-gwrgan-hwylbren\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-hwylbren--partner-gwrgan-hwylbren\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"planung-hwylbren-heulwens-erster-bruder\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-hwylbren--planung-hwylbren-heulwens-erster-bruder\",\"name\":\"Rhydban Hwylbren\"},{\"personId\":\"planung-hwylbren-heulwens-zweiter-bruder\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-hwylbren--planung-hwylbren-heulwens-zweiter-bruder\",\"name\":\"Lleuor Hwylbren\"},{\"personId\":\"heulwen-hwylbren\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-hwylbren--heulwen-hwylbren\",\"name\":\"Heulwen Hwylbren\"}]}}"
         }
       ],
       "relationships": {
-        "parents": [],
-        "partners": [],
-        "children": []
+        "parents": [
+          {
+            "personId": "morfudd-hwylbren",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-hwylbren--morfudd-hwylbren",
+            "name": "Morfudd Hwylbren"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-gwrgan-hwylbren",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-hwylbren--partner-gwrgan-hwylbren",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "planung-hwylbren-heulwens-erster-bruder",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-hwylbren--planung-hwylbren-heulwens-erster-bruder",
+            "name": "Rhydban Hwylbren"
+          },
+          {
+            "personId": "planung-hwylbren-heulwens-zweiter-bruder",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-hwylbren--planung-hwylbren-heulwens-zweiter-bruder",
+            "name": "Lleuor Hwylbren"
+          },
+          {
+            "personId": "heulwen-hwylbren",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-hwylbren--heulwen-hwylbren",
+            "name": "Heulwen Hwylbren"
+          }
+        ]
       }
     },
     "archived": false,

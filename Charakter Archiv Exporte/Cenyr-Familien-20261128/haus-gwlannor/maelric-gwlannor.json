@@ -1,0 +1,129 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-gwlannor/maelric-gwlannor.json",
+  "character": {
+    "name": "Maelric Gwlannor",
+    "title": "Früher Werftmeister",
+    "fraktion": "Haus Gwlannor",
+    "role": "",
+    "status": "dead",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-gwlannor/maelric-gwlannor-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-gwlannor/maelric-gwlannor-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-gwlannor--maelric-gwlannor"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-gwlannor--maelric-gwlannor",
+      "sex": "male",
+      "status": "dead",
+      "birth": "1639",
+      "death": "1711",
+      "houseId": "house-gwlannor",
+      "houseName": "Haus Gwlannor",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-gwlannor",
+          "personId": "maelric-gwlannor",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-gwlannor&mode=view&person=maelric-gwlannor",
+          "fingerprint": "{\"name\":\"Maelric Gwlannor\",\"title\":\"Früher Werftmeister\",\"birth\":\"1639\",\"death\":\"1711\",\"sex\":\"male\",\"status\":\"dead\",\"houseId\":\"house-gwlannor\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-gwlannor/maelric-gwlannor-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"haus-gwlannor-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gwlannor--haus-gwlannor-gruender\",\"name\":\"??? Gwlannor\"},{\"personId\":\"haus-gwlannor-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gwlannor--haus-gwlannor-gruenderin\",\"name\":\"??? Gwlannor\"}],\"partners\":[{\"personId\":\"partner-maelric-gwlannor\",\"type\":\"marriage\",\"status\":\"ended\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gwlannor--partner-maelric-gwlannor\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"peran-gwlannor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gwlannor--peran-gwlannor\",\"name\":\"Peran Gwlannor\"},{\"personId\":\"neria-gwlannor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gwlannor--neria-gwlannor\",\"name\":\"Neria Gwlannor\"},{\"personId\":\"helyr-gwlannor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gwlannor--helyr-gwlannor\",\"name\":\"Helyr Gwlannor\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "haus-gwlannor-gruender",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gwlannor--haus-gwlannor-gruender",
+            "name": "??? Gwlannor"
+          },
+          {
+            "personId": "haus-gwlannor-gruenderin",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gwlannor--haus-gwlannor-gruenderin",
+            "name": "??? Gwlannor"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-maelric-gwlannor",
+            "type": "marriage",
+            "status": "ended",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gwlannor--partner-maelric-gwlannor",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "peran-gwlannor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gwlannor--peran-gwlannor",
+            "name": "Peran Gwlannor"
+          },
+          {
+            "personId": "neria-gwlannor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gwlannor--neria-gwlannor",
+            "name": "Neria Gwlannor"
+          },
+          {
+            "personId": "helyr-gwlannor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gwlannor--helyr-gwlannor",
+            "name": "Helyr Gwlannor"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-gwlannor--maelric-gwlannor",
+    "gender": "male",
+    "age": 72
+  }
+}

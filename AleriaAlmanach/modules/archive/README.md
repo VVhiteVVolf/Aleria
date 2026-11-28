@@ -24,8 +24,8 @@ Inhalte und keine zusätzlichen Backend-Schreibzugriffe.
   Charakter- und Kreaturenregister werden dabei nicht neu erzeugt. Eine
   `almanach:modules-changed`-Meldung verwirft den Datenstand; der nächste Wechsel
   erhält über den vollständigen Renderpfad frische Daten.
-- `archive-navigation.js` und `.css`: Reiter, Scrollpfeile, Bereichsauswahl und
-  Werkzeugleiste. Die Bereichsauswahl verwendet dieselben Pergamenticons wie die
+- `archive-navigation.js` und `.css`: Leserreiter, Scrollpfeile und
+  Bereichsauswahl. Die Bereichsauswahl verwendet dieselben Pergamenticons wie die
   Weltpfade. Beim erneuten Einhängen werden vorherige Listener und der
   `ResizeObserver` aufgeräumt; Escape und Bereichswechsel erhalten den Tastaturfokus.
 - `archive-view.js`: verbindet diese Ansichten mit bestehender Suche, Auswahl,

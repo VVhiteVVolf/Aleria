@@ -179,7 +179,7 @@
                         "factionId": "gwlannor",
                         "subtitle": "Gleichrangiger Sitz im Achterrat",
                         "text": "<p>Schiffbau, Handelsflotte und Interessen der Saethwyr.</p>",
-                        "portrait": "../Fraktionen/assets/emblems/gilden/klingende-muenze.webp"
+                        "portrait": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Gwlannor/gwlannor-emblem-v1.png"
                       },
                       {
                         "id": "halenrhyd",
@@ -724,7 +724,7 @@
                         "factionId": "gwlannor",
                         "subtitle": "Mitglied des Verbunds · Rote Bank",
                         "text": "<p>Die örtliche Familienvertretung führt ihre Bankbeziehungen innerhalb des gemeinsamen Gildenverbunds. Kontostände und einzelne Kreditvereinbarungen bleiben vertraulich.</p>",
-                        "portrait": "../Fraktionen/assets/emblems/gilden/klingende-muenze.webp"
+                        "portrait": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Gwlannor/gwlannor-emblem-v1.png"
                       },
                       {
                         "id": "bank-familie-halenrhyd",
@@ -1252,7 +1252,7 @@
           "imageTall": true,
           "imageFit": "cover",
           "imagePosition": "center",
-          "description": "<p>Die reiche cenyrische Schiffsbauerfamilie <strong>Gwlannor</strong> dient dem Haus <strong>Saethwyr</strong>. Sie baut Schiffe verschiedener Art und unterhält Handelsschiffe und Lagerhallen. Im Komplex der Klingenden Münze belegt ihre große <strong>Schiffswerft</strong> einen beträchtlichen Teil der Uferfläche.</p><p>Ihr Vermögen liegt in Holz, Beschlägen, erfahrenen Händen und dem Schiffsraum, den andere Häuser benötigen. Bauaufträge, Ausbesserungen und neue Kunden interessieren sie mehr als jeder Streit um einen Stuhl. Ihr Ratssitz sichert ihnen Gehör bei Hafenfragen und gemeinsamen Investitionen.</p><p>Zurückhaltung bedeutet keine Gleichgültigkeit: Bei Vorhaben, die den Interessen der <strong>Saethwyr</strong> widersprechen, vertreten die Gwlannor ihren Dienstherrn. Falveri und Ergalla können um ihre Unterstützung werben, ohne dass die Familie sich dauerhaft einem venalysischen Lager verschreiben muss.</p>",
+          "description": "<p>Die reiche cenyrische Schiffsbauerfamilie <strong>Gwlannor</strong> dient dem Haus <strong>Saethwyr</strong>. Sie baut Schiffe verschiedener Art und unterhält Handelsschiffe und Lagerhallen. Im Komplex der Klingenden Münze belegt ihre große <strong>Schiffswerft</strong> einen beträchtlichen Teil der Uferfläche.</p><p>Ihr Vermögen liegt in Holz, Beschlägen, erfahrenen Händen und dem Schiffsraum, den andere Häuser benötigen. Bauaufträge, Ausbesserungen und neue Kunden interessieren sie mehr als jeder Streit um einen Stuhl. Ihr Ratssitz sichert ihnen Gehör bei Hafenfragen und gemeinsamen Investitionen.</p><p>Zurückhaltung bedeutet keine Gleichgültigkeit: Bei Vorhaben, die den Interessen der <strong>Saethwyr</strong> widersprechen, vertreten die Gwlannor ihren Dienstherrn. Falveri und Ergalla können um ihre Unterstützung werben, ohne dass die Familie sich dauerhaft einem venalysischen Lager verschreiben muss.</p><p><a href=\"../Stammbäume/Stammbaum.html?family=haus-gwlannor&amp;mode=view\">Den bestehenden Stammbaum Gwlannor öffnen</a></p>",
           "stats": [
             [
               "Herkunft",

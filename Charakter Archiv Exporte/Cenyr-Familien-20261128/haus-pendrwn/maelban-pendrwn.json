@@ -1,0 +1,121 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-pendrwn/maelban-pendrwn.json",
+  "character": {
+    "name": "Maelban Pendrwn",
+    "title": "Einkäufer und Frachtkaufmann",
+    "fraktion": "Haus Pendrwn",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-pendrwn/maelban-pendrwn-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-pendrwn/maelban-pendrwn-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-pendrwn--maelban-pendrwn"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-pendrwn--maelban-pendrwn",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1696",
+      "death": "",
+      "houseId": "house-pendrwn",
+      "houseName": "Haus Pendrwn",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-pendrwn",
+          "personId": "maelban-pendrwn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-pendrwn&mode=view&person=maelban-pendrwn",
+          "fingerprint": "{\"name\":\"Maelban Pendrwn\",\"title\":\"Einkäufer und Frachtkaufmann\",\"birth\":\"1696\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-pendrwn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-pendrwn/maelban-pendrwn-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"lleueth-pendrwn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-pendrwn--lleueth-pendrwn\",\"name\":\"Lleueth Pendrwn\"},{\"personId\":\"partner-lleueth-pendrwn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-pendrwn--partner-lleueth-pendrwn\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-maelban-pendrwn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-pendrwn--partner-maelban-pendrwn\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"cyran-pendrwn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-pendrwn--cyran-pendrwn\",\"name\":\"Cyran Pendrwn\"},{\"personId\":\"lleirae-pendrwn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-pendrwn--lleirae-pendrwn\",\"name\":\"Lleirae Pendrwn\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "lleueth-pendrwn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-pendrwn--lleueth-pendrwn",
+            "name": "Lleueth Pendrwn"
+          },
+          {
+            "personId": "partner-lleueth-pendrwn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-pendrwn--partner-lleueth-pendrwn",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-maelban-pendrwn",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-pendrwn--partner-maelban-pendrwn",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "cyran-pendrwn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-pendrwn--cyran-pendrwn",
+            "name": "Cyran Pendrwn"
+          },
+          {
+            "personId": "lleirae-pendrwn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-pendrwn--lleirae-pendrwn",
+            "name": "Lleirae Pendrwn"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-pendrwn--maelban-pendrwn",
+    "gender": "male",
+    "age": 44
+  }
+}

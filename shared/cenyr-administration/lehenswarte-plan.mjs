@@ -1,17 +1,22 @@
-import { geographicKey } from '../world-directory/geographic-key.mjs';
+import { officePlaceKey } from './local-offices.mjs';
 import { rankOf } from './scopes.mjs';
-import { classifyLocalAuthority, createLocalAuthority, isLocalAuthorityContact, LOCAL_AUTHORITY_GROUPS, localAuthorityTitle, WATCH_AND_LOCAL_ADMINISTRATION } from './local-authority.mjs';
+import { classifyLocalAuthority, createLocalAuthority, isLocalAuthorityContact, LOCAL_AUTHORITY_GROUPS, localAuthorityTitle, recordedLocalOffice, WATCH_AND_LOCAL_ADMINISTRATION } from './local-authority.mjs';
 import { watchOfficeId } from './military-organization.mjs';
 
 export const LEHENSWARTE_ID = 'lehenswarte';
 
-export const lehenswartKey = seat => `${LEHENSWARTE_ID}/lehenswart-${geographicKey(seat)}`;
+export const lehenswartKey = seat => `${LEHENSWARTE_ID}/lehenswart-${officePlaceKey(seat)}`;
 
 export function buildLehenswartePlan(house) {
-  const contacts = new Map([...(house.contacts || []), ...(house.fiefContacts || [])]
-    .filter(isLocalAuthorityContact).map(contact => [geographicKey(contact.seat), contact]));
+  const contacts = new Map();
+  for (const contact of [...(house.contacts || []), ...(house.fiefContacts || [])].filter(isLocalAuthorityContact)) {
+    const key = officePlaceKey(contact.seat);
+    const current = contacts.get(key);
+    if (recordedLocalOffice(current?.title) === 'lehenswart' && recordedLocalOffice(contact.title) === 'buergermeister') continue;
+    contacts.set(key, contact);
+  }
   const places = new Map(house.places.filter(place => classifyLocalAuthority(place.type) !== 'open'
-    || contacts.has(geographicKey(place.name))).map(place => [geographicKey(place.name), place]));
+    || contacts.has(officePlaceKey(place.name))).map(place => [officePlaceKey(place.name), place]));
   for (const [key, contact] of contacts) {
     if (!places.has(key)) places.set(key, { name: contact.seat });
   }

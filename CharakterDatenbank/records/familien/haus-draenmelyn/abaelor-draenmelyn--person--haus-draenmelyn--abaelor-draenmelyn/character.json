@@ -1,0 +1,446 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--haus-draenmelyn--abaelor-draenmelyn",
+  "slug": "abaelor-draenmelyn",
+  "identity": {
+    "name": "Abaelor Draenmelyn",
+    "aliases": [],
+    "worldPersonId": "person--haus-draenmelyn--abaelor-draenmelyn"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-draenmelyn",
+      "label": "Haus Draenmelyn"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-draenmelyn",
+        "familyTitle": "Haus Draenmelyn",
+        "personId": "abaelor-draenmelyn",
+        "worldPersonId": "person--haus-draenmelyn--abaelor-draenmelyn",
+        "houseId": "house-draenmelyn",
+        "houseName": "Haus Draenmelyn",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "",
+        "fingerprint": "{\"name\":\"Abaelor Draenmelyn\",\"title\":\"Früher Kammerdiener der Draig\",\"birth\":\"1662\",\"death\":\"1725\",\"sex\":\"male\",\"status\":\"dead\",\"houseId\":\"house-draenmelyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-draenmelyn/abaelor-draenmelyn-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"haus-draenmelyn-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--haus-draenmelyn-gruender\",\"name\":\"??? Draenmelyn\"},{\"personId\":\"haus-draenmelyn-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--haus-draenmelyn-gruenderin\",\"name\":\"??? Draenmelyn\"}],\"partners\":[],\"children\":[]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [],
+    "legacy": {
+      "tabs": [],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--haus-draenmelyn--abaelor-draenmelyn",
+      "documentIds": [
+        "person--haus-draenmelyn--abaelor-draenmelyn",
+        "person--haus-draenmelyn--abaelor-draenmelyn"
+      ],
+      "documents": [
+        {
+          "documentId": "person--haus-draenmelyn--abaelor-draenmelyn",
+          "createdAt": "2026-11-28T16:00:00.000Z",
+          "updatedAt": "2026-11-28T16:00:00.000Z"
+        },
+        {
+          "documentId": "person--haus-draenmelyn--abaelor-draenmelyn",
+          "createdAt": "",
+          "updatedAt": "2026-11-28T16:00:01.000Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-draenmelyn",
+        "personId": "abaelor-draenmelyn",
+        "worldPersonId": "person--haus-draenmelyn--abaelor-draenmelyn",
+        "url": ""
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Cenyr-Standardavatare-20261128/haus-draenmelyn/abaelor-draenmelyn.json",
+    "sourceExportedAt": "2026-11-28T16:00:01.000Z",
+    "sourceUpdatedAt": "2026-11-28T16:00:00.000Z",
+    "sourceDocumentIds": [
+      "person--haus-draenmelyn--abaelor-draenmelyn",
+      "person--haus-draenmelyn--abaelor-draenmelyn"
+    ],
+    "contentHash": "e3031de84596f93dc8704d13d1dde7e94c181a224fbe0a0c2cc0efb1c8bd6c84"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "cenyr-family-branches-20261128"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "name": "Abaelor Draenmelyn",
+        "title": "Früher Kammerdiener der Draig",
+        "fraktion": "Haus Draenmelyn",
+        "role": "",
+        "status": "dead",
+        "relevance": "",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+        "currentLocation": "",
+        "origin": "",
+        "plotNode": "",
+        "profileLink": "",
+        "playerOwner": "",
+        "bio": "",
+        "aliases": [],
+        "archived": false,
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-draenmelyn/abaelor-draenmelyn-v1.webp",
+        "emotes": [],
+        "emotesOverride": true,
+        "imageSetSchemaVersion": 1,
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-draenmelyn/abaelor-draenmelyn-v1.webp",
+            "emotes": [],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:00.000Z"
+          }
+        ],
+        "activeImageSetId": "standard",
+        "imageSetsOverride": true,
+        "inventory": null,
+        "biography": null,
+        "identity": {
+          "worldPersonId": "person--haus-draenmelyn--abaelor-draenmelyn"
+        },
+        "genealogy": {
+          "worldPersonId": "person--haus-draenmelyn--abaelor-draenmelyn",
+          "sex": "male",
+          "status": "dead",
+          "birth": "1662",
+          "death": "1725",
+          "houseId": "house-draenmelyn",
+          "houseName": "Haus Draenmelyn",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "sources": [
+            {
+              "familyId": "haus-draenmelyn",
+              "personId": "abaelor-draenmelyn",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-11-28T16:00:00.000Z",
+              "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-draenmelyn&mode=view&person=abaelor-draenmelyn",
+              "fingerprint": "{\"name\":\"Abaelor Draenmelyn\",\"title\":\"Früher Kammerdiener der Draig\",\"birth\":\"1662\",\"death\":\"1725\",\"sex\":\"male\",\"status\":\"dead\",\"houseId\":\"house-draenmelyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-draenmelyn/abaelor-draenmelyn-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"haus-draenmelyn-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--haus-draenmelyn-gruender\",\"name\":\"??? Draenmelyn\"},{\"personId\":\"haus-draenmelyn-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--haus-draenmelyn-gruenderin\",\"name\":\"??? Draenmelyn\"}],\"partners\":[],\"children\":[]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "haus-draenmelyn-gruender",
+                "type": "claimed",
+                "legitimacy": "unknown",
+                "certainty": "unknown",
+                "worldPersonId": "person--haus-draenmelyn--haus-draenmelyn-gruender",
+                "name": "??? Draenmelyn"
+              },
+              {
+                "personId": "haus-draenmelyn-gruenderin",
+                "type": "claimed",
+                "legitimacy": "unknown",
+                "certainty": "unknown",
+                "worldPersonId": "person--haus-draenmelyn--haus-draenmelyn-gruenderin",
+                "name": "??? Draenmelyn"
+              }
+            ],
+            "partners": [],
+            "children": []
+          }
+        },
+        "id": "person--haus-draenmelyn--abaelor-draenmelyn",
+        "gender": "male",
+        "age": 63
+      },
+      {
+        "id": "person--haus-draenmelyn--abaelor-draenmelyn",
+        "name": "Abaelor Draenmelyn",
+        "updatedAt": "2026-11-28T16:00:01.000Z",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-draenmelyn/abaelor-draenmelyn-v1.webp",
+            "emotes": [
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-01.webp",
+                "label": "Neutral"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-02.webp",
+                "label": "Freundlich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-03.webp",
+                "label": "Nachdenklich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-04.webp",
+                "label": "Skeptisch"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-05.webp",
+                "label": "Überrascht"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-06.webp",
+                "label": "Genervt"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-07.webp",
+                "label": "Entschlossen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-08.webp",
+                "label": "Verärgert"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-09.webp",
+                "label": "Unsicher"
+              }
+            ],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:01.000Z"
+          }
+        ],
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-01.webp",
+            "label": "Neutral"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-02.webp",
+            "label": "Freundlich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-03.webp",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-04.webp",
+            "label": "Skeptisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-05.webp",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-06.webp",
+            "label": "Genervt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-07.webp",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-08.webp",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-09.webp",
+            "label": "Unsicher"
+          }
+        ],
+        "imageSetSchemaVersion": 1,
+        "activeImageSetId": "standard"
+      }
+    ]
+  },
+  "character": {
+    "name": "Abaelor Draenmelyn",
+    "title": "Früher Kammerdiener der Draig",
+    "fraktion": "Haus Draenmelyn",
+    "role": "",
+    "status": "dead",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-draenmelyn/abaelor-draenmelyn-v1.webp",
+    "emotes": [
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-01.webp",
+        "label": "Neutral"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-02.webp",
+        "label": "Freundlich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-03.webp",
+        "label": "Nachdenklich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-04.webp",
+        "label": "Skeptisch"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-05.webp",
+        "label": "Überrascht"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-06.webp",
+        "label": "Genervt"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-07.webp",
+        "label": "Entschlossen"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-08.webp",
+        "label": "Verärgert"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-09.webp",
+        "label": "Unsicher"
+      }
+    ],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-draenmelyn/abaelor-draenmelyn-v1.webp",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-01.webp",
+            "label": "Neutral"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-02.webp",
+            "label": "Freundlich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-03.webp",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-04.webp",
+            "label": "Skeptisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-05.webp",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-06.webp",
+            "label": "Genervt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-07.webp",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-08.webp",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-draenmelyn/abaelor-draenmelyn/set-01-v2-09.webp",
+            "label": "Unsicher"
+          }
+        ],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:01.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-draenmelyn--abaelor-draenmelyn"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-draenmelyn--abaelor-draenmelyn",
+      "sex": "male",
+      "status": "dead",
+      "birth": "1662",
+      "death": "1725",
+      "houseId": "house-draenmelyn",
+      "houseName": "Haus Draenmelyn",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-draenmelyn",
+          "personId": "abaelor-draenmelyn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-draenmelyn&mode=view&person=abaelor-draenmelyn",
+          "fingerprint": "{\"name\":\"Abaelor Draenmelyn\",\"title\":\"Früher Kammerdiener der Draig\",\"birth\":\"1662\",\"death\":\"1725\",\"sex\":\"male\",\"status\":\"dead\",\"houseId\":\"house-draenmelyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-draenmelyn/abaelor-draenmelyn-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"haus-draenmelyn-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--haus-draenmelyn-gruender\",\"name\":\"??? Draenmelyn\"},{\"personId\":\"haus-draenmelyn-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-draenmelyn--haus-draenmelyn-gruenderin\",\"name\":\"??? Draenmelyn\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "haus-draenmelyn-gruender",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-draenmelyn--haus-draenmelyn-gruender",
+            "name": "??? Draenmelyn"
+          },
+          {
+            "personId": "haus-draenmelyn-gruenderin",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-draenmelyn--haus-draenmelyn-gruenderin",
+            "name": "??? Draenmelyn"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--haus-draenmelyn--abaelor-draenmelyn",
+    "gender": "male",
+    "age": 63
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T16:00:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Cenyr-Familien-20261128/haus-coeddu/brenric-coeddu.json",
+  "character": {
+    "name": "Brenric Coeddu",
+    "title": "Kriegswart der Aufklärung · Ritter im Dienst von Haus Draig",
+    "fraktion": "Haus Coeddu",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T16:00:00.000Z",
+    "updatedAt": "2026-11-28T16:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-coeddu/brenric-coeddu.png",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-coeddu/brenric-coeddu.png",
+        "emotes": [],
+        "createdAt": "2026-11-28T16:00:00.000Z",
+        "updatedAt": "2026-11-28T16:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-coeddu--brenric-coeddu"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-coeddu--brenric-coeddu",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1682",
+      "death": "",
+      "houseId": "house-coeddu",
+      "houseName": "Haus Coeddu",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-coeddu",
+          "personId": "brenric-coeddu",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T16:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T16:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-coeddu&mode=view&person=brenric-coeddu",
+          "fingerprint": "{\"name\":\"Brenric Coeddu\",\"title\":\"Kriegswart der Aufklärung · Ritter im Dienst von Haus Draig\",\"birth\":\"1682\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-coeddu\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-coeddu/brenric-coeddu.png\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"haus-coeddu-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-coeddu--haus-coeddu-gruender\",\"name\":\"Unbekannter Gründer\"},{\"personId\":\"haus-coeddu-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-coeddu--haus-coeddu-gruenderin\",\"name\":\"Unbekannte Gründerin\"}],\"partners\":[{\"personId\":\"gweneth-coeddu\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-coeddu--gweneth-coeddu\",\"name\":\"Gweneth Coeddu\"}],\"children\":[{\"personId\":\"rhydian-coeddu\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-coeddu--rhydian-coeddu\",\"name\":\"Rhydian Coeddu\"},{\"personId\":\"llywelyn-coeddu\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--craigddu--person-d189ca4a\",\"name\":\"Llywelyn Coeddu\"},{\"personId\":\"maelwen-coeddu\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-coeddu--maelwen-coeddu\",\"name\":\"Maelwen Coeddu\"},{\"personId\":\"thalor-coeddu\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-coeddu--thalor-coeddu\",\"name\":\"Thalor Coeddu\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "haus-coeddu-gruender",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-coeddu--haus-coeddu-gruender",
+            "name": "Unbekannter Gründer"
+          },
+          {
+            "personId": "haus-coeddu-gruenderin",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-coeddu--haus-coeddu-gruenderin",
+            "name": "Unbekannte Gründerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "gweneth-coeddu",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-coeddu--gweneth-coeddu",
+            "name": "Gweneth Coeddu"
+          }
+        ],
+        "children": [
+          {
+            "personId": "rhydian-coeddu",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-coeddu--rhydian-coeddu",
+            "name": "Rhydian Coeddu"
+          },
+          {
+            "personId": "llywelyn-coeddu",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--craigddu--person-d189ca4a",
+            "name": "Llywelyn Coeddu"
+          },
+          {
+            "personId": "maelwen-coeddu",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-coeddu--maelwen-coeddu",
+            "name": "Maelwen Coeddu"
+          },
+          {
+            "personId": "thalor-coeddu",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-coeddu--thalor-coeddu",
+            "name": "Thalor Coeddu"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-coeddu--brenric-coeddu",
+    "gender": "male",
+    "age": 58
+  }
+}

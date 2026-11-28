@@ -85,7 +85,7 @@ window.HAEUSER_DATA = {
   },
   "images": {
     "haus-wappen": {
-      "src": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Penwaig/penwaig-emblem.jpeg",
+      "src": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Penwaig/penwaig-emblem-v2.png",
       "alt": "Wappen von Familie Penwaig",
       "format": "square"
     },
@@ -138,28 +138,28 @@ window.HAEUSER_DATA = {
         "group": "Überlieferte Familienmitglieder",
         "role": "Vogt des Hauses Saethwyr",
         "name": "Merfyn Penwaig",
-        "description": "Merfyn ist laut Bildbeschriftung 99 Jahre alt und amtierender Vogt des Hauses Saethwyr.",
+        "description": "Merfyn ist der Vater von Einion und Bledri und der Großvater von Mererid. Die Bildbeschriftung nennt ihn als 99-jährigen Vogt des Hauses Saethwyr. Patricks Fließtext schreibt Alter und Amt Einion zu.",
         "imageKey": "haus-figur-1"
       },
       {
         "group": "Überlieferte Familienmitglieder",
         "role": "Familienmitglied",
         "name": "Einion Penwaig",
-        "description": "Die Bildbeschriftung führt Einion als Angehörigen der Familie in seinen Siebzigern. Sein heutiges Amt und seine nähere Verwandtschaft sind offen.",
+        "description": "Einion ist Merfyns Sohn und Bledris Bruder. Die Bildbeschriftung führt ihn in seinen Siebzigern. Patricks Fließtext nennt ihn als 99-jährigen Vogt des Hauses Saethwyr.",
         "imageKey": "haus-figur-2"
       },
       {
         "group": "Überlieferte Familienmitglieder",
         "role": "Familienmitglied",
         "name": "Bledri Penwaig",
-        "description": "Bledri ist als Angehöriger der Penwaigs überliefert. Das Porträt zeigt ihn beim Arbeiten an einem Fischernetz.",
+        "description": "Bledri ist Merfyns Sohn und Einions Bruder. Mererid ist sein Sohn. Das Porträt zeigt ihn beim Arbeiten an einem Fischernetz.",
         "imageKey": "haus-figur-3"
       },
       {
         "group": "Überlieferte Familienmitglieder",
         "role": "Familienmitglied",
         "name": "Mererid Penwaig",
-        "description": "Mererid ist als Angehöriger der Penwaigs überliefert. Das Porträt zeigt ihn mit einem Buch am Hafen. Sein Beruf ist offen.",
+        "description": "Mererid ist Bledris Sohn und Merfyns Enkel. Das Porträt zeigt ihn mit einem Buch am Hafen. Sein Beruf ist offen.",
         "imageKey": "haus-figur-4"
       }
     ],

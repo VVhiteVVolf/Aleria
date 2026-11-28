@@ -32,7 +32,7 @@
           "Herrschaft der Gafyr"
         ],
         "url": "",
-        "fingerprint": "{\"name\":\"Mared Gofal\",\"title\":\"Vogtamt bei Haus Gafyr offen\",\"birth\":\"\",\"death\":\"\",\"sex\":\"male\",\"status\":\"unknown\",\"houseId\":\"house-gofal\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-gofal/mared-gofal.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[]}}",
+        "fingerprint": "{\"name\":\"Mared Gofal\",\"title\":\"Vogtamt bei Haus Gafyr offen\",\"birth\":\"1691?\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-gofal\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-gofal/mared-gofal.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"planung-gofal-mareds-vater\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gofal--planung-gofal-mareds-vater\",\"name\":\"Saithwyn Gofal\"},{\"personId\":\"partner-planung-gofal-mareds-vater\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gofal--partner-planung-gofal-mareds-vater\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-mared-gofal\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gofal--partner-mared-gofal\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"planung-gofal-eluneds-aeltere-schwester\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gofal--planung-gofal-eluneds-aeltere-schwester\",\"name\":\"Jannia Gofal\"},{\"personId\":\"planung-gofal-eluneds-aelterer-bruder\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gofal--planung-gofal-eluneds-aelterer-bruder\",\"name\":\"Ellwyn Gofal\"},{\"personId\":\"eluned-gofal\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--haus-gofal--eluned-gofal\",\"name\":\"Eluned Gofal\"},{\"personId\":\"planung-gofal-eluneds-bruder\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gofal--planung-gofal-eluneds-bruder\",\"name\":\"Brenen Gofal\"},{\"personId\":\"planung-gofal-eluneds-schwester\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gofal--planung-gofal-eluneds-schwester\",\"name\":\"Maelella Gofal\"}]}}",
         "score": 1000
       }
     ],
@@ -79,7 +79,7 @@
     "sourceDocumentIds": [
       "person--haus-gofal--mared-gofal"
     ],
-    "contentHash": "e547f5a33d59be683bef5601ab6bcbb3e0a2e7bdee19a473ca60a5968cc00ba1"
+    "contentHash": "f1e5bb127c7f193f00a621326a09797657217e5f67303864d6519c0e45d6ec28"
   },
   "local": {
     "notes": "",
@@ -184,8 +184,8 @@
     "genealogy": {
       "worldPersonId": "person--haus-gofal--mared-gofal",
       "sex": "male",
-      "status": "unknown",
-      "birth": "",
+      "status": "alive",
+      "birth": "1691?",
       "death": "",
       "houseId": "house-gofal",
       "houseName": "Familie Gofal",
@@ -201,13 +201,80 @@
           "importedAt": "2026-11-27T18:12:03Z",
           "lastSyncedAt": "2026-11-27T18:12:03Z",
           "url": "",
-          "fingerprint": "{\"name\":\"Mared Gofal\",\"title\":\"Vogtamt bei Haus Gafyr offen\",\"birth\":\"\",\"death\":\"\",\"sex\":\"male\",\"status\":\"unknown\",\"houseId\":\"house-gofal\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-gofal/mared-gofal.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[]}}"
+          "fingerprint": "{\"name\":\"Mared Gofal\",\"title\":\"Vogtamt bei Haus Gafyr offen\",\"birth\":\"1691?\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-gofal\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-gofal/mared-gofal.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"planung-gofal-mareds-vater\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gofal--planung-gofal-mareds-vater\",\"name\":\"Saithwyn Gofal\"},{\"personId\":\"partner-planung-gofal-mareds-vater\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gofal--partner-planung-gofal-mareds-vater\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-mared-gofal\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gofal--partner-mared-gofal\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"planung-gofal-eluneds-aeltere-schwester\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gofal--planung-gofal-eluneds-aeltere-schwester\",\"name\":\"Jannia Gofal\"},{\"personId\":\"planung-gofal-eluneds-aelterer-bruder\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gofal--planung-gofal-eluneds-aelterer-bruder\",\"name\":\"Ellwyn Gofal\"},{\"personId\":\"eluned-gofal\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--haus-gofal--eluned-gofal\",\"name\":\"Eluned Gofal\"},{\"personId\":\"planung-gofal-eluneds-bruder\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gofal--planung-gofal-eluneds-bruder\",\"name\":\"Brenen Gofal\"},{\"personId\":\"planung-gofal-eluneds-schwester\",\"type\":\"biological\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gofal--planung-gofal-eluneds-schwester\",\"name\":\"Maelella Gofal\"}]}}"
         }
       ],
       "relationships": {
-        "parents": [],
-        "partners": [],
-        "children": []
+        "parents": [
+          {
+            "personId": "planung-gofal-mareds-vater",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gofal--planung-gofal-mareds-vater",
+            "name": "Saithwyn Gofal"
+          },
+          {
+            "personId": "partner-planung-gofal-mareds-vater",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gofal--partner-planung-gofal-mareds-vater",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-mared-gofal",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gofal--partner-mared-gofal",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "planung-gofal-eluneds-aeltere-schwester",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gofal--planung-gofal-eluneds-aeltere-schwester",
+            "name": "Jannia Gofal"
+          },
+          {
+            "personId": "planung-gofal-eluneds-aelterer-bruder",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gofal--planung-gofal-eluneds-aelterer-bruder",
+            "name": "Ellwyn Gofal"
+          },
+          {
+            "personId": "eluned-gofal",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "probable",
+            "worldPersonId": "person--haus-gofal--eluned-gofal",
+            "name": "Eluned Gofal"
+          },
+          {
+            "personId": "planung-gofal-eluneds-bruder",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gofal--planung-gofal-eluneds-bruder",
+            "name": "Brenen Gofal"
+          },
+          {
+            "personId": "planung-gofal-eluneds-schwester",
+            "type": "biological",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gofal--planung-gofal-eluneds-schwester",
+            "name": "Maelella Gofal"
+          }
+        ]
       }
     },
     "archived": false,

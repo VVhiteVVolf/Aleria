@@ -74,6 +74,22 @@ test('Dashboard rendert echte Archivdaten ohne leere Platzhaltertexte', () => {
   assert.doesNotMatch(html, /Noch keine|Keine interaktiven Szenen|Lorem ipsum|Platzhalter|Placeholder/i);
 });
 
+test('Die Szenenchronik zeigt zwölf aktive Einträge mit ihrer zuletzt kommentierten Seite', () => {
+  const { context } = createContext();
+  const entries = Array.from({ length: 15 }, (_, index) => ({
+    id: `scene-${index}`, title: `Szene ${index}`,
+    pages: [{ sessionPage: true }, { sessionPage: true }]
+  }));
+  context.getAlmanachDashboardSceneActivity = id => id === 'scene-14' ? null : {
+    pageIndex: 1, commentCount: 2, activityAt: 1760000000000, authorName: 'Ifor'
+  };
+  context.sortAlmanachDashboardScenesByActivity = scenes => [...scenes].reverse();
+  const html = context.buildArchiveDashboardSceneCards([{ key: 'Chroniken', entries }], { activityOnly: true });
+  const cards = [...html.matchAll(/data-entry-id="(scene-\d+)" data-page-index="(\d+)"/g)];
+  assert.deepEqual(cards.map(card => card[1]), entries.slice(2, 14).reverse().map(entry => entry.id));
+  assert(cards.every(card => card[2] === '1'));
+});
+
 test('activity refresh reuses the current section projection while standalone history events read a fresh one', () => {
   const { context, sections } = createContext();
   const targets = { '[data-dashboard-hero-actions]': {}, '[data-dashboard-recent]': {} };

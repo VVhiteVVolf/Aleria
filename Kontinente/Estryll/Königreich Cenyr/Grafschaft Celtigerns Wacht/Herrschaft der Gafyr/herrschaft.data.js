@@ -43,18 +43,18 @@
     data.familySection("Bürgerliche Familien", [
       data.family("Mur", {
         familyId: "haus-mur", housePage: "kleinehaeuser.html",
-        imageSrc: `${houseRoot}/Bürgerliche/Gwynthor/Mur/mur-emblem.jpeg`,
+        imageSrc: `${houseRoot}/Bürgerliche/Gwynthor/Mur/mur-emblem-v2.png`,
         rank: "Bürgerliche Familie",
       }),
       data.family("Gofal", {
         familyId: "haus-gofal", housePage: "kleinehaeuser.html",
-        imageSrc: `${houseRoot}/Bürgerliche/Gwynthor/Gofal/gofal-emblem.png`,
+        imageSrc: `${houseRoot}/Bürgerliche/Gwynthor/Gofal/gofal-emblem-v2.png`,
         rank: "Bürgerliche Familie",
       }),
       data.family("Caws", {
         familyId: "haus-caws", housePage: "kleinehaeuser.html",
-        imageSrc: `${houseRoot}/Bürgerliche/Gwynthor/Caws/caws-emblem.jpeg`,
-        seat: "Ziegenhof im Gebiet der Gafyr",
+        imageSrc: `${houseRoot}/Bürgerliche/Gwynthor/Caws/caws-emblem-v2.png`,
+        seat: "Gwaulwyn",
         rank: "Bürgerliche Familie",
       }),
     ]),
@@ -110,7 +110,17 @@
   const vassalGroups = Object.freeze([
     data.personGroup("Vasallen und Amtsträger", [
       data.person("Vasall", "...", { seat: "Morddwr" }),
-      data.person("Vasall", "...", { seat: "Gwaulwyn", note: "Ehemals Haus Bwach. Das Haus gilt als ausgestoßen." }),
+      data.person("Bürgermeister", "Goronvy Caws", {
+        seat: "Gwaulwyn",
+        familyId: "haus-caws",
+        imageSrc: `${portraitRoot}/haus-caws/goronvy-caws.jpeg`,
+        note: "Gwaulwyn stand früher unter Haus Bwach. Das Haus gilt als ausgestoßen.",
+      }),
+      data.person("Lehenswart", "Ruprecht von Hochreuth", {
+        seat: "Gwaulwyn",
+        familyId: "haus-von-hochreuth",
+        imageSrc: `${portraitRoot}/haus-hochreuth/ruprecht-von-hochreuth.png`,
+      }),
       data.person("Lehenswart", "Eifion Gostyn", {
         imageSrc: `${portraitRoot}/haus-gostyn/eifion-gostyn.jpg`,
         familyId: "haus-gostyn",
