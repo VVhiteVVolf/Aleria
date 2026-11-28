@@ -43,7 +43,7 @@ export function preserveSourceMetadataBoundaries(family, revision = Number(famil
   return { ...family, extensions };
 }
 
-export function preserveSourceEntityBoundaries(family) {
+export function preserveSourceEntityBoundaries(family, { preserveImplicitFieldOwnership = false } = {}) {
   const boundary = Number.isInteger(family.extensions.registryManagedEntitySourceRevision)
     ? family.extensions.registryManagedEntitySourceRevision : Number(family.extensions.sourceRevision) || 0;
   const collections = ['persons', 'partnerships', 'parentages', 'houses', 'cadetBranches', 'timeJumps'];
@@ -52,12 +52,16 @@ export function preserveSourceEntityBoundaries(family) {
     ...Object.fromEntries(collections.map(key => [key, family[key].map(entity => {
       const extensions = entity.extensions || {};
       const revision = extensions.registryManagedSourceRevision ?? boundary;
+      // Promoting an implicit field above the old family boundary would make
+      // the upgrader overwrite a saved value that the prior source preserved.
+      const inheritedFields = preserveImplicitFieldOwnership && revision > boundary
+        ? [] : extensions.registryManagedFields || [];
       return {
         ...entity,
         extensions: {
           ...extensions, registryManagedSourceRevision: revision,
           registryManagedFieldRevisions: {
-            ...Object.fromEntries((extensions.registryManagedFields || []).map(field => [field, revision])),
+            ...Object.fromEntries(inheritedFields.map(field => [field, revision])),
             ...extensions.registryManagedFieldRevisions
           }
         }

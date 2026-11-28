@@ -36,10 +36,6 @@ export function projectTailoringCharacterDatabase(basis, families){
   const entry=exports.find(e=>e.character.id===item.record.character.id);
   const confirmed=confirmCharacterRecordProjection({record:item.record,snapshotCharacter:item.snapshotCharacter,path:item.path,
    character:item.record.character,person:item.snapshotCharacter,exportedCharacter:entry.character,sourcePath:entry.sourcePath,now:entry.exportedAt}).projection;
-  const row=initial.registry.records.find(r=>r.recordId===item.record.recordId);
-  if(row){row.contentHash=confirmed.record.sync.contentHash;row.firestoreDocumentIds=confirmed.record.sync.sourceDocumentIds;}
-  const index=initial.snapshot.characters.findIndex(c=>c.id===item.record.character.id);
-  initial.snapshot.characters[index]=confirmed.snapshotCharacter;
   return confirmed;
  });
  const updates=exports.filter(e=>existingIds.has(e.character.id)).map(entry=>{
@@ -75,8 +71,7 @@ export function projectTailoringCharacterDatabase(basis, families){
   return confirmCharacterRecordProjection({record:next,snapshotCharacter:previous,path:row.path,character,person,
    exportedCharacter:existingReceipt||authoredExport,sourcePath:entry.sourcePath,now:entry.exportedAt}).projection;
  });
- const result=mergeCharacterRecordProjections(initial,updates,exports,initial.snapshot.charTabs);
- result.records=[...initial.records,...updates];
+ const result=mergeCharacterRecordProjections(initial,[...initial.records,...updates],exports,initial.snapshot.charTabs);
  assert.deepEqual(result.snapshot.characters.filter(c=>!ids.has(c.id)),basis.snapshot.characters.filter(c=>!ids.has(c.id)),'Fremde Figuren verändert');
  assert.deepEqual(result.registry.records.filter(r=>!ids.has(r.firestoreDocumentId)),basis.registry.records.filter(r=>!ids.has(r.firestoreDocumentId)),'Fremde Registerzeilen verändert');
  return {...result,exports,candidates,newCount:newExports.length,updatedCount:updates.length};

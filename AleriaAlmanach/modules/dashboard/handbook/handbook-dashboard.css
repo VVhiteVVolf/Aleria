@@ -226,7 +226,7 @@
 }
 
 [data-almanach-design="handbook"] .archive-dashboard-section-icon { mix-blend-mode: multiply; }
-[data-almanach-design="handbook"] :is(.archive-dashboard-section-name, .archive-dashboard-discovery-copy strong, .archive-dashboard-scene-heading strong) {
+[data-almanach-design="handbook"] :is(.archive-dashboard-section-name, .archive-dashboard-discovery-copy strong) {
   font: 600 1rem/1.26 var(--handbook-text);
 }
 
@@ -236,6 +236,7 @@
 
 [data-almanach-design="handbook"] .archive-dashboard-discovery-card { background: var(--handbook-panel); }
 [data-almanach-design="handbook"] .archive-dashboard-scene-cover { border: 1px solid var(--almanach-line); }
+[data-almanach-design="handbook"] .archive-dashboard-scene-heading strong { font-family: var(--handbook-text); hyphens: auto; }
 [data-almanach-design="handbook"] .archive-dashboard-recent { color: var(--almanach-ink); }
 
 @container dashboard (max-width: 650px) {

@@ -118,7 +118,7 @@ function collectExistingHouseholdChildren(base, plan, personFor) {
 export function withCenyrFamilyBranches(family) {
   const plan = plans[family?.document.id];
   if (!plan) return family;
-  const base = preserveSourceEntityBoundaries(preserveSourceMetadataBoundaries(family));
+  const base = preserveSourceEntityBoundaries(preserveSourceMetadataBoundaries(family), { preserveImplicitFieldOwnership: true });
   const { id, title } = base.document;
   const home = { id, slug: id.replace(/^haus-/, ''), surname: title.replace(/^Haus /, ''), houseId: base.lineage.houseId };
   const portraits = { ...cenyrBranchPortraits[id], ...recoveredCenyrPortraits[id] };

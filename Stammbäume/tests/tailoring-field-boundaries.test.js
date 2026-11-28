@@ -6,14 +6,16 @@ import { withMaerllysTailoringContent } from '../assets/js/data/gwniwr-maerllys-
 const source=id=>FAMILY_REGISTRY.find(row=>row.id===id).family;
 const person=(family,id)=>family.persons.find(person=>person.id===id);
 
-test('the new Swyll portraits preserve Rhiannons previously unowned personal portrait',()=>{
- const registered=source('haus-swyll'),saved=structuredClone(registered);
- saved.extensions.sourceRevision=14;
- person(saved,'rhiannon-draenmelyn').portrait='https://example.test/personal-rhiannon.png';
- const upgraded=resolveRegisteredFamilyUpgrade(registered,saved);
- assert.equal(person(upgraded,'rhiannon-draenmelyn').portrait,'https://example.test/personal-rhiannon.png');
- assert.equal(person(registered,'rhiannon-draenmelyn').extensions.registryManagedFieldRevisions.portrait,undefined);
- assert.equal(registered.extensions.registryManagedEntitySourceRevision,14);
+test('both updated charts preserve Rhiannons previously unversioned personal portrait',()=>{
+ for(const [familyId, boundary] of [['haus-swyll',14],['haus-draenmelyn',9]]){
+  const registered=source(familyId),saved=structuredClone(registered);
+  saved.extensions.sourceRevision=boundary;
+  person(saved,'rhiannon-draenmelyn').portrait='https://example.test/personal-rhiannon.png';
+  const upgraded=resolveRegisteredFamilyUpgrade(registered,saved);
+  assert.equal(person(upgraded,'rhiannon-draenmelyn').portrait,'https://example.test/personal-rhiannon.png',familyId);
+  assert.equal(person(registered,'rhiannon-draenmelyn').extensions.registryManagedFieldRevisions.portrait,undefined,familyId);
+  assert.equal(registered.extensions.registryManagedEntitySourceRevision,boundary,familyId);
+ }
 });
 
 test('the Gwniwr marriage correction preserves Craigddu structural revision3 and personal names',()=>{
@@ -78,7 +80,8 @@ test('saved Maerllys9 and11 receive the origin and new house without reopening p
   assert.equal(upgraded.extensions.registryManagedEntitySourceRevision,8);
   assert.equal(upgraded.lineage.originHouse.enabled,true);
   const house=upgraded.houses.find(house=>house.id==='house-gwniwr');assert(house);
-  assert.equal(house.extensions.registryManagedSourceRevision,registered.extensions.sourceRevision);
+  assert.equal(house.extensions.registryManagedSourceRevision,13);
+  assert(registered.extensions.sourceRevision>=house.extensions.registryManagedSourceRevision);
   assert.equal(person(upgraded,'cadfan-maerllys').notes,'Eigene erhaltene Familienforschung');
   assert.equal(person(upgraded,'rhys-maerllys').name,'Persönlicher Rhysname');
   assert.deepEqual(upgraded.extensions.houseBiographyModule,biography);
