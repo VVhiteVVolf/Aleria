@@ -1879,18 +1879,6 @@
           "path": [
             "family",
             "extensions",
-            "houseBiographyModule",
-            "image"
-          ],
-          "beforePresent": true,
-          "before": "../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Brandyddyn/assets/brandyddyn-krieger-v1.png",
-          "afterPresent": true,
-          "afterSha256": "55e1c83cdb5c23f75203ad31ebdf6c407f1407e642d260a18756f2046bea7d0a"
-        },
-        {
-          "path": [
-            "family",
-            "extensions",
             "registryManagedDocumentFields"
           ],
           "beforePresent": false,
@@ -1934,7 +1922,7 @@
         }
       ],
       "proof": {
-        "expectedCurrentSha256": "754582c6aa57d7b5f92ab19da10498e274d674a5b377591ebf745f53759ad029",
+        "expectedCurrentSha256": "7fa6fc6d1f923f6086da826d6d0d6c535d18ca60052d74e2f597587f36271c05",
         "expectedHistoricalSha256": "0a5960f3abcc292b52945135f71d4b12de9b5dffa367afe12ca9e3ad84acf7b1"
       }
     },
