@@ -17,6 +17,11 @@ const families = [...DRAIG_GARDE_COMMONER_HOUSE_FAMILIES, HOUSE_BRONNOR_FAMILY];
 const getPerson = (family, id) => family.persons.find(person => person.id === id);
 
 test('Fünf neue Bürgerhäuser sind in Gwynthor registriert; Bronnor bleibt das bestehende Ritterhaus', () => {
+  const reviewedAdditionalMembers = {
+    'haus-brandyddyn': ['firia-brandyddyn', 'rhewen-brandyddyn'],
+    'haus-curiad': ['kyrar-curiad'],
+    'haus-myrgath': ['maelban-myrgath', 'helor-myrgath', 'dyror-myrgath']
+  };
   assert.deepEqual(DRAIG_GARDE_COMMONER_HOUSE_DEFINITIONS.map(record => record.slug), ['brandyddyn', 'curiad', 'caelrith', 'myrgath', 'aelgorn']);
   for (const family of families) {
     const record = FAMILY_REGISTRY.find(record => record.id === family.document.id);
@@ -25,7 +30,9 @@ test('Fünf neue Bürgerhäuser sind in Gwynthor registriert; Bronnor bleibt das
     const checked = assertValidFamily(record.family);
     assert.deepEqual(checked.diagnostics, []);
     assert.deepEqual(auditFamilyChartLayoutPolicy(checked.family).issues, []);
-    assert.equal(checked.family.persons.length, family.persons.length);
+    const expectedPersonIds = family.persons.map(person => person.id)
+      .concat(reviewedAdditionalMembers[family.document.id] ?? []);
+    assert.deepEqual(checked.family.persons.map(person => person.id).sort(), expectedPersonIds.sort(), family.document.id);
     if (family.document.id === 'haus-bronnor') {
       assert.deepEqual(record.houseProfile, TAL_DER_MILANE_HOUSE_PROFILES.bronnor);
       assert.equal(record.houseProfile.rankId, 'knight');
