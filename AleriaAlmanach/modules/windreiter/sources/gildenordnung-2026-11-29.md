@@ -1,0 +1,17 @@
+# Gildenordnung der Windreiter vom 29. November 2026
+
+Die jüngste Nutzervorgabe im Auftrag zur Übernahme der Dienstgrad-Entwürfe bestimmt die heutige Gildenordnung. Die Originaldateien [windreiter.html](windreiter.html) und [windreiter.json](windreiter.json) aus dem Oktober bleiben inklusive Bildnachweisen und Prüfsummen erhalten.
+
+## Verbindliche Angaben
+
+- Die weltweit tätige Söldnergilde sitzt mit ihrer ratsartig aufgebauten Führung in der Blutstadt auf Lothir. Das Oberkommando der Kettensprenger wirkt weltweit und hat seinen Schwerpunkt auf Lothir. Das dortige Hauptbanner behält die regionale Zuständigkeit.
+- Fünf regionale Hauptbanner führen Estryll, Lothir, Aldervan Nord, Aldervan Süd und Tirnara. Die Hauptbanner verfügen über eigene Ratsstrukturen für Verwaltung, Militär, Recht und je nach Größe weitere Bereiche. Das [Schwarzfisch-Modul](../../schwarzfische/schwarzfische-hierarchy.mjs) und seine [Fachämter](../../schwarzfische/schwarzfische-offices.mjs) sind die Strukturreferenz. Beim zentralen Rat sind Fachbereiche beschrieben. Konkrete Ratsmitglieder und verbindliche Amtstitel bleiben offen.
+- Kleinere Banner und Banden unterstehen einem Hauptbanner. Sie können umherziehen, einen festen Sitz haben oder weitere Verbände führen. Staffeln und Trupps können zu eigenen Bannern heranwachsen. Cynwrig diente bei den Kettensprengern, wurde wegen seiner Verdienste als Kommandant anerkannt und gründete dann die Schwarzfische. Das Oberkommando über Estryll übernahm der Verband später.
+- Administrative Niederlassungen vermitteln Anfragen und können einem später ansässigen Banner zugeordnet werden. Nesseltal illustriert dies als fiktiver Ort. Lone Wolves sind registrierte, bannerlose Windreiter, die eigene Aufträge und Verträge annehmen.
+- Die militärische Spitze besteht aus Gildenoberhaupt und Oberkommandant. Es folgen Gebietskommandant, Hauptmann, Bannerführer, Kernmitglied, regulärer Windreiter und Rekrut. Linke und Rechte Hand stehen auf der Stufe des Hauptmanns, dienen unmittelbar unter dem Kommandanten und führen kein eigenes Banner. Kernmitglieder gehören zu den Unteroffizieren, übernehmen Leutnantsaufgaben und können Staffeln führen. Heiler, Kleriker und Kundschafter sind Beispiele für Fachrollen. Administrative Amtsträger werden nach Zuständigkeit dargestellt.
+
+## Abgleich mit Vorgängern
+
+Die früheren Angaben zu fünf kontinentalen Hauptmännern, zur Entwurfsrangfolge mit Beschützer und Veteran, zur alten Wahlregel sowie zu pauschal jedem Hauptmann oder Bannerführer zugeordneten Champions sind aus der aktiven Gildenordnung entfernt. Die als Original erhaltenen Blöcke 15 bis 37 dokumentieren die ältere Fassung. Die historischen und dienstbezogenen Blöcke 0 bis 14 bleiben im Windreiter-Modul erhalten. Die bestehenden Namen und Wappen der fünf Gebietsverbände stammen aus der historischen Bildquelle. Die aktuelle Zuordnung folgt der neuen Gebietseinteilung. Für Aldervan-Unterbanden sind keine neuen Nord-/Süd-Zuordnungen festgelegt.
+
+Das ältere Schwarzfisch-Modul in [sections.js](../../../data/sections.js) und die neuere [Banner- und Organisationsakte](../../schwarzfische/schwarzfische-module.mjs) verwenden die aktualisierte Reihenfolge von Cynwrigs Dienst, Gründung und Übernahme des Oberkommandos. Die vorhandenen Modulkennungen, Seitenpositionen, Porträts und Figurenakten bleiben bestehen. Die Varianten „Pysgod“ und „Psygod“ stammen aus den jeweiligen Bestandsfassungen und betreffen hier dieselbe Person.

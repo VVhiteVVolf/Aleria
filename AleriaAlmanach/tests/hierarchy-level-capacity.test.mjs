@@ -21,7 +21,7 @@ test('nine peers survive sanitation, JSON round trips and rendering on one level
   assert.equal(clean.trees[0].levels[0].nodes.length, 9);
   assert.deepEqual(sanitize(JSON.parse(JSON.stringify(clean))), clean);
   const html = context.buildHierarchyLevel(clean.trees[0].levels[0], 0);
-  assert.equal((html.match(/class="hierarchy-node-card"/g) || []).length, 9);
+  assert.equal((html.match(/class="hierarchy-node-card(?:\s|")/g) || []).length, 9);
   assert.match(html, /Person 9/);
   assert.equal((html.match(/data-hierarchy-level=/g) || []).length, 1);
 });
@@ -30,6 +30,6 @@ test('both sanitation and rendering honor the same twelve-node bound', () => {
   const clean = sanitize({ levels: [level(13)] });
   assert.equal(clean.levels[0].nodes.length, 12);
   const html = context.buildHierarchyLevel(level(13), 0);
-  assert.equal((html.match(/class="hierarchy-node-card"/g) || []).length, 12);
+  assert.equal((html.match(/class="hierarchy-node-card(?:\s|")/g) || []).length, 12);
   assert.doesNotMatch(html, /Person 13/);
 });

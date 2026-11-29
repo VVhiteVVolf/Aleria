@@ -122,7 +122,7 @@ test('Ysgellfor gains its draft ancestry and official roles while keeping origin
     for (const key of ['worldPersonId', 'name', 'birth', 'sex', 'familyRole']) assert.equal(next[key], person[key]);
   }
   assert.deepEqual(upgraded.parentages.filter(link => before.parentages.some(record => record.id === link.id)), before.parentages);
-  assert.equal(upgraded.extensions.sourceRevision, 2);
+  assert.equal(upgraded.extensions.sourceRevision, family.extensions.sourceRevision);
   assert.deepEqual(upgraded.extensions.houseBiographyModule, family.extensions.houseBiographyModule);
   assert.equal(upgraded.timeJumps[0].parentPartnershipId, upgraded.lineage.founderPartnershipId);
   assert.equal(upgraded.parentages.find(link => link.childId === 'idwal-ysgellfor').type, 'claimed');

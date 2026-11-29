@@ -116,7 +116,7 @@ function deactivateDialog(overlayId, options = {}) {
 }
 
 document.addEventListener('keydown', event => {
-  if (event.key !== 'Tab') return;
+  if (event.key !== 'Tab' || event.target?.closest?.('dialog[open]')) return;
   const dialog = getTopActiveDialog();
   if (!dialog) return;
   const focusable = getDialogFocusableElements(dialog);

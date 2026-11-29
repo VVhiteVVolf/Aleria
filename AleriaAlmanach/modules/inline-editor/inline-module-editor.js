@@ -310,6 +310,7 @@ function getInlineTemplatePickerType(type, entry) {
     'organization-network': 'organization-network',
     'economy-calculation': 'economy-calculation',
     'guild-services': 'guild-services',
+    'rank-directory': 'rank-directory',
     'theatre-program': 'theatre-program',
     'name-list': 'name-list',
     'script-table': 'script-table',
@@ -371,7 +372,7 @@ function buildInlineStandardEditor(entry, page) {
           </div>
           <div class="inline-edit-field wide">
             <div class="inline-edit-minirow">
-              <label class="module-editor-check"><input type="checkbox" data-inline-action="rerender-entry-field" data-entry-field="enablePageComments"${entry.enablePageComments ? ' checked' : ''}> Kommentare auf allen Seiten erlauben</label>
+              <label class="module-editor-check"><input type="checkbox" data-inline-action="rerender-entry-field" data-entry-field="enablePageComments"${entry.enablePageComments ? ' checked' : ''}> Seitenkommentare für Story-Seiten erlauben</label>
               <label>Kommentare auf dieser Seite <select data-inline-action="rerender-page-field" data-page-field="enableComments">${buildModulePageCommentModeOptions(page)}</select></label>
             </div>
           </div>
@@ -422,7 +423,7 @@ function buildInlineComplexEditor(entry, page, type) {
         </div>
         <div class="inline-edit-field wide">
           <div class="inline-edit-minirow">
-            <label class="module-editor-check"><input type="checkbox" data-inline-action="rerender-entry-field" data-entry-field="enablePageComments"${entry.enablePageComments ? ' checked' : ''}> Kommentare auf allen Seiten erlauben</label>
+            <label class="module-editor-check"><input type="checkbox" data-inline-action="rerender-entry-field" data-entry-field="enablePageComments"${entry.enablePageComments ? ' checked' : ''}> Seitenkommentare für Story-Seiten erlauben</label>
             <label>Kommentare auf dieser Seite <select data-inline-action="rerender-page-field" data-page-field="enableComments">${buildModulePageCommentModeOptions(page)}</select></label>
           </div>
         </div>
@@ -491,7 +492,9 @@ function buildInlineComplexEditor(entry, page, type) {
   if (type === 'organization-network') return wrapInlineEditor(`${moduleMeta}${buildInlineOrganizationNetworkEditor(page)}`);
   if (type === 'economy-calculation') return wrapInlineEditor(`${moduleMeta}${AleriaEconomy.buildEditor(page, 'inline')}`);
   if (type === 'guild-services') return wrapInlineEditor(`${moduleMeta}${buildInlineGuildServicesEditor(page)}`);
+  if (type === 'rank-directory') return wrapInlineEditor(`${moduleMeta}${buildInlineRankDirectoryEditor(page)}`);
   if (type === 'family-directory') return wrapInlineEditor(`${moduleMeta}${buildFamilyDirectoryEditorContent(page, 'inline')}`);
+  if (type === 'notice-board-embed') return wrapInlineEditor(`${moduleMeta}${buildNoticeBoardEmbedEditorField(page, true)}`);
   if (type === 'theatre-program') return wrapInlineEditor(`${moduleMeta}${buildInlineTheatreProgramEditor(page)}`);
   if (type === 'language') return wrapInlineEditor(`${moduleMeta}${buildInlineLanguageEditor(page)}`);
   if (type === 'name-list') return wrapInlineEditor(`${moduleMeta}${buildInlineNameListEditor(page)}`);

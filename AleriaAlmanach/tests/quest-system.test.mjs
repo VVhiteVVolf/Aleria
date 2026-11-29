@@ -149,8 +149,14 @@ test('source store removes deliberately deleted live notices and merges paged ru
 });
 test('generated catalog contains every registered board and map and actual session thread identifiers', async () => {
   const catalog = JSON.parse(await readFile(new URL('../modules/quests/quest-catalog.json', import.meta.url)));
-  assert.equal(catalog.boards.length, 3); assert.ok(catalog.maps.length >= 69); assert.ok(catalog.quests.length >= 15);
-  assert.ok(catalog.scenes.some(scene => scene.id.includes('::session:')));
+  const registries = vm.createContext({ window: {} });
+  for (const file of ['../../Anzeigetafeln/tafeln.registry.js', '../../Karten/karten.registry.js']) {
+    vm.runInContext(await readFile(new URL(file, import.meta.url), 'utf8'), registries);
+  }
+  assert.deepEqual(catalog.boards.map(board => board.id), Array.from(registries.window.TafelRegistry.all(), board => board.id));
+  assert.deepEqual(catalog.maps.map(map => map.id), Array.from(registries.window.KartoMapRegistry.all(), map => map.id));
+  assert.ok(catalog.quests.length >= 15);
+  assert.ok(catalog.scenes.some(scene => scene.id === 'castell-ysgellfor::session:castell-ysgellfor-innenhof'));
   assert.ok(catalog.quests.some(quest => /Städter/.test(quest.title)));
 });
 test('the full reward catalogue preserves standard rule versions despite venue-specific display prose', async () => {

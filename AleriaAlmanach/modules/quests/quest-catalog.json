@@ -132,6 +132,46 @@
         "docId": "cenyr-celtigerns-wacht-llamrais-ankunft-gwynthor-anzeigetafel"
       },
       "link": "tafel.html?tafel=cenyr-celtigerns-wacht-llamrais-ankunft-gwynthor-anzeigetafel"
+    },
+    {
+      "id": "cenyr-celtigerns-wacht-llamrais-ankunft-bannkreis-gwynthor-castell-ysgellfor-anzeigetafel",
+      "title": "Anzeigetafel von Caer Ysgellfor",
+      "status": "active",
+      "type": "local",
+      "hierarchy": [
+        {
+          "level": "kingdom",
+          "slug": "cenyr",
+          "title": "Cenyr"
+        },
+        {
+          "level": "county",
+          "slug": "celtigerns-wacht",
+          "title": "Celtigerns Wacht"
+        },
+        {
+          "level": "barony",
+          "slug": "llamrais-ankunft",
+          "title": "Llamreis Ankunft"
+        },
+        {
+          "level": "lordship",
+          "slug": "bannkreis-gwynthor",
+          "title": "Bannkreis Gwynthor"
+        },
+        {
+          "level": "settlement",
+          "slug": "caer-ysgellfor",
+          "title": "Caer Ysgellfor"
+        }
+      ],
+      "folder": "Cenyr/celtigerns-wacht/llamrais-ankunft/bannkreis-gwynthor/castell-ysgellfor",
+      "config": "Cenyr/celtigerns-wacht/llamrais-ankunft/bannkreis-gwynthor/castell-ysgellfor/tafel.config.js",
+      "images": {
+        "board": "assets/images/boards/caer-ysgellfor-innenhof-v1.webp"
+      },
+      "dataPath": "Cenyr/celtigerns-wacht/llamrais-ankunft/bannkreis-gwynthor/castell-ysgellfor/data.json",
+      "link": "tafel.html?tafel=cenyr-celtigerns-wacht-llamrais-ankunft-bannkreis-gwynthor-castell-ysgellfor-anzeigetafel"
     }
   ],
   "maps": [
@@ -170,8 +210,8 @@
       "folder": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor",
       "config": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/template.config.js",
       "images": {
-        "normal": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor.webp",
-        "pins": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor.webp"
+        "normal": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor-v6.webp",
+        "pins": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor-v6.webp"
       },
       "dataPath": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/data.json",
       "link": "karte.html?map=caer-ysgellfor",
@@ -2913,6 +2953,10 @@
     {
       "id": "caer-ysgellfor-kraemerladen",
       "title": "Maesrens Reisebedarf"
+    },
+    {
+      "id": "castell-ysgellfor",
+      "title": "Innenhof von Caer Ysgellfor"
     },
     {
       "id": "gwynthor-federkiel",
@@ -6144,6 +6188,16 @@
       "moduleId": "caer-ysgellfor-kraemerladen"
     },
     {
+      "id": "castell-ysgellfor",
+      "title": "Innenhof von Caer Ysgellfor",
+      "moduleId": "castell-ysgellfor"
+    },
+    {
+      "id": "castell-ysgellfor::session:castell-ysgellfor-innenhof",
+      "title": "Innenhof von Caer Ysgellfor · Innenhof am Brunnen",
+      "moduleId": "castell-ysgellfor"
+    },
+    {
       "id": "gwynthor-federkiel",
       "title": "Gilde Federkiel - Gwynthor",
       "moduleId": "gwynthor-federkiel"
@@ -6445,27 +6499,27 @@
     },
     {
       "id": "windreiter::page:4",
-      "title": "Die Windreiter · V. — Bürokratie · Kasse, Verträge & Gildenhäuser",
+      "title": "Die Windreiter · V. — Gildenrat, Verwaltung & Fachrollen",
       "moduleId": "windreiter"
     },
     {
       "id": "windreiter::page:5",
-      "title": "Die Windreiter · VI. — Führungsränge & Rollen",
+      "title": "Die Windreiter · VI. — Gildenführung & Oberkommando",
       "moduleId": "windreiter"
     },
     {
       "id": "windreiter::page:6",
-      "title": "Die Windreiter · VII. — Klassische Kriegerränge",
+      "title": "Die Windreiter · VII. — Militärische Dienstgrade",
       "moduleId": "windreiter"
     },
     {
       "id": "windreiter::page:7",
-      "title": "Die Windreiter · VIII. — Standorte · Kerntrupp, Wache & wanderndes Banner",
+      "title": "Die Windreiter · VIII. — Standorte · Banner, Niederlassungen & Freie",
       "moduleId": "windreiter"
     },
     {
       "id": "windreiter::page:8",
-      "title": "Die Windreiter · IX. — Banner & Unterbanden",
+      "title": "Die Windreiter · IX. — Hauptbanner, Unterbanden & Niederlassungen",
       "moduleId": "windreiter"
     },
     {
@@ -8207,6 +8261,10 @@
     {
       "boardId": "cenyr-celtigerns-wacht-llamrais-ankunft-gwynthor-anzeigetafel",
       "authoredPath": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor/authored-notices.json"
+    },
+    {
+      "boardId": "cenyr-celtigerns-wacht-llamrais-ankunft-bannkreis-gwynthor-castell-ysgellfor-anzeigetafel",
+      "authoredPath": "Cenyr/celtigerns-wacht/llamrais-ankunft/bannkreis-gwynthor/castell-ysgellfor/authored-notices.json"
     }
   ],
   "sourceFiles": [
@@ -8280,6 +8338,7 @@
     "AleriaAlmanach/modules/oweta-quartett/oweta-quartett-data.js",
     "AleriaAlmanach/modules/pendrwn-general-store/store-data.js",
     "AleriaAlmanach/modules/piracy/piracy-entries.js",
+    "AleriaAlmanach/modules/rank-directory/rank-directory-data.js",
     "AleriaAlmanach/modules/religion/gruener-bund/gruener-bund-entry.js",
     "AleriaAlmanach/modules/religion/nimuiten/nimuiten-entry.js",
     "AleriaAlmanach/modules/rote-klaue/klaue-data.js",
@@ -8294,6 +8353,9 @@
     "AleriaAlmanach/modules/zum-honigtoertchen/honigtoertchen-data.js",
     "Anzeigetafeln/Cenyr/celtigerns-wacht/baronie-gwendolyns-ufer/morddyn/data.json",
     "Anzeigetafeln/Cenyr/celtigerns-wacht/baronie-gwendolyns-ufer/morddyn/tafel.config.js",
+    "Anzeigetafeln/Cenyr/celtigerns-wacht/llamrais-ankunft/bannkreis-gwynthor/castell-ysgellfor/authored-notices.json",
+    "Anzeigetafeln/Cenyr/celtigerns-wacht/llamrais-ankunft/bannkreis-gwynthor/castell-ysgellfor/data.json",
+    "Anzeigetafeln/Cenyr/celtigerns-wacht/llamrais-ankunft/bannkreis-gwynthor/castell-ysgellfor/tafel.config.js",
     "Anzeigetafeln/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor/authored-notices.json",
     "Anzeigetafeln/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor/data.json",
     "Anzeigetafeln/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor/tafel.config.js",

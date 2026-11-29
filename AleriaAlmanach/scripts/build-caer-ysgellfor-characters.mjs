@@ -3,6 +3,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { buildAuthoredCharacterImport } from '../../CharakterDatenbank/lib/authored-character-import.mjs';
 import { importAuthoredCharacters } from '../../CharakterDatenbank/scripts/import-authored-characters.mjs';
 import { GWENITHEN_FAMILY, GWENITHEN_LOCAL_PERSONS } from '../../Stammbäume/assets/js/data/caer-ysgellfor/gwenithen-family.js';
+import { YSGELLFOR_NEW_FAMILIES } from '../../Stammbäume/assets/js/data/caer-ysgellfor/resident-families.js';
 import { buildResidentCharacterCandidates, buildYsgellforFamilyCharacterCandidates, buildYsgellforFamilyCharacterExports } from '../modules/caer-ysgellfor/family-character-content.mjs';
 import { buildYsgellforLocalCharacterExports } from '../modules/caer-ysgellfor/ysgellfor-characters.mjs';
 
@@ -21,7 +22,8 @@ const [registry, snapshot, report] = await Promise.all([
 const feature = 'caer-ysgellfor';
 const foundingFamilyCandidates = buildYsgellforFamilyCharacterCandidates();
 const familyExports = buildYsgellforFamilyCharacterExports(foundingFamilyCandidates);
-const familyCandidates = [...foundingFamilyCandidates, ...buildResidentCharacterCandidates(GWENITHEN_FAMILY, GWENITHEN_LOCAL_PERSONS)];
+const familyCandidates = [...foundingFamilyCandidates, ...buildResidentCharacterCandidates(GWENITHEN_FAMILY, GWENITHEN_LOCAL_PERSONS),
+  ...YSGELLFOR_NEW_FAMILIES.flatMap(({ family, residents }) => buildResidentCharacterCandidates(family, residents))];
 const localExports = buildYsgellforLocalCharacterExports();
 const exports = [...familyExports, ...localExports];
 const ids = new Set(exports.map(({ character }) => character.id));

@@ -211,7 +211,7 @@
                     {
                       "title": "Lleucu Myrgath",
                       "subtitle": "Leibgardist",
-                      "portrait": "../Stammbäume/assets/images/portraits/haus-myrgath/lleucu-myrgath.png",
+                      "portrait": "../Stammbäume/assets/images/portraits/haus-myrgath/lleucu-myrgath-v2.webp",
                       "text": ""
                     },
                     {

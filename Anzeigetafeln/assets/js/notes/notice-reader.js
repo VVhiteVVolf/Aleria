@@ -36,14 +36,18 @@
     document.getElementById('scroll-actions').innerHTML = rt().isEditMode()
       ? `<button class="s-btn s-edit" type="button" data-action="zettel-open-edit" data-zettel-id="${esc(activeId)}">Bearbeiten</button>${!archiveEntryId ? `<button class="s-btn" type="button" data-action="archive-publication" data-notice-id="${esc(activeId)}">Abhaken &amp; zusammenknüllen</button>` : ''}<button class="s-btn s-cancel" type="button" data-action="close-scroll">Schließen</button>`
       : '<button class="s-btn s-cancel" type="button" data-action="close-scroll">Schließen</button>';
-    if (!notice.secret) {
+    if (!notice.secret && notice.typ !== 'gedenken') {
+      const publicationId = notice.noticeGroupId || notice.id;
+      const config = window.TAFEL_CONFIG;
+      const sourceBoard = config.storage?.authoredNoticeSources?.find(source => source.publicationIds.includes(publicationId));
       const questLink = document.createElement('a'); questLink.className = 's-btn';
       questLink.textContent = 'Quest & Abenteuer ↗'; questLink.target = '_blank'; questLink.rel = 'noopener';
-      questLink.href = `/AleriaAlmanach/quests.html?board=${encodeURIComponent(window.TAFEL_CONFIG.boardId)}&notice=${encodeURIComponent(notice.noticeGroupId || notice.id)}`;
+      questLink.href = `/AleriaAlmanach/quests.html?board=${encodeURIComponent(sourceBoard?.boardId || config.boardId)}&notice=${encodeURIComponent(publicationId)}`;
       document.getElementById('scroll-actions').append(questLink);
     }
     const card = document.getElementById('scroll-card');
-    card.style.width = `min(${Number(notice.cardWidth) || rt().state().cardWidth || 1100}px, calc(100vw - 32px))`;
+    const readerWidth = window.TafelZettelConfig.readerWidth(notice, rt().state().cardWidth);
+    card.style.width = `min(${readerWidth}px, calc(100vw - 32px))`;
     card.setAttribute('aria-label', notice.title || 'Aushang');
     card.classList.toggle('is-stacked', stack.length > 1);
     stopTypography = window.TafelNoticeTypography.mount(content, notice);

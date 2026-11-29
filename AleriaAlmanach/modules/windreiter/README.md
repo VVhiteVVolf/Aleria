@@ -29,11 +29,11 @@ Standorte, alle vier Seiten und die Kommentarzuordnung bleiben erhalten.
 | II | Herkunft, Wesen und Beziehungen | Gildenbio |
 | III | Hintergrund in Aislearneach | Story für längere Texte |
 | IV | Fünf Dienstleistungen, Auftraggeber, Umfang und Bedingungen | Neues Service-Template |
-| V | Bürokratie und Verwaltungsaufgaben | Hierarchie mit zwei Reitern |
-| VI | Führungsränge, Champions und Haudegen | Hierarchie mit drei Reitern |
-| VII | Klassische Kriegerränge | Hierarchie |
-| VIII | Feste Standorte und wandernde Banner | Story mit Anime-Szene |
-| IX | Hauptbanner und regionale Banden | Hierarchie mit fünf Reitern |
+| V | Gildenrat, Verwaltung und Fachrollen | Dienstgrade · Dienstweg |
+| VI | Blutstadt, Gildenführung und Kettensprenger | Dienstgrade · Führungsbaum |
+| VII | Militärische Dienstgrade | Dienstgrade · Rangpyramide |
+| VIII | Bannerstandorte, administrative Niederlassungen und Lone Wolves | Story mit Anime-Szene |
+| IX | Fünf Hauptbanner, kleinere Verbände und Anlaufstellen | Dienstgrade · Parallele Bereiche |
 | X | Regulärer Windreiter mit geschlossenem Helm | Story mit RPG-Kriegerillustration |
 | XI | Ehre, Pflicht und Sold | Story |
 
@@ -45,33 +45,29 @@ und Prüfsummen der 17 lokal übernommenen Wappen. Wiederholte namenlose
 Porträtplatzhalter, leere Tabellenfelder und erfundene Jahreszahlen werden nicht
 in das Modul übernommen.
 
-Die Quelle nennt fünf Hauptbanner: Schwarzfische/Estryll, Windkriecher/Lothir,
-Schattenhunde/Tirnara, Nagerlegion/Aldervan Nord, Blutadler/Aldervan Süd. Sundara
-ist im Original gestrichen. Die Aldervan-Banden werden ohne unbelegte Zuweisung
-zu Nord oder Süd geführt. `Nagerlegio n` wird als `Nagerlegion` normalisiert.
-
-Die regulären Ränge waren leer. **Rekrut → Windreiter → Beschützer → Veteran**
-ist deshalb ausdrücklich als ergänzender Rangentwurf gekennzeichnet. Beschützer
-und das Wahlrecht ab diesem Rang sind belegt. Haudegen bleibt der Sonderrang
-ehemaliger Führung. Die unklare Formulierung zum Wahlgang wird im Quelltext
-erhalten und nicht in eine neue Wahlordnung umgedeutet. Die Aufgaben der
-Verwaltung und die Vertragsbedingungen sind erläuternde Ausarbeitungen; es
-werden keine Preise, Personenbesetzungen oder Kampfwerte festgelegt.
+Die [Gildenordnung vom 29. November 2026](sources/gildenordnung-2026-11-29.md)
+bestimmt die heutigen Zuständigkeiten und Ränge. Die Gildenführung und das
+weltweite Oberkommando sitzen in der Blutstadt auf Lothir. Der Rat orientiert
+sich an höfischen Vorbildern und in seiner Fachgliederung an den Schwarzfischen.
+Estryll, Lothir, Aldervan Nord, Aldervan Süd und Tirnara haben je ein Hauptbanner.
+Nesseltal dient zur Erklärung administrativer Niederlassungen als fiktiver Ort.
 
 ## Zuständigkeiten
 
 - `windreiter-model.mjs`: Module, Storytexte, Gildenbio und konkrete Service-Daten.
-- `windreiter-hierarchy.mjs`: Gildenordnung und Bannerregister.
+- `windreiter-hierarchy.mjs`: Daten der vier Seiten zur Gildenordnung.
+- `../rank-directory/`: wiederverwendbare Dienstgrad-Vorlage mit vier Ansichten.
 - `../guild-services/`: wiederverwendbare Service-Vorlage mit eigenem Sanitizer,
   Renderer, CSS und gemeinsamem Editor für Voll- und Inline-Bearbeitung.
 - `../archive/archive-section-registration.mjs`: gemeinsame Registrierung zur
   Buildzeit; beliebige Pfadtiefe, stabile IDs, bestehende Inhalte bleiben erhalten.
 - `../../scripts/build-windreiter.mjs`: erzeugt `windreiter-data.js`.
 
-Der bestehende Schwarzfische-Inhalt bleibt in `data/sections.js`. Die Registrierung
-referenziert nur seine ID und legt keine zweite Fassung an. Seine vier bisherigen
-Illustrationen und sein Wappen sind unverändert lokal gespeichert; ihre Herkunft
-und Prüfsummen stehen in `sources/schwarzfische-images.json`.
+Das ältere Schwarzfisch-Modul steht in `data/sections.js`. Seine vier Illustrationen
+und das Wappen sind unverändert lokal gespeichert. Ihre Herkunft und Prüfsummen
+stehen in `sources/schwarzfische-images.json`. Die neuere Organisationsakte
+steht in `../schwarzfische/`. Beide Texte verwenden die neue Abfolge von Cynwrigs
+Dienst bei den Kettensprengern, Bannergründung und Übernahme von Estryll.
 
 Die Standardpfade entsprechen dem vorhandenen Online-Baum, einschließlich der
 regionalen Ebene „Estryll Banden“. Redaktionelle Überschreibungen, eigene Module,
@@ -89,6 +85,13 @@ mit vollständigen Prompts und Originalpfaden. Enddateien liegen unter
 `public/assets/windreiter/`: fünf quadratische Service-Icons mit geprüftem echtem
 PNG-Alphakanal, zwei Anime-Szenen in 2:3 und eine Aquarell-/Gouache-/Tuschefigur
 in 2:3. Vorhandene Gildenwappen bestimmen Farben und Motive.
+
+Die Dienstgradseiten verwenden 24 eigene Abzeichen in Petrol, Elfenbein und
+Messing. Die Abzeichen stehen unter `public/assets/windreiter/hierarchy-icons/`.
+Die überlieferten Wappen der Kettensprenger und Hauptbanner zeigen weiterhin die
+jeweiligen Verbände. Der [Kontaktbogen](../../docs/art/windreiter-hierarchy-icons-20261129/kontaktbogen.png)
+zeigt die Abzeichen in zwei Anzeigegrößen. Das [Manifest](../../docs/art/windreiter-hierarchy-icons-20261129/manifest.json)
+verknüpft die aktiven PNGs mit den Generatororiginalen und den tatsächlichen Prompts.
 
 ```sh
 npm run build:windreiter

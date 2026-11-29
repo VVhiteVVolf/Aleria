@@ -117,6 +117,8 @@
 
   function renderZettelSidebarEdit(z){
     const tdef = typeById(z.typ) || typeById('notiz');
+    const portraitWidth = window.TafelZettelConfig.portraitWidth(z);
+    const readerWidth = window.TafelZettelConfig.readerWidth(z, state().cardWidth);
     if(z.typ === 'steckbrief' && !z.personen?.length){
       z.personen = [{portrait:z.portrait || '', title:z.title, untertitel:z.untertitel, text:z.text, table:(z.table || []).map(row => ({...row})), media:z.media?.portrait ? {portrait:{...z.media.portrait}} : {}}];
     }
@@ -162,7 +164,7 @@
     ${window.TafelNoticeTypography.controls(z)}
     ${window.TafelNoticeStackEditor.render(z)}
     ${mediaFields(z)}
-    ${['vermisst','steckbrief'].includes(z.typ) ? `<div class="zettel-layout-controls"><label class="lml">Porträtbreite</label><div class="zettel-range-row"><input type="range" min="120" max="320" step="10" value="${Number(z.sideWidth) || 180}" data-input-action="zettel-field" data-field="sideWidth"><span>${Number(z.sideWidth) || 180}px</span></div></div>` : ''}
+    ${['vermisst','steckbrief','gedenken'].includes(z.typ) ? `<div class="zettel-layout-controls"><label class="lml">Porträtbreite</label><div class="zettel-range-row"><input type="range" min="120" max="320" step="10" value="${portraitWidth}" data-input-action="zettel-field" data-field="sideWidth"><span>${portraitWidth}px</span></div></div>` : ''}
     <div class="e-group"><label class="lml">Verfasser / Unterschrift</label>
       <input class="e-inp" value="${esc(z.verfasserName || '')}" placeholder="Name des Verfassers" data-input-action="zettel-field" data-field="verfasserName"/></div>
     ${z.typ === 'zeitung' ? `<div class="e-group"><label class="lml">Verlags-Name / Zeitungstitel</label>
@@ -173,15 +175,16 @@
     ${z.typ !== 'zeitung' ? `<div class="e-group"><label class="lml">Text</label>
       ${richTextEditor('zettel-main-text', 'zettel-rich-field', 'data-field="text"', z.text || '')}</div>` : ''}
     ${artikelHTML}
-    ${z.typ === 'steckbrief' ? `
-    <div class="lsb-sec-ttl" style="margin:.8rem 0 .3rem;border-top:1px solid var(--border2);padding-top:.6rem;">Gesuchte Personen</div>
-    <div id="sb-personen-list">${renderPersonenList(z)}</div>
-    <button class="add-row" style="margin-bottom:.5rem;" data-action="person-add">＋ Person hinzufügen</button>
-    ` : `
+    ${z.typ !== 'steckbrief' ? `
     <div class="lsb-sec-ttl" style="margin:.6rem 0 .3rem;">Infotabelle</div>
     <div id="ze-table-rows">${tblRows}</div>
     <div style="display:flex;gap:.3rem;"><button class="add-row" style="flex:1;" data-action="zettel-table-add">＋ Zeile</button><button class="add-row" style="flex:1;border-style:solid;opacity:.8;" data-action="zettel-star-add">☆ Sternzeile</button></div>
-    `}
+    ` : ''}
+    ${z.typ === 'steckbrief' || tdef.personTable ? `
+    <div class="lsb-sec-ttl" style="margin:.8rem 0 .3rem;border-top:1px solid var(--border2);padding-top:.6rem;">${z.typ === 'gedenken' ? 'Im Gedenken genannte Personen' : 'Gesuchte Personen'}</div>
+    <div id="sb-personen-list">${renderPersonenList(z)}</div>
+    <button class="add-row" style="margin-bottom:.5rem;" data-action="person-add">＋ Person hinzufügen</button>
+    ` : ''}
     ${window.TafelNoticeRewards.editor(z)}
     <div class="e-group" style="display:flex;align-items:center;gap:.5rem;margin-top:.5rem;">
       <input type="checkbox" id="ze-secret" ${z.secret ? 'checked' : ''} data-input-action="zettel-field" data-field="secret"/>
@@ -191,10 +194,10 @@
   <div id="sb-footer">
     <div style="width:100%;display:flex;align-items:center;gap:.5rem;padding:.3rem .1rem .4rem;border-bottom:1px solid var(--border2);margin-bottom:.15rem;">
       <span style="font-family:'Cinzel',serif;font-size:.6rem;color:#5a3a08;white-space:nowrap;">↔ Detailansicht</span>
-      <input type="range" id="card-w-slider-z" min="500" max="1600" step="20" value="${z.cardWidth || state().cardWidth || 1100}"
+      <input type="range" id="card-w-slider-z" min="500" max="1600" step="20" value="${readerWidth}"
         style="flex:1;accent-color:var(--gold);cursor:pointer;"
         data-input-action="zettel-card-width" data-zettel-id="${z.id}"/>
-      <span id="card-w-val-z" style="font-family:'Cinzel',serif;font-size:.6rem;color:#5a3a08;min-width:36px;">${z.cardWidth || state().cardWidth || 1100}px</span>
+      <span id="card-w-val-z" style="font-family:'Cinzel',serif;font-size:.6rem;color:#5a3a08;min-width:36px;">${readerWidth}px</span>
     </div>
     <button class="s-btn s-save" data-action="zettel-save-close">✓ Speichern</button>
     <button class="s-btn s-cancel" data-action="close-sidebar">Schließen</button>
@@ -284,6 +287,7 @@
   function renderPersonenList(z){
     const pers = z.personen || [];
     if(!pers.length) return '<em style="opacity:.5;font-size:.8rem;">Keine Personen</em>';
+    const memorial = z.typ === 'gedenken';
     return pers.map((p, i) => `
   <div style="border:1px solid var(--border2);border-radius:3px;padding:.55rem .6rem;margin-bottom:.4rem;background:#f0e8c0;">
     <div style="display:flex;align-items:center;gap:.4rem;margin-bottom:.35rem;">
@@ -292,15 +296,15 @@
     </div>
     <label class="lml">Name / Titel</label>
     <input class="e-inp" value="${esc(p.title || '')}" placeholder="Name…" data-input-action="person-field" data-person-index="${i}" data-field="title"/>
-    <label class="lml" style="margin-top:.3rem;">Untertitel / Alias</label>
-    <input class="e-inp" value="${esc(p.untertitel || '')}" placeholder="Alias, Beinamen…" data-input-action="person-field" data-person-index="${i}" data-field="untertitel"/>
-    ${window.TafelNoticeMediaPicker.field(p, 'portrait', 'Portrait', i)}
+    <label class="lml" style="margin-top:.3rem;">${memorial ? 'Untertitel' : 'Untertitel / Alias'}</label>
+    <input class="e-inp" value="${esc(p.untertitel || '')}" placeholder="${memorial ? 'Herkunft, Lebensjahre…' : 'Alias, Beinamen…'}" data-input-action="person-field" data-person-index="${i}" data-field="untertitel"/>
+    ${window.TafelNoticeMediaPicker.field(p, 'portrait', memorial ? 'Porträtskizze' : 'Portrait', i)}
     ${personImageControls(i, p)}
     <label class="lml" style="margin-top:.3rem;">Beschreibungstext</label>
     ${richTextEditor(`zettel-person-${i}-text`, 'person-rich-field', `data-person-index="${i}" data-field="text"`, p.text || '')}
     <label class="lml" style="margin-top:.3rem;">Infotabelle</label>
     <div id="sb-pers-tbl-${i}">${renderPersonTable(p, i)}</div>
-    <div style="display:flex;gap:.3rem;margin-top:.3rem;"><button class="add-row" style="flex:1;" data-action="person-table-add" data-person-index="${i}">＋ Zeile</button><button class="add-row" style="flex:1.6;border-style:solid;opacity:.8;" data-action="person-table-template" data-person-index="${i}">📋 Verbrechen &amp; Kopfgeld</button></div>
+    <div style="display:flex;gap:.3rem;margin-top:.3rem;"><button class="add-row" style="flex:1;" data-action="person-table-add" data-person-index="${i}">＋ Zeile</button><button class="add-row" style="flex:1.6;border-style:solid;opacity:.8;" data-action="person-table-template" data-person-index="${i}">${memorial ? '📋 Verbleib &amp; Bestattung' : '📋 Verbrechen &amp; Kopfgeld'}</button></div>
   </div>`).join('');
   }
 
@@ -366,7 +370,7 @@
     const z = currentZettel();
     if(!z?.personen?.[pi]) return;
     if(!z.personen[pi].table) z.personen[pi].table = [];
-    const tpl = [
+    const tpl = typeById(z.typ)?.personTable || [
       {k:'Hauptverbrechen', v:'', type:'text'},
       {k:'Gefährlichkeitsgrad', v:'0', type:'stars'},
       {k:'Bekannte Opfer / Ziele', v:'', type:'text'},
@@ -395,7 +399,7 @@
     const z = currentZettel();
     if(!z) return;
     if(!z.personen) z.personen = [];
-    z.personen.push({portrait:'', title:'', untertitel:'', text:'', imageFit:'cover', imagePosition:'center', table:[]});
+    z.personen.push(window.TafelZettelConfig.createPerson(z.typ));
     document.getElementById('sb-personen-list').innerHTML = renderPersonenList(z);
     preview();
     save();

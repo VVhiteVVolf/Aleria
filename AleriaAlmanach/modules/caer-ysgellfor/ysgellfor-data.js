@@ -18,8 +18,8 @@
       "subtitle": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
       "type": "Burg und Zollstation",
       "category": "Caer Ysgellfor · Bannkreis Gwynthor",
-      "image": "/Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor.webp",
-      "previewImage": "/Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor.webp",
+      "image": "/Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor-v6.webp",
+      "previewImage": "/Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor-v6.webp",
       "icon": "⌂",
       "symbol": "/AleriaAlmanach/assets/caer-ysgellfor/icons/burg.webp",
       "stamp": "Caer Ysgellfor",
@@ -85,7 +85,7 @@
             "tabs": [
               {
                 "label": "Ortskarte",
-                "image": "/Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor.webp",
+                "image": "/Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor-v6.webp",
                 "imageLink": "/Karten/karte.html?map=caer-ysgellfor",
                 "imageFormat": "free",
                 "imageFit": "contain",
@@ -100,7 +100,7 @@
               },
               {
                 "title": "Burg und Wirtschaftshöfe",
-                "text": "Südlich der Straße liegt die kleine steinerne Hauptburg. Die runde Holzpalisade fasst den offenen Platz, die Vorratsannahme und das Ysgellfor-Haus. Herberge, Werkstatt und Krämerladen liegen am Straßenrand, Acker- und Viehhof am Ortsrand."
+                "text": "Südlich der Straße liegt die kleine steinerne Hauptburg. Die geknickte Holzpalisade fasst den offenen Platz, die Vorratsannahme und das Ysgellfor-Haus. Herberge, Werkstatt und Krämerladen liegen am Straßenrand. Getreidestreifen, Brachen und Viehweiden umgeben den Ort."
               },
               {
                 "title": "Orte öffnen",
@@ -140,7 +140,7 @@
               "Caer Ysgellfor · Bannkreis Gwynthor"
             ]
           ],
-          "description": "<p>Die Ysgellfor beaufsichtigten Zoll und Verkehr an diesem Straßenstück schon vor dem Ausbau der Befestigung. Seit dem Bau wohnen sie am Ort. Die Burg wurde nach den Beamten benannt, deren Arbeit den Durchgang und die Abgaben über Generationen geordnet hat.</p><p>Die Hauptstraße läuft gerade durch den befestigten Straßenabschnitt, mit einer Zollstation an jedem Ende. Eine runde Holzpalisade umgibt den offenen Platz. Die kleine Hauptburg aus Stein liegt weiter südlich. Straße, Lieferhof und Amt liegen nah beieinander, sodass die kleine Besatzung auch die umliegenden Höfe betreuen kann.</p><p>Statthalter und Hauptmann Rhydric Argall hat die örtliche Obrigkeit. Er folgte 1738 auf den verstorbenen Burgherrn und lebt mit seinem Sohn und Knappen Perwyn auf der Burg. Die Ysgellfor besetzen die zivilen Ämter auch bei einem Wechsel des Hauptmanns.</p><p>Wachvogt Maeron teilt die Ortswache in vier Ablösungen ein. Jede Besetzung hält beide Zollstationen, den Burghof, die Wachstube und die Straßenstreife im Blick. Die Wache prüft den Durchgang und leitet Fragen zu Abgaben an Rhiwallon weiter. Cefins Waffenknechte halten das Dienstgerät bereit und verstärken bei Bedarf eine Ablösung.</p><p>Kleine Fuhren der umliegenden Höfe und Lieferungen aus dem Nordosten, auch aus Bronhir und Bronfelen, gehen über Caer Ysgellfor nach Gwynthor. An der Annahme werden Gemüse, Fleisch, Obst, Holz, Felle, Weizen und anderes Getreide getrennt erfasst. Der Vorratshof hält die Ware bis zur Weiterfahrt bereit.</p><p>Schreiber, Burschen und Mägde halten die Amtsarbeit und die Versorgung in Gang. Neben der Küche liegt die kleine Metzgerei, die mit Jäger Tegid zusammenarbeitet. Zur Burg gehören ein Arrest und der Zwinger für sechs Burghunde.</p><p>Burgkaplan Abaelen betreut die kleine Kapelle. Er gibt die Arbeit an Kurator Neddyr und Akolyth Saithen weiter. Die beiden schweigenden Büßer pflegen das Gräberfeld am Burgrand.</p><p>Talyfer Gwyllach ermittelt in örtlichen Fällen für Rhydric. Gweirlun Brândyddyn ist als militärischer Ermittler für Dienstvorfälle abgeordnet. Grenzgesandte Helygae Swyll hält den Schriftverkehr mit Gwynthor aufrecht und untersteht dort der Gesandtschaftsmeisterin Neala Wyrm.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur interaktiven Ortskarte</a></p><h3>Szenen</h3><ul><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-zollstation-westen\">Südwestliche Zollstation</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-zollstation-osten\">Nordöstliche Zollstation</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-burghof\">Hof der Hauptburg</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-amtsstube\">Amtsstube des Statthalters</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-wachstube\">Wachstube</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-mannschaftsstube\">Mannschaftsstube</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-burgkueche\">Burgküche</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-hauptmannskammer\">Kammer des Hauptmanns</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-brunnenhof\">Brunnenhof</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-burgschreibstube\">Burgschreibstube</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-burgarrest\">Kleiner Burgarrest</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-hundezwinger\">Hundezwinger und Auslauf</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-burgmetzgerei\">Burgmetzgerei neben der Küche</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-burgkapelle\">Kleine Burgkapelle</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-burggrabfeld\">Gräberfeld am Burgrand</a></li></ul><h3>Gebäude und Höfe</h3><ul><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-haus-ysgellfor\">Haus der Ysgellfor</a> · Wohnhaus, Familie und zivile Amtsüberlieferung</li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-herberge\">Zur Ährengarbe</a> · Die Straßenherberge der Gwenithen mit Schankstube, Gästekammer und kleinem Stallhof</li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-schmiede\">Schmiede &amp; Stellmacherei</a> · Eisenwaren, Wagenholz und Reparaturen für den täglichen Bedarf</li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof\">Vorratshof und Speicher</a> · Waage, Zwischenlager und Wagenremise innerhalb der Befestigung</li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-ackerhof\">Ackerhof bei den Feldern</a> · Getreidestreifen, Gemüsebeete und Obst am Rand des Ortes</li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-viehhof\">Viehhof und Koppel</a> · Stallarbeit und Viehversorgung am Ortsrand</li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-kraemerladen\">Maesrens Reisebedarf</a> · Alltagswaren und Reisebedarf an der nordöstlichen Durchfahrt</li></ul>"
+          "description": "<p>Die Ysgellfor beaufsichtigten Zoll und Verkehr an diesem Straßenstück schon vor dem Ausbau der Befestigung. Seit dem Bau wohnen sie am Ort. Die Burg wurde nach den Beamten benannt, deren Arbeit den Durchgang und die Abgaben über Generationen geordnet hat.</p><p>Die Hauptstraße läuft gerade durch den befestigten Straßenabschnitt, mit einer Zollstation an jedem Ende. Eine unregelmäßig gezogene Holzpalisade umgibt den offenen Platz, den Vorratshof und die kleine südliche Hauptburg aus Stein. Jenseits der Palisade liegen Getreidestreifen, Brachen und Viehweiden.</p><p>Statthalter und Hauptmann Rhydric Argall hat die örtliche Obrigkeit. Er folgte 1738 auf den verstorbenen Burgherrn und lebt mit seinem Sohn und Knappen Perwyn auf der Burg. Die Ysgellfor besetzen die zivilen Ämter auch bei einem Wechsel des Hauptmanns.</p><p>Wachvogt Maeron teilt die Ortswache in vier Ablösungen ein. Jede Besetzung hält beide Zollstationen, den Burghof, die Wachstube und die Straßenstreife im Blick. Die Wache prüft den Durchgang und leitet Fragen zu Abgaben an Rhiwallon weiter. Cefins Waffenknechte halten das Dienstgerät bereit und verstärken bei Bedarf eine Ablösung.</p><p>Kleine Fuhren der umliegenden Höfe und Lieferungen aus dem Nordosten, auch aus Bronhir und Bronfelen, gehen über Caer Ysgellfor nach Gwynthor. An der Annahme werden Gemüse, Fleisch, Obst, Holz, Felle, Weizen und anderes Getreide getrennt erfasst. Der Vorratshof hält die Ware bis zur Weiterfahrt bereit.</p><p>Schreiber, Burschen und Mägde halten die Amtsarbeit und die Versorgung in Gang. Neben der Küche liegt die kleine Metzgerei, die mit Jäger Tegid zusammenarbeitet. Zur Burg gehören ein Arrest und der Zwinger für sechs Burghunde.</p><p>Burgkaplan Abaelen betreut die kleine Kapelle. Er gibt die Arbeit an Kurator Neddyr und Akolyth Saithen weiter. Die beiden schweigenden Büßer pflegen das Gräberfeld am Burgrand.</p><p>An den Werkstätten und Höfen leben die Haelarn, Caeonwydd, Brynlaeth und Porthonnen. Brenor kommt vom Ackerhof zur Burgmetzgerei, Iwrwyn vom Vorratshof zur Schreibstube und Nerys vom Viehhof zum Südwesttor. Brenwyn lernt bei den Haelarn und kehrt nach Feierabend zu seiner Familie auf dem Ackerhof zurück.</p><p>Talyfer Gwyllach ermittelt in örtlichen Fällen für Rhydric. Gweirlun Brândyddyn ist als militärischer Ermittler für Dienstvorfälle abgeordnet. Grenzgesandte Helygae Swyll hält den Schriftverkehr mit Gwynthor aufrecht und untersteht dort der Gesandtschaftsmeisterin Neala Wyrm.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur interaktiven Ortskarte</a></p><h3>Szenen</h3><ul><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-zollstation-westen\">Südwestliche Zollstation</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-zollstation-osten\">Nordöstliche Zollstation</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-burghof\">Hof der Hauptburg</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-amtsstube\">Amtsstube des Statthalters</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-wachstube\">Wachstube</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-mannschaftsstube\">Mannschaftsstube</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-burgkueche\">Burgküche</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-hauptmannskammer\">Kammer des Hauptmanns</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-brunnenhof\">Brunnenhof</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-burgschreibstube\">Burgschreibstube</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-burgarrest\">Kleiner Burgarrest</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-hundezwinger\">Hundezwinger und Auslauf</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-burgmetzgerei\">Burgmetzgerei neben der Küche</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-burgkapelle\">Kleine Burgkapelle</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-burggrabfeld\">Gräberfeld am Burgrand</a></li></ul><h3>Gebäude und Höfe</h3><ul><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-haus-ysgellfor\">Haus der Ysgellfor</a> · Wohnhaus, Familie und zivile Amtsüberlieferung</li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-herberge\">Zur Ährengarbe</a> · Die Straßenherberge der Gwenithen mit Schankstube, Gästekammer und kleinem Stallhof</li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-schmiede\">Schmiede &amp; Stellmacherei</a> · Eisenwaren, Wagenholz und Reparaturen für den täglichen Bedarf</li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof\">Vorratshof und Speicher</a> · Waage, Zwischenlager und Wagenremise innerhalb der Befestigung</li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-ackerhof\">Ackerhof bei den Feldern</a> · Getreidestreifen, Gemüsebeete und Obst am Rand des Ortes</li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-viehhof\">Viehhof und Koppel</a> · Stallarbeit und Viehversorgung am Ortsrand</li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-kraemerladen\">Maesrens Reisebedarf</a> · Alltagswaren und Reisebedarf an der nordöstlichen Durchfahrt</li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=castell-ysgellfor\">Innenhof und Anzeigetafel</a> · Offener Burghof am Brunnen</li></ul>"
         },
         {
           "schemaVersion": 1,
@@ -302,7 +302,7 @@
                         "title": "Iwrwyn",
                         "subtitle": "Burgschreiber",
                         "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/iwrwyn.webp",
-                        "text": "<p>Iwrwyn führt unter Madog die amtlichen Register der Burg. Er prüft, welche Eingaben noch offen sind, und legt die erledigten Schriftstücke zur Ablage. Wenn jemand einen älteren Bescheid sucht, kennt er das richtige Fach.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-iwrwyn\">Zur Figurenakte</a></p>"
+                        "text": "<p>Iwrwyn führt unter Madog die amtlichen Register der Burg. Er prüft offene Eingaben und legt erledigte Schriftstücke ab. Er lebt mit seiner Frau Briallen am Vorratshof.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-iwrwyn\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-porthonnen&amp;mode=view\">Zum Stammbaum</a></p>"
                       },
                       {
                         "id": "burg-rhewella",
@@ -396,7 +396,7 @@
                         "title": "Nerys",
                         "subtitle": "Torwächterin",
                         "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/ortswache-silhouette.webp",
-                        "text": "<p>Nerys stammt aus dem östlichen Bannkreis. Sie empfängt Reisende an der südwestlichen Station, hört genau zu und schickt Frachtfragen zu Rhiwallon. Fremden erklärt sie den Weg zum Brunnen oder zur Herberge.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-nerys\">Zur Figurenakte</a></p>"
+                        "text": "<p>Nerys stammt aus dem östlichen Bannkreis. Sie empfängt Reisende an der südwestlichen Station, schickt Frachtfragen zu Rhiwallon und erklärt Fremden den Weg zum Brunnen oder zur Herberge. Sie wohnt mit ihrem Mann Guto am Viehhof.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-nerys\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-brynlaeth&amp;mode=view\">Zum Stammbaum</a></p>"
                       },
                       {
                         "id": "burg-idwal",
@@ -600,7 +600,7 @@
                         "title": "Brenor",
                         "subtitle": "Metzgermeister",
                         "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/brenor.webp",
-                        "text": "<p>Brenor führt die kleine Nebenstube der Burgküche. Mit Eluned bespricht er ihren Bedarf, mit Tegid die Anlieferung von Wildbret. Er führt den Vorrat der Metzgerei und teilt die Arbeit in der Nebenstube ein.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-brenor\">Zur Figurenakte</a></p>"
+                        "text": "<p>Brenor führt die kleine Nebenstube der Burgküche. Mit Eluned bespricht er ihren Bedarf, mit Tegid die Anlieferung von Wildbret. Er führt den Vorrat der Metzgerei und teilt die Arbeit ein. Nach Dienstschluss kehrt er zu Mair und den Kindern auf den Ackerhof zurück.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-brenor\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-caeonwydd&amp;mode=view\">Zum Stammbaum</a></p>"
                       }
                     ]
                   },
@@ -839,6 +839,7 @@
           "pageTitle": "Familien von Caer Ysgellfor",
           "commentThreadKey": "familien",
           "familyDirectoryPage": true,
+          "description": "<h3>Nachbarschaft und Arbeit</h3><p>Ifan und Guto helfen einander mit den Tieren und leihen sich Futter, wenn eine Lieferung ausbleibt. In der Ährengarbe arbeiten Llinos und Aderys bei Wäsche und Gästekammern zusammen.</p><p>Eifion, Rhobert, Rhunon und Stig halten sich unter den Waffenknechten zusammen. Nach der Ausgabe sitzen sie oft noch am Tisch in der Wachunterkunft.</p><p>Cyrwen trifft Brenwyn und Elen nach der Arbeit in der Ährengarbe. Avelin ist mit Guto und Nerys befreundet. Thalen hält sich nach der letzten Fuhre gern bei Iorwerth und Tegan auf.</p>",
           "familyDirectory": {
             "families": [
               {
@@ -864,6 +865,30 @@
                 "description": "Hauptmann Rhydric und sein Sohn Perwyn leben auf der Burg. Der Stammsitz liegt in Llysfaen.",
                 "image": "../Stammb%C3%A4ume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Llysfaen/Argall.png",
                 "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-argall&mode=view"
+              },
+              {
+                "name": "Familie Haelarn",
+                "description": "Mabon und Celyn aus der Familie Haelarn führen die Schmiede und Stellmacherei an der Hauptstraße von Caer Ysgellfor.",
+                "image": "/AleriaAlmanach/assets/caer-ysgellfor/icons/haelarn-wappen.webp",
+                "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-haelarn&mode=view"
+              },
+              {
+                "name": "Familie Caeonwydd",
+                "description": "Mair Caeonwydd bewirtschaftet den Ackerhof mit ihrer Familie. Ihr Mann Brenor führt die Metzgerei der Burg.",
+                "image": "/AleriaAlmanach/assets/caer-ysgellfor/icons/caeonwydd-wappen.webp",
+                "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-caeonwydd&mode=view"
+              },
+              {
+                "name": "Familie Brynlaeth",
+                "description": "Guto und sein jüngerer Bruder Saithwyn versorgen den Viehhof. Gutos Frau Nerys hält Wache an der Südweststation.",
+                "image": "/AleriaAlmanach/assets/caer-ysgellfor/icons/brynlaeth-wappen.webp",
+                "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-brynlaeth&mode=view"
+              },
+              {
+                "name": "Familie Porthonnen",
+                "description": "Briallen und ihr Bruder Lleuar arbeiten am Vorratshof. Briallens Mann Iwrwyn führt die Register der Burg.",
+                "image": "/AleriaAlmanach/assets/caer-ysgellfor/icons/porthonnen-wappen.webp",
+                "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-porthonnen&mode=view"
               }
             ],
             "postings": [
@@ -1543,6 +1568,13 @@
         "caer-ysgellfor-sioned",
         "caer-ysgellfor-rhunedd",
         "caer-ysgellfor-aderys",
+        "caer-ysgellfor-sioned-ehemann",
+        "caer-ysgellfor-elen-gwenithen",
+        "caer-ysgellfor-iwan-gwenithen",
+        "caer-ysgellfor-nia-gwenithen",
+        "caer-ysgellfor-rhunedd-ehefrau",
+        "caer-ysgellfor-bedwyr-gwenithen",
+        "caer-ysgellfor-iestyn-gwenithen",
         "caer-ysgellfor-ifan",
         "caer-ysgellfor-llinos"
       ],
@@ -1566,6 +1598,10 @@
               "Sioned und Rhunedd Gwenithen"
             ],
             [
+              "Haushalt",
+              "Die beiden Familien mit fünf Kindern und Großmutter Aderys"
+            ],
+            [
               "Angestellte",
               "Ifan und Llinos"
             ],
@@ -1578,7 +1614,7 @@
               "Caer Ysgellfor · Bannkreis Gwynthor"
             ]
           ],
-          "description": "<p>Die Gwenithen wohnen hinter der Schankstube. Sioned leitet die Ährengarbe mit ihrem jüngeren Bruder Rhunedd. Ihre verwitwete Mutter Aderys kümmert sich um die trockenen Vorräte und die Wäsche. Die Familie beschäftigt Ifan für Stall und Hof sowie Llinos für die Gästekammer und das Auftragen.</p><p>Sioned setzt den Kessel früh auf und nimmt die Lieferungen aus dem Ort an. Rhunedd vergibt die Betten und führt das Hausbuch. Gegen Abend steht er am Tresen, während Llinos die Speisen aufträgt. Aderys kennt den Vorrat an Mehl und Leinen und richtet saubere Bettwäsche für den nächsten Wechsel.</p><p>Vor dem Aufbruch kann man bei Sioned Wegzehrung abholen. Ifan füttert und tränkt die Pferde im kleinen Gästehof. Sind die wenigen Plätze belegt, geht eine größere Fuhre zum Vorratshof weiter. Essen, Nachtlager und Pferdeversorgung werden einzeln abgerechnet. Wer sich nach Pferdezucht erkundigen will, kann sich an das Marchwern-Gestüt im Bannkreis wenden.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur interaktiven Ortskarte</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor\">Zur Burg und Ortsübersicht</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=marchwern-gestuet\">Zum Marchwern-Gestüt im Bannkreis</a></p><h3>Szenen</h3><ul><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-herberge&amp;thread=caer-ysgellfor-herberge%3A%3Asession%3Acaer-ysgellfor-aehrengarbe-schankstube\">Schankstube der Ährengarbe</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-herberge&amp;thread=caer-ysgellfor-herberge%3A%3Asession%3Acaer-ysgellfor-aehrengarbe-gaestekammer\">Gästekammer der Ährengarbe</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-herberge&amp;thread=caer-ysgellfor-herberge%3A%3Asession%3Acaer-ysgellfor-aehrengarbe-stallhof\">Stallhof der Ährengarbe</a></li></ul>"
+          "description": "<p>Sioned und ihr jüngerer Bruder Rhunedd führen die Ährengarbe. Hinter der Schankstube wohnen ihre beiden Familien zusammen mit ihrer verwitweten Mutter Aderys. Ifan arbeitet im Stall und Llinos betreut die Gästekammer und hilft beim Auftragen.</p><p>Sioned leitet die Küche. Ihr Mann nimmt Lieferungen im Hof an und kümmert sich um das Brennholz. Elen hilft ihrer Mutter bei der kalten Küche, Iwan bringt Wasser und Holz zum Herd und Nia richtet Brot und Tischdecken. Rhunedd führt den Ausschank und das Gästebuch. Seine Frau betreut die Zimmer und rechnet die Übernachtungen mit ihm ab. Bedwyr sortiert Becher und Löffel, Iestyn faltet neben den Erwachsenen die Servietten. Aderys behält Vorräte und Wäsche im Blick.</p><p>Vor dem Aufbruch kann man bei Sioned Wegzehrung abholen. Ifan füttert und tränkt die Pferde im kleinen Gästehof. Sind die wenigen Plätze belegt, geht eine größere Fuhre zum Vorratshof weiter. Essen, Nachtlager und Pferdeversorgung werden einzeln abgerechnet. Wer sich nach Pferdezucht erkundigen will, kann sich an das Marchwern-Gestüt im Bannkreis wenden.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur interaktiven Ortskarte</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor\">Zur Burg und Ortsübersicht</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=marchwern-gestuet\">Zum Marchwern-Gestüt im Bannkreis</a></p><h3>Szenen</h3><ul><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-herberge&amp;thread=caer-ysgellfor-herberge%3A%3Asession%3Acaer-ysgellfor-aehrengarbe-schankstube\">Schankstube der Ährengarbe</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-herberge&amp;thread=caer-ysgellfor-herberge%3A%3Asession%3Acaer-ysgellfor-aehrengarbe-gaestekammer\">Gästekammer der Ährengarbe</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-herberge&amp;thread=caer-ysgellfor-herberge%3A%3Asession%3Acaer-ysgellfor-aehrengarbe-stallhof\">Stallhof der Ährengarbe</a></li></ul>"
         },
         {
           "schemaVersion": 1,
@@ -1593,7 +1629,7 @@
             "centerLabel": "Bannkreis Gwynthor",
             "motto": "Herberge und Schankstube",
             "sideImage": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/aehrengarbe-schankstube.webp",
-            "description": "<p>Sioned verantwortet Herd und Einkauf. Rhunedd führt die Schankstube und regelt die Übernachtungen. Aderys führt Vorrat und Wäsche. Llinos richtet tagsüber die Kammer und hilft abends im Schankraum. Ifan macht Stall und Hof. Rhunedd vertritt ihn dort an seinem freien Tag.</p>",
+            "description": "<p>Sioned und ihre Familie arbeiten vor allem an Herd und Hof. Rhunedd und seine Familie kümmern sich um Schankstube und Übernachtungen. Aderys führt Vorräte und Wäsche. Die Kinder helfen bei kleinen Handgriffen unter Aufsicht. Llinos arbeitet in der Kammer und im Schankraum. Ifan betreut die Gastpferde und wird bei Bedarf von Rhunedd vertreten.</p>",
             "detailsTitle": "Ort und Aufgaben",
             "details": [
               {
@@ -1603,6 +1639,10 @@
               {
                 "label": "Leitung",
                 "value": "Sioned und Rhunedd Gwenithen"
+              },
+              {
+                "label": "Haushalt",
+                "value": "Die beiden Familien mit fünf Kindern und Großmutter Aderys"
               },
               {
                 "label": "Angestellte",
@@ -1642,15 +1682,78 @@
                         "id": "herberge-rhunedd",
                         "title": "Rhunedd Gwenithen",
                         "subtitle": "Mitinhaber und Schankwirt",
-                        "portrait": "/Stammbäume/assets/images/placeholders/male.png",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhunedd.webp",
                         "text": "<p>Rhunedd führt abends den Ausschank und nimmt Ankommende an der Tür in Empfang. Er hält das Gästebuch, weist die Schlafplätze zu und übernimmt die Stallrunde, wenn Ifan seinen freien Tag hat.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-rhunedd\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-gwenithen&amp;mode=view\">Zum Stammbaum</a></p>"
                       },
                       {
                         "id": "herberge-aderys",
                         "title": "Aderys Gwenithen",
                         "subtitle": "Vorrats- und Wäscheführung",
-                        "portrait": "/Stammbäume/assets/images/placeholders/female.png",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/aderys.webp",
                         "text": "<p>Aderys ist die verwitwete Mutter von Sioned und Rhunedd. Sie führt die Keller- und Kammerbestände, teilt saubere Wäsche aus und passt auf den Warmhaltetopf auf, wenn Sioned eine Lieferung annimmt.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-aderys\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-gwenithen&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Sioneds Haushalt · Küche und Hof",
+                    "columns": 2,
+                    "startsGroup": true,
+                    "nodes": [
+                      {
+                        "id": "herberge-sioned-ehemann",
+                        "title": "Sioneds Ehemann",
+                        "subtitle": "Hof, Lieferungen und Brennholz",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/sioned-ehemann.webp",
+                        "text": "<p>Sioneds Ehemann nimmt die Lieferwagen im Hof in Empfang, bringt Säcke und Kisten in die Kammer und hält den Holzvorrat für Sioneds Herd bereit. Er spricht sich mit Ifan ab, wenn ein Lieferwagen den Weg zum Stall braucht.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-sioned-ehemann\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-gwenithen&amp;mode=view\">Zum Stammbaum</a></p>"
+                      },
+                      {
+                        "id": "herberge-elen-gwenithen",
+                        "title": "Elen Gwenithen",
+                        "subtitle": "Kalte Küche und Küchendienst",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/elen-gwenithen.webp",
+                        "text": "<p>Elen ist Sioneds älteste Tochter. Sie bereitet mit ihrer Mutter Brot, Käse und kalte Wegzehrung vor und richtet beim Abenddienst die Schüsseln an.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-elen-gwenithen\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-gwenithen&amp;mode=view\">Zum Stammbaum</a></p>"
+                      },
+                      {
+                        "id": "herberge-iwan-gwenithen",
+                        "title": "Iwan Gwenithen",
+                        "subtitle": "Wasser und Holz für die Küche",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/iwan-gwenithen.webp",
+                        "text": "<p>Iwan ist Sioneds Sohn. Er füllt den Wasserkrug und bringt kleine Bündel trockenes Holz aus dem Vorrat seines Vaters bis vor die Küchentür.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-iwan-gwenithen\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-gwenithen&amp;mode=view\">Zum Stammbaum</a></p>"
+                      },
+                      {
+                        "id": "herberge-nia-gwenithen",
+                        "title": "Nia Gwenithen",
+                        "subtitle": "Tischdecken und Brot richten",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/nia-gwenithen.webp",
+                        "text": "<p>Nia ist Sioneds jüngste Tochter. Bevor die Gäste hereinkommen, hilft sie ihrer Mutter beim Decken der Tische und legt das geschnittene Brot in die Körbe.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-nia-gwenithen\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-gwenithen&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Rhunedds Haushalt · Gästedienst",
+                    "columns": 2,
+                    "startsGroup": true,
+                    "nodes": [
+                      {
+                        "id": "herberge-rhunedd-ehefrau",
+                        "title": "Rhunedds Ehefrau",
+                        "subtitle": "Zimmer und Abrechnung",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhunedd-ehefrau.webp",
+                        "text": "<p>Rhunedds Ehefrau prüft mit Llinos, ob die Gästekammer bereit ist, und gleicht nach dem Abendessen die Zimmerkosten und offenen Rechnungen mit Rhunedds Einträgen im Hausbuch ab.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-rhunedd-ehefrau\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-gwenithen&amp;mode=view\">Zum Stammbaum</a></p>"
+                      },
+                      {
+                        "id": "herberge-bedwyr-gwenithen",
+                        "title": "Bedwyr Gwenithen",
+                        "subtitle": "Becher und Löffel sortieren",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/bedwyr-gwenithen.webp",
+                        "text": "<p>Bedwyr ist Rhunedds älterer Sohn. Vor dem Tagesdienst zählt er mit seinem Vater die sauberen Becher und legt die Löffel für den nächsten Tisch bereit.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-bedwyr-gwenithen\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-gwenithen&amp;mode=view\">Zum Stammbaum</a></p>"
+                      },
+                      {
+                        "id": "herberge-iestyn-gwenithen",
+                        "title": "Iestyn Gwenithen",
+                        "subtitle": "Servietten falten",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/iestyn-gwenithen.webp",
+                        "text": "<p>Iestyn ist Rhunedds jüngerer Sohn. Wenn seine Mutter die Kammer prüft, sitzt er am Ende des Tisches und faltet mit Aderys die Servietten für die Schankstube.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-iestyn-gwenithen\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-gwenithen&amp;mode=view\">Zum Stammbaum</a></p>"
                       }
                     ]
                   }
@@ -1676,7 +1779,7 @@
                         "id": "herberge-llinos",
                         "title": "Llinos",
                         "subtitle": "Angestellte Schank- und Kammermagd",
-                        "portrait": "/Stammbäume/assets/images/placeholders/female.png",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/llinos.webp",
                         "text": "<p>Llinos richtet das Waschwasser und die Gästebetten. Vor dem Abendessen legt sie Aderys die benutzte Wäsche zur Seite und wechselt dann in die Schankstube. Dort trägt sie auf und hält den Tresen frei, während Rhunedd die Ankünfte ins Hausbuch schreibt.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-llinos\">Zur Figurenakte</a></p>"
                       }
                     ]
@@ -1956,9 +2059,13 @@
           "sessionCast": [
             "caer-ysgellfor-sioned",
             "caer-ysgellfor-rhunedd",
-            "caer-ysgellfor-llinos"
+            "caer-ysgellfor-llinos",
+            "caer-ysgellfor-elen-gwenithen",
+            "caer-ysgellfor-nia-gwenithen",
+            "caer-ysgellfor-bedwyr-gwenithen",
+            "caer-ysgellfor-iestyn-gwenithen"
           ],
-          "sessionIntro": "<p>Fuhrleute und Reisende teilen die wenigen Tische. Sioned lässt den Tageskessel leise köcheln und nimmt Bestellungen für die Wegzehrung entgegen. Rhunedd schenkt am Tresen aus und trägt Übernachtungen ins Hausbuch ein. Llinos kommt mit den Schüsseln vom Herd.</p><p><strong>Hier anzutreffen</strong> Sioned Gwenithen, Rhunedd Gwenithen, Llinos.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionIntro": "<p>Sioned lässt den Tageskessel leise köcheln. Elen richtet Wegzehrung, während Nia Brot und Tischdecken bereitlegt. Am anderen Ende der Stube schlägt Rhunedd am Tresen das Hausbuch auf. Bedwyr sortiert für ihn Becher und Löffel. Iestyn sitzt daneben und faltet Servietten. Llinos trägt die Schüsseln zu den Gästen.</p><p><strong>Hier anzutreffen</strong> Sioned Gwenithen, Rhunedd Gwenithen, Llinos, Elen Gwenithen, Nia Gwenithen, Bedwyr Gwenithen, Iestyn Gwenithen.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
           "sessionHint": "Herberge und Schankstube · Caer Ysgellfor",
           "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
           "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
@@ -1981,9 +2088,10 @@
           "sessionCast": [
             "caer-ysgellfor-rhunedd",
             "caer-ysgellfor-aderys",
-            "caer-ysgellfor-llinos"
+            "caer-ysgellfor-llinos",
+            "caer-ysgellfor-rhunedd-ehefrau"
           ],
-          "sessionIntro": "<p>In der Kammer stehen zwei Betten, ein Waschkrug und ein Haken für nasse Mäntel. Llinos füllt den Krug und wechselt das Leinen. Aderys bringt eine ausgebesserte Decke. Wer die Kammer allein haben möchte, prüft mit Rhunedd am Hausbuch, ob beide Betten frei sind.</p><p><strong>Hier anzutreffen</strong> Rhunedd Gwenithen, Aderys Gwenithen, Llinos.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionIntro": "<p>In der Kammer stehen zwei Betten, ein Waschkrug und ein Haken für nasse Mäntel. Llinos füllt den Krug und wechselt das Leinen, das Aderys aus der Wäschekammer gebracht hat. Rhunedd und seine Frau gleichen am Hausbuch ab, welche Betten noch frei sind.</p><p><strong>Hier anzutreffen</strong> Rhunedd Gwenithen, Aderys Gwenithen, Llinos, Rhunedds Ehefrau.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
           "sessionHint": "Herberge und Schankstube · Caer Ysgellfor",
           "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
           "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
@@ -2005,9 +2113,11 @@
           "sessionPage": true,
           "sessionCast": [
             "caer-ysgellfor-ifan",
-            "caer-ysgellfor-rhunedd"
+            "caer-ysgellfor-rhunedd",
+            "caer-ysgellfor-sioned-ehemann",
+            "caer-ysgellfor-iwan-gwenithen"
           ],
-          "sessionIntro": "<p>Unter dem Schuppendach ist Platz für wenige Gastpferde. Ifan prüft die Anbinderinge, bringt Wasser und zeigt den Fuhrleuten den freien Platz. Rhunedd kommt aus der Schankstube, wenn zum Bett noch ein Stallplatz gebraucht wird. Größere Warenfuhren fahren zur Annahme am Vorratshof weiter.</p><p><strong>Hier anzutreffen</strong> Ifan, Rhunedd Gwenithen.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionIntro": "<p>Ifan weist ankommenden Fuhrleuten die wenigen freien Stellplätze zu. Rhunedd kommt bei Bedarf aus der Schankstube dazu. Sioneds Mann nimmt an der Hintertür eine Lieferung entgegen. Iwan hilft ihm, Wasser und gespaltenes Holz zum Kücheneingang zu bringen. Größere Warenfuhren fahren zur Annahme am Vorratshof weiter.</p><p><strong>Hier anzutreffen</strong> Ifan, Rhunedd Gwenithen, Sioneds Ehemann, Iwan Gwenithen.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
           "sessionHint": "Herberge und Schankstube · Caer Ysgellfor",
           "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
           "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
@@ -2048,7 +2158,9 @@
       "enablePageComments": true,
       "sessionCast": [
         "caer-ysgellfor-mabon",
-        "caer-ysgellfor-celyn"
+        "caer-ysgellfor-celyn",
+        "caer-ysgellfor-brenwyn",
+        "caer-ysgellfor-cyrwen"
       ],
       "pages": [
         {
@@ -2078,7 +2190,7 @@
               "Caer Ysgellfor · Bannkreis Gwynthor"
             ]
           ],
-          "description": "<p>Schmiede und Stellmacherei teilen sich den Werkstattbau und den Hof. Mabon nimmt Hufbeschlag, Eisenarbeiten und die Reparatur von Werkzeug an. Celyn prüft Rad, Nabe und Wagenholz. Bei einem lockeren Rad nimmt Celyn das Maß und richtet das Holz, bevor Mabon den Eisenreifen anpasst.</p><p>Kleine Ausbesserungen können Fuhrleute am Tor anfragen. Für längere Arbeiten vereinbaren die beiden eine Abholung. Steht ein beladener Wagen in der Remise, bespricht Celyn mit Briallen vorab, ob umgeladen und der Wagen in die Werkstatt gebracht werden muss.</p><p>Unter dem Vordach lagert Celyn trockenes Holz für Speichen und Stiele. Mabon hält Nägel, Beschläge und einige gebrauchsfertige Stücke bereit. Bei Arbeiten an beladenen Wagen und schweren Rädern bestellen die beiden bei Bedarf tagweise eine Hofhilfe.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur interaktiven Ortskarte</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor\">Zur Burg und Ortsübersicht</a></p><h3>Szenen</h3><ul><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-schmiede&amp;thread=caer-ysgellfor-schmiede%3A%3Asession%3Acaer-ysgellfor-schmiedewerkstatt\">Schmiedewerkstatt</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-schmiede&amp;thread=caer-ysgellfor-schmiede%3A%3Asession%3Acaer-ysgellfor-stellmacherei\">Stellmacherei</a></li></ul>"
+          "description": "<p>Schmiede und Stellmacherei teilen sich den Werkstattbau und den Hof. Mabon nimmt Hufbeschlag, Eisenarbeiten und die Reparatur von Werkzeug an. Celyn prüft Rad, Nabe und Wagenholz. Bei einem lockeren Rad nimmt Celyn das Maß und richtet das Holz, bevor Mabon den Eisenreifen anpasst.</p><p>Kleine Ausbesserungen können Fuhrleute am Tor anfragen. Für längere Arbeiten vereinbaren die beiden eine Abholung. Steht ein beladener Wagen in der Remise, bespricht Celyn mit Briallen vorab, ob umgeladen und der Wagen in die Werkstatt gebracht werden muss.</p><p>Mabon und Celyn sind verheiratet und wohnen neben ihren Werkstätten. Brenwyn lernt bei Mabon das Schmiedehandwerk und geht abends zurück auf den Ackerhof. Cyrwen ist bei Celyn in der Lehre und wohnt in der Werkstattunterkunft. Bei besonders schweren Aufträgen bestellen Mabon und Celyn bei Bedarf tagweise eine Hofhilfe.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur interaktiven Ortskarte</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor\">Zur Burg und Ortsübersicht</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-haelarn&amp;mode=view\">Zum Stammbaum der Haelarn</a></p><h3>Szenen</h3><ul><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-schmiede&amp;thread=caer-ysgellfor-schmiede%3A%3Asession%3Acaer-ysgellfor-schmiedewerkstatt\">Schmiedewerkstatt</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-schmiede&amp;thread=caer-ysgellfor-schmiede%3A%3Asession%3Acaer-ysgellfor-stellmacherei\">Stellmacherei</a></li></ul>"
         },
         {
           "schemaVersion": 1,
@@ -2127,14 +2239,34 @@
                         "title": "Mabon",
                         "subtitle": "Schmiedemeister",
                         "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/mabon.webp",
-                        "text": "<p>Mabon fertigt Beschläge und einfache Eisenwaren und richtet verschlissenes Gerät. Ob ein Stück ausgebessert werden kann, entscheidet er nach einem Blick darauf am Werkstatttor.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-mabon\">Zur Figurenakte</a></p>"
+                        "text": "<p>Mabon fertigt Beschläge und einfache Eisenwaren und richtet verschlissenes Gerät. Ob ein Stück ausgebessert werden kann, entscheidet er nach einem Blick am Werkstatttor. Er ist mit Celyn verheiratet.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-mabon\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-haelarn&amp;mode=view\">Zum Stammbaum</a></p>"
                       },
                       {
                         "id": "schmiede-celyn",
                         "title": "Celyn",
                         "subtitle": "Stellmachermeisterin",
                         "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/celyn.webp",
-                        "text": "<p>Celyn fertigt Holzteile für Hofgerät und Wagen und passt sie vor Ort ein. Für Beschläge arbeitet sie mit Mabon zusammen. In der Remise kennt sie die Spuren fast jeden Rades.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-celyn\">Zur Figurenakte</a></p>"
+                        "text": "<p>Celyn fertigt Holzteile für Hofgerät und Wagen und passt sie vor Ort ein. Für Beschläge arbeitet sie mit ihrem Mann Mabon zusammen. In der Remise kennt sie die Spuren fast jeden Rades.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-celyn\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-haelarn&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Lehre an den beiden Werkplätzen",
+                    "columns": 2,
+                    "nodes": [
+                      {
+                        "id": "schmiede-brenwyn",
+                        "title": "Brenwyn",
+                        "subtitle": "Schmiedelehrling",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/brenwyn.webp",
+                        "text": "<p>Brenwyn ist der ältere Sohn von Mair und Brenor. Er wohnt auf dem Ackerhof und geht zur Lehre bei Mabon in die Schmiede. Dort lernt er, Nägel, Haken und einfache Beschläge zu fertigen.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-brenwyn\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-caeonwydd&amp;mode=view\">Zum Stammbaum</a></p>"
+                      },
+                      {
+                        "id": "schmiede-cyrwen",
+                        "title": "Cyrwen",
+                        "subtitle": "Stellmacherlehrling",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/cyrwen.webp",
+                        "text": "<p>Cyrwen lernt bei Celyn, Speichen einzupassen und Räder auf ihren Lauf zu prüfen. Sie schläft in der Werkstattunterkunft und trifft nach Feierabend oft Brenwyn und Elen Gwenithen in der Ährengarbe.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-cyrwen\">Zur Figurenakte</a></p>"
                       }
                     ]
                   },
@@ -2394,9 +2526,10 @@
           "sessionPage": true,
           "sessionCast": [
             "caer-ysgellfor-mabon",
-            "caer-ysgellfor-celyn"
+            "caer-ysgellfor-celyn",
+            "caer-ysgellfor-brenwyn"
           ],
-          "sessionIntro": "<p>Am Amboss liegen Beschläge, Eisenhaken und ein ausgebrochener Spaten. Mabon schaut am Werkstatttor zuerst auf Huf und Eisen. Bei einem länger dauernden Auftrag vereinbart er eine Abholung. Auf der Werkbank steht ein Rad, für das Celyn am Nachmittag das Maß des neuen Reifens bringt.</p><p><strong>Hier anzutreffen</strong> Mabon, Celyn.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionIntro": "<p>Am Amboss liegen Beschläge, Eisenhaken und ein ausgebrochener Spaten. Mabon schaut am Werkstatttor zuerst auf Huf und Eisen. Brenwyn legt die fertigen Nägel nach Größe aus. Auf der Werkbank steht ein Rad, für das Celyn am Nachmittag das Maß des neuen Reifens bringt.</p><p><strong>Hier anzutreffen</strong> Mabon, Celyn, Brenwyn.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
           "sessionHint": "Ländliche Handwerkswerkstatt · Caer Ysgellfor",
           "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
           "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
@@ -2418,9 +2551,10 @@
           "sessionPage": true,
           "sessionCast": [
             "caer-ysgellfor-celyn",
-            "caer-ysgellfor-mabon"
+            "caer-ysgellfor-mabon",
+            "caer-ysgellfor-cyrwen"
           ],
-          "sessionIntro": "<p>Unter dem Vordach trocknen Leisten und Speichen. Celyn prüft an einem Wagen, ob nur der Reifen lose ist oder auch die Nabe Spiel hat. Erst wenn das Holz sitzt, gibt sie das Maß an Mabon. Bei einem beladenen Wagen ruft sie zunächst Briallen herbei, um das Umladen zu besprechen.</p><p><strong>Hier anzutreffen</strong> Celyn, Mabon.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionIntro": "<p>Unter dem Vordach trocknen Leisten und Speichen. Celyn prüft, ob die Nabe Spiel hat, und zeigt Cyrwen den Spalt am Zapfen. Cyrwen hält das Rad fest, während Celyn Maß nimmt. Wenn das Holz sitzt, kann Mabon den Reifen anpassen.</p><p><strong>Hier anzutreffen</strong> Celyn, Mabon, Cyrwen.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
           "sessionHint": "Ländliche Handwerkswerkstatt · Caer Ysgellfor",
           "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
           "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
@@ -2464,7 +2598,9 @@
         "person--family-tree--angharad-spouse-ysgellfor",
         "caer-ysgellfor-briallen",
         "person--haus-ysgellfor--gwenonwy-ysgellfor",
+        "caer-ysgellfor-lleuar",
         "person--haus-ysgellfor--iorwerth-ysgellfor",
+        "caer-ysgellfor-thalen",
         "caer-ysgellfor-tegid",
         "caer-ysgellfor-mair",
         "caer-ysgellfor-guto"
@@ -2497,7 +2633,7 @@
               "Caer Ysgellfor · Bannkreis Gwynthor"
             ]
           ],
-          "description": "<p>Briallen nimmt die vom Tor eingewiesenen Wagen an der Waage an und prüft Menge und Zustand der Fracht. Gwenonwy übernimmt die Angaben auf den Lieferzettel und vermerkt, ob die Ladung als Abgabe oder im Auftrag eines Lieferanten eingeht. Über strittige Mengen entscheidet Madog mit Rhiwallon.</p><p>Angharad weist den Lagerplatz zu. Trockene Säcke kommen auf Unterlagen in den Kornspeicher. Obst und Gemüse stehen luftig, Fleisch kommt für die kurze Wartezeit in eine kühle Kammer. Holz und Felle bleiben in einem eigenen trockenen Abteil. Auffällige Ware bleibt bis zur Entscheidung getrennt.</p><p>Die Remise hält leere Wagen und Ladegerät bereit. Iorwerth richtet die Säcke und Kisten in der Reihenfolge der nächsten Fahrt her. Je nach Ladung helfen Fuhrleute beim Umladen oder es wird eine Ladehilfe tageweise bestellt. Angharad gibt die Fuhre erst frei, wenn Gwenonwy die Ausgangsliste geprüft hat.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur interaktiven Ortskarte</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor\">Zur Burg und Ortsübersicht</a></p><h3>Szenen</h3><ul><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof&amp;thread=caer-ysgellfor-vorratshof%3A%3Asession%3Acaer-ysgellfor-annahmehof\">Annahmehof und Waage</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof&amp;thread=caer-ysgellfor-vorratshof%3A%3Asession%3Acaer-ysgellfor-kornspeicher\">Kornspeicher</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof&amp;thread=caer-ysgellfor-vorratshof%3A%3Asession%3Acaer-ysgellfor-warenlager\">Warenlager</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof&amp;thread=caer-ysgellfor-vorratshof%3A%3Asession%3Acaer-ysgellfor-remise\">Wagenremise</a></li></ul>"
+          "description": "<p>Briallen nimmt die vom Tor eingewiesenen Wagen an der Waage an und prüft Menge und Zustand der Fracht. Gwenonwy übernimmt die Angaben auf den Lieferzettel und vermerkt, ob die Ladung als Abgabe oder im Auftrag eines Lieferanten eingeht. Über strittige Mengen entscheidet Madog mit Rhiwallon.</p><p>Angharad weist den Lagerplatz zu. Trockene Säcke kommen auf Unterlagen in den Kornspeicher. Obst und Gemüse stehen luftig, Fleisch kommt für die kurze Wartezeit in eine kühle Kammer. Holz und Felle bleiben in einem eigenen trockenen Abteil. Auffällige Ware bleibt bis zur Entscheidung getrennt.</p><p>Lleuar hält die Gänge im Kornspeicher frei und Thalen stellt die Wagen an der Remise bereit. Iorwerth richtet die Säcke und Kisten in der Reihenfolge der nächsten Fahrt her. Bei mehreren gleichzeitigen Fuhren kann eine zusätzliche Ladehilfe dazukommen. Angharad gibt die Fuhre erst frei, wenn Gwenonwy die Ausgangsliste geprüft hat.</p><p>Briallen wohnt mit ihrem Mann Iwrwyn und ihrem Bruder Lleuar am Vorratshof. Iwrwyn arbeitet in der Burgschreibstube. Thalen hat einen Platz in der Hofunterkunft. Nach der Arbeit trifft er sich gelegentlich mit Iorwerth und Tegan.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur interaktiven Ortskarte</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor\">Zur Burg und Ortsübersicht</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-porthonnen&amp;mode=view\">Zum Stammbaum der Porthonnen</a></p><h3>Szenen</h3><ul><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof&amp;thread=caer-ysgellfor-vorratshof%3A%3Asession%3Acaer-ysgellfor-annahmehof\">Annahmehof und Waage</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof&amp;thread=caer-ysgellfor-vorratshof%3A%3Asession%3Acaer-ysgellfor-kornspeicher\">Kornspeicher</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof&amp;thread=caer-ysgellfor-vorratshof%3A%3Asession%3Acaer-ysgellfor-warenlager\">Warenlager</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof&amp;thread=caer-ysgellfor-vorratshof%3A%3Asession%3Acaer-ysgellfor-remise\">Wagenremise</a></li></ul>"
         },
         {
           "schemaVersion": 1,
@@ -2570,7 +2706,7 @@
                         "title": "Briallen",
                         "subtitle": "Waage und Lagerdienst",
                         "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/briallen.webp",
-                        "text": "<p>Briallen prüft Gewicht und Zustand eingehender Lieferungen. Bei nassen Säcken oder offenen Kisten verständigt sie Angharad und hält eine Abweichung für die Buchführung fest.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-briallen\">Zur Figurenakte</a></p>"
+                        "text": "<p>Briallen prüft Gewicht und Zustand eingehender Lieferungen. Bei nassen Säcken oder offenen Kisten verständigt sie Angharad und hält eine Abweichung für die Buchführung fest. Ihr Mann Iwrwyn und ihr Bruder Lleuar wohnen mit ihr am Vorratshof.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-briallen\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-porthonnen&amp;mode=view\">Zum Stammbaum</a></p>"
                       },
                       {
                         "id": "vorratshof-gwenonwy",
@@ -2582,9 +2718,16 @@
                     ]
                   },
                   {
-                    "label": "Bereitstellung und Verladen",
-                    "columns": 2,
+                    "label": "Speicher, Wagen und Verladen",
+                    "columns": 3,
                     "nodes": [
+                      {
+                        "id": "vorratshof-lleuar",
+                        "title": "Lleuar",
+                        "subtitle": "Lagerwart",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/lleuar.webp",
+                        "text": "<p>Lleuar ist Briallens jüngerer Bruder. Er hält die Gänge im Speicher frei, legt Unterlagen aus und rückt die Ware für anstehende Fuhren in Griffweite.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-lleuar\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-porthonnen&amp;mode=view\">Zum Stammbaum</a></p>"
+                      },
                       {
                         "id": "vorratshof-iorwerth",
                         "title": "Iorwerth Ysgellfor",
@@ -2593,11 +2736,23 @@
                         "text": "<p>Iorwerth lernt die Vorratswirtschaft. Er hilft bei Sackmarken, Handkarren und beim Verladen.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-ysgellfor--iorwerth-ysgellfor\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-ysgellfor&amp;mode=view\">Zum Stammbaum</a></p>"
                       },
                       {
+                        "id": "vorratshof-thalen",
+                        "title": "Thalen",
+                        "subtitle": "Wagen- und Ladehilfe",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/thalen.webp",
+                        "text": "<p>Thalen stellt Wagen an der Remise bereit und trägt Säcke und Kisten von der Waage zum Speicher. Er wohnt in der Unterkunft am Hof. Mit Iorwerth und Tegan verabredet er sich, wenn die letzte Fuhre abgefertigt ist.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-thalen\">Zur Figurenakte</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Zusätzliche Hilfe bei Arbeitsspitzen",
+                    "nodes": [
+                      {
                         "id": "vorratshof-ladehilfe",
                         "title": "Ladehilfe",
                         "subtitle": "Bei gebündelten Fuhren",
                         "portrait": "",
-                        "text": "<p>Fuhrleute und bei Bedarf bestellte Tagelöhner bringen Fracht von der Waage zum zugewiesenen Lagerplatz und verladen sie an der Remise.</p>"
+                        "text": "<p>Bei mehreren gleichzeitigen Lieferungen helfen Fuhrleute und tageweise bestellte Kräfte beim Tragen und Verladen.</p>"
                       }
                     ]
                   }
@@ -2623,14 +2778,14 @@
                         "title": "Mair",
                         "subtitle": "Bäuerin am Ackerhof",
                         "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/mair.webp",
-                        "text": "<p>Mair bewirtschaftet die Beete und schmalen Ackerstücke am Rand des Ortes. Bei der Abgabe rechnet sie nach tatsächlichem Ertrag und hält den Hofbedarf von der lieferbaren Ernte getrennt.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-mair\">Zur Figurenakte</a></p>"
+                        "text": "<p>Mair bewirtschaftet die Beete und schmalen Ackerstücke am Rand des Ortes. Bei der Abgabe rechnet sie nach tatsächlichem Ertrag und hält den Hofbedarf von der lieferbaren Ernte getrennt. Sie lebt mit Brenor und ihren drei Kindern am Ackerhof.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-mair\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-caeonwydd&amp;mode=view\">Zum Stammbaum</a></p>"
                       },
                       {
                         "id": "vorratshof-guto",
                         "title": "Guto",
                         "subtitle": "Viehwart",
                         "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/guto.webp",
-                        "text": "<p>Guto kümmert sich um Stall und Koppel. Er kennt den Bedarf seiner Tiere und bespricht mit dem Vorratshof, wann eine Fuhre möglich ist.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-guto\">Zur Figurenakte</a></p>"
+                        "text": "<p>Guto kümmert sich um Stall und Koppel. Er kennt den Bedarf seiner Tiere und bespricht mit dem Vorratshof, wann eine Fuhre möglich ist. Er wohnt mit seiner Frau Nerys und seinem Bruder Saithwyn am Viehhof.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-guto\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-brynlaeth&amp;mode=view\">Zum Stammbaum</a></p>"
                       }
                     ]
                   }
@@ -2653,9 +2808,10 @@
             "person--haus-ysgellfor--madog-ysgellfor",
             "caer-ysgellfor-briallen",
             "person--haus-ysgellfor--gwenonwy-ysgellfor",
-            "caer-ysgellfor-tegid"
+            "caer-ysgellfor-tegid",
+            "caer-ysgellfor-thalen"
           ],
-          "sessionIntro": "<p>Briallen legt die Gewichte auf und ruft Gwenonwy die Menge vom Waagebalken zu. Ein feuchter Sack steht abseits, bis Madog entschieden hat, wie er erfasst wird. Tegid wartet mit Wildbret und Fellen auf seinen eigenen Eintrag. Von der Waage aus gehen die Lieferungen in die getrennten Lager.</p><p><strong>Hier anzutreffen</strong> Madog Ysgellfor, Briallen, Gwenonwy Ysgellfor, Tegid.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionIntro": "<p>Briallen legt die Gewichte auf und ruft Gwenonwy die Menge vom Waagebalken zu. Ein feuchter Sack steht abseits, bis Madog entschieden hat, wie er erfasst wird. Tegid wartet mit Wildbret und Fellen auf seinen eigenen Eintrag. Thalen bringt die freigegebenen Säcke zum Speicher.</p><p><strong>Hier anzutreffen</strong> Madog Ysgellfor, Briallen, Gwenonwy Ysgellfor, Tegid, Thalen.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
           "sessionHint": "Sammel- und Umschlaghof · Caer Ysgellfor",
           "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
           "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
@@ -2678,9 +2834,10 @@
           "sessionCast": [
             "person--family-tree--angharad-spouse-ysgellfor",
             "caer-ysgellfor-briallen",
-            "person--haus-ysgellfor--iorwerth-ysgellfor"
+            "person--haus-ysgellfor--iorwerth-ysgellfor",
+            "caer-ysgellfor-lleuar"
           ],
-          "sessionIntro": "<p>Sackmarken trennen die Lieferungen aus den Höfen des Bannkreises, Bronhir und Bronfelen. Iorwerth läuft mit der Liste an den trockenen Stapeln entlang. Er legt die Säcke für die nächste Fuhre bereit, wenn Angharad den Posten geprüft hat. Briallen bringt neue Meldungen von der Waage.</p><p><strong>Hier anzutreffen</strong> Angharad, Briallen, Iorwerth Ysgellfor.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionIntro": "<p>Sackmarken trennen die Lieferungen aus den Höfen des Bannkreises, Bronhir und Bronfelen. Iorwerth läuft mit der Liste an den trockenen Stapeln entlang. Lleuar räumt den Gang frei und legt Bretter für die nächste Lieferung aus. Briallen bringt neue Meldungen von der Waage.</p><p><strong>Hier anzutreffen</strong> Angharad, Briallen, Iorwerth Ysgellfor, Lleuar.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
           "sessionHint": "Sammel- und Umschlaghof · Caer Ysgellfor",
           "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
           "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
@@ -2728,9 +2885,10 @@
           "sessionCast": [
             "person--haus-ysgellfor--iorwerth-ysgellfor",
             "caer-ysgellfor-briallen",
-            "caer-ysgellfor-celyn"
+            "caer-ysgellfor-celyn",
+            "caer-ysgellfor-thalen"
           ],
-          "sessionIntro": "<p>Iorwerth stellt die Fracht in Ladereihenfolge unter das Remisendach. Zwei Fuhrleute rollen ihre leeren Wagen heran. Briallen lässt das Verladen für einen Augenblick warten, während Celyn am rechten Hinterrad nach der lockeren Nabe schaut.</p><p><strong>Hier anzutreffen</strong> Iorwerth Ysgellfor, Briallen, Celyn.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionIntro": "<p>Iorwerth stellt die Fracht in Ladereihenfolge unter das Remisendach. Thalen weist den Fuhrleuten ihre Plätze zu und legt die Plane bereit. Briallen lässt das Verladen für einen Augenblick warten, während Celyn am rechten Hinterrad nach der lockeren Nabe schaut.</p><p><strong>Hier anzutreffen</strong> Iorwerth Ysgellfor, Briallen, Celyn, Thalen.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
           "sessionHint": "Sammel- und Umschlaghof · Caer Ysgellfor",
           "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
           "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
@@ -2771,7 +2929,11 @@
       "enablePageComments": true,
       "sessionCast": [
         "caer-ysgellfor-mair",
-        "caer-ysgellfor-guto"
+        "caer-ysgellfor-gwenella",
+        "caer-ysgellfor-iwrban",
+        "caer-ysgellfor-guto",
+        "caer-ysgellfor-brenor",
+        "caer-ysgellfor-brenwyn"
       ],
       "pages": [
         {
@@ -2801,7 +2963,7 @@
               "Caer Ysgellfor · Bannkreis Gwynthor"
             ]
           ],
-          "description": "<p>Mair bewirtschaftet am Rand des Orts schmale Getreidestreifen, einen Küchengarten und wenige Obstbäume. Saatgut, Eigenbedarf und für die Wintermonate eingelagertes Gemüse rechnet sie aus der verfügbaren Ernte heraus. Erst danach meldet sie Gwenonwy, was zur Abgabe und zur nächsten Fuhre bereitliegt.</p><p>Für Pflügen, Schnitt und das Einbringen der Ernte helfen sich die kleinen Höfe gegenseitig. Guto hilft bei schweren Fuhren. Mair legt dafür Nebenfrüchte und unbrauchbare Pflanzenteile für den Viehhof zurück, soweit sie sich zum Füttern eignen. Bei besonders reicher Ernte bestellt sie zusätzliche Hände zum Binden und Tragen.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur interaktiven Ortskarte</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor\">Zur Burg und Ortsübersicht</a></p><h3>Szenen</h3><ul><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-ackerhof&amp;thread=caer-ysgellfor-ackerhof%3A%3Asession%3Acaer-ysgellfor-ackerhof\">Ackerhof bei den Feldern</a></li></ul>"
+          "description": "<p>Mair bewirtschaftet am Rand des Orts schmale Getreidestreifen, einen Küchengarten und wenige Obstbäume. Saatgut, Eigenbedarf und für die Wintermonate eingelagertes Gemüse rechnet sie aus der verfügbaren Ernte heraus. Erst danach meldet sie Gwenonwy, was zur Abgabe und zur nächsten Fuhre bereitliegt.</p><p>Mair und ihr Mann Brenor wohnen mit Gwenella, Brenwyn und Iwrban am Hof. Gwenella arbeitet mit Mair auf dem Feld und sortiert die Ernte. Iwrban gießt die Beete am Haus und trägt kleine Körbe. Brenor führt die Burgmetzgerei, Brenwyn lernt in der Schmiede.</p><p>Für Pflügen, Schnitt und das Einbringen der Ernte helfen sich die kleinen Höfe gegenseitig. Guto hilft bei schweren Fuhren. Mair legt dafür Futter vom Ackerhof zurück. Bei besonders reicher Ernte bestellt sie zusätzliche Hände zum Binden und Tragen.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur interaktiven Ortskarte</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor\">Zur Burg und Ortsübersicht</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-caeonwydd&amp;mode=view\">Zum Stammbaum der Caeonwydd</a></p><h3>Szenen</h3><ul><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-ackerhof&amp;thread=caer-ysgellfor-ackerhof%3A%3Asession%3Acaer-ysgellfor-ackerhof\">Ackerhof bei den Feldern</a></li></ul>"
         },
         {
           "schemaVersion": 1,
@@ -2843,13 +3005,33 @@
                 "levels": [
                   {
                     "label": "Hofleitung und Feldarbeit",
+                    "columns": 2,
                     "nodes": [
                       {
                         "id": "ackerhof-mair",
                         "title": "Mair",
                         "subtitle": "Bäuerin am Ackerhof",
                         "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/mair.webp",
-                        "text": "<p>Mair bewirtschaftet die Beete und schmalen Ackerstücke am Rand des Ortes. Bei der Abgabe rechnet sie nach tatsächlichem Ertrag und hält den Hofbedarf von der lieferbaren Ernte getrennt.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-mair\">Zur Figurenakte</a></p>"
+                        "text": "<p>Mair bewirtschaftet die Beete und schmalen Ackerstücke am Rand des Ortes. Bei der Abgabe rechnet sie nach tatsächlichem Ertrag und hält den Hofbedarf von der lieferbaren Ernte getrennt. Sie lebt mit Brenor und ihren drei Kindern am Ackerhof.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-mair\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-caeonwydd&amp;mode=view\">Zum Stammbaum</a></p>"
+                      },
+                      {
+                        "id": "ackerhof-gwenella",
+                        "title": "Gwenella",
+                        "subtitle": "Feldarbeit am Ackerhof",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwenella.webp",
+                        "text": "<p>Gwenella ist die Tochter von Mair und Brenor. Auf dem Acker hilft sie ihrer Mutter bei Saat, Pflege und Ernte. Unter dem Schuppendach bindet sie die Zwiebeln für den Winter.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-gwenella\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-caeonwydd&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Kleine Arbeiten in Hausnähe",
+                    "nodes": [
+                      {
+                        "id": "ackerhof-iwrban",
+                        "title": "Iwrban",
+                        "subtitle": "Hilft bei Hof und Garten",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/iwrban.webp",
+                        "text": "<p>Iwrban ist der jüngere Sohn von Mair und Brenor. Er gießt die Beete am Haus, sammelt Fallobst und trägt die kleinen Körbe von den Feldern zum Hof.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-iwrban\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-caeonwydd&amp;mode=view\">Zum Stammbaum</a></p>"
                       }
                     ]
                   },
@@ -2861,7 +3043,7 @@
                         "title": "Guto",
                         "subtitle": "Viehwart",
                         "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/guto.webp",
-                        "text": "<p>Guto kümmert sich um Stall und Koppel. Er kennt den Bedarf seiner Tiere und bespricht mit dem Vorratshof, wann eine Fuhre möglich ist.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-guto\">Zur Figurenakte</a></p>"
+                        "text": "<p>Guto kümmert sich um Stall und Koppel. Er kennt den Bedarf seiner Tiere und bespricht mit dem Vorratshof, wann eine Fuhre möglich ist. Er wohnt mit seiner Frau Nerys und seinem Bruder Saithwyn am Viehhof.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-guto\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-brynlaeth&amp;mode=view\">Zum Stammbaum</a></p>"
                       }
                     ]
                   },
@@ -2874,6 +3056,33 @@
                         "subtitle": "Bei Schnitt und Einbringen",
                         "portrait": "",
                         "text": "<p>Hilft bei vollem Ernteanfall beim Binden, Sammeln und Tragen. Mair weist die Feldstücke und den trockenen Ablageplatz zu.</p>"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "haushalt",
+                "label": "Haushalt am Ackerhof",
+                "parentTreeId": "",
+                "levels": [
+                  {
+                    "label": "Familie mit Arbeit auf der Burg und in der Schmiede",
+                    "columns": 2,
+                    "nodes": [
+                      {
+                        "id": "ackerhof-brenor",
+                        "title": "Brenor",
+                        "subtitle": "Metzgermeister",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/brenor.webp",
+                        "text": "<p>Brenor führt die kleine Nebenstube der Burgküche. Mit Eluned bespricht er ihren Bedarf, mit Tegid die Anlieferung von Wildbret. Er führt den Vorrat der Metzgerei und teilt die Arbeit ein. Nach Dienstschluss kehrt er zu Mair und den Kindern auf den Ackerhof zurück.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-brenor\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-caeonwydd&amp;mode=view\">Zum Stammbaum</a></p>"
+                      },
+                      {
+                        "id": "ackerhof-brenwyn",
+                        "title": "Brenwyn",
+                        "subtitle": "Schmiedelehrling",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/brenwyn.webp",
+                        "text": "<p>Brenwyn ist der ältere Sohn von Mair und Brenor. Er wohnt auf dem Ackerhof und geht zur Lehre bei Mabon in die Schmiede. Dort lernt er, Nägel, Haken und einfache Beschläge zu fertigen.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-brenwyn\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-caeonwydd&amp;mode=view\">Zum Stammbaum</a></p>"
                       }
                     ]
                   }
@@ -2895,9 +3104,13 @@
           "sessionCast": [
             "caer-ysgellfor-mair",
             "person--haus-ysgellfor--gwenonwy-ysgellfor",
-            "caer-ysgellfor-guto"
+            "caer-ysgellfor-guto",
+            "caer-ysgellfor-gwenella",
+            "caer-ysgellfor-iwrban",
+            "caer-ysgellfor-brenor",
+            "caer-ysgellfor-brenwyn"
           ],
-          "sessionIntro": "<p>An das kleine Hofhaus schließen Beete, Obstbäume und schmale Getreidestreifen an. Unter dem Vordach legt Mair Saatgut und Wintervorrat beiseite. Gwenonwy wartet am Hoftisch auf die verfügbare Menge für die Annahme, während Guto den Karren für die Körbe und Säcke an die Tür zieht.</p><p><strong>Hier anzutreffen</strong> Mair, Gwenonwy Ysgellfor, Guto.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionIntro": "<p>An das Haus der Caeonwydd schließen Beete, Obstbäume und Getreidestreifen an. Mair legt am Hoftisch Saatgut für den nächsten Anbau zurück, während Gwenonwy die verfügbare Menge aufschreibt. Gwenella sortiert das Gemüse, Iwrban trägt die kleinen Körbe herbei und Guto zieht den Karren an die Tür. Brenor und Brenwyn sind vor oder nach ihrer Arbeit an der Burg und in der Schmiede hier anzutreffen.</p><p><strong>Hier anzutreffen</strong> Mair, Gwenonwy Ysgellfor, Guto, Gwenella, Iwrban, Brenor, Brenwyn.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
           "sessionHint": "Kleiner Acker- und Gartenhof · Caer Ysgellfor",
           "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
           "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
@@ -2938,7 +3151,10 @@
       "enablePageComments": true,
       "sessionCast": [
         "caer-ysgellfor-guto",
+        "caer-ysgellfor-saithwyn",
+        "caer-ysgellfor-avelin",
         "caer-ysgellfor-mair",
+        "caer-ysgellfor-nerys",
         "companion-caer-ysgellfor-helyg",
         "companion-caer-ysgellfor-nedd"
       ],
@@ -2970,7 +3186,7 @@
               "Caer Ysgellfor · Bannkreis Gwynthor"
             ]
           ],
-          "description": "<p>Guto führt einen kleinen Nutzviehbestand. Er versorgt die Tiere morgens und abends, hält Wasser und Einstreu bereit und lässt die Koppel abschnittsweise abweiden. Trockenes Heu bleibt als Wintervorrat unterm Dach. Wenn die Arbeit mit einer Fuhre zusammenfällt, übernimmt eine eingewiesene Aushilfe Futter und Tränke.</p><p>Vor einer Abgabe stimmt Guto Menge und Termin mit Briallen ab. Was an die Burgküche geht, spricht die Annahme mit Angharad ab. Mair liefert gelegentlich Futter vom Ackerhof und erhält Stallmist für ihre Beete. Tegid meldet Wildbret aus eigener Jagd getrennt am Vorratshof an.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur interaktiven Ortskarte</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor\">Zur Burg und Ortsübersicht</a></p><h3>Szenen</h3><ul><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-viehhof&amp;thread=caer-ysgellfor-viehhof%3A%3Asession%3Acaer-ysgellfor-viehhof\">Viehhof und Koppel</a></li></ul>"
+          "description": "<p>Guto führt einen kleinen Nutzviehbestand und lässt die Koppel abschnittsweise abweiden. Sein Bruder Saithwyn kümmert sich um Futter, Tränke und Heu und vertritt ihn bei Fuhren. Avelin übernimmt die Milcharbeit und hält Futter bereit. Bei der Heuernte können weitere Hände tageweise dazukommen.</p><p>Gutos Frau Nerys wohnt mit ihm und Saithwyn am Viehhof und geht von dort zum Wachdienst an der südwestlichen Zollstation. Avelin lebt in der Hofunterkunft und ist mit der Familie befreundet.</p><p>Vor einer Abgabe stimmt Guto Menge und Termin mit Briallen ab. Was an die Burgküche geht, spricht die Annahme mit Angharad ab. Mair liefert gelegentlich Futter vom Ackerhof und erhält Stallmist für ihre Beete. Tegid meldet Wildbret aus eigener Jagd getrennt am Vorratshof an.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur interaktiven Ortskarte</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor\">Zur Burg und Ortsübersicht</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-brynlaeth&amp;mode=view\">Zum Stammbaum der Brynlaeth</a></p><h3>Szenen</h3><ul><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-viehhof&amp;thread=caer-ysgellfor-viehhof%3A%3Asession%3Acaer-ysgellfor-viehhof\">Viehhof und Koppel</a></li></ul>"
         },
         {
           "schemaVersion": 1,
@@ -2985,7 +3201,7 @@
             "centerLabel": "Bannkreis Gwynthor",
             "motto": "Kleiner Viehhof",
             "sideImage": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/viehhof.webp",
-            "description": "<p>Guto verantwortet Tiere und Koppel und weist die Aushilfe ein. Mair ist Nachbarin und Tauschpartnerin. Briallen nimmt Gutos Lieferungen am Vorratshof an.</p>",
+            "description": "<p>Guto verantwortet Tiere und Koppel. Saithwyn vertritt ihn bei Fuhren, Avelin kümmert sich um Milch und Futter. Mair ist Nachbarin und Tauschpartnerin. Briallen nimmt Gutos Lieferungen am Vorratshof an.</p>",
             "detailsTitle": "Ort und Aufgaben",
             "details": [
               {
@@ -3018,19 +3234,39 @@
                         "title": "Guto",
                         "subtitle": "Viehwart",
                         "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/guto.webp",
-                        "text": "<p>Guto kümmert sich um Stall und Koppel. Er kennt den Bedarf seiner Tiere und bespricht mit dem Vorratshof, wann eine Fuhre möglich ist.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-guto\">Zur Figurenakte</a></p>"
+                        "text": "<p>Guto kümmert sich um Stall und Koppel. Er kennt den Bedarf seiner Tiere und bespricht mit dem Vorratshof, wann eine Fuhre möglich ist. Er wohnt mit seiner Frau Nerys und seinem Bruder Saithwyn am Viehhof.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-guto\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-brynlaeth&amp;mode=view\">Zum Stammbaum</a></p>"
                       }
                     ]
                   },
                   {
-                    "label": "Vertretung und Heuernte",
+                    "label": "Stall, Milch und Futter",
+                    "columns": 2,
+                    "nodes": [
+                      {
+                        "id": "viehhof-saithwyn",
+                        "title": "Saithwyn",
+                        "subtitle": "Stellvertretender Stallwart",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/saithwyn.webp",
+                        "text": "<p>Saithwyn ist Gutos jüngerer Bruder. Er übernimmt die Stallrunde, wenn Guto mit einer Fuhre unterwegs ist. Im Herbst prüft er, welche Heuballen trocken genug für den Wintervorrat sind.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-saithwyn\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-brynlaeth&amp;mode=view\">Zum Stammbaum</a></p>"
+                      },
+                      {
+                        "id": "viehhof-avelin",
+                        "title": "Avelin",
+                        "subtitle": "Hilfe für Milchwirtschaft und Futter",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/avelin.webp",
+                        "text": "<p>Avelin übernimmt das Melken, spült die Gefäße und hält Futter für die nächste Runde bereit. Sie wohnt in der Hofunterkunft und ist mit Guto und Nerys befreundet.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-avelin\">Zur Figurenakte</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Zusätzliche Stallhilfe zur Heuernte",
                     "nodes": [
                       {
                         "id": "viehhof-stallhilfe",
                         "title": "Stallhilfe",
-                        "subtitle": "Bei Fuhren und Heuarbeit",
+                        "subtitle": "Bei der Heuernte",
                         "portrait": "",
-                        "text": "<p>Übernimmt auf Gutos Einteilung Wasser, Futter und Einstreu. Hilft vor dem Winter beim Einbringen und Stapeln des Heus.</p>"
+                        "text": "<p>Hilft vor dem Winter beim Einbringen und Stapeln des Heus.</p>"
                       }
                     ]
                   },
@@ -3042,7 +3278,19 @@
                         "title": "Mair",
                         "subtitle": "Bäuerin am Ackerhof",
                         "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/mair.webp",
-                        "text": "<p>Mair bewirtschaftet die Beete und schmalen Ackerstücke am Rand des Ortes. Bei der Abgabe rechnet sie nach tatsächlichem Ertrag und hält den Hofbedarf von der lieferbaren Ernte getrennt.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-mair\">Zur Figurenakte</a></p>"
+                        "text": "<p>Mair bewirtschaftet die Beete und schmalen Ackerstücke am Rand des Ortes. Bei der Abgabe rechnet sie nach tatsächlichem Ertrag und hält den Hofbedarf von der lieferbaren Ernte getrennt. Sie lebt mit Brenor und ihren drei Kindern am Ackerhof.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-mair\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-caeonwydd&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Wohnt am Hof und versieht den Wachdienst",
+                    "nodes": [
+                      {
+                        "id": "viehhof-nerys",
+                        "title": "Nerys",
+                        "subtitle": "Torwächterin",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/nerys.webp",
+                        "text": "<p>Nerys stammt aus dem östlichen Bannkreis. Sie empfängt Reisende an der südwestlichen Station, schickt Frachtfragen zu Rhiwallon und erklärt Fremden den Weg zum Brunnen oder zur Herberge. Sie wohnt mit ihrem Mann Guto am Viehhof.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-nerys\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-brynlaeth&amp;mode=view\">Zum Stammbaum</a></p>"
                       }
                     ]
                   }
@@ -3065,10 +3313,13 @@
             "caer-ysgellfor-guto",
             "caer-ysgellfor-tegid",
             "caer-ysgellfor-mair",
+            "caer-ysgellfor-saithwyn",
+            "caer-ysgellfor-avelin",
+            "caer-ysgellfor-nerys",
             "companion-caer-ysgellfor-helyg",
             "companion-caer-ysgellfor-nedd"
           ],
-          "sessionIntro": "<p>Guto setzt am Stall einen neuen Gatterriegel ein und zeigt auf den trockenen Platz für den Winter. Mair bringt einen Korb Futter vom Ackerhof, bevor sie auf dem Rückweg Stallmist mitnimmt. Tegid hält auf dem Weg zum Vorratshof kurz am Zaun. Dort wird sein Wildbret getrennt von Gutos Abgaben erfasst.</p><p><strong>Hier anzutreffen</strong> Guto, Tegid, Mair.</p><p><strong>Burghunde</strong> <a href=\"/AleriaAlmanach/AleriaAlmanach.html?creature=companion-caer-ysgellfor-helyg\">Helyg</a>, <a href=\"/AleriaAlmanach/AleriaAlmanach.html?creature=companion-caer-ysgellfor-nedd\">Nedd</a>.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionIntro": "<p>Guto setzt am Stall einen neuen Gatterriegel ein. Saithwyn füllt die Tränke und Avelin stellt die Milcheimer zum Spülen bereit. Mair bringt Futter vom Ackerhof und Tegid hält auf dem Weg zum Vorratshof kurz am Zaun. Nerys kehrt nach ihrer Ablösung am Südwesttor auf den Hof zurück.</p><p><strong>Hier anzutreffen</strong> Guto, Tegid, Mair, Saithwyn, Avelin, Nerys.</p><p><strong>Burghunde</strong> <a href=\"/AleriaAlmanach/AleriaAlmanach.html?creature=companion-caer-ysgellfor-helyg\">Helyg</a>, <a href=\"/AleriaAlmanach/AleriaAlmanach.html?creature=companion-caer-ysgellfor-nedd\">Nedd</a>.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
           "sessionHint": "Kleiner Viehhof · Caer Ysgellfor",
           "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
           "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
@@ -3614,6 +3865,78 @@
             "month": null,
             "day": null
           }
+        }
+      ]
+    }
+  },
+  {
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Bannkreis Gwynthor",
+      "Caer Ysgellfor"
+    ],
+    "icon": "/Anzeigetafeln/assets/images/notice-types/gedenken-v1.webp",
+    "description": "Der offene Burghof von Caer Ysgellfor mit Brunnen und Anzeigetafel.",
+    "entry": {
+      "id": "castell-ysgellfor",
+      "schemaVersion": 1,
+      "type": "Interaktive Szene",
+      "title": "Innenhof von Caer Ysgellfor",
+      "subtitle": "Brunnen und Anzeigetafel",
+      "category": "Caer Ysgellfor · Bannkreis Gwynthor",
+      "stamp": "Caer Ysgellfor",
+      "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/innenhof-anzeigetafel.webp",
+      "previewImage": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/innenhof-anzeigetafel.webp",
+      "icon": "⌂",
+      "symbol": "/Anzeigetafeln/assets/images/notice-types/gedenken-v1.webp",
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": false,
+      "sessionCast": [
+        "caer-ysgellfor-abaelen",
+        "caer-ysgellfor-neddyr",
+        "caer-ysgellfor-saithen",
+        "caer-ysgellfor-helban",
+        "caer-ysgellfor-oeneth"
+      ],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Innenhof am Brunnen",
+          "commentThreadKey": "castell-ysgellfor-innenhof",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/innenhof-anzeigetafel.webp",
+          "imageWidth": 37,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "caer-ysgellfor-abaelen",
+            "caer-ysgellfor-neddyr",
+            "caer-ysgellfor-saithen",
+            "caer-ysgellfor-helban",
+            "caer-ysgellfor-oeneth"
+          ],
+          "sessionIntro": "<p>Zwischen Kapellentür und Tor liegt der offene Innenhof. Am Steinrand des Brunnens wartet ein leerer Eimer. Unter einem schmalen Schieferdach hängt die kleine Anzeigetafel. Die unteren Ecken der Zettel bewegen sich im Wind.</p>\n            <p>Oeneth zieht Wasser herauf. Helban bleibt einen Moment vor den Aushängen stehen. Neddyr streicht einen Bogen auf dem Brett glatt, während Saithen den Burgkaplan Abaelen von der Kapellentür her begleitet.</p>\n            <p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Lies die Anschläge auf der zweiten Seite oder sprich jemanden im Hof an.",
+          "sessionEmptyTitle": "Am Brunnen ist Platz",
+          "sessionEmptyText": "Eine Begegnung auf dem Weg zur Kapelle, vor den Aushängen oder am Brunnen.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Anzeigetafel von Caer Ysgellfor",
+          "commentThreadKey": "castell-ysgellfor-anzeigetafel",
+          "noticeBoardEmbedPage": true,
+          "noticeBoardId": "cenyr-celtigerns-wacht-llamrais-ankunft-bannkreis-gwynthor-castell-ysgellfor-anzeigetafel",
+          "enableComments": false
         }
       ]
     }

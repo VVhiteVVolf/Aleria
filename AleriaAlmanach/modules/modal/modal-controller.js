@@ -56,7 +56,7 @@ function afterModalPageRender(entry, page, pageIndex, scope) {
   initInlineModuleSplitter(scope);
   initModalNavigation(scope);
   resetScroll();
-  const thread = getCommentThreadForPage(page, entry, pageIndex);
+  const thread = getInlineCommentThreadForPage(page, entry, pageIndex);
   consumeCommentAutoScrollRequest(thread);
   if (thread) {
     if (typeof loadSceneActorData === 'function') loadSceneActorData().catch(error => {

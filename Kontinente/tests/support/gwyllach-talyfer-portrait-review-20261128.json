@@ -1,0 +1,35 @@
+{
+  "familyId": "haus-gwyllach",
+  "fields": [
+    {
+      "path": ["family", "persons", "@talyfer-gwyllach", "portrait"],
+      "beforePresent": true,
+      "before": "assets/images/portraits/haus-gwyllach/talyfer-gwyllach.jpg",
+      "afterPresent": true,
+      "after": "assets/images/portraits/haus-gwyllach/talyfer-gwyllach-v2.webp"
+    },
+    {
+      "path": ["family", "persons", "@talyfer-gwyllach", "extensions"],
+      "beforePresent": true,
+      "before": { "registryManagedFields": ["birth"] },
+      "afterPresent": true,
+      "after": {
+        "registryManagedFields": ["birth", "portrait"],
+        "registryManagedFieldRevisions": { "portrait": 4 },
+        "registryManagedFieldPreviousValues": {
+          "portrait": [
+            "assets/images/portraits/haus-gwyllach/talyfer-gwyllach.jpg",
+            "/Stammbäume/assets/images/portraits/haus-gwyllach/talyfer-gwyllach.jpg",
+            "../Stammbäume/assets/images/portraits/haus-gwyllach/talyfer-gwyllach.jpg"
+          ]
+        }
+      }
+    },
+    {
+      "path": ["family", "extensions", "registryManagedExtensionFieldRevisions"],
+      "beforePresent": false,
+      "afterPresent": true,
+      "after": { "sourceNote": 3 }
+    }
+  ]
+}

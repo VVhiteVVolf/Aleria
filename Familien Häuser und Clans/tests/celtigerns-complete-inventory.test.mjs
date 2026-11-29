@@ -6,6 +6,7 @@ import { createHash } from 'node:crypto';
 import { loadPublicCenyrCoverageInputs, auditCenyrHouseCoverage } from '../modules/house-coverage/cenyr-house-coverage-node.mjs';
 import { createRuralFamilyCoverageProfile } from '../modules/house-coverage/rural-family-profile.mjs';
 import { GWENITHEN_LOCALITY } from '../../Stammbäume/assets/js/data/caer-ysgellfor/gwenithen-family.js';
+import { YSGELLFOR_NEW_FAMILIES } from '../../Stammbäume/assets/js/data/caer-ysgellfor/resident-families.js';
 import { FLEISCHSAMMLER_FAMILIES_INDEX } from '../../Stammbäume/assets/js/data/gwynthor-fleischsammler/localities.mjs';
 import warriorSources from '../../Stammbäume/assets/data/source-inventories/gwynthor-warrior-families-20261124.json' with { type: 'json' };
 import countyBaseline from './fixtures/celtigerns-family-cards-baseline-20261104.json' with { type: 'json' };
@@ -27,6 +28,7 @@ const localityIds = new Set(FLEISCHSAMMLER_FAMILIES_INDEX.map(record => record.f
 const expandedHouseIds = new Set(['haus-tirfelyn', 'haus-helfaen', 'haus-marchwern']);
 const ruralProfileIds = [...localityIds].filter(id => !expandedHouseIds.has(id));
 ruralProfileIds.push(GWENITHEN_LOCALITY.familyId);
+const newLocalProfileIds = YSGELLFOR_NEW_FAMILIES.map(({ locality }) => locality.familyId);
 const sources = new Map();
 for (const record of families) {
   const entry = registry.byId(record.id);
@@ -88,11 +90,12 @@ test('Die bisherigen Hausseiten samt historischer ID-Prüfsumme und die hinzugek
   }
 });
 
-test('Cochdon, Llythfor und Twyllod behalten ihre Hausbios; sechs Landfamilien behalten Profile und drei besitzen ausgebaute Hausseiten', async () => {
+test('Bisherige Landfamilien und vier Ortsfamilien aus Caer Ysgellfor sind über ihre Profile erreichbar', async () => {
   assert.equal(ruralProfileIds.length, 6);
-  assert.deepEqual(familiesWithoutHousePage.map(record => record.id).sort(), ruralProfileIds.sort());
+  assert.deepEqual(familiesWithoutHousePage.map(record => record.id).sort(), [...ruralProfileIds, ...newLocalProfileIds].sort());
   assert.equal(profileCoverage.ok, true);
-  assert.equal(profileCoverage.records.filter(record => record.existingPage.kind === 'family-record').length, 6);
+  assert.equal(profileCoverage.records.filter(record => record.existingPage.kind === 'family-record').length,
+    ruralProfileIds.length + newLocalProfileIds.length);
   for (const record of familiesWithoutHousePage) {
     const profile = createRuralFamilyCoverageProfile(record, record.family.extensions.houseBiographyModule);
     const checked = profileCoverage.records.find(row => row.stableId === record.id);

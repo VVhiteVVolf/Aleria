@@ -1,0 +1,517 @@
+{
+  "schemaVersion": 2,
+  "zettel": [
+    {
+      "id": "castell-ysgellfor-handschuh-am-brunnen",
+      "typ": "fund",
+      "title": "Eine Ledermappe am Brunnen",
+      "x": 0.56,
+      "y": 0.28,
+      "verfasserName": "Oeneth",
+      "verfasser": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/oeneth.webp",
+      "table": [
+        { "k": "Fundstück", "v": "Flache Ledermappe mit Frachtzetteln" },
+        { "k": "Abzuholen bei", "v": "Oeneth im Burghof, bis zur Abendglocke" }
+      ],
+      "text": "<p>Unter der Brunnenbank lag heute früh eine Ledermappe mit Frachtzetteln. Ich habe sie zum Trocknen unter das Vordach gelegt. Wem sie gehört, der frage bis zur Abendglocke im Burghof nach mir und beschreibe das Band um die Mappe.</p>"
+    },
+    {
+      "id": "castell-ysgellfor-obstkisten-zurueck",
+      "typ": "notiz",
+      "title": "Ein Wagen für die Fuhre nach Gwynthor",
+      "x": 0.68,
+      "y": 0.31,
+      "verfasserName": "Briallen",
+      "verfasser": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/briallen.webp",
+      "table": [
+        { "k": "Gesucht", "v": "Ein Gespann mit abgedecktem Wagen" },
+        { "k": "Meldung", "v": "Bis zum Abend bei Briallen an der Waage" }
+      ],
+      "text": "<p>Unter dem Vordach am Vorratshof stehen sechs Obstkisten, für die auf der ersten Fuhre nach Gwynthor kein Platz mehr ist. Wer morgen bei Tagesanbruch mit einem abgedeckten Wagen fahren kann, melde sich heute bei mir an der Waage. Wir laden die Kisten gemeinsam auf, ehe das Tor für die Fuhre öffnet.</p>"
+    },
+    {
+      "id": "castell-ysgellfor-zwei-korbraender",
+      "typ": "notiz",
+      "title": "Zwei Helfer für den Feldgraben",
+      "x": 0.28,
+      "y": 0.48,
+      "verfasserName": "Gwenella vom Ackerhof",
+      "verfasser": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwenella.webp",
+      "table": [
+        { "k": "Treffen", "v": "Morgen nach der Mittagsglocke am Ackerhof" },
+        { "k": "Dank", "v": "Je ein Beutel getrockneter Äpfel" }
+      ],
+      "text": "<p>Am unteren Feld staut sich das Wasser bis an die junge Saat, seit sich Laub vor dem Abzug gesammelt hat. Wer morgen nach der Mittagsglocke helfen kann, frage am Ackerhof nach mir. Für zwei Helfer lege ich Schaufeln und je einen Beutel getrockneter Äpfel bereit.</p>"
+    },
+    {
+      "id": "castell-ysgellfor-bank-in-der-aehrengarbe",
+      "typ": "ankuendigung",
+      "title": "Mit den Wagen nach Bronhir",
+      "x": 0.652,
+      "y": 0.482,
+      "verfasserName": "Llinos",
+      "verfasser": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/llinos.webp",
+      "table": [
+        { "k": "Abfahrt", "v": "Morgen bei der Morgenglocke an der Ährengarbe" },
+        { "k": "Plätze", "v": "Zwei Mitfahrende mit leichtem Gepäck" }
+      ],
+      "text": "<p>Bei der Morgenglocke fahren morgen zwei Wagen von der Ährengarbe durch das Nordosttor nach Bronhir. Auf dem zweiten ist Platz für zwei Reisende mit kleinem Bündel. Wer mitfahren möchte, sage mir heute im Schankraum Bescheid und sei beim Läuten schon im Hof.</p>"
+    },
+    {
+      "id": "castell-ysgellfor-im-gedenken",
+      "typ": "gedenken",
+      "title": "Den Toten an den Landwegen",
+      "untertitel": "Ein Gedenkschreiben der Burgkapelle von Caer Ysgellfor",
+      "publishedOn": {
+        "year": 1740,
+        "month": 3,
+        "day": 9
+      },
+      "x": 0.482,
+      "y": 0.49,
+      "verfasserName": "Neddyr, Kurator der Burgkapelle",
+      "verfasser": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/neddyr.webp",
+      "emblem": "assets/images/notices/castell-ysgellfor/gedenken/kapellenzeichen-v1.webp",
+      "unterschrift": "assets/images/notices/castell-ysgellfor/gedenken/neddyr-unterschrift-v1.webp",
+      "siegel": "assets/images/notices/castell-ysgellfor/gedenken/kapellensiegel-v1.webp",
+      "table": [
+        {
+          "k": "Anlass",
+          "v": "Gedenken an die Opfer des Fleischsammlers"
+        },
+        {
+          "k": "Ausgestellt von",
+          "v": "Abaelen, Burgkaplan von Caer Ysgellfor"
+        }
+      ],
+      "text": "<p>Elf Tote wurden geborgen und in die Burgkapelle gebracht. Sechs von ihnen kennen wir beim Namen. Ihre Familien haben uns erzählt, woran sie sich erinnern und was sie noch miteinander vorhatten. Wenn ihr eine der anderen Frauen kennt, sagt uns, wer sie war.</p><p>Am Ende dieses Aushangs stehen fünf offene Suchfälle. An diesen Stellen wurde niemand gefunden. Wer jemanden vermisst oder eine Begegnung schildern kann, melde sich bei Neddyr in der Burgkapelle.</p><p><em>Nach dem Wort des Burgkaplans Abaelen, niedergeschrieben von Neddyr.</em></p>",
+      "personen": [
+        {
+          "title": "Ffraid Marchwern",
+          "untertitel": "Tot · geborgen",
+          "portrait": "assets/images/notices/castell-ysgellfor/gedenken/ffraid-marchwern-v2.webp",
+          "imageFit": "contain",
+          "imagePosition": "center",
+          "table": [
+            {
+              "k": "Alter",
+              "v": "25 Jahre"
+            },
+            {
+              "k": "Heimat",
+              "v": "Marchwern-Gestüt"
+            },
+            {
+              "k": "Verbleib",
+              "v": "Geborgen. Beim Gestüt."
+            },
+            {
+              "k": "Tod",
+              "v": "1740."
+            },
+            {
+              "k": "Bestattung",
+              "v": "Beigesetzt am 23. Silberglanz 1740."
+            }
+          ],
+          "text": "<p>Ihr Bruder Rhun erzählte, dass Ffraid ihn einmal zu einem Wettrennen bis zur Weide herausforderte. Sie nahm das kleinere Pferd und gewann. Die beiden stritten noch Jahre später darüber, ob Ffraid quer über die Wiese hatte abkürzen dürfen.</p>"
+        },
+        {
+          "title": "Lleian Dolweth",
+          "untertitel": "Tot · geborgen",
+          "portrait": "assets/images/notices/castell-ysgellfor/gedenken/lleian-dolweth-v2.webp",
+          "imageFit": "contain",
+          "imagePosition": "center",
+          "table": [
+            {
+              "k": "Alter",
+              "v": "18 Jahre"
+            },
+            {
+              "k": "Heimat",
+              "v": "Dolweth-Kate"
+            },
+            {
+              "k": "Verbleib",
+              "v": "Geborgen. Am Weg nördlich der Kate."
+            },
+            {
+              "k": "Tod",
+              "v": "1740. Wenige Tage vor Meredydds Bericht."
+            },
+            {
+              "k": "Bestattung",
+              "v": "In Vorbereitung · Beisetzung am 10. Lichtkehr 1740."
+            }
+          ],
+          "text": "<p>Peredur wollte schon lange mit nach Gwynthor. Sioned erzählte, dass Lleian ihm für den nächsten Markttag versprochen hatte, mit ihm hinzufahren. Er hatte zwei Kupferstücke gespart und wollte sich dort zum ersten Mal selbst etwas aussuchen.</p>"
+        },
+        {
+          "title": "Catrin Bragwen",
+          "untertitel": "Tot · geborgen",
+          "portrait": "assets/images/notices/castell-ysgellfor/gedenken/catrin-bragwen-v2.webp",
+          "imageFit": "contain",
+          "imagePosition": "center",
+          "table": [
+            {
+              "k": "Alter",
+              "v": "20 Jahre"
+            },
+            {
+              "k": "Heimat",
+              "v": "Brauerhof Bragwen & Eiddfer"
+            },
+            {
+              "k": "Verbleib",
+              "v": "Geborgen. Am südlichen Zufahrtsweg des Brauerhofs."
+            },
+            {
+              "k": "Tod",
+              "v": "1740. Vor Morwens Tod."
+            },
+            {
+              "k": "Bestattung",
+              "v": "Beigesetzt am 26. Silberglanz 1740."
+            }
+          ],
+          "text": "<p>Als Catrins Nichte Nerys laufen lernte, setzte sich Catrin ans andere Ende der Stube. Eleri erzählte, dass sie ihr den Holzlöffel hinhielt, mit dem Nerys immer auf dem Tisch trommelte. Da ließ Nerys die Bank los und ging zu ihr.</p>"
+        },
+        {
+          "title": "Ceridwen Tirfelyn",
+          "untertitel": "Tot · geborgen",
+          "portrait": "assets/images/notices/castell-ysgellfor/gedenken/ceridwen-tirfelyn-v2.webp",
+          "imageFit": "contain",
+          "imagePosition": "center",
+          "table": [
+            {
+              "k": "Alter",
+              "v": "22 Jahre"
+            },
+            {
+              "k": "Heimat",
+              "v": "Tirfelyn-Hof"
+            },
+            {
+              "k": "Verbleib",
+              "v": "Geborgen. Am Weg zum Jagdhaus Helfaen."
+            },
+            {
+              "k": "Tod",
+              "v": "1740. Wenige Wochen vor Meredydds Bericht."
+            },
+            {
+              "k": "Bestattung",
+              "v": "Beigesetzt am 21. Silberglanz 1740."
+            }
+          ],
+          "text": "<p>Ceridwen und ihr Verlobter Gorwyn Helfaen wollten noch in diesem Monat heiraten. Hauptmann Rhydric Argall hatte die Burg für die Feier angeboten. Die Trauung sollte in der Burgkapelle stattfinden. Ihre Eltern Caradog und Enid erzählten, dass Ceridwen Gorwyn vor der Hochzeit mit einem Geschenk überraschen wollte.</p>"
+        },
+        {
+          "title": "Gwenith",
+          "untertitel": "Tot · geborgen",
+          "portrait": "assets/images/notices/castell-ysgellfor/gedenken/gwenith-v2.webp",
+          "imageFit": "contain",
+          "imagePosition": "center",
+          "table": [
+            {
+              "k": "Alter",
+              "v": "32 Jahre"
+            },
+            {
+              "k": "Heimat",
+              "v": "Brynial-Kate"
+            },
+            {
+              "k": "Verbleib",
+              "v": "Geborgen. Am Ackerweg südwestlich der Kate."
+            },
+            {
+              "k": "Tod",
+              "v": "1740."
+            },
+            {
+              "k": "Bestattung",
+              "v": "Beigesetzt am 29. Silberglanz 1740."
+            }
+          ],
+          "text": "<p>Rhydderch erzählte, dass Gwenith im Herbst mit Ianto und Anwen Haselnüsse sammeln ging. Zu Hause wogen sie, wer die meisten gefunden hatte. Anwen brachte einmal einen Stein im Korb mit, um beim Wiegen gegen Ianto zu gewinnen. Gwenith bemerkte es erst beim Ausschütten.</p>"
+        },
+        {
+          "title": "Morwen Eiddfer",
+          "untertitel": "Tot · geborgen",
+          "portrait": "assets/images/notices/castell-ysgellfor/gedenken/morwen-eiddfer-v2.webp",
+          "imageFit": "contain",
+          "imagePosition": "center",
+          "table": [
+            {
+              "k": "Alter",
+              "v": "23 Jahre"
+            },
+            {
+              "k": "Heimat",
+              "v": "Brauerhof Bragwen & Eiddfer"
+            },
+            {
+              "k": "Verbleib",
+              "v": "Geborgen. Am Hohlweg beim Brauerhof."
+            },
+            {
+              "k": "Tod",
+              "v": "1740. Nach Catrins Tod."
+            },
+            {
+              "k": "Bestattung",
+              "v": "Beigesetzt am 3. Lichtkehr 1740."
+            }
+          ],
+          "text": "<p>Rhiain erzählte, dass sie mit ihrer Schwester Morwen im letzten Jahr die Musik beim Fest in Gwynthor hören wollte. Ihre kleine Tochter Nerys wurde vorher krank, und Rhiain blieb bei ihr. Für das nächste Fest hatten sich die Schwestern schon verabredet. Iestyn wollte an dem Abend bei Nerys bleiben.</p>"
+        },
+        {
+          "title": "Unbekannte am Weg nach Bronhir",
+          "untertitel": "Tot · geborgen",
+          "portrait": "assets/images/notices/castell-ysgellfor/gedenken/unbekannt-v1.webp",
+          "imageFit": "contain",
+          "imagePosition": "center",
+          "table": [
+            {
+              "k": "Alter",
+              "v": "Etwa 27 Jahre"
+            },
+            {
+              "k": "Heimat",
+              "v": "Unbekannt"
+            },
+            {
+              "k": "Verbleib",
+              "v": "Geborgen. Östlicher Landweg Richtung Bronhir."
+            },
+            {
+              "k": "Tod",
+              "v": "Bestätigt. Der Todestag ist unbekannt."
+            },
+            {
+              "k": "Bestattung",
+              "v": "Beigesetzt am 14. Silberglanz 1740."
+            }
+          ],
+          "text": "<p>Die Frau wurde in einer Senke neben dem östlichen Landweg gefunden. Wir bitten die Fuhrleute auf der Strecke nach Bronhir, sich zu melden, wenn sie dort eine Reisende mitgenommen oder unterwegs abgesetzt haben.</p>"
+        },
+        {
+          "title": "Unbekanntes Mädchen an der Feldmauer",
+          "untertitel": "Tot · geborgen",
+          "portrait": "assets/images/notices/castell-ysgellfor/gedenken/unbekannt-v1.webp",
+          "imageFit": "contain",
+          "imagePosition": "center",
+          "table": [
+            {
+              "k": "Alter",
+              "v": "Etwa 16 Jahre"
+            },
+            {
+              "k": "Heimat",
+              "v": "Unbekannt"
+            },
+            {
+              "k": "Verbleib",
+              "v": "Geborgen. Feldmauer am südöstlichen Abzweig."
+            },
+            {
+              "k": "Tod",
+              "v": "Bestätigt. Der Todestag ist unbekannt."
+            },
+            {
+              "k": "Bestattung",
+              "v": "Beigesetzt am 17. Silberglanz 1740."
+            }
+          ],
+          "text": "<p>Das Mädchen wurde hinter der Feldmauer am südöstlichen Abzweig gefunden. Es war etwa sechzehn Jahre alt. Wer dort zuletzt mit einem Mädchen dieses Alters unterwegs war und sagen kann, wohin es wollte, melde sich in der Kapelle.</p>"
+        },
+        {
+          "title": "Unbekannte unter den Bäumen",
+          "untertitel": "Tot · geborgen",
+          "portrait": "assets/images/notices/castell-ysgellfor/gedenken/unbekannt-v1.webp",
+          "imageFit": "contain",
+          "imagePosition": "center",
+          "table": [
+            {
+              "k": "Alter",
+              "v": "Etwa 34 Jahre"
+            },
+            {
+              "k": "Heimat",
+              "v": "Unbekannt"
+            },
+            {
+              "k": "Verbleib",
+              "v": "Geborgen. Baumgruppe an den westlichen Landwegen."
+            },
+            {
+              "k": "Tod",
+              "v": "Bestätigt. Der Todestag ist unbekannt."
+            },
+            {
+              "k": "Bestattung",
+              "v": "Beigesetzt am 24. Silberglanz 1740."
+            }
+          ],
+          "text": "<p>Die Frau wurde unter einer kleinen Baumgruppe am westlichen Weg gefunden. Ihr Alter wird auf etwa vierunddreißig Jahre geschätzt. Wer an den Höfen entlang dieses Weges eine Besucherin erwartet hat, die nie ankam, kann bei Neddyr nachfragen.</p>"
+        },
+        {
+          "title": "Unbekannte an der Wegbiegung",
+          "untertitel": "Tot · geborgen",
+          "portrait": "assets/images/notices/castell-ysgellfor/gedenken/unbekannt-v1.webp",
+          "imageFit": "contain",
+          "imagePosition": "center",
+          "table": [
+            {
+              "k": "Alter",
+              "v": "Etwa 21 Jahre"
+            },
+            {
+              "k": "Heimat",
+              "v": "Unbekannt"
+            },
+            {
+              "k": "Verbleib",
+              "v": "Geborgen. Wegbiegung südlich des Brauerhofs."
+            },
+            {
+              "k": "Tod",
+              "v": "Bestätigt. Der Todestag ist unbekannt."
+            },
+            {
+              "k": "Bestattung",
+              "v": "Beigesetzt am 33. Silberglanz 1740."
+            }
+          ],
+          "text": "<p>Bei der Frau, die südlich des Brauerhofs hinter der Wegbiegung gefunden wurde, war ein Schmuckstück. Wenn ihr sie auf der Zeichnung wiedererkennt, kommt in die Kapelle und beschreibt uns, welchen Schmuck sie gewöhnlich trug.</p>"
+        },
+        {
+          "title": "Unbekannte am Feldrain",
+          "untertitel": "Tot · geborgen",
+          "portrait": "assets/images/notices/castell-ysgellfor/gedenken/unbekannt-v1.webp",
+          "imageFit": "contain",
+          "imagePosition": "center",
+          "table": [
+            {
+              "k": "Alter",
+              "v": "Etwa 29 Jahre"
+            },
+            {
+              "k": "Heimat",
+              "v": "Unbekannt"
+            },
+            {
+              "k": "Verbleib",
+              "v": "Geborgen. Feldrain am südlichen Verbindungsweg."
+            },
+            {
+              "k": "Tod",
+              "v": "Bestätigt. Der Todestag ist unbekannt."
+            },
+            {
+              "k": "Bestattung",
+              "v": "Beigesetzt am 6. Lichtkehr 1740."
+            }
+          ],
+          "text": "<p>Die Frau wurde am Feldrain neben dem südlichen Verbindungsweg gefunden. Wer ihr dort begegnet ist, melde sich mit dem ungefähren Zeitpunkt und sage, aus welcher Richtung sie kam.</p>"
+        },
+        {
+          "title": "Östlich des Marchwern-Gestüts",
+          "untertitel": "Vermisst · möglicher Fall",
+          "table": [
+            {
+              "k": "Fundstelle",
+              "v": "Graben an einem Feldweg beim Gestüt."
+            },
+            {
+              "k": "Verbleib",
+              "v": "Niemand gefunden. Die Person ist nicht identifiziert."
+            },
+            {
+              "k": "Tod",
+              "v": "Nicht bestätigt."
+            }
+          ],
+          "text": "<p>Im Graben am Feldweg östlich des Gestüts wurde eine abgerissene Rockschlaufe gefunden. Wer dort zuletzt jemanden gesehen hat, melde sich bei Neddyr und sage, in welche Richtung die Person unterwegs war.</p>"
+        },
+        {
+          "title": "Nördlich des Tirfelyn-Hofs",
+          "untertitel": "Vermisst · möglicher Fall",
+          "table": [
+            {
+              "k": "Fundstelle",
+              "v": "Buschsaum am Verbindungsweg."
+            },
+            {
+              "k": "Verbleib",
+              "v": "Niemand gefunden. Die Person ist nicht identifiziert."
+            },
+            {
+              "k": "Tod",
+              "v": "Nicht bestätigt."
+            }
+          ],
+          "text": "<p>Am Buschsaum nördlich des Tirfelyn-Hofs lag ein einzelner Schuh. Wenn ihr jemanden vermisst, der diesen Weg nahm, sagt uns, welche Schuhe die Person zuletzt trug.</p>"
+        },
+        {
+          "title": "Südöstlich des Brauerhofs",
+          "untertitel": "Vermisst · möglicher Fall",
+          "table": [
+            {
+              "k": "Fundstelle",
+              "v": "Geschützte Wegmulde beim Brauerhof."
+            },
+            {
+              "k": "Verbleib",
+              "v": "Niemand gefunden. Die Person ist nicht identifiziert."
+            },
+            {
+              "k": "Tod",
+              "v": "Nicht bestätigt."
+            }
+          ],
+          "text": "<p>In der Mulde südöstlich des Brauerhofs lag ein abgerissener Beutelriemen. Wer auf der Hofzufahrt jemanden mit einem beschädigten oder fehlenden Beutel gesehen hat, melde sich in der Kapelle.</p>"
+        },
+        {
+          "title": "Östliche Feldzufahrt",
+          "untertitel": "Vermisst · möglicher Fall",
+          "table": [
+            {
+              "k": "Fundstelle",
+              "v": "Schmale Zufahrt im östlichen Suchgebiet."
+            },
+            {
+              "k": "Verbleib",
+              "v": "Niemand gefunden. Die Person ist nicht identifiziert."
+            },
+            {
+              "k": "Tod",
+              "v": "Nicht bestätigt."
+            }
+          ],
+          "text": "<p>An der östlichen Feldzufahrt wurde ein zerbrochener Korb gefunden. Wer dort jemanden mit einem Korb gesehen hat, kann der Kapelle helfen, den Weg dieser Person nachzuvollziehen.</p>"
+        },
+        {
+          "title": "Südlicher Landweg",
+          "untertitel": "Vermisst · möglicher Fall",
+          "table": [
+            {
+              "k": "Fundstelle",
+              "v": "Heckenrand am südlichen Landweg."
+            },
+            {
+              "k": "Verbleib",
+              "v": "Niemand gefunden. Die Person ist nicht identifiziert."
+            },
+            {
+              "k": "Tod",
+              "v": "Nicht bestätigt."
+            }
+          ],
+          "text": "<p>Am Heckenrand des südlichen Landwegs wurde eine Haube gefunden. Wer jemanden vermisst, der diesen Weg gewöhnlich nahm, melde sich mit dem Namen und der letzten bekannten Begegnung bei Neddyr.</p>"
+        }
+      ]
+    }
+  ]
+}

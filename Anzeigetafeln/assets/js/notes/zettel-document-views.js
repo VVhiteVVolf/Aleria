@@ -6,6 +6,7 @@
   const styles = {
     notiz: { kicker: 'Worte an die Nachbarschaft', label: 'Öffentliche Mitteilung', symbol: '❧' },
     vermisst: { kicker: 'Jeder Hinweis kann helfen', label: 'Vermisst', symbol: '♙' },
+    gedenken: { kicker: 'In stiller Erinnerung', label: 'Gedenkschreiben', symbol: '♧' },
     ankuendigung: { kicker: 'Hört, hört', label: 'Ankündigung', symbol: '✧' },
     zeitung: { kicker: 'Nachrichten aus Aleria', label: 'Zeitungsartikel', symbol: '❦' },
     handel: { kicker: 'Angebot & Nachfrage', label: 'Am Marktplatz', symbol: '⚖' },
@@ -22,7 +23,7 @@
   };
 
   function facts(rows, notice = {}) {
-    const filled = (rows || []).filter(row => String(row.v ?? '').trim());
+    const filled = Array.isArray(rows) ? rows.filter(row => String(row?.v ?? '').trim()) : [];
     if (!filled.length) return '';
     return `<dl class="notice-facts" data-notice-reference>${filled.map(row => {
       const stars = Math.max(0, Math.min(5, parseInt(row.v, 10) || 0));
@@ -37,7 +38,7 @@
     const author = z.verfasserName || (z.table || []).find(row => /^(quelle|kontakt|ausgestellt von|veranstalter|herausgeber|gastgeber|gilde|meldestelle|abzuholen bei)$/i.test(row.k) && row.v)?.v;
     return `<footer class="notice-signoff">
       <div class="notice-author">${hasMedia(z, 'verfasser') ? media(z, 'verfasser', { className: 'notice-author-portrait', label: 'Verfasser', symbol: '♙' }) : ''}
-        <div><span class="notice-eyebrow">${author ? 'Ausgegeben von' : 'Am schwarzen Brett'}</span><strong>${esc(author || 'Ohne Namenszeichen')}</strong></div></div>
+        <div><span class="notice-eyebrow">${author ? (z.typ === 'gedenken' ? 'Niedergeschrieben von' : 'Ausgegeben von') : 'Am schwarzen Brett'}</span><strong>${esc(author || 'Ohne Namenszeichen')}</strong></div></div>
       ${hasMedia(z, 'unterschrift') ? media(z, 'unterschrift', { className: 'notice-signature', label: 'Unterschrift', fit: 'contain' }) : ''}
       ${!seal.suppressed && (seal.src || ['erlass','steckbrief','gilde'].includes(z.typ)) ? media(z, 'siegel', { className: 'notice-seal', label: 'Siegel', symbol: '⚜', fit: 'contain' }) : '<span class="notice-endmark" aria-hidden="true">❦</span>'}
     </footer>`;
@@ -89,6 +90,29 @@
     </section>${illustration(z)}${copy(z.text)}`;
   }
 
+  function memorial(z) {
+    const people = Array.isArray(z.personen) ? z.personen : [];
+    const subjects = people.filter(person => person &&
+      (person.title || person.untertitel || person.text || hasMedia(person, 'portrait')
+        || (Array.isArray(person.table) && person.table.some(row => row?.v))));
+    const entries = subjects.map(person => {
+      const name = person.title || 'Name unbekannt';
+      return `<section class="memorial-entry">
+        ${hasMedia(person, 'portrait') ? `<figure class="memorial-portrait">${media(person, 'portrait', { label: name, symbol: '♧' })}</figure>` : ''}
+        <div class="memorial-wording">
+          <header>
+            <h3 class="notice-person-name">${esc(name)}</h3>
+            ${person.untertitel ? `<p class="notice-subtitle">${esc(person.untertitel)}</p>` : ''}
+          </header>
+          ${person.text ? copy(person.text, false) : ''}
+          ${facts(person.table, z)}
+        </div>
+      </section>`;
+    }).join('');
+    return `${facts(z.table, z)}${illustration(z)}${illustration(z, 'portrait')}${copy(z.text, false)}
+      ${entries ? `<div class="memorial-entries">${entries}</div>` : ''}`;
+  }
+
   function newspaper(z) {
     const articles = z.artikel?.length ? z.artikel : [{ titel: z.title, text: z.text }];
     return `${facts(z.table, z)}${z.datum ? `<p class="notice-news-date">${esc(z.datum)}</p>` : ''}${illustration(z)}${illustration(z, 'portrait')}
@@ -99,17 +123,15 @@
     const type = styles[z.typ] ? z.typ : 'notiz';
     const style = styles[type];
     const title = type === 'zeitung' ? z.verlag || z.verfasserName || z.title : z.title;
-    const body = type === 'vermisst' ? missing(z) : type === 'zeitung' ? newspaper(z)
+    const body = type === 'vermisst' ? missing(z) : type === 'zeitung' ? newspaper(z) : type === 'gedenken' ? memorial(z)
       : proclamation(z);
-    return `<article class="zettel-rich-content notice-document notice-document--${type}" data-notice-layout style="--notice-portrait-width:${portraitWidth(z)}px">
+    return `<article class="zettel-rich-content notice-document notice-document--${type}" data-notice-layout style="--notice-portrait-width:${window.TafelZettelConfig.portraitWidth(z)}px">
       ${header(z, style, title)}<div class="notice-document-body">${body}</div>${footer(z)}</article>`;
   }
 
-  function portraitWidth(z) { return Math.max(120, Math.min(320, Number(z.sideWidth) || 180)); }
-
   function wanted(z, person, page, total) {
     const bounty = (person.table || []).find(row => /kopfgeld/i.test(row.k))?.v;
-    return `<article class="zettel-rich-content notice-document notice-document--steckbrief" data-notice-layout style="--notice-portrait-width:${portraitWidth(z)}px">
+    return `<article class="zettel-rich-content notice-document notice-document--steckbrief" data-notice-layout style="--notice-portrait-width:${window.TafelZettelConfig.portraitWidth(z)}px">
       ${header({ ...z, title: 'Gesucht', untertitel: person.untertitel || z.untertitel }, styles.steckbrief)}
       <div class="notice-document-body"><section class="notice-subject">
         <figure class="notice-subject-portrait">${media(person, 'portrait', { label: person.title || z.title || 'Gesuchte Person', symbol: '♙' })}<figcaption>Zur Ergreifung ausgeschrieben</figcaption></figure>

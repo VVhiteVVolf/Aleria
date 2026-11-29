@@ -21,8 +21,8 @@ export function defaultSealFor(notice = {}) {
   if (id === 'auto') {
     if (notice.issuerGuildId === 'wolken-der-daemmerung') id = 'wolken-der-daemmerung';
     else if (notice.issuerGuildId === 'federkiel' || notice.writerGuildId === 'federkiel') id = 'federkiel';
-    // An unknown official issuer must not acquire an unrelated guild's authority.
-    else if (['erlass', 'steckbrief'].includes(notice.typ)) return null;
+    // Official and memorial issuers provide their own seal.
+    else if (['erlass', 'steckbrief', 'gedenken'].includes(notice.typ)) return null;
     else id = notice.typ === 'hilfsgesuch' ? 'baeurlich' : 'buergerlich';
   }
   return NOTICE_SEALS.find(seal => seal.id === id) || null;

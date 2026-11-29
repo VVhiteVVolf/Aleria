@@ -1,0 +1,122 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-29T15:35:20.000Z",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "sourcePath": "Charakter Archiv Exporte/Avatarsets-20261129/caer-ysgellfor/brenor.json",
+  "character": {
+    "id": "caer-ysgellfor-brenor",
+    "name": "Brenor",
+    "updatedAt": "2026-11-29T15:35:20.000Z",
+    "bio": "Brenor führt die kleine Nebenstube der Burgküche. Mit Eluned bespricht er ihren Bedarf, mit Tegid die Anlieferung von Wildbret. Er führt den Vorrat der Metzgerei und teilt die Arbeit ein. Nach Dienstschluss kehrt er zu Mair und den Kindern auf den Ackerhof zurück.",
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Brenor",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Brenor"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "49 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Metzgermeister"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Caer Ysgellfor"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Ackerhof bei den Feldern"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/brenor.webp",
+        "biographyTitle": "Metzgermeister",
+        "biographyText": "<p>Brenor führt die kleine Nebenstube der Burgküche. Mit Eluned bespricht er ihren Bedarf, mit Tegid die Anlieferung von Wildbret. Er führt den Vorrat der Metzgerei und teilt die Arbeit ein. Nach Dienstschluss kehrt er zu Mair und den Kindern auf den Ackerhof zurück.</p>",
+        "documentsTitle": "Arbeitsort und Wohnort",
+        "documents": [
+          {
+            "title": "Caer Ysgellfor",
+            "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+          },
+          {
+            "title": "Ackerhof bei den Feldern",
+            "text": "Getreidestreifen, Gemüsebeete und Obst am Rand des Ortes",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-ackerhof"
+          }
+        ]
+      }
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-brenor",
+      "sources": [
+        {
+          "familyId": "haus-caeonwydd",
+          "personId": "brenor-caeonwydd",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-29T00:00:00.000Z",
+          "lastSyncedAt": "2026-11-29T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-caeonwydd&mode=view&person=brenor-caeonwydd",
+          "fingerprint": "{\"name\":\"Brenor\",\"title\":\"Metzgermeister\",\"birth\":\"1691\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/brenor.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"mair-caeonwydd\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-mair\",\"name\":\"Mair Familie Caeonwydd\"}],\"children\":[{\"personId\":\"gwenella-caeonwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-gwenella\",\"name\":\"Gwenella Familie Caeonwydd\"},{\"personId\":\"brenwyn-caeonwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-brenwyn\",\"name\":\"Brenwyn Familie Caeonwydd\"},{\"personId\":\"iwrban-caeonwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-iwrban\",\"name\":\"Iwrban Familie Caeonwydd\"}]}}"
+        }
+      ],
+      "sex": "male",
+      "status": "alive",
+      "birth": "1691",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "married",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "relationships": {
+        "parents": [],
+        "partners": [
+          {
+            "personId": "mair-caeonwydd",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-mair",
+            "name": "Mair Familie Caeonwydd"
+          }
+        ],
+        "children": [
+          {
+            "personId": "gwenella-caeonwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-gwenella",
+            "name": "Gwenella Familie Caeonwydd"
+          },
+          {
+            "personId": "brenwyn-caeonwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-brenwyn",
+            "name": "Brenwyn Familie Caeonwydd"
+          },
+          {
+            "personId": "iwrban-caeonwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-iwrban",
+            "name": "Iwrban Familie Caeonwydd"
+          }
+        ]
+      }
+    },
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor"
+  }
+}

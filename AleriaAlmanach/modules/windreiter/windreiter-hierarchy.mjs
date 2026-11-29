@@ -1,91 +1,97 @@
-const emblem = '../Fraktionen/assets/emblems/gilden/windreiter.webp';
-const office = '../IconOrdner/Organisationsicons/Administration.png';
-const military = '../IconOrdner/Organisationsicons/Militär.png';
+const heraldry = name => `./public/assets/windreiter/references/${name}.png`;
+const hierarchyIcon = name => `./public/assets/windreiter/hierarchy-icons/${name}-v1.png`;
+const group = (id, title, description = '') => ({ id, title, description });
 
-function windreiterHierarchy(title, intro, trees, footer) {
-  return { pageTitle: title, hierarchyPage: true, commentSequence: [], hierarchy: {
-    layoutMode: 'vertical', treeDisplayMode: 'tabs', cardFontScale: 100, portraitScale: 50, chartScale: 90,
-    eyebrow: 'Windreiter · Gildenordnung', subtitle: title, centerLabel: 'Windreiter',
-    emblem, sideImage: emblem, organizationTitle: 'Die Windreiter', motto: 'Ehre · Pflichtgefühl · Loyalität',
-    description: intro, detailsTitle: 'Zuständigkeit', details: [], chartTitle: title,
-    chartIntro: 'Rang, Aufgabe und Zugehörigkeit werden getrennt gelesen. Personenbesetzungen bleiben offen.',
-    trees, levels: trees[0].levels, footerNote: footer
-  } };
-}
-const node = (title, text, subtitle = 'Überliefertes Amt · Besetzung offen', portrait = office) => ({ title, text, subtitle, portrait });
-const level = (label, ...nodes) => ({ label, nodes });
-
-export function buildWindreiterHierarchies(source) {
-  const copy = i => source.blocks[i].html;
-  return [
-    windreiterHierarchy('Bürokratie · Kasse, Verträge & Gildenhäuser',
-      '<p>Die Verwaltung hält die weit verstreuten Banner arbeitsfähig. Der Obergildenkämmerer ist dem Gildenoberhaupt unterstellt, besitzt aber erheblichen eigenen administrativen Einfluss. Örtlich führt der Zerberus das Gildenhaus und wird von Kämmerern unterstützt.</p>', [
-        { id: 'verwaltung', parentTreeId: '', label: 'Gildenverwaltung', levels: [
-          level('Gesamtverantwortung', node('Gildenoberhaupt', 'Trägt die Gesamtverantwortung; die Verwaltung besitzt einen eigenen Aufgabenbereich.', undefined, emblem)),
-          level('Gildenweite Verwaltung', node('Obergildenkämmerer', 'Verantwortet den administrativen Zusammenhang von Kasse, Verträgen und Gildenhäusern. Sein Einfluss begrenzt die alleinige Macht des Gildenoberhaupts.')),
-          level('Örtliche Leitung', node('Zerberus', copy(34))),
-          level('Laufende Verwaltung', node('Kämmerer', 'Unterstützen den Zerberus bei Verwaltung, Abrechnung und örtlichen Verpflichtungen.'))
-        ] },
-        { id: 'aufgaben', parentTreeId: 'verwaltung', label: 'Verwaltungsaufgaben', levels: [
-          level('Verantwortliche Stelle', node('Kämmerer des Gildenhauses', 'Arbeiten im Auftrag des Zerberus und halten Vereinbarungen nachvollziehbar fest.')),
-          level('Aufgabenteilung',
-            node('Verträge & Vermittlung', 'Auftrag, Dauer, Sold, Umfang und Auftraggeber festhalten; Aushänge pflegen und passende Kräfte vermitteln.', 'Ausgearbeiteter Aufgabenbereich'),
-            node('Sold & Versorgung', 'Soldlisten, Vorräte, Ausrüstung und Ablösungen abrechnen; Engpässe früh melden.', 'Ausgearbeiteter Aufgabenbereich'),
-            node('Register & Berichte', 'Mitglieder, Zugehörigkeiten, Aufträge und Rückmeldungen führen; Berichte an die zuständige Führung weitergeben.', 'Ausgearbeiteter Aufgabenbereich'))
-        ] }
-      ], 'Obergildenkämmerer, Zerberus und Kämmerer sind belegt. Die Aufgabenteilung erläutert ihre Arbeit; sie schafft keine zusätzlichen Dienstgrade.'),
-    windreiterHierarchy('Führungsränge & Rollen',
-      '<p>Die fünf Kommandanten werden in der Überlieferung auch Hauptmänner genannt. Bannerführer führen die einzelnen Banden; Champions sind persönliche Vertrauensstellen. Ein Haudegen ist ein verdientes ehemaliges Führungsmitglied und kein zusätzlicher Kommandant.</p>', [
-        { id: 'fuehrung', parentTreeId: '', label: 'Führung', levels: [
-          level('Gildenspitze', node('Gildenoberhaupt', copy(29), undefined, emblem)),
-          level('Fünf Hauptbanner', node('Kommandant / Hauptmann', copy(30), undefined, military)),
-          level('Banden & einzelne Banner', node('Bannerführer', copy(32), undefined, military))
-        ] },
-        { id: 'vertrauen', parentTreeId: 'fuehrung', label: 'Champions & Stellvertretung', levels: [
-          level('Persönliche Bindung', node('Hauptmann oder Bannerführer', 'Jedem dieser Führenden sind zwei persönliche Champions unmittelbar zugeordnet.', undefined, military)),
-          level('Zwei Champions', node('Rechte Hand', copy(33), 'Champion · persönliche Vertrauensrolle', military),
-            node('Linke Hand', 'Zweiter persönlicher Champion: Leibschutz, Beratung, Stellvertretung und besondere militärische Aufträge im unmittelbaren Dienst des Führenden.', 'Champion · persönliche Vertrauensrolle', military))
-        ] },
-        { id: 'veteranen', parentTreeId: 'fuehrung', label: 'Verdiente ehemalige Führung', levels: [
-          level('Sonderrang', node('Haudegen', copy(31), 'Überlieferter Sonderrang', military)),
-          level('Mögliche Aufgaben', node('Ausbildung & Beratung', 'Erfahrung an jüngere Mitglieder weitergeben oder bei Verwaltungs- und Strategiefragen unterstützen. Ein konkreter Auftrag bestimmt die Verantwortung.', 'Rollen eines Haudegens', office))
-        ] }
-      ], 'Wahlberechtigt sind Mitglieder ab Beschützer. Die Vorlage beschreibt den genauen Wahlgang uneindeutig; hier wird keine zusätzliche Wahlordnung festgelegt. Leutnants werden historisch genannt, aber nicht als gesondertes aktuelles Führungsamt eingeordnet.'),
-    windreiterHierarchy('Klassische Kriegerränge',
-      '<p>Die reguläre Laufbahn beschreibt Erfahrung und Vertrauen innerhalb der Gilde. Sie verleiht nicht automatisch ein Führungsamt. Der Rang Beschützer und das Wahlrecht ab diesem Rang sind belegt; die übrige Rangfolge ist eine ergänzende Ausarbeitung für das bisher leere Register.</p>', [
-        { id: 'krieger', parentTreeId: '', label: 'Reguläre Laufbahn', levels: [
-          level('Langjährige Bewährung', node('Veteran', 'Trägt Erfahrung aus vielen Diensten, begleitet schwierige Aufträge und unterstützt die Ausbildung. Wahlberechtigt; kein automatisches Bannerkommando.', 'Ergänzter regulärer Rang', military)),
-          level('Vertrauen & Mitbestimmung', node('Beschützer', 'Bewährtes Gildenmitglied. Ab diesem Rang besteht das in der Überlieferung genannte Wahlrecht bei der Bestimmung des Gildenoberhaupts.', 'Überlieferter Rang · Wahlrecht', military)),
-          level('Voller Dienst', node('Windreiter', 'Ausgebildeter Söldner im regulären Schutz- und Geleitdienst. Arbeitet unter der zuständigen Einsatzführung oder nimmt im erlaubten Rahmen freie Aufträge an.', 'Ergänzter regulärer Rang', military)),
-          level('Aufnahme & Ausbildung', node('Rekrut', 'Lernt Wachwechsel, Ausrüstungspflege, Gildengepflogenheiten und verlässliches Zusammenwirken unter Anleitung erfahrener Mitglieder.', 'Ergänzter regulärer Rang', military))
-        ] }
-      ], 'Ergänzender Rangentwurf: Rekrut → Windreiter → Beschützer → Veteran. Haudegen bleibt ein Sonderrang ehemaliger Führung; Champion, Zerberus und Bannerführer bleiben eigene Rollen.')
-  ];
+function rank(id, title, icon, description, { groupId = '', parentId = '' } = {}) {
+  return { id, groupId, parentId, title, icon, description };
 }
 
-export function buildWindreiterBannerHierarchy(source) {
-  const art = name => `./public/assets/windreiter/references/${name}.png`;
-  const banner = (title, region, file) => node(title, `Zugehörigkeit: ${region}. Besetzungen, Geschichte und Standorte werden in den jeweiligen Verbandsmodulen geführt.`, 'Überlieferter Verband', art(file));
-  return windreiterHierarchy('Banner & Unterbanden', source.blocks[36].html + source.blocks[37].html, [
-    { id: 'hauptbanner', parentTreeId: '', label: 'Hauptbanner', levels: [
-      level('Anführerbanner · Blutstadt', node('Kettensprenger', source.blocks[35].html, 'Banner des Oberkommandanten', art('hYDXEHa'))),
-      level('Fünf territoriale Hauptbanner', banner('Schwarzfische', 'Estryll', 'xYZyjk3'), banner('Windkriecher', 'Lothir', 'j7kdWaF'), banner('Schattenhunde', 'Tirnara', 'iKmfEUQ'), banner('Nagerlegion', 'Aldervan Nord', 'QAH2omf'), banner('Blutadler', 'Aldervan Süd', 'sgOHGlu'))
-    ] },
-    { id: 'estryll', parentTreeId: 'hauptbanner', label: 'Estryll · Banden', levels: [
-      level('Hauptbanner', banner('Schwarzfische', 'Estryll', 'xYZyjk3')),
-      level('Banden im regionalen Register', banner('Stollenbrüder', 'Estryll', 'sUclfSI'), banner('Schredderstaffel', 'Estryll', 'R0PSiop'), banner('Höllenreiter', 'Estryll', 'hkxJGZD'), banner('Klingensturz', 'Estryll', 'cu1UUzB'), banner('Sturmreiter', 'Estryll', 'kloZ4RG'))
-    ] },
-    { id: 'lothir', parentTreeId: 'hauptbanner', label: 'Lothir · Banden', levels: [
-      level('Hauptbanner', banner('Windkriecher', 'Lothir', 'j7kdWaF')),
-      level('Bande im regionalen Register', banner('Sumpfstreiter', 'Lothir', 'v6mkTkf'))
-    ] },
-    { id: 'tirnara', parentTreeId: 'hauptbanner', label: 'Tirnara · Banden', levels: [
-      level('Hauptbanner', banner('Schattenhunde', 'Tirnara', 'iKmfEUQ')),
-      level('Banden im regionalen Register', banner('Dschungelpirscher', 'Tirnara', 'ROIyUtf'), banner('Schuppenschar', 'Tirnara', 'WYdt7Ab'))
-    ] },
-    { id: 'aldervan', parentTreeId: 'hauptbanner', label: 'Aldervan · Banden', levels: [
-      level('Nord & Süd', banner('Nagerlegion', 'Aldervan Nord', 'QAH2omf'), banner('Blutadler', 'Aldervan Süd', 'sgOHGlu')),
-      level('Regionale Zuordnung; Nord/Süd offen', banner('Langohrbande', 'Aldervan', 'KklNJ67'), banner('Stachelbund', 'Aldervan', 'y5ZjTcr'))
-    ] }
-  ], 'Sundara ist in der Vorlage gestrichen und erhält kein aktives Hauptbanner. Die regionalen Bandenlisten benennen noch keine einzelnen Standorte oder Personen. Die Zuordnung der Aldervan-Banden zu Nord oder Süd bleibt offen.');
+function rankPage(pageTitle, layout, introduction, groups, ranks, footer = '') {
+  return {
+    pageTitle, rankDirectoryPage: true, commentSequence: [],
+    rankDirectory: { title: pageTitle, introduction, layout, groups, ranks, footer }
+  };
+}
+
+function buildAdministrationPage() {
+  return rankPage('Gildenrat, Verwaltung & Fachrollen', 'list',
+    'Die Zentrale in der Blutstadt auf Lothir ist nach Art eines gräflichen oder königlichen Rates aufgebaut. Auch die Hauptbanner verfügen über einen eigenen Rat. Die folgenden Zuständigkeiten orientieren sich am Aufbau der Schwarzfische.',
+    [
+      group('rat', 'Zentraler Gildenrat', 'Gildenweite Entscheidungen und gemeinsame Angelegenheiten.'),
+      group('aemter', 'Rat eines Hauptbanners', 'Beispielhafte Amtsteilung nach dem Vorbild der Schwarzfische auf Estryll.'),
+      group('fachrollen', 'Fachrollen innerhalb eines Verbandes', 'Ein Mitglied kann eine Fachrolle unabhängig von seinem militärischen Rang ausüben.')
+    ], [
+      rank('rat-koordination', 'Innere Verwaltung', hierarchyIcon('gildenrat'), 'Koordiniert die Arbeit des Rates, der Amtsstuben und der regionalen Verwaltungen.', { groupId: 'rat' }),
+      rank('rat-kasse', 'Kasse und Verträge', hierarchyIcon('kasse'), 'Betreut gemeinsame Kassenangelegenheiten, Vertragsgrundsätze und größere Verpflichtungen der Gilde.', { groupId: 'rat' }),
+      rank('rat-recht', 'Gildenrecht', hierarchyIcon('recht'), 'Befasst sich mit internen Regeln, Beschwerden und Streitfragen, die mehrere Verbände betreffen.', { groupId: 'rat' }),
+      rank('rat-verbindungen', 'Außenbeziehungen und Nachrichten', hierarchyIcon('aussenbeziehungen'), 'Hält Verbindung zu den Hauptbannern und stimmt gildenweite Angelegenheiten mit externen Partnern ab.', { groupId: 'rat' }),
+      rank('region-amt', 'Seneschall und gemeinsame Amtsstube', hierarchyIcon('seneschall'), 'Halten inneren Dienst, Fachämter und Standortverwaltungen zusammen. Bei den Schwarzfischen führt der Gildenvogt die gemeinsame Amtsstube.', { groupId: 'aemter' }),
+      rank('region-kanzlei', 'Kämmerei und Vertragskanzlei', hierarchyIcon('kanzlei'), 'Kümmern sich um Kasse, Sold und Verträge und halten die Verpflichtungen des Hauptbanners fest.', { groupId: 'aemter' }),
+      rank('region-recht', 'Recht und Ordnung', hierarchyIcon('recht'), 'Betreuen Beschwerden und die innere Ordnung des Verbandes und legen Grundsatzfragen dem Rat vor.', { groupId: 'aemter' }),
+      rank('region-militaer', 'Militär und Versorgung', hierarchyIcon('versorgung'), 'Stimmen die Einsätze mit den örtlichen Führungen ab. Zeugmeisterei, Quartiermeisterei und Ausbildung halten Trupps und Standorte dienstbereit.', { groupId: 'aemter' }),
+      rank('rolle-heiler', 'Heiler', hierarchyIcon('heiler'), 'Versorgen Verletzte und Erkrankte und achten auf Heilmittel, Verbände und Erholung.', { groupId: 'fachrollen' }),
+      rank('rolle-kleriker', 'Kleriker', hierarchyIcon('kleriker'), 'Begleiten geistliche Anliegen, Eide und Totengedenken.', { groupId: 'fachrollen' }),
+      rank('rolle-kundschafter', 'Kundschafter', hierarchyIcon('kundschafter'), 'Erkunden Wege und Gelände und melden Beobachtungen an die zuständige Führung.', { groupId: 'fachrollen' })
+    ],
+    'Amtsträger übernehmen Verwaltungsaufgaben. Militärische Dienstgrade richten sich nach der Rangordnung der Gilde.');
+}
+
+function buildCommandPage() {
+  return rankPage('Gildenführung & Oberkommando', 'hierarchy',
+    'Die Windreiter gehören zu den größten Söldnergilden Alerias. Von der Blutstadt aus leitet die Gildenführung ein weltweites Netz aus Hauptbannern, kleineren Verbänden und Niederlassungen.',
+    [], [
+      rank('gildenfuehrung', 'Gildenführung · Blutstadt', hierarchyIcon('gildenfuehrung'), 'Die Zentrale auf Lothir verbindet die Leitung der Gesamtgilde mit einem Rat nach höfischem Vorbild.'),
+      rank('gildenrat', 'Gildenrat', hierarchyIcon('gildenrat'), 'Betreut Verwaltung, Kasse, Verträge, Recht und weitere Aufgaben der Gesamtgilde.', { parentId: 'gildenfuehrung' }),
+      rank('oberkommando', 'Kettensprenger · Oberkommando', heraldry('hYDXEHa'), 'Das Oberkommando der Windreiter agiert weltweit. Die Blutstadt liegt auf Lothir, daher ist Lothir sein Hauptbereich. Die regionale Führung Lothirs liegt beim dortigen Hauptbanner.', { parentId: 'gildenfuehrung' }),
+      rank('hauptbanner', 'Kommandanten der Hauptbanner', hierarchyIcon('gebietskommandant'), 'Führen die fünf Gebiete Estryll, Lothir, Aldervan Nord, Aldervan Süd und Tirnara. Jedes Hauptbanner führt einen eigenen Rat und koordiniert Besitz, Standorte und unterstellte Verbände.', { parentId: 'oberkommando' }),
+      rank('banner', 'Kleinere Banner und Banden', hierarchyIcon('kleinbanner'), 'Unterstehen dem zuständigen Hauptbanner. Größere Banden führen eigene Verwaltungen und kleinere Verbände. Kleinere Banner arbeiten mit einer entsprechend kleinen Verwaltung.', { parentId: 'hauptbanner' }),
+      rank('staffeln', 'Staffeln und Trupps', hierarchyIcon('staffel'), 'Übernehmen Aufgaben innerhalb eines Banners oder einer Bande. Eine gewachsene Staffel oder ein Trupp kann als eigenes Banner anerkannt werden und eine eigene Struktur aufbauen.', { parentId: 'banner' })
+    ]);
+}
+
+function buildMilitaryRanksPage() {
+  return rankPage('Militärische Dienstgrade', 'pyramid',
+    'Die Pyramide zeigt die militärische Rangordnung. Die Linke und die Rechte Hand stehen auf der Stufe eines Hauptmanns und dienen unmittelbar dem Kommandanten.',
+    [], [
+      rank('gildenspitze', 'Gildenoberhaupt und Oberkommandant', hierarchyIcon('gildenspitze'), 'Die Spitze der Gesamtgilde und des militärischen Oberkommandos. Die Kettensprenger bilden das weltweit tätige Oberkommando.'),
+      rank('kommandant', 'Kommandant eines Gebiets', hierarchyIcon('gebietskommandant'), 'Führt ein Hauptbanner und trägt die militärische Verantwortung für ein Gebiet samt dessen Standorten, Besitz und unterstellten Verbänden.', { parentId: 'gildenspitze' }),
+      rank('hauptmann', 'Hauptmann', hierarchyIcon('hauptmann'), 'Leitet eine größere Bande mit eigener Verwaltung. Ihm können kleinere Banner, Staffeln oder Unterbanden zugeordnet sein.', { parentId: 'kommandant' }),
+      rank('haende', 'Linke und Rechte Hand', hierarchyIcon('linke-rechte-hand'), 'Zwei Vertrauensstellungen auf der Stufe eines Hauptmanns. Beide dienen direkt dem Kommandanten und führen kein eigenes Banner.', { parentId: 'kommandant' }),
+      rank('bannerfuehrer', 'Bannerführer', hierarchyIcon('bannerfuehrer'), 'Führt ein kleines Banner mit eigener, kleiner Verwaltungsstruktur.', { parentId: 'hauptmann' }),
+      rank('kernmitglied', 'Kernmitglied', hierarchyIcon('kernmitglied'), 'Unteroffizier beziehungsweise Leutnant im engeren Kreis eines Verbandes. Kernmitglieder dürfen Staffeln anführen.', { parentId: 'bannerfuehrer' }),
+      rank('windreiter', 'Windreiter', hierarchyIcon('windreiter'), 'Reguläres Mitglied der Gilde. Windreiter leisten Dienst in ihrem Verband oder übernehmen als registrierte freie Mitglieder eigene Aufträge.', { parentId: 'kernmitglied' }),
+      rank('rekrut', 'Rekrut', hierarchyIcon('rekrut'), 'Steht am Anfang des Dienstes und lernt Gildenordnung und grundlegende Aufgaben.', { parentId: 'windreiter' })
+    ],
+    'Heiler, Kleriker und Kundschafter sind Fachrollen. Verwaltungsämter folgen ihren jeweiligen Zuständigkeiten.');
+}
+
+function buildRegionalPage() {
+  return rankPage('Hauptbanner, Unterbanden & Niederlassungen', 'parallel',
+    'Das Oberkommando, die fünf Gebietsbanner und die örtlichen Anlaufstellen erfüllen unterschiedliche Aufgaben. Aldervan ist wegen seiner Größe in zwei Gebiete geteilt.',
+    [
+      group('gebiete', 'Gebiete und Hauptbanner', 'Jedes Gebiet hat einen Kommandanten und einen Rat für Verwaltung, Militär und Recht.'),
+      group('verbaende', 'Banner, Banden und Trupps', 'Kleinere Verbände können reisen, einen festen Sitz haben oder weitere Einheiten führen.'),
+      group('anlaufstellen', 'Niederlassungen und freie Mitglieder', 'Das Netz der Gilde reicht über die Standorte der Banner hinaus.')
+    ], [
+      rank('estryll', 'Estryll · Schwarzfische', heraldry('xYZyjk3'), 'Cynwrigs Hauptbanner verantwortet Estryll. Der Rat und die Achterschaften der Schwarzfische zeigen, wie ein Hauptbanner Verwaltung, Standorte und Einsatzgruppen verbindet.', { groupId: 'gebiete' }),
+      rank('lothir', 'Lothir · Windkriecher', heraldry('j7kdWaF'), 'Das regionale Hauptbanner verantwortet Lothir. In der Blutstadt sitzen außerdem die zentrale Gildenführung und das weltweit tätige Oberkommando der Kettensprenger.', { groupId: 'gebiete' }),
+      rank('aldervan-nord', 'Aldervan Nord · Nagerlegion', heraldry('QAH2omf'), 'Eigenes Hauptbanner für den nördlichen Teil Aldervans.', { groupId: 'gebiete' }),
+      rank('aldervan-sued', 'Aldervan Süd · Blutadler', heraldry('sgOHGlu'), 'Eigenes Hauptbanner für den südlichen Teil Aldervans.', { groupId: 'gebiete' }),
+      rank('tirnara', 'Tirnara · Schattenhunde', heraldry('iKmfEUQ'), 'Hauptbanner mit regionaler Verantwortung auf Tirnara.', { groupId: 'gebiete' }),
+      rank('kleinere-banner', 'Kleinere Banner und Unterbanden', hierarchyIcon('kleinbanner'), 'Reisen ohne festen Sitz, unterhalten etwa eine Burg oder führen, wenn sie groß genug sind, selbst Unterbanden und Staffeln.', { groupId: 'verbaende' }),
+      rank('staffeln-trupps', 'Staffeln und Trupps', hierarchyIcon('staffel'), 'Arbeiten im Auftrag ihres Banners. Die Achterschaften der Schwarzfische sind ein Beispiel. Ein Verband kann sich zu einem selbstständigen Banner mit eigener Struktur entwickeln.', { groupId: 'verbaende' }),
+      rank('cynwrig', 'Cynwrig und die Schwarzfische', heraldry('xYZyjk3'), 'Cynwrig diente bei den Kettensprengern. Nach seinen Verdiensten wurde er als eigener Kommandant anerkannt und gründete die Schwarzfische. Das Oberkommando über Estryll wurde dem Banner später übertragen.', { groupId: 'verbaende' }),
+      rank('niederlassungen', 'Administrative Niederlassungen', hierarchyIcon('niederlassung'), 'Beamte und Verwalter nehmen Anfragen auf und wenden sich an passende Banner oder Banden. Wenn sich ein Banner am Ort niederlässt, kann sich die Verwaltung diesem angliedern.', { groupId: 'anlaufstellen' }),
+      rank('nesseltal', 'Nesseltal · fiktives Beispiel', hierarchyIcon('amtsstube'), 'Ein Gildenstandort mit Amtsstube vermittelt Anfragen an die Verbände. Fasst ein Banner dort Fuß, geht die Amtsstube in dessen örtliche Verwaltung über.', { groupId: 'anlaufstellen' }),
+      rank('freiberufliche', 'Freiberufliche Windreiter · Lone Wolves', hierarchyIcon('lone-wolf'), 'Registrierte Mitglieder ohne Bannerzugehörigkeit. Sie ziehen umher, übernehmen eigene Aufträge und schließen etwa mit Händlern Verträge.', { groupId: 'anlaufstellen' })
+    ]);
+}
+
+export function buildWindreiterRankPages() {
+  return {
+    administration: buildAdministrationPage(),
+    command: buildCommandPage(),
+    military: buildMilitaryRanksPage(),
+    regional: buildRegionalPage()
+  };
 }

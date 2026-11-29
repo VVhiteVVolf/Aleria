@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { access, readFile } from 'node:fs/promises';
 import { FAMILY_REGISTRY } from '../assets/js/data/families.registry.js';
 import { DRAIG_GARDE_PEOPLE } from '../assets/js/data/draig-garde-people.js';
+import { MYRGATH_PORTRAIT_UPDATES } from '../assets/js/data/cenyr-family-branches/myrgath-portrait-revision.js';
 import { DRAIG_GARDE_COMMONER_HOUSE_DEFINITIONS, DRAIG_GARDE_COMMONER_HOUSE_FAMILIES, HOUSE_BRONNOR_FAMILY } from '../assets/js/data/draig-garde-house-families.js';
 import { TAL_DER_MILANE_HOUSE_EMBLEMS, TAL_DER_MILANE_HOUSE_PROFILES } from '../assets/js/data/tal-der-milane-house-profiles.js';
 import { createFounderPlaceholderHouseFamily } from '../assets/js/data/blank-house-family-factory.js';
@@ -15,6 +16,28 @@ import previousFamilies from './fixtures/gwynthor-warrior-families-before.json' 
 
 const families = [...DRAIG_GARDE_COMMONER_HOUSE_FAMILIES, HOUSE_BRONNOR_FAMILY];
 const getPerson = (family, id) => family.persons.find(person => person.id === id);
+
+test('Myrgath-Porträts ersetzen nur die bekannten Bildstandards der Akte', () => {
+  const { family } = FAMILY_REGISTRY.find(record => record.id === 'haus-myrgath');
+  const previous = structuredClone(family);
+  previous.extensions.sourceRevision = 6;
+  for (const [id, update] of Object.entries(MYRGATH_PORTRAIT_UPDATES)) {
+    getPerson(previous, id).portrait = update.previousPath;
+  }
+  const lleucu = getPerson(previous, 'lleucu-myrgath');
+  lleucu.portrait = '/meine-bilder/lleucu.webp';
+  lleucu.notes = 'Persönliche Aufzeichnungen';
+  const upgraded = resolveRegisteredFamilyUpgrade(family, previous);
+  assert.equal(upgraded.extensions.sourceRevision, 7);
+  assert.equal(Object.keys(MYRGATH_PORTRAIT_UPDATES).length, 26);
+  for (const [id, update] of Object.entries(MYRGATH_PORTRAIT_UPDATES)) {
+    assert.equal(getPerson(upgraded, id).portrait, id === lleucu.id ? lleucu.portrait : update.path);
+    assert.equal(getPerson(upgraded, id).worldPersonId, getPerson(previous, id).worldPersonId);
+  }
+  assert.equal(getPerson(upgraded, lleucu.id).notes, lleucu.notes);
+  assert.deepEqual(upgraded.parentages, previous.parentages);
+  assert.deepEqual(resolveRegisteredFamilyUpgrade(family, upgraded), upgraded);
+});
 
 test('Fünf neue Bürgerhäuser sind in Gwynthor registriert; Bronnor bleibt das bestehende Ritterhaus', () => {
   const reviewedAdditionalMembers = {
@@ -128,6 +151,10 @@ test('Die vorhandenen Figuren behalten ihre Identitäten und Portraits', () => {
       if (source.id === 'ysabel-bronnor') {
         assert.equal(person.birth, gwendolyn.birth);
         assert.equal(person.extensions.ageEstimate, undefined);
+      } else if (source.id === 'morcant-curiad') {
+        const updated = FAMILY_REGISTRY.find(record => record.id === 'haus-curiad').family;
+        assert.equal(source.ageEstimate, '23 Jahre');
+        assert.equal(calculateAge(getPerson(updated, source.id)), 23);
       } else if (source.id !== 'eurgain-brandyddyn') {
         assert.match(source.ageEstimate, /^etwa \d+–\d+ Jahre$/);
         assert.equal(person.birth, '');

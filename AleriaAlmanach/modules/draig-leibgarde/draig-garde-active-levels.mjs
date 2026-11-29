@@ -1,10 +1,12 @@
 import { DRAIG_GARDE_PEOPLE_BY_ID } from '../../../Stammbäume/assets/js/data/draig-garde-people.js';
+import { MYRGATH_PORTRAIT_UPDATES } from '../../../Stammbäume/assets/js/data/cenyr-family-branches/myrgath-portrait-revision.js';
 
 const node = (title, subtitle, portrait = '', text = '') => ({ title, subtitle, portrait, text });
 const vacant = count => Array.from({ length: count }, () => node('Freier Platz', ''));
 
 export const DRAIG_GARDE_DEFAULT_PORTRAITS = Object.freeze({
-  ...Object.fromEntries(Object.values(DRAIG_GARDE_PEOPLE_BY_ID).map(person => [person.id, `../Stammbäume/${person.portrait}`])),
+  ...Object.fromEntries(Object.values(DRAIG_GARDE_PEOPLE_BY_ID)
+    .map(person => [person.id, `../Stammbäume/${MYRGATH_PORTRAIT_UPDATES[person.id]?.path || person.portrait}`])),
   'steffan-draig': '../Stammbäume/assets/images/portraits/haus-draig/steffan-draig.jpg',
   'llywelyn-coeddu': '../Stammbäume/assets/images/portraits/haus-coeddu/llywelyn-coeddu.png',
   'hywel-craigddu': '../Stammbäume/assets/images/portraits/haus-craigddu/hywel-craigddu.png'

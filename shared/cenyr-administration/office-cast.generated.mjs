@@ -3318,7 +3318,7 @@ export const OFFICE_CAST = {
     {
       "id": "person--haus-gwyllach--talyfer-gwyllach",
       "name": "Talyfer Gwyllach",
-      "portrait": "/Stammbäume/assets/images/portraits/haus-gwyllach/talyfer-gwyllach.jpg",
+      "portrait": "/Stammbäume/assets/images/portraits/haus-gwyllach/talyfer-gwyllach-v2.webp",
       "href": "/Stammbäume/Stammbaum.html?family=haus-gwyllach&mode=view&person=talyfer-gwyllach"
     },
     {

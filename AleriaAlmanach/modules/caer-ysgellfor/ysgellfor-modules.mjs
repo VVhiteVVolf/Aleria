@@ -1,9 +1,12 @@
 import { GWYNTHOR_BANNKREIS_PATH } from '../gwynthor-geography/gwynthor-section-layout.mjs';
 import { GWENITHEN_LOCALITY } from '../../../Stammbäume/assets/js/data/caer-ysgellfor/gwenithen-family.js';
+import { YSGELLFOR_NEW_FAMILIES } from '../../../Stammbäume/assets/js/data/caer-ysgellfor/resident-families.js';
 import { getRegisteredFamily } from '../../../Stammbäume/assets/js/data/families.registry.js';
+import { buildCastellYsgellforRegistration, CASTELL_YSGELLFOR_ID } from './castell-ysgellfor.mjs';
 import { ysgellforAnimalHierarchy, ysgellforAnimalsForScene } from './ysgellfor-animals.mjs';
 import { YSGELLFOR_LOCATIONS } from './ysgellfor-locations.mjs';
-import { ysgellforPerson } from './ysgellfor-people.mjs';
+import { ysgellforPerson, ysgellforPersonActorId } from './ysgellfor-people.mjs';
+import { ysgellforHouseholdAt } from './ysgellfor-residences.mjs';
 import { YSGELLFOR_ART, YSGELLFOR_MAP, YSGELLFOR_MAP_IMAGE, YSGELLFOR_SCENES, ysgellforSceneDestination, ysgellforSceneImage } from './ysgellfor-scenes.mjs';
 import { buildYsgellforStoreTradePages } from './ysgellfor-store-trade.mjs';
 import { buildYsgellforHerbergeTradePages, buildYsgellforSchmiedeTradePages } from './ysgellfor-trade.mjs';
@@ -37,17 +40,23 @@ function familyOverviewPage() {
   return {
     schemaVersion: 1, pageTitle: 'Familien von Caer Ysgellfor', commentThreadKey: 'familien',
     familyDirectoryPage: true,
+    description: '<h3>Nachbarschaft und Arbeit</h3>' + paragraphs([
+      'Ifan und Guto helfen einander mit den Tieren und leihen sich Futter, wenn eine Lieferung ausbleibt. In der Ährengarbe arbeiten Llinos und Aderys bei Wäsche und Gästekammern zusammen.',
+      'Eifion, Rhobert, Rhunon und Stig halten sich unter den Waffenknechten zusammen. Nach der Ausgabe sitzen sie oft noch am Tisch in der Wachunterkunft.',
+      'Cyrwen trifft Brenwyn und Elen nach der Arbeit in der Ährengarbe. Avelin ist mit Guto und Nerys befreundet. Thalen hält sich nach der letzten Fuhre gern bei Iorwerth und Tegan auf.'
+    ]),
     familyDirectory: {
       families: [
         familyTile('haus-ysgellfor', 'Die Beamtenfamilie führt Burgvogtei, Zoll und Vorratswirtschaft. Sie wohnt innerhalb der Befestigung.'),
         familyTile('haus-maesren', 'Anwen führt den Krämerladen mit ihrem Bruder Rhufan und ihrer Tochter Tegan.'),
         familyTile(GWENITHEN_LOCALITY.familyId, GWENITHEN_LOCALITY.description),
-        familyTile('haus-argall', 'Hauptmann Rhydric und sein Sohn Perwyn leben auf der Burg. Der Stammsitz liegt in Llysfaen.')
+        familyTile('haus-argall', 'Hauptmann Rhydric und sein Sohn Perwyn leben auf der Burg. Der Stammsitz liegt in Llysfaen.'),
+        ...YSGELLFOR_NEW_FAMILIES.map(({ locality }) => familyTile(locality.familyId, locality.description))
       ],
       postings: ['selydr', 'aerwych', 'gweirlun', 'talyfer', 'helygae'].map(key => {
         const person = ysgellforPerson(key);
         return { name: person.name, role: person.title, image: person.portrait,
-          href: `${archive}?character=${encodeURIComponent(personActorId(person))}` };
+          href: `${archive}?character=${encodeURIComponent(ysgellforPersonActorId(person))}` };
       })
     }
   };
@@ -62,7 +71,7 @@ function mapPage() {
         imageFit: 'contain', imagePosition: 'top', imageScale: 90 }],
       sections: [
         { title: 'Die Hauptstraße', text: 'Die Straße verläuft gerade zwischen den beiden Zollstationen. In Richtung Südwesten geht es nach Gwynthor, in Richtung Nordosten nach Bronhir und Bronfelen.' },
-        { title: 'Burg und Wirtschaftshöfe', text: 'Südlich der Straße liegt die kleine steinerne Hauptburg. Die runde Holzpalisade fasst den offenen Platz, die Vorratsannahme und das Ysgellfor-Haus. Herberge, Werkstatt und Krämerladen liegen am Straßenrand, Acker- und Viehhof am Ortsrand.' },
+        { title: 'Burg und Wirtschaftshöfe', text: 'Südlich der Straße liegt die kleine steinerne Hauptburg. Die geknickte Holzpalisade fasst den offenen Platz, die Vorratsannahme und das Ysgellfor-Haus. Herberge, Werkstatt und Krämerladen liegen am Straßenrand. Getreidestreifen, Brachen und Viehweiden umgeben den Ort.' },
         { title: 'Orte öffnen', text: 'Auf der interaktiven Karte führen die Markierungen zu den Gebäuden und ihren Szenen.' }
       ]
     }
@@ -76,21 +85,27 @@ function picturedScene(id) {
 function overviewPage(location, scenes) {
   const rooms = scenes.map(scene => `<li>${link(ysgellforSceneDestination(scene.id).href, scene.title)}</li>`).join('');
   const isBurg = location.key === 'burg';
+  const household = ysgellforHouseholdAt(location.key);
   const furtherReading = (location.relatedPlaces || []).map(([id, label]) => link(`${archive}?entry=${id}`, label));
   const navigation = [link(YSGELLFOR_MAP, 'Zur interaktiven Ortskarte'),
-    ...(isBurg ? [] : [link(`${archive}?entry=${baseModuleId}`, 'Zur Burg und Ortsübersicht')]), ...furtherReading];
+    ...(isBurg ? [] : [link(`${archive}?entry=${baseModuleId}`, 'Zur Burg und Ortsübersicht')]),
+    ...(household ? [link(familySource(household.locality.familyId), `Zum Stammbaum der ${household.locality.surname}`)] : []),
+    ...furtherReading];
   const otherLocations = YSGELLFOR_LOCATIONS.filter(other => other.id !== location.id)
-    .map(other => `<li>${link(articleLink(other), other.title)} · ${escapeText(other.summary)}</li>`).join('');
+    .map(other => `<li>${link(articleLink(other), other.title)} · ${escapeText(other.summary)}</li>`);
+  if (isBurg) {
+    const courtyard = link(`${archive}?entry=${CASTELL_YSGELLFOR_ID}`, 'Innenhof und Anzeigetafel');
+    otherLocations.push(`<li>${courtyard} · Offener Burghof am Brunnen</li>`);
+  }
   return { schemaVersion: 1, pageTitle: isBurg ? 'Burg, Versorgung und Wege' : location.title, commentThreadKey: 'ueberblick',
     ...picturedScene(isBurg ? 'burghof' : scenes[0].id),
     stats: [...location.stats, ['Ort', 'Caer Ysgellfor · Bannkreis Gwynthor']],
     description: `${paragraphs(location.history)}<p>${navigation.join(' · ')}</p>`
-      + `<h3>Szenen</h3><ul>${rooms}</ul>${isBurg ? `<h3>Gebäude und Höfe</h3><ul>${otherLocations}</ul>` : ''}`
+      + `<h3>Szenen</h3><ul>${rooms}</ul>${isBurg ? `<h3>Gebäude und Höfe</h3><ul>${otherLocations.join('')}</ul>` : ''}`
   };
 }
 
 const hierarchyPersonKey = member => typeof member === 'string' ? member : member.person;
-const personActorId = person => person.profileId || person.worldPersonId;
 
 function hierarchyNode(member, location) {
   const key = hierarchyPersonKey(member);
@@ -99,7 +114,7 @@ function hierarchyNode(member, location) {
     portrait: portraitOverride, text: paragraphs([member.text]) };
 
   const person = ysgellforPerson(key);
-  const profile = link(`${archive}?character=${personActorId(person)}`, 'Zur Figurenakte');
+  const profile = link(`${archive}?character=${ysgellforPersonActorId(person)}`, 'Zur Figurenakte');
   return { id: `${location.key}-${key}`, title: person.name, subtitle: person.title, portrait: portraitOverride || person.portrait,
     text: `${paragraphs([person.bio])}<p>${profile}${person.familyId ? ` · ${link(familySource(person.familyId), 'Zum Stammbaum')}` : ''}</p>` };
 }
@@ -135,7 +150,7 @@ function buildScenePage(location, scene) {
   const animalLinks = animals.map(animal => link(`${archive}?creature=${animal.id}`, animal.name));
   return {
     schemaVersion: 1, pageTitle: scene.title, commentThreadKey: ysgellforSceneDestination(scene.id).commentThreadKey, ...picturedScene(scene.id), sessionPage: true,
-    sessionCast: [...occupants.map(personActorId), ...animals.map(animal => animal.id)],
+    sessionCast: [...occupants.map(ysgellforPersonActorId), ...animals.map(animal => animal.id)],
     sessionIntro: `${paragraphs([scene.intro])}<p><strong>Hier anzutreffen</strong> ${escapeText(occupants.map(person => person.name).join(', '))}.</p>`
       + (animalLinks.length ? `<p><strong>Burghunde</strong> ${animalLinks.join(', ')}.</p>` : '')
       + `<p>${link(YSGELLFOR_MAP, 'Zur Ortskarte')}</p>`,
@@ -156,7 +171,7 @@ function buildLocation(location) {
     id: location.id, title: location.title, subtitle: location.summary, type: location.type, category: 'Caer Ysgellfor · Bannkreis Gwynthor',
     image: picture, previewImage: picture, icon: '⌂', symbol, stamp: location.title,
     schemaVersion: 1, multipage: true, appendCommentsPage: false, enablePageComments: true,
-    sessionCast: [...Array.from(roster, member => personActorId(ysgellforPerson(member))), ...animals],
+    sessionCast: [...Array.from(roster, member => ysgellforPersonActorId(ysgellforPerson(member))), ...animals],
     pages: [
       ...(isBurg ? [mapPage()] : []),
       overviewPage(location, scenes), hierarchyPage(location, symbol, scenes[0]),
@@ -167,6 +182,9 @@ function buildLocation(location) {
 }
 
 export function buildYsgellforRegistrations() {
-  return YSGELLFOR_LOCATIONS.map(location => ({ tab: 'Völker & Kulturen', path: [...YSGELLFOR_SECTION_PATH],
-    description: 'Die Straßenburg, ihre Amtsfamilie und die Arbeitshöfe von Caer Ysgellfor.', icon: ysgellforIcon('burg'), entry: buildLocation(location) }));
+  return [
+    ...YSGELLFOR_LOCATIONS.map(location => ({ tab: 'Völker & Kulturen', path: [...YSGELLFOR_SECTION_PATH],
+      description: 'Die Straßenburg, ihre Amtsfamilie und die Arbeitshöfe von Caer Ysgellfor.', icon: ysgellforIcon('burg'), entry: buildLocation(location) })),
+    buildCastellYsgellforRegistration(YSGELLFOR_SECTION_PATH)
+  ];
 }

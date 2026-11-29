@@ -74,6 +74,7 @@ import { GWYNTHOR_ERBSTREIT_FAMILIES } from './gwynthor-erbstreit/family-records
 import { GWYNTHOR_FLEISCHSAMMLER_FAMILIES } from './gwynthor-fleischsammler/family-records.js';
 import { GWENITHEN_FAMILY } from './caer-ysgellfor/gwenithen-family.js';
 import { MAESREN_FAMILY } from './caer-ysgellfor/maesren-family.js';
+import { YSGELLFOR_NEW_FAMILIES } from './caer-ysgellfor/resident-families.js';
 import { SEPT_CNEACAIL_FAMILY } from './sept-cneacail-family.js';
 import { LLYSFAEN_COMMONER_HOUSE_FAMILIES } from './llysfaen-commoner-house-families.js';
 import { CENYR_TERRITORY_COMMONER_FAMILIES } from './cenyr-territory-commoner-families.js';
@@ -446,6 +447,9 @@ export const FAMILY_REGISTRY = Object.freeze([
   })),
   familyRecord({ id: MAESREN_FAMILY.document.id, title: MAESREN_FAMILY.document.title, family: MAESREN_FAMILY, type: 'commoner' }),
   familyRecord({ id: GWENITHEN_FAMILY.document.id, title: GWENITHEN_FAMILY.document.title, family: GWENITHEN_FAMILY, type: 'commoner' }),
+  ...YSGELLFOR_NEW_FAMILIES.map(({ family }) => familyRecord({
+    id: family.document.id, title: family.document.title, family, type: 'commoner'
+  })),
   familyRecord({ id: 'haus-veltrane', title: 'Haus Veltrane', family: HOUSE_VELTRANE_FAMILY, type: 'commoner' }),
   familyRecord({ id: 'haus-fontani', title: 'Haus Fontani', family: HOUSE_FONTANI_FAMILY, type: 'commoner' }),
   familyRecord({ id: 'haus-rhwyd', title: 'Haus Rhwyd', family: HOUSE_RHWYD_FAMILY, type: 'commoner' }),

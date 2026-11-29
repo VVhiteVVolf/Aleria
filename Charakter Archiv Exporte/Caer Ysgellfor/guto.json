@@ -1,7 +1,7 @@
 {
   "type": "aleria-character",
   "version": 1,
-  "exportedAt": "2026-11-28T00:00:00.000Z",
+  "exportedAt": "2026-11-29T00:00:00.000Z",
   "assignedTab": "Gwynthor",
   "mergeStrategy": "replace-exported-fields",
   "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/guto.json",
@@ -17,7 +17,7 @@
     "origin": "Rheunwaith · Cenyr",
     "currentLocation": "Caer Ysgellfor",
     "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/guto.webp",
-    "bio": "Guto kümmert sich um Stall und Koppel. Er kennt den Bedarf seiner Tiere und bespricht mit dem Vorratshof, wann eine Fuhre möglich ist.",
+    "bio": "Guto kümmert sich um Stall und Koppel. Er kennt den Bedarf seiner Tiere und bespricht mit dem Vorratshof, wann eine Fuhre möglich ist. Er wohnt mit seiner Frau Nerys und seinem Bruder Saithwyn am Viehhof.",
     "archived": false,
     "identity": {
       "worldPersonId": "caer-ysgellfor-guto"
@@ -46,12 +46,16 @@
         {
           "label": "Arbeitsort",
           "value": "Viehhof und Koppel"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Viehhof und Koppel"
         }
       ],
       "biography": {
         "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/guto.webp",
         "biographyTitle": "Viehwart",
-        "biographyText": "<p>Guto kümmert sich um Stall und Koppel. Er kennt den Bedarf seiner Tiere und bespricht mit dem Vorratshof, wann eine Fuhre möglich ist.</p>",
+        "biographyText": "<p>Guto kümmert sich um Stall und Koppel. Er kennt den Bedarf seiner Tiere und bespricht mit dem Vorratshof, wann eine Fuhre möglich ist. Er wohnt mit seiner Frau Nerys und seinem Bruder Saithwyn am Viehhof.</p>",
         "documentsTitle": "Arbeitsort",
         "documents": [
           {

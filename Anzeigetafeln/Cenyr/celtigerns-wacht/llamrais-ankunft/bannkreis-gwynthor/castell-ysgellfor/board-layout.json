@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "name": "Caer Ysgellfor · Aushänge am Brunnen",
+  "layout": {
+    "version": 1,
+    "posters": [
+      {
+        "id": "castell-ysgellfor-zitteraale",
+        "assetId": "gesucht-leer",
+        "x": 0.285,
+        "y": 0.338,
+        "width": 0.112,
+        "rotation": -2,
+        "layer": 1,
+        "noticeId": "gwynthor-egon-schwarze-zitteraale-gesucht",
+        "pin": { "assetId": "left", "x": 0.1, "y": 0.08, "size": 0.11, "rotation": 0, "enabled": true }
+      },
+      {
+        "id": "castell-ysgellfor-fleischsammler",
+        "assetId": "moerder",
+        "x": 0.444,
+        "y": 0.326,
+        "width": 0.115,
+        "rotation": 2,
+        "layer": 2,
+        "noticeId": "gwynthor-fleischsammler",
+        "pin": { "assetId": "straight", "x": 0.1, "y": 0.09, "size": 0.105, "rotation": 0, "enabled": true }
+      },
+      {
+        "id": "castell-ysgellfor-handschuh",
+        "assetId": "gefunden",
+        "x": 0.595,
+        "y": 0.332,
+        "width": 0.086,
+        "rotation": -5,
+        "layer": 3,
+        "noticeId": "castell-ysgellfor-handschuh-am-brunnen",
+        "pin": { "assetId": "straight", "x": 0.12, "y": 0.1, "size": 0.128, "rotation": 1, "enabled": true }
+      },
+      {
+        "id": "castell-ysgellfor-obstkisten",
+        "assetId": "lieferung",
+        "x": 0.717,
+        "y": 0.358,
+        "width": 0.087,
+        "rotation": 3,
+        "layer": 4,
+        "noticeId": "castell-ysgellfor-obstkisten-zurueck",
+        "pin": { "assetId": "right", "x": 0.11, "y": 0.1, "size": 0.12, "rotation": 0, "enabled": true }
+      },
+      {
+        "id": "castell-ysgellfor-korbflicken",
+        "assetId": "hilfe",
+        "x": 0.313,
+        "y": 0.53,
+        "width": 0.09,
+        "rotation": 5,
+        "layer": 5,
+        "noticeId": "castell-ysgellfor-zwei-korbraender",
+        "pin": { "assetId": "left", "x": 0.1, "y": 0.09, "size": 0.12, "rotation": -5, "enabled": true }
+      },
+      {
+        "id": "castell-ysgellfor-gedenkblatt",
+        "assetId": "ysgellfor-gedenkblatt-v1",
+        "x": 0.502,
+        "y": 0.526,
+        "width": 0.148,
+        "rotation": -1,
+        "layer": 6,
+        "noticeId": "castell-ysgellfor-im-gedenken",
+        "pin": { "assetId": "straight", "x": 0.096, "y": 0.072, "size": 0.098, "rotation": 0, "enabled": true }
+      },
+      {
+        "id": "castell-ysgellfor-tischbank",
+        "assetId": "ankuendigung",
+        "x": 0.687,
+        "y": 0.533,
+        "width": 0.089,
+        "rotation": -4,
+        "layer": 7,
+        "noticeId": "castell-ysgellfor-bank-in-der-aehrengarbe",
+        "pin": { "assetId": "left", "x": 0.12, "y": 0.09, "size": 0.119, "rotation": 4, "enabled": true }
+      }
+    ]
+  }
+}

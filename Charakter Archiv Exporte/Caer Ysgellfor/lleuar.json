@@ -1,0 +1,70 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-29T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/lleuar.json",
+  "character": {
+    "id": "caer-ysgellfor-lleuar",
+    "name": "Lleuar",
+    "title": "Lagerwart",
+    "role": "Lagerwart",
+    "gender": "männlich",
+    "age": 31,
+    "birth": "1709",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/lleuar.webp",
+    "bio": "Lleuar ist Briallens jüngerer Bruder. Er hält die Gänge im Speicher frei, legt Unterlagen aus und rückt die Ware für anstehende Fuhren in Griffweite.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-lleuar"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-lleuar",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Lleuar",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Lleuar"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "31 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Lagerwart"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Vorratshof und Speicher"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Vorratshof und Speicher"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/lleuar.webp",
+        "biographyTitle": "Lagerwart",
+        "biographyText": "<p>Lleuar ist Briallens jüngerer Bruder. Er hält die Gänge im Speicher frei, legt Unterlagen aus und rückt die Ware für anstehende Fuhren in Griffweite.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Vorratshof und Speicher",
+            "text": "Waage, Zwischenlager und Wagenremise innerhalb der Befestigung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof"
+          }
+        ]
+      }
+    }
+  }
+}

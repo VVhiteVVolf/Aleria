@@ -13,16 +13,16 @@ function feature() {
   });
   const esc = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
   context.window.TafelRuntime = { esc, state: () => ({zettel:[]}) };
-  context.window.TafelZettelRichText = { renderHtml: value => String(value || '') };
-  for (const file of ['media/notice-media-model.js', 'notes/notice-text-layout.js', 'notes/zettel-config.js', 'notes/zettel-document-views.js', 'notes/zettel-scroll-views.js', 'core/tafel-state.js']) {
+  context.window.TafelZettelRichText = { renderHtml: value => String(value || ''), textPreview: value => String(value || '') };
+  for (const file of ['media/notice-media-model.js', 'notes/notice-text-layout.js', 'notes/zettel-config.js', 'notes/zettel-document-views.js', 'notes/zettel-scroll-views.js', 'core/tafel-state.js', 'notes/notice-search.js']) {
     vm.runInContext(readFileSync(new URL(`../assets/js/${file}`, import.meta.url), 'utf8'), context);
   }
   return { ...context.window, events };
 }
 
-test('all sixteen templates render entered facts, text and six media slots without changing the saved notice', () => {
+test('all templates render entered facts, text and six media slots without changing the saved notice', () => {
   const app = feature();
-  assert.equal(app.ZETTEL_TYPES.length, 16);
+  assert.equal(app.ZETTEL_TYPES.length, 17);
   for (const type of app.ZETTEL_TYPES) {
     const notice = app.TafelZettelConfig.createDraft(type.id, {x:.3,y:.5}, () => 'notice');
     notice.text = '<p>Ein vorhandener Text</p>';
@@ -37,6 +37,33 @@ test('all sixteen templates render entered facts, text and six media slots witho
     for (const field of ['bild','portrait','verfasser','emblem','siegel','unterschrift']) assert.ok(html.includes(`https://images.test/${field}.png`), `${type.id}: ${field}`);
     assert.equal(JSON.stringify(notice), before, type.id);
   }
+});
+
+test('a memorial renders all nonempty portraits and burial notes as one searchable document', () => {
+  const { TafelZettelConfig: config, TafelZettelViews: views, TafelNoticeSearch: search, TafelState: state } = feature();
+  const notice = config.createDraft('gedenken', {x:.2,y:.5}, () => 'gedenken');
+  assert.equal(notice.personen[0].imageFit, 'contain');
+  assert.equal(notice.personen[0].table.find(row => row.k === 'Bestattung').v, '');
+  notice.verfasserName = 'Neddyr';
+  notice.text = '<p>Zum Gedächtnis</p>';
+  notice.personen.push(
+    { title: 'Ceri <Hofname>', portrait: '/Skizzen/ceri.webp', imageFit: 'contain', text: 'Wir gedenken ihrer.', table: [{k:'Bestattung',v:'Am Ackerhof'}] },
+    { title: 'Unbekannter Fuhrmann', portrait: 'javascript:blocked()', table: [{k:'Verbleib',v:'Keine Nachricht'}] },
+  );
+  const separateDraft = config.createPerson('gedenken');
+  notice.personen[0].table[0].k = 'Eigene Angabe';
+  assert.equal(separateDraft.table[0].k, 'Heimat');
+  state.apply({ zettel: [notice] });
+  state.apply(JSON.parse(JSON.stringify(state.snapshot())));
+  const restored = state.get().zettel[0];
+  const html = views.renderByType(restored);
+  assert.equal((html.match(/class="memorial-entry"/g) || []).length, 2);
+  assert.match(html, /Zum Gedächtnis.*Ceri &lt;Hofname&gt;/s);
+  assert.match(html, /Bestattung.*Am Ackerhof.*Unbekannter Fuhrmann.*Keine Nachricht/s);
+  assert.match(html, /\/Skizzen\/ceri\.webp/);
+  assert.match(html, /Niedergeschrieben von.*Neddyr/s);
+  assert.doesNotMatch(html, /<Hofname>|javascript:|notice-reward|wanted-pages/);
+  assert.equal(search.preferred([restored], { query: 'fuhrmann verbleib', type: 'gedenken' }).id, 'gedenken');
 });
 
 test('per-image framing is bounded, independent of portrait framing, and detached on URL replacement', () => {

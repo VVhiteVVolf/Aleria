@@ -1,14 +1,42 @@
 // Static module editor fields for the dedicated hierarchy template.
 
-function buildHierarchyDetailEditorRows(details = []) {
-  const rows = Array.isArray(details) && details.length ? details : [{ icon: '*', label: 'Neuer Eintrag', value: 'Wert' }];
-  return rows.map(row => `
+const HIERARCHY_DETAIL_EDITOR_FIELDS = [
+  ['icon', 'Symbol', 'optional'],
+  ['label', 'Bezeichnung', 'z. B. Herkunft'],
+  ['value', 'Wert', 'z. B. Gwynthor']
+];
+
+const HIERARCHY_DETAIL_EDITOR_EMPTY = '<div class="inline-placeholder-note">Noch keine Einträge.</div>';
+
+function buildHierarchyNodeDisplayOptions(mode) {
+  return `<option value="cards"${mode !== 'avatars' ? ' selected' : ''}>Karten</option>
+    <option value="avatars"${mode === 'avatars' ? ' selected' : ''}>Runde Avatare</option>`;
+}
+
+function buildHierarchyDetailEditorRow(row = {}, actionAttribute) {
+  const fieldAction = actionAttribute === 'data-inline-action' ? ' data-inline-action="update-hierarchy-detail-field"' : '';
+  return `
     <div class="hierarchy-editor-detail-row">
-      <input class="inline-edit-input me-hierarchy-detail-icon" type="text" value="${escapeHtml(row.icon || '')}" placeholder="Icon">
-      <input class="inline-edit-input me-hierarchy-detail-label" type="text" value="${escapeHtml(row.label || '')}" placeholder="Label">
-      <input class="inline-edit-input me-hierarchy-detail-value" type="text" value="${escapeHtml(row.value || '')}" placeholder="Wert">
-      <button class="module-editor-mini-btn module-editor-danger" type="button" data-module-editor-action="remove-hierarchy-detail">Loeschen</button>
-    </div>`).join('');
+      ${HIERARCHY_DETAIL_EDITOR_FIELDS.map(([key, label, placeholder]) => `
+        <input class="inline-edit-input me-hierarchy-detail-${key}" type="text"
+          data-hierarchy-detail-field="${key}"${fieldAction}
+          aria-label="${label}" value="${escapeHtml(row[key] ?? '')}" placeholder="${placeholder}">`).join('')}
+      <button class="module-editor-mini-btn module-editor-danger" type="button" ${actionAttribute}="remove-hierarchy-detail" aria-label="Tabellenzeile löschen">Löschen</button>
+    </div>`;
+}
+
+function buildHierarchyDetailEditor(details = [], mode = 'module', nodeLocation) {
+  const actionAttribute = mode === 'inline' ? 'data-inline-action' : 'data-module-editor-action';
+  const attributes = nodeLocation
+    ? ` data-hierarchy-tree-index="${nodeLocation.treeIndex}" data-hierarchy-level-index="${nodeLocation.levelIndex}" data-hierarchy-node-index="${nodeLocation.nodeIndex}"`
+    : '';
+  return `
+    <div class="hierarchy-editor-detail-control"${attributes}>
+      <div class="hierarchy-editor-detail-list">
+        ${details.map(row => buildHierarchyDetailEditorRow(row, actionAttribute)).join('') || HIERARCHY_DETAIL_EDITOR_EMPTY}
+      </div>
+      <button class="module-editor-mini-btn" type="button" ${actionAttribute}="add-hierarchy-detail"${details.length >= HIERARCHY_MAX_DETAIL_ROWS ? ' disabled' : ''}>+ Zeile</button>
+    </div>`;
 }
 
 function buildHierarchyNodeEditorMarkup(node = {}, levelIndex = 0, nodeIndex = 0) {
@@ -20,8 +48,8 @@ function buildHierarchyNodeEditorMarkup(node = {}, levelIndex = 0, nodeIndex = 0
       </div>
       <div class="module-editor-grid">
         <div class="module-editor-field">
-          <label>Portrait-URL</label>
-          <input class="me-hierarchy-node-portrait" type="url" value="${escapeHtml(node.portrait || '')}" placeholder="https://i.imgur.com/...">
+          <label>Porträtpfad oder URL</label>
+          <input class="me-hierarchy-node-portrait" type="text" value="${escapeHtml(node.portrait || '')}" placeholder="Bildpfad oder https://…">
         </div>
         <div class="module-editor-field">
           <label>Titel / Rang</label>
@@ -36,6 +64,10 @@ function buildHierarchyNodeEditorMarkup(node = {}, levelIndex = 0, nodeIndex = 0
           ${buildTextFormatToolbar()}
           <textarea class="me-hierarchy-node-text small">${escapeHtml(node.text || '')}</textarea>
         </div>
+        <details class="hierarchy-editor-node-details module-editor-field wide">
+          <summary>Infotabelle</summary>
+          ${buildHierarchyDetailEditor(node.details)}
+        </details>
       </div>
     </div>`;
 }
@@ -82,12 +114,11 @@ function buildHierarchyLevelEditorMarkup(level = {}, levelIndex = 0) {
     </div>`;
 }
 
-function collectHierarchyDetailsFromEditor(block) {
-  return Array.from(block.querySelectorAll('.hierarchy-editor-detail-row')).map(row => ({
-    icon: getTrimmedFormValue(row, '.me-hierarchy-detail-icon'),
-    label: getTrimmedFormValue(row, '.me-hierarchy-detail-label'),
-    value: getTrimmedFormValue(row, '.me-hierarchy-detail-value')
-  })).filter(row => row.icon || row.label || row.value);
+function collectHierarchyDetailsFromEditor(control) {
+  const rows = Array.from(control?.querySelectorAll('.hierarchy-editor-detail-row') || []);
+  return rows.map(row => Object.fromEntries(HIERARCHY_DETAIL_EDITOR_FIELDS.map(([key]) => [
+    key, getTrimmedFormValue(row, `[data-hierarchy-detail-field="${key}"]`)
+  ]))).filter(row => row.icon || row.label || row.value);
 }
 
 function collectHierarchyLevelsFromEditor(block) {
@@ -101,8 +132,9 @@ function collectHierarchyLevelsFromEditor(block) {
       portrait: getTrimmedFormValue(nodeRow, '.me-hierarchy-node-portrait'),
       title: getTrimmedFormValue(nodeRow, '.me-hierarchy-node-title'),
       subtitle: getTrimmedFormValue(nodeRow, '.me-hierarchy-node-subtitle'),
-      text: getTrimmedFormValue(nodeRow, '.me-hierarchy-node-text')
-    })).filter(node => node.portrait || node.title || node.subtitle || node.text).slice(0, HIERARCHY_MAX_LEVEL_NODES)
+      text: getTrimmedFormValue(nodeRow, '.me-hierarchy-node-text'),
+      details: collectHierarchyDetailsFromEditor(nodeRow.querySelector('.hierarchy-editor-detail-control'))
+    })).filter(node => node.portrait || node.title || node.subtitle || node.text || node.details.length).slice(0, HIERARCHY_MAX_LEVEL_NODES)
   })).filter(level => level.label || level.nodes.length);
 }
 
@@ -207,23 +239,36 @@ function removeModuleHierarchyTree(button) {
   syncModuleJsonPreview();
 }
 
-function addModuleHierarchyDetail(button) {
-  const pageCard = button.closest('.module-page-card');
-  const wrap = pageCard?.querySelector('.hierarchy-editor-detail-list');
-  if (!wrap) return;
+function addHierarchyDetailEditorRow(button, actionAttribute) {
+  const control = button.closest('.hierarchy-editor-detail-control');
+  const wrap = control?.querySelector('.hierarchy-editor-detail-list');
+  if (!wrap || wrap.children.length >= HIERARCHY_MAX_DETAIL_ROWS) return;
   wrap.querySelector('.inline-placeholder-note')?.remove();
-  wrap.insertAdjacentHTML('beforeend', buildHierarchyDetailEditorRows([{ icon: '*', label: 'Neuer Eintrag', value: 'Wert' }]));
+  wrap.insertAdjacentHTML('beforeend', buildHierarchyDetailEditorRow({}, actionAttribute));
+  button.disabled = wrap.children.length >= HIERARCHY_MAX_DETAIL_ROWS;
+  wrap.lastElementChild?.querySelector('.me-hierarchy-detail-label')?.focus();
+}
+
+function removeHierarchyDetailEditorRow(button, actionAttribute) {
+  const control = button.closest('.hierarchy-editor-detail-control');
+  const row = button.closest('.hierarchy-editor-detail-row');
+  const addButton = control?.querySelector(`[${actionAttribute}="add-hierarchy-detail"]`);
+  if (!row || !addButton) return;
+  const wrap = row.parentElement;
+  const adjacentRow = row.nextElementSibling || row.previousElementSibling;
+  row.remove();
+  if (!wrap.children.length) wrap.innerHTML = HIERARCHY_DETAIL_EDITOR_EMPTY;
+  addButton.disabled = false;
+  (adjacentRow?.querySelector('.me-hierarchy-detail-label') || addButton).focus();
+}
+
+function addModuleHierarchyDetail(button) {
+  addHierarchyDetailEditorRow(button, 'data-module-editor-action');
   syncModuleJsonPreview();
 }
 
 function removeModuleHierarchyDetail(button) {
-  const row = button.closest('.hierarchy-editor-detail-row');
-  const wrap = row?.parentElement;
-  if (!row || !wrap) return;
-  row.remove();
-  if (!wrap.querySelector('.hierarchy-editor-detail-row')) {
-    wrap.innerHTML = '<div class="inline-placeholder-note">Noch keine Details vorhanden.</div>';
-  }
+  removeHierarchyDetailEditorRow(button, 'data-module-editor-action');
   syncModuleJsonPreview();
 }
 
@@ -330,6 +375,13 @@ function buildHierarchyModuleEditorFields(page) {
             <div class="module-editor-help">Eltern-/Unterbaeume nutzt Baum-ID und Elternbaum-ID.</div>
           </div>
           <div class="module-editor-field">
+            <label>Knotendarstellung
+              <select class="me-hierarchy-node-display-mode">
+                ${buildHierarchyNodeDisplayOptions(hierarchy.nodeDisplayMode)}
+              </select>
+            </label>
+          </div>
+          <div class="module-editor-field">
             <label>Kartenschrift</label>
             <input class="me-hierarchy-card-font-scale" type="number" min="65" max="125" step="1" value="${escapeHtml(hierarchy.cardFontScale)}">
             <div class="module-editor-help">Prozent, Standard 92.</div>
@@ -385,14 +437,9 @@ function buildHierarchyModuleEditorFields(page) {
             <label>Zitatlabel</label>
             <input type="text" class="me-hierarchy-quote-label" value="${escapeHtml(hierarchy.quoteLabel)}">
           </div>
-          <div class="module-editor-field wide">
-            <div class="module-editor-inline" style="justify-content:space-between;">
-              <label>Details</label>
-              <button class="module-editor-mini-btn" type="button" data-module-editor-action="add-hierarchy-detail">+ Detail</button>
-            </div>
-            <div class="hierarchy-editor-detail-list">
-              ${buildHierarchyDetailEditorRows(hierarchy.details)}
-            </div>
+          <div class="module-editor-field wide me-hierarchy-organization-details">
+            <label>Details zur Organisation</label>
+            ${buildHierarchyDetailEditor(hierarchy.details)}
           </div>
           <div class="module-editor-field wide">
             <label>Zitat</label>
@@ -434,6 +481,7 @@ function collectHierarchyModuleEditorPage(card, page) {
   page.hierarchy = sanitizeHierarchyData({
     layoutMode: getFormValue(block, '.me-hierarchy-layout-mode'),
     treeDisplayMode: getFormValue(block, '.me-hierarchy-tree-display-mode'),
+    nodeDisplayMode: getFormValue(block, '.me-hierarchy-node-display-mode'),
     cardFontScale: getFormValue(block, '.me-hierarchy-card-font-scale'),
     portraitScale: getFormValue(block, '.me-hierarchy-portrait-scale'),
     chartScale: getFormValue(block, '.me-hierarchy-chart-scale'),
@@ -446,7 +494,7 @@ function collectHierarchyModuleEditorPage(card, page) {
     motto: getTrimmedFormValue(block, '.me-hierarchy-motto'),
     description: getTrimmedFormValue(block, '.me-hierarchy-description'),
     detailsTitle: getTrimmedFormValue(block, '.me-hierarchy-details-title'),
-    details: collectHierarchyDetailsFromEditor(block),
+    details: collectHierarchyDetailsFromEditor(block.querySelector('.me-hierarchy-organization-details')),
     quoteLabel: getTrimmedFormValue(block, '.me-hierarchy-quote-label'),
     quote: getTrimmedFormValue(block, '.me-hierarchy-quote'),
     chartTitle: getTrimmedFormValue(block, '.me-hierarchy-chart-title'),

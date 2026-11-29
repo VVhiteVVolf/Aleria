@@ -1,0 +1,82 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-11-29T00:00:00.000Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Caer Ysgellfor",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "tab": "Völker & Kulturen",
+      "desc": "Der offene Burghof von Caer Ysgellfor mit Brunnen und Anzeigetafel.",
+      "iconUrl": "/Anzeigetafeln/assets/images/notice-types/gedenken-v1.webp"
+    },
+    "entry": {
+      "id": "castell-ysgellfor",
+      "schemaVersion": 1,
+      "type": "Interaktive Szene",
+      "title": "Innenhof von Caer Ysgellfor",
+      "subtitle": "Brunnen und Anzeigetafel",
+      "category": "Caer Ysgellfor · Bannkreis Gwynthor",
+      "stamp": "Caer Ysgellfor",
+      "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/innenhof-anzeigetafel.webp",
+      "previewImage": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/innenhof-anzeigetafel.webp",
+      "icon": "⌂",
+      "symbol": "/Anzeigetafeln/assets/images/notice-types/gedenken-v1.webp",
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": false,
+      "sessionCast": [
+        "caer-ysgellfor-abaelen",
+        "caer-ysgellfor-neddyr",
+        "caer-ysgellfor-saithen",
+        "caer-ysgellfor-helban",
+        "caer-ysgellfor-oeneth"
+      ],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Innenhof am Brunnen",
+          "commentThreadKey": "castell-ysgellfor-innenhof",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/innenhof-anzeigetafel.webp",
+          "imageWidth": 37,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "caer-ysgellfor-abaelen",
+            "caer-ysgellfor-neddyr",
+            "caer-ysgellfor-saithen",
+            "caer-ysgellfor-helban",
+            "caer-ysgellfor-oeneth"
+          ],
+          "sessionIntro": "<p>Zwischen Kapellentür und Tor liegt der offene Innenhof. Am Steinrand des Brunnens wartet ein leerer Eimer. Unter einem schmalen Schieferdach hängt die kleine Anzeigetafel. Die unteren Ecken der Zettel bewegen sich im Wind.</p>\n            <p>Oeneth zieht Wasser herauf. Helban bleibt einen Moment vor den Aushängen stehen. Neddyr streicht einen Bogen auf dem Brett glatt, während Saithen den Burgkaplan Abaelen von der Kapellentür her begleitet.</p>\n            <p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Lies die Anschläge auf der zweiten Seite oder sprich jemanden im Hof an.",
+          "sessionEmptyTitle": "Am Brunnen ist Platz",
+          "sessionEmptyText": "Eine Begegnung auf dem Weg zur Kapelle, vor den Aushängen oder am Brunnen.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Anzeigetafel von Caer Ysgellfor",
+          "commentThreadKey": "castell-ysgellfor-anzeigetafel",
+          "noticeBoardEmbedPage": true,
+          "noticeBoardId": "cenyr-celtigerns-wacht-llamrais-ankunft-bannkreis-gwynthor-castell-ysgellfor-anzeigetafel",
+          "enableComments": false
+        }
+      ]
+    }
+  }
+}

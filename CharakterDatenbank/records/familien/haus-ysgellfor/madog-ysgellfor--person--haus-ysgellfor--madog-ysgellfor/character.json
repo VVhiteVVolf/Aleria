@@ -59,6 +59,7 @@
       "collection": "characters",
       "documentId": "person--haus-ysgellfor--madog-ysgellfor",
       "documentIds": [
+        "person--haus-ysgellfor--madog-ysgellfor",
         "person--haus-ysgellfor--madog-ysgellfor"
       ],
       "documents": [
@@ -66,6 +67,11 @@
           "documentId": "person--haus-ysgellfor--madog-ysgellfor",
           "createdAt": "2026-11-28T00:00:00.000Z",
           "updatedAt": "2026-11-28T00:00:00.000Z"
+        },
+        {
+          "documentId": "person--haus-ysgellfor--madog-ysgellfor",
+          "createdAt": "",
+          "updatedAt": "2026-11-29T15:35:20.000Z"
         }
       ]
     },
@@ -81,13 +87,14 @@
   },
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
-    "sourceArchive": "Charakter Archiv Exporte/Caer Ysgellfor/madog-ysgellfor.json",
-    "sourceExportedAt": "2026-11-28T00:00:00.000Z",
+    "sourceArchive": "Charakter Archiv Exporte/Avatarsets-20261129/caer-ysgellfor/madog-ysgellfor.json",
+    "sourceExportedAt": "2026-11-29T15:35:20.000Z",
     "sourceUpdatedAt": "2026-11-28T00:00:00.000Z",
     "sourceDocumentIds": [
+      "person--haus-ysgellfor--madog-ysgellfor",
       "person--haus-ysgellfor--madog-ysgellfor"
     ],
-    "contentHash": "73462983cfdba6c8eb52b6237e1619b4fd0fba29f71888692dea21a398af67d4"
+    "contentHash": "a75e70082844af0ad098f96931371bfba91520a9abfeb6d117daffec4b9cc385"
   },
   "local": {
     "notes": "",
@@ -203,6 +210,187 @@
         "id": "person--haus-ysgellfor--madog-ysgellfor",
         "race": "Mensch",
         "age": 47
+      },
+      {
+        "id": "person--haus-ysgellfor--madog-ysgellfor",
+        "name": "Madog Ysgellfor",
+        "updatedAt": "2026-11-29T15:35:20.000Z",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/madog-ysgellfor.webp",
+            "emotes": [
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-01.webp",
+                "label": "Neutral"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-02.webp",
+                "label": "Freundlich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-03.webp",
+                "label": "Nachdenklich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-04.webp",
+                "label": "Skeptisch"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-05.webp",
+                "label": "Überrascht"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-06.webp",
+                "label": "Genervt"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-07.webp",
+                "label": "Entschlossen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-08.webp",
+                "label": "Verärgert"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-09.webp",
+                "label": "Unsicher"
+              }
+            ],
+            "createdAt": "2026-11-28T21:30:00.000Z",
+            "updatedAt": "2026-11-28T21:30:00.000Z"
+          },
+          {
+            "id": "avatar-caer-ysgellfor-set-02",
+            "name": "Set 02 · Gespräch und Kommunikation",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/madog-ysgellfor.webp",
+            "emotes": [
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-02-v1-01.webp",
+                "label": "Redend"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-02-v1-02.webp",
+                "label": "Gedanke"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-02-v1-03.webp",
+                "label": "Zuflüsternd"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-02-v1-04.webp",
+                "label": "Schelmisch"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-02-v1-05.webp",
+                "label": "Rufen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-02-v1-06.webp",
+                "label": "Verkünden"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-02-v1-07.webp",
+                "label": "Schreiend"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-02-v1-08.webp",
+                "label": "Flirtend"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-02-v1-09.webp",
+                "label": "Zeigend"
+              }
+            ],
+            "createdAt": "2026-11-28T21:30:00.000Z",
+            "updatedAt": "2026-11-28T21:30:00.000Z"
+          },
+          {
+            "id": "avatar-caer-ysgellfor-set-03",
+            "name": "Set 03 · Zusätzliche Emotionen",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/madog-ysgellfor.webp",
+            "emotes": [
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-03-v1-01.webp",
+                "label": "Verlegen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-03-v1-02.webp",
+                "label": "Überheblich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-03-v1-03.webp",
+                "label": "Fassungslos"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-03-v1-04.webp",
+                "label": "Verschmitzt"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-03-v1-05.webp",
+                "label": "Triumphierend"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-03-v1-06.webp",
+                "label": "Traurig"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-03-v1-07.webp",
+                "label": "Angewidert"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-03-v1-08.webp",
+                "label": "Bittend"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-03-v1-09.webp",
+                "label": "Schadenfroh"
+              }
+            ],
+            "createdAt": "2026-11-28T21:30:00.000Z",
+            "updatedAt": "2026-11-28T21:30:00.000Z"
+          }
+        ],
+        "imageSetSchemaVersion": 1,
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-01.webp",
+            "label": "Neutral"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-02.webp",
+            "label": "Freundlich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-03.webp",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-04.webp",
+            "label": "Skeptisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-05.webp",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-06.webp",
+            "label": "Genervt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-07.webp",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-08.webp",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-09.webp",
+            "label": "Unsicher"
+          }
+        ]
       }
     ]
   },
@@ -225,10 +413,183 @@
     "createdAt": "2026-11-28T00:00:00.000Z",
     "updatedAt": "2026-11-28T00:00:00.000Z",
     "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/madog-ysgellfor.webp",
-    "emotes": [],
+    "emotes": [
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-01.webp",
+        "label": "Neutral"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-02.webp",
+        "label": "Freundlich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-03.webp",
+        "label": "Nachdenklich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-04.webp",
+        "label": "Skeptisch"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-05.webp",
+        "label": "Überrascht"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-06.webp",
+        "label": "Genervt"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-07.webp",
+        "label": "Entschlossen"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-08.webp",
+        "label": "Verärgert"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-09.webp",
+        "label": "Unsicher"
+      }
+    ],
     "emotesOverride": false,
-    "imageSetSchemaVersion": 0,
-    "imageSets": [],
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/madog-ysgellfor.webp",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-01.webp",
+            "label": "Neutral"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-02.webp",
+            "label": "Freundlich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-03.webp",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-04.webp",
+            "label": "Skeptisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-05.webp",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-06.webp",
+            "label": "Genervt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-07.webp",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-08.webp",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-01-v1-09.webp",
+            "label": "Unsicher"
+          }
+        ],
+        "createdAt": "2026-11-28T21:30:00.000Z",
+        "updatedAt": "2026-11-28T21:30:00.000Z"
+      },
+      {
+        "id": "avatar-caer-ysgellfor-set-02",
+        "name": "Set 02 · Gespräch und Kommunikation",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/madog-ysgellfor.webp",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-02-v1-01.webp",
+            "label": "Redend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-02-v1-02.webp",
+            "label": "Gedanke"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-02-v1-03.webp",
+            "label": "Zuflüsternd"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-02-v1-04.webp",
+            "label": "Schelmisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-02-v1-05.webp",
+            "label": "Rufen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-02-v1-06.webp",
+            "label": "Verkünden"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-02-v1-07.webp",
+            "label": "Schreiend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-02-v1-08.webp",
+            "label": "Flirtend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-02-v1-09.webp",
+            "label": "Zeigend"
+          }
+        ],
+        "createdAt": "2026-11-28T21:30:00.000Z",
+        "updatedAt": "2026-11-28T21:30:00.000Z"
+      },
+      {
+        "id": "avatar-caer-ysgellfor-set-03",
+        "name": "Set 03 · Zusätzliche Emotionen",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/madog-ysgellfor.webp",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-03-v1-01.webp",
+            "label": "Verlegen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-03-v1-02.webp",
+            "label": "Überheblich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-03-v1-03.webp",
+            "label": "Fassungslos"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-03-v1-04.webp",
+            "label": "Verschmitzt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-03-v1-05.webp",
+            "label": "Triumphierend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-03-v1-06.webp",
+            "label": "Traurig"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-03-v1-07.webp",
+            "label": "Angewidert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-03-v1-08.webp",
+            "label": "Bittend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/madog-ysgellfor/set-03-v1-09.webp",
+            "label": "Schadenfroh"
+          }
+        ],
+        "createdAt": "2026-11-28T21:30:00.000Z",
+        "updatedAt": "2026-11-28T21:30:00.000Z"
+      }
+    ],
     "activeImageSetId": "",
     "imageSetsOverride": false,
     "inventory": null,

@@ -79,8 +79,11 @@ export function createPlaceRosterLayer(map, runtime, presentation) {
   }
   function render(next) {
     content = next;
-    placed = layoutPlaceRosters(content, { image: runtime.mapImageSize(), transform: runtime.mapTransform(), viewport: usableViewport(),
-      memberCount: group => group.members.length, extraWidth: presentation.extraWidth, maxPortraits: presentation.maxPortraits });
+    const viewport = usableViewport();
+    const { narrowPortraits, maxPortraits } = presentation;
+    const count = (narrowPortraits && viewport.width < narrowPortraits.belowWidth ? narrowPortraits.count : maxPortraits) || 5;
+    placed = layoutPlaceRosters(content, { image: runtime.mapImageSize(), transform: runtime.mapTransform(), viewport,
+      memberCount: group => group.members.length, extraWidth: presentation.extraWidth, maxPortraits: count });
     const visibleIds = new Set(placed.map(group => group.pin.id));
     for (const [id, nodes] of rendered) {
       if (visibleIds.has(id)) continue;
@@ -88,12 +91,11 @@ export function createPlaceRosterLayer(map, runtime, presentation) {
     }
     for (const [index, group] of placed.entries()) {
       let nodes = rendered.get(group.pin.id);
-      const stamp = fingerprint(group);
+      const stamp = `${count}:${fingerprint(group)}`;
       if (!nodes || nodes.stamp !== stamp) {
         if (nodes) { nodes.line.remove(); nodes.anchor.remove(); nodes.pill.remove(); }
         const line = document.createElementNS(lines.namespaceURI, 'line');
         const anchor = button(group, classes('anchor')), pill = button(group, classes('pill'));
-        const count = presentation.maxPortraits || 5;
         for (const member of group.members.slice(0, count)) pill.append(presentation.renderPortrait(member));
         if (group.members.length > count) pill.append(element('span', classes('more'), '+' + (group.members.length - count)));
         const badge = presentation.badge?.(group);

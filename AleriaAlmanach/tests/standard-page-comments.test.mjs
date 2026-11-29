@@ -8,7 +8,6 @@ function createRenderer({ editing = false } = {}) {
     document: { addEventListener() {} },
     getRenderableEntry: entry => entry,
     isInlineEditingEntry: () => editing,
-    getModuleTemplateForPage: () => null,
     escapeHtml: value => String(value || ''),
     sanitizeContentHtml: value => value,
     sanitizeImageSrc: value => value,
@@ -22,6 +21,7 @@ function createRenderer({ editing = false } = {}) {
     buildInlineStandardEditor: () => '<div>Editor</div>'
   });
   for (const relative of [
+    '../modules/module-editor/module-editor-templates.js',
     '../modules/comments/comments-routing.js',
     '../modules/comments/comments-page.js',
     '../modules/story/story-description.js',
@@ -92,6 +92,29 @@ test('reference page types stay comment-free despite module settings, quotes or 
     assert.equal(context.getCommentThreadForPage(page, entry, 0), null, flag);
     assert.equal(context.getInlineCommentThreadForPage(page, entry, 0), null, flag);
   }
+});
+
+test('structured templates do not inherit inline comments and keep their historical thread identifiers', () => {
+  const context = createRenderer();
+  context.getPages = entry => entry.pages;
+  for (const flag of ['familyDirectoryPage', 'rankDirectoryPage', 'hierarchyPage', 'organizationNetworkPage', 'mapTemplatePage', 'guildServicesPage']) {
+    const page = { [flag]: true, commentThreadKey: 'old-reference', quote: 'A preserved quotation' };
+    const entry = { id: 'module', enablePageComments: true, pages: [page] };
+    const legacyId = 'module::page:old-reference';
+    assert.equal(context.getInlineCommentThreadForPage(page, entry, 0), null, flag);
+    assert.equal(context.getCommentThreadForPage(page, entry, 0)?.threadId, legacyId, flag);
+    assert.equal(context.findCommentThreadDestination(legacyId, [{ entries: [entry] }])?.pageIndex, 0, flag);
+    assert.equal(context.getInlineCommentThreadForPage(page, { ...entry, enablePageComments: false }, 0), null, flag);
+    assert.equal(context.getInlineCommentThreadForPage({ ...page, enableComments: true }, entry, 0)?.threadId, legacyId, flag);
+  }
+});
+
+test('the dedicated session still opens its original comment thread independently of module inheritance', () => {
+  const context = createRenderer();
+  const page = { sessionPage: true, commentThreadKey: 'scene' };
+  const entry = { id: 'module', enablePageComments: false };
+  assert.equal(context.getInlineCommentThreadForPage(page, entry, 0)?.threadId, 'module::session:scene');
+  assert.equal(context.getInlineCommentThreadForPage({ ...page, enableComments: false }, entry, 0), null);
 });
 
 test('page comment settings retain explicit enable, disable and inherited behavior', () => {

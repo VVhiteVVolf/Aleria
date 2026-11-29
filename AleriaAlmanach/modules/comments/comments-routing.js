@@ -155,8 +155,14 @@ function shouldShowInlineEntryComments(page, entry) {
 
 function getInlineCommentThreadForPage(page, entry, pageIndex) {
   const pageThread = getCommentThreadForPage(page, entry, pageIndex);
+  if (pageThread && pageThread.kind !== 'page') return pageThread;
+  if (!pageThread && !shouldShowInlineEntryComments(page, entry)) return null;
+
+  // Display defaults follow the template. The underlying thread still resolves
+  // for existing links, exports and participant lookup.
+  const template = typeof getModuleTemplateForPage === 'function' ? getModuleTemplateForPage(page) : null;
+  if (page.enableComments !== true && template && template.id !== 'story') return null;
   if (pageThread) return pageThread;
-  if (!shouldShowInlineEntryComments(page, entry)) return null;
   return {
     threadId: entry.id,
     kind: 'entry-comments',

@@ -13,14 +13,22 @@ währenddessen kennzeichnet die Oberfläche die noch unvollständige Suche.
 Pro Dokument bleibt dies ein Firestore-Lesezugriff; es wird keine Verringerung
 der berechneten Dokumentlesezugriffe behauptet.
 
-`character-directory-local.mjs` gleicht den vorhandenen kleinen Index
-`CharakterDatenbank/registry.json` ab. Bekannte Kennungen erhalten fehlende
-Familien-/Identitätsangaben aus diesem Index. Nur online fehlende lokale Akten
-werden in Viererpaketen gelesen und auf dieselben Suchfelder reduziert. Der
-große vollständige lokale Snapshot wird dafür nicht geladen; lokale Figuren und
-deren Archivstatus bleiben trotzdem enthalten. Ihre vollständigen Inhalte
-werden erst bei einer ausdrücklichen Profilanforderung in den Figurenstore
-übernommen. Es entsteht kein zweites erzeugtes Figurenregister.
+`character-directory-local.mjs` liest den vorhandenen Index
+`CharakterDatenbank/registry.json` mit einer Anfrage. Er enthält die Suchdaten und die lokale
+Reiterbelegung. Der Reiter zeigt diese Figuren schon während des Online-Abgleichs.
+Identische Weltpersonen werden beim Eingang der Online-Einträge über ihre
+Kennungen und registrierten Aliasse zusammengeführt. Gültige Suchzeilen stehen
+auch bei einem teilweise veralteten Index sofort bereit. Fehlende Suchzeilen
+werden aus den betroffenen Einzelakten ergänzt. Bei einer nicht erreichbaren
+Einzelakte kann der vollständige Snapshot die fehlenden Daten liefern. Ältere
+Indexversionen ohne Suchzeilen verwenden den bisherigen Ladeweg. Die
+Profilansicht liest ihre vollständige lokale Akte bei der ersten Anforderung.
+
+`character-directory-fields.mjs` definiert die verfügbaren Suchfelder. Die
+Figurendatenbank aktualisiert die Projektion beim Archivabgleich und beim gezielten
+Import. `node CharakterDatenbank/scripts/sync-character-directory.mjs --check`
+prüft den abgeleiteten Index. `--write` baut seine Suchdaten aus dem bestehenden
+Snapshot neu auf.
 
 Beim Öffnen einer Akte lädt der bisherige SDK-Gateway nur deren Kennung.
 Gleichzeitige Anfragen teilen einen Vorgang. Tatsächliche Teilbereichsänderungen

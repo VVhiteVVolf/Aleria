@@ -1,0 +1,70 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-29T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/iwrban.json",
+  "character": {
+    "id": "caer-ysgellfor-iwrban",
+    "name": "Iwrban",
+    "title": "Hilft bei Hof und Garten",
+    "role": "Hilft bei Hof und Garten",
+    "gender": "männlich",
+    "age": 14,
+    "birth": "1726",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/iwrban.webp",
+    "bio": "Iwrban ist der jüngere Sohn von Mair und Brenor. Er gießt die Beete am Haus, sammelt Fallobst und trägt die kleinen Körbe von den Feldern zum Hof.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-iwrban"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-iwrban",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Iwrban",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Iwrban"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "14 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Hilft bei Hof und Garten"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Ackerhof bei den Feldern"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Ackerhof bei den Feldern"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/iwrban.webp",
+        "biographyTitle": "Hilft bei Hof und Garten",
+        "biographyText": "<p>Iwrban ist der jüngere Sohn von Mair und Brenor. Er gießt die Beete am Haus, sammelt Fallobst und trägt die kleinen Körbe von den Feldern zum Hof.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Ackerhof bei den Feldern",
+            "text": "Getreidestreifen, Gemüsebeete und Obst am Rand des Ortes",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-ackerhof"
+          }
+        ]
+      }
+    }
+  }
+}

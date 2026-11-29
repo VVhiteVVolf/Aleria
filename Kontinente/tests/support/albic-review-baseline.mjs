@@ -14,6 +14,7 @@ import gwynthorArgall from './gwynthor-argall-family-review-20261105.json' with 
 import kingdomMetadata from './kingdom-metadata-review-20261101.json' with { type: 'json' };
 import traitCards from './character-trait-card-review-20261102.json' with { type: 'json' };
 import gwyllachAges from './gwyllach-age-review-20261102.json' with { type: 'json' };
+import gwyllachTalyferPortrait from './gwyllach-talyfer-portrait-review-20261128.json' with { type: 'json' };
 import currentMetadata from './current-family-metadata-review-20261102.json' with { type: 'json' };
 import patrickBiographies from './patrick-biography-person-review-20261103.json' with { type: 'json' };
 import houseBiographyOwnership from './house-biography-ownership-review-20261103.json' with { type: 'json' };
@@ -86,6 +87,7 @@ export function protectedAlbicFamilies(records, prepare = projectReviewedCenyrSo
       Object.assign(body, structuredClone(review.before));
     }
     if (record.id === gwyllachAges.familyId) {
+      applyFamilyMetadataReview(copy, gwyllachTalyferPortrait);
       for (const review of gwyllachAges.people) {
         const person = copy.family.persons.find(person => person.id === review.id);
         const current = Object.fromEntries(['birth', 'notes', 'extensions'].filter(key => Object.hasOwn(person, key)).map(key => [key, person[key]]));

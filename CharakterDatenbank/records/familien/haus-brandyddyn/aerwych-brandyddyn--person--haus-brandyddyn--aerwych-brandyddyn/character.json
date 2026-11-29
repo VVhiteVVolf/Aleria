@@ -52,6 +52,7 @@
       "documentId": "person--haus-brandyddyn--aerwych-brandyddyn",
       "documentIds": [
         "person--haus-brandyddyn--aerwych-brandyddyn",
+        "person--haus-brandyddyn--aerwych-brandyddyn",
         "person--haus-brandyddyn--aerwych-brandyddyn"
       ],
       "documents": [
@@ -64,6 +65,11 @@
           "documentId": "person--haus-brandyddyn--aerwych-brandyddyn",
           "createdAt": "",
           "updatedAt": "2026-11-28T16:00:01.000Z"
+        },
+        {
+          "documentId": "person--haus-brandyddyn--aerwych-brandyddyn",
+          "createdAt": "",
+          "updatedAt": "2026-11-29T15:35:20.000Z"
         }
       ]
     },
@@ -79,14 +85,15 @@
   },
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
-    "sourceArchive": "Charakter Archiv Exporte/Cenyr-Standardavatare-20261128/haus-brandyddyn/aerwych-brandyddyn.json",
-    "sourceExportedAt": "2026-11-28T16:00:01.000Z",
+    "sourceArchive": "Charakter Archiv Exporte/Avatarsets-20261129/caer-ysgellfor/aerwych.json",
+    "sourceExportedAt": "2026-11-29T15:35:20.000Z",
     "sourceUpdatedAt": "2026-11-28T16:00:00.000Z",
     "sourceDocumentIds": [
       "person--haus-brandyddyn--aerwych-brandyddyn",
+      "person--haus-brandyddyn--aerwych-brandyddyn",
       "person--haus-brandyddyn--aerwych-brandyddyn"
     ],
-    "contentHash": "307d708565cfc91ee291be7ceb127e403ebfad1743774102ee7c19d37468a612"
+    "contentHash": "be31e12c67221246a94ecadb4a2d5cedd6ddefc9349226632d1cc7681e6b50b5"
   },
   "local": {
     "notes": "",
@@ -277,6 +284,148 @@
         ],
         "imageSetSchemaVersion": 1,
         "activeImageSetId": "standard"
+      },
+      {
+        "id": "person--haus-brandyddyn--aerwych-brandyddyn",
+        "name": "Aerwych Brândyddyn",
+        "updatedAt": "2026-11-29T15:35:20.000Z",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-brandyddyn/aerwych-brandyddyn-v1.webp",
+            "emotes": [
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-brandyddyn/aerwych-brandyddyn/set-01-v1-01.webp",
+                "label": "Neutral"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-brandyddyn/aerwych-brandyddyn/set-01-v1-02.webp",
+                "label": "Freundlich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-brandyddyn/aerwych-brandyddyn/set-01-v1-03.webp",
+                "label": "Nachdenklich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-brandyddyn/aerwych-brandyddyn/set-01-v1-04.webp",
+                "label": "Skeptisch"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-brandyddyn/aerwych-brandyddyn/set-01-v1-05.webp",
+                "label": "Überrascht"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-brandyddyn/aerwych-brandyddyn/set-01-v1-06.webp",
+                "label": "Genervt"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-brandyddyn/aerwych-brandyddyn/set-01-v1-07.webp",
+                "label": "Entschlossen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-brandyddyn/aerwych-brandyddyn/set-01-v1-08.webp",
+                "label": "Verärgert"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/cenyr-standard-avatars/haus-brandyddyn/aerwych-brandyddyn/set-01-v1-09.webp",
+                "label": "Unsicher"
+              }
+            ],
+            "createdAt": "2026-11-28T16:00:00.000Z",
+            "updatedAt": "2026-11-28T16:00:01.000Z"
+          },
+          {
+            "id": "avatar-caer-ysgellfor-set-02",
+            "name": "Set 02 · Gespräch und Kommunikation",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-brandyddyn/aerwych-brandyddyn-v1.webp",
+            "emotes": [
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-02-v1-01.webp",
+                "label": "Redend"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-02-v1-02.webp",
+                "label": "Gedanke"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-02-v1-03.webp",
+                "label": "Zuflüsternd"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-02-v1-04.webp",
+                "label": "Schelmisch"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-02-v1-05.webp",
+                "label": "Rufen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-02-v1-06.webp",
+                "label": "Verkünden"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-02-v1-07.webp",
+                "label": "Schreiend"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-02-v1-08.webp",
+                "label": "Flirtend"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-02-v1-09.webp",
+                "label": "Zeigend"
+              }
+            ],
+            "createdAt": "2026-11-28T21:30:00.000Z",
+            "updatedAt": "2026-11-28T21:30:00.000Z"
+          },
+          {
+            "id": "avatar-caer-ysgellfor-set-03",
+            "name": "Set 03 · Zusätzliche Emotionen",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-brandyddyn/aerwych-brandyddyn-v1.webp",
+            "emotes": [
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-03-v1-01.webp",
+                "label": "Verlegen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-03-v1-02.webp",
+                "label": "Überheblich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-03-v1-03.webp",
+                "label": "Fassungslos"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-03-v1-04.webp",
+                "label": "Verschmitzt"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-03-v1-05.webp",
+                "label": "Triumphierend"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-03-v1-06.webp",
+                "label": "Traurig"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-03-v1-07.webp",
+                "label": "Angewidert"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-03-v1-08.webp",
+                "label": "Bittend"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-03-v1-09.webp",
+                "label": "Schadenfroh"
+              }
+            ],
+            "createdAt": "2026-11-28T21:30:00.000Z",
+            "updatedAt": "2026-11-28T21:30:00.000Z"
+          }
+        ]
       }
     ]
   },
@@ -384,6 +533,96 @@
         ],
         "createdAt": "2026-11-28T16:00:00.000Z",
         "updatedAt": "2026-11-28T16:00:01.000Z"
+      },
+      {
+        "id": "avatar-caer-ysgellfor-set-02",
+        "name": "Set 02 · Gespräch und Kommunikation",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-brandyddyn/aerwych-brandyddyn-v1.webp",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-02-v1-01.webp",
+            "label": "Redend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-02-v1-02.webp",
+            "label": "Gedanke"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-02-v1-03.webp",
+            "label": "Zuflüsternd"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-02-v1-04.webp",
+            "label": "Schelmisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-02-v1-05.webp",
+            "label": "Rufen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-02-v1-06.webp",
+            "label": "Verkünden"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-02-v1-07.webp",
+            "label": "Schreiend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-02-v1-08.webp",
+            "label": "Flirtend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-02-v1-09.webp",
+            "label": "Zeigend"
+          }
+        ],
+        "createdAt": "2026-11-28T21:30:00.000Z",
+        "updatedAt": "2026-11-28T21:30:00.000Z"
+      },
+      {
+        "id": "avatar-caer-ysgellfor-set-03",
+        "name": "Set 03 · Zusätzliche Emotionen",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-brandyddyn/aerwych-brandyddyn-v1.webp",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-03-v1-01.webp",
+            "label": "Verlegen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-03-v1-02.webp",
+            "label": "Überheblich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-03-v1-03.webp",
+            "label": "Fassungslos"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-03-v1-04.webp",
+            "label": "Verschmitzt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-03-v1-05.webp",
+            "label": "Triumphierend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-03-v1-06.webp",
+            "label": "Traurig"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-03-v1-07.webp",
+            "label": "Angewidert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-03-v1-08.webp",
+            "label": "Bittend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/aerwych/set-03-v1-09.webp",
+            "label": "Schadenfroh"
+          }
+        ],
+        "createdAt": "2026-11-28T21:30:00.000Z",
+        "updatedAt": "2026-11-28T21:30:00.000Z"
       }
     ],
     "activeImageSetId": "standard",

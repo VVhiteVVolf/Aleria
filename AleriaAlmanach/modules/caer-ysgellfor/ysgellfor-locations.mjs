@@ -8,12 +8,13 @@ export const YSGELLFOR_LOCATIONS = [
     summary: 'Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung',
     history: [
       'Die Ysgellfor beaufsichtigten Zoll und Verkehr an diesem Straßenstück schon vor dem Ausbau der Befestigung. Seit dem Bau wohnen sie am Ort. Die Burg wurde nach den Beamten benannt, deren Arbeit den Durchgang und die Abgaben über Generationen geordnet hat.',
-      'Die Hauptstraße läuft gerade durch den befestigten Straßenabschnitt, mit einer Zollstation an jedem Ende. Eine runde Holzpalisade umgibt den offenen Platz. Die kleine Hauptburg aus Stein liegt weiter südlich. Straße, Lieferhof und Amt liegen nah beieinander, sodass die kleine Besatzung auch die umliegenden Höfe betreuen kann.',
+      'Die Hauptstraße läuft gerade durch den befestigten Straßenabschnitt, mit einer Zollstation an jedem Ende. Eine unregelmäßig gezogene Holzpalisade umgibt den offenen Platz, den Vorratshof und die kleine südliche Hauptburg aus Stein. Jenseits der Palisade liegen Getreidestreifen, Brachen und Viehweiden.',
       'Statthalter und Hauptmann Rhydric Argall hat die örtliche Obrigkeit. Er folgte 1738 auf den verstorbenen Burgherrn und lebt mit seinem Sohn und Knappen Perwyn auf der Burg. Die Ysgellfor besetzen die zivilen Ämter auch bei einem Wechsel des Hauptmanns.',
       'Wachvogt Maeron teilt die Ortswache in vier Ablösungen ein. Jede Besetzung hält beide Zollstationen, den Burghof, die Wachstube und die Straßenstreife im Blick. Die Wache prüft den Durchgang und leitet Fragen zu Abgaben an Rhiwallon weiter. Cefins Waffenknechte halten das Dienstgerät bereit und verstärken bei Bedarf eine Ablösung.',
       'Kleine Fuhren der umliegenden Höfe und Lieferungen aus dem Nordosten, auch aus Bronhir und Bronfelen, gehen über Caer Ysgellfor nach Gwynthor. An der Annahme werden Gemüse, Fleisch, Obst, Holz, Felle, Weizen und anderes Getreide getrennt erfasst. Der Vorratshof hält die Ware bis zur Weiterfahrt bereit.',
       'Schreiber, Burschen und Mägde halten die Amtsarbeit und die Versorgung in Gang. Neben der Küche liegt die kleine Metzgerei, die mit Jäger Tegid zusammenarbeitet. Zur Burg gehören ein Arrest und der Zwinger für sechs Burghunde.',
       'Burgkaplan Abaelen betreut die kleine Kapelle. Er gibt die Arbeit an Kurator Neddyr und Akolyth Saithen weiter. Die beiden schweigenden Büßer pflegen das Gräberfeld am Burgrand.',
+      'An den Werkstätten und Höfen leben die Haelarn, Caeonwydd, Brynlaeth und Porthonnen. Brenor kommt vom Ackerhof zur Burgmetzgerei, Iwrwyn vom Vorratshof zur Schreibstube und Nerys vom Viehhof zum Südwesttor. Brenwyn lernt bei den Haelarn und kehrt nach Feierabend zu seiner Familie auf dem Ackerhof zurück.',
       `Talyfer Gwyllach ermittelt in örtlichen Fällen für Rhydric. ${YSGELLFOR_MILITARY_INVESTIGATOR.name} ist als militärischer Ermittler für Dienstvorfälle abgeordnet. Grenzgesandte Helygae Swyll hält den Schriftverkehr mit Gwynthor aufrecht und untersteht dort der Gesandtschaftsmeisterin Neala Wyrm.`
     ],
     stats: [['Lage', 'Östlicher Bannkreis Gwynthor · Hauptstraße'], ['Leitung', 'Rhydric Argall · seit 1738'],
@@ -64,11 +65,11 @@ export const YSGELLFOR_LOCATIONS = [
     history: [
       'Schmiede und Stellmacherei teilen sich den Werkstattbau und den Hof. Mabon nimmt Hufbeschlag, Eisenarbeiten und die Reparatur von Werkzeug an. Celyn prüft Rad, Nabe und Wagenholz. Bei einem lockeren Rad nimmt Celyn das Maß und richtet das Holz, bevor Mabon den Eisenreifen anpasst.',
       'Kleine Ausbesserungen können Fuhrleute am Tor anfragen. Für längere Arbeiten vereinbaren die beiden eine Abholung. Steht ein beladener Wagen in der Remise, bespricht Celyn mit Briallen vorab, ob umgeladen und der Wagen in die Werkstatt gebracht werden muss.',
-      'Unter dem Vordach lagert Celyn trockenes Holz für Speichen und Stiele. Mabon hält Nägel, Beschläge und einige gebrauchsfertige Stücke bereit. Bei Arbeiten an beladenen Wagen und schweren Rädern bestellen die beiden bei Bedarf tagweise eine Hofhilfe.'
+      'Mabon und Celyn sind verheiratet und wohnen neben ihren Werkstätten. Brenwyn lernt bei Mabon das Schmiedehandwerk und geht abends zurück auf den Ackerhof. Cyrwen ist bei Celyn in der Lehre und wohnt in der Werkstattunterkunft. Bei besonders schweren Aufträgen bestellen Mabon und Celyn bei Bedarf tagweise eine Hofhilfe.'
     ],
     stats: [['Eisen', 'Mabon'], ['Holz und Wagen', 'Celyn'], ['Kundschaft', 'Höfe · Fuhrleute · Burg und Herberge']],
     hierarchy: [{ id: 'werkstatt', label: 'Werkstattbetrieb', levels: [
-      ['Schmiede und Stellmacherei', ['mabon', 'celyn'], 2],
+      ['Schmiede und Stellmacherei', ['mabon', 'celyn'], 2], ['Lehre an den beiden Werkplätzen', ['brenwyn', 'cyrwen'], 2],
       ['Bei schweren Aufträgen', [{ id: 'hofhilfe', title: 'Hofhilfe', subtitle: 'Tagweise bestellt',
         text: 'Hilft beim Freimachen der Arbeitsfläche, Heben schwerer Räder und Umladen. Mabon und Celyn teilen die Arbeit auf dem Hof ein.' }]]
     ] }],
@@ -80,14 +81,16 @@ export const YSGELLFOR_LOCATIONS = [
     history: [
       'Briallen nimmt die vom Tor eingewiesenen Wagen an der Waage an und prüft Menge und Zustand der Fracht. Gwenonwy übernimmt die Angaben auf den Lieferzettel und vermerkt, ob die Ladung als Abgabe oder im Auftrag eines Lieferanten eingeht. Über strittige Mengen entscheidet Madog mit Rhiwallon.',
       'Angharad weist den Lagerplatz zu. Trockene Säcke kommen auf Unterlagen in den Kornspeicher. Obst und Gemüse stehen luftig, Fleisch kommt für die kurze Wartezeit in eine kühle Kammer. Holz und Felle bleiben in einem eigenen trockenen Abteil. Auffällige Ware bleibt bis zur Entscheidung getrennt.',
-      'Die Remise hält leere Wagen und Ladegerät bereit. Iorwerth richtet die Säcke und Kisten in der Reihenfolge der nächsten Fahrt her. Je nach Ladung helfen Fuhrleute beim Umladen oder es wird eine Ladehilfe tageweise bestellt. Angharad gibt die Fuhre erst frei, wenn Gwenonwy die Ausgangsliste geprüft hat.'
+      'Lleuar hält die Gänge im Kornspeicher frei und Thalen stellt die Wagen an der Remise bereit. Iorwerth richtet die Säcke und Kisten in der Reihenfolge der nächsten Fahrt her. Bei mehreren gleichzeitigen Fuhren kann eine zusätzliche Ladehilfe dazukommen. Angharad gibt die Fuhre erst frei, wenn Gwenonwy die Ausgangsliste geprüft hat.',
+      'Briallen wohnt mit ihrem Mann Iwrwyn und ihrem Bruder Lleuar am Vorratshof. Iwrwyn arbeitet in der Burgschreibstube. Thalen hat einen Platz in der Hofunterkunft. Nach der Arbeit trifft er sich gelegentlich mit Iorwerth und Tegan.'
     ],
     stats: [['Vorratswirtschaft', 'Madog und Angharad'], ['Annahme', 'Briallen · Gwenonwy'], ['Ziel', 'Gwynthor-Stadt']],
     hierarchy: [
       { id: 'annahme-lager', label: 'Annahme und Lager', levels: [
         ['Aufsicht', ['madog']], ['Lager- und Ausgabeleitung', ['angharad']], ['Waage und Lieferbuch', ['briallen', 'gwenonwy'], 2],
-        ['Bereitstellung und Verladen', ['iorwerth', { id: 'ladehilfe', title: 'Ladehilfe', subtitle: 'Bei gebündelten Fuhren',
-          text: 'Fuhrleute und bei Bedarf bestellte Tagelöhner bringen Fracht von der Waage zum zugewiesenen Lagerplatz und verladen sie an der Remise.' }], 2]
+        ['Speicher, Wagen und Verladen', ['lleuar', 'iorwerth', 'thalen'], 3],
+        ['Zusätzliche Hilfe bei Arbeitsspitzen', [{ id: 'ladehilfe', title: 'Ladehilfe', subtitle: 'Bei gebündelten Fuhren',
+          text: 'Bei mehreren gleichzeitigen Lieferungen helfen Fuhrleute und tageweise bestellte Kräfte beim Tragen und Verladen.' }]]
       ] },
       { id: 'lieferpartner', label: 'Lieferpartner', levels: [['Jagd, Acker und Vieh', ['tegid', 'mair', 'guto']]] }
     ],
@@ -98,32 +101,34 @@ export const YSGELLFOR_LOCATIONS = [
     summary: 'Getreidestreifen, Gemüsebeete und Obst am Rand des Ortes',
     history: [
       'Mair bewirtschaftet am Rand des Orts schmale Getreidestreifen, einen Küchengarten und wenige Obstbäume. Saatgut, Eigenbedarf und für die Wintermonate eingelagertes Gemüse rechnet sie aus der verfügbaren Ernte heraus. Erst danach meldet sie Gwenonwy, was zur Abgabe und zur nächsten Fuhre bereitliegt.',
-      'Für Pflügen, Schnitt und das Einbringen der Ernte helfen sich die kleinen Höfe gegenseitig. Guto hilft bei schweren Fuhren. Mair legt dafür Nebenfrüchte und unbrauchbare Pflanzenteile für den Viehhof zurück, soweit sie sich zum Füttern eignen. Bei besonders reicher Ernte bestellt sie zusätzliche Hände zum Binden und Tragen.'
+      'Mair und ihr Mann Brenor wohnen mit Gwenella, Brenwyn und Iwrban am Hof. Gwenella arbeitet mit Mair auf dem Feld und sortiert die Ernte. Iwrban gießt die Beete am Haus und trägt kleine Körbe. Brenor führt die Burgmetzgerei, Brenwyn lernt in der Schmiede.',
+      'Für Pflügen, Schnitt und das Einbringen der Ernte helfen sich die kleinen Höfe gegenseitig. Guto hilft bei schweren Fuhren. Mair legt dafür Futter vom Ackerhof zurück. Bei besonders reicher Ernte bestellt sie zusätzliche Hände zum Binden und Tragen.'
     ],
     stats: [['Hofbetrieb', 'Mair'], ['Ertrag', 'Gemüse · Getreide · saisonales Obst'], ['Arbeitsspitzen', 'Nachbarschaftshilfe · Erntehilfe']],
     hierarchy: [{ id: 'hofbetrieb', label: 'Ackerhof', levels: [
-      ['Hofleitung und Feldarbeit', ['mair']],
+      ['Hofleitung und Feldarbeit', ['mair', 'gwenella'], 2], ['Kleine Arbeiten in Hausnähe', ['iwrban']],
       ['Nachbarhilfe bei der Fuhre', ['guto']],
       ['Saisonarbeit', [{ id: 'erntehilfe', title: 'Erntehilfe', subtitle: 'Bei Schnitt und Einbringen',
         text: 'Hilft bei vollem Ernteanfall beim Binden, Sammeln und Tragen. Mair weist die Feldstücke und den trockenen Ablageplatz zu.' }]]
-    ] }],
+    ] }, { id: 'haushalt', label: 'Haushalt am Ackerhof', levels: [['Familie mit Arbeit auf der Burg und in der Schmiede', ['brenor', 'brenwyn'], 2]] }],
     hierarchyNote: 'Mair führt den Ackerhof und teilt Feldarbeit und Hilfen ein. Guto hilft als Nachbar bei Fuhren. Gwenonwy nimmt die Abgabemeldung für den Vorratshof entgegen.'
   },
   {
     key: 'viehhof', id: 'caer-ysgellfor-viehhof', title: 'Viehhof und Koppel', type: 'Kleiner Viehhof',
     summary: 'Stallarbeit und Viehversorgung am Ortsrand',
     history: [
-      'Guto führt einen kleinen Nutzviehbestand. Er versorgt die Tiere morgens und abends, hält Wasser und Einstreu bereit und lässt die Koppel abschnittsweise abweiden. Trockenes Heu bleibt als Wintervorrat unterm Dach. Wenn die Arbeit mit einer Fuhre zusammenfällt, übernimmt eine eingewiesene Aushilfe Futter und Tränke.',
+      'Guto führt einen kleinen Nutzviehbestand und lässt die Koppel abschnittsweise abweiden. Sein Bruder Saithwyn kümmert sich um Futter, Tränke und Heu und vertritt ihn bei Fuhren. Avelin übernimmt die Milcharbeit und hält Futter bereit. Bei der Heuernte können weitere Hände tageweise dazukommen.',
+      'Gutos Frau Nerys wohnt mit ihm und Saithwyn am Viehhof und geht von dort zum Wachdienst an der südwestlichen Zollstation. Avelin lebt in der Hofunterkunft und ist mit der Familie befreundet.',
       'Vor einer Abgabe stimmt Guto Menge und Termin mit Briallen ab. Was an die Burgküche geht, spricht die Annahme mit Angharad ab. Mair liefert gelegentlich Futter vom Ackerhof und erhält Stallmist für ihre Beete. Tegid meldet Wildbret aus eigener Jagd getrennt am Vorratshof an.'
     ],
     stats: [['Hofbetrieb', 'Guto'], ['Betrieb', 'Nutzvieh · Koppel · Winterfutter'], ['Anbindung', 'Vorratshof und örtliche Versorgung']],
     hierarchy: [{ id: 'hofbetrieb', label: 'Viehhof', levels: [
-      ['Viehversorgung und Leitung', ['guto']],
-      ['Vertretung und Heuernte', [{ id: 'stallhilfe', title: 'Stallhilfe', subtitle: 'Bei Fuhren und Heuarbeit',
-        text: 'Übernimmt auf Gutos Einteilung Wasser, Futter und Einstreu. Hilft vor dem Winter beim Einbringen und Stapeln des Heus.' }]],
-      ['Nachbarhof für Futter und Mist', ['mair']]
+      ['Viehversorgung und Leitung', ['guto']], ['Stall, Milch und Futter', ['saithwyn', 'avelin'], 2],
+      ['Zusätzliche Stallhilfe zur Heuernte', [{ id: 'stallhilfe', title: 'Stallhilfe', subtitle: 'Bei der Heuernte',
+        text: 'Hilft vor dem Winter beim Einbringen und Stapeln des Heus.' }]],
+      ['Nachbarhof für Futter und Mist', ['mair']], ['Wohnt am Hof und versieht den Wachdienst', ['nerys']]
     ] }],
-    hierarchyNote: 'Guto verantwortet Tiere und Koppel und weist die Aushilfe ein. Mair ist Nachbarin und Tauschpartnerin. Briallen nimmt Gutos Lieferungen am Vorratshof an.'
+    hierarchyNote: 'Guto verantwortet Tiere und Koppel. Saithwyn vertritt ihn bei Fuhren, Avelin kümmert sich um Milch und Futter. Mair ist Nachbarin und Tauschpartnerin. Briallen nimmt Gutos Lieferungen am Vorratshof an.'
   },
   {
     key: 'kraemerladen', id: 'caer-ysgellfor-kraemerladen', title: 'Maesrens Reisebedarf', type: 'Kleiner Krämerladen',

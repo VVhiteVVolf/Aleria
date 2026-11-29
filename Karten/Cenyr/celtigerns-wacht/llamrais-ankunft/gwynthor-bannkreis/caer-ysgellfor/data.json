@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "dataPath": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/data.json",
-  "revision": 0,
-  "updatedAt": "2026-11-28T00:00:00.000Z",
-  "generatedStateHash": "5ccbc653b68a792b64027eddb482c4cd2be4c9e00595a3184c9cab57bf68fa1d",
+  "revision": 1,
+  "updatedAt": "2026-11-29T00:00:00.000Z",
+  "generatedStateHash": "6fa776a62a4766e16f8dfeabbfd0bb6d49549605d213909707313183b1a2f468",
   "state": {
     "pins": [
       {
         "id": "ysgellfor-zollstation-westen",
         "title": "Südwestliche Zollstation",
-        "x": 0.27,
+        "x": 0.28,
         "y": 0.68,
         "cat": "ysgellfor-burg",
         "kind": "place",
@@ -45,8 +45,8 @@
       {
         "id": "ysgellfor-zollstation-osten",
         "title": "Nordöstliche Zollstation",
-        "x": 0.66,
-        "y": 0.3,
+        "x": 0.72,
+        "y": 0.28,
         "cat": "ysgellfor-burg",
         "kind": "place",
         "templateId": "militaer",
@@ -64,7 +64,7 @@
         "table": [
           {
             "k": "Zuständig",
-            "v": "Rhiwallon Ysgellfor und die Torwache"
+            "v": "Idwal und Gwenonwy Ysgellfor"
           },
           {
             "k": "Aufgabe",
@@ -75,14 +75,14 @@
             "v": "Caer Ysgellfor · Bannkreis Gwynthor"
           }
         ],
-        "text": "Hier kommen Fuhrwerke aus Richtung Bronhir und Bronfelen an. Ihre Ladungen werden der Durchfahrt oder der Annahme am Vorratshof zugewiesen.\n\n[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-zollstation-osten]Interaktive Szene im Almanach öffnen[/URL]",
+        "text": "Idwal weist die Fuhren aus Bronhir und Bronfelen zur Durchfahrt oder zur Annahme am Vorratshof. Gwenonwy prüft unklare Frachtangaben. Rhiwallon führt weiterhin die Abgabenbücher.\n\n[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-zollstation-osten]Interaktive Szene im Almanach öffnen[/URL]",
         "secret": false
       },
       {
         "id": "ysgellfor-burghof",
         "title": "Hauptburg und Burghof",
-        "x": 0.59,
-        "y": 0.58,
+        "x": 0.65,
+        "y": 0.57,
         "cat": "ysgellfor-burg",
         "kind": "place",
         "templateId": "militaer",
@@ -111,14 +111,14 @@
             "v": "Caer Ysgellfor · Bannkreis Gwynthor"
           }
         ],
-        "text": "Die kleine Hauptburg steht südlich der Straßendurchfahrt. Hier liegen die Amtsstube, die Wachunterkunft und der Hof des Hauptmanns.\n\n[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-burghof]Interaktive Szene im Almanach öffnen[/URL]",
+        "text": "Die kleine Hauptburg steht südlich der Straßendurchfahrt. Hier liegen die Amtsstube, die Wirtschaftsräume und der Hof des Hauptmanns.\n\n[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-burghof]Interaktive Szene im Almanach öffnen[/URL]",
         "secret": false
       },
       {
         "id": "ysgellfor-brunnenhof",
         "title": "Brunnenhof",
         "x": 0.49,
-        "y": 0.44,
+        "y": 0.57,
         "cat": "ysgellfor-burg",
         "kind": "place",
         "templateId": "gebaeude",
@@ -153,8 +153,8 @@
       {
         "id": "ysgellfor-ysgellfor-wohnstube",
         "title": "Haus Ysgellfor",
-        "x": 0.32,
-        "y": 0.51,
+        "x": 0.29,
+        "y": 0.56,
         "cat": "ysgellfor-burg",
         "kind": "place",
         "templateId": "gebaeude",
@@ -192,8 +192,8 @@
       {
         "id": "ysgellfor-annahmehof",
         "title": "Vorratshof und Kornspeicher",
-        "x": 0.38,
-        "y": 0.4,
+        "x": 0.6,
+        "y": 0.34,
         "cat": "ysgellfor-vorraete",
         "kind": "place",
         "templateId": "landwirtschaft",
@@ -202,12 +202,15 @@
         "pinMarkerScale": 0.78,
         "img": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/annahmehof.webp",
         "imgLink": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof&thread=caer-ysgellfor-vorratshof%3A%3Asession%3Acaer-ysgellfor-annahmehof",
-        "crest": "",
-        "crestLink": "",
+        "crest": "/AleriaAlmanach/assets/caer-ysgellfor/icons/porthonnen-wappen.webp",
+        "crestLink": "/Stammbäume/Stammbaum.html?family=haus-porthonnen&mode=view",
         "banner": "",
         "bannerLink": "",
-        "house": "",
+        "house": "Familie Porthonnen",
         "faction": "",
+        "residentFamilyIds": [
+          "haus-porthonnen"
+        ],
         "table": [
           {
             "k": "Zuständig",
@@ -222,14 +225,14 @@
             "v": "Caer Ysgellfor · Bannkreis Gwynthor"
           }
         ],
-        "text": "Briallen wiegt die Lieferung, Gwenonwy führt das Frachtbuch und Angharad weist den Lagerplatz zu. Getreide kommt in den Kornspeicher. Die Ausgangsliste folgt der wartenden Fuhre bis zum südwestlichen Tor.\n\n[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof&thread=caer-ysgellfor-vorratshof%3A%3Asession%3Acaer-ysgellfor-annahmehof]Interaktive Szene im Almanach öffnen[/URL]",
+        "text": "Briallen wiegt die Lieferungen, Gwenonwy führt das Frachtbuch und Angharad weist den Lagerplatz zu. Tegid liefert Wildbret und Felle. Lleuar arbeitet im Speicher, Thalen an Waage und Remise. Briallen wohnt mit ihrem Bruder Lleuar und ihrem Mann Iwrwyn am Hof. Iwrwyn arbeitet in der Burgschreibstube.\n\n[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof&thread=caer-ysgellfor-vorratshof%3A%3Asession%3Acaer-ysgellfor-annahmehof]Interaktive Szene im Almanach öffnen[/URL]",
         "secret": false
       },
       {
         "id": "ysgellfor-warenlager",
         "title": "Warenlager",
-        "x": 0.67,
-        "y": 0.41,
+        "x": 0.47,
+        "y": 0.37,
         "cat": "ysgellfor-vorraete",
         "kind": "place",
         "templateId": "gebaeude",
@@ -265,7 +268,7 @@
         "id": "ysgellfor-mannschaftsstube",
         "title": "Wachunterkunft",
         "x": 0.41,
-        "y": 0.67,
+        "y": 0.65,
         "cat": "ysgellfor-burg",
         "kind": "place",
         "templateId": "militaer",
@@ -300,8 +303,8 @@
       {
         "id": "ysgellfor-remise",
         "title": "Wagenremise",
-        "x": 0.52,
-        "y": 0.31,
+        "x": 0.36,
+        "y": 0.43,
         "cat": "ysgellfor-vorraete",
         "kind": "place",
         "templateId": "gebaeude",
@@ -336,8 +339,8 @@
       {
         "id": "ysgellfor-aehrengarbe-schankstube",
         "title": "Herberge Zur Ährengarbe",
-        "x": 0.17,
-        "y": 0.73,
+        "x": 0.18,
+        "y": 0.71,
         "cat": "ysgellfor-gewerbe",
         "kind": "place",
         "templateId": "gebaeude",
@@ -375,8 +378,8 @@
       {
         "id": "ysgellfor-schmiedewerkstatt",
         "title": "Schmiede und Stellmacherei",
-        "x": 0.72,
-        "y": 0.19,
+        "x": 0.78,
+        "y": 0.16,
         "cat": "ysgellfor-gewerbe",
         "kind": "place",
         "templateId": "handwerk",
@@ -385,12 +388,15 @@
         "pinMarkerScale": 0.78,
         "img": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/schmiedewerkstatt.webp",
         "imgLink": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-schmiede&thread=caer-ysgellfor-schmiede%3A%3Asession%3Acaer-ysgellfor-schmiedewerkstatt",
-        "crest": "",
-        "crestLink": "",
+        "crest": "/AleriaAlmanach/assets/caer-ysgellfor/icons/haelarn-wappen.webp",
+        "crestLink": "/Stammbäume/Stammbaum.html?family=haus-haelarn&mode=view",
         "banner": "",
         "bannerLink": "",
-        "house": "",
+        "house": "Familie Haelarn",
         "faction": "",
+        "residentFamilyIds": [
+          "haus-haelarn"
+        ],
         "table": [
           {
             "k": "Zuständig",
@@ -405,14 +411,14 @@
             "v": "Caer Ysgellfor · Bannkreis Gwynthor"
           }
         ],
-        "text": "Celyn prüft Wagenholz, Naben und Speichen. Mabon passt Eisenreifen und Beschläge an. Längere Arbeiten werden am Werkstatttor zur Abholung vereinbart.\n\n[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-schmiede&thread=caer-ysgellfor-schmiede%3A%3Asession%3Acaer-ysgellfor-schmiedewerkstatt]Interaktive Szene im Almanach öffnen[/URL]",
+        "text": "Mabon und Celyn wohnen am Werkstatthof. Brenwyn kommt zur Lehre in die Schmiede und kehrt abends auf den Ackerhof zurück. Cyrwen lernt bei Celyn und übernachtet in der Werkstattunterkunft.\n\n[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-schmiede&thread=caer-ysgellfor-schmiede%3A%3Asession%3Acaer-ysgellfor-schmiedewerkstatt]Interaktive Szene im Almanach öffnen[/URL]",
         "secret": false
       },
       {
         "id": "ysgellfor-maesren-kraemerladen",
         "title": "Maesrens Reisebedarf",
-        "x": 0.709,
-        "y": 0.26,
+        "x": 0.83,
+        "y": 0.24,
         "cat": "ysgellfor-gewerbe",
         "kind": "place",
         "templateId": "handel",
@@ -450,8 +456,8 @@
       {
         "id": "ysgellfor-ackerhof",
         "title": "Kleiner Ackerhof",
-        "x": 0.22,
-        "y": 0.21,
+        "x": 0.14,
+        "y": 0.37,
         "cat": "ysgellfor-vorraete",
         "kind": "place",
         "templateId": "landwirtschaft",
@@ -460,12 +466,15 @@
         "pinMarkerScale": 0.78,
         "img": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/ackerhof.webp",
         "imgLink": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-ackerhof&thread=caer-ysgellfor-ackerhof%3A%3Asession%3Acaer-ysgellfor-ackerhof",
-        "crest": "",
-        "crestLink": "",
+        "crest": "/AleriaAlmanach/assets/caer-ysgellfor/icons/caeonwydd-wappen.webp",
+        "crestLink": "/Stammbäume/Stammbaum.html?family=haus-caeonwydd&mode=view",
         "banner": "",
         "bannerLink": "",
-        "house": "",
+        "house": "Familie Caeonwydd",
         "faction": "",
+        "residentFamilyIds": [
+          "haus-caeonwydd"
+        ],
         "table": [
           {
             "k": "Zuständig",
@@ -480,14 +489,14 @@
             "v": "Caer Ysgellfor · Bannkreis Gwynthor"
           }
         ],
-        "text": "Mair hält Saatgut und Wintervorrat zurück und meldet den Ertrag für die Fuhren. Bei der Ernte helfen Nachbarn und bestellte Erntekräfte.\n\n[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-ackerhof&thread=caer-ysgellfor-ackerhof%3A%3Asession%3Acaer-ysgellfor-ackerhof]Interaktive Szene im Almanach öffnen[/URL]",
+        "text": "Mair und Gwenella bewirtschaften den Hof. Iwrban hilft rund um Haus und Garten. Brenor arbeitet in der Burgmetzgerei und Brenwyn in der Schmiede. Beide wohnen bei der Familie auf dem Ackerhof.\n\n[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-ackerhof&thread=caer-ysgellfor-ackerhof%3A%3Asession%3Acaer-ysgellfor-ackerhof]Interaktive Szene im Almanach öffnen[/URL]",
         "secret": false
       },
       {
         "id": "ysgellfor-viehhof",
         "title": "Kleiner Viehhof",
-        "x": 0.76,
-        "y": 0.78,
+        "x": 0.85,
+        "y": 0.72,
         "cat": "ysgellfor-vorraete",
         "kind": "place",
         "templateId": "landwirtschaft",
@@ -496,12 +505,15 @@
         "pinMarkerScale": 0.78,
         "img": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/viehhof.webp",
         "imgLink": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-viehhof&thread=caer-ysgellfor-viehhof%3A%3Asession%3Acaer-ysgellfor-viehhof",
-        "crest": "",
-        "crestLink": "",
+        "crest": "/AleriaAlmanach/assets/caer-ysgellfor/icons/brynlaeth-wappen.webp",
+        "crestLink": "/Stammbäume/Stammbaum.html?family=haus-brynlaeth&mode=view",
         "banner": "",
         "bannerLink": "",
-        "house": "",
+        "house": "Familie Brynlaeth",
         "faction": "",
+        "residentFamilyIds": [
+          "haus-brynlaeth"
+        ],
         "table": [
           {
             "k": "Zuständig",
@@ -516,7 +528,115 @@
             "v": "Caer Ysgellfor · Bannkreis Gwynthor"
           }
         ],
-        "text": "Guto versorgt den Bestand und spricht Lieferungen mit der Waage ab. Bei Fuhren übernimmt eine Stallhilfe die Versorgung. Futter und Stallmist tauscht er mit Mair vom Ackerhof.\n\n[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-viehhof&thread=caer-ysgellfor-viehhof%3A%3Asession%3Acaer-ysgellfor-viehhof]Interaktive Szene im Almanach öffnen[/URL]",
+        "text": "Guto spricht Lieferungen mit der Waage ab. Saithwyn vertritt ihn bei Fuhren. Avelin übernimmt die Milcharbeit und wohnt in der Hofunterkunft. Nerys wohnt am Viehhof und hält Wache am Südwesttor.\n\n[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-viehhof&thread=caer-ysgellfor-viehhof%3A%3Asession%3Acaer-ysgellfor-viehhof]Interaktive Szene im Almanach öffnen[/URL]",
+        "secret": false
+      },
+      {
+        "id": "ysgellfor-burgkapelle",
+        "title": "Burgkapelle",
+        "x": 0.51,
+        "y": 0.72,
+        "cat": "ysgellfor-burg",
+        "kind": "place",
+        "templateId": "gebaeude",
+        "region": "Caer Ysgellfor · Bannkreis Gwynthor",
+        "pinMarker": "/AleriaAlmanach/assets/caer-ysgellfor/icons/haus.webp",
+        "pinMarkerScale": 0.78,
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/burgkapelle.webp",
+        "imgLink": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-burgkapelle",
+        "crest": "",
+        "crestLink": "",
+        "banner": "",
+        "bannerLink": "",
+        "house": "",
+        "faction": "",
+        "table": [
+          {
+            "k": "Zuständig",
+            "v": "Abaelen, Neddyr und Saithen"
+          },
+          {
+            "k": "Aufgabe",
+            "v": "Andacht und seelsorgliche Gespräche"
+          },
+          {
+            "k": "Ort",
+            "v": "Caer Ysgellfor · Bannkreis Gwynthor"
+          }
+        ],
+        "text": "Die schlichte Kapelle liegt am südlichen Palisadenrand. Ein Fußweg führt von hier zum Gräberfeld.\n\n[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-burgkapelle]Interaktive Szene im Almanach öffnen[/URL]",
+        "secret": false
+      },
+      {
+        "id": "ysgellfor-burggrabfeld",
+        "title": "Gräberfeld am Burgrand",
+        "x": 0.51,
+        "y": 0.82,
+        "cat": "ysgellfor-burg",
+        "kind": "place",
+        "templateId": "gebaeude",
+        "region": "Caer Ysgellfor · Bannkreis Gwynthor",
+        "pinMarker": "/Karten/assets/icons/welt/l-ndlicher-friedhof.png",
+        "pinMarkerScale": 0.78,
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/burggrabfeld.webp",
+        "imgLink": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-burggrabfeld",
+        "crest": "",
+        "crestLink": "",
+        "banner": "",
+        "bannerLink": "",
+        "house": "",
+        "faction": "",
+        "table": [
+          {
+            "k": "Zuständig",
+            "v": "Kyror und Uwchban"
+          },
+          {
+            "k": "Aufgabe",
+            "v": "Ruhestätte der Burg und der nahen Höfe"
+          },
+          {
+            "k": "Ort",
+            "v": "Caer Ysgellfor · Bannkreis Gwynthor"
+          }
+        ],
+        "text": "Südlich der Palisade pflegen die beiden Büßer die Grabzeichen. Neddyr und Saithen kommen von der Kapelle über den Pfad.\n\n[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-burggrabfeld]Interaktive Szene im Almanach öffnen[/URL]",
+        "secret": false
+      },
+      {
+        "id": "ysgellfor-hundezwinger",
+        "title": "Hundezwinger und Auslauf",
+        "x": 0.73,
+        "y": 0.65,
+        "cat": "ysgellfor-burg",
+        "kind": "place",
+        "templateId": "gebaeude",
+        "region": "Caer Ysgellfor · Bannkreis Gwynthor",
+        "pinMarker": "/AleriaAlmanach/assets/caer-ysgellfor/icons/remise.webp",
+        "pinMarkerScale": 0.78,
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/hundezwinger.webp",
+        "imgLink": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-hundezwinger",
+        "crest": "",
+        "crestLink": "",
+        "banner": "",
+        "bannerLink": "",
+        "house": "",
+        "faction": "",
+        "table": [
+          {
+            "k": "Zuständig",
+            "v": "Abaelor und Oeneth"
+          },
+          {
+            "k": "Aufgabe",
+            "v": "Versorgung der Burg- und Jagdhunde"
+          },
+          {
+            "k": "Ort",
+            "v": "Caer Ysgellfor · Bannkreis Gwynthor"
+          }
+        ],
+        "text": "Direkt hinter dem Betriebshof liegen das Vordach und der umzäunte Auslauf. Abaelor teilt die Hunde mit dem Wachvogt und Tegid zum Dienst ein.\n\n[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-hundezwinger]Interaktive Szene im Almanach öffnen[/URL]",
         "secret": false
       }
     ],
@@ -546,8 +666,8 @@
     "regionTitle": "Caer Ysgellfor",
     "regionIcon": "",
     "mapImages": {
-      "normal": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor.webp",
-      "pins": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor.webp"
+      "normal": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor-v6.webp",
+      "pins": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor-v6.webp"
     },
     "layerNames": {
       "normal": "Normal",
@@ -625,6 +745,12 @@
         "id": "ysgellfor-viehhof",
         "url": "/AleriaAlmanach/assets/caer-ysgellfor/icons/viehhof.webp",
         "name": "Kleiner Viehhof",
+        "group": "Caer Ysgellfor"
+      },
+      {
+        "id": "ysgellfor-grabfeld",
+        "url": "/Karten/assets/icons/welt/l-ndlicher-friedhof.png",
+        "name": "Gräberfeld am Burgrand",
         "group": "Caer Ysgellfor"
       }
     ]

@@ -26,33 +26,31 @@ function updateInlineHierarchyField(input) {
   scheduleInlineModuleLivePreviewRefresh();
 }
 
-function addInlineHierarchyDetail() {
-  const page = getInlineDraftPage();
-  if (!page) return;
-  const data = getInlineHierarchyDataForEdit(page);
-  data.details.push({ icon: '*', label: 'Neuer Eintrag', value: 'Wert' });
-  page.hierarchy = sanitizeHierarchyData(data);
-  renderPage(currentPage, 0);
+function addInlineHierarchyDetail(button) {
+  addHierarchyDetailEditorRow(button, 'data-inline-action');
 }
 
-function removeInlineHierarchyDetail(index) {
-  const page = getInlineDraftPage();
-  if (!page) return;
-  const data = getInlineHierarchyDataForEdit(page);
-  data.details.splice(index, 1);
-  page.hierarchy = sanitizeHierarchyData(data);
-  renderPage(currentPage, 0);
+function removeInlineHierarchyDetail(button) {
+  const control = button.closest('.hierarchy-editor-detail-control');
+  removeHierarchyDetailEditorRow(button, 'data-inline-action');
+  syncInlineHierarchyDetailEditor(control);
 }
 
 function updateInlineHierarchyDetailField(input) {
-  const page = getInlineDraftPage();
+  syncInlineHierarchyDetailEditor(input.closest('.hierarchy-editor-detail-control'));
+}
+
+function syncInlineHierarchyDetailEditor(control) {
+  if (!control) return;
+  const page = getInlineDraftPageForSource(control);
   if (!page) return;
-  const index = Number(input.dataset.hierarchyDetailIndex || -1);
-  const field = input.dataset.hierarchyDetailField;
-  if (index < 0 || !field) return;
   const data = getInlineHierarchyDataForEdit(page);
-  data.details[index] = data.details[index] || { icon: '', label: '', value: '' };
-  data.details[index][field] = String(input.value || '').trim();
+  const { hierarchyTreeIndex, hierarchyLevelIndex, hierarchyNodeIndex } = control.dataset;
+  const target = hierarchyNodeIndex === undefined
+    ? data
+    : data.trees[hierarchyTreeIndex]?.levels[hierarchyLevelIndex]?.nodes[hierarchyNodeIndex];
+  if (!target) return;
+  target.details = collectHierarchyDetailsFromEditor(control);
   page.hierarchy = sanitizeHierarchyData(data);
   scheduleInlineModuleLivePreviewRefresh();
 }
@@ -199,17 +197,6 @@ function updateInlineHierarchyNodeField(input) {
   scheduleInlineModuleLivePreviewRefresh();
 }
 
-function buildInlineHierarchyDetailRows(details = []) {
-  const rows = Array.isArray(details) ? details : [];
-  return rows.length ? rows.map((row, index) => `
-    <div class="inline-stat-row hierarchy-inline-detail-row">
-      <input class="inline-edit-input" type="text" data-inline-action="update-hierarchy-detail-field" data-hierarchy-detail-index="${index}" data-hierarchy-detail-field="icon" value="${escapeHtml(row.icon || '')}" placeholder="Icon">
-      <input class="inline-edit-input" type="text" data-inline-action="update-hierarchy-detail-field" data-hierarchy-detail-index="${index}" data-hierarchy-detail-field="label" value="${escapeHtml(row.label || '')}" placeholder="Label">
-      <input class="inline-edit-input" type="text" data-inline-action="update-hierarchy-detail-field" data-hierarchy-detail-index="${index}" data-hierarchy-detail-field="value" value="${escapeHtml(row.value || '')}" placeholder="Wert">
-      <button class="module-editor-mini-btn module-editor-danger" type="button" data-inline-action="remove-hierarchy-detail" data-hierarchy-detail-index="${index}">Loeschen</button>
-    </div>`).join('') : '<div class="inline-placeholder-note">Noch keine Details vorhanden.</div>';
-}
-
 function buildInlineHierarchyNodeRows(level, treeIndex, levelIndex) {
   const nodes = Array.isArray(level.nodes) ? level.nodes : [];
   return nodes.map((node, nodeIndex) => `
@@ -220,8 +207,8 @@ function buildInlineHierarchyNodeRows(level, treeIndex, levelIndex) {
       </div>
       <div class="inline-edit-grid">
         <div class="inline-edit-field">
-          <span class="inline-edit-label">Portrait-URL</span>
-          <input class="inline-edit-input" type="url" data-inline-action="update-hierarchy-node-field" data-hierarchy-tree-index="${treeIndex}" data-hierarchy-level-index="${levelIndex}" data-hierarchy-node-index="${nodeIndex}" data-hierarchy-node-field="portrait" value="${escapeHtml(node.portrait || '')}">
+          <span class="inline-edit-label">Porträtpfad oder URL</span>
+          <input class="inline-edit-input" type="text" data-inline-action="update-hierarchy-node-field" data-hierarchy-tree-index="${treeIndex}" data-hierarchy-level-index="${levelIndex}" data-hierarchy-node-index="${nodeIndex}" data-hierarchy-node-field="portrait" value="${escapeHtml(node.portrait || '')}">
         </div>
         <div class="inline-edit-field">
           <span class="inline-edit-label">Titel / Rang</span>
@@ -236,6 +223,10 @@ function buildInlineHierarchyNodeRows(level, treeIndex, levelIndex) {
           ${buildTextFormatToolbar()}
           <textarea class="inline-edit-textarea" data-inline-action="update-hierarchy-node-field" data-hierarchy-tree-index="${treeIndex}" data-hierarchy-level-index="${levelIndex}" data-hierarchy-node-index="${nodeIndex}" data-hierarchy-node-field="text">${escapeHtml(node.text || '')}</textarea>
         </div>
+        <details class="hierarchy-editor-node-details inline-edit-field wide">
+          <summary>Infotabelle</summary>
+          ${buildHierarchyDetailEditor(node.details, 'inline', { treeIndex, levelIndex, nodeIndex })}
+        </details>
       </div>
     </div>`).join('');
 }
@@ -333,6 +324,12 @@ function buildInlineHierarchyEditor(page) {
             <option value="groups"${data.treeDisplayMode === 'groups' ? ' selected' : ''}>Eltern-/Unterbaeume</option>
           </select>
         </div>
+        <label class="inline-edit-field">
+          <span class="inline-edit-label">Knotendarstellung</span>
+          <select class="inline-edit-select" data-inline-action="update-hierarchy-field" data-hierarchy-field="nodeDisplayMode">
+            ${buildHierarchyNodeDisplayOptions(data.nodeDisplayMode)}
+          </select>
+        </label>
         <div class="inline-edit-field">
           <span class="inline-edit-label">Kartenschrift (%)</span>
           <input class="inline-edit-input" type="number" min="65" max="125" step="1" value="${escapeHtml(data.cardFontScale)}" data-inline-action="update-hierarchy-field" data-hierarchy-field="cardFontScale">
@@ -380,11 +377,8 @@ function buildInlineHierarchyEditor(page) {
       </div>
     </div>
     <div class="inline-edit-section">
-      <div class="inline-edit-head">
-        <div class="inline-edit-kicker">Details</div>
-        <button class="module-editor-mini-btn" type="button" data-inline-action="add-hierarchy-detail">+ Detail</button>
-      </div>
-      <div class="inline-stat-editor">${buildInlineHierarchyDetailRows(data.details)}</div>
+      <div class="inline-edit-kicker">Details zur Organisation</div>
+      ${buildHierarchyDetailEditor(data.details, 'inline')}
     </div>
     <div class="inline-edit-section">
       <div class="inline-edit-head">

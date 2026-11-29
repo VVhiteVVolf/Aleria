@@ -18,7 +18,15 @@ function resident({ previousTitle = '', draft = false, ...person }) {
 }
 
 function draftRelative(person) {
-  return createFamilyPerson({ houseId, ...person, extensions: draftSource });
+  return createFamilyPerson({
+    houseId, ...person, portrait: `${portraitRoot}/${person.id}.webp`,
+    extensions: {
+      ...draftSource,
+      registryManagedFields: ['portrait'],
+      registryManagedFieldRevisions: { portrait: 3 },
+      registryManagedFieldPreviousValues: { portrait: [''] }
+    }
+  });
 }
 
 const madog = resident({ id: 'madog-ysgellfor', name: 'Madog Ysgellfor', sex: 'male', birth: '1693', houseId,
@@ -54,7 +62,7 @@ const elunedsSpouse = draftRelative({ id: 'spouse-eluned-ysgellfor', name: 'Unbe
 const elunedMarriage = createMarriage('marriage-eluned-ysgellfor', eluned.id, elunedsSpouse.id,
   { start: '1728', certainty: 'unknown', extensions: draftSource });
 
-export const YSGELLFOR_FAMILY = createGwynthorRuralFamily({
+const family = createGwynthorRuralFamily({
   slug: 'ysgellfor', householdMarriageId: marriage.id, focusPersonId: madog.id,
   description: 'Bürgerliche Rheunwaith-Familie an der kleinen Straßenfestung Caer Ysgellfor. Sie stellt die zivilen Amtsleute für Zoll, Verkehr und die Vorräte auf dem Weg nach Gwynthor.',
   people: [madog, angharad, gwenonwy, iorwerth],
@@ -80,6 +88,15 @@ export const YSGELLFOR_FAMILY = createGwynthorRuralFamily({
     'Zusammenstellen der Fuhren nach Gwynthor und Abstimmung mit dem Hauptmann.'],
   documents: [{ title: 'Rhydric Argall · Stammbaum', text: 'Statthalter und Hauptmann von Caer Ysgellfor.',
     link: '../Stammb%C3%A4ume/Stammbaum.html?family=haus-argall&mode=view&person=rhydric-argall' }]
+});
+
+export const YSGELLFOR_FAMILY = Object.freeze({
+  ...family,
+  extensions: {
+    ...family.extensions,
+    sourceRevision: 3,
+    sourceNote: `${family.extensions.sourceNote} Ortsausarbeitung vom 29. November 2026. Eigene Entwurfsporträts für Idwal, Tewdwr und Eluned sowie für die drei bisher unbebilderten Ehepartner. Namen und Herkunftsfamilien der drei Ehepartner bleiben offen.`
+  }
 });
 
 export const YSGELLFOR_LOCAL_PERSONS = Object.freeze([madog, angharad, rhiwallon, gwenonwy, iorwerth]);

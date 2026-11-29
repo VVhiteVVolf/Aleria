@@ -1,9 +1,11 @@
 import { MAESREN_LOCAL_PERSONS } from '../../../Stammbäume/assets/js/data/caer-ysgellfor/maesren-family.js';
+import { YSGELLFOR_NEW_FAMILIES } from '../../../Stammbäume/assets/js/data/caer-ysgellfor/resident-families.js';
 import { YSGELLFOR_LOCAL_PERSONS } from '../../../Stammbäume/assets/js/data/gwynthor-fleischsammler/ysgellfor-family.js';
 import { ARGALL_CAPTAIN_PEOPLE } from '../fleischsammler-argall/household.mjs';
 import { YSGELLFOR_ASSIGNED_SERVICES } from './ysgellfor-assigned-services.mjs';
 import { YSGELLFOR_ARREST_RESIDENTS, YSGELLFOR_CASTLE_STAFF } from './ysgellfor-castle-staff.mjs';
 import { YSGELLFOR_INN_STAFF } from './ysgellfor-inn.mjs';
+import { YSGELLFOR_LODGERS } from './ysgellfor-residences.mjs';
 import { YSGELLFOR_ART } from './ysgellfor-scenes.mjs';
 
 const familyRoles = {
@@ -25,16 +27,10 @@ const townRoles = [
   ['rhobert', 'Rhobert', 'Waffenknecht', 24, 'männlich', 'burg', 'Rhobert stammt aus Cenyr und ist ledig. Wenn Cefin den Bestand aufnimmt, vergleicht er die ausgegebenen Stücke mit den Einträgen auf der Liste.', 'Cenyr'],
   ['rhunon', 'Rhunon', 'Waffenknecht', 22, 'männlich', 'burg', 'Rhunon stammt aus Cenyr und ist ledig. Er meldet abgenutztes Dienstgerät bei Cefin und bringt kleinere Reparaturaufträge in die Werkstatt.', 'Cenyr'],
   ['stig', 'Stig', 'Waffenknecht', 23, 'männlich', 'burg', 'Stig stammt aus Aldrimar, ist ledig und hilft Cefin bei der Ausgabe des Dienstgeräts. Er lernt noch die örtlichen Amtsausdrücke und fragt geduldig nach.', 'Aldrimar'],
-  ['nerys', 'Nerys', 'Torwächterin', 31, 'weiblich', 'burg', 'Nerys stammt aus dem östlichen Bannkreis. Sie empfängt Reisende an der südwestlichen Station, hört genau zu und schickt Frachtfragen zu Rhiwallon. Fremden erklärt sie den Weg zum Brunnen oder zur Herberge.', 'Östlicher Bannkreis Gwynthor · Cenyr'],
   ['idwal', 'Idwal', 'Torwächter', 27, 'männlich', 'burg', 'Idwal begegnet an der östlichen Station vor allem den ankommenden Fuhren. Bei unklaren Papieren holt er Gwenonwy hinzu. Den pünktlichsten Fuhrleuten kennt er die Rufnamen ihrer Zugtiere.'],
   ['eluned', 'Eluned', 'Burgköchin', 52, 'weiblich', 'burg', 'Eluned kocht für die Burg und teilt den Küchenvorrat ein. Ob jemand einen Becher Wasser oder eine warme Mahlzeit braucht, erkennt sie oft noch vor der Bitte.'],
   ...YSGELLFOR_CASTLE_STAFF,
-  ['mabon', 'Mabon', 'Schmiedemeister', 48, 'männlich', 'schmiede', 'Mabon fertigt Beschläge und einfache Eisenwaren und richtet verschlissenes Gerät. Ob ein Stück ausgebessert werden kann, entscheidet er nach einem Blick darauf am Werkstatttor.'],
-  ['celyn', 'Celyn', 'Stellmachermeisterin', 37, 'weiblich', 'schmiede', 'Celyn fertigt Holzteile für Hofgerät und Wagen und passt sie vor Ort ein. Für Beschläge arbeitet sie mit Mabon zusammen. In der Remise kennt sie die Spuren fast jeden Rades.'],
-  ['briallen', 'Briallen', 'Waage und Lagerdienst', 38, 'weiblich', 'vorratshof', 'Briallen prüft Gewicht und Zustand eingehender Lieferungen. Bei nassen Säcken oder offenen Kisten verständigt sie Angharad und hält eine Abweichung für die Buchführung fest.'],
   ['tegid', 'Tegid', 'Jäger und Lieferant', 39, 'männlich', 'vorratshof', 'Tegid liefert gelegentlich Wildbret und Felle zur Waage. Bei kleineren Fuhren hilft er beim Tragen. Er arbeitet für eigene Rechnung und kennt die Wege zu den verstreuten Höfen.'],
-  ['mair', 'Mair', 'Bäuerin am Ackerhof', 46, 'weiblich', 'ackerhof', 'Mair bewirtschaftet die Beete und schmalen Ackerstücke am Rand des Ortes. Bei der Abgabe rechnet sie nach tatsächlichem Ertrag und hält den Hofbedarf von der lieferbaren Ernte getrennt.'],
-  ['guto', 'Guto', 'Viehwart', 34, 'männlich', 'viehhof', 'Guto kümmert sich um Stall und Koppel. Er kennt den Bedarf seiner Tiere und bespricht mit dem Vorratshof, wann eine Fuhre möglich ist.']
 ];
 
 function localPerson([key, name, title, age, gender, place, bio, origin = 'Rheunwaith · Cenyr'], placeLabel) {
@@ -42,8 +38,16 @@ function localPerson([key, name, title, age, gender, place, bio, origin = 'Rheun
     worldPersonId: `caer-ysgellfor-${key}`, portrait: `${YSGELLFOR_ART}/portraits/${key}.webp` };
 }
 
+function residentPerson(person, residence) {
+  const { key, name, title, birth, sex, workplace = residence, notes, origin, familyId } = person;
+  const local = localPerson([key, name, title, 1740 - Number(birth), sex === 'female' ? 'weiblich' : 'männlich', workplace, notes, origin], 'Arbeitsort');
+  return { ...local, residence, ...(familyId ? { familyId, worldPersonId: person.worldPersonId, portrait: person.portrait } : {}) };
+}
+
 export const YSGELLFOR_STAFF = [
   ...townRoles.map(person => localPerson(person, 'Arbeitsort')),
+  ...YSGELLFOR_NEW_FAMILIES.flatMap(({ roomKey, residents }) => residents.map(person => residentPerson(person, roomKey))),
+  ...YSGELLFOR_LODGERS.map(person => residentPerson(person, person.residence)),
   ...YSGELLFOR_INN_STAFF
 ];
 export const YSGELLFOR_LOCAL_FIGURES = [...YSGELLFOR_STAFF,
@@ -85,3 +89,5 @@ export function ysgellforPerson(key) {
   if (!person) throw new Error(`Unbekannte Ortsfigur Caer Ysgellfor: ${key}`);
   return person;
 }
+
+export const ysgellforPersonActorId = person => person.profileId || person.worldPersonId;

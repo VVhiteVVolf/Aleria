@@ -1,7 +1,7 @@
 {
   "type": "aleria-character",
   "version": 1,
-  "exportedAt": "2026-11-28T00:00:00.000Z",
+  "exportedAt": "2026-11-29T00:00:00.000Z",
   "assignedTab": "Gwynthor",
   "mergeStrategy": "replace-exported-fields",
   "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/briallen.json",
@@ -17,7 +17,7 @@
     "origin": "Rheunwaith · Cenyr",
     "currentLocation": "Caer Ysgellfor",
     "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/briallen.webp",
-    "bio": "Briallen prüft Gewicht und Zustand eingehender Lieferungen. Bei nassen Säcken oder offenen Kisten verständigt sie Angharad und hält eine Abweichung für die Buchführung fest.",
+    "bio": "Briallen prüft Gewicht und Zustand eingehender Lieferungen. Bei nassen Säcken oder offenen Kisten verständigt sie Angharad und hält eine Abweichung für die Buchführung fest. Ihr Mann Iwrwyn und ihr Bruder Lleuar wohnen mit ihr am Vorratshof.",
     "archived": false,
     "identity": {
       "worldPersonId": "caer-ysgellfor-briallen"
@@ -46,12 +46,16 @@
         {
           "label": "Arbeitsort",
           "value": "Vorratshof und Speicher"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Vorratshof und Speicher"
         }
       ],
       "biography": {
         "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/briallen.webp",
         "biographyTitle": "Waage und Lagerdienst",
-        "biographyText": "<p>Briallen prüft Gewicht und Zustand eingehender Lieferungen. Bei nassen Säcken oder offenen Kisten verständigt sie Angharad und hält eine Abweichung für die Buchführung fest.</p>",
+        "biographyText": "<p>Briallen prüft Gewicht und Zustand eingehender Lieferungen. Bei nassen Säcken oder offenen Kisten verständigt sie Angharad und hält eine Abweichung für die Buchführung fest. Ihr Mann Iwrwyn und ihr Bruder Lleuar wohnen mit ihr am Vorratshof.</p>",
         "documentsTitle": "Arbeitsort",
         "documents": [
           {

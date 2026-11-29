@@ -20,6 +20,15 @@ const MODULE_TEMPLATE_TRANSFER_KINDS = {
     fileLabel: 'hierarchie',
     sanitize: data => sanitizeHierarchyData(data || {})
   },
+  'rank-directory': {
+    templateId: 'rank-directory',
+    pageType: 'rank-directory',
+    pageFlag: 'rankDirectoryPage',
+    dataKey: 'rankDirectory',
+    label: 'Dienstgrade',
+    fileLabel: 'dienstgrade',
+    sanitize: data => sanitizeRankDirectoryData(data)
+  },
   family: {
     templateId: 'family',
     pageType: 'family',

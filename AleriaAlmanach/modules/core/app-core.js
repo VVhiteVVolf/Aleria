@@ -285,6 +285,10 @@ function sanitizeModulePage(page, fallbackTitle = '') {
     next.familyDirectoryPage = true;
     next.familyDirectory = sanitizeFamilyDirectoryData(page.familyDirectory);
   }
+  if (page.noticeBoardEmbedPage) {
+    next.noticeBoardEmbedPage = true;
+    next.noticeBoardId = sanitizeNoticeBoardEmbedId(page.noticeBoardId);
+  }
 
   if (Array.isArray(page.sessionCast) && page.sessionCast.length) {
     next.sessionCast = page.sessionCast.map(item => String(item || '').trim()).filter(Boolean);
@@ -411,6 +415,10 @@ function sanitizeModulePage(page, fallbackTitle = '') {
   if (page.guildServicesPage) {
     next.guildServicesPage = true;
     next.guildServices = sanitizeGuildServicesData(page.guildServices);
+  }
+  if (page.rankDirectoryPage) {
+    next.rankDirectoryPage = true;
+    next.rankDirectory = sanitizeRankDirectoryData(page.rankDirectory);
   }
   if (page.theatreProgramPage) {
     next.theatreProgramPage = true;

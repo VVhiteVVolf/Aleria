@@ -1,0 +1,40 @@
+.notice-board-embed-page {
+  box-sizing: border-box;
+  min-width: 0;
+  width: 100%;
+  padding: clamp(.7rem, 2vw, 1.6rem);
+}
+
+.notice-board-embed-header {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .5rem 1rem;
+  margin-block-end: .75rem;
+}
+
+.notice-board-embed-header h2 {
+  margin: 0;
+}
+
+.notice-board-embed-header a {
+  color: #654b2b;
+  text-underline-offset: .18em;
+}
+
+.notice-board-embed-frame {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: clamp(32rem, 74dvh, 58rem);
+  border: 1px solid #b99967;
+  background: #efe5d1;
+}
+
+@media (max-width: 360px) {
+  /* The embedded board toolbar wraps here and needs room above the scrollable register. */
+  .notice-board-embed-frame {
+    min-height: 44rem;
+  }
+}

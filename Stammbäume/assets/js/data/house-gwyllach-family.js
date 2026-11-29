@@ -6,7 +6,7 @@ import {
   createMarriedAwayBranch,
   createParentages
 } from './family-record-builders.js';
-import { HOUSE_GWYLLACH_PORTRAITS } from './house-gwyllach-portraits.js';
+import { HOUSE_GWYLLACH_PORTRAITS, TALYFER_PREVIOUS_PORTRAIT } from './house-gwyllach-portraits.js';
 
 const GWYLLACH_EMBLEM = 'assets/images/houses/Llamreis Ankunft/haus-gwyllach.png';
 const GWYLLACH_HOUSE_ID = 'house-gwyllach';
@@ -153,7 +153,15 @@ export const HOUSE_GWYLLACH_FAMILY = Object.freeze({
     }),
 
     // Jüngste Generation: Kinder Meredydds
-    person('talyfer-gwyllach', 'Talyfer Gwyllach', 'male', '1718', '', GWYLLACH_HOUSE_ID, { extensions: { registryManagedFields: ['birth'] } }),
+    person('talyfer-gwyllach', 'Talyfer Gwyllach', 'male', '1718', '', GWYLLACH_HOUSE_ID, {
+      extensions: {
+        registryManagedFields: ['birth', 'portrait'],
+        registryManagedFieldRevisions: { portrait: 4 },
+        registryManagedFieldPreviousValues: {
+          portrait: [TALYFER_PREVIOUS_PORTRAIT, `/Stammbäume/${TALYFER_PREVIOUS_PORTRAIT}`, `../Stammbäume/${TALYFER_PREVIOUS_PORTRAIT}`]
+        }
+      }
+    }),
     person('saerwyn-gwyllach', 'Saerwyn Gwyllach', 'female', '1721', '', GWYLLACH_HOUSE_ID, { extensions: { registryManagedFields: ['birth'] } }),
 
     // Jüngste Generation: Kinder Drystans
@@ -270,7 +278,9 @@ export const HOUSE_GWYLLACH_FAMILY = Object.freeze({
     sourceNote: 'Die Quelltabelle überliefert drei feste Jahreszahlen (Rhydderch 1653, Mablen 1656, Rhovan 1659); alle übrigen Geburtsjahre wurden davon ausgehend mit einem gesunden Abstand von rund 25–30 Jahren zum jeweils ältesten Kind rückwärts (Elterngenerationen) bzw. vorwärts (jüngste, nach Aussehen datierte Generation) hochgerechnet. Anders als bei den Ritterhäusern vererbt sich die Kopfschaft bei diesem bürgerlichen Haus nicht nach starrer Erstgeburt, sondern nach Eignung (User-Vorgabe); daher wechselt sie zwischen Maelgorans zwei Söhnelinien hin und her: Tewrig und Odrith sind Geschwister, Rhydderch (Tewrigs Sohn) und Rhovan (Odriths Sohn) sind Cousins, dennoch folgen laut Hof-Tabelle beide unmittelbar aufeinander in der Erbfolge. Die Kette wurde per User-Vorgabe über die Quelltabelle hinaus fortgeschrieben: Rhovans vorgesehene Erbfolge ist Drystan, danach dessen Sohn Meirion (beide erhalten den Kopf-Kartenrahmen und einen entsprechenden Titel, obwohl Rhovan noch lebt und amtiert). Maelgorans dritter, namenloser Sohn/Tochter ist in der Quelle komplett ohne Namen und Portrait überliefert (nur ein unbeschriftetes „???"-Feld mit Dolch); das Geschlecht wurde mangels jeglicher Angabe angenommen. Cyrelle (Maelgorans Frau) und Mablen (Tewrigs Tochter) sind namentlich genannt, führen aber ebenfalls nur das unbeschriftete Platzhalterbild und bleiben daher portraitlos. Die beigefügte Grafik zeigt kein Baumdiagramm, sondern ein dekoratives Einzelporträt eines Familienmitglieds ohne Beschriftung und wurde daher nicht als Strukturquelle herangezogen; maßgeblich war die benannte Hof-/Hierarchietabelle. Wie bei den übrigen niederen Häusern wurden alle weiblichen Kernmitglieder mit unbenanntem, kinderlosem Ehepartner (die namenlose Tochter, Mablen, Talaneth, Anelen) systematisch als Wegverheiratete Linie mit Platzhalter „Unbekanntes Haus" markiert. Haus Gwyllach ist ein bürgerliches Haus (kein Rittergeschlecht) und sitzt daher außerhalb der LOWER_KNIGHT_HOUSE_DEFINITIONS, nutzt aber denselben generischen Gwynthor-Sitz wie die dortigen niederen Ritterhäuser. Es führt den eisernen Wappenrahmen; das Stand-Icon ist bis auf Weiteres ein Platzhalter (Page-Icon) laut ausdrücklicher User-Vorgabe. Externe Portraitquellen wurden als lokale Projektdateien gesichert. Revision 2 folgt der ausdrücklichen Autorenkorrektur vom 05.09.2026: Meirawen und Morwella sind Zwillinge, beide Jahrgang 1716 und damit 24 im Weltjahr 1740; Efael ist nun Jahrgang 1692 (48), ihre namenlose Mutter Jahrgang 1694 (bei der Geburt 22; Lebensstatus unbekannt). Diese Korrektur ersetzt die früheren Schätzungen 1679, 1705 und 1707; Rhydderchs belegtes Jahr 1653 bleibt bestehen. Revision 3 folgt dem erneuten Autorenauftrag vom 02.11.2026 und der Sichtprüfung aller 19 vorhandenen Porträts: Saerwyn ist nun Jahrgang 1721 (etwa 19), Talyfer 1718 (22); Meredydd 1695 (45), Talaneth 1691 (49), Efael 1698 (42) und die namenlose Zwillingsmutter 1700 (40). Meirawen und Morwella bleiben Zwillinge, nun beide 1721 (19). Drystan ist 1694 (46), Anelen 1696 (44), Meirion 1716 (24), Olyndor 1721 (19), Rhufaed 1725 (15), Eryndor 1728 (12) und Liora 1731 (9). Rhovan bleibt 1659; die belegten Anker Rhydderch 1653 und Mablen 1656 sowie sämtliche Verwandtschaften und die Erbfolge bleiben erhalten. Die früher genannten Alterszahlen der Revision 2 sind damit historische Bearbeitungsstände, keine aktuellen Altersangaben. Eltern-Kind-Abstände wurden für alle bezifferten Verbindungen geprüft (mindestens 18 Jahre).',
     blankFamily: false,
     ageRevision: { date: '2026-11-02', worldYear: 1740, reason: 'Autorenauftrag: Porträts prüfen und jüngere Kinder- und Elterngenerationen einordnen; Saerwyn etwa 19. Die früheren Altersnotizen im Quellenverlauf sind historisch ersetzt.', preservedBirths: ['rhovan-gwyllach', 'rhydderch-gwyllach', 'mablen-gwyllach'], estimatedBirths: ['efael-gwyllach', 'unknown-efael-spouse', 'talaneth-gwyllach', 'meredydd-gwyllach', 'drystan-gwyllach', 'anelen-gwyllach', 'meirawen-gwyllach', 'morwella-gwyllach', 'talyfer-gwyllach', 'saerwyn-gwyllach', 'meirion-gwyllach', 'olyndor-gwyllach', 'rhufaed-gwyllach', 'eryndor-gwyllach', 'liora-gwyllach'] },
-    sourceRevision: 3,
-    registryManagedExtensionFields: ['sourceNote']
+    sourceRevision: 4,
+    registryManagedEntitySourceRevision: 3,
+    registryManagedExtensionFields: ['sourceNote'],
+    registryManagedExtensionFieldRevisions: { sourceNote: 3 }
   }
 });

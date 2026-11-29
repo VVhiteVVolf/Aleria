@@ -44,7 +44,7 @@
             ],
             [
               "Art",
-              "Überregionale Krieger- und Söldnergilde"
+              "Weltweit vertretene Krieger- und Söldnergilde"
             ],
             [
               "Ursprung",
@@ -52,11 +52,19 @@
             ],
             [
               "Wirkungsgebiet",
-              "Nahezu alle bekannten Kontinente"
+              "Weltweit"
+            ],
+            [
+              "Zentrale",
+              "Blutstadt · Lothir"
             ],
             [
               "Führung",
-              "Gildenoberhaupt und fünf Kommandanten"
+              "Zentraler Gildenrat und Oberkommando der Kettensprenger"
+            ],
+            [
+              "Gebiete",
+              "Fünf regionale Hauptbanner"
             ],
             [
               "Mitgliederstärke",
@@ -211,463 +219,266 @@
           }
         },
         {
-          "pageTitle": "V. — Bürokratie · Kasse, Verträge & Gildenhäuser",
-          "hierarchyPage": true,
+          "pageTitle": "V. — Gildenrat, Verwaltung & Fachrollen",
+          "rankDirectoryPage": true,
           "commentSequence": [],
-          "hierarchy": {
-            "layoutMode": "vertical",
-            "treeDisplayMode": "tabs",
-            "cardFontScale": 100,
-            "portraitScale": 50,
-            "chartScale": 90,
-            "eyebrow": "Windreiter · Gildenordnung",
-            "subtitle": "Bürokratie · Kasse, Verträge & Gildenhäuser",
-            "centerLabel": "Windreiter",
-            "emblem": "../Fraktionen/assets/emblems/gilden/windreiter.webp",
-            "sideImage": "../Fraktionen/assets/emblems/gilden/windreiter.webp",
-            "organizationTitle": "Die Windreiter",
-            "motto": "Ehre · Pflichtgefühl · Loyalität",
-            "description": "<p>Die Verwaltung hält die weit verstreuten Banner arbeitsfähig. Der Obergildenkämmerer ist dem Gildenoberhaupt unterstellt, besitzt aber erheblichen eigenen administrativen Einfluss. Örtlich führt der Zerberus das Gildenhaus und wird von Kämmerern unterstützt.</p>",
-            "detailsTitle": "Zuständigkeit",
-            "details": [],
-            "chartTitle": "Bürokratie · Kasse, Verträge & Gildenhäuser",
-            "chartIntro": "Rang, Aufgabe und Zugehörigkeit werden getrennt gelesen. Personenbesetzungen bleiben offen.",
-            "trees": [
+          "rankDirectory": {
+            "title": "Gildenrat, Verwaltung & Fachrollen",
+            "introduction": "Die Zentrale in der Blutstadt auf Lothir ist nach Art eines gräflichen oder königlichen Rates aufgebaut. Auch die Hauptbanner verfügen über einen eigenen Rat. Die folgenden Zuständigkeiten orientieren sich am Aufbau der Schwarzfische.",
+            "layout": "list",
+            "groups": [
               {
-                "id": "verwaltung",
-                "parentTreeId": "",
-                "label": "Gildenverwaltung",
-                "levels": [
-                  {
-                    "label": "Gesamtverantwortung",
-                    "nodes": [
-                      {
-                        "title": "Gildenoberhaupt",
-                        "text": "Trägt die Gesamtverantwortung; die Verwaltung besitzt einen eigenen Aufgabenbereich.",
-                        "subtitle": "Überliefertes Amt · Besetzung offen",
-                        "portrait": "../Fraktionen/assets/emblems/gilden/windreiter.webp"
-                      }
-                    ]
-                  },
-                  {
-                    "label": "Gildenweite Verwaltung",
-                    "nodes": [
-                      {
-                        "title": "Obergildenkämmerer",
-                        "text": "Verantwortet den administrativen Zusammenhang von Kasse, Verträgen und Gildenhäusern. Sein Einfluss begrenzt die alleinige Macht des Gildenoberhaupts.",
-                        "subtitle": "Überliefertes Amt · Besetzung offen",
-                        "portrait": "../IconOrdner/Organisationsicons/Administration.png"
-                      }
-                    ]
-                  },
-                  {
-                    "label": "Örtliche Leitung",
-                    "nodes": [
-                      {
-                        "title": "Zerberus",
-                        "text": "<p><i>Ein hochrangiger Offizier, dem die <b>Verwaltung eines Gildenhauses</b> in einer Stadt anvertraut wurde. Er fungiert als <b>lokaler Repräsentant der Windreiter</b> und hat die Aufsicht über alle Mitglieder, die dort stationiert sind. Ihm unterstehen mehrere <b>Kämmerer</b>, die ihn bei seinen administrativen Pflichten unterstützen.</i></p>",
-                        "subtitle": "Überliefertes Amt · Besetzung offen",
-                        "portrait": "../IconOrdner/Organisationsicons/Administration.png"
-                      }
-                    ]
-                  },
-                  {
-                    "label": "Laufende Verwaltung",
-                    "nodes": [
-                      {
-                        "title": "Kämmerer",
-                        "text": "Unterstützen den Zerberus bei Verwaltung, Abrechnung und örtlichen Verpflichtungen.",
-                        "subtitle": "Überliefertes Amt · Besetzung offen",
-                        "portrait": "../IconOrdner/Organisationsicons/Administration.png"
-                      }
-                    ]
-                  }
-                ]
+                "id": "rat",
+                "title": "Zentraler Gildenrat",
+                "description": "Gildenweite Entscheidungen und gemeinsame Angelegenheiten."
               },
               {
-                "id": "aufgaben",
-                "parentTreeId": "verwaltung",
-                "label": "Verwaltungsaufgaben",
-                "levels": [
-                  {
-                    "label": "Verantwortliche Stelle",
-                    "nodes": [
-                      {
-                        "title": "Kämmerer des Gildenhauses",
-                        "text": "Arbeiten im Auftrag des Zerberus und halten Vereinbarungen nachvollziehbar fest.",
-                        "subtitle": "Überliefertes Amt · Besetzung offen",
-                        "portrait": "../IconOrdner/Organisationsicons/Administration.png"
-                      }
-                    ]
-                  },
-                  {
-                    "label": "Aufgabenteilung",
-                    "nodes": [
-                      {
-                        "title": "Verträge & Vermittlung",
-                        "text": "Auftrag, Dauer, Sold, Umfang und Auftraggeber festhalten; Aushänge pflegen und passende Kräfte vermitteln.",
-                        "subtitle": "Ausgearbeiteter Aufgabenbereich",
-                        "portrait": "../IconOrdner/Organisationsicons/Administration.png"
-                      },
-                      {
-                        "title": "Sold & Versorgung",
-                        "text": "Soldlisten, Vorräte, Ausrüstung und Ablösungen abrechnen; Engpässe früh melden.",
-                        "subtitle": "Ausgearbeiteter Aufgabenbereich",
-                        "portrait": "../IconOrdner/Organisationsicons/Administration.png"
-                      },
-                      {
-                        "title": "Register & Berichte",
-                        "text": "Mitglieder, Zugehörigkeiten, Aufträge und Rückmeldungen führen; Berichte an die zuständige Führung weitergeben.",
-                        "subtitle": "Ausgearbeiteter Aufgabenbereich",
-                        "portrait": "../IconOrdner/Organisationsicons/Administration.png"
-                      }
-                    ]
-                  }
-                ]
+                "id": "aemter",
+                "title": "Rat eines Hauptbanners",
+                "description": "Beispielhafte Amtsteilung nach dem Vorbild der Schwarzfische auf Estryll."
+              },
+              {
+                "id": "fachrollen",
+                "title": "Fachrollen innerhalb eines Verbandes",
+                "description": "Ein Mitglied kann eine Fachrolle unabhängig von seinem militärischen Rang ausüben."
               }
             ],
-            "levels": [
+            "ranks": [
               {
-                "label": "Gesamtverantwortung",
-                "nodes": [
-                  {
-                    "title": "Gildenoberhaupt",
-                    "text": "Trägt die Gesamtverantwortung; die Verwaltung besitzt einen eigenen Aufgabenbereich.",
-                    "subtitle": "Überliefertes Amt · Besetzung offen",
-                    "portrait": "../Fraktionen/assets/emblems/gilden/windreiter.webp"
-                  }
-                ]
+                "id": "rat-koordination",
+                "groupId": "rat",
+                "parentId": "",
+                "title": "Innere Verwaltung",
+                "icon": "./public/assets/windreiter/hierarchy-icons/gildenrat-v1.png",
+                "description": "Koordiniert die Arbeit des Rates, der Amtsstuben und der regionalen Verwaltungen."
               },
               {
-                "label": "Gildenweite Verwaltung",
-                "nodes": [
-                  {
-                    "title": "Obergildenkämmerer",
-                    "text": "Verantwortet den administrativen Zusammenhang von Kasse, Verträgen und Gildenhäusern. Sein Einfluss begrenzt die alleinige Macht des Gildenoberhaupts.",
-                    "subtitle": "Überliefertes Amt · Besetzung offen",
-                    "portrait": "../IconOrdner/Organisationsicons/Administration.png"
-                  }
-                ]
+                "id": "rat-kasse",
+                "groupId": "rat",
+                "parentId": "",
+                "title": "Kasse und Verträge",
+                "icon": "./public/assets/windreiter/hierarchy-icons/kasse-v1.png",
+                "description": "Betreut gemeinsame Kassenangelegenheiten, Vertragsgrundsätze und größere Verpflichtungen der Gilde."
               },
               {
-                "label": "Örtliche Leitung",
-                "nodes": [
-                  {
-                    "title": "Zerberus",
-                    "text": "<p><i>Ein hochrangiger Offizier, dem die <b>Verwaltung eines Gildenhauses</b> in einer Stadt anvertraut wurde. Er fungiert als <b>lokaler Repräsentant der Windreiter</b> und hat die Aufsicht über alle Mitglieder, die dort stationiert sind. Ihm unterstehen mehrere <b>Kämmerer</b>, die ihn bei seinen administrativen Pflichten unterstützen.</i></p>",
-                    "subtitle": "Überliefertes Amt · Besetzung offen",
-                    "portrait": "../IconOrdner/Organisationsicons/Administration.png"
-                  }
-                ]
+                "id": "rat-recht",
+                "groupId": "rat",
+                "parentId": "",
+                "title": "Gildenrecht",
+                "icon": "./public/assets/windreiter/hierarchy-icons/recht-v1.png",
+                "description": "Befasst sich mit internen Regeln, Beschwerden und Streitfragen, die mehrere Verbände betreffen."
               },
               {
-                "label": "Laufende Verwaltung",
-                "nodes": [
-                  {
-                    "title": "Kämmerer",
-                    "text": "Unterstützen den Zerberus bei Verwaltung, Abrechnung und örtlichen Verpflichtungen.",
-                    "subtitle": "Überliefertes Amt · Besetzung offen",
-                    "portrait": "../IconOrdner/Organisationsicons/Administration.png"
-                  }
-                ]
+                "id": "rat-verbindungen",
+                "groupId": "rat",
+                "parentId": "",
+                "title": "Außenbeziehungen und Nachrichten",
+                "icon": "./public/assets/windreiter/hierarchy-icons/aussenbeziehungen-v1.png",
+                "description": "Hält Verbindung zu den Hauptbannern und stimmt gildenweite Angelegenheiten mit externen Partnern ab."
+              },
+              {
+                "id": "region-amt",
+                "groupId": "aemter",
+                "parentId": "",
+                "title": "Seneschall und gemeinsame Amtsstube",
+                "icon": "./public/assets/windreiter/hierarchy-icons/seneschall-v1.png",
+                "description": "Halten inneren Dienst, Fachämter und Standortverwaltungen zusammen. Bei den Schwarzfischen führt der Gildenvogt die gemeinsame Amtsstube."
+              },
+              {
+                "id": "region-kanzlei",
+                "groupId": "aemter",
+                "parentId": "",
+                "title": "Kämmerei und Vertragskanzlei",
+                "icon": "./public/assets/windreiter/hierarchy-icons/kanzlei-v1.png",
+                "description": "Kümmern sich um Kasse, Sold und Verträge und halten die Verpflichtungen des Hauptbanners fest."
+              },
+              {
+                "id": "region-recht",
+                "groupId": "aemter",
+                "parentId": "",
+                "title": "Recht und Ordnung",
+                "icon": "./public/assets/windreiter/hierarchy-icons/recht-v1.png",
+                "description": "Betreuen Beschwerden und die innere Ordnung des Verbandes und legen Grundsatzfragen dem Rat vor."
+              },
+              {
+                "id": "region-militaer",
+                "groupId": "aemter",
+                "parentId": "",
+                "title": "Militär und Versorgung",
+                "icon": "./public/assets/windreiter/hierarchy-icons/versorgung-v1.png",
+                "description": "Stimmen die Einsätze mit den örtlichen Führungen ab. Zeugmeisterei, Quartiermeisterei und Ausbildung halten Trupps und Standorte dienstbereit."
+              },
+              {
+                "id": "rolle-heiler",
+                "groupId": "fachrollen",
+                "parentId": "",
+                "title": "Heiler",
+                "icon": "./public/assets/windreiter/hierarchy-icons/heiler-v1.png",
+                "description": "Versorgen Verletzte und Erkrankte und achten auf Heilmittel, Verbände und Erholung."
+              },
+              {
+                "id": "rolle-kleriker",
+                "groupId": "fachrollen",
+                "parentId": "",
+                "title": "Kleriker",
+                "icon": "./public/assets/windreiter/hierarchy-icons/kleriker-v1.png",
+                "description": "Begleiten geistliche Anliegen, Eide und Totengedenken."
+              },
+              {
+                "id": "rolle-kundschafter",
+                "groupId": "fachrollen",
+                "parentId": "",
+                "title": "Kundschafter",
+                "icon": "./public/assets/windreiter/hierarchy-icons/kundschafter-v1.png",
+                "description": "Erkunden Wege und Gelände und melden Beobachtungen an die zuständige Führung."
               }
             ],
-            "footerNote": "Obergildenkämmerer, Zerberus und Kämmerer sind belegt. Die Aufgabenteilung erläutert ihre Arbeit; sie schafft keine zusätzlichen Dienstgrade."
+            "footer": "Amtsträger übernehmen Verwaltungsaufgaben. Militärische Dienstgrade richten sich nach der Rangordnung der Gilde."
           }
         },
         {
-          "pageTitle": "VI. — Führungsränge & Rollen",
-          "hierarchyPage": true,
+          "pageTitle": "VI. — Gildenführung & Oberkommando",
+          "rankDirectoryPage": true,
           "commentSequence": [],
-          "hierarchy": {
-            "layoutMode": "vertical",
-            "treeDisplayMode": "tabs",
-            "cardFontScale": 100,
-            "portraitScale": 50,
-            "chartScale": 90,
-            "eyebrow": "Windreiter · Gildenordnung",
-            "subtitle": "Führungsränge & Rollen",
-            "centerLabel": "Windreiter",
-            "emblem": "../Fraktionen/assets/emblems/gilden/windreiter.webp",
-            "sideImage": "../Fraktionen/assets/emblems/gilden/windreiter.webp",
-            "organizationTitle": "Die Windreiter",
-            "motto": "Ehre · Pflichtgefühl · Loyalität",
-            "description": "<p>Die fünf Kommandanten werden in der Überlieferung auch Hauptmänner genannt. Bannerführer führen die einzelnen Banden; Champions sind persönliche Vertrauensstellen. Ein Haudegen ist ein verdientes ehemaliges Führungsmitglied und kein zusätzlicher Kommandant.</p>",
-            "detailsTitle": "Zuständigkeit",
-            "details": [],
-            "chartTitle": "Führungsränge & Rollen",
-            "chartIntro": "Rang, Aufgabe und Zugehörigkeit werden getrennt gelesen. Personenbesetzungen bleiben offen.",
-            "trees": [
+          "rankDirectory": {
+            "title": "Gildenführung & Oberkommando",
+            "introduction": "Die Windreiter gehören zu den größten Söldnergilden Alerias. Von der Blutstadt aus leitet die Gildenführung ein weltweites Netz aus Hauptbannern, kleineren Verbänden und Niederlassungen.",
+            "layout": "hierarchy",
+            "groups": [],
+            "ranks": [
               {
-                "id": "fuehrung",
-                "parentTreeId": "",
-                "label": "Führung",
-                "levels": [
-                  {
-                    "label": "Gildenspitze",
-                    "nodes": [
-                      {
-                        "title": "Gildenoberhaupt",
-                        "text": "<p><i>Der höchste Rang innerhalb der Windreiter. Er wird von einem der fünf Hauptmänner gewählt, wobei alle Mitglieder ab dem Rang eines <b>Beschützers</b> wahlberechtigt sind. Der Gildenmeister besitzt jedoch keine uneingeschränkte Macht – er teilt sich seinen Einfluss mit dem <b>Obergildenkämmerer</b>, der ihm zwar unterstellt ist, aber erheblichen administrativen Einfluss ausübt.</i></p>",
-                        "subtitle": "Überliefertes Amt · Besetzung offen",
-                        "portrait": "../Fraktionen/assets/emblems/gilden/windreiter.webp"
-                      }
-                    ]
-                  },
-                  {
-                    "label": "Fünf Hauptbanner",
-                    "nodes": [
-                      {
-                        "title": "Kommandant / Hauptmann",
-                        "text": "<p><i>Ein Kommandant ist das ranghöchste militärische Oberhaupt innerhalb einer Region oder eines Kontinents. Er verwaltet ein ganzes Banner und ist für militärische Entscheidungen, Einsätze und die strategische Ausrichtung seiner Truppen zuständig. Aktuell gibt es <b>fünf Kommandanten</b>, von denen jeder für einen Kontinent verantwortlich ist, mit Ausnahme von <b>Aldervan</b>, das in Nord und Süd unterteilt ist.</i></p>",
-                        "subtitle": "Überliefertes Amt · Besetzung offen",
-                        "portrait": "../IconOrdner/Organisationsicons/Militär.png"
-                      }
-                    ]
-                  },
-                  {
-                    "label": "Banden & einzelne Banner",
-                    "nodes": [
-                      {
-                        "title": "Bannerführer",
-                        "text": "<p><i>Der Anführer einer <b>Windreiter-Bande</b>. Er ist für die taktische Führung und den operativen Einsatz seines Banners verantwortlich. Bannerführer können sowohl sesshafte als auch umherziehende Truppen kommandieren.</i></p>",
-                        "subtitle": "Überliefertes Amt · Besetzung offen",
-                        "portrait": "../IconOrdner/Organisationsicons/Militär.png"
-                      }
-                    ]
-                  }
-                ]
+                "id": "gildenfuehrung",
+                "groupId": "",
+                "parentId": "",
+                "title": "Gildenführung · Blutstadt",
+                "icon": "./public/assets/windreiter/hierarchy-icons/gildenfuehrung-v1.png",
+                "description": "Die Zentrale auf Lothir verbindet die Leitung der Gesamtgilde mit einem Rat nach höfischem Vorbild."
               },
               {
-                "id": "vertrauen",
-                "parentTreeId": "fuehrung",
-                "label": "Champions & Stellvertretung",
-                "levels": [
-                  {
-                    "label": "Persönliche Bindung",
-                    "nodes": [
-                      {
-                        "title": "Hauptmann oder Bannerführer",
-                        "text": "Jedem dieser Führenden sind zwei persönliche Champions unmittelbar zugeordnet.",
-                        "subtitle": "Überliefertes Amt · Besetzung offen",
-                        "portrait": "../IconOrdner/Organisationsicons/Militär.png"
-                      }
-                    ]
-                  },
-                  {
-                    "label": "Zwei Champions",
-                    "nodes": [
-                      {
-                        "title": "Rechte Hand",
-                        "text": "<p><i>Jeder Hauptmann und Bannerführer hat zwei persönliche Champions, die ihm direkt unterstehen. Sie fungieren als <b>persönliche Leibwache</b> und übernehmen wichtige militärische Aufgaben. Diese beiden Krieger sind als <b>Rechte &amp; Linke Hand</b> des Kommandanten bekannt.</i></p>",
-                        "subtitle": "Champion · persönliche Vertrauensrolle",
-                        "portrait": "../IconOrdner/Organisationsicons/Militär.png"
-                      },
-                      {
-                        "title": "Linke Hand",
-                        "text": "Zweiter persönlicher Champion: Leibschutz, Beratung, Stellvertretung und besondere militärische Aufträge im unmittelbaren Dienst des Führenden.",
-                        "subtitle": "Champion · persönliche Vertrauensrolle",
-                        "portrait": "../IconOrdner/Organisationsicons/Militär.png"
-                      }
-                    ]
-                  }
-                ]
+                "id": "gildenrat",
+                "groupId": "",
+                "parentId": "gildenfuehrung",
+                "title": "Gildenrat",
+                "icon": "./public/assets/windreiter/hierarchy-icons/gildenrat-v1.png",
+                "description": "Betreut Verwaltung, Kasse, Verträge, Recht und weitere Aufgaben der Gesamtgilde."
               },
               {
-                "id": "veteranen",
-                "parentTreeId": "fuehrung",
-                "label": "Verdiente ehemalige Führung",
-                "levels": [
-                  {
-                    "label": "Sonderrang",
-                    "nodes": [
-                      {
-                        "title": "Haudegen",
-                        "text": "<p><i>Ein <b>Sonderrang</b> für verdiente Windreiter, die in der Vergangenheit als <b>Hauptmänner, Bannerführer oder Leutnants</b> dienten, sich aber nun aus aktiven Führungspositionen zurückgezogen haben. Diese erfahrenen Veteranen übernehmen oft <b>verwaltungs- oder ausbildungsbezogene</b> Rollen und fungieren als <b>Mentoren für jüngere Krieger</b>. Ein ehemaliger Hauptmann könnte beispielsweise als <b>Ausbilder oder strategischer Berater</b> innerhalb der Gilde weiter agieren.</i></p>",
-                        "subtitle": "Überlieferter Sonderrang",
-                        "portrait": "../IconOrdner/Organisationsicons/Militär.png"
-                      }
-                    ]
-                  },
-                  {
-                    "label": "Mögliche Aufgaben",
-                    "nodes": [
-                      {
-                        "title": "Ausbildung & Beratung",
-                        "text": "Erfahrung an jüngere Mitglieder weitergeben oder bei Verwaltungs- und Strategiefragen unterstützen. Ein konkreter Auftrag bestimmt die Verantwortung.",
-                        "subtitle": "Rollen eines Haudegens",
-                        "portrait": "../IconOrdner/Organisationsicons/Administration.png"
-                      }
-                    ]
-                  }
-                ]
+                "id": "oberkommando",
+                "groupId": "",
+                "parentId": "gildenfuehrung",
+                "title": "Kettensprenger · Oberkommando",
+                "icon": "./public/assets/windreiter/references/hYDXEHa.png",
+                "description": "Das Oberkommando der Windreiter agiert weltweit. Die Blutstadt liegt auf Lothir, daher ist Lothir sein Hauptbereich. Die regionale Führung Lothirs liegt beim dortigen Hauptbanner."
+              },
+              {
+                "id": "hauptbanner",
+                "groupId": "",
+                "parentId": "oberkommando",
+                "title": "Kommandanten der Hauptbanner",
+                "icon": "./public/assets/windreiter/hierarchy-icons/gebietskommandant-v1.png",
+                "description": "Führen die fünf Gebiete Estryll, Lothir, Aldervan Nord, Aldervan Süd und Tirnara. Jedes Hauptbanner führt einen eigenen Rat und koordiniert Besitz, Standorte und unterstellte Verbände."
+              },
+              {
+                "id": "banner",
+                "groupId": "",
+                "parentId": "hauptbanner",
+                "title": "Kleinere Banner und Banden",
+                "icon": "./public/assets/windreiter/hierarchy-icons/kleinbanner-v1.png",
+                "description": "Unterstehen dem zuständigen Hauptbanner. Größere Banden führen eigene Verwaltungen und kleinere Verbände. Kleinere Banner arbeiten mit einer entsprechend kleinen Verwaltung."
+              },
+              {
+                "id": "staffeln",
+                "groupId": "",
+                "parentId": "banner",
+                "title": "Staffeln und Trupps",
+                "icon": "./public/assets/windreiter/hierarchy-icons/staffel-v1.png",
+                "description": "Übernehmen Aufgaben innerhalb eines Banners oder einer Bande. Eine gewachsene Staffel oder ein Trupp kann als eigenes Banner anerkannt werden und eine eigene Struktur aufbauen."
               }
             ],
-            "levels": [
-              {
-                "label": "Gildenspitze",
-                "nodes": [
-                  {
-                    "title": "Gildenoberhaupt",
-                    "text": "<p><i>Der höchste Rang innerhalb der Windreiter. Er wird von einem der fünf Hauptmänner gewählt, wobei alle Mitglieder ab dem Rang eines <b>Beschützers</b> wahlberechtigt sind. Der Gildenmeister besitzt jedoch keine uneingeschränkte Macht – er teilt sich seinen Einfluss mit dem <b>Obergildenkämmerer</b>, der ihm zwar unterstellt ist, aber erheblichen administrativen Einfluss ausübt.</i></p>",
-                    "subtitle": "Überliefertes Amt · Besetzung offen",
-                    "portrait": "../Fraktionen/assets/emblems/gilden/windreiter.webp"
-                  }
-                ]
-              },
-              {
-                "label": "Fünf Hauptbanner",
-                "nodes": [
-                  {
-                    "title": "Kommandant / Hauptmann",
-                    "text": "<p><i>Ein Kommandant ist das ranghöchste militärische Oberhaupt innerhalb einer Region oder eines Kontinents. Er verwaltet ein ganzes Banner und ist für militärische Entscheidungen, Einsätze und die strategische Ausrichtung seiner Truppen zuständig. Aktuell gibt es <b>fünf Kommandanten</b>, von denen jeder für einen Kontinent verantwortlich ist, mit Ausnahme von <b>Aldervan</b>, das in Nord und Süd unterteilt ist.</i></p>",
-                    "subtitle": "Überliefertes Amt · Besetzung offen",
-                    "portrait": "../IconOrdner/Organisationsicons/Militär.png"
-                  }
-                ]
-              },
-              {
-                "label": "Banden & einzelne Banner",
-                "nodes": [
-                  {
-                    "title": "Bannerführer",
-                    "text": "<p><i>Der Anführer einer <b>Windreiter-Bande</b>. Er ist für die taktische Führung und den operativen Einsatz seines Banners verantwortlich. Bannerführer können sowohl sesshafte als auch umherziehende Truppen kommandieren.</i></p>",
-                    "subtitle": "Überliefertes Amt · Besetzung offen",
-                    "portrait": "../IconOrdner/Organisationsicons/Militär.png"
-                  }
-                ]
-              }
-            ],
-            "footerNote": "Wahlberechtigt sind Mitglieder ab Beschützer. Die Vorlage beschreibt den genauen Wahlgang uneindeutig; hier wird keine zusätzliche Wahlordnung festgelegt. Leutnants werden historisch genannt, aber nicht als gesondertes aktuelles Führungsamt eingeordnet."
+            "footer": ""
           }
         },
         {
-          "pageTitle": "VII. — Klassische Kriegerränge",
-          "hierarchyPage": true,
+          "pageTitle": "VII. — Militärische Dienstgrade",
+          "rankDirectoryPage": true,
           "commentSequence": [],
-          "hierarchy": {
-            "layoutMode": "vertical",
-            "treeDisplayMode": "tabs",
-            "cardFontScale": 100,
-            "portraitScale": 50,
-            "chartScale": 90,
-            "eyebrow": "Windreiter · Gildenordnung",
-            "subtitle": "Klassische Kriegerränge",
-            "centerLabel": "Windreiter",
-            "emblem": "../Fraktionen/assets/emblems/gilden/windreiter.webp",
-            "sideImage": "../Fraktionen/assets/emblems/gilden/windreiter.webp",
-            "organizationTitle": "Die Windreiter",
-            "motto": "Ehre · Pflichtgefühl · Loyalität",
-            "description": "<p>Die reguläre Laufbahn beschreibt Erfahrung und Vertrauen innerhalb der Gilde. Sie verleiht nicht automatisch ein Führungsamt. Der Rang Beschützer und das Wahlrecht ab diesem Rang sind belegt; die übrige Rangfolge ist eine ergänzende Ausarbeitung für das bisher leere Register.</p>",
-            "detailsTitle": "Zuständigkeit",
-            "details": [],
-            "chartTitle": "Klassische Kriegerränge",
-            "chartIntro": "Rang, Aufgabe und Zugehörigkeit werden getrennt gelesen. Personenbesetzungen bleiben offen.",
-            "trees": [
+          "rankDirectory": {
+            "title": "Militärische Dienstgrade",
+            "introduction": "Die Pyramide zeigt die militärische Rangordnung. Die Linke und die Rechte Hand stehen auf der Stufe eines Hauptmanns und dienen unmittelbar dem Kommandanten.",
+            "layout": "pyramid",
+            "groups": [],
+            "ranks": [
               {
-                "id": "krieger",
-                "parentTreeId": "",
-                "label": "Reguläre Laufbahn",
-                "levels": [
-                  {
-                    "label": "Langjährige Bewährung",
-                    "nodes": [
-                      {
-                        "title": "Veteran",
-                        "text": "Trägt Erfahrung aus vielen Diensten, begleitet schwierige Aufträge und unterstützt die Ausbildung. Wahlberechtigt; kein automatisches Bannerkommando.",
-                        "subtitle": "Ergänzter regulärer Rang",
-                        "portrait": "../IconOrdner/Organisationsicons/Militär.png"
-                      }
-                    ]
-                  },
-                  {
-                    "label": "Vertrauen & Mitbestimmung",
-                    "nodes": [
-                      {
-                        "title": "Beschützer",
-                        "text": "Bewährtes Gildenmitglied. Ab diesem Rang besteht das in der Überlieferung genannte Wahlrecht bei der Bestimmung des Gildenoberhaupts.",
-                        "subtitle": "Überlieferter Rang · Wahlrecht",
-                        "portrait": "../IconOrdner/Organisationsicons/Militär.png"
-                      }
-                    ]
-                  },
-                  {
-                    "label": "Voller Dienst",
-                    "nodes": [
-                      {
-                        "title": "Windreiter",
-                        "text": "Ausgebildeter Söldner im regulären Schutz- und Geleitdienst. Arbeitet unter der zuständigen Einsatzführung oder nimmt im erlaubten Rahmen freie Aufträge an.",
-                        "subtitle": "Ergänzter regulärer Rang",
-                        "portrait": "../IconOrdner/Organisationsicons/Militär.png"
-                      }
-                    ]
-                  },
-                  {
-                    "label": "Aufnahme & Ausbildung",
-                    "nodes": [
-                      {
-                        "title": "Rekrut",
-                        "text": "Lernt Wachwechsel, Ausrüstungspflege, Gildengepflogenheiten und verlässliches Zusammenwirken unter Anleitung erfahrener Mitglieder.",
-                        "subtitle": "Ergänzter regulärer Rang",
-                        "portrait": "../IconOrdner/Organisationsicons/Militär.png"
-                      }
-                    ]
-                  }
-                ]
+                "id": "gildenspitze",
+                "groupId": "",
+                "parentId": "",
+                "title": "Gildenoberhaupt und Oberkommandant",
+                "icon": "./public/assets/windreiter/hierarchy-icons/gildenspitze-v1.png",
+                "description": "Die Spitze der Gesamtgilde und des militärischen Oberkommandos. Die Kettensprenger bilden das weltweit tätige Oberkommando."
+              },
+              {
+                "id": "kommandant",
+                "groupId": "",
+                "parentId": "gildenspitze",
+                "title": "Kommandant eines Gebiets",
+                "icon": "./public/assets/windreiter/hierarchy-icons/gebietskommandant-v1.png",
+                "description": "Führt ein Hauptbanner und trägt die militärische Verantwortung für ein Gebiet samt dessen Standorten, Besitz und unterstellten Verbänden."
+              },
+              {
+                "id": "hauptmann",
+                "groupId": "",
+                "parentId": "kommandant",
+                "title": "Hauptmann",
+                "icon": "./public/assets/windreiter/hierarchy-icons/hauptmann-v1.png",
+                "description": "Leitet eine größere Bande mit eigener Verwaltung. Ihm können kleinere Banner, Staffeln oder Unterbanden zugeordnet sein."
+              },
+              {
+                "id": "haende",
+                "groupId": "",
+                "parentId": "kommandant",
+                "title": "Linke und Rechte Hand",
+                "icon": "./public/assets/windreiter/hierarchy-icons/linke-rechte-hand-v1.png",
+                "description": "Zwei Vertrauensstellungen auf der Stufe eines Hauptmanns. Beide dienen direkt dem Kommandanten und führen kein eigenes Banner."
+              },
+              {
+                "id": "bannerfuehrer",
+                "groupId": "",
+                "parentId": "hauptmann",
+                "title": "Bannerführer",
+                "icon": "./public/assets/windreiter/hierarchy-icons/bannerfuehrer-v1.png",
+                "description": "Führt ein kleines Banner mit eigener, kleiner Verwaltungsstruktur."
+              },
+              {
+                "id": "kernmitglied",
+                "groupId": "",
+                "parentId": "bannerfuehrer",
+                "title": "Kernmitglied",
+                "icon": "./public/assets/windreiter/hierarchy-icons/kernmitglied-v1.png",
+                "description": "Unteroffizier beziehungsweise Leutnant im engeren Kreis eines Verbandes. Kernmitglieder dürfen Staffeln anführen."
+              },
+              {
+                "id": "windreiter",
+                "groupId": "",
+                "parentId": "kernmitglied",
+                "title": "Windreiter",
+                "icon": "./public/assets/windreiter/hierarchy-icons/windreiter-v1.png",
+                "description": "Reguläres Mitglied der Gilde. Windreiter leisten Dienst in ihrem Verband oder übernehmen als registrierte freie Mitglieder eigene Aufträge."
+              },
+              {
+                "id": "rekrut",
+                "groupId": "",
+                "parentId": "windreiter",
+                "title": "Rekrut",
+                "icon": "./public/assets/windreiter/hierarchy-icons/rekrut-v1.png",
+                "description": "Steht am Anfang des Dienstes und lernt Gildenordnung und grundlegende Aufgaben."
               }
             ],
-            "levels": [
-              {
-                "label": "Langjährige Bewährung",
-                "nodes": [
-                  {
-                    "title": "Veteran",
-                    "text": "Trägt Erfahrung aus vielen Diensten, begleitet schwierige Aufträge und unterstützt die Ausbildung. Wahlberechtigt; kein automatisches Bannerkommando.",
-                    "subtitle": "Ergänzter regulärer Rang",
-                    "portrait": "../IconOrdner/Organisationsicons/Militär.png"
-                  }
-                ]
-              },
-              {
-                "label": "Vertrauen & Mitbestimmung",
-                "nodes": [
-                  {
-                    "title": "Beschützer",
-                    "text": "Bewährtes Gildenmitglied. Ab diesem Rang besteht das in der Überlieferung genannte Wahlrecht bei der Bestimmung des Gildenoberhaupts.",
-                    "subtitle": "Überlieferter Rang · Wahlrecht",
-                    "portrait": "../IconOrdner/Organisationsicons/Militär.png"
-                  }
-                ]
-              },
-              {
-                "label": "Voller Dienst",
-                "nodes": [
-                  {
-                    "title": "Windreiter",
-                    "text": "Ausgebildeter Söldner im regulären Schutz- und Geleitdienst. Arbeitet unter der zuständigen Einsatzführung oder nimmt im erlaubten Rahmen freie Aufträge an.",
-                    "subtitle": "Ergänzter regulärer Rang",
-                    "portrait": "../IconOrdner/Organisationsicons/Militär.png"
-                  }
-                ]
-              },
-              {
-                "label": "Aufnahme & Ausbildung",
-                "nodes": [
-                  {
-                    "title": "Rekrut",
-                    "text": "Lernt Wachwechsel, Ausrüstungspflege, Gildengepflogenheiten und verlässliches Zusammenwirken unter Anleitung erfahrener Mitglieder.",
-                    "subtitle": "Ergänzter regulärer Rang",
-                    "portrait": "../IconOrdner/Organisationsicons/Militär.png"
-                  }
-                ]
-              }
-            ],
-            "footerNote": "Ergänzender Rangentwurf: Rekrut → Windreiter → Beschützer → Veteran. Haudegen bleibt ein Sonderrang ehemaliger Führung; Champion, Zerberus und Bannerführer bleiben eigene Rollen."
+            "footer": "Heiler, Kleriker und Kundschafter sind Fachrollen. Verwaltungsämter folgen ihren jeweiligen Zuständigkeiten."
           }
         },
         {
-          "pageTitle": "VIII. — Standorte · Kerntrupp, Wache & wanderndes Banner",
-          "description": "<p>Die <b>Windreiter</b> sind eine vielschichtig organisierte Söldnergilde, deren Struktur sich um die <b>Banner</b> dreht – militärische Einheiten mit klarer Führung und territorialer Verwaltung. Diese Banner variieren in ihrer Größe und ihrem Einfluss, je nachdem, ob sie an einem festen Standort operieren oder als umherziehende Kriegertruppen agieren.</p>\n<p>An der Spitze der Windreiter stehen die <b>fünf Hauptmänner</b>, von denen jeder für einen ganzen Kontinent verantwortlich ist. Jeder Hauptmann verfügt über ein eigenes <b>Banner</b>, das aus zwei wesentlichen Bestandteilen besteht:</p>\n<p><b>Der Kerntrupp</b> – Die persönliche Elite des Hauptmanns, bestehend aus erfahrenen und kampferprobten Söldnern.</p>\n<p><b>Die regulären Krieger</b> – Diese sind auf die <b>Besitztümer des Banners</b> verteilt, darunter <b>Burgen, Vorposten und feste Standorte</b> in Städten oder strategisch wichtigen Regionen.</p>\n<p>Zur Verwaltung dieses weitläufigen Netzwerks stehen den Hauptmännern mehrere <b>Zerberus</b> zur Seite. Diese fungieren als Verwalter und Administratoren, die über einzelne Festungen, Standorte oder Vorposten wachen und sicherstellen, dass das Banner effizient funktioniert.</p>\n<p><b>Die Linke &amp; Rechte Hand</b> – Zwei besonders vertrauenswürdige Offiziere, die als Berater und Stellvertreter des Hauptmanns fungieren.</p>\n<p><b>Hochrangige Windreiter</b> – Veteranen, die meist als <b>freie Krieger</b> agieren, aber jederzeit dem Ruf ihres Hauptmannes folgen, wenn er sie braucht.</p>\n<p>Neben den fünf Hauptbanner der Hauptmänner gibt es eine Vielzahl von <b>regulären Bannern</b>, die in Größe und Struktur variieren:</p>\n<p><b>Kleinere Banner</b> umfassen zwischen <b>20 und 100 Söldner</b>, wobei die genaue Anzahl von der Größe des Standorts abhängt.</p>\n<p><b>Großstadt-Banner</b> können mehrere <b>hundert Krieger</b> stellen, da sie eine höhere Nachfrage nach Schutz- und Söldnerdiensten bedienen.</p>\n<p><b>Dorf-Banner</b> sind wesentlich kleiner, oft nur mit <b>7 bis 10 Söldnern</b> besetzt, um grundlegende Sicherheit zu gewährleisten.</p>\n<p>Zusätzlich gibt es <b>umherziehende Banner</b>, die nicht an einen festen Standort gebunden sind. Diese Einheiten bewegen sich je nach Bedarf durch das Land und operieren oft in einem bestimmten Gebiet, etwa innerhalb einer <b>Baronie oder Grafschaft</b>.</p>\n<p>Da sie keine festen Burgen oder Stützpunkte besitzen, variiert ihre Größe stark – von <b>kleinen, eingeschworenen Gruppen</b> bis hin zu <b>großen Söldnerkontingenten</b>, die temporär für Auftraggeber arbeiten.</p>\n<p>Diese Struktur macht die Windreiter zu einer äußerst <b>flexiblen und anpassungsfähigen Kriegerorganisation</b>, die sich je nach Lage und Bedarf organisieren kann – sei es als fester Bestandteil einer Stadt oder als umherziehende Kriegertruppe.</p>",
+          "pageTitle": "VIII. — Standorte · Banner, Niederlassungen & Freie",
+          "description": "<p>Die Windreiter sind weltweit vertreten. Ihre Zentrale sitzt in der Blutstadt auf Lothir. Von dort agieren die Kettensprenger als weltweites Oberkommando. Für die regionale Führung Lothirs ist das dortige Hauptbanner zuständig.</p>\n<p>Ein kleineres Banner kann ohne festen Sitz durch sein Gebiet ziehen oder sich etwa auf einer Burg niederlassen. Größere Banden unterhalten mehrere Standorte, Staffeln und Unterbanden. Wächst eine Staffel oder ein Trupp zu einem eigenen Banner heran, kann der Verband seine eigene Verwaltung aufbauen.</p>\n<p>Standardniederlassungen sind administrative Anlaufstellen der Gilde. Beamte und Verwalter führen Register, nehmen Anfragen entgegen und vermitteln sie an geeignete Banner oder Banden. Lässt sich ein Banner am Ort nieder, kann sich die Verwaltung diesem angliedern.</p>\n<p><strong>Nesseltal als fiktives Beispiel.</strong> Im örtlichen Windreiterbüro arbeiten Beamte und Verwalter. Ein Händler bittet dort um Geleitschutz. Die Amtsstube fragt bei einem passenden Verband an. Wenn ein Banner später in Nesseltal Fuß fasst, gliedert sich die Verwaltung diesem Banner an.</p>\n<p><strong>Freiberufliche Windreiter.</strong> Die sogenannten Lone Wolves bleiben als Mitglieder registriert und gehören keinem Banner an. Sie reisen selbstständig, nehmen eigene Aufträge an und können etwa mit Händlern direkt Verträge schließen.</p>",
           "image": "./public/assets/windreiter/windreiter-gildenhaus.png",
           "imageFit": "contain",
           "imagePosition": "center",
@@ -676,289 +487,121 @@
           "commentSequence": []
         },
         {
-          "pageTitle": "IX. — Banner & Unterbanden",
-          "hierarchyPage": true,
+          "pageTitle": "IX. — Hauptbanner, Unterbanden & Niederlassungen",
+          "rankDirectoryPage": true,
           "commentSequence": [],
-          "hierarchy": {
-            "layoutMode": "vertical",
-            "treeDisplayMode": "tabs",
-            "cardFontScale": 100,
-            "portraitScale": 50,
-            "chartScale": 90,
-            "eyebrow": "Windreiter · Gildenordnung",
-            "subtitle": "Banner & Unterbanden",
-            "centerLabel": "Windreiter",
-            "emblem": "../Fraktionen/assets/emblems/gilden/windreiter.webp",
-            "sideImage": "../Fraktionen/assets/emblems/gilden/windreiter.webp",
-            "organizationTitle": "Die Windreiter",
-            "motto": "Ehre · Pflichtgefühl · Loyalität",
-            "description": "<p><i>Das Banner ist eine Gruppe von Söldnern welche der jeweilige Kommandanten aus auserwählten Kriegern der Windreiter zusammensetzt. Diese ist größer als eine reguläre Bande von Windreitern und die absolute Elite der Gilde. Allerdings gibt es hier auch einen engeren Kreis, der nur aus auserwählten besteht.</i></p><p>\n<i>Eine Bande ist ein kleinerer Söldnerverband der Windreiter welcher von einem sogenannten Bannerführer angeführt wird. Diese Banden gehören meist zu einem Festen Standort innerhalb einer Stadt, allerdings kommt es auch oft vor, dass es sich bei diesen Banden um frei laufende Söldnerverbände handelt, die von Standort zu Standort wandern.</i>\n</p>",
-            "detailsTitle": "Zuständigkeit",
-            "details": [],
-            "chartTitle": "Banner & Unterbanden",
-            "chartIntro": "Rang, Aufgabe und Zugehörigkeit werden getrennt gelesen. Personenbesetzungen bleiben offen.",
-            "trees": [
+          "rankDirectory": {
+            "title": "Hauptbanner, Unterbanden & Niederlassungen",
+            "introduction": "Das Oberkommando, die fünf Gebietsbanner und die örtlichen Anlaufstellen erfüllen unterschiedliche Aufgaben. Aldervan ist wegen seiner Größe in zwei Gebiete geteilt.",
+            "layout": "parallel",
+            "groups": [
               {
-                "id": "hauptbanner",
-                "parentTreeId": "",
-                "label": "Hauptbanner",
-                "levels": [
-                  {
-                    "label": "Anführerbanner · Blutstadt",
-                    "nodes": [
-                      {
-                        "title": "Kettensprenger",
-                        "text": "<p><i>Das Oberkommandanten Banner gehört zur absoluten Elite der Windreiter und setzt sich aus den fähigsten, besten und talentiertesten aller Windreiter zusammen. Meist wird ein Windreiter dieses Banners im laufe seiner Karriere auch sehr wahrscheinlich zu einem Hauptmann oder zumindest einem Zerberus befördert.</i></p>",
-                        "subtitle": "Banner des Oberkommandanten",
-                        "portrait": "./public/assets/windreiter/references/hYDXEHa.png"
-                      }
-                    ]
-                  },
-                  {
-                    "label": "Fünf territoriale Hauptbanner",
-                    "nodes": [
-                      {
-                        "title": "Schwarzfische",
-                        "text": "Zugehörigkeit: Estryll. Besetzungen, Geschichte und Standorte werden in den jeweiligen Verbandsmodulen geführt.",
-                        "subtitle": "Überlieferter Verband",
-                        "portrait": "./public/assets/windreiter/references/xYZyjk3.png"
-                      },
-                      {
-                        "title": "Windkriecher",
-                        "text": "Zugehörigkeit: Lothir. Besetzungen, Geschichte und Standorte werden in den jeweiligen Verbandsmodulen geführt.",
-                        "subtitle": "Überlieferter Verband",
-                        "portrait": "./public/assets/windreiter/references/j7kdWaF.png"
-                      },
-                      {
-                        "title": "Schattenhunde",
-                        "text": "Zugehörigkeit: Tirnara. Besetzungen, Geschichte und Standorte werden in den jeweiligen Verbandsmodulen geführt.",
-                        "subtitle": "Überlieferter Verband",
-                        "portrait": "./public/assets/windreiter/references/iKmfEUQ.png"
-                      },
-                      {
-                        "title": "Nagerlegion",
-                        "text": "Zugehörigkeit: Aldervan Nord. Besetzungen, Geschichte und Standorte werden in den jeweiligen Verbandsmodulen geführt.",
-                        "subtitle": "Überlieferter Verband",
-                        "portrait": "./public/assets/windreiter/references/QAH2omf.png"
-                      },
-                      {
-                        "title": "Blutadler",
-                        "text": "Zugehörigkeit: Aldervan Süd. Besetzungen, Geschichte und Standorte werden in den jeweiligen Verbandsmodulen geführt.",
-                        "subtitle": "Überlieferter Verband",
-                        "portrait": "./public/assets/windreiter/references/sgOHGlu.png"
-                      }
-                    ]
-                  }
-                ]
+                "id": "gebiete",
+                "title": "Gebiete und Hauptbanner",
+                "description": "Jedes Gebiet hat einen Kommandanten und einen Rat für Verwaltung, Militär und Recht."
               },
               {
+                "id": "verbaende",
+                "title": "Banner, Banden und Trupps",
+                "description": "Kleinere Verbände können reisen, einen festen Sitz haben oder weitere Einheiten führen."
+              },
+              {
+                "id": "anlaufstellen",
+                "title": "Niederlassungen und freie Mitglieder",
+                "description": "Das Netz der Gilde reicht über die Standorte der Banner hinaus."
+              }
+            ],
+            "ranks": [
+              {
                 "id": "estryll",
-                "parentTreeId": "hauptbanner",
-                "label": "Estryll · Banden",
-                "levels": [
-                  {
-                    "label": "Hauptbanner",
-                    "nodes": [
-                      {
-                        "title": "Schwarzfische",
-                        "text": "Zugehörigkeit: Estryll. Besetzungen, Geschichte und Standorte werden in den jeweiligen Verbandsmodulen geführt.",
-                        "subtitle": "Überlieferter Verband",
-                        "portrait": "./public/assets/windreiter/references/xYZyjk3.png"
-                      }
-                    ]
-                  },
-                  {
-                    "label": "Banden im regionalen Register",
-                    "nodes": [
-                      {
-                        "title": "Stollenbrüder",
-                        "text": "Zugehörigkeit: Estryll. Besetzungen, Geschichte und Standorte werden in den jeweiligen Verbandsmodulen geführt.",
-                        "subtitle": "Überlieferter Verband",
-                        "portrait": "./public/assets/windreiter/references/sUclfSI.png"
-                      },
-                      {
-                        "title": "Schredderstaffel",
-                        "text": "Zugehörigkeit: Estryll. Besetzungen, Geschichte und Standorte werden in den jeweiligen Verbandsmodulen geführt.",
-                        "subtitle": "Überlieferter Verband",
-                        "portrait": "./public/assets/windreiter/references/R0PSiop.png"
-                      },
-                      {
-                        "title": "Höllenreiter",
-                        "text": "Zugehörigkeit: Estryll. Besetzungen, Geschichte und Standorte werden in den jeweiligen Verbandsmodulen geführt.",
-                        "subtitle": "Überlieferter Verband",
-                        "portrait": "./public/assets/windreiter/references/hkxJGZD.png"
-                      },
-                      {
-                        "title": "Klingensturz",
-                        "text": "Zugehörigkeit: Estryll. Besetzungen, Geschichte und Standorte werden in den jeweiligen Verbandsmodulen geführt.",
-                        "subtitle": "Überlieferter Verband",
-                        "portrait": "./public/assets/windreiter/references/cu1UUzB.png"
-                      },
-                      {
-                        "title": "Sturmreiter",
-                        "text": "Zugehörigkeit: Estryll. Besetzungen, Geschichte und Standorte werden in den jeweiligen Verbandsmodulen geführt.",
-                        "subtitle": "Überlieferter Verband",
-                        "portrait": "./public/assets/windreiter/references/kloZ4RG.png"
-                      }
-                    ]
-                  }
-                ]
+                "groupId": "gebiete",
+                "parentId": "",
+                "title": "Estryll · Schwarzfische",
+                "icon": "./public/assets/windreiter/references/xYZyjk3.png",
+                "description": "Cynwrigs Hauptbanner verantwortet Estryll. Der Rat und die Achterschaften der Schwarzfische zeigen, wie ein Hauptbanner Verwaltung, Standorte und Einsatzgruppen verbindet."
               },
               {
                 "id": "lothir",
-                "parentTreeId": "hauptbanner",
-                "label": "Lothir · Banden",
-                "levels": [
-                  {
-                    "label": "Hauptbanner",
-                    "nodes": [
-                      {
-                        "title": "Windkriecher",
-                        "text": "Zugehörigkeit: Lothir. Besetzungen, Geschichte und Standorte werden in den jeweiligen Verbandsmodulen geführt.",
-                        "subtitle": "Überlieferter Verband",
-                        "portrait": "./public/assets/windreiter/references/j7kdWaF.png"
-                      }
-                    ]
-                  },
-                  {
-                    "label": "Bande im regionalen Register",
-                    "nodes": [
-                      {
-                        "title": "Sumpfstreiter",
-                        "text": "Zugehörigkeit: Lothir. Besetzungen, Geschichte und Standorte werden in den jeweiligen Verbandsmodulen geführt.",
-                        "subtitle": "Überlieferter Verband",
-                        "portrait": "./public/assets/windreiter/references/v6mkTkf.png"
-                      }
-                    ]
-                  }
-                ]
+                "groupId": "gebiete",
+                "parentId": "",
+                "title": "Lothir · Windkriecher",
+                "icon": "./public/assets/windreiter/references/j7kdWaF.png",
+                "description": "Das regionale Hauptbanner verantwortet Lothir. In der Blutstadt sitzen außerdem die zentrale Gildenführung und das weltweit tätige Oberkommando der Kettensprenger."
+              },
+              {
+                "id": "aldervan-nord",
+                "groupId": "gebiete",
+                "parentId": "",
+                "title": "Aldervan Nord · Nagerlegion",
+                "icon": "./public/assets/windreiter/references/QAH2omf.png",
+                "description": "Eigenes Hauptbanner für den nördlichen Teil Aldervans."
+              },
+              {
+                "id": "aldervan-sued",
+                "groupId": "gebiete",
+                "parentId": "",
+                "title": "Aldervan Süd · Blutadler",
+                "icon": "./public/assets/windreiter/references/sgOHGlu.png",
+                "description": "Eigenes Hauptbanner für den südlichen Teil Aldervans."
               },
               {
                 "id": "tirnara",
-                "parentTreeId": "hauptbanner",
-                "label": "Tirnara · Banden",
-                "levels": [
-                  {
-                    "label": "Hauptbanner",
-                    "nodes": [
-                      {
-                        "title": "Schattenhunde",
-                        "text": "Zugehörigkeit: Tirnara. Besetzungen, Geschichte und Standorte werden in den jeweiligen Verbandsmodulen geführt.",
-                        "subtitle": "Überlieferter Verband",
-                        "portrait": "./public/assets/windreiter/references/iKmfEUQ.png"
-                      }
-                    ]
-                  },
-                  {
-                    "label": "Banden im regionalen Register",
-                    "nodes": [
-                      {
-                        "title": "Dschungelpirscher",
-                        "text": "Zugehörigkeit: Tirnara. Besetzungen, Geschichte und Standorte werden in den jeweiligen Verbandsmodulen geführt.",
-                        "subtitle": "Überlieferter Verband",
-                        "portrait": "./public/assets/windreiter/references/ROIyUtf.png"
-                      },
-                      {
-                        "title": "Schuppenschar",
-                        "text": "Zugehörigkeit: Tirnara. Besetzungen, Geschichte und Standorte werden in den jeweiligen Verbandsmodulen geführt.",
-                        "subtitle": "Überlieferter Verband",
-                        "portrait": "./public/assets/windreiter/references/WYdt7Ab.png"
-                      }
-                    ]
-                  }
-                ]
+                "groupId": "gebiete",
+                "parentId": "",
+                "title": "Tirnara · Schattenhunde",
+                "icon": "./public/assets/windreiter/references/iKmfEUQ.png",
+                "description": "Hauptbanner mit regionaler Verantwortung auf Tirnara."
               },
               {
-                "id": "aldervan",
-                "parentTreeId": "hauptbanner",
-                "label": "Aldervan · Banden",
-                "levels": [
-                  {
-                    "label": "Nord & Süd",
-                    "nodes": [
-                      {
-                        "title": "Nagerlegion",
-                        "text": "Zugehörigkeit: Aldervan Nord. Besetzungen, Geschichte und Standorte werden in den jeweiligen Verbandsmodulen geführt.",
-                        "subtitle": "Überlieferter Verband",
-                        "portrait": "./public/assets/windreiter/references/QAH2omf.png"
-                      },
-                      {
-                        "title": "Blutadler",
-                        "text": "Zugehörigkeit: Aldervan Süd. Besetzungen, Geschichte und Standorte werden in den jeweiligen Verbandsmodulen geführt.",
-                        "subtitle": "Überlieferter Verband",
-                        "portrait": "./public/assets/windreiter/references/sgOHGlu.png"
-                      }
-                    ]
-                  },
-                  {
-                    "label": "Regionale Zuordnung; Nord/Süd offen",
-                    "nodes": [
-                      {
-                        "title": "Langohrbande",
-                        "text": "Zugehörigkeit: Aldervan. Besetzungen, Geschichte und Standorte werden in den jeweiligen Verbandsmodulen geführt.",
-                        "subtitle": "Überlieferter Verband",
-                        "portrait": "./public/assets/windreiter/references/KklNJ67.png"
-                      },
-                      {
-                        "title": "Stachelbund",
-                        "text": "Zugehörigkeit: Aldervan. Besetzungen, Geschichte und Standorte werden in den jeweiligen Verbandsmodulen geführt.",
-                        "subtitle": "Überlieferter Verband",
-                        "portrait": "./public/assets/windreiter/references/y5ZjTcr.png"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ],
-            "levels": [
-              {
-                "label": "Anführerbanner · Blutstadt",
-                "nodes": [
-                  {
-                    "title": "Kettensprenger",
-                    "text": "<p><i>Das Oberkommandanten Banner gehört zur absoluten Elite der Windreiter und setzt sich aus den fähigsten, besten und talentiertesten aller Windreiter zusammen. Meist wird ein Windreiter dieses Banners im laufe seiner Karriere auch sehr wahrscheinlich zu einem Hauptmann oder zumindest einem Zerberus befördert.</i></p>",
-                    "subtitle": "Banner des Oberkommandanten",
-                    "portrait": "./public/assets/windreiter/references/hYDXEHa.png"
-                  }
-                ]
+                "id": "kleinere-banner",
+                "groupId": "verbaende",
+                "parentId": "",
+                "title": "Kleinere Banner und Unterbanden",
+                "icon": "./public/assets/windreiter/hierarchy-icons/kleinbanner-v1.png",
+                "description": "Reisen ohne festen Sitz, unterhalten etwa eine Burg oder führen, wenn sie groß genug sind, selbst Unterbanden und Staffeln."
               },
               {
-                "label": "Fünf territoriale Hauptbanner",
-                "nodes": [
-                  {
-                    "title": "Schwarzfische",
-                    "text": "Zugehörigkeit: Estryll. Besetzungen, Geschichte und Standorte werden in den jeweiligen Verbandsmodulen geführt.",
-                    "subtitle": "Überlieferter Verband",
-                    "portrait": "./public/assets/windreiter/references/xYZyjk3.png"
-                  },
-                  {
-                    "title": "Windkriecher",
-                    "text": "Zugehörigkeit: Lothir. Besetzungen, Geschichte und Standorte werden in den jeweiligen Verbandsmodulen geführt.",
-                    "subtitle": "Überlieferter Verband",
-                    "portrait": "./public/assets/windreiter/references/j7kdWaF.png"
-                  },
-                  {
-                    "title": "Schattenhunde",
-                    "text": "Zugehörigkeit: Tirnara. Besetzungen, Geschichte und Standorte werden in den jeweiligen Verbandsmodulen geführt.",
-                    "subtitle": "Überlieferter Verband",
-                    "portrait": "./public/assets/windreiter/references/iKmfEUQ.png"
-                  },
-                  {
-                    "title": "Nagerlegion",
-                    "text": "Zugehörigkeit: Aldervan Nord. Besetzungen, Geschichte und Standorte werden in den jeweiligen Verbandsmodulen geführt.",
-                    "subtitle": "Überlieferter Verband",
-                    "portrait": "./public/assets/windreiter/references/QAH2omf.png"
-                  },
-                  {
-                    "title": "Blutadler",
-                    "text": "Zugehörigkeit: Aldervan Süd. Besetzungen, Geschichte und Standorte werden in den jeweiligen Verbandsmodulen geführt.",
-                    "subtitle": "Überlieferter Verband",
-                    "portrait": "./public/assets/windreiter/references/sgOHGlu.png"
-                  }
-                ]
+                "id": "staffeln-trupps",
+                "groupId": "verbaende",
+                "parentId": "",
+                "title": "Staffeln und Trupps",
+                "icon": "./public/assets/windreiter/hierarchy-icons/staffel-v1.png",
+                "description": "Arbeiten im Auftrag ihres Banners. Die Achterschaften der Schwarzfische sind ein Beispiel. Ein Verband kann sich zu einem selbstständigen Banner mit eigener Struktur entwickeln."
+              },
+              {
+                "id": "cynwrig",
+                "groupId": "verbaende",
+                "parentId": "",
+                "title": "Cynwrig und die Schwarzfische",
+                "icon": "./public/assets/windreiter/references/xYZyjk3.png",
+                "description": "Cynwrig diente bei den Kettensprengern. Nach seinen Verdiensten wurde er als eigener Kommandant anerkannt und gründete die Schwarzfische. Das Oberkommando über Estryll wurde dem Banner später übertragen."
+              },
+              {
+                "id": "niederlassungen",
+                "groupId": "anlaufstellen",
+                "parentId": "",
+                "title": "Administrative Niederlassungen",
+                "icon": "./public/assets/windreiter/hierarchy-icons/niederlassung-v1.png",
+                "description": "Beamte und Verwalter nehmen Anfragen auf und wenden sich an passende Banner oder Banden. Wenn sich ein Banner am Ort niederlässt, kann sich die Verwaltung diesem angliedern."
+              },
+              {
+                "id": "nesseltal",
+                "groupId": "anlaufstellen",
+                "parentId": "",
+                "title": "Nesseltal · fiktives Beispiel",
+                "icon": "./public/assets/windreiter/hierarchy-icons/amtsstube-v1.png",
+                "description": "Ein Gildenstandort mit Amtsstube vermittelt Anfragen an die Verbände. Fasst ein Banner dort Fuß, geht die Amtsstube in dessen örtliche Verwaltung über."
+              },
+              {
+                "id": "freiberufliche",
+                "groupId": "anlaufstellen",
+                "parentId": "",
+                "title": "Freiberufliche Windreiter · Lone Wolves",
+                "icon": "./public/assets/windreiter/hierarchy-icons/lone-wolf-v1.png",
+                "description": "Registrierte Mitglieder ohne Bannerzugehörigkeit. Sie ziehen umher, übernehmen eigene Aufträge und schließen etwa mit Händlern Verträge."
               }
             ],
-            "footerNote": "Sundara ist in der Vorlage gestrichen und erhält kein aktives Hauptbanner. Die regionalen Bandenlisten benennen noch keine einzelnen Standorte oder Personen. Die Zuordnung der Aldervan-Banden zu Nord oder Süd bleibt offen."
+            "footer": ""
           }
         },
         {

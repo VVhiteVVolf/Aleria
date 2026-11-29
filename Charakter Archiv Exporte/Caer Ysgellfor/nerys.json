@@ -1,7 +1,7 @@
 {
   "type": "aleria-character",
   "version": 1,
-  "exportedAt": "2026-11-28T00:00:00.000Z",
+  "exportedAt": "2026-11-29T00:00:00.000Z",
   "assignedTab": "Gwynthor",
   "mergeStrategy": "replace-exported-fields",
   "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/nerys.json",
@@ -17,7 +17,7 @@
     "origin": "Östlicher Bannkreis Gwynthor · Cenyr",
     "currentLocation": "Caer Ysgellfor",
     "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/nerys.webp",
-    "bio": "Nerys stammt aus dem östlichen Bannkreis. Sie empfängt Reisende an der südwestlichen Station, hört genau zu und schickt Frachtfragen zu Rhiwallon. Fremden erklärt sie den Weg zum Brunnen oder zur Herberge.",
+    "bio": "Nerys stammt aus dem östlichen Bannkreis. Sie empfängt Reisende an der südwestlichen Station, schickt Frachtfragen zu Rhiwallon und erklärt Fremden den Weg zum Brunnen oder zur Herberge. Sie wohnt mit ihrem Mann Guto am Viehhof.",
     "archived": false,
     "identity": {
       "worldPersonId": "caer-ysgellfor-nerys"
@@ -46,18 +46,27 @@
         {
           "label": "Arbeitsort",
           "value": "Caer Ysgellfor"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Viehhof und Koppel"
         }
       ],
       "biography": {
         "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/nerys.webp",
         "biographyTitle": "Torwächterin",
-        "biographyText": "<p>Nerys stammt aus dem östlichen Bannkreis. Sie empfängt Reisende an der südwestlichen Station, hört genau zu und schickt Frachtfragen zu Rhiwallon. Fremden erklärt sie den Weg zum Brunnen oder zur Herberge.</p>",
-        "documentsTitle": "Arbeitsort",
+        "biographyText": "<p>Nerys stammt aus dem östlichen Bannkreis. Sie empfängt Reisende an der südwestlichen Station, schickt Frachtfragen zu Rhiwallon und erklärt Fremden den Weg zum Brunnen oder zur Herberge. Sie wohnt mit ihrem Mann Guto am Viehhof.</p>",
+        "documentsTitle": "Arbeitsort und Wohnort",
         "documents": [
           {
             "title": "Caer Ysgellfor",
             "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
             "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+          },
+          {
+            "title": "Viehhof und Koppel",
+            "text": "Stallarbeit und Viehversorgung am Ortsrand",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-viehhof"
           }
         ]
       }

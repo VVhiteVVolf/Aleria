@@ -126,7 +126,10 @@
   }
 
   function loadSources() {
-    return Promise.all([fetchPublished(), window.TafelAuthoredNotices.load(storageConfig.authoredNoticesPath)]);
+    return Promise.all([
+      fetchPublished(),
+      window.TafelAuthoredNotices.load(storageConfig.authoredNoticesPath, storageConfig.authoredNoticeSources),
+    ]);
   }
 
   window._fb = {

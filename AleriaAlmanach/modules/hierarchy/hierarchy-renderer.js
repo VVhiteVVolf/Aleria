@@ -4,6 +4,14 @@
 // not at the empty left margin; saved editor positions always take precedence.
 function mountHierarchyPage({ root = document } = {}) {
   root.querySelectorAll('.hierarchy-page').forEach(page => {
+    const detailDialog = page.querySelector('.hierarchy-node-dialog');
+    detailDialog?.addEventListener('keydown', handleHierarchyNodeDialogKeydown);
+    if (page.dataset?.hierarchyNodeDisplay) {
+      page.addEventListener('error', handleHierarchyNodePortraitError, true);
+      page.querySelectorAll('[data-hierarchy-node-portrait]').forEach(image => {
+        if (image.complete && !image.naturalWidth) markHierarchyNodePortraitMissing(image);
+      });
+    }
     const viewport = page.querySelector('.hierarchy-chart-viewport');
     const firstCard = viewport?.querySelector('.hierarchy-tree-mode-groups .hierarchy-node-card');
     if (!firstCard) return;
@@ -18,24 +26,81 @@ function mountHierarchyPage({ root = document } = {}) {
   });
 }
 
-function buildHierarchyNodeCard(node) {
-  const portrait = sanitizeImageSrc(node.portrait || '');
+function buildHierarchyNodeInfo(rows) {
+  if (!rows?.length) return '';
   return `
-    <article class="hierarchy-node-card">
-      <div class="hierarchy-node-portrait">
-        ${portrait
-          ? `<img src="${portrait}" alt="${escapeHtml(node.title)}" loading="lazy" decoding="async">`
-          : '<div class="hierarchy-node-placeholder"></div>'}
+    <table class="hierarchy-node-info" aria-label="Informationen">
+      <tbody>
+        ${rows.map(row => `
+          <tr>
+            <th scope="row">${row.icon ? `<span class="hierarchy-node-info-icon" aria-hidden="true">${escapeHtml(row.icon)}</span> ` : ''}${escapeHtml(row.label)}</th>
+            <td>${escapeHtml(row.value)}</td>
+          </tr>`).join('')}
+      </tbody>
+    </table>`;
+}
+
+function buildHierarchyNodeDetail(node, title, subtitle, portrait, description) {
+  const infoTable = buildHierarchyNodeInfo(node.details);
+  return `
+    <template data-hierarchy-node-detail-template>
+      <header class="hierarchy-node-dialog-header">
+        <h3 class="hierarchy-node-dialog-title">${title}</h3>
+        ${subtitle}
+      </header>
+      <div class="hierarchy-node-dialog-body${portrait ? ' has-portrait' : ''}">
+        ${portrait || infoTable ? `
+          <div class="hierarchy-node-dialog-profile">
+            ${portrait ? `<div class="hierarchy-node-dialog-portrait"><img src="${portrait}" alt="" decoding="async" data-hierarchy-node-portrait></div>` : ''}
+            ${infoTable}
+          </div>` : ''}
+        ${description ? `<div class="hierarchy-node-dialog-copy" role="region" aria-label="Beschreibung" tabindex="0">${description}</div>` : ''}
       </div>
+    </template>`;
+}
+
+function buildHierarchyNodeCard(node, nodeDisplayMode = 'cards') {
+  const portrait = sanitizeImageSrc(node.portrait || '');
+  const title = escapeHtml(node.title || 'Unbenannter Rang');
+  const subtitle = node.subtitle ? escapeHtml(node.subtitle) : '';
+  const subtitleBlock = subtitle ? `<div class="hierarchy-node-subtitle">${subtitle}</div>` : '';
+  const description = node.text ? `<div class="hierarchy-node-description">${sanitizeContentHtml(node.text)}</div>` : '';
+  const portraitImage = portrait ? `<img src="${portrait}" alt="" loading="lazy" decoding="async" data-hierarchy-node-portrait>` : '';
+  const hasDetails = !!node.details?.length;
+  const isAvatar = nodeDisplayMode === 'avatars';
+  const detailTemplate = isAvatar || hasDetails
+    ? buildHierarchyNodeDetail(node, title, subtitleBlock, portrait, description)
+    : '';
+  if (isAvatar) {
+    return `
+      <article class="hierarchy-node-card hierarchy-avatar-card">
+        <button class="hierarchy-node-trigger" type="button" aria-haspopup="dialog" aria-label="Details zu ${title}" data-hierarchy-node-open>
+          <span class="hierarchy-node-portrait">
+            <span class="hierarchy-node-placeholder" aria-hidden="true"></span>
+            ${portraitImage}
+          </span>
+          <span class="hierarchy-node-copy">
+            <span class="hierarchy-node-title">${title}</span>
+            ${subtitle ? `<span class="hierarchy-node-subtitle">${subtitle}</span>` : ''}
+          </span>
+        </button>
+        ${detailTemplate}
+      </article>`;
+  }
+  return `
+    <article class="hierarchy-node-card${portrait ? ' has-portrait' : ''}">
+      ${portrait ? `<div class="hierarchy-node-portrait">${portraitImage}</div>` : ''}
       <div class="hierarchy-node-copy">
-        <h4>${escapeHtml(node.title || 'Unbenannter Rang')}</h4>
-        ${node.subtitle ? `<div class="hierarchy-node-subtitle">${escapeHtml(node.subtitle)}</div>` : ''}
-        ${node.text ? `<p>${sanitizeContentHtml(node.text)}</p>` : ''}
+        <h4 class="hierarchy-node-title">${title}</h4>
+        ${subtitleBlock}
+        ${description}
+        ${hasDetails ? `<button class="hierarchy-node-detail-button" type="button" aria-haspopup="dialog" aria-label="Details zu ${title}" data-hierarchy-node-open>Details</button>` : ''}
       </div>
+      ${detailTemplate}
     </article>`;
 }
 
-function buildHierarchyLevel(level, index) {
+function buildHierarchyLevel(level, index, nodeDisplayMode) {
   const nodes = Array.isArray(level.nodes) ? level.nodes.slice(0, HIERARCHY_MAX_LEVEL_NODES) : [];
   if (!nodes.length) return '';
   const columns = sanitizeHierarchyLevelColumns(level.columns) || Math.max(1, Math.min(6, nodes.length));
@@ -45,7 +110,7 @@ function buildHierarchyLevel(level, index) {
       ${emblem ? `<div class="hierarchy-level-heading"><img class="hierarchy-level-emblem" src="${emblem}" alt="Wappen · ${escapeHtml(level.label || 'Gruppe')}" loading="lazy" decoding="async">${level.label ? `<div class="hierarchy-level-label">${escapeHtml(level.label)}</div>` : ''}</div>`
         : level.label ? `<div class="hierarchy-level-label">${escapeHtml(level.label)}</div>` : ''}
       <div class="hierarchy-level-nodes">
-        ${nodes.map(buildHierarchyNodeCard).join('')}
+        ${nodes.map(node => buildHierarchyNodeCard(node, nodeDisplayMode)).join('')}
       </div>
     </section>`;
 }
@@ -71,7 +136,7 @@ function getHierarchyTreeId(tree, index) {
   return String(tree?.id || `baum-${index + 1}`).trim();
 }
 
-function buildHierarchyTreePanel(tree, index, layoutMode, displayMode = 'tabs', trees = []) {
+function buildHierarchyTreePanel(tree, index, layoutMode, displayMode = 'tabs', trees = [], nodeDisplayMode = 'cards') {
   const levels = Array.isArray(tree?.levels) ? tree.levels : [];
   const active = displayMode === 'parallel' || displayMode === 'groups' || index === 0;
   const parent = displayMode === 'tabs' && tree?.parentTreeId
@@ -83,7 +148,7 @@ function buildHierarchyTreePanel(tree, index, layoutMode, displayMode = 'tabs', 
       ${parent ? `<div class="hierarchy-tree-context">Übergeordneter Bereich: <strong>${escapeHtml(parent.label || 'Führung')}</strong></div>` : ''}
       <div class="hierarchy-chart mode-${escapeHtml(layoutMode)}">
         ${levels.length
-          ? levels.map(buildHierarchyLevel).join('')
+          ? levels.map((level, levelIndex) => buildHierarchyLevel(level, levelIndex, nodeDisplayMode)).join('')
           : '<div class="hierarchy-empty-tree">Noch keine Ebenen in diesem Hierarchie-Baum.</div>'}
       </div>
     </div>`;
@@ -148,6 +213,45 @@ function buildHierarchyDetailRow(row) {
       </div>
     </div>`;
 }
+
+function markHierarchyNodePortraitMissing(image) {
+  image.hidden = true;
+  image.closest('.hierarchy-node-card, .hierarchy-node-dialog-body')?.classList.add('is-portrait-missing');
+}
+
+function handleHierarchyNodePortraitError(event) {
+  if (event.target.matches?.('[data-hierarchy-node-portrait]')) markHierarchyNodePortraitMissing(event.target);
+}
+
+function handleHierarchyNodeDialogKeydown(event) {
+  if (event.key === 'Escape') {
+    event.preventDefault();
+    event.stopPropagation();
+    event.currentTarget.close();
+  } else if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+    event.stopPropagation();
+  }
+}
+
+function handleHierarchyNodeDialogClick(event) {
+  const trigger = event.target?.closest?.('[data-hierarchy-node-open]');
+  if (trigger) {
+    const dialog = trigger.closest('.hierarchy-page')?.querySelector('.hierarchy-node-dialog');
+    const content = trigger.closest('.hierarchy-node-card')?.querySelector('[data-hierarchy-node-detail-template]')?.content;
+    if (!dialog || dialog.open || !content) return;
+    const inner = dialog.querySelector('.hierarchy-node-dialog-inner');
+    inner.replaceChildren(content.cloneNode(true));
+    inner.scrollTop = 0;
+    dialog.setAttribute('aria-label', inner.querySelector('.hierarchy-node-dialog-title').textContent);
+    trigger.focus({ preventScroll: true });
+    dialog.showModal();
+    return;
+  }
+  const closeButton = event.target?.closest?.('[data-hierarchy-node-close]');
+  closeButton?.closest('.hierarchy-node-dialog')?.close();
+}
+
+document.addEventListener('click', handleHierarchyNodeDialogClick);
 
 document.addEventListener('click', event => {
   const treeTrigger = event.target?.closest?.('[data-hierarchy-tree-tab]');
@@ -289,6 +393,8 @@ function buildHierarchyPage(page, entry, pageIndex, total) {
     ? data.trees
     : [{ label: data.chartTitle || 'Aufbau', levels: data.levels }];
   const displayMode = ['parallel', 'groups'].includes(data.treeDisplayMode) ? data.treeDisplayMode : 'tabs';
+  const nodeDisplayMode = data.nodeDisplayMode === 'avatars' ? 'avatars' : 'cards';
+  const renderTree = (tree, index, layout, mode) => buildHierarchyTreePanel(tree, index, layout, mode, trees, nodeDisplayMode);
   const chartScale = data.chartScale / 100;
   const style = [
     `--hierarchy-card-font-scale:${data.cardFontScale / 100}`,
@@ -299,7 +405,7 @@ function buildHierarchyPage(page, entry, pageIndex, total) {
   ].join(';');
   return `
     ${nav}
-    <div class="hierarchy-page" style="${style}" data-hierarchy-card-scale="${data.cardFontScale / 100}" data-hierarchy-portrait-scale="${data.portraitScale / 100}">
+    <div class="hierarchy-page" style="${style}" data-hierarchy-node-display="${nodeDisplayMode}" data-hierarchy-card-scale="${data.cardFontScale / 100}" data-hierarchy-portrait-scale="${data.portraitScale / 100}">
       <header class="hierarchy-topbar">
         <div class="hierarchy-titlemark">
           ${emblem ? `<img src="${emblem}" alt="" loading="lazy" decoding="async">` : '<div class="hierarchy-emblem-placeholder"></div>'}
@@ -359,8 +465,8 @@ function buildHierarchyPage(page, entry, pageIndex, total) {
           <div class="hierarchy-chart-viewport">
             <div class="hierarchy-chart-panels hierarchy-tree-mode-${escapeHtml(displayMode)}">
               ${displayMode === 'groups'
-                ? buildHierarchyTreeGroups(trees, data.layoutMode, buildHierarchyTreePanel)
-                : trees.map((tree, treeIndex) => buildHierarchyTreePanel(tree, treeIndex, data.layoutMode, displayMode, trees)).join('')}
+                ? buildHierarchyTreeGroups(trees, data.layoutMode, renderTree)
+                : trees.map((tree, treeIndex) => renderTree(tree, treeIndex, data.layoutMode, displayMode)).join('')}
             </div>
           </div>
         </main>
@@ -370,5 +476,9 @@ function buildHierarchyPage(page, entry, pageIndex, total) {
         <footer class="hierarchy-footer">
           <div class="hierarchy-note">${sanitizeContentHtml(data.footerNote)}</div>
         </footer>` : ''}
+      <dialog class="hierarchy-node-dialog">
+        <button class="hierarchy-node-dialog-close" type="button" data-hierarchy-node-close autofocus>Schließen</button>
+        <div class="hierarchy-node-dialog-inner"></div>
+      </dialog>
     </div>`;
 }

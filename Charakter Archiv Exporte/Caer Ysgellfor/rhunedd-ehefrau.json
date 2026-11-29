@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-29T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/rhunedd-ehefrau.json",
+  "character": {
+    "id": "caer-ysgellfor-rhunedd-ehefrau",
+    "name": "Rhunedds Ehefrau",
+    "title": "Zimmer und Abrechnung",
+    "role": "Zimmer und Abrechnung",
+    "gender": "weiblich",
+    "age": 37,
+    "birth": "1703",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhunedd-ehefrau.webp",
+    "bio": "Rhunedds Ehefrau prüft mit Llinos, ob die Gästekammer bereit ist, und gleicht nach dem Abendessen die Zimmerkosten und offenen Rechnungen mit Rhunedds Einträgen im Hausbuch ab.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-rhunedd-ehefrau"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-rhunedd-ehefrau",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Rhunedds Ehefrau",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Rhunedds Ehefrau"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "37 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Zimmer und Abrechnung"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Zur Ährengarbe"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhunedd-ehefrau.webp",
+        "biographyTitle": "Zimmer und Abrechnung",
+        "biographyText": "<p>Rhunedds Ehefrau prüft mit Llinos, ob die Gästekammer bereit ist, und gleicht nach dem Abendessen die Zimmerkosten und offenen Rechnungen mit Rhunedds Einträgen im Hausbuch ab.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Zur Ährengarbe",
+            "text": "Die Straßenherberge der Gwenithen mit Schankstube, Gästekammer und kleinem Stallhof",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-herberge"
+          }
+        ]
+      }
+    }
+  }
+}

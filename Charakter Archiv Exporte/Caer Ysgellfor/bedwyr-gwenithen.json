@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-29T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/bedwyr-gwenithen.json",
+  "character": {
+    "id": "caer-ysgellfor-bedwyr-gwenithen",
+    "name": "Bedwyr Gwenithen",
+    "title": "Becher und Löffel sortieren",
+    "role": "Becher und Löffel sortieren",
+    "gender": "männlich",
+    "age": 9,
+    "birth": "1731",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/bedwyr-gwenithen.webp",
+    "bio": "Bedwyr ist Rhunedds älterer Sohn. Vor dem Tagesdienst zählt er mit seinem Vater die sauberen Becher und legt die Löffel für den nächsten Tisch bereit.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-bedwyr-gwenithen"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-bedwyr-gwenithen",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Bedwyr Gwenithen",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Bedwyr Gwenithen"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "9 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Becher und Löffel sortieren"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Zur Ährengarbe"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/bedwyr-gwenithen.webp",
+        "biographyTitle": "Becher und Löffel sortieren",
+        "biographyText": "<p>Bedwyr ist Rhunedds älterer Sohn. Vor dem Tagesdienst zählt er mit seinem Vater die sauberen Becher und legt die Löffel für den nächsten Tisch bereit.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Zur Ährengarbe",
+            "text": "Die Straßenherberge der Gwenithen mit Schankstube, Gästekammer und kleinem Stallhof",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-herberge"
+          }
+        ]
+      }
+    }
+  }
+}

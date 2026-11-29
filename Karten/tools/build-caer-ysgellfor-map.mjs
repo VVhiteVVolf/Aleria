@@ -13,8 +13,13 @@ const map = buildYsgellforMap();
 if (check) {
   const assets = new Set([`/Karten/${YSGELLFOR_MAP_IMAGE}`, ...map.state.pins.flatMap(pin => [pin.img, pin.pinMarker])]);
   await Promise.all([...assets].map(async asset => {
-    const image = await readFile(new URL(`..${asset}`, root));
-    assert.equal(image.toString('ascii', 8, 12), 'WEBP', `Ungültiges Kartenbild: ${asset}`);
+    const url = new URL(`..${asset}`, root);
+    const image = await readFile(url);
+    if (url.pathname.endsWith('.png')) {
+      assert.equal(image.subarray(0, 8).toString('hex'), '89504e470d0a1a0a', `Ungültiges Kartenbild: ${asset}`);
+    } else {
+      assert.equal(image.toString('ascii', 8, 12), 'WEBP', `Ungültiges Kartenbild: ${asset}`);
+    }
   }));
 }
 await writeGeneratedMap(root, map.dataPath, map, { check });

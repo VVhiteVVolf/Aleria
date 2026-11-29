@@ -1,0 +1,70 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-29T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/cyrwen.json",
+  "character": {
+    "id": "caer-ysgellfor-cyrwen",
+    "name": "Cyrwen",
+    "title": "Stellmacherlehrling",
+    "role": "Stellmacherlehrling",
+    "gender": "weiblich",
+    "age": 16,
+    "birth": "1724",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/cyrwen.webp",
+    "bio": "Cyrwen lernt bei Celyn, Speichen einzupassen und Räder auf ihren Lauf zu prüfen. Sie schläft in der Werkstattunterkunft und trifft nach Feierabend oft Brenwyn und Elen Gwenithen in der Ährengarbe.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-cyrwen"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-cyrwen",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Cyrwen",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Cyrwen"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "16 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Stellmacherlehrling"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Schmiede & Stellmacherei"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Schmiede & Stellmacherei"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/cyrwen.webp",
+        "biographyTitle": "Stellmacherlehrling",
+        "biographyText": "<p>Cyrwen lernt bei Celyn, Speichen einzupassen und Räder auf ihren Lauf zu prüfen. Sie schläft in der Werkstattunterkunft und trifft nach Feierabend oft Brenwyn und Elen Gwenithen in der Ährengarbe.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Schmiede & Stellmacherei",
+            "text": "Eisenwaren, Wagenholz und Reparaturen für den täglichen Bedarf",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-schmiede"
+          }
+        ]
+      }
+    }
+  }
+}

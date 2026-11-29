@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-29T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/sioned-ehemann.json",
+  "character": {
+    "id": "caer-ysgellfor-sioned-ehemann",
+    "name": "Sioneds Ehemann",
+    "title": "Hof, Lieferungen und Brennholz",
+    "role": "Hof, Lieferungen und Brennholz",
+    "gender": "männlich",
+    "age": 44,
+    "birth": "1696",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/sioned-ehemann.webp",
+    "bio": "Sioneds Ehemann nimmt die Lieferwagen im Hof in Empfang, bringt Säcke und Kisten in die Kammer und hält den Holzvorrat für Sioneds Herd bereit. Er spricht sich mit Ifan ab, wenn ein Lieferwagen den Weg zum Stall braucht.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-sioned-ehemann"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-sioned-ehemann",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Sioneds Ehemann",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Sioneds Ehemann"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "44 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Hof, Lieferungen und Brennholz"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Zur Ährengarbe"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/sioned-ehemann.webp",
+        "biographyTitle": "Hof, Lieferungen und Brennholz",
+        "biographyText": "<p>Sioneds Ehemann nimmt die Lieferwagen im Hof in Empfang, bringt Säcke und Kisten in die Kammer und hält den Holzvorrat für Sioneds Herd bereit. Er spricht sich mit Ifan ab, wenn ein Lieferwagen den Weg zum Stall braucht.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Zur Ährengarbe",
+            "text": "Die Straßenherberge der Gwenithen mit Schankstube, Gästekammer und kleinem Stallhof",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-herberge"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -4,7 +4,7 @@ import test from 'node:test';
 import vm from 'node:vm';
 
 const root = new URL('../', import.meta.url);
-const files = ['core/content-safety.js', 'archive/archive-card-meta.js', 'archive/archive-entry-card.js',
+const files = ['core/content-safety.js', 'comments/comments-routing.js', 'archive/archive-card-meta.js', 'archive/archive-entry-card.js',
   'archive/archive-section-icons.js', 'archive/archive-hierarchy-browser.js', 'archive/archive-dashboard.js'];
 const sources = await Promise.all(files.map(file => readFile(new URL('modules/' + file, root), 'utf8')));
 

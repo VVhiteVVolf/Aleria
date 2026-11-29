@@ -1,7 +1,5 @@
 // Namen aus dem Rheunwaith-Namensarchiv. Alle Personen sind neue Ortsfiguren.
 export const YSGELLFOR_CASTLE_STAFF = [
-  ['iwrwyn', 'Iwrwyn', 'Burgschreiber', 39, 'männlich', 'burg',
-    'Iwrwyn führt unter Madog die amtlichen Register der Burg. Er prüft, welche Eingaben noch offen sind, und legt die erledigten Schriftstücke zur Ablage. Wenn jemand einen älteren Bescheid sucht, kennt er das richtige Fach.'],
   ['rhewella', 'Rhewella', 'Schreiberin der Burg', 24, 'weiblich', 'burg',
     'Rhewella nimmt Eingaben entgegen, fertigt Abschriften an und prüft Namen auf den Quittungen. Für Zoll- und Frachtfragen stimmt sie sich mit Gwenonwy ab. Reisenden erklärt sie, wer über ihr Anliegen entscheidet.'],
   ['helban', 'Helban', 'Amtsbursche', 18, 'männlich', 'burg',
@@ -16,8 +14,6 @@ export const YSGELLFOR_CASTLE_STAFF = [
     'Firic führt den kleinen Arrest und nimmt Übergaben auf Anordnung der zuständigen Obrigkeit entgegen. Er hält die Aufenthalte schriftlich fest, achtet auf Wasser und Verpflegung und meldet sich beim Wachvogt.'],
   ['abaelor', 'Abaelor', 'Zwingermeister', 44, 'männlich', 'burg',
     'Abaelor betreut die sechs Burghunde und hält den Zwinger sauber. Er stimmt den Einsatz der Tiere mit dem Wachvogt ab. Für die Jagdhunde spricht er sich mit Tegid aus, während Oeneth ihm bei der täglichen Versorgung hilft.'],
-  ['brenor', 'Brenor', 'Metzgermeister', 49, 'männlich', 'burg',
-    'Brenor führt die kleine Nebenstube der Burgküche. Mit Eluned bespricht er ihren Bedarf, mit Tegid die Anlieferung von Wildbret. Er führt den Vorrat der Metzgerei und teilt die Arbeit in der Nebenstube ein.'],
   ['kyrban', 'Kyrban', 'Metzgergeselle', 27, 'männlich', 'burg',
     'Kyrban prüft die Lieferliste unter Brenors Aufsicht. Er hält den Arbeitsplatz ordentlich und bringt die für das Essen vorgesehenen Mengen zu Eluned in die Küche.'],
   ['cyror', 'Cyror', 'Metzgerlehrling', 17, 'männlich', 'burg',

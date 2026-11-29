@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-29T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/elen-gwenithen.json",
+  "character": {
+    "id": "caer-ysgellfor-elen-gwenithen",
+    "name": "Elen Gwenithen",
+    "title": "Kalte Küche und Küchendienst",
+    "role": "Kalte Küche und Küchendienst",
+    "gender": "weiblich",
+    "age": 16,
+    "birth": "1724",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/elen-gwenithen.webp",
+    "bio": "Elen ist Sioneds älteste Tochter. Sie bereitet mit ihrer Mutter Brot, Käse und kalte Wegzehrung vor und richtet beim Abenddienst die Schüsseln an.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-elen-gwenithen"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-elen-gwenithen",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Elen Gwenithen",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Elen Gwenithen"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "16 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Kalte Küche und Küchendienst"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Zur Ährengarbe"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/elen-gwenithen.webp",
+        "biographyTitle": "Kalte Küche und Küchendienst",
+        "biographyText": "<p>Elen ist Sioneds älteste Tochter. Sie bereitet mit ihrer Mutter Brot, Käse und kalte Wegzehrung vor und richtet beim Abenddienst die Schüsseln an.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Zur Ährengarbe",
+            "text": "Die Straßenherberge der Gwenithen mit Schankstube, Gästekammer und kleinem Stallhof",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-herberge"
+          }
+        ]
+      }
+    }
+  }
+}

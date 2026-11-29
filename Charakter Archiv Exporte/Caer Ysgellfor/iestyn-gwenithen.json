@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-29T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/iestyn-gwenithen.json",
+  "character": {
+    "id": "caer-ysgellfor-iestyn-gwenithen",
+    "name": "Iestyn Gwenithen",
+    "title": "Servietten falten",
+    "role": "Servietten falten",
+    "gender": "männlich",
+    "age": 7,
+    "birth": "1733",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/iestyn-gwenithen.webp",
+    "bio": "Iestyn ist Rhunedds jüngerer Sohn. Wenn seine Mutter die Kammer prüft, sitzt er am Ende des Tisches und faltet mit Aderys die Servietten für die Schankstube.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-iestyn-gwenithen"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-iestyn-gwenithen",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Iestyn Gwenithen",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Iestyn Gwenithen"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "7 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Servietten falten"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Zur Ährengarbe"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/iestyn-gwenithen.webp",
+        "biographyTitle": "Servietten falten",
+        "biographyText": "<p>Iestyn ist Rhunedds jüngerer Sohn. Wenn seine Mutter die Kammer prüft, sitzt er am Ende des Tisches und faltet mit Aderys die Servietten für die Schankstube.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Zur Ährengarbe",
+            "text": "Die Straßenherberge der Gwenithen mit Schankstube, Gästekammer und kleinem Stallhof",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-herberge"
+          }
+        ]
+      }
+    }
+  }
+}

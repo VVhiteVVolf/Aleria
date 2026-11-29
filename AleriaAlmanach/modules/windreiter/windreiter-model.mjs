@@ -1,15 +1,24 @@
-import { buildWindreiterHierarchies, buildWindreiterBannerHierarchy } from './windreiter-hierarchy.mjs';
+import { buildWindreiterRankPages } from './windreiter-hierarchy.mjs';
 
 export const WINDREITER_ART = './public/assets/windreiter';
 export const WINDREITER_EMBLEM = '../Fraktionen/assets/emblems/gilden/windreiter.webp';
 const p = text => `<p>${text}</p>`;
 const art = name => `${WINDREITER_ART}/${name}.png`;
 
+const locationText = [
+  'Die Windreiter sind weltweit vertreten. Ihre Zentrale sitzt in der Blutstadt auf Lothir. Von dort agieren die Kettensprenger als weltweites Oberkommando. Für die regionale Führung Lothirs ist das dortige Hauptbanner zuständig.',
+  'Ein kleineres Banner kann ohne festen Sitz durch sein Gebiet ziehen oder sich etwa auf einer Burg niederlassen. Größere Banden unterhalten mehrere Standorte, Staffeln und Unterbanden. Wächst eine Staffel oder ein Trupp zu einem eigenen Banner heran, kann der Verband seine eigene Verwaltung aufbauen.',
+  'Standardniederlassungen sind administrative Anlaufstellen der Gilde. Beamte und Verwalter führen Register, nehmen Anfragen entgegen und vermitteln sie an geeignete Banner oder Banden. Lässt sich ein Banner am Ort nieder, kann sich die Verwaltung diesem angliedern.',
+  '<strong>Nesseltal als fiktives Beispiel.</strong> Im örtlichen Windreiterbüro arbeiten Beamte und Verwalter. Ein Händler bittet dort um Geleitschutz. Die Amtsstube fragt bei einem passenden Verband an. Wenn ein Banner später in Nesseltal Fuß fasst, gliedert sich die Verwaltung diesem Banner an.',
+  '<strong>Freiberufliche Windreiter.</strong> Die sogenannten Lone Wolves bleiben als Mitglieder registriert und gehören keinem Banner an. Sie reisen selbstständig, nehmen eigene Aufträge an und können etwa mit Händlern direkt Verträge schließen.'
+].map(p).join('\n');
+
 export function buildWindreiter(source) {
   const copy = (start, end = start + 1) => source.blocks.slice(start, end).map(block => block.html).join('\n');
   const story = (pageTitle, description, image = '') => ({ pageTitle, description, ...(image ? { image: art(image), imageFit: 'contain', imagePosition: 'center', imageWidth: 38, imageTall: true } : {}), commentSequence: [] });
+  const rankPages = buildWindreiterRankPages();
   const guild = { pageTitle: 'Gildenbio · Herkunft, Wesen & Beziehungen', guildPage: true, image: art('windreiter-krieger'), imageFit: 'contain',
-    stats: [['Name', 'Die Windreiter'], ['Art', 'Überregionale Krieger- und Söldnergilde'], ['Ursprung', 'Fürstentum Aislearneach'], ['Wirkungsgebiet', 'Nahezu alle bekannten Kontinente'], ['Führung', 'Gildenoberhaupt und fünf Kommandanten'], ['Mitgliederstärke', 'Nicht beziffert'], ['Leitwerte', 'Ehre · Pflichtgefühl · Loyalität']],
+    stats: [['Name', 'Die Windreiter'], ['Art', 'Weltweit vertretene Krieger- und Söldnergilde'], ['Ursprung', 'Fürstentum Aislearneach'], ['Wirkungsgebiet', 'Weltweit'], ['Zentrale', 'Blutstadt · Lothir'], ['Führung', 'Zentraler Gildenrat und Oberkommando der Kettensprenger'], ['Gebiete', 'Fünf regionale Hauptbanner'], ['Mitgliederstärke', 'Nicht beziffert'], ['Leitwerte', 'Ehre · Pflichtgefühl · Loyalität']],
     guild: { crestImage: WINDREITER_EMBLEM, portraitFormat: 'portrait', sideWidth: 100,
       biographyTitle: 'Schutz, der erreichbar bleiben soll', biographyText: copy(0) + p('Die Windreiter verbinden das gemeinsame Gildenzeichen mit der Eigenständigkeit ihrer Banner. Ein Dorfposten, eine große Stadtwache und ein wandernder Verband können sehr verschieden aussehen und dennoch derselben Gilde angehören.'),
       abilitiesTitle: 'Was die Gilde prägt', abilities: [
@@ -45,9 +54,9 @@ export function buildWindreiter(source) {
   const pages = [
     story('Ein Schild an den Wegen Alerias', copy(0, 3), 'windreiter-geleit'), guild,
     story('Hintergrund · Aus dem Bedarf der einfachen Leute', copy(3, 8)), service,
-    ...buildWindreiterHierarchies(source),
-    story('Standorte · Kerntrupp, Wache & wanderndes Banner', copy(15, 29), 'windreiter-gildenhaus'),
-    buildWindreiterBannerHierarchy(source),
+    rankPages.administration, rankPages.command, rankPages.military,
+    story('Standorte · Banner, Niederlassungen & Freie', locationText, 'windreiter-gildenhaus'),
+    rankPages.regional,
     story('Ein regulärer Windreiter', p('Die Darstellung zeigt einen gewöhnlichen Angehörigen der Gilde mit vollständig geschlossenem Helm. Türkis und Elfenbein sowie das aufsteigende Pferd machen seine Zugehörigkeit sichtbar. Schwert, Schild, Kettenzeug und Platten dienen dem Bild eines ausgerüsteten Schutzsöldners.') + p('Es ist kein benannter Held und kein Kommandant. Das Bild legt weder eine einheitliche Ausrüstung aller Banner noch neue Kampfwerte fest. Ein Mitglied kann einer festen Wache angehören, mit seiner Bande reisen oder im Rahmen seiner Verpflichtungen freie Dienste annehmen.') + p('Im Alltag bewährt sich ein Windreiter durch Aufmerksamkeit, Absprachen und Verlässlichkeit: den Weg prüfen, bei der Karawane bleiben, den nächsten Posten einweisen. Das gemeinsame Wappen soll auch dann etwas bedeuten, wenn gerade niemand ein Lied über den Dienst schreiben wird.'), 'windreiter-krieger'),
     story('Zwischen Ehre, Pflicht und Sold', p('Die frühen Windreiter entstanden aus einem alltäglichen Bedürfnis: Schutz dort, wo die wenigen großen Helden nicht sein konnten. Daraus erwuchs eine Gilde, deren Ansehen weniger von einem einzigen Sieg als von vielen eingehaltenen Zusagen lebt.') + p('Eine wachsende Organisation trägt dieses Versprechen nicht von selbst weiter. Zwischen einem einflussreichen Handelshaus und einer unvermögenden Reisenden besteht ein Unterschied, den auch das schönste Gildenwort nicht beseitigt. Die Führung muss entscheiden, welche Dienste ihre Kräfte binden und welche Verpflichtungen Vorrang haben.') + p('Darum gehören Kasse und Kodex, Banner und Gildenhaus zusammen. Verwaltung macht Zusagen nachprüfbar; erfahrene Krieger geben Gewohnheiten weiter; die Mitglieder tragen den Ruf der Gilde an jeden neuen Ort. Nicht jeder wird den alten Idealen gerecht. Die Spannung zwischen Erwerb und Schutz bleibt Teil ihrer Geschichte.'), 'windreiter-gildenhaus')
   ];

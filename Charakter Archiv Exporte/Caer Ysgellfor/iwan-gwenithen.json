@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-29T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/iwan-gwenithen.json",
+  "character": {
+    "id": "caer-ysgellfor-iwan-gwenithen",
+    "name": "Iwan Gwenithen",
+    "title": "Wasser und Holz für die Küche",
+    "role": "Wasser und Holz für die Küche",
+    "gender": "männlich",
+    "age": 13,
+    "birth": "1727",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/iwan-gwenithen.webp",
+    "bio": "Iwan ist Sioneds Sohn. Er füllt den Wasserkrug und bringt kleine Bündel trockenes Holz aus dem Vorrat seines Vaters bis vor die Küchentür.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-iwan-gwenithen"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-iwan-gwenithen",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Iwan Gwenithen",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Iwan Gwenithen"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "13 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Wasser und Holz für die Küche"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Zur Ährengarbe"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/iwan-gwenithen.webp",
+        "biographyTitle": "Wasser und Holz für die Küche",
+        "biographyText": "<p>Iwan ist Sioneds Sohn. Er füllt den Wasserkrug und bringt kleine Bündel trockenes Holz aus dem Vorrat seines Vaters bis vor die Küchentür.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Zur Ährengarbe",
+            "text": "Die Straßenherberge der Gwenithen mit Schankstube, Gästekammer und kleinem Stallhof",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-herberge"
+          }
+        ]
+      }
+    }
+  }
+}

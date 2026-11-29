@@ -15,7 +15,7 @@
 <link rel="stylesheet" href="modules/place-roster/place-roster.css?v=20261115-personen-v1">
 
 <script src="assets/js/data/celtigerns-wacht-dominions.js?v=llamreis-maps-20260902a"></script>
-<script src="karten.registry.js?v=20261128-caer-ysgellfor"></script>
+<script src="karten.registry.js?v=20261129-caer-karte-v6"></script>
 <script src="assets/js/map/map-image-sources.js?v=20261116-map-image-versions-v1"></script>
 <script>
 (function(){
@@ -60,7 +60,7 @@
 
   window.KARTO_BOOT_STATUS = 'active';
   if (selectedMap.config) {
-    document.write(`<script src="${selectedMap.config}?v=20261029-performance-v1"><\/script>`);
+    document.write(`<script src="${selectedMap.config}?v=20261129-ysgellfor-personen"><\/script>`);
   } else {
     window.KARTO_CONFIG = {
       mapId: selectedMap.id,
@@ -941,8 +941,8 @@ if (window.KARTO_BOOT_STATUS === 'active') {
 </script>
 <script src="assets/js/core/karto-bootstrap.js"></script>
 <script type="module" src="modules/regions/region-editor.mjs?v=20261029-performance-v1"></script>
-<script type="module" src="modules/households/household-overlay.mjs?v=20261115-rosters-v1"></script>
-<script type="module" src="modules/people/people-overlay.mjs?v=20261115-personen-v1"></script>
+<script type="module" src="modules/households/household-overlay.mjs?v=20261129-ysgellfor-personen"></script>
+<script type="module" src="modules/people/people-overlay.mjs?v=20261129-ysgellfor-personenvorschau"></script>
 <script type="module" src="modules/territory-navigation/map-territory-navigation.mjs?v=20261024a"></script>
 </body>
 </html>

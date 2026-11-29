@@ -1,0 +1,70 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-29T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/thalen.json",
+  "character": {
+    "id": "caer-ysgellfor-thalen",
+    "name": "Thalen",
+    "title": "Wagen- und Ladehilfe",
+    "role": "Wagen- und Ladehilfe",
+    "gender": "männlich",
+    "age": 19,
+    "birth": "1721",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/thalen.webp",
+    "bio": "Thalen stellt Wagen an der Remise bereit und trägt Säcke und Kisten von der Waage zum Speicher. Er wohnt in der Unterkunft am Hof. Mit Iorwerth und Tegan verabredet er sich, wenn die letzte Fuhre abgefertigt ist.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-thalen"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-thalen",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Thalen",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Thalen"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "19 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Wagen- und Ladehilfe"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Vorratshof und Speicher"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Vorratshof und Speicher"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/thalen.webp",
+        "biographyTitle": "Wagen- und Ladehilfe",
+        "biographyText": "<p>Thalen stellt Wagen an der Remise bereit und trägt Säcke und Kisten von der Waage zum Speicher. Er wohnt in der Unterkunft am Hof. Mit Iorwerth und Tegan verabredet er sich, wenn die letzte Fuhre abgefertigt ist.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Vorratshof und Speicher",
+            "text": "Waage, Zwischenlager und Wagenremise innerhalb der Befestigung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof"
+          }
+        ]
+      }
+    }
+  }
+}

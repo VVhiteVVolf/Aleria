@@ -1,0 +1,188 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-29T15:35:20.000Z",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "sourcePath": "Charakter Archiv Exporte/Avatarsets-20261129/caer-ysgellfor/rhunon.json",
+  "character": {
+    "id": "caer-ysgellfor-rhunon",
+    "name": "Rhunon",
+    "updatedAt": "2026-11-29T15:35:20.000Z",
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhunon.webp",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-01-v1-01.webp",
+            "label": "Neutral"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-01-v1-02.webp",
+            "label": "Freundlich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-01-v1-03.webp",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-01-v1-04.webp",
+            "label": "Skeptisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-01-v1-05.webp",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-01-v1-06.webp",
+            "label": "Genervt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-01-v1-07.webp",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-01-v1-08.webp",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-01-v1-09.webp",
+            "label": "Unsicher"
+          }
+        ],
+        "createdAt": "2026-11-28T21:30:00.000Z",
+        "updatedAt": "2026-11-28T21:30:00.000Z"
+      },
+      {
+        "id": "avatar-caer-ysgellfor-set-02",
+        "name": "Set 02 · Gespräch und Kommunikation",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhunon.webp",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-02-v1-01.webp",
+            "label": "Redend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-02-v1-02.webp",
+            "label": "Gedanke"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-02-v1-03.webp",
+            "label": "Zuflüsternd"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-02-v1-04.webp",
+            "label": "Schelmisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-02-v1-05.webp",
+            "label": "Rufen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-02-v1-06.webp",
+            "label": "Verkünden"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-02-v1-07.webp",
+            "label": "Schreiend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-02-v1-08.webp",
+            "label": "Flirtend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-02-v1-09.webp",
+            "label": "Zeigend"
+          }
+        ],
+        "createdAt": "2026-11-28T21:30:00.000Z",
+        "updatedAt": "2026-11-28T21:30:00.000Z"
+      },
+      {
+        "id": "avatar-caer-ysgellfor-set-03",
+        "name": "Set 03 · Zusätzliche Emotionen",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhunon.webp",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-03-v1-01.webp",
+            "label": "Verlegen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-03-v1-02.webp",
+            "label": "Überheblich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-03-v1-03.webp",
+            "label": "Fassungslos"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-03-v1-04.webp",
+            "label": "Verschmitzt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-03-v1-05.webp",
+            "label": "Triumphierend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-03-v1-06.webp",
+            "label": "Traurig"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-03-v1-07.webp",
+            "label": "Angewidert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-03-v1-08.webp",
+            "label": "Bittend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-03-v1-09.webp",
+            "label": "Schadenfroh"
+          }
+        ],
+        "createdAt": "2026-11-28T21:30:00.000Z",
+        "updatedAt": "2026-11-28T21:30:00.000Z"
+      }
+    ],
+    "imageSetSchemaVersion": 1,
+    "emotes": [
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-01-v1-01.webp",
+        "label": "Neutral"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-01-v1-02.webp",
+        "label": "Freundlich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-01-v1-03.webp",
+        "label": "Nachdenklich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-01-v1-04.webp",
+        "label": "Skeptisch"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-01-v1-05.webp",
+        "label": "Überrascht"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-01-v1-06.webp",
+        "label": "Genervt"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-01-v1-07.webp",
+        "label": "Entschlossen"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-01-v1-08.webp",
+        "label": "Verärgert"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/rhunon/set-01-v1-09.webp",
+        "label": "Unsicher"
+      }
+    ]
+  }
+}

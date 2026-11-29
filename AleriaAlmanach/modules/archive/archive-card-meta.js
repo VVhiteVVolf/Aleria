@@ -4,8 +4,8 @@ function getArchiveEntryPageCount(entry) {
 
 function hasArchiveEntryPageComments(entry) {
   if (!entry) return false;
-  if (entry.enablePageComments) return true;
-  return Array.isArray(entry.pages) && entry.pages.some(page => page?.enableComments || page?.sessionPage);
+  const pages = Array.isArray(entry.pages) && entry.pages.length ? entry.pages : [entry];
+  return pages.some((page, index) => page && !page._commentsPage && !!getInlineCommentThreadForPage(page, entry, index));
 }
 
 function getArchiveEntryCommentLabel(entry) {

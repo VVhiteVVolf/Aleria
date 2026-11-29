@@ -40,6 +40,7 @@
       "collection": "characters",
       "documentId": "caer-ysgellfor-cefin",
       "documentIds": [
+        "caer-ysgellfor-cefin",
         "caer-ysgellfor-cefin"
       ],
       "documents": [
@@ -47,6 +48,11 @@
           "documentId": "caer-ysgellfor-cefin",
           "createdAt": "",
           "updatedAt": ""
+        },
+        {
+          "documentId": "caer-ysgellfor-cefin",
+          "createdAt": "",
+          "updatedAt": "2026-11-29T15:35:20.000Z"
         }
       ]
     },
@@ -55,13 +61,13 @@
   },
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
-    "sourceArchive": "Charakter Archiv Exporte/Caer Ysgellfor/cefin.json",
-    "sourceExportedAt": "2026-11-28T00:00:00.000Z",
-    "sourceUpdatedAt": "",
+    "sourceArchive": "Charakter Archiv Exporte/Avatarsets-20261129/caer-ysgellfor/cefin.json",
+    "sourceExportedAt": "2026-11-29T15:35:20.000Z",
     "sourceDocumentIds": [
+      "caer-ysgellfor-cefin",
       "caer-ysgellfor-cefin"
     ],
-    "contentHash": "85b2192693e7a01b32397bb256c409c27d0ee22c504e90ae8affbbdd5ac755ea"
+    "contentHash": "86bb77ebc0dfb7c1cf0c33ff717396d15fe148af0a686053457e9598452dbc1d"
   },
   "local": {
     "notes": "",
@@ -129,6 +135,187 @@
             ]
           }
         }
+      },
+      {
+        "id": "caer-ysgellfor-cefin",
+        "name": "Cefin",
+        "updatedAt": "2026-11-29T15:35:20.000Z",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/cefin.webp",
+            "emotes": [
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-01.webp",
+                "label": "Neutral"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-02.webp",
+                "label": "Freundlich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-03.webp",
+                "label": "Nachdenklich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-04.webp",
+                "label": "Skeptisch"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-05.webp",
+                "label": "Überrascht"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-06.webp",
+                "label": "Genervt"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-07.webp",
+                "label": "Entschlossen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-08.webp",
+                "label": "Verärgert"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-09.webp",
+                "label": "Unsicher"
+              }
+            ],
+            "createdAt": "2026-11-28T21:30:00.000Z",
+            "updatedAt": "2026-11-28T21:30:00.000Z"
+          },
+          {
+            "id": "avatar-caer-ysgellfor-set-02",
+            "name": "Set 02 · Gespräch und Kommunikation",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/cefin.webp",
+            "emotes": [
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-02-v1-01.webp",
+                "label": "Redend"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-02-v1-02.webp",
+                "label": "Gedanke"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-02-v1-03.webp",
+                "label": "Zuflüsternd"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-02-v1-04.webp",
+                "label": "Schelmisch"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-02-v1-05.webp",
+                "label": "Rufen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-02-v1-06.webp",
+                "label": "Verkünden"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-02-v1-07.webp",
+                "label": "Schreiend"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-02-v1-08.webp",
+                "label": "Flirtend"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-02-v1-09.webp",
+                "label": "Zeigend"
+              }
+            ],
+            "createdAt": "2026-11-28T21:30:00.000Z",
+            "updatedAt": "2026-11-28T21:30:00.000Z"
+          },
+          {
+            "id": "avatar-caer-ysgellfor-set-03",
+            "name": "Set 03 · Zusätzliche Emotionen",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/cefin.webp",
+            "emotes": [
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-03-v1-01.webp",
+                "label": "Verlegen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-03-v1-02.webp",
+                "label": "Überheblich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-03-v1-03.webp",
+                "label": "Fassungslos"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-03-v1-04.webp",
+                "label": "Verschmitzt"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-03-v1-05.webp",
+                "label": "Triumphierend"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-03-v1-06.webp",
+                "label": "Traurig"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-03-v1-07.webp",
+                "label": "Angewidert"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-03-v1-08.webp",
+                "label": "Bittend"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-03-v1-09.webp",
+                "label": "Schadenfroh"
+              }
+            ],
+            "createdAt": "2026-11-28T21:30:00.000Z",
+            "updatedAt": "2026-11-28T21:30:00.000Z"
+          }
+        ],
+        "imageSetSchemaVersion": 1,
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-01.webp",
+            "label": "Neutral"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-02.webp",
+            "label": "Freundlich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-03.webp",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-04.webp",
+            "label": "Skeptisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-05.webp",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-06.webp",
+            "label": "Genervt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-07.webp",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-08.webp",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-09.webp",
+            "label": "Unsicher"
+          }
+        ]
       }
     ]
   },
@@ -203,6 +390,182 @@
         ]
       }
     },
-    "aliases": []
+    "aliases": [],
+    "imageSetSchemaVersion": 1,
+    "emotes": [
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-01.webp",
+        "label": "Neutral"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-02.webp",
+        "label": "Freundlich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-03.webp",
+        "label": "Nachdenklich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-04.webp",
+        "label": "Skeptisch"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-05.webp",
+        "label": "Überrascht"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-06.webp",
+        "label": "Genervt"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-07.webp",
+        "label": "Entschlossen"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-08.webp",
+        "label": "Verärgert"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-09.webp",
+        "label": "Unsicher"
+      }
+    ],
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/cefin.webp",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-01.webp",
+            "label": "Neutral"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-02.webp",
+            "label": "Freundlich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-03.webp",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-04.webp",
+            "label": "Skeptisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-05.webp",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-06.webp",
+            "label": "Genervt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-07.webp",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-08.webp",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-01-v1-09.webp",
+            "label": "Unsicher"
+          }
+        ],
+        "createdAt": "2026-11-28T21:30:00.000Z",
+        "updatedAt": "2026-11-28T21:30:00.000Z"
+      },
+      {
+        "id": "avatar-caer-ysgellfor-set-02",
+        "name": "Set 02 · Gespräch und Kommunikation",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/cefin.webp",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-02-v1-01.webp",
+            "label": "Redend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-02-v1-02.webp",
+            "label": "Gedanke"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-02-v1-03.webp",
+            "label": "Zuflüsternd"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-02-v1-04.webp",
+            "label": "Schelmisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-02-v1-05.webp",
+            "label": "Rufen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-02-v1-06.webp",
+            "label": "Verkünden"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-02-v1-07.webp",
+            "label": "Schreiend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-02-v1-08.webp",
+            "label": "Flirtend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-02-v1-09.webp",
+            "label": "Zeigend"
+          }
+        ],
+        "createdAt": "2026-11-28T21:30:00.000Z",
+        "updatedAt": "2026-11-28T21:30:00.000Z"
+      },
+      {
+        "id": "avatar-caer-ysgellfor-set-03",
+        "name": "Set 03 · Zusätzliche Emotionen",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/cefin.webp",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-03-v1-01.webp",
+            "label": "Verlegen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-03-v1-02.webp",
+            "label": "Überheblich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-03-v1-03.webp",
+            "label": "Fassungslos"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-03-v1-04.webp",
+            "label": "Verschmitzt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-03-v1-05.webp",
+            "label": "Triumphierend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-03-v1-06.webp",
+            "label": "Traurig"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-03-v1-07.webp",
+            "label": "Angewidert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-03-v1-08.webp",
+            "label": "Bittend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/cefin/set-03-v1-09.webp",
+            "label": "Schadenfroh"
+          }
+        ],
+        "createdAt": "2026-11-28T21:30:00.000Z",
+        "updatedAt": "2026-11-28T21:30:00.000Z"
+      }
+    ]
   }
 }

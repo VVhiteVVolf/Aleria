@@ -3,7 +3,7 @@
 (function () {
   'use strict';
 
-  async function load(path) {
+  async function loadPackage(path) {
     if (!path) return { zettel: [], updates: [] };
     try {
       const response = await fetch(path, { cache: 'no-store' });
@@ -20,6 +20,20 @@
       window.setTimeout(() => window.TafelRuntime?.toast?.('Zusätzliche Aushänge konnten nicht geladen werden. Bitte die Tafel erneut öffnen.'), 0);
       return { zettel: [], updates: [] };
     }
+  }
+
+  async function loadPublications({ path, publicationIds }) {
+    const selectedIds = new Set(publicationIds);
+    const { zettel } = await loadPackage(path);
+    return zettel.filter(notice => !notice.secret && selectedIds.has(notice.noticeGroupId || notice.id));
+  }
+
+  async function load(path, publicationSources = []) {
+    if (!publicationSources.length) return loadPackage(path);
+    const [local, ...publications] = await Promise.all([
+      loadPackage(path), ...publicationSources.map(loadPublications),
+    ]);
+    return { ...local, zettel: [...local.zettel, ...publications.flat()] };
   }
 
   function merge(state, source) {

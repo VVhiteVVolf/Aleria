@@ -35,7 +35,9 @@
       "enablePageComments": true,
       "sessionCast": [
         "caer-ysgellfor-mabon",
-        "caer-ysgellfor-celyn"
+        "caer-ysgellfor-celyn",
+        "caer-ysgellfor-brenwyn",
+        "caer-ysgellfor-cyrwen"
       ],
       "pages": [
         {
@@ -65,7 +67,7 @@
               "Caer Ysgellfor · Bannkreis Gwynthor"
             ]
           ],
-          "description": "<p>Schmiede und Stellmacherei teilen sich den Werkstattbau und den Hof. Mabon nimmt Hufbeschlag, Eisenarbeiten und die Reparatur von Werkzeug an. Celyn prüft Rad, Nabe und Wagenholz. Bei einem lockeren Rad nimmt Celyn das Maß und richtet das Holz, bevor Mabon den Eisenreifen anpasst.</p><p>Kleine Ausbesserungen können Fuhrleute am Tor anfragen. Für längere Arbeiten vereinbaren die beiden eine Abholung. Steht ein beladener Wagen in der Remise, bespricht Celyn mit Briallen vorab, ob umgeladen und der Wagen in die Werkstatt gebracht werden muss.</p><p>Unter dem Vordach lagert Celyn trockenes Holz für Speichen und Stiele. Mabon hält Nägel, Beschläge und einige gebrauchsfertige Stücke bereit. Bei Arbeiten an beladenen Wagen und schweren Rädern bestellen die beiden bei Bedarf tagweise eine Hofhilfe.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur interaktiven Ortskarte</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor\">Zur Burg und Ortsübersicht</a></p><h3>Szenen</h3><ul><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-schmiede&amp;thread=caer-ysgellfor-schmiede%3A%3Asession%3Acaer-ysgellfor-schmiedewerkstatt\">Schmiedewerkstatt</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-schmiede&amp;thread=caer-ysgellfor-schmiede%3A%3Asession%3Acaer-ysgellfor-stellmacherei\">Stellmacherei</a></li></ul>"
+          "description": "<p>Schmiede und Stellmacherei teilen sich den Werkstattbau und den Hof. Mabon nimmt Hufbeschlag, Eisenarbeiten und die Reparatur von Werkzeug an. Celyn prüft Rad, Nabe und Wagenholz. Bei einem lockeren Rad nimmt Celyn das Maß und richtet das Holz, bevor Mabon den Eisenreifen anpasst.</p><p>Kleine Ausbesserungen können Fuhrleute am Tor anfragen. Für längere Arbeiten vereinbaren die beiden eine Abholung. Steht ein beladener Wagen in der Remise, bespricht Celyn mit Briallen vorab, ob umgeladen und der Wagen in die Werkstatt gebracht werden muss.</p><p>Mabon und Celyn sind verheiratet und wohnen neben ihren Werkstätten. Brenwyn lernt bei Mabon das Schmiedehandwerk und geht abends zurück auf den Ackerhof. Cyrwen ist bei Celyn in der Lehre und wohnt in der Werkstattunterkunft. Bei besonders schweren Aufträgen bestellen Mabon und Celyn bei Bedarf tagweise eine Hofhilfe.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur interaktiven Ortskarte</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor\">Zur Burg und Ortsübersicht</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-haelarn&amp;mode=view\">Zum Stammbaum der Haelarn</a></p><h3>Szenen</h3><ul><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-schmiede&amp;thread=caer-ysgellfor-schmiede%3A%3Asession%3Acaer-ysgellfor-schmiedewerkstatt\">Schmiedewerkstatt</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-schmiede&amp;thread=caer-ysgellfor-schmiede%3A%3Asession%3Acaer-ysgellfor-stellmacherei\">Stellmacherei</a></li></ul>"
         },
         {
           "schemaVersion": 1,
@@ -114,14 +116,34 @@
                         "title": "Mabon",
                         "subtitle": "Schmiedemeister",
                         "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/mabon.webp",
-                        "text": "<p>Mabon fertigt Beschläge und einfache Eisenwaren und richtet verschlissenes Gerät. Ob ein Stück ausgebessert werden kann, entscheidet er nach einem Blick darauf am Werkstatttor.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-mabon\">Zur Figurenakte</a></p>"
+                        "text": "<p>Mabon fertigt Beschläge und einfache Eisenwaren und richtet verschlissenes Gerät. Ob ein Stück ausgebessert werden kann, entscheidet er nach einem Blick am Werkstatttor. Er ist mit Celyn verheiratet.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-mabon\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-haelarn&amp;mode=view\">Zum Stammbaum</a></p>"
                       },
                       {
                         "id": "schmiede-celyn",
                         "title": "Celyn",
                         "subtitle": "Stellmachermeisterin",
                         "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/celyn.webp",
-                        "text": "<p>Celyn fertigt Holzteile für Hofgerät und Wagen und passt sie vor Ort ein. Für Beschläge arbeitet sie mit Mabon zusammen. In der Remise kennt sie die Spuren fast jeden Rades.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-celyn\">Zur Figurenakte</a></p>"
+                        "text": "<p>Celyn fertigt Holzteile für Hofgerät und Wagen und passt sie vor Ort ein. Für Beschläge arbeitet sie mit ihrem Mann Mabon zusammen. In der Remise kennt sie die Spuren fast jeden Rades.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-celyn\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-haelarn&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Lehre an den beiden Werkplätzen",
+                    "columns": 2,
+                    "nodes": [
+                      {
+                        "id": "schmiede-brenwyn",
+                        "title": "Brenwyn",
+                        "subtitle": "Schmiedelehrling",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/brenwyn.webp",
+                        "text": "<p>Brenwyn ist der ältere Sohn von Mair und Brenor. Er wohnt auf dem Ackerhof und geht zur Lehre bei Mabon in die Schmiede. Dort lernt er, Nägel, Haken und einfache Beschläge zu fertigen.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-brenwyn\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-caeonwydd&amp;mode=view\">Zum Stammbaum</a></p>"
+                      },
+                      {
+                        "id": "schmiede-cyrwen",
+                        "title": "Cyrwen",
+                        "subtitle": "Stellmacherlehrling",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/cyrwen.webp",
+                        "text": "<p>Cyrwen lernt bei Celyn, Speichen einzupassen und Räder auf ihren Lauf zu prüfen. Sie schläft in der Werkstattunterkunft und trifft nach Feierabend oft Brenwyn und Elen Gwenithen in der Ährengarbe.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-cyrwen\">Zur Figurenakte</a></p>"
                       }
                     ]
                   },
@@ -381,9 +403,10 @@
           "sessionPage": true,
           "sessionCast": [
             "caer-ysgellfor-mabon",
-            "caer-ysgellfor-celyn"
+            "caer-ysgellfor-celyn",
+            "caer-ysgellfor-brenwyn"
           ],
-          "sessionIntro": "<p>Am Amboss liegen Beschläge, Eisenhaken und ein ausgebrochener Spaten. Mabon schaut am Werkstatttor zuerst auf Huf und Eisen. Bei einem länger dauernden Auftrag vereinbart er eine Abholung. Auf der Werkbank steht ein Rad, für das Celyn am Nachmittag das Maß des neuen Reifens bringt.</p><p><strong>Hier anzutreffen</strong> Mabon, Celyn.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionIntro": "<p>Am Amboss liegen Beschläge, Eisenhaken und ein ausgebrochener Spaten. Mabon schaut am Werkstatttor zuerst auf Huf und Eisen. Brenwyn legt die fertigen Nägel nach Größe aus. Auf der Werkbank steht ein Rad, für das Celyn am Nachmittag das Maß des neuen Reifens bringt.</p><p><strong>Hier anzutreffen</strong> Mabon, Celyn, Brenwyn.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
           "sessionHint": "Ländliche Handwerkswerkstatt · Caer Ysgellfor",
           "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
           "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
@@ -405,9 +428,10 @@
           "sessionPage": true,
           "sessionCast": [
             "caer-ysgellfor-celyn",
-            "caer-ysgellfor-mabon"
+            "caer-ysgellfor-mabon",
+            "caer-ysgellfor-cyrwen"
           ],
-          "sessionIntro": "<p>Unter dem Vordach trocknen Leisten und Speichen. Celyn prüft an einem Wagen, ob nur der Reifen lose ist oder auch die Nabe Spiel hat. Erst wenn das Holz sitzt, gibt sie das Maß an Mabon. Bei einem beladenen Wagen ruft sie zunächst Briallen herbei, um das Umladen zu besprechen.</p><p><strong>Hier anzutreffen</strong> Celyn, Mabon.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionIntro": "<p>Unter dem Vordach trocknen Leisten und Speichen. Celyn prüft, ob die Nabe Spiel hat, und zeigt Cyrwen den Spalt am Zapfen. Cyrwen hält das Rad fest, während Celyn Maß nimmt. Wenn das Holz sitzt, kann Mabon den Reifen anpassen.</p><p><strong>Hier anzutreffen</strong> Celyn, Mabon, Cyrwen.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
           "sessionHint": "Ländliche Handwerkswerkstatt · Caer Ysgellfor",
           "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
           "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",

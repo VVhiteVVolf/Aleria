@@ -2,20 +2,22 @@ import assert from 'node:assert/strict';
 import { access, readFile } from 'node:fs/promises';
 import { test } from 'node:test';
 import vm from 'node:vm';
-import { buildYsgellforMap } from '../../Karten/modules/caer-ysgellfor/ysgellfor-map.mjs';
+import { buildYsgellforMap, ysgellforMapConfig } from '../../Karten/modules/caer-ysgellfor/ysgellfor-map.mjs';
+import { peopleGroups } from '../../Karten/modules/people/people-model.mjs';
+import { CASTELL_YSGELLFOR_BOARD_ID, CASTELL_YSGELLFOR_ID } from '../modules/caer-ysgellfor/castell-ysgellfor.mjs';
 import { GWENITHEN_FAMILY, GWENITHEN_LOCALITY, GWENITHEN_LOCAL_PERSONS } from '../../Stammbäume/assets/js/data/caer-ysgellfor/gwenithen-family.js';
 import { YSGELLFOR_ANIMALS, ysgellforAnimalsForScene } from '../modules/caer-ysgellfor/ysgellfor-animals.mjs';
 import { YSGELLFOR_ASSIGNED_SERVICES, YSGELLFOR_MILITARY_INVESTIGATOR } from '../modules/caer-ysgellfor/ysgellfor-assigned-services.mjs';
 import { YSGELLFOR_ARREST_RESIDENTS, YSGELLFOR_CASTLE_STAFF } from '../modules/caer-ysgellfor/ysgellfor-castle-staff.mjs';
 import { buildYsgellforRegistrations, YSGELLFOR_SECTION_PATH } from '../modules/caer-ysgellfor/ysgellfor-modules.mjs';
 import { YSGELLFOR_LOCAL_FIGURES, YSGELLFOR_STAFF } from '../modules/caer-ysgellfor/ysgellfor-people.mjs';
-import { ysgellforSceneDestination, YSGELLFOR_MAP, YSGELLFOR_SCENES } from '../modules/caer-ysgellfor/ysgellfor-scenes.mjs';
+import { ysgellforSceneDestination, YSGELLFOR_ART, YSGELLFOR_MAP, YSGELLFOR_SCENES } from '../modules/caer-ysgellfor/ysgellfor-scenes.mjs';
 
 const registrations = buildYsgellforRegistrations();
 const entries = registrations.map(registration => registration.entry);
 const read = path => readFile(new URL(path, import.meta.url), 'utf8');
 
-test('the built archive contains one Caer Ysgellfor category and its eight buildings', async () => {
+test('the built archive contains the eight location modules and the courtyard scene', async () => {
   const generated = await read('../modules/caer-ysgellfor/ysgellfor-data.js');
   assert.match(await read('../AleriaAlmanach.html'), /<script src="\.\/modules\/caer-ysgellfor\/ysgellfor-data\.js\?/);
   const context = vm.createContext({ SECTIONS: [] });
@@ -26,20 +28,46 @@ test('the built archive contains one Caer Ysgellfor category and its eight build
   assert.deepEqual(section.path, YSGELLFOR_SECTION_PATH);
   assert.equal(section.tab, 'Völker & Kulturen');
   assert.deepEqual(section.entries, entries);
-  assert.equal(entries.length, 8);
+  assert.equal(entries.length, 9);
+  assert.equal(entries.at(-1).id, CASTELL_YSGELLFOR_ID);
 });
 
 test('castle starts with the interactive map and every building has one local hierarchy', () => {
   assert.equal(entries[0].pages[0].mapTemplatePage, true);
   assert.equal(entries[0].pages[0].mapTemplate.tabs[0].imageLink, YSGELLFOR_MAP);
-  assert(entries.every(entry => entry.pages.filter(page => page.hierarchyPage).length === 1));
+  assert(entries.filter(entry => entry.id !== CASTELL_YSGELLFOR_ID)
+    .every(entry => entry.pages.filter(page => page.hierarchyPage).length === 1));
   const castle = entries[0].pages.find(page => page.hierarchyPage).hierarchy;
   const officeRows = castle.trees.find(tree => tree.id === 'verwaltung').levels;
   assert.deepEqual(officeRows[1].nodes.map(person => person.title), ['Angharad', 'Rhiwallon Ysgellfor']);
   assert.equal(castle.trees[0].levels[0].nodes[0].title, 'Rhydric Argall');
 });
 
-test('one family directory in the main module separates four households and five locally posted individuals', async () => {
+test('the courtyard has a unique interactive thread and embeds only a registered local board on page two', async () => {
+  const entry = entries.find(entry => entry.id === CASTELL_YSGELLFOR_ID);
+  const [scene, board] = entry.pages;
+  assert.equal(entry.pages.length, 2);
+  assert.equal(entry.title, 'Innenhof von Caer Ysgellfor');
+  assert.equal(entry.stamp, 'Caer Ysgellfor');
+  assert.equal(board.pageTitle, 'Anzeigetafel von Caer Ysgellfor');
+  assert.equal(scene.sessionPage, true);
+  assert.equal(scene.sessionCast.length, 5);
+  const context = vm.createContext({ escapeHtml: value => String(value), buildNav: () => '', window: {} });
+  for (const file of ['../modules/comments/comments-routing.js', '../modules/notice-board-embed/notice-board-embed.js',
+    '../../Anzeigetafeln/tafeln.registry.js']) vm.runInContext(await read(file), context);
+  const thread = context.getCommentThreadForPage(scene, entry, 0);
+  assert.equal(thread.threadId, 'castell-ysgellfor::session:castell-ysgellfor-innenhof');
+  assert.equal(context.getInlineCommentThreadForPage(board, entry, 1), null);
+  assert.equal(context.window.TafelRegistry.byId(board.noticeBoardId)?.id, CASTELL_YSGELLFOR_BOARD_ID);
+  assert.match(context.buildNoticeBoardEmbedPage(board, entry, 1, 2), /<iframe class="notice-board-embed-frame" src="\/Anzeigetafeln\/tafel\.html\?tafel=cenyr-/);
+  for (const invalid of ['https://example.org', '../tafel', 'example&foo=bar', '"><script>']) {
+    assert.equal(context.sanitizeNoticeBoardEmbedId(invalid), '');
+    assert.doesNotMatch(context.buildNoticeBoardEmbedPage({ ...board, noticeBoardId: invalid }, entry, 1, 2), /<iframe/);
+  }
+  await access(new URL(`../..${scene.image}`, import.meta.url));
+});
+
+test('one family directory in the main module lists eight households and five locally posted individuals', async () => {
   const allPages = entries.flatMap(entry => entry.pages);
   assert(!allPages.some(page => page.familyTreePage || page.familyTree));
   const overviews = allPages.filter(page => page.commentThreadKey === 'familien');
@@ -57,7 +85,9 @@ test('one family directory in the main module separates four households and five
     await access(new URL(image.startsWith('/') ? '../..' + image : '../' + image, import.meta.url));
     ids.push(target.searchParams.get('family'));
   }
-  assert.deepEqual(ids, ['haus-ysgellfor', 'haus-maesren', 'haus-gwenithen', 'haus-argall']);
+  assert.deepEqual(ids, ['haus-ysgellfor', 'haus-maesren', 'haus-gwenithen', 'haus-argall',
+    'haus-haelarn', 'haus-caeonwydd', 'haus-brynlaeth', 'haus-porthonnen']);
+  for (const name of ['Ifan', 'Eifion', 'Cyrwen']) assert(overview.description.includes(name));
   const postings = overview.familyDirectory.postings;
   assert.deepEqual(postings.map(person => person.name), [
     'Selydr Myrgath', 'Aerwych Brândyddyn', 'Gweirlun Brândyddyn', 'Talyfer Gwyllach', 'Helygae Swyll'
@@ -82,7 +112,7 @@ test('the innkeeper crest and local family tree identify the same residents on t
   assert.equal(new URL(inn.crestLink, 'https://aleria.example').searchParams.get('family'), rootFamilyId);
   assert(GWENITHEN_LOCAL_PERSONS.every(person => innEntry.sessionCast.includes(person.worldPersonId)));
   const mother = GWENITHEN_LOCAL_PERSONS.find(person => person.id === 'aderys-gwenithen');
-  const siblings = GWENITHEN_LOCAL_PERSONS.filter(person => person.id !== mother.id);
+  const siblings = GWENITHEN_LOCAL_PERSONS.filter(person => ['sioned-gwenithen', 'rhunedd-gwenithen'].includes(person.id));
   const father = GWENITHEN_FAMILY.persons.find(person => person.id === 'vater-gwenithen');
   assert.equal(mother.familyRole, 'core');
   assert.equal(father.familyRole, 'married');
@@ -90,6 +120,65 @@ test('the innkeeper crest and local family tree identify the same residents on t
   assert.deepEqual(GWENITHEN_FAMILY.timeJumps[0].childIds, [mother.id]);
   const children = GWENITHEN_FAMILY.parentages.filter(parentage => parentage.parentIds.includes(mother.id));
   assert.deepEqual(children.map(parentage => parentage.childId).sort(), siblings.map(person => person.id).sort());
+});
+
+test('the local people layer links each place to its own household and assigned staff', async () => {
+  const { peopleLayer, householdLayer } = ysgellforMapConfig();
+  const { state: { pins } } = buildYsgellforMap();
+  const groups = peopleGroups(pins, peopleLayer.groups);
+  const peopleAt = scene => groups.find(({ pin }) => pin.id === `ysgellfor-${scene}`).members;
+  const namesAt = scene => peopleAt(scene).map(person => person.name);
+
+  assert.equal(peopleLayer.label, 'Personen');
+  assert.equal(peopleLayer.scope, 'places');
+  assert.equal(householdLayer, false);
+  assert.deepEqual(groups.map(({ pin }) => pin.id), pins.map(pin => pin.id));
+  assert.deepEqual(namesAt('zollstation-osten'), ['Idwal', 'Gwenonwy Ysgellfor']);
+  assert.deepEqual(namesAt('burgkapelle'), ['Abaelen', 'Neddyr', 'Saithen']);
+  assert.deepEqual(namesAt('burggrabfeld'), ['Kyror', 'Uwchban', 'Neddyr', 'Saithen']);
+  assert.deepEqual(namesAt('hundezwinger'), ['Abaelor', 'Oeneth', 'Maeron']);
+  assert.deepEqual(namesAt('ysgellfor-wohnstube'), ['Madog Ysgellfor', 'Angharad', 'Rhiwallon Ysgellfor', 'Gwenonwy Ysgellfor', 'Iorwerth Ysgellfor']);
+  assert.deepEqual(namesAt('aehrengarbe-schankstube'), [...GWENITHEN_LOCAL_PERSONS.map(person => person.name), 'Ifan', 'Llinos']);
+  assert.deepEqual(namesAt('maesren-kraemerladen'), ['Anwen Maesren', 'Rhufan Maesren', 'Tegan Maesren']);
+  assert.deepEqual(namesAt('schmiedewerkstatt'), ['Mabon', 'Celyn', 'Brenwyn', 'Cyrwen']);
+  assert.deepEqual(namesAt('ackerhof'), ['Mair', 'Brenor', 'Gwenella', 'Brenwyn', 'Iwrban']);
+  assert.deepEqual(namesAt('viehhof'), ['Guto', 'Nerys', 'Saithwyn', 'Avelin']);
+  assert.deepEqual(namesAt('annahmehof'), ['Angharad', 'Gwenonwy Ysgellfor', 'Briallen', 'Madog Ysgellfor', 'Iorwerth Ysgellfor', 'Tegid', 'Iwrwyn', 'Lleuar', 'Thalen']);
+  assert.deepEqual(namesAt('warenlager'), ['Angharad', 'Briallen', 'Tegid']);
+  for (const [scene, workersLivingElsewhere] of [
+    ['schmiedewerkstatt', ['Brenwyn']], ['zollstation-westen', ['Nerys']], ['burghof', ['Iwrwyn', 'Brenor']]
+  ]) {
+    for (const name of workersLivingElsewhere) assert(!peopleAt(scene).find(person => person.name === name).role.includes('wohnt hier'));
+  }
+  for (const [scene, residentsWorkingElsewhere] of [
+    ['ackerhof', ['Brenor', 'Brenwyn']], ['viehhof', ['Nerys']], ['annahmehof', ['Iwrwyn']]
+  ]) {
+    for (const name of residentsWorkingElsewhere) assert(peopleAt(scene).find(person => person.name === name).role.includes('wohnt hier'));
+  }
+  const military = YSGELLFOR_MILITARY_INVESTIGATOR;
+  const investigator = peopleAt('mannschaftsstube').find(person => person.id === military.worldPersonId);
+  assert.equal(investigator.name, military.name);
+  assert.equal(investigator.role, military.title);
+  assert.equal(investigator.portrait, military.portrait);
+  assert.deepEqual(peopleGroups(pins, peopleLayer.groups, { filter: 'ysgellfor-gewerbe' }).map(({ pin }) => pin.id),
+    ['ysgellfor-aehrengarbe-schankstube', 'ysgellfor-schmiedewerkstatt', 'ysgellfor-maesren-kraemerladen']);
+
+  const { characters } = JSON.parse(await read('../../CharakterDatenbank/generated/characters.snapshot.json'));
+  const figures = new Map(characters.map(person => [person.id, person]));
+  for (const { members } of groups) {
+    assert.equal(new Set(members.map(person => person.id)).size, members.length);
+    for (const { id, name, role, portrait, href } of members) {
+      assert.equal(figures.get(id)?.name, name, id);
+      assert.ok(role, id);
+      assert.equal(href, `/AleriaAlmanach/AleriaAlmanach.html?character=${encodeURIComponent(id)}`);
+      await access(new URL(`../..${portrait}`, import.meta.url));
+    }
+  }
+  for (const { id, portrait } of peopleAt('aehrengarbe-schankstube')) {
+    const profile = figures.get(id);
+    assert.equal(profile.portrait, portrait, id);
+    assert.equal(profile.biography.biography.portrait, portrait, id);
+  }
 });
 
 test('Maesrens Reisebedarf uses its own scene, service roster and goods register', () => {
@@ -123,41 +212,50 @@ test('the castle places its officers, six arms staff and twenty local guards in 
 });
 
 test('local workshops and yards distinguish on-site staff, contracted help and trade links', () => {
-  for (const [location, treeId, role, resident] of [
-    ['schmiede', 'werkstatt', 'Hofhilfe', 'celyn'],
-    ['vorratshof', 'annahme-lager', 'Ladehilfe', 'briallen'],
-    ['ackerhof', 'hofbetrieb', 'Erntehilfe', 'guto'],
-    ['viehhof', 'hofbetrieb', 'Stallhilfe', 'mair']
+  for (const [location, treeId, temporaryRole, onSite, sceneAssignments] of [
+    ['schmiede', 'werkstatt', 'Hofhilfe', ['celyn', 'brenwyn', 'cyrwen'], [['schmiedewerkstatt', 'brenwyn'], ['stellmacherei', 'cyrwen']]],
+    ['vorratshof', 'annahme-lager', 'Ladehilfe', ['briallen', 'lleuar', 'thalen'], [['kornspeicher', 'lleuar'], ['remise', 'thalen']]],
+    ['ackerhof', 'hofbetrieb', 'Erntehilfe', ['guto', 'gwenella', 'iwrban'], [['ackerhof', 'gwenella'], ['ackerhof', 'iwrban']]],
+    ['viehhof', 'hofbetrieb', 'Stallhilfe', ['mair', 'saithwyn', 'avelin'], [['viehhof', 'saithwyn'], ['viehhof', 'avelin']]]
   ]) {
     const entry = entries.find(entry => entry.id === `caer-ysgellfor-${location}`);
     const tree = entry.pages.find(page => page.hierarchyPage).hierarchy.trees.find(tree => tree.id === treeId);
     const staff = tree.levels.flatMap(level => level.nodes);
-    assert(staff.find(member => member.title === role && !member.text.includes('Zur Figurenakte')));
-    assert(staff.find(member => member.id === `${location}-${resident}` && member.text.includes('Zur Figurenakte')));
-    assert(entry.sessionCast.includes(`caer-ysgellfor-${resident}`));
+    assert(staff.find(member => member.title === temporaryRole && !member.text.includes('Zur Figurenakte')));
+    for (const resident of onSite) {
+      assert(staff.find(member => member.id === `${location}-${resident}` && member.text.includes('Zur Figurenakte')));
+      assert(entry.sessionCast.includes(`caer-ysgellfor-${resident}`));
+    }
+    for (const [scene, resident] of sceneAssignments) {
+      const page = entry.pages.find(({ commentThreadKey }) => commentThreadKey === `caer-ysgellfor-${scene}`);
+      assert(page.sessionCast.includes(`caer-ysgellfor-${resident}`));
+    }
   }
   const inn = entries.find(entry => entry.id === 'caer-ysgellfor-herberge');
   assert.match(inn.pages.find(page => page.commentThreadKey === 'ueberblick').description, /\?entry=marchwern-gestuet/);
 });
 
-test('the Ährengarbe has a household of three and two paid employees', async () => {
+test('both Gwenithen households work in the Ährengarbe alongside two paid employees', async () => {
   const inn = entries.find(({ id }) => id === 'caer-ysgellfor-herberge');
   const actorIds = keys => keys.map(key => `caer-ysgellfor-${key}`);
-  assert.deepEqual(inn.sessionCast, actorIds(['sioned', 'rhunedd', 'aderys', 'ifan', 'llinos']));
+  assert.deepEqual(inn.sessionCast, [...GWENITHEN_LOCAL_PERSONS.map(person => person.worldPersonId), ...actorIds(['ifan', 'llinos'])]);
   const [family, employees] = inn.pages.find(page => page.hierarchyPage).hierarchy.trees;
   assert.equal(family.id, 'betrieb');
   assert.equal(employees.parentTreeId, family.id);
   assert.deepEqual(family.levels.flatMap(level => level.nodes.map(node => node.title)),
-    ['Sioned Gwenithen', 'Rhunedd Gwenithen', 'Aderys Gwenithen']);
+    GWENITHEN_LOCAL_PERSONS.map(person => person.name));
   assert.deepEqual(employees.levels.flatMap(level => level.nodes.map(node => node.title)), ['Ifan', 'Llinos']);
   assert.deepEqual(inn.pages.filter(page => page.sessionPage).map(page => [page.commentThreadKey, page.sessionCast]), [
-    ['caer-ysgellfor-aehrengarbe-schankstube', actorIds(['sioned', 'rhunedd', 'llinos'])],
-    ['caer-ysgellfor-aehrengarbe-gaestekammer', actorIds(['rhunedd', 'aderys', 'llinos'])],
-    ['caer-ysgellfor-aehrengarbe-stallhof', actorIds(['ifan', 'rhunedd'])]
+    ['caer-ysgellfor-aehrengarbe-schankstube', actorIds(['sioned', 'rhunedd', 'llinos', 'elen-gwenithen', 'nia-gwenithen', 'bedwyr-gwenithen', 'iestyn-gwenithen'])],
+    ['caer-ysgellfor-aehrengarbe-gaestekammer', actorIds(['rhunedd', 'aderys', 'llinos', 'rhunedd-ehefrau'])],
+    ['caer-ysgellfor-aehrengarbe-stallhof', actorIds(['ifan', 'rhunedd', 'sioned-ehemann', 'iwan-gwenithen'])]
   ]);
-  for (const member of [...family.levels, ...employees.levels].flatMap(level => level.nodes)) {
-    await access(new URL('../..' + member.portrait, import.meta.url));
-  }
+  const portraits = inn.sessionCast.map(id => `${YSGELLFOR_ART}/portraits/${id.slice('caer-ysgellfor-'.length)}.webp`);
+  const staffNodes = [...family.levels, ...employees.levels].flatMap(level => level.nodes);
+  assert.deepEqual(staffNodes.map(node => node.portrait), portraits);
+  const innGroup = ysgellforMapConfig().peopleLayer.groups.find(group => group.pinId === 'ysgellfor-aehrengarbe-schankstube');
+  assert.deepEqual(innGroup.members.map(member => member.portrait), portraits);
+  await Promise.all(portraits.map(portrait => access(new URL('../..' + portrait, import.meta.url))));
 });
 
 test('the lower castle ranks use Rheunwaith names and appear in their work scenes under the existing offices', async () => {
@@ -171,14 +269,14 @@ test('the lower castle ranks use Rheunwaith names and appear in their work scene
     ['kapelle', 'obrigkeit', ['abaelen', 'neddyr', 'saithen', 'kyror', 'uwchban']],
     ['burgdienst', 'ortswache', ['firric', 'abaelor', 'oeneth']]
   ];
-  const keys = new Set(YSGELLFOR_CASTLE_STAFF.map(([key]) => 'burg-' + key));
+  const keys = new Set([...YSGELLFOR_CASTLE_STAFF.map(([key]) => key), 'iwrwyn', 'brenor'].map(key => 'burg-' + key));
   for (const [treeId, parentTreeId, people] of assignments) {
     const tree = castle.trees.find(candidate => candidate.id === treeId);
     assert.equal(tree.parentTreeId, parentTreeId);
     assert.deepEqual(tree.levels.flatMap(level => level.nodes).map(node => node.id).filter(id => keys.has(id)), people.map(key => 'burg-' + key));
   }
   const active = new Set(YSGELLFOR_SCENES.burg.flatMap(scene => scene.people));
-  assert.equal(YSGELLFOR_CASTLE_STAFF.length, 16);
+  assert.equal(keys.size, 16);
   for (const [key, name, , , gender] of YSGELLFOR_CASTLE_STAFF) {
     assert(names.rheunwaith.groups[gender === 'weiblich' ? 1 : 0].names.includes(name), name);
     assert(active.has(key), key);

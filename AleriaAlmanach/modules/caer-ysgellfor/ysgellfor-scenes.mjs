@@ -6,7 +6,7 @@ import { YSGELLFOR_ARMS_STAFF } from './ysgellfor-watch.mjs';
 export const YSGELLFOR_ART = '/AleriaAlmanach/assets/caer-ysgellfor';
 export const YSGELLFOR_MAP_ID = 'caer-ysgellfor';
 export const YSGELLFOR_MAP = `/Karten/karte.html?map=${YSGELLFOR_MAP_ID}`;
-export const YSGELLFOR_MAP_IMAGE = '/Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor.webp';
+export const YSGELLFOR_MAP_IMAGE = '/Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor-v6.webp';
 
 export const YSGELLFOR_SCENES = {
   burg: [
@@ -49,28 +49,28 @@ export const YSGELLFOR_SCENES = {
   ],
   herberge: YSGELLFOR_INN_SCENES,
   schmiede: [
-    { id: 'schmiedewerkstatt', title: 'Schmiedewerkstatt', people: ['mabon', 'celyn'],
-      intro: 'Am Amboss liegen Beschläge, Eisenhaken und ein ausgebrochener Spaten. Mabon schaut am Werkstatttor zuerst auf Huf und Eisen. Bei einem länger dauernden Auftrag vereinbart er eine Abholung. Auf der Werkbank steht ein Rad, für das Celyn am Nachmittag das Maß des neuen Reifens bringt.' },
-    { id: 'stellmacherei', title: 'Stellmacherei', people: ['celyn', 'mabon'],
-      intro: 'Unter dem Vordach trocknen Leisten und Speichen. Celyn prüft an einem Wagen, ob nur der Reifen lose ist oder auch die Nabe Spiel hat. Erst wenn das Holz sitzt, gibt sie das Maß an Mabon. Bei einem beladenen Wagen ruft sie zunächst Briallen herbei, um das Umladen zu besprechen.' }
+    { id: 'schmiedewerkstatt', title: 'Schmiedewerkstatt', people: ['mabon', 'celyn', 'brenwyn'],
+      intro: 'Am Amboss liegen Beschläge, Eisenhaken und ein ausgebrochener Spaten. Mabon schaut am Werkstatttor zuerst auf Huf und Eisen. Brenwyn legt die fertigen Nägel nach Größe aus. Auf der Werkbank steht ein Rad, für das Celyn am Nachmittag das Maß des neuen Reifens bringt.' },
+    { id: 'stellmacherei', title: 'Stellmacherei', people: ['celyn', 'mabon', 'cyrwen'],
+      intro: 'Unter dem Vordach trocknen Leisten und Speichen. Celyn prüft, ob die Nabe Spiel hat, und zeigt Cyrwen den Spalt am Zapfen. Cyrwen hält das Rad fest, während Celyn Maß nimmt. Wenn das Holz sitzt, kann Mabon den Reifen anpassen.' }
   ],
   vorratshof: [
-    { id: 'annahmehof', title: 'Annahmehof und Waage', people: ['madog', 'briallen', 'gwenonwy', 'tegid'],
-      intro: 'Briallen legt die Gewichte auf und ruft Gwenonwy die Menge vom Waagebalken zu. Ein feuchter Sack steht abseits, bis Madog entschieden hat, wie er erfasst wird. Tegid wartet mit Wildbret und Fellen auf seinen eigenen Eintrag. Von der Waage aus gehen die Lieferungen in die getrennten Lager.' },
-    { id: 'kornspeicher', title: 'Kornspeicher', people: ['angharad', 'briallen', 'iorwerth'],
-      intro: 'Sackmarken trennen die Lieferungen aus den Höfen des Bannkreises, Bronhir und Bronfelen. Iorwerth läuft mit der Liste an den trockenen Stapeln entlang. Er legt die Säcke für die nächste Fuhre bereit, wenn Angharad den Posten geprüft hat. Briallen bringt neue Meldungen von der Waage.' },
+    { id: 'annahmehof', title: 'Annahmehof und Waage', people: ['madog', 'briallen', 'gwenonwy', 'tegid', 'thalen'],
+      intro: 'Briallen legt die Gewichte auf und ruft Gwenonwy die Menge vom Waagebalken zu. Ein feuchter Sack steht abseits, bis Madog entschieden hat, wie er erfasst wird. Tegid wartet mit Wildbret und Fellen auf seinen eigenen Eintrag. Thalen bringt die freigegebenen Säcke zum Speicher.' },
+    { id: 'kornspeicher', title: 'Kornspeicher', people: ['angharad', 'briallen', 'iorwerth', 'lleuar'],
+      intro: 'Sackmarken trennen die Lieferungen aus den Höfen des Bannkreises, Bronhir und Bronfelen. Iorwerth läuft mit der Liste an den trockenen Stapeln entlang. Lleuar räumt den Gang frei und legt Bretter für die nächste Lieferung aus. Briallen bringt neue Meldungen von der Waage.' },
     { id: 'warenlager', title: 'Warenlager', people: ['angharad', 'briallen', 'tegid'],
       intro: 'Obst und Gemüse stehen luftig in Kisten. Briallen weist Tegid mit dem Wildbret zur kühlen Kammer und mit den Fellen zum trockenen Abteil. Angharad stellt die ältere Ware zur Tür, damit sie auf die erste Fuhre nach Gwynthor kommt.' },
-    { id: 'remise', title: 'Wagenremise', people: ['iorwerth', 'briallen', 'celyn'],
-      intro: 'Iorwerth stellt die Fracht in Ladereihenfolge unter das Remisendach. Zwei Fuhrleute rollen ihre leeren Wagen heran. Briallen lässt das Verladen für einen Augenblick warten, während Celyn am rechten Hinterrad nach der lockeren Nabe schaut.' }
+    { id: 'remise', title: 'Wagenremise', people: ['iorwerth', 'briallen', 'celyn', 'thalen'],
+      intro: 'Iorwerth stellt die Fracht in Ladereihenfolge unter das Remisendach. Thalen weist den Fuhrleuten ihre Plätze zu und legt die Plane bereit. Briallen lässt das Verladen für einen Augenblick warten, während Celyn am rechten Hinterrad nach der lockeren Nabe schaut.' }
   ],
   ackerhof: [
-    { id: 'ackerhof', title: 'Ackerhof bei den Feldern', people: ['mair', 'gwenonwy', 'guto'],
-      intro: 'An das kleine Hofhaus schließen Beete, Obstbäume und schmale Getreidestreifen an. Unter dem Vordach legt Mair Saatgut und Wintervorrat beiseite. Gwenonwy wartet am Hoftisch auf die verfügbare Menge für die Annahme, während Guto den Karren für die Körbe und Säcke an die Tür zieht.' }
+    { id: 'ackerhof', title: 'Ackerhof bei den Feldern', people: ['mair', 'gwenonwy', 'guto', 'gwenella', 'iwrban', 'brenor', 'brenwyn'],
+      intro: 'An das Haus der Caeonwydd schließen Beete, Obstbäume und Getreidestreifen an. Mair legt am Hoftisch Saatgut für den nächsten Anbau zurück, während Gwenonwy die verfügbare Menge aufschreibt. Gwenella sortiert das Gemüse, Iwrban trägt die kleinen Körbe herbei und Guto zieht den Karren an die Tür. Brenor und Brenwyn sind vor oder nach ihrer Arbeit an der Burg und in der Schmiede hier anzutreffen.' }
   ],
   viehhof: [
-    { id: 'viehhof', title: 'Viehhof und Koppel', people: ['guto', 'tegid', 'mair'],
-      intro: 'Guto setzt am Stall einen neuen Gatterriegel ein und zeigt auf den trockenen Platz für den Winter. Mair bringt einen Korb Futter vom Ackerhof, bevor sie auf dem Rückweg Stallmist mitnimmt. Tegid hält auf dem Weg zum Vorratshof kurz am Zaun. Dort wird sein Wildbret getrennt von Gutos Abgaben erfasst.' }
+    { id: 'viehhof', title: 'Viehhof und Koppel', people: ['guto', 'tegid', 'mair', 'saithwyn', 'avelin', 'nerys'],
+      intro: 'Guto setzt am Stall einen neuen Gatterriegel ein. Saithwyn füllt die Tränke und Avelin stellt die Milcheimer zum Spülen bereit. Mair bringt Futter vom Ackerhof und Tegid hält auf dem Weg zum Vorratshof kurz am Zaun. Nerys kehrt nach ihrer Ablösung am Südwesttor auf den Hof zurück.' }
   ],
   kraemerladen: [
     { id: 'maesren-kraemerladen', title: 'Ladenstube von Maesrens Reisebedarf', people: ['anwen', 'rhufan', 'tegan'],

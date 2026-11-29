@@ -612,6 +612,7 @@ function sanitizeCourtData(data = {}) {
 // without promoting equal-ranking members to a separate hierarchy level.
 const HIERARCHY_MAX_LEVEL_NODES = 12;
 const HIERARCHY_MAX_LEVELS = 32;
+const HIERARCHY_MAX_DETAIL_ROWS = 12;
 
 function sanitizeHierarchyLevelColumns(value) {
   const columns = Number(value);
@@ -626,15 +627,17 @@ function sanitizeHierarchyDetailRows(items = []) {
       value: String(item?.value || item?.text || '').trim()
     }))
     .filter(item => item.icon || item.label || item.value)
-    .slice(0, 12);
+    .slice(0, HIERARCHY_MAX_DETAIL_ROWS);
 }
 
 function sanitizeHierarchyNode(item = {}, index = 0) {
+  const details = sanitizeHierarchyDetailRows(item?.details);
   return {
     portrait: String(item?.portrait || item?.image || item?.img || '').trim(),
-    title: String(item?.title || item?.name || `Rang ${index + 1}`).trim(),
+    title: String(item?.title || item?.name || '').trim() || `Rang ${index + 1}`,
     subtitle: String(item?.subtitle || item?.role || '').trim(),
-    text: String(item?.text || item?.description || item?.detail || '').trim()
+    text: String(item?.text || item?.description || item?.detail || '').trim(),
+    ...(details.length ? { details } : {})
   };
 }
 
@@ -709,12 +712,22 @@ function sanitizeHierarchyTrees(data = {}) {
     .map((tree, index) => sanitizeHierarchyTree(tree, index, usedIds))
     .filter(tree => tree.label || tree.levels.length)
     .slice(0, 12);
-  const keptTreeIds = new Set(trees.map(tree => tree.id));
-  return trees
-    .map(tree => ({
-      ...tree,
-      parentTreeId: keptTreeIds.has(tree.parentTreeId) && tree.parentTreeId !== tree.id ? tree.parentTreeId : ''
-    }));
+  const treesById = new Map(trees.map(tree => [tree.id, tree]));
+  for (const tree of trees) {
+    if (!treesById.has(tree.parentTreeId)) tree.parentTreeId = '';
+    const ancestors = new Set([tree.id]);
+    let parent = treesById.get(tree.parentTreeId);
+    while (parent) {
+      if (ancestors.has(parent.id)) {
+        // Keep the branch visible in the group layout by giving the cycle a root.
+        parent.parentTreeId = '';
+        break;
+      }
+      ancestors.add(parent.id);
+      parent = treesById.get(parent.parentTreeId);
+    }
+  }
+  return trees;
 }
 
 function clampHierarchyScale(value, fallback = 100, min = 65, max = 140) {
@@ -730,12 +743,14 @@ function getHierarchyTreeDisplayMode(value = '') {
 }
 
 function sanitizeHierarchyData(data = {}) {
+  data ??= {};
   const layoutMode = String(data.layoutMode || '').trim();
   const trees = sanitizeHierarchyTrees(data);
   const primaryLevels = trees[0]?.levels || sanitizeHierarchyLevels(data.levels);
   return {
     layoutMode: layoutMode === 'depth' ? 'depth' : 'vertical',
     treeDisplayMode: getHierarchyTreeDisplayMode(data.treeDisplayMode || data.displayMode),
+    ...(data.nodeDisplayMode === 'avatars' ? { nodeDisplayMode: 'avatars' } : {}),
     cardFontScale: clampHierarchyScale(data.cardFontScale, 92, 65, 125),
     portraitScale: clampHierarchyScale(data.portraitScale, 100, 50, 160),
     chartScale: clampHierarchyScale(data.chartScale, 100, 65, 135),

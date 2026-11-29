@@ -475,11 +475,11 @@ function handleInlineEditorActionClick(event) {
     return;
   }
   if (action === 'add-hierarchy-detail') {
-    addInlineHierarchyDetail();
+    addInlineHierarchyDetail(trigger);
     return;
   }
   if (action === 'remove-hierarchy-detail') {
-    removeInlineHierarchyDetail(Number(trigger.dataset.hierarchyDetailIndex) || 0);
+    removeInlineHierarchyDetail(trigger);
     return;
   }
   if (action === 'add-hierarchy-tree') {

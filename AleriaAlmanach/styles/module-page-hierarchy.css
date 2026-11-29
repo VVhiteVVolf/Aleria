@@ -121,7 +121,7 @@
 .hierarchy-section-head h3,
 .hierarchy-side-copy h3,
 .hierarchy-sidebar h4,
-.hierarchy-node-copy h4 {
+.hierarchy-node-title {
   margin: 0;
   font-family: 'Cinzel', serif;
   letter-spacing: 0.03em;
@@ -295,6 +295,18 @@
 .hierarchy-side-head > * {
   min-width: 0;
   overflow-wrap: anywhere;
+}
+
+.hierarchy-page[data-hierarchy-node-display] .hierarchy-side-image {
+  position: relative;
+  align-self: start;
+  overflow: hidden;
+}
+
+.hierarchy-page[data-hierarchy-node-display] .hierarchy-side-image img {
+  position: absolute;
+  inset: 0;
+  filter: none;
 }
 
 .hierarchy-side-image,
@@ -692,6 +704,9 @@
 }
 
 .hierarchy-chart-level {
+  --hierarchy-columns: 1;
+  --hierarchy-node-min-width: 18rem;
+  --hierarchy-node-max-width: 25rem;
   position: relative;
   display: grid;
   gap: 0.45rem;
@@ -739,26 +754,41 @@
 }
 
 .hierarchy-chart-level.cols-2 {
+  --hierarchy-columns: 2;
+  --hierarchy-node-min-width: 14rem;
+  --hierarchy-node-max-width: 22rem;
   --hierarchy-branch-left: 30%;
   --hierarchy-branch-right: 30%;
 }
 
 .hierarchy-chart-level.cols-3 {
+  --hierarchy-columns: 3;
+  --hierarchy-node-min-width: 12rem;
+  --hierarchy-node-max-width: 19rem;
   --hierarchy-branch-left: 18%;
   --hierarchy-branch-right: 18%;
 }
 
 .hierarchy-chart-level.cols-4 {
+  --hierarchy-columns: 4;
+  --hierarchy-node-min-width: 10.5rem;
+  --hierarchy-node-max-width: 17rem;
   --hierarchy-branch-left: 11%;
   --hierarchy-branch-right: 11%;
 }
 
 .hierarchy-chart-level.cols-5 {
+  --hierarchy-columns: 5;
+  --hierarchy-node-min-width: 9.25rem;
+  --hierarchy-node-max-width: 15rem;
   --hierarchy-branch-left: 8%;
   --hierarchy-branch-right: 8%;
 }
 
 .hierarchy-chart-level.cols-6 {
+  --hierarchy-columns: 6;
+  --hierarchy-node-min-width: 8.25rem;
+  --hierarchy-node-max-width: 13.75rem;
   --hierarchy-branch-left: 6%;
   --hierarchy-branch-right: 6%;
 }
@@ -785,34 +815,19 @@
 
 .hierarchy-level-nodes {
   display: grid;
+  grid-template-columns: repeat(var(--hierarchy-columns), minmax(
+    calc(var(--hierarchy-node-min-width) * var(--hierarchy-chart-scale)),
+    calc(var(--hierarchy-node-max-width) * var(--hierarchy-chart-scale))
+  ));
   gap: clamp(0.55rem, 1vw, 1rem);
   justify-content: center;
   align-items: stretch;
   min-width: max-content;
 }
 
-.hierarchy-chart-level.cols-1 .hierarchy-level-nodes {
-  grid-template-columns: minmax(calc(18rem * var(--hierarchy-chart-scale, 1)), calc(25rem * var(--hierarchy-chart-scale, 1)));
-}
-
-.hierarchy-chart-level.cols-2 .hierarchy-level-nodes {
-  grid-template-columns: repeat(2, minmax(calc(14rem * var(--hierarchy-chart-scale, 1)), calc(22rem * var(--hierarchy-chart-scale, 1))));
-}
-
-.hierarchy-chart-level.cols-3 .hierarchy-level-nodes {
-  grid-template-columns: repeat(3, minmax(calc(12rem * var(--hierarchy-chart-scale, 1)), calc(19rem * var(--hierarchy-chart-scale, 1))));
-}
-
-.hierarchy-chart-level.cols-4 .hierarchy-level-nodes {
-  grid-template-columns: repeat(4, minmax(calc(10.5rem * var(--hierarchy-chart-scale, 1)), calc(17rem * var(--hierarchy-chart-scale, 1))));
-}
-
-.hierarchy-chart-level.cols-5 .hierarchy-level-nodes {
-  grid-template-columns: repeat(5, minmax(calc(9.25rem * var(--hierarchy-chart-scale, 1)), calc(15rem * var(--hierarchy-chart-scale, 1))));
-}
-
-.hierarchy-chart-level.cols-6 .hierarchy-level-nodes {
-  grid-template-columns: repeat(6, minmax(calc(8.25rem * var(--hierarchy-chart-scale, 1)), calc(13.75rem * var(--hierarchy-chart-scale, 1))));
+.hierarchy-page[data-hierarchy-node-display="avatars"] .hierarchy-level-nodes {
+  --hierarchy-node-min-width: 6rem;
+  --hierarchy-node-max-width: 10rem;
 }
 
 .hierarchy-chart.mode-depth .hierarchy-chart-level {
@@ -837,75 +852,82 @@
   display: none;
 }
 
-.hierarchy-chart.mode-depth .hierarchy-level-nodes,
-.hierarchy-chart.mode-depth .hierarchy-chart-level.cols-1 .hierarchy-level-nodes,
-.hierarchy-chart.mode-depth .hierarchy-chart-level.cols-2 .hierarchy-level-nodes,
-.hierarchy-chart.mode-depth .hierarchy-chart-level.cols-3 .hierarchy-level-nodes,
-.hierarchy-chart.mode-depth .hierarchy-chart-level.cols-4 .hierarchy-level-nodes,
-.hierarchy-chart.mode-depth .hierarchy-chart-level.cols-5 .hierarchy-level-nodes,
-.hierarchy-chart.mode-depth .hierarchy-chart-level.cols-6 .hierarchy-level-nodes {
-  grid-template-columns: 1fr;
+.hierarchy-chart.mode-depth .hierarchy-level-nodes {
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
   align-content: center;
   justify-content: stretch;
   gap: 0.75rem;
 }
 
 .hierarchy-chart.mode-depth .hierarchy-node-card {
-  grid-template-columns: calc(3.7rem * var(--hierarchy-effective-portrait-scale, 1)) minmax(0, 1fr);
-  min-height: auto;
-}
-
-.hierarchy-chart.mode-depth .hierarchy-node-card::before {
-  display: none;
+  --hierarchy-node-portrait-width: 3.7rem;
 }
 
 .hierarchy-node-card {
+  --hierarchy-node-portrait-width: 5rem;
+  --hierarchy-node-padding: 0.7rem;
   position: relative;
   display: grid;
-  grid-template-columns: calc(5rem * var(--hierarchy-effective-portrait-scale, 1)) minmax(0, 1fr);
-  gap: calc(0.75rem * var(--hierarchy-chart-scale, 1));
-  min-height: calc(6.7rem * var(--hierarchy-chart-scale, 1));
-  padding: calc(0.7rem * var(--hierarchy-chart-scale, 1));
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  gap: calc(0.65rem * var(--hierarchy-chart-scale));
+  padding: calc(var(--hierarchy-node-padding) * var(--hierarchy-chart-scale));
   border: 1px solid rgba(113, 80, 36, 0.32);
   background: rgba(255, 248, 226, 0.28);
   box-shadow: inset 0 0 18px rgba(139, 105, 45, 0.08);
   min-width: 0;
-  overflow: hidden;
   box-sizing: border-box;
 }
 
-.hierarchy-node-card::before {
-  content: '';
-  position: absolute;
-  top: calc(-1.65rem * var(--hierarchy-chart-scale, 1));
-  left: 50%;
-  height: calc(1.65rem * var(--hierarchy-chart-scale, 1));
-  border-left: 1px solid rgba(113, 80, 36, 0.46);
+.hierarchy-node-card.has-portrait:not(.is-portrait-missing) {
+  grid-template-columns: min(34%, calc(var(--hierarchy-node-portrait-width) * var(--hierarchy-effective-portrait-scale))) minmax(0, 1fr);
 }
 
-.hierarchy-chart-level:first-child .hierarchy-node-card::before {
+.hierarchy-node-card.is-portrait-missing > .hierarchy-node-portrait {
   display: none;
 }
 
-.hierarchy-node-portrait,
-.hierarchy-node-placeholder {
-  aspect-ratio: 0.68;
-  min-height: calc(5.4rem * var(--hierarchy-effective-portrait-scale, 1));
+.hierarchy-chart.mode-vertical .hierarchy-chart-level + .hierarchy-chart-level:not(.hierarchy-group-start) .hierarchy-node-card::before {
+  content: '';
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  height: 0.45rem;
+  border-left: 1px solid rgba(113, 80, 36, 0.46);
+  pointer-events: none;
+}
+
+.hierarchy-node-portrait {
+  display: block;
+  position: relative;
+  align-self: start;
+  width: 100%;
+  aspect-ratio: 2 / 3;
   min-width: 0;
+  overflow: hidden;
   border: 1px solid rgba(139, 105, 45, 0.24);
   background: rgba(238, 215, 174, 0.35);
+  box-sizing: border-box;
+}
+
+.hierarchy-node-portrait img,
+.hierarchy-node-placeholder {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 
 .hierarchy-node-portrait img {
-  width: 100%;
-  height: 100%;
   object-fit: cover;
   object-position: center 18%;
-  filter: sepia(18%) opacity(0.86);
 }
 
-.hierarchy-node-placeholder {
-  position: relative;
+.hierarchy-node-portrait img[hidden],
+.hierarchy-avatar-card.is-portrait-missing .hierarchy-node-portrait img {
+  display: none;
 }
 
 .hierarchy-node-placeholder::before {
@@ -916,62 +938,273 @@
   width: 34%;
   aspect-ratio: 1;
   border-radius: 999px;
-  background: rgba(139, 105, 45, 0.12);
+  background: rgba(139, 105, 45, 0.24);
   transform: translateX(-50%);
-  box-shadow: 0 2rem 0 1.05rem rgba(139, 105, 45, 0.1);
+  box-shadow: 0 1.7em 0 0.65em rgba(139, 105, 45, 0.2);
 }
 
-.hierarchy-node-copy h4 {
-  max-width: 100%;
-  font-size: calc(0.86rem * var(--hierarchy-effective-card-font-scale, 0.92));
-  line-height: 1.18;
-  text-transform: uppercase;
-  overflow-wrap: anywhere;
-  hyphens: auto;
+.hierarchy-node-title {
+  display: block;
+  font-size: calc(0.95rem * var(--hierarchy-effective-card-font-scale));
+  font-weight: 700;
+  line-height: 1.24;
 }
 
 .hierarchy-node-copy,
-.hierarchy-node-copy p,
-.hierarchy-node-subtitle {
-  font-size: calc(0.64rem * var(--hierarchy-effective-card-font-scale, 0.92));
+.hierarchy-node-dialog-copy {
+  display: block;
   min-width: 0;
-  max-width: 100%;
   overflow-wrap: anywhere;
   hyphens: auto;
 }
 
-.hierarchy-node-copy p {
-  margin: 0.45rem 0 0;
-  font-size: calc(0.92rem * var(--hierarchy-effective-card-font-scale, 0.92));
-  line-height: 1.38;
+.hierarchy-node-copy .hierarchy-node-subtitle {
+  margin-top: 0.25rem;
+  font-size: calc(0.69rem * var(--hierarchy-effective-card-font-scale));
 }
 
-.hierarchy-chart-level.cols-4 .hierarchy-node-card,
-.hierarchy-chart-level.cols-5 .hierarchy-node-card,
-.hierarchy-chart-level.cols-6 .hierarchy-node-card {
-  grid-template-columns: calc(3.75rem * var(--hierarchy-effective-portrait-scale, 1)) minmax(0, 1fr);
-  padding: calc(0.58rem * var(--hierarchy-chart-scale, 1));
+.hierarchy-node-description {
+  margin-top: 0.5rem;
+  line-height: 1.45;
 }
 
-.hierarchy-chart-level.cols-4 .hierarchy-node-copy h4,
-.hierarchy-chart-level.cols-5 .hierarchy-node-copy h4,
-.hierarchy-chart-level.cols-6 .hierarchy-node-copy h4 {
-  font-size: calc(0.76rem * var(--hierarchy-effective-card-font-scale, 0.92));
+.hierarchy-node-description :is(p, ul, ol) {
+  margin-block: 0.55em;
 }
 
-.hierarchy-chart-level.cols-4 .hierarchy-node-copy p,
-.hierarchy-chart-level.cols-5 .hierarchy-node-copy p,
-.hierarchy-chart-level.cols-6 .hierarchy-node-copy p {
-  font-size: calc(0.82rem * var(--hierarchy-effective-card-font-scale, 0.92));
+.hierarchy-node-description :is(ul, ol) {
+  padding-inline-start: 1.3em;
 }
 
-.hierarchy-chart-level.cols-4 .hierarchy-node-portrait,
-.hierarchy-chart-level.cols-4 .hierarchy-node-placeholder,
-.hierarchy-chart-level.cols-5 .hierarchy-node-portrait,
-.hierarchy-chart-level.cols-5 .hierarchy-node-placeholder,
-.hierarchy-chart-level.cols-6 .hierarchy-node-portrait,
-.hierarchy-chart-level.cols-6 .hierarchy-node-placeholder {
-  min-height: calc(5.35rem * var(--hierarchy-effective-portrait-scale, 1));
+.hierarchy-node-description > :first-child {
+  margin-block-start: 0;
+}
+
+.hierarchy-node-description > :last-child {
+  margin-block-end: 0;
+}
+
+.hierarchy-node-copy .hierarchy-node-description {
+  font-size: calc(0.95rem * var(--hierarchy-effective-card-font-scale));
+}
+
+.hierarchy-chart-level:is(.cols-4, .cols-5, .cols-6) .hierarchy-node-card {
+  --hierarchy-node-portrait-width: 3.75rem;
+  --hierarchy-node-padding: 0.58rem;
+}
+
+.hierarchy-chart-level:is(.cols-4, .cols-5, .cols-6) .hierarchy-node-title {
+  font-size: calc(0.84rem * var(--hierarchy-effective-card-font-scale));
+}
+
+.hierarchy-chart-level:is(.cols-4, .cols-5, .cols-6) .hierarchy-node-copy .hierarchy-node-description {
+  font-size: calc(0.88rem * var(--hierarchy-effective-card-font-scale));
+}
+
+.hierarchy-node-card.hierarchy-avatar-card {
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  justify-items: center;
+}
+
+.hierarchy-node-trigger {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: 0.4rem;
+  width: min(100%, calc(11.5rem * var(--hierarchy-chart-scale)));
+  min-width: 0;
+  min-height: 2.75rem;
+  padding: 0.3rem;
+  border: 1px solid transparent;
+  border-radius: 0.35rem;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  text-align: center;
+}
+
+.hierarchy-node-trigger:hover {
+  border-color: var(--hierarchy-line);
+  background: rgba(255, 248, 226, 0.36);
+}
+
+.hierarchy-node-trigger .hierarchy-node-portrait {
+  width: min(100%, max(2.75rem, calc(4.9rem * var(--hierarchy-effective-portrait-scale))));
+  aspect-ratio: 1;
+  border: 2px solid rgba(139, 105, 45, 0.54);
+  border-radius: 50%;
+}
+
+.hierarchy-node-detail-button,
+.hierarchy-node-dialog-close {
+  min-height: 2.75rem;
+  padding: 0.35rem 0.6rem;
+  border: 1px solid var(--hierarchy-line);
+  border-radius: 0.2rem;
+  background: var(--hierarchy-paper-light);
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.8rem;
+  overflow-wrap: anywhere;
+}
+
+.hierarchy-node-detail-button {
+  margin-top: 0.55rem;
+  max-width: 100%;
+}
+
+.hierarchy-node-trigger:focus-visible,
+.hierarchy-node-detail-button:focus-visible,
+.hierarchy-node-dialog-close:focus-visible,
+.hierarchy-node-dialog-copy:focus-visible {
+  outline: 2px solid #855b30;
+  outline-offset: 2px;
+}
+
+.hierarchy-node-dialog {
+  width: min(32rem, calc(100vw - 1.25rem));
+  max-width: none;
+  max-height: calc(100dvh - 1.25rem);
+  margin: auto;
+  padding: 0;
+  overflow: hidden;
+  box-sizing: border-box;
+  border: 1px solid var(--hierarchy-line);
+  border-radius: 0.45rem;
+  background: var(--hierarchy-paper-light);
+  color: var(--hierarchy-ink);
+  box-shadow: 0 0.9rem 2.4rem rgb(31 20 10 / 28%);
+}
+
+.hierarchy-node-dialog::backdrop {
+  background: rgb(31 20 10 / 56%);
+}
+
+.hierarchy-node-dialog-close {
+  position: absolute;
+  z-index: 1;
+  inset-block-start: 0.4rem;
+  inset-inline-end: 0.5rem;
+}
+
+.hierarchy-node-dialog-inner {
+  max-height: calc(100dvh - 1.4rem);
+  padding: 0.55rem clamp(0.65rem, 3.4vw, 1.2rem) 1.1rem;
+  overflow: auto;
+  box-sizing: border-box;
+  overscroll-behavior: contain;
+}
+
+.hierarchy-node-dialog-header {
+  display: grid;
+  align-content: center;
+  min-height: 2.75rem;
+  margin-block-end: 0.75rem;
+  padding-inline-end: 5rem;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+.hierarchy-node-dialog-title {
+  margin: 0 0 0.25rem;
+  font: 700 1.08rem/1.24 'Cinzel', serif;
+}
+
+.hierarchy-node-dialog-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(0.55rem, 2.2vw, 1rem);
+}
+
+.hierarchy-node-dialog-body.has-portrait:not(.is-portrait-missing) {
+  grid-template-columns: clamp(6rem, 32vw, 10rem) minmax(0, 1fr);
+}
+
+.hierarchy-node-dialog-body.has-portrait:not(.is-portrait-missing) .hierarchy-node-dialog-copy {
+  align-self: stretch;
+  min-height: 0;
+  contain: size;
+  overflow: auto;
+  padding-inline-end: 0.25rem;
+}
+
+.hierarchy-node-dialog-body.is-portrait-missing .hierarchy-node-dialog-portrait,
+.hierarchy-node-dialog-body.is-portrait-missing .hierarchy-node-dialog-profile:not(:has(.hierarchy-node-info)) {
+  display: none;
+}
+
+.hierarchy-node-dialog-portrait img {
+  display: block;
+  width: 100%;
+  max-height: 13rem;
+  border: 1px solid var(--hierarchy-line);
+  border-radius: 0.2rem;
+  box-sizing: border-box;
+  object-fit: contain;
+}
+
+.hierarchy-node-dialog-profile {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+.hierarchy-node-dialog-copy .hierarchy-node-description {
+  margin-top: 0;
+  font-size: 0.94rem;
+}
+
+.hierarchy-node-info {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 0.86rem;
+  line-height: 1.35;
+  text-align: start;
+}
+
+.hierarchy-node-dialog-body:not(.is-portrait-missing) .hierarchy-node-dialog-portrait + .hierarchy-node-info {
+  margin-top: 0.55rem;
+}
+
+.hierarchy-node-info :is(th, td) {
+  padding: 0.35rem 0.3rem;
+  border-top: 1px solid var(--hierarchy-line);
+  vertical-align: top;
+}
+
+.hierarchy-node-info th {
+  width: 48%;
+  font-weight: 700;
+  text-align: start;
+}
+
+.hierarchy-node-info-icon {
+  margin-inline-end: 0.15em;
+  color: var(--hierarchy-muted);
+}
+
+@media (max-width: 480px) {
+  .hierarchy-node-info :is(th, td) {
+    display: block;
+    width: auto;
+    padding-inline: 0.25rem;
+  }
+
+  .hierarchy-node-info th {
+    padding-block-end: 0.08rem;
+  }
+
+  .hierarchy-node-info td {
+    border-top: 0;
+    padding-block-start: 0.05rem;
+  }
 }
 
 .hierarchy-footer {
@@ -992,36 +1225,36 @@
   font-size: 0.86rem;
 }
 
-.inline-module-preview-frame .hierarchy-page,
-.module-editor-preview-frame .hierarchy-page {
+.inline-module-preview-frame .family-page,
+.module-editor-preview-frame .family-page {
   min-width: 88rem;
   min-height: calc(100dvh - 142px);
 }
 
-.inline-module-preview-frame .hierarchy-page .hierarchy-chart-viewport,
-.module-editor-preview-frame .hierarchy-page .hierarchy-chart-viewport {
+.inline-module-preview-frame .family-page .hierarchy-chart-viewport,
+.module-editor-preview-frame .family-page .hierarchy-chart-viewport {
   min-height: 34rem;
   max-height: none;
 }
 
 @container module-content (max-width: 980px) {
-  .hierarchy-page:has(.hierarchy-tree-mode-tabs):not(.fullscreen-active) {
+  .hierarchy-page[data-hierarchy-node-display]:not(.fullscreen-active) {
     display: flex;
     flex-direction: column;
     overflow-y: auto;
   }
 
-  .hierarchy-page:has(.hierarchy-tree-mode-tabs):not(.fullscreen-active) .hierarchy-document {
+  .hierarchy-page[data-hierarchy-node-display]:not(.fullscreen-active) .hierarchy-document {
     display: block;
     flex: none;
     overflow: visible;
   }
 
-  .hierarchy-page:has(.hierarchy-tree-mode-tabs):not(.fullscreen-active) .hierarchy-sidebar {
+  .hierarchy-page[data-hierarchy-node-display]:not(.fullscreen-active) .hierarchy-sidebar {
     max-height: 18rem;
   }
 
-  .hierarchy-page:has(.hierarchy-tree-mode-tabs):not(.fullscreen-active) .hierarchy-chart-viewport {
+  .hierarchy-page[data-hierarchy-node-display]:not(.fullscreen-active) .hierarchy-chart-viewport {
     flex: none;
     height: clamp(20rem, 60dvh, 34rem);
   }
@@ -1061,13 +1294,23 @@
     min-width: 0;
   }
 
-  .hierarchy-side-head,
-  .hierarchy-node-card {
+  .hierarchy-side-head {
     grid-template-columns: 1fr;
   }
 
-  .hierarchy-tree-mode-tabs .hierarchy-node-card {
-    grid-template-columns: calc(3.25rem * var(--hierarchy-effective-portrait-scale, 1)) minmax(0, 1fr);
+  .hierarchy-page[data-hierarchy-node-display] .hierarchy-side-head {
+    grid-template-columns: minmax(0, 32%) minmax(0, 1fr);
+    align-items: start;
+    gap: 0.65rem;
+  }
+
+  .hierarchy-page[data-hierarchy-node-display="avatars"] .hierarchy-tree-mode-tabs .mode-vertical .hierarchy-chart-level:not([data-hierarchy-columns]) .hierarchy-level-nodes {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 6rem), 1fr));
+    width: 100%;
+  }
+
+  .hierarchy-tree-mode-tabs .hierarchy-chart-level:not([data-hierarchy-columns]) .hierarchy-node-card {
+    --hierarchy-node-portrait-width: 3.7rem;
   }
 
   .hierarchy-chart-level + .hierarchy-chart-level::after {

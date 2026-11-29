@@ -96,6 +96,26 @@
       },
       link: "tafel.html?tafel=cenyr-celtigerns-wacht-llamrais-ankunft-gwynthor-anzeigetafel",
     },
+    {
+      id: "cenyr-celtigerns-wacht-llamrais-ankunft-bannkreis-gwynthor-castell-ysgellfor-anzeigetafel",
+      title: "Anzeigetafel von Caer Ysgellfor",
+      status: TAFEL_STATUS.ACTIVE,
+      type: TAFEL_TYPES.LOCAL,
+      hierarchy: [
+        { level: "kingdom", slug: "cenyr", title: "Cenyr" },
+        { level: "county", slug: "celtigerns-wacht", title: "Celtigerns Wacht" },
+        { level: "barony", slug: "llamrais-ankunft", title: "Llamreis Ankunft" },
+        { level: "lordship", slug: "bannkreis-gwynthor", title: "Bannkreis Gwynthor" },
+        { level: "settlement", slug: "caer-ysgellfor", title: "Caer Ysgellfor" },
+      ],
+      folder: "Cenyr/celtigerns-wacht/llamrais-ankunft/bannkreis-gwynthor/castell-ysgellfor",
+      config: "Cenyr/celtigerns-wacht/llamrais-ankunft/bannkreis-gwynthor/castell-ysgellfor/tafel.config.js",
+      images: {
+        board: "assets/images/boards/caer-ysgellfor-innenhof-v1.webp",
+      },
+      dataPath: "Cenyr/celtigerns-wacht/llamrais-ankunft/bannkreis-gwynthor/castell-ysgellfor/data.json",
+      link: "tafel.html?tafel=cenyr-celtigerns-wacht-llamrais-ankunft-bannkreis-gwynthor-castell-ysgellfor-anzeigetafel",
+    },
   ].map(Object.freeze);
 
   function all() {

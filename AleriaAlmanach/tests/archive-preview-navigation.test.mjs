@@ -4,9 +4,11 @@ import vm from 'node:vm';
 import test from 'node:test';
 
 const root = new URL('../modules/archive/', import.meta.url);
-const sources = await Promise.all(['archive-card-meta.js', 'archive-entry-card.js', 'archive-hierarchy-browser.js'].map(file => readFile(new URL(file, root), 'utf8')));
+const sources = await Promise.all(['../module-editor/module-editor-templates.js', '../comments/comments-routing.js',
+  'archive-card-meta.js', 'archive-entry-card.js', 'archive-hierarchy-browser.js'].map(file => readFile(new URL(file, root), 'utf8')));
 function createContext() {
   const context = vm.createContext({
+    document: { addEventListener() {} },
     escapeHtml: value => String(value ?? '').replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;'),
     sanitizeImageSrc: value => String(value || ''),
     getSectionOptionLabel: section => [section.tab, ...(section.path || [])].join(' › '),
@@ -40,6 +42,8 @@ test('preview keeps the guild emblem, readable text and actual page/comment capa
   assert.doesNotMatch(html, /entry-card-meta-chip|card-image-overlay/);
   assert.doesNotMatch(context.renderArchiveEntryMeta({appendCommentsPage:false,pages:[{}]}), /Kommentare/);
   assert.match(context.renderArchiveEntryMeta({appendCommentsPage:false,pages:[{sessionPage:true}]}), /Kommentare möglich/);
+  assert.doesNotMatch(context.renderArchiveEntryMeta({enablePageComments:true,pages:[{familyDirectoryPage:true}]}), /Kommentare möglich/);
+  assert.match(context.renderArchiveEntryMeta({pages:[{familyDirectoryPage:true,enableComments:true}]}), /Kommentare möglich/);
 });
 
 test('explicit preview chooses title artwork while automatic guild previews keep their emblem', () => {

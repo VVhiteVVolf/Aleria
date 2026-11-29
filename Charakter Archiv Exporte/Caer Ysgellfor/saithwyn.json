@@ -1,0 +1,70 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-29T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/saithwyn.json",
+  "character": {
+    "id": "caer-ysgellfor-saithwyn",
+    "name": "Saithwyn",
+    "title": "Stellvertretender Stallwart",
+    "role": "Stellvertretender Stallwart",
+    "gender": "männlich",
+    "age": 29,
+    "birth": "1711",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/saithwyn.webp",
+    "bio": "Saithwyn ist Gutos jüngerer Bruder. Er übernimmt die Stallrunde, wenn Guto mit einer Fuhre unterwegs ist. Im Herbst prüft er, welche Heuballen trocken genug für den Wintervorrat sind.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-saithwyn"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-saithwyn",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Saithwyn",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Saithwyn"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "29 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Stellvertretender Stallwart"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Viehhof und Koppel"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Viehhof und Koppel"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/saithwyn.webp",
+        "biographyTitle": "Stellvertretender Stallwart",
+        "biographyText": "<p>Saithwyn ist Gutos jüngerer Bruder. Er übernimmt die Stallrunde, wenn Guto mit einer Fuhre unterwegs ist. Im Herbst prüft er, welche Heuballen trocken genug für den Wintervorrat sind.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Viehhof und Koppel",
+            "text": "Stallarbeit und Viehversorgung am Ortsrand",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-viehhof"
+          }
+        ]
+      }
+    }
+  }
+}

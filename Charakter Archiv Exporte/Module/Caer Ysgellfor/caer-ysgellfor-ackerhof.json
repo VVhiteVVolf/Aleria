@@ -35,7 +35,11 @@
       "enablePageComments": true,
       "sessionCast": [
         "caer-ysgellfor-mair",
-        "caer-ysgellfor-guto"
+        "caer-ysgellfor-gwenella",
+        "caer-ysgellfor-iwrban",
+        "caer-ysgellfor-guto",
+        "caer-ysgellfor-brenor",
+        "caer-ysgellfor-brenwyn"
       ],
       "pages": [
         {
@@ -65,7 +69,7 @@
               "Caer Ysgellfor · Bannkreis Gwynthor"
             ]
           ],
-          "description": "<p>Mair bewirtschaftet am Rand des Orts schmale Getreidestreifen, einen Küchengarten und wenige Obstbäume. Saatgut, Eigenbedarf und für die Wintermonate eingelagertes Gemüse rechnet sie aus der verfügbaren Ernte heraus. Erst danach meldet sie Gwenonwy, was zur Abgabe und zur nächsten Fuhre bereitliegt.</p><p>Für Pflügen, Schnitt und das Einbringen der Ernte helfen sich die kleinen Höfe gegenseitig. Guto hilft bei schweren Fuhren. Mair legt dafür Nebenfrüchte und unbrauchbare Pflanzenteile für den Viehhof zurück, soweit sie sich zum Füttern eignen. Bei besonders reicher Ernte bestellt sie zusätzliche Hände zum Binden und Tragen.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur interaktiven Ortskarte</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor\">Zur Burg und Ortsübersicht</a></p><h3>Szenen</h3><ul><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-ackerhof&amp;thread=caer-ysgellfor-ackerhof%3A%3Asession%3Acaer-ysgellfor-ackerhof\">Ackerhof bei den Feldern</a></li></ul>"
+          "description": "<p>Mair bewirtschaftet am Rand des Orts schmale Getreidestreifen, einen Küchengarten und wenige Obstbäume. Saatgut, Eigenbedarf und für die Wintermonate eingelagertes Gemüse rechnet sie aus der verfügbaren Ernte heraus. Erst danach meldet sie Gwenonwy, was zur Abgabe und zur nächsten Fuhre bereitliegt.</p><p>Mair und ihr Mann Brenor wohnen mit Gwenella, Brenwyn und Iwrban am Hof. Gwenella arbeitet mit Mair auf dem Feld und sortiert die Ernte. Iwrban gießt die Beete am Haus und trägt kleine Körbe. Brenor führt die Burgmetzgerei, Brenwyn lernt in der Schmiede.</p><p>Für Pflügen, Schnitt und das Einbringen der Ernte helfen sich die kleinen Höfe gegenseitig. Guto hilft bei schweren Fuhren. Mair legt dafür Futter vom Ackerhof zurück. Bei besonders reicher Ernte bestellt sie zusätzliche Hände zum Binden und Tragen.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur interaktiven Ortskarte</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor\">Zur Burg und Ortsübersicht</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-caeonwydd&amp;mode=view\">Zum Stammbaum der Caeonwydd</a></p><h3>Szenen</h3><ul><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-ackerhof&amp;thread=caer-ysgellfor-ackerhof%3A%3Asession%3Acaer-ysgellfor-ackerhof\">Ackerhof bei den Feldern</a></li></ul>"
         },
         {
           "schemaVersion": 1,
@@ -107,13 +111,33 @@
                 "levels": [
                   {
                     "label": "Hofleitung und Feldarbeit",
+                    "columns": 2,
                     "nodes": [
                       {
                         "id": "ackerhof-mair",
                         "title": "Mair",
                         "subtitle": "Bäuerin am Ackerhof",
                         "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/mair.webp",
-                        "text": "<p>Mair bewirtschaftet die Beete und schmalen Ackerstücke am Rand des Ortes. Bei der Abgabe rechnet sie nach tatsächlichem Ertrag und hält den Hofbedarf von der lieferbaren Ernte getrennt.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-mair\">Zur Figurenakte</a></p>"
+                        "text": "<p>Mair bewirtschaftet die Beete und schmalen Ackerstücke am Rand des Ortes. Bei der Abgabe rechnet sie nach tatsächlichem Ertrag und hält den Hofbedarf von der lieferbaren Ernte getrennt. Sie lebt mit Brenor und ihren drei Kindern am Ackerhof.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-mair\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-caeonwydd&amp;mode=view\">Zum Stammbaum</a></p>"
+                      },
+                      {
+                        "id": "ackerhof-gwenella",
+                        "title": "Gwenella",
+                        "subtitle": "Feldarbeit am Ackerhof",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwenella.webp",
+                        "text": "<p>Gwenella ist die Tochter von Mair und Brenor. Auf dem Acker hilft sie ihrer Mutter bei Saat, Pflege und Ernte. Unter dem Schuppendach bindet sie die Zwiebeln für den Winter.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-gwenella\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-caeonwydd&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Kleine Arbeiten in Hausnähe",
+                    "nodes": [
+                      {
+                        "id": "ackerhof-iwrban",
+                        "title": "Iwrban",
+                        "subtitle": "Hilft bei Hof und Garten",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/iwrban.webp",
+                        "text": "<p>Iwrban ist der jüngere Sohn von Mair und Brenor. Er gießt die Beete am Haus, sammelt Fallobst und trägt die kleinen Körbe von den Feldern zum Hof.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-iwrban\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-caeonwydd&amp;mode=view\">Zum Stammbaum</a></p>"
                       }
                     ]
                   },
@@ -125,7 +149,7 @@
                         "title": "Guto",
                         "subtitle": "Viehwart",
                         "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/guto.webp",
-                        "text": "<p>Guto kümmert sich um Stall und Koppel. Er kennt den Bedarf seiner Tiere und bespricht mit dem Vorratshof, wann eine Fuhre möglich ist.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-guto\">Zur Figurenakte</a></p>"
+                        "text": "<p>Guto kümmert sich um Stall und Koppel. Er kennt den Bedarf seiner Tiere und bespricht mit dem Vorratshof, wann eine Fuhre möglich ist. Er wohnt mit seiner Frau Nerys und seinem Bruder Saithwyn am Viehhof.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-guto\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-brynlaeth&amp;mode=view\">Zum Stammbaum</a></p>"
                       }
                     ]
                   },
@@ -138,6 +162,33 @@
                         "subtitle": "Bei Schnitt und Einbringen",
                         "portrait": "",
                         "text": "<p>Hilft bei vollem Ernteanfall beim Binden, Sammeln und Tragen. Mair weist die Feldstücke und den trockenen Ablageplatz zu.</p>"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "haushalt",
+                "label": "Haushalt am Ackerhof",
+                "parentTreeId": "",
+                "levels": [
+                  {
+                    "label": "Familie mit Arbeit auf der Burg und in der Schmiede",
+                    "columns": 2,
+                    "nodes": [
+                      {
+                        "id": "ackerhof-brenor",
+                        "title": "Brenor",
+                        "subtitle": "Metzgermeister",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/brenor.webp",
+                        "text": "<p>Brenor führt die kleine Nebenstube der Burgküche. Mit Eluned bespricht er ihren Bedarf, mit Tegid die Anlieferung von Wildbret. Er führt den Vorrat der Metzgerei und teilt die Arbeit ein. Nach Dienstschluss kehrt er zu Mair und den Kindern auf den Ackerhof zurück.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-brenor\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-caeonwydd&amp;mode=view\">Zum Stammbaum</a></p>"
+                      },
+                      {
+                        "id": "ackerhof-brenwyn",
+                        "title": "Brenwyn",
+                        "subtitle": "Schmiedelehrling",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/brenwyn.webp",
+                        "text": "<p>Brenwyn ist der ältere Sohn von Mair und Brenor. Er wohnt auf dem Ackerhof und geht zur Lehre bei Mabon in die Schmiede. Dort lernt er, Nägel, Haken und einfache Beschläge zu fertigen.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-brenwyn\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-caeonwydd&amp;mode=view\">Zum Stammbaum</a></p>"
                       }
                     ]
                   }
@@ -159,9 +210,13 @@
           "sessionCast": [
             "caer-ysgellfor-mair",
             "person--haus-ysgellfor--gwenonwy-ysgellfor",
-            "caer-ysgellfor-guto"
+            "caer-ysgellfor-guto",
+            "caer-ysgellfor-gwenella",
+            "caer-ysgellfor-iwrban",
+            "caer-ysgellfor-brenor",
+            "caer-ysgellfor-brenwyn"
           ],
-          "sessionIntro": "<p>An das kleine Hofhaus schließen Beete, Obstbäume und schmale Getreidestreifen an. Unter dem Vordach legt Mair Saatgut und Wintervorrat beiseite. Gwenonwy wartet am Hoftisch auf die verfügbare Menge für die Annahme, während Guto den Karren für die Körbe und Säcke an die Tür zieht.</p><p><strong>Hier anzutreffen</strong> Mair, Gwenonwy Ysgellfor, Guto.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionIntro": "<p>An das Haus der Caeonwydd schließen Beete, Obstbäume und Getreidestreifen an. Mair legt am Hoftisch Saatgut für den nächsten Anbau zurück, während Gwenonwy die verfügbare Menge aufschreibt. Gwenella sortiert das Gemüse, Iwrban trägt die kleinen Körbe herbei und Guto zieht den Karren an die Tür. Brenor und Brenwyn sind vor oder nach ihrer Arbeit an der Burg und in der Schmiede hier anzutreffen.</p><p><strong>Hier anzutreffen</strong> Mair, Gwenonwy Ysgellfor, Guto, Gwenella, Iwrban, Brenor, Brenwyn.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
           "sessionHint": "Kleiner Acker- und Gartenhof · Caer Ysgellfor",
           "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
           "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",

@@ -15,6 +15,12 @@
 }
 .notice-document::before { content: ''; position: absolute; inset: 12px; border: 1px solid var(--notice-line); pointer-events: none; opacity: .55; }
 .notice-document--vermisst { --notice-accent: #575968; --notice-tint: #dedacc; --notice-paper: #eee7d5; }
+.notice-document--gedenken {
+  --notice-accent: #574957;
+  --notice-tint: #e0d7cf;
+  --notice-paper: #eee4d6;
+  --notice-line: #ae9d98;
+}
 .notice-document--steckbrief { --notice-accent: #71372b; --notice-tint: #decaac; --notice-paper: #ecdbb9; }
 .notice-document--zeitung { --notice-accent: #39372e; --notice-tint: #e0dbca; --notice-paper: #eee9d9; }
 .notice-document--ankuendigung {
@@ -65,6 +71,42 @@
 .notice-subject-portrait > .notice-media { aspect-ratio: 4 / 5; width: 100%; background: var(--notice-tint); font-size: 3.5rem; }
 .notice-subject-portrait figcaption { text-align: center; padding: .55rem .25rem .2rem; color: var(--notice-accent); font: italic 1rem/1.35 'EB Garamond', serif; }
 .notice-person-name { font: 600 1.75rem/1.3 'Cinzel', serif; color: var(--notice-accent); }
+.memorial-entries { margin-top: 1.8rem; }
+.memorial-entry {
+  display: grid;
+  grid-template-columns: min(var(--notice-portrait-width), 36%) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(1.25rem, 3cqi, 2rem);
+  border-top: 1px solid var(--notice-line);
+  padding: clamp(1.25rem, 3cqi, 2rem) 0;
+}
+.memorial-entry:last-child { padding-bottom: 0; }
+.memorial-portrait {
+  margin: 0;
+  padding: .3rem;
+  background: #fff9e850;
+  border: 1px solid var(--notice-line);
+  box-shadow: 2px 3px 7px #3c283019;
+}
+.memorial-portrait > .notice-media { width: 100%; aspect-ratio: 2 / 3; background: var(--notice-tint); }
+.memorial-wording {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: .8rem;
+  min-width: 0;
+}
+.memorial-wording:only-child { grid-column: 1 / -1; }
+.memorial-wording > .notice-facts {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: auto 0 0;
+  background: color-mix(in srgb, var(--notice-tint) 36%, transparent);
+}
+.memorial-wording .notice-fact { padding: .48rem .68rem .55rem; }
+.memorial-wording .notice-fact:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.memorial-wording .notice-person-name { font-size: clamp(1.2rem, 3.75cqi, 1.65rem); }
+.memorial-wording .notice-subtitle { margin-block: .16rem 0; font-size: 1.08rem; }
+.memorial-wording > .notice-copy { max-width: none; margin-inline: 0; }
 .notice-illustration { margin: 0 0 1.5rem; padding: 5px; border: 1px solid var(--notice-line); }
 .notice-illustration > .notice-media { width: 100%; height: clamp(160px, 32cqi, 360px); background: var(--notice-tint); }
 .notice-artwork .notice-illustration > .notice-media { height: auto; aspect-ratio: 4 / 5; }
@@ -134,6 +176,9 @@
   .notice-artwork .notice-illustration > .notice-media { aspect-ratio: 16 / 9; }
   .notice-facts { grid-template-columns: repeat(auto-fit, minmax(min(100%, 130px), 1fr)); }
   .notice-subject .notice-facts { grid-template-columns: 1fr; }
+  .memorial-entry { grid-template-columns: minmax(0, 1fr); gap: .8rem; }
+  .memorial-portrait { width: min(var(--notice-portrait-width), 180px, 75%); }
+  .memorial-wording > .notice-facts { grid-template-columns: minmax(0, 1fr); }
   .notice-fact { padding: .7rem .6rem; }
   .quest-layout { grid-template-columns: 1fr; }
   .quest-docket { border-right: 0; border-bottom: 1px solid #a98543; }
@@ -141,6 +186,10 @@
 @container (max-width: 380px) {
   .notice-document--warnung .notice-heading { display: flex; flex-direction: column; text-align: center; }
   .notice-document--warnung .notice-edition { width: 100%; }
+  .notice-document--gedenken .notice-heading { grid-template-columns: minmax(0, 1fr); }
+  .notice-document--gedenken .notice-emblem { justify-self: center; }
+  .notice-document--gedenken .notice-facts { grid-template-columns: minmax(0, 1fr); }
+  .notice-document--gedenken .notice-author { flex-basis: 100%; }
   .notice-subject { grid-template-columns: 1fr; }
   .notice-subject-portrait { width: min(180px, 70%); margin-inline: auto; }
   .notice-signature { width: 70px; }

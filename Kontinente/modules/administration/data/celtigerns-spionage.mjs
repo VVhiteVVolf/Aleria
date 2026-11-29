@@ -1,13 +1,11 @@
 import { HOUSE_GWYLLACH_FAMILY } from '../../../../Stammbäume/assets/js/data/house-gwyllach-family.js';
 
-const portraitRoot = '/Stammbäume/assets/images/portraits/haus-gwyllach';
-
 function vacancy(id, title, description, reportsTo, options = {}) {
   return { id, title, name: '', portrait: '', description, reportsTo, ...options };
 }
 
 function member(id, title, name, description, reportsTo, options = {}) {
-  const birth = HOUSE_GWYLLACH_FAMILY.persons.find(person => person.id === id)?.birth;
+  const { birth, portrait } = HOUSE_GWYLLACH_FAMILY.persons.find(person => person.id === id) || {};
   const currentDescription = /^\d{4}$/.test(birth || '')
     ? description.replace(/\(\*\d{4},\s*\d+ Jahre\)/, `(*${birth}, ${1740 - Number(birth)} Jahre)`)
     : description;
@@ -15,7 +13,7 @@ function member(id, title, name, description, reportsTo, options = {}) {
     id,
     title,
     name: `${name} Gwyllach`,
-    portrait: `${portraitRoot}/${id}.jpg`,
+    portrait: portrait ? `/Stammbäume/${portrait}` : '',
     description: currentDescription,
     reportsTo,
     links: [{

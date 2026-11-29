@@ -11,7 +11,9 @@ import { HOUSE_GWYLLACH_FAMILY } from '../../Stammbäume/assets/js/data/house-gw
 import { HOUSE_SWYLL_PORTRAITS } from '../../Stammbäume/assets/js/data/house-swyll-portraits.js';
 import { ADMINISTRATION_PORTRAIT_ARCHIVE, resolveAdministrationPortrait } from '../modules/administration/administration-portrait-sources.mjs';
 import { FAMILY_REGISTRY } from '../../Stammbäume/assets/js/data/families.registry.js';
+import { resolveRegisteredFamilyUpgrade } from '../../Stammbäume/assets/js/services/family-registry-upgrade.js';
 import { protectedAlbicFamilies, reviewHash } from './support/albic-review-baseline.mjs';
+import gwyllachTalyferPortrait from './support/gwyllach-talyfer-portrait-review-20261128.json' with { type: 'json' };
 
 const areaIds = ['militaer', 'klerus', 'gerichtsbarkeit', 'finanzen', 'spionage', 'diplomatie', 'magie', 'unterhaltung'];
 const sources = Object.fromEntries(await Promise.all(areaIds.map(async id => [
@@ -44,6 +46,24 @@ test('Der historische Familienbestand bleibt jenseits der geprüften Titel-, Leh
   assert.equal(person.portrait, approval.after);
   person.portrait = approval.before;
   assert.equal(reviewHash(captured), approval.previousProtectedSha256, 'Keine andere Person, Verwandtschaft, Unterstellung oder Bildzuordnung darf sich nebenbei ändern');
+});
+
+test('Talyfers neuer Standard erscheint in Familie und Verwaltung und bewahrt eigene lokale Bilder', () => {
+  const registered = FAMILY_REGISTRY.find(record => record.id === gwyllachTalyferPortrait.familyId).family;
+  const getTalyfer = family => family.persons.find(person => person.id === 'talyfer-gwyllach');
+  const [{ after: replacement }, { after: { registryManagedFieldPreviousValues: { portrait: formerDefaults } } }] = gwyllachTalyferPortrait.fields;
+  assert.equal(getTalyfer(registered).portrait, replacement);
+  assert.equal(roleNamed(areas.spionage, 'Talyfer Gwyllach').portrait, `/Stammbäume/${replacement}`);
+  const ownPortrait = 'assets/images/test/talyfer-eigenes-portraet.png';
+  for (const storedPortrait of [...formerDefaults, ownPortrait]) {
+    const local = structuredClone(registered);
+    local.extensions.sourceRevision = 3;
+    Object.assign(getTalyfer(local), { portrait: storedPortrait, notes: 'Lokale Notiz' });
+    const upgraded = getTalyfer(resolveRegisteredFamilyUpgrade(registered, local));
+    assert.equal(upgraded.portrait, storedPortrait === ownPortrait ? ownPortrait : replacement);
+    assert.equal(upgraded.birth, '1718');
+    assert.equal(upgraded.notes, 'Lokale Notiz');
+  }
 });
 
 test('Jede benannte Verwaltungskarte besitzt eine lokale Bildquelle; externe Altquellen werden lokal aufgelöst', async () => {

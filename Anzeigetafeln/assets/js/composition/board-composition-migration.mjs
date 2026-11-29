@@ -2,7 +2,7 @@ import { normalizeLayout, normalizePoster, pinPosition } from './board-compositi
 import { DEFAULT_BOARD_SIZE } from './board-composition-config.mjs?v=20261029-performance-v1';
 
 const TYPE_ART = Object.freeze({
-  quest: 'hilfe', steckbrief: 'gesucht-leer', zeitung: 'zeitung', vermisst: 'vermisst',
+  quest: 'hilfe', steckbrief: 'gesucht-leer', zeitung: 'zeitung', vermisst: 'vermisst', gedenken: 'erlass',
   ankuendigung: 'ankuendigung', notiz: 'pamphlet', handel: 'angebot-haendler', erlass: 'erlass',
   einladung: 'ankuendigung-quer', warnung: 'vorsicht', reise: 'geleit', gilde: 'arbeit',
   fund: 'gefunden', hilfsgesuch: 'hilfe', turnier: 'kampf', auktion: 'angebot-haendler',

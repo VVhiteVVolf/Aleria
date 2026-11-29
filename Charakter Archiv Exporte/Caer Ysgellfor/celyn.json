@@ -1,7 +1,7 @@
 {
   "type": "aleria-character",
   "version": 1,
-  "exportedAt": "2026-11-28T00:00:00.000Z",
+  "exportedAt": "2026-11-29T00:00:00.000Z",
   "assignedTab": "Gwynthor",
   "mergeStrategy": "replace-exported-fields",
   "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/celyn.json",
@@ -17,7 +17,7 @@
     "origin": "Rheunwaith · Cenyr",
     "currentLocation": "Caer Ysgellfor",
     "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/celyn.webp",
-    "bio": "Celyn fertigt Holzteile für Hofgerät und Wagen und passt sie vor Ort ein. Für Beschläge arbeitet sie mit Mabon zusammen. In der Remise kennt sie die Spuren fast jeden Rades.",
+    "bio": "Celyn fertigt Holzteile für Hofgerät und Wagen und passt sie vor Ort ein. Für Beschläge arbeitet sie mit ihrem Mann Mabon zusammen. In der Remise kennt sie die Spuren fast jeden Rades.",
     "archived": false,
     "identity": {
       "worldPersonId": "caer-ysgellfor-celyn"
@@ -46,12 +46,16 @@
         {
           "label": "Arbeitsort",
           "value": "Schmiede & Stellmacherei"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Schmiede & Stellmacherei"
         }
       ],
       "biography": {
         "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/celyn.webp",
         "biographyTitle": "Stellmachermeisterin",
-        "biographyText": "<p>Celyn fertigt Holzteile für Hofgerät und Wagen und passt sie vor Ort ein. Für Beschläge arbeitet sie mit Mabon zusammen. In der Remise kennt sie die Spuren fast jeden Rades.</p>",
+        "biographyText": "<p>Celyn fertigt Holzteile für Hofgerät und Wagen und passt sie vor Ort ein. Für Beschläge arbeitet sie mit ihrem Mann Mabon zusammen. In der Remise kennt sie die Spuren fast jeden Rades.</p>",
         "documentsTitle": "Arbeitsort",
         "documents": [
           {

@@ -38,7 +38,7 @@ export const DRAIG_GARDE_PEOPLE = Object.freeze([
     existingCharacterId: 'HWUuhs0eUIaWLQ5IwdE2',
     sourceNote: 'Bereits vorhandene Almanachfigur. Der neue Garderang ersetzt nur die überholte Rollenangabe als Waffenknecht; bestehende Aktenidentität und übrige persönliche Daten bleiben erhalten.'
   }),
-  person('morcant-curiad', 'Morcant Curiad', 'curiad', 'male', 'Leibgardist', { ageEstimate: 'etwa 20–30 Jahre' }),
+  person('morcant-curiad', 'Morcant Curiad', 'curiad', 'male', 'Leibgardist', { ageEstimate: '23 Jahre' }),
   person('lleucu-myrgath', 'Lleucu Myrgath', 'myrgath', 'female', 'Leibgardist', { ageEstimate: 'etwa 20–30 Jahre' }),
   person('angharad-aelgorn', 'Angharad Aelgorn', 'aelgorn', 'female', 'Leibgardist', { ageEstimate: 'etwa 25–35 Jahre' })
 ]);

@@ -25,6 +25,15 @@
       table:[{k:'Name',v:''},{k:'Beschreibung',v:''},{k:'Zuletzt gesehen',v:''},{k:'Belohnung',v:''},{k:'Kontakt',v:''}]
     },
     {
+      id:'gedenken', icon:'♧', color:'#5a4d59', label:'Gedenkschreiben',
+      desc:'Erinnerungen mit Porträtskizzen und Angaben zur Bestattung',
+      fields:['text','portrait','verfasser'],
+      portraitWidth: 260,
+      readerWidth: 1200,
+      table:[{k:'Anlass',v:''},{k:'Ausgestellt von',v:''}],
+      personTable:[{k:'Heimat',v:''},{k:'Lebensjahre',v:''},{k:'Verbleib',v:''},{k:'Bestattung',v:''}]
+    },
+    {
       id:'ankuendigung', icon:'✧', color:'#426454', label:'Ankündigung',
       desc:'Märkte, Turniere und öffentliche Feste',
       fields:['bild','text'],
@@ -96,6 +105,7 @@
     steckbrief:'#f8efd2',
     zeitung:'#f8efd2',
     vermisst:'#f8efd2',
+    gedenken:'#eee4d6',
     ankuendigung:'#f8efd2',
     notiz:'#f8efd2',
   };
@@ -105,6 +115,7 @@
     steckbrief:'#d0bb7a',
     zeitung:'#d0bb7a',
     vermisst:'#d0bb7a',
+    gedenken:'#ae9d98',
     ankuendigung:'#d0bb7a',
     notiz:'#d0bb7a',
   };
@@ -114,6 +125,7 @@
     steckbrief:{w:220,h:180},
     zeitung:{w:300,h:180},
     vermisst:{w:240,h:160},
+    gedenken:{w:240,h:170},
     ankuendigung:{w:260,h:150},
     notiz:{w:220,h:130},
   };
@@ -121,6 +133,21 @@
   window.TafelZettelConfig = {
     typeById(id){
       return window.ZETTEL_TYPES.find(type => type.id === id);
+    },
+    portraitWidth(notice){
+      const width = Number(notice.sideWidth) || this.typeById(notice.typ)?.portraitWidth || 180;
+      return Math.max(120, Math.min(320, width));
+    },
+    readerWidth(notice, boardWidth){
+      return Number(notice.cardWidth) || this.typeById(notice.typ)?.readerWidth || boardWidth || 1100;
+    },
+    createPerson(typeId){
+      const table = this.typeById(typeId)?.personTable || [];
+      return {
+        portrait:'', title:'', untertitel:'', text:'',
+        imageFit: typeId === 'gedenken' ? 'contain' : 'cover',
+        imagePosition:'center', table:table.map(row => ({...row})),
+      };
     },
     renderTypeCards(esc){
       return window.ZETTEL_TYPES.map(type => `
@@ -148,12 +175,14 @@
         siegel: '',
         unterschrift: '',
         media: {},
-        sideWidth: typeId === 'zeitung' ? 220 : 160,
+        sideWidth: type?.portraitWidth || (typeId === 'zeitung' ? 220 : 160),
         imageFit: 'cover',
         imagePosition: 'center',
         table: type ? type.table.map(row => ({...row})) : [],
         artikel: [{titel:'Artikel 1', text:''}],
-        personen: typeId === 'steckbrief' ? [{portrait:'', title:'', untertitel:'', text:'', imageFit:'cover', imagePosition:'center', table:type.table.map(row => ({...row}))}] : [],
+        personen: typeId === 'steckbrief'
+          ? [{...this.createPerson(typeId), table:type.table.map(row => ({...row}))}]
+          : type?.personTable ? [this.createPerson(typeId)] : [],
         comments: [],
         ...(window.TafelNoticeTimeline ? { publishedOn: window.TafelNoticeTimeline.defaultPublicationDate() } : {}),
         secret: false,

@@ -26,6 +26,7 @@ let _characterRegisterSortMode = 'name-asc';
 let _characterRegisterSearch = '';
 let _characterRegisterSearchTimer = null;
 let _characterRegisterFamilyLoadState = 'idle';
+const CHARACTER_REGISTER_NAME_ORDER = new Intl.Collator('de', { sensitivity: 'base', numeric: true });
 
 function renderCharacterRegisterGenealogyReadiness(grid) {
   if (_characterRegisterViewMode !== 'families') return false;
@@ -100,11 +101,7 @@ function getCharacterRegisterRelevanceRank(char) {
 }
 
 function compareCharacterRegisterNames(a, b) {
-  return getCharacterRegisterName(a).localeCompare(
-    getCharacterRegisterName(b),
-    'de',
-    { sensitivity: 'base', numeric: true }
-  );
+  return CHARACTER_REGISTER_NAME_ORDER.compare(getCharacterRegisterName(a), getCharacterRegisterName(b));
 }
 
 function sortCharacterRegisterEntries(chars, mode = _characterRegisterSortMode) {

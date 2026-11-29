@@ -1,0 +1,70 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-29T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/gwenella.json",
+  "character": {
+    "id": "caer-ysgellfor-gwenella",
+    "name": "Gwenella",
+    "title": "Feldarbeit am Ackerhof",
+    "role": "Feldarbeit am Ackerhof",
+    "gender": "weiblich",
+    "age": 18,
+    "birth": "1722",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwenella.webp",
+    "bio": "Gwenella ist die Tochter von Mair und Brenor. Auf dem Acker hilft sie ihrer Mutter bei Saat, Pflege und Ernte. Unter dem Schuppendach bindet sie die Zwiebeln für den Winter.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-gwenella"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-gwenella",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Gwenella",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Gwenella"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "18 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Feldarbeit am Ackerhof"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Ackerhof bei den Feldern"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Ackerhof bei den Feldern"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwenella.webp",
+        "biographyTitle": "Feldarbeit am Ackerhof",
+        "biographyText": "<p>Gwenella ist die Tochter von Mair und Brenor. Auf dem Acker hilft sie ihrer Mutter bei Saat, Pflege und Ernte. Unter dem Schuppendach bindet sie die Zwiebeln für den Winter.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Ackerhof bei den Feldern",
+            "text": "Getreidestreifen, Gemüsebeete und Obst am Rand des Ortes",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-ackerhof"
+          }
+        ]
+      }
+    }
+  }
+}

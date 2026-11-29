@@ -10,8 +10,11 @@ export function mountHouseholdOverlay(runtime, root = document) {
   const map = root.getElementById('map-wrap');
   const controls = root.getElementById('layer-btns');
   if (!map || !controls) return;
-  const selectedMap = window.KARTO_SELECTED_MAP || { id: window.KARTO_CONFIG?.mapId, hierarchy: [] };
+  const config = runtime.config();
+  const selectedMap = window.KARTO_SELECTED_MAP || { id: config?.mapId, hierarchy: [] };
   const loadCatalog = createCatalogLoader();
+  root.addEventListener('aleria:karto:pin-residents-editor', event => mountHouseholdField(event.detail, { loadCatalog, map: selectedMap, dominions: runtime.dominions() }));
+  if (config?.householdLayer === false) return;
   const layer = createHouseholdLayer(map, runtime);
   const toggle = document.createElement('button');
   toggle.type = 'button'; toggle.className = 'tbtn household-toggle place-roster-toggle'; toggle.textContent = 'Wappen';
@@ -49,7 +52,6 @@ export function mountHouseholdOverlay(runtime, root = document) {
   window.addEventListener('resize', refresh);
   const categories = root.getElementById('cat-bar-wrap');
   if (categories) new ResizeObserver(refresh).observe(categories);
-  root.addEventListener('aleria:karto:pin-residents-editor', event => mountHouseholdField(event.detail, { loadCatalog, map: selectedMap, dominions: runtime.dominions() }));
   redraw(); if (enabled) ensureCatalog();
 }
 

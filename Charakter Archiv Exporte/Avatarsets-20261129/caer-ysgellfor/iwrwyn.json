@@ -1,0 +1,97 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-29T15:35:20.000Z",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "sourcePath": "Charakter Archiv Exporte/Avatarsets-20261129/caer-ysgellfor/iwrwyn.json",
+  "character": {
+    "id": "caer-ysgellfor-iwrwyn",
+    "name": "Iwrwyn",
+    "updatedAt": "2026-11-29T15:35:20.000Z",
+    "bio": "Iwrwyn führt unter Madog die amtlichen Register der Burg. Er prüft offene Eingaben und legt erledigte Schriftstücke ab. Er lebt mit seiner Frau Briallen am Vorratshof.",
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Iwrwyn",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Iwrwyn"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "39 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Burgschreiber"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Caer Ysgellfor"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Vorratshof und Speicher"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/iwrwyn.webp",
+        "biographyTitle": "Burgschreiber",
+        "biographyText": "<p>Iwrwyn führt unter Madog die amtlichen Register der Burg. Er prüft offene Eingaben und legt erledigte Schriftstücke ab. Er lebt mit seiner Frau Briallen am Vorratshof.</p>",
+        "documentsTitle": "Arbeitsort und Wohnort",
+        "documents": [
+          {
+            "title": "Caer Ysgellfor",
+            "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+          },
+          {
+            "title": "Vorratshof und Speicher",
+            "text": "Waage, Zwischenlager und Wagenremise innerhalb der Befestigung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof"
+          }
+        ]
+      }
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-iwrwyn",
+      "sources": [
+        {
+          "familyId": "haus-porthonnen",
+          "personId": "iwrwyn-porthonnen",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-29T00:00:00.000Z",
+          "lastSyncedAt": "2026-11-29T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-porthonnen&mode=view&person=iwrwyn-porthonnen",
+          "fingerprint": "{\"name\":\"Iwrwyn\",\"title\":\"Burgschreiber\",\"birth\":\"1701\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/iwrwyn.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"briallen-porthonnen\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-briallen\",\"name\":\"Briallen Familie Porthonnen\"}],\"children\":[]}}"
+        }
+      ],
+      "sex": "male",
+      "status": "alive",
+      "birth": "1701",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "married",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "relationships": {
+        "parents": [],
+        "partners": [
+          {
+            "personId": "briallen-porthonnen",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-briallen",
+            "name": "Briallen Familie Porthonnen"
+          }
+        ],
+        "children": []
+      }
+    },
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor"
+  }
+}

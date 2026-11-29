@@ -1,7 +1,7 @@
 {
   "type": "aleria-character",
   "version": 1,
-  "exportedAt": "2026-11-28T00:00:00.000Z",
+  "exportedAt": "2026-11-29T00:00:00.000Z",
   "assignedTab": "Gwynthor",
   "mergeStrategy": "replace-exported-fields",
   "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/iwrwyn.json",
@@ -17,7 +17,7 @@
     "origin": "Rheunwaith · Cenyr",
     "currentLocation": "Caer Ysgellfor",
     "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/iwrwyn.webp",
-    "bio": "Iwrwyn führt unter Madog die amtlichen Register der Burg. Er prüft, welche Eingaben noch offen sind, und legt die erledigten Schriftstücke zur Ablage. Wenn jemand einen älteren Bescheid sucht, kennt er das richtige Fach.",
+    "bio": "Iwrwyn führt unter Madog die amtlichen Register der Burg. Er prüft offene Eingaben und legt erledigte Schriftstücke ab. Er lebt mit seiner Frau Briallen am Vorratshof.",
     "archived": false,
     "identity": {
       "worldPersonId": "caer-ysgellfor-iwrwyn"
@@ -46,18 +46,27 @@
         {
           "label": "Arbeitsort",
           "value": "Caer Ysgellfor"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Vorratshof und Speicher"
         }
       ],
       "biography": {
         "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/iwrwyn.webp",
         "biographyTitle": "Burgschreiber",
-        "biographyText": "<p>Iwrwyn führt unter Madog die amtlichen Register der Burg. Er prüft, welche Eingaben noch offen sind, und legt die erledigten Schriftstücke zur Ablage. Wenn jemand einen älteren Bescheid sucht, kennt er das richtige Fach.</p>",
-        "documentsTitle": "Arbeitsort",
+        "biographyText": "<p>Iwrwyn führt unter Madog die amtlichen Register der Burg. Er prüft offene Eingaben und legt erledigte Schriftstücke ab. Er lebt mit seiner Frau Briallen am Vorratshof.</p>",
+        "documentsTitle": "Arbeitsort und Wohnort",
         "documents": [
           {
             "title": "Caer Ysgellfor",
             "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
             "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+          },
+          {
+            "title": "Vorratshof und Speicher",
+            "text": "Waage, Zwischenlager und Wagenremise innerhalb der Befestigung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof"
           }
         ]
       }
