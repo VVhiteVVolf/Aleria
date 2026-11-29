@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/uwchban.json",
+  "character": {
+    "id": "caer-ysgellfor-uwchban",
+    "name": "Uwchban",
+    "title": "Büßer und Totengräber",
+    "role": "Büßer und Totengräber",
+    "gender": "männlich",
+    "age": 38,
+    "birth": "1702",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/uwchban.webp",
+    "bio": "Uwchban versieht mit Kyror den schweigenden Begräbnisdienst. Er richtet die einfachen Grabzeichen wieder auf. Wenn Neddyr zu ihnen kommt, hält Uwchban die helle Büßermaske in der Hand und zeigt sein Gesicht.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-uwchban"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-uwchban",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Uwchban",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Uwchban"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "38 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Büßer und Totengräber"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Caer Ysgellfor"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/uwchban.webp",
+        "biographyTitle": "Büßer und Totengräber",
+        "biographyText": "<p>Uwchban versieht mit Kyror den schweigenden Begräbnisdienst. Er richtet die einfachen Grabzeichen wieder auf. Wenn Neddyr zu ihnen kommt, hält Uwchban die helle Büßermaske in der Hand und zeigt sein Gesicht.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Caer Ysgellfor",
+            "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+          }
+        ]
+      }
+    }
+  }
+}

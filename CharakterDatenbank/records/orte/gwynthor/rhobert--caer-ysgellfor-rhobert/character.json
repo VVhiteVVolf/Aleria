@@ -1,0 +1,208 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--caer-ysgellfor-rhobert",
+  "slug": "rhobert",
+  "identity": {
+    "name": "Rhobert",
+    "aliases": [],
+    "worldPersonId": "caer-ysgellfor-rhobert"
+  },
+  "classification": {
+    "primary": {
+      "kind": "place",
+      "id": "gwynthor",
+      "label": "Gwynthor",
+      "source": "archive-tab"
+    },
+    "familyStatus": "pending",
+    "families": [],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "caer-ysgellfor-rhobert",
+      "documentIds": [
+        "caer-ysgellfor-rhobert"
+      ],
+      "documents": [
+        {
+          "documentId": "caer-ysgellfor-rhobert",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Caer Ysgellfor/rhobert.json",
+    "sourceExportedAt": "2026-11-28T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "caer-ysgellfor-rhobert"
+    ],
+    "contentHash": "03e7fdc8d7e9b063dcada793dcf890952386bfc582fc78522d3a7ff7124a175d"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "caer-ysgellfor"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "caer-ysgellfor-rhobert",
+        "name": "Rhobert",
+        "title": "Waffenknecht",
+        "role": "Waffenknecht",
+        "gender": "männlich",
+        "age": 24,
+        "birth": "1716",
+        "race": "Mensch",
+        "origin": "Cenyr",
+        "currentLocation": "Caer Ysgellfor",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhobert.webp",
+        "bio": "Rhobert stammt aus Cenyr und ist ledig. Wenn Cefin den Bestand aufnimmt, vergleicht er die ausgegebenen Stücke mit den Einträgen auf der Liste.",
+        "archived": false,
+        "identity": {
+          "worldPersonId": "caer-ysgellfor-rhobert"
+        },
+        "genealogy": {
+          "worldPersonId": "caer-ysgellfor-rhobert",
+          "sources": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Rhobert",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Rhobert"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "24 Jahre"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Waffenknecht"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Caer Ysgellfor"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhobert.webp",
+            "biographyTitle": "Waffenknecht",
+            "biographyText": "<p>Rhobert stammt aus Cenyr und ist ledig. Wenn Cefin den Bestand aufnimmt, vergleicht er die ausgegebenen Stücke mit den Einträgen auf der Liste.</p>",
+            "documentsTitle": "Arbeitsort",
+            "documents": [
+              {
+                "title": "Caer Ysgellfor",
+                "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "caer-ysgellfor-rhobert",
+    "name": "Rhobert",
+    "title": "Waffenknecht",
+    "role": "Waffenknecht",
+    "gender": "männlich",
+    "age": 24,
+    "birth": "1716",
+    "race": "Mensch",
+    "origin": "Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhobert.webp",
+    "bio": "Rhobert stammt aus Cenyr und ist ledig. Wenn Cefin den Bestand aufnimmt, vergleicht er die ausgegebenen Stücke mit den Einträgen auf der Liste.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-rhobert"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-rhobert",
+      "sources": [],
+      "sex": "",
+      "status": "",
+      "birth": "",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "",
+      "portraitPlaceholder": "",
+      "tags": [],
+      "relationships": {
+        "parents": [],
+        "partners": [],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Rhobert",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Rhobert"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "24 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Waffenknecht"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Caer Ysgellfor"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhobert.webp",
+        "biographyTitle": "Waffenknecht",
+        "biographyText": "<p>Rhobert stammt aus Cenyr und ist ledig. Wenn Cefin den Bestand aufnimmt, vergleicht er die ausgegebenen Stücke mit den Einträgen auf der Liste.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Caer Ysgellfor",
+            "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+          }
+        ]
+      }
+    },
+    "aliases": []
+  }
+}

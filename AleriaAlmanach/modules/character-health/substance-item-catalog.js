@@ -4950,6 +4950,7 @@ export const SUBSTANCE_ITEM_CATALOG = Object.freeze([
       "module:2a43feed37decd3d:d89602825319f6f4",
       "module:47dc8f522b82c38e:b1c2059d22379f2f",
       "module:33ee466eddb114ac:b1c2059d22379f2f",
+      "module:a8ef98e7487e8ceb:b1c2059d22379f2f",
       "module:cda6f697f4f9fb2f:4d74c889cefc9459",
       "module:3e46fe141133ca66:4d74c889cefc9459",
       "module:cd9d8d3689ad3fa0:4d74c889cefc9459"

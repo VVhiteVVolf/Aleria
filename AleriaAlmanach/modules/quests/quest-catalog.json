@@ -136,6 +136,48 @@
   ],
   "maps": [
     {
+      "id": "caer-ysgellfor",
+      "title": "Caer Ysgellfor",
+      "status": "active",
+      "type": "local",
+      "hierarchy": [
+        {
+          "level": "kingdom",
+          "slug": "cenyr",
+          "title": "Cenyr"
+        },
+        {
+          "level": "county",
+          "slug": "celtigerns-wacht",
+          "title": "Celtigerns Wacht"
+        },
+        {
+          "level": "barony",
+          "slug": "llamrais-ankunft",
+          "title": "Llamreis Ankunft"
+        },
+        {
+          "level": "region",
+          "slug": "gwynthor-bannkreis",
+          "title": "Bannkreis Gwynthor"
+        },
+        {
+          "level": "local",
+          "slug": "caer-ysgellfor",
+          "title": "Caer Ysgellfor"
+        }
+      ],
+      "folder": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor",
+      "config": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/template.config.js",
+      "images": {
+        "normal": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor.webp",
+        "pins": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor.webp"
+      },
+      "dataPath": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/data.json",
+      "link": "karte.html?map=caer-ysgellfor",
+      "rulingHouse": "Statthalterschaft Gwynthor"
+    },
+    {
       "id": "cenyr-celtigerns-wacht-llamrais-ankunft-gwynthor-bannkreis-tirfelyn-hof",
       "title": "Tirfelyn-Hof",
       "status": "active",
@@ -2839,6 +2881,38 @@
     {
       "id": "tirfelyn-hof-wirtschaftshof",
       "title": "Wirtschaftsgebäude und Vorräte"
+    },
+    {
+      "id": "caer-ysgellfor",
+      "title": "Caer Ysgellfor"
+    },
+    {
+      "id": "caer-ysgellfor-haus-ysgellfor",
+      "title": "Haus der Ysgellfor"
+    },
+    {
+      "id": "caer-ysgellfor-herberge",
+      "title": "Zur Ährengarbe"
+    },
+    {
+      "id": "caer-ysgellfor-schmiede",
+      "title": "Schmiede & Stellmacherei"
+    },
+    {
+      "id": "caer-ysgellfor-vorratshof",
+      "title": "Vorratshof und Speicher"
+    },
+    {
+      "id": "caer-ysgellfor-ackerhof",
+      "title": "Ackerhof bei den Feldern"
+    },
+    {
+      "id": "caer-ysgellfor-viehhof",
+      "title": "Viehhof und Koppel"
+    },
+    {
+      "id": "caer-ysgellfor-kraemerladen",
+      "title": "Maesrens Reisebedarf"
     },
     {
       "id": "gwynthor-federkiel",
@@ -5790,6 +5864,286 @@
       "moduleId": "tirfelyn-hof-wirtschaftshof"
     },
     {
+      "id": "caer-ysgellfor",
+      "title": "Caer Ysgellfor",
+      "moduleId": "caer-ysgellfor"
+    },
+    {
+      "id": "caer-ysgellfor::page:ueberblick",
+      "title": "Caer Ysgellfor · Burg, Versorgung und Wege",
+      "moduleId": "caer-ysgellfor"
+    },
+    {
+      "id": "caer-ysgellfor::page:hierarchie",
+      "title": "Caer Ysgellfor · Hierarchie · Caer Ysgellfor",
+      "moduleId": "caer-ysgellfor"
+    },
+    {
+      "id": "caer-ysgellfor::page:familien",
+      "title": "Caer Ysgellfor · Familien von Caer Ysgellfor",
+      "moduleId": "caer-ysgellfor"
+    },
+    {
+      "id": "caer-ysgellfor::session:caer-ysgellfor-zollstation-westen",
+      "title": "Caer Ysgellfor · Südwestliche Zollstation",
+      "moduleId": "caer-ysgellfor"
+    },
+    {
+      "id": "caer-ysgellfor::session:caer-ysgellfor-zollstation-osten",
+      "title": "Caer Ysgellfor · Nordöstliche Zollstation",
+      "moduleId": "caer-ysgellfor"
+    },
+    {
+      "id": "caer-ysgellfor::session:caer-ysgellfor-burghof",
+      "title": "Caer Ysgellfor · Hof der Hauptburg",
+      "moduleId": "caer-ysgellfor"
+    },
+    {
+      "id": "caer-ysgellfor::session:caer-ysgellfor-amtsstube",
+      "title": "Caer Ysgellfor · Amtsstube des Statthalters",
+      "moduleId": "caer-ysgellfor"
+    },
+    {
+      "id": "caer-ysgellfor::session:caer-ysgellfor-wachstube",
+      "title": "Caer Ysgellfor · Wachstube",
+      "moduleId": "caer-ysgellfor"
+    },
+    {
+      "id": "caer-ysgellfor::session:caer-ysgellfor-mannschaftsstube",
+      "title": "Caer Ysgellfor · Mannschaftsstube",
+      "moduleId": "caer-ysgellfor"
+    },
+    {
+      "id": "caer-ysgellfor::session:caer-ysgellfor-burgkueche",
+      "title": "Caer Ysgellfor · Burgküche",
+      "moduleId": "caer-ysgellfor"
+    },
+    {
+      "id": "caer-ysgellfor::session:caer-ysgellfor-hauptmannskammer",
+      "title": "Caer Ysgellfor · Kammer des Hauptmanns",
+      "moduleId": "caer-ysgellfor"
+    },
+    {
+      "id": "caer-ysgellfor::session:caer-ysgellfor-brunnenhof",
+      "title": "Caer Ysgellfor · Brunnenhof",
+      "moduleId": "caer-ysgellfor"
+    },
+    {
+      "id": "caer-ysgellfor::session:caer-ysgellfor-burgschreibstube",
+      "title": "Caer Ysgellfor · Burgschreibstube",
+      "moduleId": "caer-ysgellfor"
+    },
+    {
+      "id": "caer-ysgellfor::session:caer-ysgellfor-burgarrest",
+      "title": "Caer Ysgellfor · Kleiner Burgarrest",
+      "moduleId": "caer-ysgellfor"
+    },
+    {
+      "id": "caer-ysgellfor::session:caer-ysgellfor-hundezwinger",
+      "title": "Caer Ysgellfor · Hundezwinger und Auslauf",
+      "moduleId": "caer-ysgellfor"
+    },
+    {
+      "id": "caer-ysgellfor::session:caer-ysgellfor-burgmetzgerei",
+      "title": "Caer Ysgellfor · Burgmetzgerei neben der Küche",
+      "moduleId": "caer-ysgellfor"
+    },
+    {
+      "id": "caer-ysgellfor::session:caer-ysgellfor-burgkapelle",
+      "title": "Caer Ysgellfor · Kleine Burgkapelle",
+      "moduleId": "caer-ysgellfor"
+    },
+    {
+      "id": "caer-ysgellfor::session:caer-ysgellfor-burggrabfeld",
+      "title": "Caer Ysgellfor · Gräberfeld am Burgrand",
+      "moduleId": "caer-ysgellfor"
+    },
+    {
+      "id": "caer-ysgellfor-haus-ysgellfor",
+      "title": "Haus der Ysgellfor",
+      "moduleId": "caer-ysgellfor-haus-ysgellfor"
+    },
+    {
+      "id": "caer-ysgellfor-haus-ysgellfor::page:ueberblick",
+      "title": "Haus der Ysgellfor · Haus der Ysgellfor",
+      "moduleId": "caer-ysgellfor-haus-ysgellfor"
+    },
+    {
+      "id": "caer-ysgellfor-haus-ysgellfor::page:hierarchie",
+      "title": "Haus der Ysgellfor · Hierarchie · Haus der Ysgellfor",
+      "moduleId": "caer-ysgellfor-haus-ysgellfor"
+    },
+    {
+      "id": "caer-ysgellfor-haus-ysgellfor::session:caer-ysgellfor-ysgellfor-wohnstube",
+      "title": "Haus der Ysgellfor · Wohnstube der Ysgellfor",
+      "moduleId": "caer-ysgellfor-haus-ysgellfor"
+    },
+    {
+      "id": "caer-ysgellfor-haus-ysgellfor::session:caer-ysgellfor-ysgellfor-schreibkammer",
+      "title": "Haus der Ysgellfor · Schreibkammer der Ysgellfor",
+      "moduleId": "caer-ysgellfor-haus-ysgellfor"
+    },
+    {
+      "id": "caer-ysgellfor-herberge",
+      "title": "Zur Ährengarbe",
+      "moduleId": "caer-ysgellfor-herberge"
+    },
+    {
+      "id": "caer-ysgellfor-herberge::page:ueberblick",
+      "title": "Zur Ährengarbe · Zur Ährengarbe",
+      "moduleId": "caer-ysgellfor-herberge"
+    },
+    {
+      "id": "caer-ysgellfor-herberge::page:hierarchie",
+      "title": "Zur Ährengarbe · Hierarchie · Zur Ährengarbe",
+      "moduleId": "caer-ysgellfor-herberge"
+    },
+    {
+      "id": "caer-ysgellfor-herberge::page:herberge-dienste",
+      "title": "Zur Ährengarbe · Bett, Kammer und Pferdestall",
+      "moduleId": "caer-ysgellfor-herberge"
+    },
+    {
+      "id": "caer-ysgellfor-herberge::session:caer-ysgellfor-aehrengarbe-schankstube",
+      "title": "Zur Ährengarbe · Schankstube der Ährengarbe",
+      "moduleId": "caer-ysgellfor-herberge"
+    },
+    {
+      "id": "caer-ysgellfor-herberge::session:caer-ysgellfor-aehrengarbe-gaestekammer",
+      "title": "Zur Ährengarbe · Gästekammer der Ährengarbe",
+      "moduleId": "caer-ysgellfor-herberge"
+    },
+    {
+      "id": "caer-ysgellfor-herberge::session:caer-ysgellfor-aehrengarbe-stallhof",
+      "title": "Zur Ährengarbe · Stallhof der Ährengarbe",
+      "moduleId": "caer-ysgellfor-herberge"
+    },
+    {
+      "id": "caer-ysgellfor-schmiede",
+      "title": "Schmiede & Stellmacherei",
+      "moduleId": "caer-ysgellfor-schmiede"
+    },
+    {
+      "id": "caer-ysgellfor-schmiede::page:ueberblick",
+      "title": "Schmiede & Stellmacherei · Schmiede & Stellmacherei",
+      "moduleId": "caer-ysgellfor-schmiede"
+    },
+    {
+      "id": "caer-ysgellfor-schmiede::page:hierarchie",
+      "title": "Schmiede & Stellmacherei · Hierarchie · Schmiede & Stellmacherei",
+      "moduleId": "caer-ysgellfor-schmiede"
+    },
+    {
+      "id": "caer-ysgellfor-schmiede::page:schmiede-dienste",
+      "title": "Schmiede & Stellmacherei · Beschlag und Reparaturen",
+      "moduleId": "caer-ysgellfor-schmiede"
+    },
+    {
+      "id": "caer-ysgellfor-schmiede::session:caer-ysgellfor-schmiedewerkstatt",
+      "title": "Schmiede & Stellmacherei · Schmiedewerkstatt",
+      "moduleId": "caer-ysgellfor-schmiede"
+    },
+    {
+      "id": "caer-ysgellfor-schmiede::session:caer-ysgellfor-stellmacherei",
+      "title": "Schmiede & Stellmacherei · Stellmacherei",
+      "moduleId": "caer-ysgellfor-schmiede"
+    },
+    {
+      "id": "caer-ysgellfor-vorratshof",
+      "title": "Vorratshof und Speicher",
+      "moduleId": "caer-ysgellfor-vorratshof"
+    },
+    {
+      "id": "caer-ysgellfor-vorratshof::page:ueberblick",
+      "title": "Vorratshof und Speicher · Vorratshof und Speicher",
+      "moduleId": "caer-ysgellfor-vorratshof"
+    },
+    {
+      "id": "caer-ysgellfor-vorratshof::page:hierarchie",
+      "title": "Vorratshof und Speicher · Hierarchie · Vorratshof und Speicher",
+      "moduleId": "caer-ysgellfor-vorratshof"
+    },
+    {
+      "id": "caer-ysgellfor-vorratshof::session:caer-ysgellfor-annahmehof",
+      "title": "Vorratshof und Speicher · Annahmehof und Waage",
+      "moduleId": "caer-ysgellfor-vorratshof"
+    },
+    {
+      "id": "caer-ysgellfor-vorratshof::session:caer-ysgellfor-kornspeicher",
+      "title": "Vorratshof und Speicher · Kornspeicher",
+      "moduleId": "caer-ysgellfor-vorratshof"
+    },
+    {
+      "id": "caer-ysgellfor-vorratshof::session:caer-ysgellfor-warenlager",
+      "title": "Vorratshof und Speicher · Warenlager",
+      "moduleId": "caer-ysgellfor-vorratshof"
+    },
+    {
+      "id": "caer-ysgellfor-vorratshof::session:caer-ysgellfor-remise",
+      "title": "Vorratshof und Speicher · Wagenremise",
+      "moduleId": "caer-ysgellfor-vorratshof"
+    },
+    {
+      "id": "caer-ysgellfor-ackerhof",
+      "title": "Ackerhof bei den Feldern",
+      "moduleId": "caer-ysgellfor-ackerhof"
+    },
+    {
+      "id": "caer-ysgellfor-ackerhof::page:ueberblick",
+      "title": "Ackerhof bei den Feldern · Ackerhof bei den Feldern",
+      "moduleId": "caer-ysgellfor-ackerhof"
+    },
+    {
+      "id": "caer-ysgellfor-ackerhof::page:hierarchie",
+      "title": "Ackerhof bei den Feldern · Hierarchie · Ackerhof bei den Feldern",
+      "moduleId": "caer-ysgellfor-ackerhof"
+    },
+    {
+      "id": "caer-ysgellfor-ackerhof::session:caer-ysgellfor-ackerhof",
+      "title": "Ackerhof bei den Feldern · Ackerhof bei den Feldern",
+      "moduleId": "caer-ysgellfor-ackerhof"
+    },
+    {
+      "id": "caer-ysgellfor-viehhof",
+      "title": "Viehhof und Koppel",
+      "moduleId": "caer-ysgellfor-viehhof"
+    },
+    {
+      "id": "caer-ysgellfor-viehhof::page:ueberblick",
+      "title": "Viehhof und Koppel · Viehhof und Koppel",
+      "moduleId": "caer-ysgellfor-viehhof"
+    },
+    {
+      "id": "caer-ysgellfor-viehhof::page:hierarchie",
+      "title": "Viehhof und Koppel · Hierarchie · Viehhof und Koppel",
+      "moduleId": "caer-ysgellfor-viehhof"
+    },
+    {
+      "id": "caer-ysgellfor-viehhof::session:caer-ysgellfor-viehhof",
+      "title": "Viehhof und Koppel · Viehhof und Koppel",
+      "moduleId": "caer-ysgellfor-viehhof"
+    },
+    {
+      "id": "caer-ysgellfor-kraemerladen",
+      "title": "Maesrens Reisebedarf",
+      "moduleId": "caer-ysgellfor-kraemerladen"
+    },
+    {
+      "id": "caer-ysgellfor-kraemerladen::page:ueberblick",
+      "title": "Maesrens Reisebedarf · Maesrens Reisebedarf",
+      "moduleId": "caer-ysgellfor-kraemerladen"
+    },
+    {
+      "id": "caer-ysgellfor-kraemerladen::page:hierarchie",
+      "title": "Maesrens Reisebedarf · Hierarchie · Maesrens Reisebedarf",
+      "moduleId": "caer-ysgellfor-kraemerladen"
+    },
+    {
+      "id": "caer-ysgellfor-kraemerladen::session:caer-ysgellfor-maesren-kraemerladen",
+      "title": "Maesrens Reisebedarf · Ladenstube von Maesrens Reisebedarf",
+      "moduleId": "caer-ysgellfor-kraemerladen"
+    },
+    {
       "id": "gwynthor-federkiel",
       "title": "Gilde Federkiel - Gwynthor",
       "moduleId": "gwynthor-federkiel"
@@ -7862,6 +8216,7 @@
     "AleriaAlmanach/modules/albische-gastfreundschaft/albic-hospitality-data.js",
     "AleriaAlmanach/modules/arkaneum/arkaneum-data.js",
     "AleriaAlmanach/modules/brewer-guilds/brewer-guilds-data.js",
+    "AleriaAlmanach/modules/caer-ysgellfor/ysgellfor-data.js",
     "AleriaAlmanach/modules/characters/character-data.js",
     "AleriaAlmanach/modules/comann-braich-alba/comann-braich-alba-data.js",
     "AleriaAlmanach/modules/comments/comments-routing.js",
@@ -7869,6 +8224,7 @@
     "AleriaAlmanach/modules/drachentanz-kampfstil/drachentanz-kampfstil-klassen-data.js",
     "AleriaAlmanach/modules/drachentanz-volkstanz/drachentanz-volkstanz-data.js",
     "AleriaAlmanach/modules/draig-leibgarde/draig-leibgarde-data.js",
+    "AleriaAlmanach/modules/family-directory/family-directory-data.js",
     "AleriaAlmanach/modules/family-tree-embed/family-tree-embed-data.js",
     "AleriaAlmanach/modules/federkiel-gwynthor/federkiel-data.js",
     "AleriaAlmanach/modules/gestiefelte-muschi/muschi-data.js",

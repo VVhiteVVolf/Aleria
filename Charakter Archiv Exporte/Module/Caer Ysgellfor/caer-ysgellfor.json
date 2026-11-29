@@ -1,0 +1,1320 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-11-29T00:00:00.000Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Caer Ysgellfor",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "tab": "Völker & Kulturen",
+      "desc": "Die Straßenburg, ihre Amtsfamilie und die Arbeitshöfe von Caer Ysgellfor.",
+      "iconUrl": "/AleriaAlmanach/assets/caer-ysgellfor/icons/burg.webp"
+    },
+    "entry": {
+      "id": "caer-ysgellfor",
+      "title": "Caer Ysgellfor",
+      "subtitle": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+      "type": "Burg und Zollstation",
+      "category": "Caer Ysgellfor · Bannkreis Gwynthor",
+      "image": "/Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor.webp",
+      "previewImage": "/Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor.webp",
+      "icon": "⌂",
+      "symbol": "/AleriaAlmanach/assets/caer-ysgellfor/icons/burg.webp",
+      "stamp": "Caer Ysgellfor",
+      "schemaVersion": 1,
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [
+        "person--haus-argall--rhydric-argall",
+        "caer-ysgellfor-aelwyn",
+        "caer-ysgellfor-cefin",
+        "caer-ysgellfor-maeron",
+        "person--haus-argall--perwyn-argall",
+        "person--haus-ysgellfor--madog-ysgellfor",
+        "person--family-tree--angharad-spouse-ysgellfor",
+        "person--haus-ysgellfor--rhiwallon-ysgellfor",
+        "person--haus-ysgellfor--gwenonwy-ysgellfor",
+        "person--haus-ysgellfor--iorwerth-ysgellfor",
+        "caer-ysgellfor-iwrwyn",
+        "caer-ysgellfor-rhewella",
+        "caer-ysgellfor-helban",
+        "person--haus-myrgath--selydr-myrgath",
+        "person--haus-brandyddyn--aerwych-brandyddyn",
+        "caer-ysgellfor-eifion",
+        "caer-ysgellfor-rhobert",
+        "caer-ysgellfor-rhunon",
+        "caer-ysgellfor-stig",
+        "caer-ysgellfor-nerys",
+        "caer-ysgellfor-idwal",
+        "caer-ysgellfor-eluned",
+        "caer-ysgellfor-neryn",
+        "caer-ysgellfor-perdwen",
+        "caer-ysgellfor-brenor",
+        "caer-ysgellfor-kyrban",
+        "caer-ysgellfor-cyror",
+        "caer-ysgellfor-abaelen",
+        "caer-ysgellfor-neddyr",
+        "caer-ysgellfor-saithen",
+        "caer-ysgellfor-kyror",
+        "caer-ysgellfor-uwchban",
+        "caer-ysgellfor-firric",
+        "caer-ysgellfor-abaelor",
+        "caer-ysgellfor-oeneth",
+        "person--haus-gwyllach--talyfer-gwyllach",
+        "person--haus-brandyddyn--gweirlun-brandyddyn",
+        "person--haus-swyll--helygae-swyll",
+        "companion-caer-ysgellfor-rhew",
+        "companion-caer-ysgellfor-llwyd",
+        "companion-caer-ysgellfor-fira",
+        "companion-caer-ysgellfor-rhyd",
+        "companion-caer-ysgellfor-helyg",
+        "companion-caer-ysgellfor-nedd"
+      ],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Karte von Caer Ysgellfor",
+          "commentThreadKey": "ortskarte",
+          "mapTemplatePage": true,
+          "enableComments": false,
+          "mapTemplate": {
+            "sidebarDefaultCollapsed": true,
+            "tabs": [
+              {
+                "label": "Ortskarte",
+                "image": "/Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor.webp",
+                "imageLink": "/Karten/karte.html?map=caer-ysgellfor",
+                "imageFormat": "free",
+                "imageFit": "contain",
+                "imagePosition": "top",
+                "imageScale": 90
+              }
+            ],
+            "sections": [
+              {
+                "title": "Die Hauptstraße",
+                "text": "Die Straße verläuft gerade zwischen den beiden Zollstationen. In Richtung Südwesten geht es nach Gwynthor, in Richtung Nordosten nach Bronhir und Bronfelen."
+              },
+              {
+                "title": "Burg und Wirtschaftshöfe",
+                "text": "Südlich der Straße liegt die kleine steinerne Hauptburg. Die runde Holzpalisade fasst den offenen Platz, die Vorratsannahme und das Ysgellfor-Haus. Herberge, Werkstatt und Krämerladen liegen am Straßenrand, Acker- und Viehhof am Ortsrand."
+              },
+              {
+                "title": "Orte öffnen",
+                "text": "Auf der interaktiven Karte führen die Markierungen zu den Gebäuden und ihren Szenen."
+              }
+            ]
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Burg, Versorgung und Wege",
+          "commentThreadKey": "ueberblick",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/burghof.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "stats": [
+            [
+              "Lage",
+              "Östlicher Bannkreis Gwynthor · Hauptstraße"
+            ],
+            [
+              "Leitung",
+              "Rhydric Argall · seit 1738"
+            ],
+            [
+              "Zivilverwaltung",
+              "Familie Ysgellfor"
+            ],
+            [
+              "Lieferbeziehungen",
+              "Örtliche Höfe · Bronhir · Bronfelen · Gwynthor"
+            ],
+            [
+              "Ort",
+              "Caer Ysgellfor · Bannkreis Gwynthor"
+            ]
+          ],
+          "description": "<p>Die Ysgellfor beaufsichtigten Zoll und Verkehr an diesem Straßenstück schon vor dem Ausbau der Befestigung. Seit dem Bau wohnen sie am Ort. Die Burg wurde nach den Beamten benannt, deren Arbeit den Durchgang und die Abgaben über Generationen geordnet hat.</p><p>Die Hauptstraße läuft gerade durch den befestigten Straßenabschnitt, mit einer Zollstation an jedem Ende. Eine runde Holzpalisade umgibt den offenen Platz. Die kleine Hauptburg aus Stein liegt weiter südlich. Straße, Lieferhof und Amt liegen nah beieinander, sodass die kleine Besatzung auch die umliegenden Höfe betreuen kann.</p><p>Statthalter und Hauptmann Rhydric Argall hat die örtliche Obrigkeit. Er folgte 1738 auf den verstorbenen Burgherrn und lebt mit seinem Sohn und Knappen Perwyn auf der Burg. Die Ysgellfor besetzen die zivilen Ämter auch bei einem Wechsel des Hauptmanns.</p><p>Wachvogt Maeron teilt die Ortswache in vier Ablösungen ein. Jede Besetzung hält beide Zollstationen, den Burghof, die Wachstube und die Straßenstreife im Blick. Die Wache prüft den Durchgang und leitet Fragen zu Abgaben an Rhiwallon weiter. Cefins Waffenknechte halten das Dienstgerät bereit und verstärken bei Bedarf eine Ablösung.</p><p>Kleine Fuhren der umliegenden Höfe und Lieferungen aus dem Nordosten, auch aus Bronhir und Bronfelen, gehen über Caer Ysgellfor nach Gwynthor. An der Annahme werden Gemüse, Fleisch, Obst, Holz, Felle, Weizen und anderes Getreide getrennt erfasst. Der Vorratshof hält die Ware bis zur Weiterfahrt bereit.</p><p>Schreiber, Burschen und Mägde halten die Amtsarbeit und die Versorgung in Gang. Neben der Küche liegt die kleine Metzgerei, die mit Jäger Tegid zusammenarbeitet. Zur Burg gehören ein Arrest und der Zwinger für sechs Burghunde.</p><p>Burgkaplan Abaelen betreut die kleine Kapelle. Er gibt die Arbeit an Kurator Neddyr und Akolyth Saithen weiter. Die beiden schweigenden Büßer pflegen das Gräberfeld am Burgrand.</p><p>Talyfer Gwyllach ermittelt in örtlichen Fällen für Rhydric. Gweirlun Brândyddyn ist als militärischer Ermittler für Dienstvorfälle abgeordnet. Grenzgesandte Helygae Swyll hält den Schriftverkehr mit Gwynthor aufrecht und untersteht dort der Gesandtschaftsmeisterin Neala Wyrm.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur interaktiven Ortskarte</a></p><h3>Szenen</h3><ul><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-zollstation-westen\">Südwestliche Zollstation</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-zollstation-osten\">Nordöstliche Zollstation</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-burghof\">Hof der Hauptburg</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-amtsstube\">Amtsstube des Statthalters</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-wachstube\">Wachstube</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-mannschaftsstube\">Mannschaftsstube</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-burgkueche\">Burgküche</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-hauptmannskammer\">Kammer des Hauptmanns</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-brunnenhof\">Brunnenhof</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-burgschreibstube\">Burgschreibstube</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-burgarrest\">Kleiner Burgarrest</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-hundezwinger\">Hundezwinger und Auslauf</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-burgmetzgerei\">Burgmetzgerei neben der Küche</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-burgkapelle\">Kleine Burgkapelle</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&amp;thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-burggrabfeld\">Gräberfeld am Burgrand</a></li></ul><h3>Gebäude und Höfe</h3><ul><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-haus-ysgellfor\">Haus der Ysgellfor</a> · Wohnhaus, Familie und zivile Amtsüberlieferung</li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-herberge\">Zur Ährengarbe</a> · Die Straßenherberge der Gwenithen mit Schankstube, Gästekammer und kleinem Stallhof</li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-schmiede\">Schmiede &amp; Stellmacherei</a> · Eisenwaren, Wagenholz und Reparaturen für den täglichen Bedarf</li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof\">Vorratshof und Speicher</a> · Waage, Zwischenlager und Wagenremise innerhalb der Befestigung</li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-ackerhof\">Ackerhof bei den Feldern</a> · Getreidestreifen, Gemüsebeete und Obst am Rand des Ortes</li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-viehhof\">Viehhof und Koppel</a> · Stallarbeit und Viehversorgung am Ortsrand</li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-kraemerladen\">Maesrens Reisebedarf</a> · Alltagswaren und Reisebedarf an der nordöstlichen Durchfahrt</li></ul>"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Hierarchie · Caer Ysgellfor",
+          "commentThreadKey": "hierarchie",
+          "hierarchyPage": true,
+          "hierarchy": {
+            "organizationTitle": "Hierarchie · Caer Ysgellfor",
+            "eyebrow": "Caer Ysgellfor",
+            "subtitle": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+            "emblem": "/AleriaAlmanach/assets/caer-ysgellfor/icons/burg.webp",
+            "centerLabel": "Bannkreis Gwynthor",
+            "motto": "Burg und Zollstation",
+            "sideImage": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/zollstation-westen.webp",
+            "description": "<p>Aelwyn vertritt Rhydric. Cefin führt die sechs Waffenknechte. Maeron verantwortet die zwanzig Ortswachen sowie den Arrest- und Zwingerdienst. Madog koordiniert die zivile Amtsarbeit und die Burgschreibstube. Rhiwallon führt Zoll und Abgaben. Angharad ist für die Lagerwirtschaft zuständig. Eluned leitet die Burgküche und stimmt den Bedarf mit Metzgermeister Brenor ab. Abaelen betreut die Kapelle und den geistlichen Nachwuchs. Talyfer berichtet Rhydric direkt. Gweirlun Brândyddyn arbeitet in Dienstsachen mit Rhydric und berichtet fachlich an Brenric Coeddu. Helygaes Weisungen kommen von Neala Wyrm in Gwynthor.</p>",
+            "detailsTitle": "Ort und Aufgaben",
+            "details": [
+              {
+                "label": "Lage",
+                "value": "Östlicher Bannkreis Gwynthor · Hauptstraße"
+              },
+              {
+                "label": "Leitung",
+                "value": "Rhydric Argall · seit 1738"
+              },
+              {
+                "label": "Zivilverwaltung",
+                "value": "Familie Ysgellfor"
+              },
+              {
+                "label": "Lieferbeziehungen",
+                "value": "Örtliche Höfe · Bronhir · Bronfelen · Gwynthor"
+              }
+            ],
+            "chartTitle": "Zuständigkeiten",
+            "treeDisplayMode": "tabs",
+            "levels": [],
+            "trees": [
+              {
+                "id": "obrigkeit",
+                "label": "Ortsleitung",
+                "parentTreeId": "",
+                "levels": [
+                  {
+                    "label": "Statthalterschaft",
+                    "nodes": [
+                      {
+                        "id": "burg-rhydric",
+                        "title": "Rhydric Argall",
+                        "subtitle": "Statthalter und Hauptmann",
+                        "portrait": "/AleriaAlmanach/assets/fleischsammler-argall/portraits/rhydric-argall.png",
+                        "text": "<p>Rhydric Argall hat die örtliche Obrigkeit und führt die Wache. Er übernahm den Dienst im Jahr 1738, nach dem Tod des vorherigen Burgherrn. Die zivile Amtsarbeit besorgen die Ysgellfor unter seiner Aufsicht.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-argall--rhydric-argall\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-argall&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Stellvertretung und Fachaufsicht",
+                    "columns": 3,
+                    "nodes": [
+                      {
+                        "id": "burg-aelwyn",
+                        "title": "Aelwyn",
+                        "subtitle": "Stellvertretender Leutnant",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/aelwyn.webp",
+                        "text": "<p>Aelwyn stammt aus Gwynthor und vertritt Rhydric im laufenden Dienst. Er nimmt in der Amtsstube Meldungen und Anliegen entgegen und hält Absprachen mit der zivilen Burgvogtei fest.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-aelwyn\">Zur Figurenakte</a></p>"
+                      },
+                      {
+                        "id": "burg-cefin",
+                        "title": "Cefin",
+                        "subtitle": "Waffenmeister der Burg",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/cefin.webp",
+                        "text": "<p>Cefin stammt aus Cenyr. Er führt Bestand und Ausgabe des Dienstgeräts und hat die sechs Waffenknechte unter sich. In der Wachunterkunft nimmt er Schäden und Fehlbestände entgegen.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-cefin\">Zur Figurenakte</a></p>"
+                      },
+                      {
+                        "id": "burg-maeron",
+                        "title": "Maeron",
+                        "subtitle": "Wachvogt",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/maeron.webp",
+                        "text": "<p>Maeron führt die zwanzig Ortswachen und hält ihre Meldungen zusammen. Er kennt die meisten Fuhrleute an Stimme oder Gespann. Beunruhigte Reisende führt er zuerst zur Bank in der Wachstube.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-maeron\">Zur Figurenakte</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Persönlicher Dienst",
+                    "nodes": [
+                      {
+                        "id": "burg-perwyn",
+                        "title": "Perwyn Argall",
+                        "subtitle": "Knappe des Hauptmanns",
+                        "portrait": "/AleriaAlmanach/assets/fleischsammler-argall/portraits/perwyn-argall.png",
+                        "text": "<p>Perwyn ist Rhydrics Sohn und Knappe. Er lebt bei ihm auf der Burg und begleitet ihn im Alltag seines Dienstes.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-argall--perwyn-argall\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-argall&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "verwaltung",
+                "label": "Zivile Ämter",
+                "parentTreeId": "obrigkeit",
+                "levels": [
+                  {
+                    "label": "Burgvogtei",
+                    "nodes": [
+                      {
+                        "id": "burg-madog",
+                        "title": "Madog Ysgellfor",
+                        "subtitle": "Burgvogt und Leiter der Vorratsannahme",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/madog-ysgellfor.webp",
+                        "text": "<p>Madog ist der zivile Burgvogt. Er führt die Vorratsannahme und legt Rhydric Fragen vor, die seinen eigenen Auftrag überschreiten.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-ysgellfor--madog-ysgellfor\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-ysgellfor&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Wirtschaft und Abgaben",
+                    "nodes": [
+                      {
+                        "id": "burg-angharad",
+                        "title": "Angharad",
+                        "subtitle": "Hofmeierin für Lager und Ausgabe",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/angharad-spouse-ysgellfor.webp",
+                        "text": "<p>Angharad führt als Hofmeierin Lager und Ausgabe. Sie vergleicht die Lieferlisten mit Briallen und achtet darauf, dass empfindliche Ware rechtzeitig auf die nächste Fuhre kommt.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=person--family-tree--angharad-spouse-ysgellfor\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-ysgellfor&amp;mode=view\">Zum Stammbaum</a></p>"
+                      },
+                      {
+                        "id": "burg-rhiwallon",
+                        "title": "Rhiwallon Ysgellfor",
+                        "subtitle": "Zoll- und Abgabenverwalter",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhiwallon-ysgellfor.webp",
+                        "text": "<p>Rhiwallon führt die Zoll- und Abgabenbücher. Bei Fragen zu Fracht, geleisteten Naturalabgaben oder älteren Einträgen kennen die Fuhrleute seinen Schreibtisch.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-ysgellfor--rhiwallon-ysgellfor\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-ysgellfor&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Vorratsannahme und Lehrdienst",
+                    "nodes": [
+                      {
+                        "id": "burg-gwenonwy",
+                        "title": "Gwenonwy Ysgellfor",
+                        "subtitle": "Schreiberin bei der Vorratsannahme",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwenonwy-ysgellfor.webp",
+                        "text": "<p>Gwenonwy schreibt Lieferzettel ab und prüft sie gegen die Einträge am Tor und auf dem Vorratshof. Bei ungeklärten Abgaben holt sie Rhiwallon hinzu.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-ysgellfor--gwenonwy-ysgellfor\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-ysgellfor&amp;mode=view\">Zum Stammbaum</a></p>"
+                      },
+                      {
+                        "id": "burg-iorwerth",
+                        "title": "Iorwerth Ysgellfor",
+                        "subtitle": "Lehrling der Vorratswirtschaft",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/iorwerth-ysgellfor.webp",
+                        "text": "<p>Iorwerth lernt die Vorratswirtschaft. Er hilft bei Sackmarken, Handkarren und beim Verladen.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-ysgellfor--iorwerth-ysgellfor\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-ysgellfor&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Burgschreibstube unter der Burgvogtei",
+                    "columns": 2,
+                    "startsGroup": true,
+                    "nodes": [
+                      {
+                        "id": "burg-iwrwyn",
+                        "title": "Iwrwyn",
+                        "subtitle": "Burgschreiber",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/iwrwyn.webp",
+                        "text": "<p>Iwrwyn führt unter Madog die amtlichen Register der Burg. Er prüft, welche Eingaben noch offen sind, und legt die erledigten Schriftstücke zur Ablage. Wenn jemand einen älteren Bescheid sucht, kennt er das richtige Fach.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-iwrwyn\">Zur Figurenakte</a></p>"
+                      },
+                      {
+                        "id": "burg-rhewella",
+                        "title": "Rhewella",
+                        "subtitle": "Schreiberin der Burg",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhewella.webp",
+                        "text": "<p>Rhewella nimmt Eingaben entgegen, fertigt Abschriften an und prüft Namen auf den Quittungen. Für Zoll- und Frachtfragen stimmt sie sich mit Gwenonwy ab. Reisenden erklärt sie, wer über ihr Anliegen entscheidet.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-rhewella\">Zur Figurenakte</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Amtsgänge",
+                    "nodes": [
+                      {
+                        "id": "burg-helban",
+                        "title": "Helban",
+                        "subtitle": "Amtsbursche",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/helban.webp",
+                        "text": "<p>Helban trägt Schriftstücke zwischen Amtsstube, Tor und Vorratshof. Iwrwyn gibt ihm die Wege vor. In der Schreibstube bringt Helban Papier und räumt den Tisch für die nächste Vorsprache frei.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-helban\">Zur Figurenakte</a></p>"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "waffenknechte",
+                "label": "Waffenknechte",
+                "parentTreeId": "obrigkeit",
+                "levels": [
+                  {
+                    "label": "Unter dem Waffenmeister",
+                    "columns": 3,
+                    "nodes": [
+                      {
+                        "id": "burg-selydr",
+                        "title": "Selydr Myrgath",
+                        "subtitle": "Abgeordneter Waffenknecht der Draig",
+                        "portrait": "/Stammbäume/assets/images/portraits/haus-myrgath/selydr-myrgath-v2.webp",
+                        "text": "<p>Selydr ist 20 Jahre alt und ohne Partner. Er ist von den Draig nach Caer Ysgellfor abgeordnet und arbeitet hier unter Waffenmeister Cefin. Sein Hausdienst bleibt bei den Draig.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-myrgath--selydr-myrgath\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-myrgath&amp;mode=view\">Zum Stammbaum</a></p>"
+                      },
+                      {
+                        "id": "burg-aerwych",
+                        "title": "Aerwych Brândyddyn",
+                        "subtitle": "Abgeordneter Waffenknecht der Draig",
+                        "portrait": "/Stammbäume/assets/images/portraits/haus-brandyddyn/aerwych-brandyddyn-v1.webp",
+                        "text": "<p>Aerwych ist 37 Jahre alt und ledig. Er ist von den Draig nach Caer Ysgellfor abgeordnet und unterstützt hier Waffenmeister Cefin. Sein Hausdienst bleibt bei den Draig.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-brandyddyn--aerwych-brandyddyn\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-brandyddyn&amp;mode=view\">Zum Stammbaum</a></p>"
+                      },
+                      {
+                        "id": "burg-eifion",
+                        "title": "Eifion",
+                        "subtitle": "Waffenknecht",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/eifion.webp",
+                        "text": "<p>Eifion stammt aus Cenyr, ist ledig und der Jüngste im Dienst des Waffenmeisters. Er hat ein gutes Gedächtnis für die Menschen, die etwas abholen oder zurückbringen.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-eifion\">Zur Figurenakte</a></p>"
+                      },
+                      {
+                        "id": "burg-rhobert",
+                        "title": "Rhobert",
+                        "subtitle": "Waffenknecht",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhobert.webp",
+                        "text": "<p>Rhobert stammt aus Cenyr und ist ledig. Wenn Cefin den Bestand aufnimmt, vergleicht er die ausgegebenen Stücke mit den Einträgen auf der Liste.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-rhobert\">Zur Figurenakte</a></p>"
+                      },
+                      {
+                        "id": "burg-rhunon",
+                        "title": "Rhunon",
+                        "subtitle": "Waffenknecht",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhunon.webp",
+                        "text": "<p>Rhunon stammt aus Cenyr und ist ledig. Er meldet abgenutztes Dienstgerät bei Cefin und bringt kleinere Reparaturaufträge in die Werkstatt.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-rhunon\">Zur Figurenakte</a></p>"
+                      },
+                      {
+                        "id": "burg-stig",
+                        "title": "Stig",
+                        "subtitle": "Waffenknecht",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/stig.webp",
+                        "text": "<p>Stig stammt aus Aldrimar, ist ledig und hilft Cefin bei der Ausgabe des Dienstgeräts. Er lernt noch die örtlichen Amtsausdrücke und fragt geduldig nach.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-stig\">Zur Figurenakte</a></p>"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "ortswache",
+                "label": "Ortswache",
+                "parentTreeId": "obrigkeit",
+                "levels": [
+                  {
+                    "label": "Frühdienst",
+                    "columns": 5,
+                    "nodes": [
+                      {
+                        "id": "burg-nerys",
+                        "title": "Nerys",
+                        "subtitle": "Torwächterin",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/ortswache-silhouette.webp",
+                        "text": "<p>Nerys stammt aus dem östlichen Bannkreis. Sie empfängt Reisende an der südwestlichen Station, hört genau zu und schickt Frachtfragen zu Rhiwallon. Fremden erklärt sie den Weg zum Brunnen oder zur Herberge.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-nerys\">Zur Figurenakte</a></p>"
+                      },
+                      {
+                        "id": "burg-idwal",
+                        "title": "Idwal",
+                        "subtitle": "Torwächter",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/ortswache-silhouette.webp",
+                        "text": "<p>Idwal begegnet an der östlichen Station vor allem den ankommenden Fuhren. Bei unklaren Papieren holt er Gwenonwy hinzu. Den pünktlichsten Fuhrleuten kennt er die Rufnamen ihrer Zugtiere.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-idwal\">Zur Figurenakte</a></p>"
+                      },
+                      {
+                        "id": "burg-ortswache-03",
+                        "title": "Burghofwache",
+                        "subtitle": "Ortswache unter Wachvogt Maeron",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/ortswache-silhouette.webp",
+                        "text": "<p>Hält den Zugang zu Amtsstube und Unterkunft frei. Begleitet auf Maerons Anordnung Übergaben an Firic im Arrest.</p>"
+                      },
+                      {
+                        "id": "burg-ortswache-04",
+                        "title": "Straßenstreife",
+                        "subtitle": "Ortswache unter Wachvogt Maeron",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/ortswache-silhouette.webp",
+                        "text": "<p>Geht zwischen den Zollstationen und den Gewerben an der Durchfahrt. Meldet Schäden und Vorfälle in der Wachstube.</p>"
+                      },
+                      {
+                        "id": "burg-ortswache-05",
+                        "title": "Meldedienst",
+                        "subtitle": "Ortswache unter Wachvogt Maeron",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/ortswache-silhouette.webp",
+                        "text": "<p>Nimmt Anliegen in der Wachstube auf und übergibt offene Einträge und ausstehende Rückmeldungen der nächsten Ablösung.</p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Tagesdienst",
+                    "columns": 5,
+                    "nodes": [
+                      {
+                        "id": "burg-ortswache-06",
+                        "title": "Torwache Südwest",
+                        "subtitle": "Ortswache unter Wachvogt Maeron",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/ortswache-silhouette.webp",
+                        "text": "<p>Behält die Straße nach Gwynthor im Blick und gleicht Abfahrtsvermerke mit den Papieren der Fuhrleute ab.</p>"
+                      },
+                      {
+                        "id": "burg-ortswache-07",
+                        "title": "Torwache Nordost",
+                        "subtitle": "Ortswache unter Wachvogt Maeron",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/ortswache-silhouette.webp",
+                        "text": "<p>Nimmt die Fuhren aus dem Nordosten in Empfang und weist Lieferwagen zur Annahme oder zur Durchfahrt.</p>"
+                      },
+                      {
+                        "id": "burg-ortswache-08",
+                        "title": "Burghofwache",
+                        "subtitle": "Ortswache unter Wachvogt Maeron",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/ortswache-silhouette.webp",
+                        "text": "<p>Hält den Zugang zu Amtsstube und Unterkunft frei. Begleitet auf Maerons Anordnung Übergaben an Firic im Arrest.</p>"
+                      },
+                      {
+                        "id": "burg-ortswache-09",
+                        "title": "Straßenstreife",
+                        "subtitle": "Ortswache unter Wachvogt Maeron",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/ortswache-silhouette.webp",
+                        "text": "<p>Geht zwischen den Zollstationen und den Gewerben an der Durchfahrt. Meldet Schäden und Vorfälle in der Wachstube.</p>"
+                      },
+                      {
+                        "id": "burg-ortswache-10",
+                        "title": "Meldedienst",
+                        "subtitle": "Ortswache unter Wachvogt Maeron",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/ortswache-silhouette.webp",
+                        "text": "<p>Nimmt Anliegen in der Wachstube auf und übergibt offene Einträge und ausstehende Rückmeldungen der nächsten Ablösung.</p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Spätdienst",
+                    "columns": 5,
+                    "nodes": [
+                      {
+                        "id": "burg-ortswache-11",
+                        "title": "Torwache Südwest",
+                        "subtitle": "Ortswache unter Wachvogt Maeron",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/ortswache-silhouette.webp",
+                        "text": "<p>Behält die Straße nach Gwynthor im Blick und gleicht Abfahrtsvermerke mit den Papieren der Fuhrleute ab.</p>"
+                      },
+                      {
+                        "id": "burg-ortswache-12",
+                        "title": "Torwache Nordost",
+                        "subtitle": "Ortswache unter Wachvogt Maeron",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/ortswache-silhouette.webp",
+                        "text": "<p>Nimmt die Fuhren aus dem Nordosten in Empfang und weist Lieferwagen zur Annahme oder zur Durchfahrt.</p>"
+                      },
+                      {
+                        "id": "burg-ortswache-13",
+                        "title": "Burghofwache",
+                        "subtitle": "Ortswache unter Wachvogt Maeron",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/ortswache-silhouette.webp",
+                        "text": "<p>Hält den Zugang zu Amtsstube und Unterkunft frei. Begleitet auf Maerons Anordnung Übergaben an Firic im Arrest.</p>"
+                      },
+                      {
+                        "id": "burg-ortswache-14",
+                        "title": "Straßenstreife",
+                        "subtitle": "Ortswache unter Wachvogt Maeron",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/ortswache-silhouette.webp",
+                        "text": "<p>Geht zwischen den Zollstationen und den Gewerben an der Durchfahrt. Meldet Schäden und Vorfälle in der Wachstube.</p>"
+                      },
+                      {
+                        "id": "burg-ortswache-15",
+                        "title": "Meldedienst",
+                        "subtitle": "Ortswache unter Wachvogt Maeron",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/ortswache-silhouette.webp",
+                        "text": "<p>Nimmt Anliegen in der Wachstube auf und übergibt offene Einträge und ausstehende Rückmeldungen der nächsten Ablösung.</p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Nachtdienst",
+                    "columns": 5,
+                    "nodes": [
+                      {
+                        "id": "burg-ortswache-16",
+                        "title": "Torwache Südwest",
+                        "subtitle": "Ortswache unter Wachvogt Maeron",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/ortswache-silhouette.webp",
+                        "text": "<p>Behält die Straße nach Gwynthor im Blick und gleicht Abfahrtsvermerke mit den Papieren der Fuhrleute ab.</p>"
+                      },
+                      {
+                        "id": "burg-ortswache-17",
+                        "title": "Torwache Nordost",
+                        "subtitle": "Ortswache unter Wachvogt Maeron",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/ortswache-silhouette.webp",
+                        "text": "<p>Nimmt die Fuhren aus dem Nordosten in Empfang und weist Lieferwagen zur Annahme oder zur Durchfahrt.</p>"
+                      },
+                      {
+                        "id": "burg-ortswache-18",
+                        "title": "Burghofwache",
+                        "subtitle": "Ortswache unter Wachvogt Maeron",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/ortswache-silhouette.webp",
+                        "text": "<p>Hält den Zugang zu Amtsstube und Unterkunft frei. Begleitet auf Maerons Anordnung Übergaben an Firic im Arrest.</p>"
+                      },
+                      {
+                        "id": "burg-ortswache-19",
+                        "title": "Straßenstreife",
+                        "subtitle": "Ortswache unter Wachvogt Maeron",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/ortswache-silhouette.webp",
+                        "text": "<p>Geht zwischen den Zollstationen und den Gewerben an der Durchfahrt. Meldet Schäden und Vorfälle in der Wachstube.</p>"
+                      },
+                      {
+                        "id": "burg-ortswache-20",
+                        "title": "Meldedienst",
+                        "subtitle": "Ortswache unter Wachvogt Maeron",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/ortswache-silhouette.webp",
+                        "text": "<p>Nimmt Anliegen in der Wachstube auf und übergibt offene Einträge und ausstehende Rückmeldungen der nächsten Ablösung.</p>"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "haushalt",
+                "label": "Burgküche und Metzgerei",
+                "parentTreeId": "obrigkeit",
+                "levels": [
+                  {
+                    "label": "Küche",
+                    "nodes": [
+                      {
+                        "id": "burg-eluned",
+                        "title": "Eluned",
+                        "subtitle": "Burgköchin",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/eluned.webp",
+                        "text": "<p>Eluned kocht für die Burg und teilt den Küchenvorrat ein. Ob jemand einen Becher Wasser oder eine warme Mahlzeit braucht, erkennt sie oft noch vor der Bitte.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-eluned\">Zur Figurenakte</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Küche, Haus und Wäsche",
+                    "columns": 2,
+                    "nodes": [
+                      {
+                        "id": "burg-neryn",
+                        "title": "Neryn",
+                        "subtitle": "Küchenmagd",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/neryn.webp",
+                        "text": "<p>Neryn hilft Eluned am Herd und bereitet vor, was für den täglichen Tisch gebraucht wird. Beim Austeilen kennt sie die Reihenfolge im Haus und nimmt leere Krüge gleich wieder mit.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-neryn\">Zur Figurenakte</a></p>"
+                      },
+                      {
+                        "id": "burg-perdwen",
+                        "title": "Perdwen",
+                        "subtitle": "Hausmagd",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/perdwen.webp",
+                        "text": "<p>Perdwen besorgt Wäsche, saubere Decken und Wasser für die Amts- und Wachräume. Beschädigte Leinensachen legt sie beiseite und bringt sie nach der Arbeit in Ordnung.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-perdwen\">Zur Figurenakte</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Burgmetzgerei",
+                    "columns": 1,
+                    "startsGroup": true,
+                    "nodes": [
+                      {
+                        "id": "burg-brenor",
+                        "title": "Brenor",
+                        "subtitle": "Metzgermeister",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/brenor.webp",
+                        "text": "<p>Brenor führt die kleine Nebenstube der Burgküche. Mit Eluned bespricht er ihren Bedarf, mit Tegid die Anlieferung von Wildbret. Er führt den Vorrat der Metzgerei und teilt die Arbeit in der Nebenstube ein.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-brenor\">Zur Figurenakte</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Geselle und Lehrling",
+                    "columns": 2,
+                    "nodes": [
+                      {
+                        "id": "burg-kyrban",
+                        "title": "Kyrban",
+                        "subtitle": "Metzgergeselle",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/kyrban.webp",
+                        "text": "<p>Kyrban prüft die Lieferliste unter Brenors Aufsicht. Er hält den Arbeitsplatz ordentlich und bringt die für das Essen vorgesehenen Mengen zu Eluned in die Küche.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-kyrban\">Zur Figurenakte</a></p>"
+                      },
+                      {
+                        "id": "burg-cyror",
+                        "title": "Cyror",
+                        "subtitle": "Metzgerlehrling",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/cyror.webp",
+                        "text": "<p>Cyror trägt Körbe und Tücher zwischen Nebenstube und Küche. Er lernt die Waren und Einträge auseinanderzuhalten und hilft beim Säubern der Arbeitsbank.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-cyror\">Zur Figurenakte</a></p>"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kapelle",
+                "label": "Burgkapelle",
+                "parentTreeId": "obrigkeit",
+                "levels": [
+                  {
+                    "label": "Burgkaplan",
+                    "nodes": [
+                      {
+                        "id": "burg-abaelen",
+                        "title": "Abaelen",
+                        "subtitle": "Burgkaplan",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/abaelen.webp",
+                        "text": "<p>Abaelen ist seit Langem blind und steht mit seinen sechsundneunzig Jahren noch aufrecht. Auf seinen schlichten Stab gestützt empfängt er Menschen, die in der Kapelle Ruhe oder ein Gespräch suchen. Er lehrt Neddyr und Saithen, die Aufgaben der Kapelle und das Gedenken an die Verstorbenen weiterzuführen.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-abaelen\">Zur Figurenakte</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Kurator und Akolyth",
+                    "columns": 2,
+                    "nodes": [
+                      {
+                        "id": "burg-neddyr",
+                        "title": "Neddyr",
+                        "subtitle": "Kurator der Burgkapelle",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/neddyr.webp",
+                        "text": "<p>Neddyr kümmert sich mit Eifer um den kleinen Andachtsraum. Er liest Abaelen Eingaben vor, hält Anliegen und Namen fest und spricht die anfallenden Arbeiten am Gräberfeld mit den beiden Totengräbern ab.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-neddyr\">Zur Figurenakte</a></p>"
+                      },
+                      {
+                        "id": "burg-saithen",
+                        "title": "Saithen",
+                        "subtitle": "Kapellenbursche und Akolyth",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/saithen.webp",
+                        "text": "<p>Saithen lernt bei Abaelen und Neddyr. Er bringt Wasser, bereitet den Andachtsraum vor und begleitet Neddyr zum Gräberfeld. Bei der Kapellenarbeit bekommt er zunächst die kleinen Aufgaben anvertraut.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-saithen\">Zur Figurenakte</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Begräbnisdienst",
+                    "columns": 2,
+                    "nodes": [
+                      {
+                        "id": "burg-kyror",
+                        "title": "Kyror",
+                        "subtitle": "Büßer und Totengräber",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/kyror.webp",
+                        "text": "<p>Kyror arbeitet schweigend am Gräberfeld und hält die Wege zwischen den Gräbern frei. Mit unverdecktem Gesicht und der hellen Büßermaske in der Hand hört er zu, wenn Neddyr die anstehenden Arbeiten bespricht.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-kyror\">Zur Figurenakte</a></p>"
+                      },
+                      {
+                        "id": "burg-uwchban",
+                        "title": "Uwchban",
+                        "subtitle": "Büßer und Totengräber",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/uwchban.webp",
+                        "text": "<p>Uwchban versieht mit Kyror den schweigenden Begräbnisdienst. Er richtet die einfachen Grabzeichen wieder auf. Wenn Neddyr zu ihnen kommt, hält Uwchban die helle Büßermaske in der Hand und zeigt sein Gesicht.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-uwchban\">Zur Figurenakte</a></p>"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "burgdienst",
+                "label": "Arrest, Zwinger und Burghunde",
+                "parentTreeId": "ortswache",
+                "levels": [
+                  {
+                    "label": "Arrest unter dem Wachvogt",
+                    "nodes": [
+                      {
+                        "id": "burg-firric",
+                        "title": "Firic",
+                        "subtitle": "Kerkermeister",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/firric.webp",
+                        "text": "<p>Firic führt den kleinen Arrest und nimmt Übergaben auf Anordnung der zuständigen Obrigkeit entgegen. Er hält die Aufenthalte schriftlich fest, achtet auf Wasser und Verpflegung und meldet sich beim Wachvogt.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-firric\">Zur Figurenakte</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Zwingerdienst unter dem Wachvogt",
+                    "columns": 1,
+                    "startsGroup": true,
+                    "nodes": [
+                      {
+                        "id": "burg-abaelor",
+                        "title": "Abaelor",
+                        "subtitle": "Zwingermeister",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/abaelor.webp",
+                        "text": "<p>Abaelor betreut die sechs Burghunde und hält den Zwinger sauber. Er stimmt den Einsatz der Tiere mit dem Wachvogt ab. Für die Jagdhunde spricht er sich mit Tegid aus, während Oeneth ihm bei der täglichen Versorgung hilft.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-abaelor\">Zur Figurenakte</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Hofbursche und Zwingerhilfe",
+                    "nodes": [
+                      {
+                        "id": "burg-oeneth",
+                        "title": "Oeneth",
+                        "subtitle": "Hofbursche und Zwingerhilfe",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/oeneth.webp",
+                        "text": "<p>Oeneth hilft Abaelor bei Wasser, Futter und Einstreu. Er bringt außerdem kleinere Lasten über den Burghof und ist häufig beim Brunnen anzutreffen.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-oeneth\">Zur Figurenakte</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Burgwache, Jagd und Burghof",
+                    "columns": 3,
+                    "nodes": [
+                      {
+                        "id": "companion-caer-ysgellfor-rhew",
+                        "title": "Rhew",
+                        "subtitle": "Wachhund · Ponter · 5 Jahre",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/animals/rhew.webp",
+                        "text": "<p>Rhew verbringt den größten Teil des Tages am Südwesttor. Den Fuhrleuten ist der gelassene Ponter vertraut. Wenn jemand nach Schließung der Zollstube kommt, macht er die Wache durch Bellen aufmerksam.</p><p>Betreuung durch Zwingermeister Abaelor.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?creature=companion-caer-ysgellfor-rhew\">Tierakte öffnen</a> · <a href=\"/Bestiarium/tiere/vieh/haustiere/hunde/ponter/index.html\">Ponter im Bestiarium</a></p>"
+                      },
+                      {
+                        "id": "companion-caer-ysgellfor-llwyd",
+                        "title": "Llwyd",
+                        "subtitle": "Wachhündin · Ponter · 4 Jahre",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/animals/llwyd.webp",
+                        "text": "<p>Llwyd gehört zur Nordoststation. Sie kennt den gewöhnlichen Wagenverkehr und ruht oft neben der Zollstube. Auf ungewohnte Unruhe macht sie die Torwache mit einem kurzen Bellen aufmerksam.</p><p>Betreuung durch Zwingermeister Abaelor.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?creature=companion-caer-ysgellfor-llwyd\">Tierakte öffnen</a> · <a href=\"/Bestiarium/tiere/vieh/haustiere/hunde/ponter/index.html\">Ponter im Bestiarium</a></p>"
+                      },
+                      {
+                        "id": "companion-caer-ysgellfor-rhyd",
+                        "title": "Rhyd",
+                        "subtitle": "Spürhund · Trywydd · 4 Jahre",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/animals/rhyd.webp",
+                        "text": "<p>Rhyd ist der Spürhund der Burg. Abaelor kümmert sich um ihn und begleitet ihn, wenn die Wache nach einem vermissten Menschen oder Tier sucht. Die meiste Zeit hält sich Rhyd im ruhigen Zwingerhof auf.</p><p>Betreuung durch Zwingermeister Abaelor.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?creature=companion-caer-ysgellfor-rhyd\">Tierakte öffnen</a> · <a href=\"/Bestiarium/tiere/vieh/haustiere/hunde/trywydd/index.html\">Trywydd im Bestiarium</a></p>"
+                      },
+                      {
+                        "id": "companion-caer-ysgellfor-helyg",
+                        "title": "Helyg",
+                        "subtitle": "Jagdhündin · Tryw · 3 Jahre",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/animals/helyg.webp",
+                        "text": "<p>Helyg begleitet Tegid an den Waldrand. Die junge Tryw-Hündin ist lebhaft und neugierig. Im Zwingerhof sucht sie fast immer die Nähe des erfahrenen Nedd.</p><p>Betreuung durch Abaelor und Jäger Tegid.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?creature=companion-caer-ysgellfor-helyg\">Tierakte öffnen</a> · <a href=\"/Bestiarium/tiere/vieh/haustiere/hunde/tryw/index.html\">Tryw im Bestiarium</a></p>"
+                      },
+                      {
+                        "id": "companion-caer-ysgellfor-nedd",
+                        "title": "Nedd",
+                        "subtitle": "Jagdhund · Tryw · 6 Jahre",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/animals/nedd.webp",
+                        "text": "<p>Nedd ist der ältere Jagdhund der Burg. Tegid nimmt ihn häufig mit Helyg zum Wald mit. Zurück an der Burg liegt Nedd gern auf der trockenen Schwelle des Zwingerschuppens.</p><p>Betreuung durch Abaelor und Jäger Tegid.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?creature=companion-caer-ysgellfor-nedd\">Tierakte öffnen</a> · <a href=\"/Bestiarium/tiere/vieh/haustiere/hunde/tryw/index.html\">Tryw im Bestiarium</a></p>"
+                      },
+                      {
+                        "id": "companion-caer-ysgellfor-fira",
+                        "title": "Fira",
+                        "subtitle": "Haushofhündin · Brág · 7 Jahre",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/animals/fira.webp",
+                        "text": "<p>Fira gehört zum Burghaushalt und liegt gern an der warmen Küchenwand. Sie kennt die Hofburschen seit deren ersten Tagen im Dienst und folgt ihnen zwischen Brunnen und Küche.</p><p>Betreuung durch Eluned und die Hofburschen.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?creature=companion-caer-ysgellfor-fira\">Tierakte öffnen</a> · <a href=\"/Bestiarium/tiere/vieh/haustiere/hunde/brag/index.html\">Brág im Bestiarium</a></p>"
+                      }
+                    ],
+                    "startsGroup": true
+                  }
+                ]
+              },
+              {
+                "id": "ermittlungen",
+                "label": "Ermittlungen",
+                "parentTreeId": "obrigkeit",
+                "levels": [
+                  {
+                    "label": "Örtliche Fälle · unmittelbar unter Hauptmann Rhydric Argall",
+                    "nodes": [
+                      {
+                        "id": "burg-talyfer",
+                        "title": "Talyfer Gwyllach",
+                        "subtitle": "Örtlicher Ermittler",
+                        "portrait": "/Stammbäume/assets/images/portraits/haus-gwyllach/talyfer-gwyllach-v2.webp",
+                        "text": "<p>Talyfer ermittelt in örtlichen Fällen im Auftrag von Hauptmann Rhydric Argall. Er nimmt Anliegen aus dem Burgbereich entgegen und legt seine Berichte Rhydric direkt vor. Seine fachliche Bindung an die Gwyllach bleibt bestehen.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-gwyllach--talyfer-gwyllach\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-gwyllach&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Dienstvorfälle · fachlich unter Brenric Coeddu",
+                    "columns": 1,
+                    "startsGroup": true,
+                    "nodes": [
+                      {
+                        "id": "burg-gweirlun",
+                        "title": "Gweirlun Brândyddyn",
+                        "subtitle": "Militärischer Ermittler auf Abordnung",
+                        "portrait": "/Stammbäume/assets/images/portraits/haus-brandyddyn/gweirlun-brandyddyn-v1.webp",
+                        "text": "<p>Gweirlun ist 34 Jahre alt und Waffenknecht der Draig. In Caer Ysgellfor prüft er Meldungen zu Dienstvorfällen, gleicht Wach- und Übergabebücher ab und hört die Beteiligten an. Vor Ort arbeitet er mit Hauptmann Rhydric Argall und berichtet fachlich an Brenric Coeddu.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-brandyddyn--gweirlun-brandyddyn\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-brandyddyn&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "grenzgesandtschaft",
+                "label": "Grenzgesandtschaft",
+                "parentTreeId": "",
+                "levels": [
+                  {
+                    "label": "Unter Gesandtschaftsmeisterin Neala Wyrm",
+                    "nodes": [
+                      {
+                        "id": "burg-helygae",
+                        "title": "Helygae Swyll",
+                        "subtitle": "Grenzgesandte",
+                        "portrait": "/Stammbäume/assets/images/portraits/haus-swyll/helygae-swyll-v1.webp",
+                        "text": "<p>Helygae ist 19 Jahre alt und stammt aus dem Gwynthorer Beamtenhaus Swyll im Lehensdienst der Draig. Sie bringt Erfahrung als Hilfsschreiberin mit. Als Grenzgesandte unter Neala Wyrm übermittelt sie Dienstbriefe, Anliegen und Rückmeldungen zwischen Caer Ysgellfor und Gwynthor. Verbindliche Zusagen legt sie ihrer Dienststelle vor.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-swyll--helygae-swyll\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-swyll&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Familien von Caer Ysgellfor",
+          "commentThreadKey": "familien",
+          "familyDirectoryPage": true,
+          "familyDirectory": {
+            "families": [
+              {
+                "name": "Familie Ysgellfor",
+                "description": "Die Beamtenfamilie führt Burgvogtei, Zoll und Vorratswirtschaft. Sie wohnt innerhalb der Befestigung.",
+                "image": "../Stammb%C3%A4ume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-ysgellfor.png",
+                "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-ysgellfor&mode=view"
+              },
+              {
+                "name": "Familie Maesren",
+                "description": "Anwen führt den Krämerladen mit ihrem Bruder Rhufan und ihrer Tochter Tegan.",
+                "image": "/AleriaAlmanach/assets/caer-ysgellfor/icons/maesren-wappen.webp",
+                "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-maesren&mode=view"
+              },
+              {
+                "name": "Familie Gwenithen",
+                "description": "Die Familie betreibt mit ihren Angestellten die Herberge Zur Ährengarbe.",
+                "image": "/AleriaAlmanach/assets/caer-ysgellfor/icons/gwenithen-wappen.webp",
+                "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-gwenithen&mode=view"
+              },
+              {
+                "name": "Haus Argall",
+                "description": "Hauptmann Rhydric und sein Sohn Perwyn leben auf der Burg. Der Stammsitz liegt in Llysfaen.",
+                "image": "../Stammb%C3%A4ume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Llysfaen/Argall.png",
+                "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-argall&mode=view"
+              }
+            ],
+            "postings": [
+              {
+                "name": "Selydr Myrgath",
+                "role": "Abgeordneter Waffenknecht der Draig",
+                "image": "/Stammbäume/assets/images/portraits/haus-myrgath/selydr-myrgath-v2.webp",
+                "href": "/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-myrgath--selydr-myrgath"
+              },
+              {
+                "name": "Aerwych Brândyddyn",
+                "role": "Abgeordneter Waffenknecht der Draig",
+                "image": "/Stammbäume/assets/images/portraits/haus-brandyddyn/aerwych-brandyddyn-v1.webp",
+                "href": "/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-brandyddyn--aerwych-brandyddyn"
+              },
+              {
+                "name": "Gweirlun Brândyddyn",
+                "role": "Militärischer Ermittler auf Abordnung",
+                "image": "/Stammbäume/assets/images/portraits/haus-brandyddyn/gweirlun-brandyddyn-v1.webp",
+                "href": "/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-brandyddyn--gweirlun-brandyddyn"
+              },
+              {
+                "name": "Talyfer Gwyllach",
+                "role": "Örtlicher Ermittler",
+                "image": "/Stammbäume/assets/images/portraits/haus-gwyllach/talyfer-gwyllach-v2.webp",
+                "href": "/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-gwyllach--talyfer-gwyllach"
+              },
+              {
+                "name": "Helygae Swyll",
+                "role": "Grenzgesandte",
+                "image": "/Stammbäume/assets/images/portraits/haus-swyll/helygae-swyll-v1.webp",
+                "href": "/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-swyll--helygae-swyll"
+              }
+            ]
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Südwestliche Zollstation",
+          "commentThreadKey": "caer-ysgellfor-zollstation-westen",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/zollstation-westen.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "caer-ysgellfor-nerys",
+            "person--haus-ysgellfor--rhiwallon-ysgellfor",
+            "companion-caer-ysgellfor-rhew"
+          ],
+          "sessionIntro": "<p>Unter dem Dach der südwestlichen Station vergleicht Nerys die Zettel der abfahrenden Wagen mit den Vermerken vom Vorratshof. Einen Fuhrmann mit einer fehlenden Angabe bittet sie kurz an die Seite, damit die Straße nach Gwynthor frei bleibt. Rhiwallon klärt Fragen zu Abgaben und Fracht.</p><p><strong>Hier anzutreffen</strong> Nerys, Rhiwallon Ysgellfor.</p><p><strong>Burghunde</strong> <a href=\"/AleriaAlmanach/AleriaAlmanach.html?creature=companion-caer-ysgellfor-rhew\">Rhew</a>.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Burg und Zollstation · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Nordöstliche Zollstation",
+          "commentThreadKey": "caer-ysgellfor-zollstation-osten",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/zollstation-osten.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "caer-ysgellfor-idwal",
+            "person--haus-ysgellfor--gwenonwy-ysgellfor",
+            "companion-caer-ysgellfor-llwyd"
+          ],
+          "sessionIntro": "<p>Wagen aus Bronhir und Bronfelen halten an Idwals Posten. Er schickt Lieferungen zur Annahme auf den Vorratshof und gibt die Straße für Reisende frei. Gwenonwy gleicht unklare Angaben ab und gibt dem Fuhrmann einen Vermerk für Briallen an der Waage mit.</p><p><strong>Hier anzutreffen</strong> Idwal, Gwenonwy Ysgellfor.</p><p><strong>Burghunde</strong> <a href=\"/AleriaAlmanach/AleriaAlmanach.html?creature=companion-caer-ysgellfor-llwyd\">Llwyd</a>.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Burg und Zollstation · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Hof der Hauptburg",
+          "commentThreadKey": "caer-ysgellfor-burghof",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/burghof.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "person--haus-argall--rhydric-argall",
+            "caer-ysgellfor-aelwyn",
+            "person--haus-argall--perwyn-argall",
+            "person--haus-ysgellfor--madog-ysgellfor",
+            "caer-ysgellfor-helban",
+            "caer-ysgellfor-oeneth",
+            "companion-caer-ysgellfor-fira"
+          ],
+          "sessionIntro": "<p>Der schlichte Hof liegt südlich der geraden Durchgangsstraße. Bittsteller, Boten und Angehörige der Wache treffen sich hier. Helban trägt Schriftstücke über den Hof, während Oeneth Wasser zum Zwinger bringt. Rhydric und sein Stellvertreter Aelwyn empfangen Menschen mit dringenden Anliegen gewöhnlich im Hof oder in der Amtsstube.</p><p><strong>Hier anzutreffen</strong> Rhydric Argall, Aelwyn, Perwyn Argall, Madog Ysgellfor, Helban, Oeneth.</p><p><strong>Burghunde</strong> <a href=\"/AleriaAlmanach/AleriaAlmanach.html?creature=companion-caer-ysgellfor-fira\">Fira</a>.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Burg und Zollstation · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Amtsstube des Statthalters",
+          "commentThreadKey": "caer-ysgellfor-amtsstube",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/amtsstube.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "person--haus-argall--rhydric-argall",
+            "caer-ysgellfor-aelwyn",
+            "person--haus-ysgellfor--madog-ysgellfor",
+            "person--haus-ysgellfor--rhiwallon-ysgellfor",
+            "caer-ysgellfor-iwrwyn",
+            "person--haus-gwyllach--talyfer-gwyllach",
+            "person--haus-swyll--helygae-swyll"
+          ],
+          "sessionIntro": "<p>Auf dem Tisch liegen Eingaben der Höfe, Briefe aus Gwynthor und eine Übersicht über die eingegangenen Fuhren. Rhydric entscheidet über örtliche Amtsangelegenheiten und Aelwyn nimmt in seiner Abwesenheit Eingaben an. Madog und Rhiwallon bringen Fragen aus der zivilen Verwaltung zur Sprache. Iwrwyn hält die Bescheide fest. Talyfer legt dem Hauptmann seinen Bericht zu örtlichen Fällen vor. Helygae bringt Schreiben aus Gwynthor in die Amtsstube.</p><p><strong>Hier anzutreffen</strong> Rhydric Argall, Aelwyn, Madog Ysgellfor, Rhiwallon Ysgellfor, Iwrwyn, Talyfer Gwyllach, Helygae Swyll.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Burg und Zollstation · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Wachstube",
+          "commentThreadKey": "caer-ysgellfor-wachstube",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/wachstube.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "caer-ysgellfor-maeron",
+            "caer-ysgellfor-cefin",
+            "caer-ysgellfor-nerys",
+            "caer-ysgellfor-idwal",
+            "person--haus-gwyllach--talyfer-gwyllach",
+            "person--haus-brandyddyn--gweirlun-brandyddyn",
+            "companion-caer-ysgellfor-rhyd"
+          ],
+          "sessionIntro": "<p>Eine Bank zieht sich unter dem kleinen Fenster entlang. Hier melden sich Leute von der Straße, wenn sie Hilfe brauchen oder eine Beobachtung machen wollen. Wachvogt Maeron hält die Meldungen des Tages fest. Fragen zum Dienstgerät bespricht er mit Cefin. Talyfer nimmt Anliegen zu örtlichen Fällen entgegen. Der militärische Ermittler prüft hier Dienstvorfälle der Wache und der Besatzung.</p><p><strong>Hier anzutreffen</strong> Maeron, Cefin, Nerys, Idwal, Talyfer Gwyllach, Gweirlun Brândyddyn.</p><p><strong>Burghunde</strong> <a href=\"/AleriaAlmanach/AleriaAlmanach.html?creature=companion-caer-ysgellfor-rhyd\">Rhyd</a>.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Burg und Zollstation · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Mannschaftsstube",
+          "commentThreadKey": "caer-ysgellfor-mannschaftsstube",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/mannschaftsstube.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "caer-ysgellfor-cefin",
+            "person--haus-myrgath--selydr-myrgath",
+            "person--haus-brandyddyn--aerwych-brandyddyn",
+            "caer-ysgellfor-eifion",
+            "caer-ysgellfor-rhobert",
+            "caer-ysgellfor-rhunon",
+            "caer-ysgellfor-stig",
+            "caer-ysgellfor-maeron",
+            "caer-ysgellfor-nerys",
+            "caer-ysgellfor-idwal",
+            "person--haus-argall--perwyn-argall"
+          ],
+          "sessionIntro": "<p>Betten und Truhen stehen eng an den Wänden. In der Mitte bleibt gerade Platz für einen Tisch, an dem die Wachleute schreiben, flicken und essen. Cefin kommt in die Unterkunft, wenn Dienstgerät ausgegeben oder zurückgenommen wird.</p><p><strong>Hier anzutreffen</strong> Cefin, Selydr Myrgath, Aerwych Brândyddyn, Eifion, Rhobert, Rhunon, Stig, Maeron, Nerys, Idwal, Perwyn Argall.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Burg und Zollstation · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Burgküche",
+          "commentThreadKey": "caer-ysgellfor-burgkueche",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/burgkueche.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "caer-ysgellfor-eluned",
+            "person--haus-argall--perwyn-argall",
+            "caer-ysgellfor-neryn",
+            "companion-caer-ysgellfor-fira"
+          ],
+          "sessionIntro": "<p>Am Herd bereiten Eluned und Neryn den einfachen Tisch für Burg und Wache vor. Eine Bank vor der Tür bietet Boten und Helfern Platz für eine kurze Pause. Vorräte für die Stadt werden auf dem Wirtschaftshof geführt.</p><p><strong>Hier anzutreffen</strong> Eluned, Perwyn Argall, Neryn.</p><p><strong>Burghunde</strong> <a href=\"/AleriaAlmanach/AleriaAlmanach.html?creature=companion-caer-ysgellfor-fira\">Fira</a>.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Burg und Zollstation · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Kammer des Hauptmanns",
+          "commentThreadKey": "caer-ysgellfor-hauptmannskammer",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/hauptmannskammer.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "person--haus-argall--rhydric-argall",
+            "person--haus-argall--perwyn-argall",
+            "caer-ysgellfor-perdwen"
+          ],
+          "sessionIntro": "<p>Ein Bett, eine Truhe und ein enger Schreibplatz bilden Rhydrics persönlichen Raum. Unfertige Briefe warten auf dem Tisch. Perwyn richtet ihm Besorgungen aus. Perdwen bringt frische Wäsche und füllt den Wasserkrug.</p><p><strong>Hier anzutreffen</strong> Rhydric Argall, Perwyn Argall, Perdwen.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Burg und Zollstation · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Brunnenhof",
+          "commentThreadKey": "caer-ysgellfor-brunnenhof",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/brunnenhof.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "caer-ysgellfor-eluned",
+            "person--haus-ysgellfor--iorwerth-ysgellfor",
+            "caer-ysgellfor-perdwen",
+            "caer-ysgellfor-oeneth"
+          ],
+          "sessionIntro": "<p>Am Brunnen holen Burgküche und Nachbarn ihr Wasser. Perdwen bringt hier die Wäsche zusammen. Oeneth füllt die Eimer für die Hunde und trägt sie zum Zwinger. Wer aus dem Hof tritt, hört bereits die Wagen auf der nahen Straße.</p><p><strong>Hier anzutreffen</strong> Eluned, Iorwerth Ysgellfor, Perdwen, Oeneth.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Burg und Zollstation · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Burgschreibstube",
+          "commentThreadKey": "caer-ysgellfor-burgschreibstube",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/burgschreibstube.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "caer-ysgellfor-iwrwyn",
+            "caer-ysgellfor-rhewella",
+            "caer-ysgellfor-helban",
+            "person--haus-ysgellfor--madog-ysgellfor",
+            "person--haus-swyll--helygae-swyll"
+          ],
+          "sessionIntro": "<p>Iwrwyn und Rhewella teilen sich einen langen Tisch in der schmalen Stube. Hier kommen Eingaben an, hier entstehen Abschriften und hier liegen die amtlichen Register der Burg. Helban bringt fertige Schreiben zur Amtsstube oder an das Tor. Helygae nimmt Dienstbriefe und Rückmeldungen für ihre nächste Reise nach Gwynthor entgegen.</p><p><strong>Hier anzutreffen</strong> Iwrwyn, Rhewella, Helban, Madog Ysgellfor, Helygae Swyll.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Burg und Zollstation · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Kleiner Burgarrest",
+          "commentThreadKey": "caer-ysgellfor-burgarrest",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/burgarrest.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "caer-ysgellfor-firric",
+            "caer-ysgellfor-maeron",
+            "caer-ysgellfor-hakon",
+            "caer-ysgellfor-ragnvald"
+          ],
+          "sessionIntro": "<p>Im Vorraum des kleinen Arrests stehen eine Bank, ein Wasserkrug und ein Tisch mit dem Übergabebuch. Firic nimmt Anordnungen und Übergaben entgegen. Hakon und Ragnvald, zwei Reisende aus Aldrimar, werden hier vorläufig festgehalten. Die Entscheidung über ihren weiteren Aufenthalt steht aus.</p><p><strong>Hier anzutreffen</strong> Firic, Maeron, Hakon, Ragnvald.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Burg und Zollstation · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Hundezwinger und Auslauf",
+          "commentThreadKey": "caer-ysgellfor-hundezwinger",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/hundezwinger.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "caer-ysgellfor-abaelor",
+            "caer-ysgellfor-oeneth",
+            "caer-ysgellfor-maeron",
+            "companion-caer-ysgellfor-rhew",
+            "companion-caer-ysgellfor-llwyd",
+            "companion-caer-ysgellfor-rhyd",
+            "companion-caer-ysgellfor-helyg",
+            "companion-caer-ysgellfor-nedd"
+          ],
+          "sessionIntro": "<p>Ein schlichtes Vordach hält die Liegeplätze trocken. Im kleinen Auslauf stehen Tränken. Abaelor schreibt auf, welche Hunde mit der Wache oder Tegid unterwegs sind. Oeneth bringt Wasser und frische Einstreu.</p><p><strong>Hier anzutreffen</strong> Abaelor, Oeneth, Maeron.</p><p><strong>Burghunde</strong> <a href=\"/AleriaAlmanach/AleriaAlmanach.html?creature=companion-caer-ysgellfor-rhew\">Rhew</a>, <a href=\"/AleriaAlmanach/AleriaAlmanach.html?creature=companion-caer-ysgellfor-llwyd\">Llwyd</a>, <a href=\"/AleriaAlmanach/AleriaAlmanach.html?creature=companion-caer-ysgellfor-rhyd\">Rhyd</a>, <a href=\"/AleriaAlmanach/AleriaAlmanach.html?creature=companion-caer-ysgellfor-helyg\">Helyg</a>, <a href=\"/AleriaAlmanach/AleriaAlmanach.html?creature=companion-caer-ysgellfor-nedd\">Nedd</a>.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Burg und Zollstation · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Burgmetzgerei neben der Küche",
+          "commentThreadKey": "caer-ysgellfor-burgmetzgerei",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/burgmetzgerei.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "caer-ysgellfor-brenor",
+            "caer-ysgellfor-kyrban",
+            "caer-ysgellfor-cyror",
+            "caer-ysgellfor-tegid",
+            "caer-ysgellfor-eluned"
+          ],
+          "sessionIntro": "<p>Brenors Werkbank steht in einer kleinen Nebenstube der Küche. Tegid bringt Wildbret zur Tür. Eluned bespricht mit Brenor, was die Küche für den nächsten Tisch braucht. Kyrban hält die Lieferliste fest und Cyror bringt Körbe und saubere Tücher.</p><p><strong>Hier anzutreffen</strong> Brenor, Kyrban, Cyror, Tegid, Eluned.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Burg und Zollstation · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Kleine Burgkapelle",
+          "commentThreadKey": "caer-ysgellfor-burgkapelle",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/burgkapelle.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "caer-ysgellfor-abaelen",
+            "caer-ysgellfor-neddyr",
+            "caer-ysgellfor-saithen"
+          ],
+          "sessionIntro": "<p>Im schmalen Raum stehen einige Holzbänke im Licht des kleinen Fensters. Der blinde Burgkaplan Abaelen steht aufrecht an seinem schlichten Stab. Neddyr liest ihm vor, welche Anliegen eingegangen sind. Saithen richtet die Bänke und bleibt in der Nähe, falls jemand Hilfe braucht.</p><p><strong>Hier anzutreffen</strong> Abaelen, Neddyr, Saithen.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Burg und Zollstation · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Gräberfeld am Burgrand",
+          "commentThreadKey": "caer-ysgellfor-burggrabfeld",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/burggrabfeld.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "caer-ysgellfor-kyror",
+            "caer-ysgellfor-uwchban",
+            "caer-ysgellfor-neddyr",
+            "caer-ysgellfor-saithen"
+          ],
+          "sessionIntro": "<p>Auf dem kleinen Feld stehen gepflegte Grabzeichen zwischen Gras und einem schmalen Weg. Kyror und Uwchban legen ihre Arbeit beiseite, als Neddyr und Saithen zu ihnen kommen. Beide Büßer halten ihre helle Maske in der Hand. Mit unverdeckten Gesichtern hören sie Neddyr schweigend zu, während er die anstehenden Arbeiten bespricht.</p><p><strong>Hier anzutreffen</strong> Kyror, Uwchban, Neddyr, Saithen.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Burg und Zollstation · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        }
+      ]
+    }
+  }
+}

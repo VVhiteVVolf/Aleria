@@ -1,0 +1,208 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--caer-ysgellfor-eifion",
+  "slug": "eifion",
+  "identity": {
+    "name": "Eifion",
+    "aliases": [],
+    "worldPersonId": "caer-ysgellfor-eifion"
+  },
+  "classification": {
+    "primary": {
+      "kind": "place",
+      "id": "gwynthor",
+      "label": "Gwynthor",
+      "source": "archive-tab"
+    },
+    "familyStatus": "pending",
+    "families": [],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "caer-ysgellfor-eifion",
+      "documentIds": [
+        "caer-ysgellfor-eifion"
+      ],
+      "documents": [
+        {
+          "documentId": "caer-ysgellfor-eifion",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Caer Ysgellfor/eifion.json",
+    "sourceExportedAt": "2026-11-28T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "caer-ysgellfor-eifion"
+    ],
+    "contentHash": "444cd08cafca40a4c79ef2899dc0d243686703de97753f48ebf58aea3edf6629"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "caer-ysgellfor"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "caer-ysgellfor-eifion",
+        "name": "Eifion",
+        "title": "Waffenknecht",
+        "role": "Waffenknecht",
+        "gender": "männlich",
+        "age": 19,
+        "birth": "1721",
+        "race": "Mensch",
+        "origin": "Cenyr",
+        "currentLocation": "Caer Ysgellfor",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/eifion.webp",
+        "bio": "Eifion stammt aus Cenyr, ist ledig und der Jüngste im Dienst des Waffenmeisters. Er hat ein gutes Gedächtnis für die Menschen, die etwas abholen oder zurückbringen.",
+        "archived": false,
+        "identity": {
+          "worldPersonId": "caer-ysgellfor-eifion"
+        },
+        "genealogy": {
+          "worldPersonId": "caer-ysgellfor-eifion",
+          "sources": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Eifion",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Eifion"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "19 Jahre"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Waffenknecht"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Caer Ysgellfor"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/eifion.webp",
+            "biographyTitle": "Waffenknecht",
+            "biographyText": "<p>Eifion stammt aus Cenyr, ist ledig und der Jüngste im Dienst des Waffenmeisters. Er hat ein gutes Gedächtnis für die Menschen, die etwas abholen oder zurückbringen.</p>",
+            "documentsTitle": "Arbeitsort",
+            "documents": [
+              {
+                "title": "Caer Ysgellfor",
+                "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "caer-ysgellfor-eifion",
+    "name": "Eifion",
+    "title": "Waffenknecht",
+    "role": "Waffenknecht",
+    "gender": "männlich",
+    "age": 19,
+    "birth": "1721",
+    "race": "Mensch",
+    "origin": "Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/eifion.webp",
+    "bio": "Eifion stammt aus Cenyr, ist ledig und der Jüngste im Dienst des Waffenmeisters. Er hat ein gutes Gedächtnis für die Menschen, die etwas abholen oder zurückbringen.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-eifion"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-eifion",
+      "sources": [],
+      "sex": "",
+      "status": "",
+      "birth": "",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "",
+      "portraitPlaceholder": "",
+      "tags": [],
+      "relationships": {
+        "parents": [],
+        "partners": [],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Eifion",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Eifion"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "19 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Waffenknecht"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Caer Ysgellfor"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/eifion.webp",
+        "biographyTitle": "Waffenknecht",
+        "biographyText": "<p>Eifion stammt aus Cenyr, ist ledig und der Jüngste im Dienst des Waffenmeisters. Er hat ein gutes Gedächtnis für die Menschen, die etwas abholen oder zurückbringen.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Caer Ysgellfor",
+            "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+          }
+        ]
+      }
+    },
+    "aliases": []
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--caer-ysgellfor-rhunon",
+  "slug": "rhunon",
+  "identity": {
+    "name": "Rhunon",
+    "aliases": [],
+    "worldPersonId": "caer-ysgellfor-rhunon"
+  },
+  "classification": {
+    "primary": {
+      "kind": "place",
+      "id": "gwynthor",
+      "label": "Gwynthor",
+      "source": "archive-tab"
+    },
+    "familyStatus": "pending",
+    "families": [],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "caer-ysgellfor-rhunon",
+      "documentIds": [
+        "caer-ysgellfor-rhunon"
+      ],
+      "documents": [
+        {
+          "documentId": "caer-ysgellfor-rhunon",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Caer Ysgellfor/rhunon.json",
+    "sourceExportedAt": "2026-11-28T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "caer-ysgellfor-rhunon"
+    ],
+    "contentHash": "3b5f17ef91d704e7605282ed52d07e8d3c019f77c9f9bad624c7c1ad353ad198"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "caer-ysgellfor"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "caer-ysgellfor-rhunon",
+        "name": "Rhunon",
+        "title": "Waffenknecht",
+        "role": "Waffenknecht",
+        "gender": "männlich",
+        "age": 22,
+        "birth": "1718",
+        "race": "Mensch",
+        "origin": "Cenyr",
+        "currentLocation": "Caer Ysgellfor",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhunon.webp",
+        "bio": "Rhunon stammt aus Cenyr und ist ledig. Er meldet abgenutztes Dienstgerät bei Cefin und bringt kleinere Reparaturaufträge in die Werkstatt.",
+        "archived": false,
+        "identity": {
+          "worldPersonId": "caer-ysgellfor-rhunon"
+        },
+        "genealogy": {
+          "worldPersonId": "caer-ysgellfor-rhunon",
+          "sources": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Rhunon",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Rhunon"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "22 Jahre"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Waffenknecht"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Caer Ysgellfor"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhunon.webp",
+            "biographyTitle": "Waffenknecht",
+            "biographyText": "<p>Rhunon stammt aus Cenyr und ist ledig. Er meldet abgenutztes Dienstgerät bei Cefin und bringt kleinere Reparaturaufträge in die Werkstatt.</p>",
+            "documentsTitle": "Arbeitsort",
+            "documents": [
+              {
+                "title": "Caer Ysgellfor",
+                "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "caer-ysgellfor-rhunon",
+    "name": "Rhunon",
+    "title": "Waffenknecht",
+    "role": "Waffenknecht",
+    "gender": "männlich",
+    "age": 22,
+    "birth": "1718",
+    "race": "Mensch",
+    "origin": "Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhunon.webp",
+    "bio": "Rhunon stammt aus Cenyr und ist ledig. Er meldet abgenutztes Dienstgerät bei Cefin und bringt kleinere Reparaturaufträge in die Werkstatt.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-rhunon"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-rhunon",
+      "sources": [],
+      "sex": "",
+      "status": "",
+      "birth": "",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "",
+      "portraitPlaceholder": "",
+      "tags": [],
+      "relationships": {
+        "parents": [],
+        "partners": [],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Rhunon",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Rhunon"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "22 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Waffenknecht"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Caer Ysgellfor"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhunon.webp",
+        "biographyTitle": "Waffenknecht",
+        "biographyText": "<p>Rhunon stammt aus Cenyr und ist ledig. Er meldet abgenutztes Dienstgerät bei Cefin und bringt kleinere Reparaturaufträge in die Werkstatt.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Caer Ysgellfor",
+            "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+          }
+        ]
+      }
+    },
+    "aliases": []
+  }
+}

@@ -32,6 +32,7 @@ const tree = [
   'AleriaAlmanach/modules/combat/combat-profile-model.js',
   'AleriaAlmanach/modules/fleischsammler-argall/household.mjs',
   'AleriaAlmanach/modules/gofrann-schmiede/gofrann-data.js',
+  'AleriaAlmanach/modules/caer-ysgellfor/ysgellfor-trade.mjs',
   'AleriaAlmanach/modules/economy-calculator/economy-engine.mjs',
   'Markt/Taverne/data/tavern-data.js',
   'Stammbäume/assets/js/data/families.registry.js', 'Stammbäume/assets/css/layout.css',
@@ -63,6 +64,7 @@ test('an archive-only fix checks the archive without checking guides or family c
 test('market, venue and calculation changes invalidate economics without coupling archive-only fixes', () => {
   for (const file of ['Markt/Taverne/data/tavern-data.js',
     'AleriaAlmanach/modules/gofrann-schmiede/gofrann-data.js',
+    'AleriaAlmanach/modules/caer-ysgellfor/ysgellfor-trade.mjs',
     'AleriaAlmanach/modules/economy-calculator/economy-engine.mjs']) {
     assert.ok(checks(select(changed(file))).includes('economy-calculator'), file);
   }
@@ -75,7 +77,7 @@ test('cross-feature inputs trigger their consumers, including external house bio
   assert.ok(family.includes('regional-equipment'));
   assert.ok(family.includes('family-charts'));
   assert.deepEqual(checks(select(changed('AleriaAlmanach/modules/combat/combat-profile-model.js'))), ['house-signets', 'character-health', 'character-development', 'honigtoertchen', 'almanach-runtime', 'gameplay-guides', 'character-reference-catalogs', 'group-community', 'item-mechanics']);
-  assert.deepEqual(checks(select(changed('CharakterDatenbank/generated/characters.snapshot.json'))), ['gwniwr-maerllys', 'house-signets', 'honigtoertchen', 'fleischsammler-argall', 'balchder-characters', 'glynmor', 'federkiel-gwynthor', 'gwynthor-landfamilien', 'gwynthor-underworld', 'gameplay-guides', 'patrick-biographies', 'character-reference-catalogs', 'family-records', 'group-community', 'item-mechanics']);
+  assert.deepEqual(checks(select(changed('CharakterDatenbank/generated/characters.snapshot.json'))), ['gwniwr-maerllys', 'house-signets', 'honigtoertchen', 'fleischsammler-argall', 'balchder-characters', 'glynmor', 'federkiel-gwynthor', 'gwynthor-landfamilien', 'caer-ysgellfor', 'gwynthor-underworld', 'gameplay-guides', 'patrick-biographies', 'character-reference-catalogs', 'family-records', 'group-community', 'item-mechanics']);
 });
 
 test('the captain household source triggers both its character projection and public quest consumer', () => {

@@ -1,0 +1,208 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--caer-ysgellfor-guto",
+  "slug": "guto",
+  "identity": {
+    "name": "Guto",
+    "aliases": [],
+    "worldPersonId": "caer-ysgellfor-guto"
+  },
+  "classification": {
+    "primary": {
+      "kind": "place",
+      "id": "gwynthor",
+      "label": "Gwynthor",
+      "source": "archive-tab"
+    },
+    "familyStatus": "pending",
+    "families": [],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "caer-ysgellfor-guto",
+      "documentIds": [
+        "caer-ysgellfor-guto"
+      ],
+      "documents": [
+        {
+          "documentId": "caer-ysgellfor-guto",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Caer Ysgellfor/guto.json",
+    "sourceExportedAt": "2026-11-28T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "caer-ysgellfor-guto"
+    ],
+    "contentHash": "30e7e3c95e4ccac585174bc46ca1bee4aaa7fac154e4aa327209f7c8fa2fb219"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "caer-ysgellfor"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "caer-ysgellfor-guto",
+        "name": "Guto",
+        "title": "Viehwart",
+        "role": "Viehwart",
+        "gender": "männlich",
+        "age": 34,
+        "birth": "1706",
+        "race": "Mensch",
+        "origin": "Rheunwaith · Cenyr",
+        "currentLocation": "Caer Ysgellfor",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/guto.webp",
+        "bio": "Guto kümmert sich um Stall und Koppel. Er kennt den Bedarf seiner Tiere und bespricht mit dem Vorratshof, wann eine Fuhre möglich ist.",
+        "archived": false,
+        "identity": {
+          "worldPersonId": "caer-ysgellfor-guto"
+        },
+        "genealogy": {
+          "worldPersonId": "caer-ysgellfor-guto",
+          "sources": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Guto",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Guto"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "34 Jahre"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Viehwart"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Viehhof und Koppel"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/guto.webp",
+            "biographyTitle": "Viehwart",
+            "biographyText": "<p>Guto kümmert sich um Stall und Koppel. Er kennt den Bedarf seiner Tiere und bespricht mit dem Vorratshof, wann eine Fuhre möglich ist.</p>",
+            "documentsTitle": "Arbeitsort",
+            "documents": [
+              {
+                "title": "Viehhof und Koppel",
+                "text": "Stallarbeit und Viehversorgung am Ortsrand",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-viehhof"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "caer-ysgellfor-guto",
+    "name": "Guto",
+    "title": "Viehwart",
+    "role": "Viehwart",
+    "gender": "männlich",
+    "age": 34,
+    "birth": "1706",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/guto.webp",
+    "bio": "Guto kümmert sich um Stall und Koppel. Er kennt den Bedarf seiner Tiere und bespricht mit dem Vorratshof, wann eine Fuhre möglich ist.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-guto"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-guto",
+      "sources": [],
+      "sex": "",
+      "status": "",
+      "birth": "",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "",
+      "portraitPlaceholder": "",
+      "tags": [],
+      "relationships": {
+        "parents": [],
+        "partners": [],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Guto",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Guto"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "34 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Viehwart"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Viehhof und Koppel"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/guto.webp",
+        "biographyTitle": "Viehwart",
+        "biographyText": "<p>Guto kümmert sich um Stall und Koppel. Er kennt den Bedarf seiner Tiere und bespricht mit dem Vorratshof, wann eine Fuhre möglich ist.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Viehhof und Koppel",
+            "text": "Stallarbeit und Viehversorgung am Ortsrand",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-viehhof"
+          }
+        ]
+      }
+    },
+    "aliases": []
+  }
+}

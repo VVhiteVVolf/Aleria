@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/neryn.json",
+  "character": {
+    "id": "caer-ysgellfor-neryn",
+    "name": "Neryn",
+    "title": "Küchenmagd",
+    "role": "Küchenmagd",
+    "gender": "weiblich",
+    "age": 21,
+    "birth": "1719",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/neryn.webp",
+    "bio": "Neryn hilft Eluned am Herd und bereitet vor, was für den täglichen Tisch gebraucht wird. Beim Austeilen kennt sie die Reihenfolge im Haus und nimmt leere Krüge gleich wieder mit.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-neryn"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-neryn",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Neryn",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Neryn"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "21 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Küchenmagd"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Caer Ysgellfor"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/neryn.webp",
+        "biographyTitle": "Küchenmagd",
+        "biographyText": "<p>Neryn hilft Eluned am Herd und bereitet vor, was für den täglichen Tisch gebraucht wird. Beim Austeilen kennt sie die Reihenfolge im Haus und nimmt leere Krüge gleich wieder mit.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Caer Ysgellfor",
+            "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+          }
+        ]
+      }
+    }
+  }
+}

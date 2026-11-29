@@ -1495,6 +1495,23 @@ const MODULE_TEMPLATE_REGISTRY = {
     mountPage: context => globalThis.AleriaFamily?.page?.mount(context),
     unmountPage: context => globalThis.AleriaFamily?.page?.unmount(context)
   },
+  'family-directory': {
+    id: 'family-directory',
+    pageType: 'family-directory',
+    pageFlag: 'familyDirectoryPage',
+    label: 'Familienübersicht',
+    pageLabel: 'Familienübersicht',
+    defaultTitle: 'Familienübersicht',
+    defaultSubtitle: 'Ansässige Familien und abgeordnete Personen',
+    entryType: 'Familienübersicht',
+    typeMatchers: ['familienübersicht'],
+    createPages: () => [createDefaultFamilyDirectoryPage(0)],
+    createPage: index => createDefaultFamilyDirectoryPage(index),
+    buildEditorFields: page => buildFamilyDirectoryModuleEditorFields(page),
+    collectEditorPage: (card, page) => collectFamilyDirectoryModuleEditorPage(card, page),
+    renderPage: (page, entry, pageIndex, total) => buildFamilyDirectoryPage(page, entry, pageIndex, total),
+    renderInlinePage: (page, entry, pageIndex, total) => buildInlineComplexTemplatePage(page, entry, pageIndex, total, 'family-directory')
+  },
   'object-profile': {
     id: 'object-profile',
     pageType: 'biography',
@@ -1705,6 +1722,7 @@ const MODULE_TEMPLATE_RUNTIME_DEPENDENCIES = {
   hierarchy: ['buildHierarchyModuleEditorFields', 'collectHierarchyModuleEditorPage', 'buildHierarchyPage'],
   'family-tree': ['buildFamilyTreeEmbedModuleEditorFields', 'collectFamilyTreeEmbedModuleEditorPage', 'buildFamilyTreeEmbedPage'],
   family: ['buildFamilyModuleEditorFields', 'collectFamilyModuleEditorPage', 'buildFamilyPage'],
+  'family-directory': ['sanitizeFamilyDirectoryData', 'createDefaultFamilyDirectoryPage', 'buildFamilyDirectoryModuleEditorFields', 'collectFamilyDirectoryModuleEditorPage', 'buildFamilyDirectoryPage'],
   'object-profile': ['buildBiographyModuleEditorFields', 'collectBiographyModuleEditorPage', 'buildBiographyPage'],
   bestiary: ['buildBestiaryModuleEditorFields', 'collectBestiaryModuleEditorPage', 'buildBestiaryPage'],
   'quest-file': ['buildQuestFileModuleEditorFields', 'collectQuestFileModuleEditorPage', 'buildQuestFilePage'],

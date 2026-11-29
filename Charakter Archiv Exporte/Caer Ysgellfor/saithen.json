@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/saithen.json",
+  "character": {
+    "id": "caer-ysgellfor-saithen",
+    "name": "Saithen",
+    "title": "Kapellenbursche und Akolyth",
+    "role": "Kapellenbursche und Akolyth",
+    "gender": "männlich",
+    "age": 16,
+    "birth": "1724",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/saithen.webp",
+    "bio": "Saithen lernt bei Abaelen und Neddyr. Er bringt Wasser, bereitet den Andachtsraum vor und begleitet Neddyr zum Gräberfeld. Bei der Kapellenarbeit bekommt er zunächst die kleinen Aufgaben anvertraut.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-saithen"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-saithen",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Saithen",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Saithen"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "16 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Kapellenbursche und Akolyth"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Caer Ysgellfor"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/saithen.webp",
+        "biographyTitle": "Kapellenbursche und Akolyth",
+        "biographyText": "<p>Saithen lernt bei Abaelen und Neddyr. Er bringt Wasser, bereitet den Andachtsraum vor und begleitet Neddyr zum Gräberfeld. Bei der Kapellenarbeit bekommt er zunächst die kleinen Aufgaben anvertraut.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Caer Ysgellfor",
+            "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+          }
+        ]
+      }
+    }
+  }
+}

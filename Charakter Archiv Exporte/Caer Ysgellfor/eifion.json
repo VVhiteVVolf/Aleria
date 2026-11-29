@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/eifion.json",
+  "character": {
+    "id": "caer-ysgellfor-eifion",
+    "name": "Eifion",
+    "title": "Waffenknecht",
+    "role": "Waffenknecht",
+    "gender": "männlich",
+    "age": 19,
+    "birth": "1721",
+    "race": "Mensch",
+    "origin": "Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/eifion.webp",
+    "bio": "Eifion stammt aus Cenyr, ist ledig und der Jüngste im Dienst des Waffenmeisters. Er hat ein gutes Gedächtnis für die Menschen, die etwas abholen oder zurückbringen.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-eifion"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-eifion",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Eifion",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Eifion"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "19 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Waffenknecht"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Caer Ysgellfor"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/eifion.webp",
+        "biographyTitle": "Waffenknecht",
+        "biographyText": "<p>Eifion stammt aus Cenyr, ist ledig und der Jüngste im Dienst des Waffenmeisters. Er hat ein gutes Gedächtnis für die Menschen, die etwas abholen oder zurückbringen.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Caer Ysgellfor",
+            "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+          }
+        ]
+      }
+    }
+  }
+}

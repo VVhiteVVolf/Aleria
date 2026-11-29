@@ -1,0 +1,113 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/madog-ysgellfor.json",
+  "character": {
+    "name": "Madog Ysgellfor",
+    "title": "Burgvogt und Leiter der Vorratsannahme",
+    "fraktion": "Familie Ysgellfor",
+    "role": "Burgvogt und Leiter der Vorratsannahme",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Caer Ysgellfor · Bannkreis Gwynthor",
+    "origin": "Rheunwaith · Cenyr",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "47 Jahre. Führt die zivile Verwaltung und Vorratsannahme für Gwynthor. Als Burgvogt organisiert er die Annahme und die Weiterfahrt. Der Wachdienst untersteht Hauptmann Rhydric Argall.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T00:00:00.000Z",
+    "updatedAt": "2026-11-28T00:00:00.000Z",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/madog-ysgellfor.webp",
+    "emotes": [],
+    "emotesOverride": false,
+    "imageSetSchemaVersion": 0,
+    "imageSets": [],
+    "activeImageSetId": "",
+    "imageSetsOverride": false,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-ysgellfor--madog-ysgellfor"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-ysgellfor--madog-ysgellfor",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1693",
+      "death": "",
+      "houseId": "house-ysgellfor",
+      "houseName": "Familie Ysgellfor",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-ysgellfor",
+          "personId": "madog-ysgellfor",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T00:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-ysgellfor&mode=view&person=madog-ysgellfor",
+          "fingerprint": "{\"name\":\"Madog Ysgellfor\",\"title\":\"Burgvogt und Leiter der Vorratsannahme\",\"birth\":\"1693\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-ysgellfor\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/madog-ysgellfor.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"idwal-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-ysgellfor--idwal-ysgellfor\",\"name\":\"Idwal Ysgellfor\"},{\"personId\":\"spouse-idwal-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--family-tree--spouse-idwal-ysgellfor\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"angharad-spouse-ysgellfor\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--angharad-spouse-ysgellfor\",\"name\":\"Angharad\"}],\"children\":[{\"personId\":\"gwenonwy-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-ysgellfor--gwenonwy-ysgellfor\",\"name\":\"Gwenonwy Ysgellfor\"},{\"personId\":\"iorwerth-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-ysgellfor--iorwerth-ysgellfor\",\"name\":\"Iorwerth Ysgellfor\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "idwal-ysgellfor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-ysgellfor--idwal-ysgellfor",
+            "name": "Idwal Ysgellfor"
+          },
+          {
+            "personId": "spouse-idwal-ysgellfor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--family-tree--spouse-idwal-ysgellfor",
+            "name": "Unbekannte Ehefrau"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "angharad-spouse-ysgellfor",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--angharad-spouse-ysgellfor",
+            "name": "Angharad"
+          }
+        ],
+        "children": [
+          {
+            "personId": "gwenonwy-ysgellfor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-ysgellfor--gwenonwy-ysgellfor",
+            "name": "Gwenonwy Ysgellfor"
+          },
+          {
+            "personId": "iorwerth-ysgellfor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-ysgellfor--iorwerth-ysgellfor",
+            "name": "Iorwerth Ysgellfor"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-ysgellfor--madog-ysgellfor",
+    "race": "Mensch",
+    "age": 47
+  }
+}

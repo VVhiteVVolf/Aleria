@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/firric.json",
+  "character": {
+    "id": "caer-ysgellfor-firric",
+    "name": "Firic",
+    "title": "Kerkermeister",
+    "role": "Kerkermeister",
+    "gender": "männlich",
+    "age": 52,
+    "birth": "1688",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/firric.webp",
+    "bio": "Firic führt den kleinen Arrest und nimmt Übergaben auf Anordnung der zuständigen Obrigkeit entgegen. Er hält die Aufenthalte schriftlich fest, achtet auf Wasser und Verpflegung und meldet sich beim Wachvogt.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-firric"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-firric",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Firic",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Firic"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "52 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Kerkermeister"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Caer Ysgellfor"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/firric.webp",
+        "biographyTitle": "Kerkermeister",
+        "biographyText": "<p>Firic führt den kleinen Arrest und nimmt Übergaben auf Anordnung der zuständigen Obrigkeit entgegen. Er hält die Aufenthalte schriftlich fest, achtet auf Wasser und Verpflegung und meldet sich beim Wachvogt.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Caer Ysgellfor",
+            "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+          }
+        ]
+      }
+    }
+  }
+}

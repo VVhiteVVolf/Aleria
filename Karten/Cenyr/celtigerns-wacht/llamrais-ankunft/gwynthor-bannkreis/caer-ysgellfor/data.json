@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 1,
+  "dataPath": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/data.json",
+  "revision": 0,
+  "updatedAt": "2026-11-28T00:00:00.000Z",
+  "generatedStateHash": "5ccbc653b68a792b64027eddb482c4cd2be4c9e00595a3184c9cab57bf68fa1d",
+  "state": {
+    "pins": [
+      {
+        "id": "ysgellfor-zollstation-westen",
+        "title": "Südwestliche Zollstation",
+        "x": 0.27,
+        "y": 0.68,
+        "cat": "ysgellfor-burg",
+        "kind": "place",
+        "templateId": "militaer",
+        "region": "Caer Ysgellfor · Bannkreis Gwynthor",
+        "pinMarker": "/AleriaAlmanach/assets/caer-ysgellfor/icons/zoll.webp",
+        "pinMarkerScale": 0.78,
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/zollstation-westen.webp",
+        "imgLink": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-zollstation-westen",
+        "crest": "",
+        "crestLink": "",
+        "banner": "",
+        "bannerLink": "",
+        "house": "",
+        "faction": "",
+        "table": [
+          {
+            "k": "Zuständig",
+            "v": "Rhiwallon Ysgellfor und die Torwache"
+          },
+          {
+            "k": "Aufgabe",
+            "v": "Ausgang nach Gwynthor"
+          },
+          {
+            "k": "Ort",
+            "v": "Caer Ysgellfor · Bannkreis Gwynthor"
+          }
+        ],
+        "text": "Am südwestlichen Ende der Durchfahrt werden Frachtbriefe und Ausgangsvermerke für die Wagen nach Gwynthor abgeglichen.\n\n[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-zollstation-westen]Interaktive Szene im Almanach öffnen[/URL]",
+        "secret": false
+      },
+      {
+        "id": "ysgellfor-zollstation-osten",
+        "title": "Nordöstliche Zollstation",
+        "x": 0.66,
+        "y": 0.3,
+        "cat": "ysgellfor-burg",
+        "kind": "place",
+        "templateId": "militaer",
+        "region": "Caer Ysgellfor · Bannkreis Gwynthor",
+        "pinMarker": "/AleriaAlmanach/assets/caer-ysgellfor/icons/zoll.webp",
+        "pinMarkerScale": 0.78,
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/zollstation-osten.webp",
+        "imgLink": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-zollstation-osten",
+        "crest": "",
+        "crestLink": "",
+        "banner": "",
+        "bannerLink": "",
+        "house": "",
+        "faction": "",
+        "table": [
+          {
+            "k": "Zuständig",
+            "v": "Rhiwallon Ysgellfor und die Torwache"
+          },
+          {
+            "k": "Aufgabe",
+            "v": "Eingang aus dem Nordosten"
+          },
+          {
+            "k": "Ort",
+            "v": "Caer Ysgellfor · Bannkreis Gwynthor"
+          }
+        ],
+        "text": "Hier kommen Fuhrwerke aus Richtung Bronhir und Bronfelen an. Ihre Ladungen werden der Durchfahrt oder der Annahme am Vorratshof zugewiesen.\n\n[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-zollstation-osten]Interaktive Szene im Almanach öffnen[/URL]",
+        "secret": false
+      },
+      {
+        "id": "ysgellfor-burghof",
+        "title": "Hauptburg und Burghof",
+        "x": 0.59,
+        "y": 0.58,
+        "cat": "ysgellfor-burg",
+        "kind": "place",
+        "templateId": "militaer",
+        "region": "Caer Ysgellfor · Bannkreis Gwynthor",
+        "pinMarker": "/AleriaAlmanach/assets/caer-ysgellfor/icons/burg.webp",
+        "pinMarkerScale": 0.78,
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/burghof.webp",
+        "imgLink": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-burghof",
+        "crest": "",
+        "crestLink": "",
+        "banner": "",
+        "bannerLink": "",
+        "house": "",
+        "faction": "",
+        "table": [
+          {
+            "k": "Zuständig",
+            "v": "Statthalter und Hauptmann Rhydric Argall"
+          },
+          {
+            "k": "Aufgabe",
+            "v": "Örtliche Amtsführung und Wache"
+          },
+          {
+            "k": "Ort",
+            "v": "Caer Ysgellfor · Bannkreis Gwynthor"
+          }
+        ],
+        "text": "Die kleine Hauptburg steht südlich der Straßendurchfahrt. Hier liegen die Amtsstube, die Wachunterkunft und der Hof des Hauptmanns.\n\n[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-burghof]Interaktive Szene im Almanach öffnen[/URL]",
+        "secret": false
+      },
+      {
+        "id": "ysgellfor-brunnenhof",
+        "title": "Brunnenhof",
+        "x": 0.49,
+        "y": 0.44,
+        "cat": "ysgellfor-burg",
+        "kind": "place",
+        "templateId": "gebaeude",
+        "region": "Caer Ysgellfor · Bannkreis Gwynthor",
+        "pinMarker": "/AleriaAlmanach/assets/caer-ysgellfor/icons/brunnen.webp",
+        "pinMarkerScale": 0.78,
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/brunnenhof.webp",
+        "imgLink": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-brunnenhof",
+        "crest": "",
+        "crestLink": "",
+        "banner": "",
+        "bannerLink": "",
+        "house": "",
+        "faction": "",
+        "table": [
+          {
+            "k": "Zuständig",
+            "v": "Burgküche und Hofmeierei"
+          },
+          {
+            "k": "Aufgabe",
+            "v": "Wasser für den täglichen Burgbetrieb"
+          },
+          {
+            "k": "Ort",
+            "v": "Caer Ysgellfor · Bannkreis Gwynthor"
+          }
+        ],
+        "text": "Der Brunnen versorgt Burgküche, Wache und die Arbeitsbereiche am Hof.\n\n[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-brunnenhof]Interaktive Szene im Almanach öffnen[/URL]",
+        "secret": false
+      },
+      {
+        "id": "ysgellfor-ysgellfor-wohnstube",
+        "title": "Haus Ysgellfor",
+        "x": 0.32,
+        "y": 0.51,
+        "cat": "ysgellfor-burg",
+        "kind": "place",
+        "templateId": "gebaeude",
+        "region": "Caer Ysgellfor · Bannkreis Gwynthor",
+        "pinMarker": "/AleriaAlmanach/assets/caer-ysgellfor/icons/haus.webp",
+        "pinMarkerScale": 0.78,
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/ysgellfor-wohnstube.webp",
+        "imgLink": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-haus-ysgellfor&thread=caer-ysgellfor-haus-ysgellfor%3A%3Asession%3Acaer-ysgellfor-ysgellfor-wohnstube",
+        "crest": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-ysgellfor.png",
+        "crestLink": "/Stammbäume/Stammbaum.html?family=haus-ysgellfor&mode=view",
+        "banner": "",
+        "bannerLink": "",
+        "house": "Familie Ysgellfor",
+        "faction": "",
+        "residentFamilyIds": [
+          "haus-ysgellfor"
+        ],
+        "table": [
+          {
+            "k": "Zuständig",
+            "v": "Burgvogt Madog Ysgellfor und seine Familie"
+          },
+          {
+            "k": "Aufgabe",
+            "v": "Wohnhaus und Schreibkammer"
+          },
+          {
+            "k": "Ort",
+            "v": "Caer Ysgellfor · Bannkreis Gwynthor"
+          }
+        ],
+        "text": "Die bürgerliche Beamtenfamilie lebt seit der Errichtung der Burg hier und führt ihre zivile Verwaltung.\n\n[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-haus-ysgellfor&thread=caer-ysgellfor-haus-ysgellfor%3A%3Asession%3Acaer-ysgellfor-ysgellfor-wohnstube]Interaktive Szene im Almanach öffnen[/URL]",
+        "secret": false
+      },
+      {
+        "id": "ysgellfor-annahmehof",
+        "title": "Vorratshof und Kornspeicher",
+        "x": 0.38,
+        "y": 0.4,
+        "cat": "ysgellfor-vorraete",
+        "kind": "place",
+        "templateId": "landwirtschaft",
+        "region": "Caer Ysgellfor · Bannkreis Gwynthor",
+        "pinMarker": "/AleriaAlmanach/assets/caer-ysgellfor/icons/vorratshof.webp",
+        "pinMarkerScale": 0.78,
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/annahmehof.webp",
+        "imgLink": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof&thread=caer-ysgellfor-vorratshof%3A%3Asession%3Acaer-ysgellfor-annahmehof",
+        "crest": "",
+        "crestLink": "",
+        "banner": "",
+        "bannerLink": "",
+        "house": "",
+        "faction": "",
+        "table": [
+          {
+            "k": "Zuständig",
+            "v": "Angharad, Gwenonwy Ysgellfor und Briallen an der Waage"
+          },
+          {
+            "k": "Aufgabe",
+            "v": "Fracht prüfen, einlagern und für Gwynthor bereitstellen"
+          },
+          {
+            "k": "Ort",
+            "v": "Caer Ysgellfor · Bannkreis Gwynthor"
+          }
+        ],
+        "text": "Briallen wiegt die Lieferung, Gwenonwy führt das Frachtbuch und Angharad weist den Lagerplatz zu. Getreide kommt in den Kornspeicher. Die Ausgangsliste folgt der wartenden Fuhre bis zum südwestlichen Tor.\n\n[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof&thread=caer-ysgellfor-vorratshof%3A%3Asession%3Acaer-ysgellfor-annahmehof]Interaktive Szene im Almanach öffnen[/URL]",
+        "secret": false
+      },
+      {
+        "id": "ysgellfor-warenlager",
+        "title": "Warenlager",
+        "x": 0.67,
+        "y": 0.41,
+        "cat": "ysgellfor-vorraete",
+        "kind": "place",
+        "templateId": "gebaeude",
+        "region": "Caer Ysgellfor · Bannkreis Gwynthor",
+        "pinMarker": "/AleriaAlmanach/assets/caer-ysgellfor/icons/vorratshof.webp",
+        "pinMarkerScale": 0.78,
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/warenlager.webp",
+        "imgLink": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof&thread=caer-ysgellfor-vorratshof%3A%3Asession%3Acaer-ysgellfor-warenlager",
+        "crest": "",
+        "crestLink": "",
+        "banner": "",
+        "bannerLink": "",
+        "house": "",
+        "faction": "",
+        "table": [
+          {
+            "k": "Zuständig",
+            "v": "Hofmeierei und Annahme"
+          },
+          {
+            "k": "Aufgabe",
+            "v": "Obst, Gemüse, Fleisch, Holz und Felle zwischenlagern"
+          },
+          {
+            "k": "Ort",
+            "v": "Caer Ysgellfor · Bannkreis Gwynthor"
+          }
+        ],
+        "text": "Die unterschiedlichen Lieferungen warten in getrennten Lagerbereichen auf die Weiterfahrt.\n\n[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof&thread=caer-ysgellfor-vorratshof%3A%3Asession%3Acaer-ysgellfor-warenlager]Interaktive Szene im Almanach öffnen[/URL]",
+        "secret": false
+      },
+      {
+        "id": "ysgellfor-mannschaftsstube",
+        "title": "Wachunterkunft",
+        "x": 0.41,
+        "y": 0.67,
+        "cat": "ysgellfor-burg",
+        "kind": "place",
+        "templateId": "militaer",
+        "region": "Caer Ysgellfor · Bannkreis Gwynthor",
+        "pinMarker": "/AleriaAlmanach/assets/caer-ysgellfor/icons/burg.webp",
+        "pinMarkerScale": 0.78,
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/mannschaftsstube.webp",
+        "imgLink": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-mannschaftsstube",
+        "crest": "",
+        "crestLink": "",
+        "banner": "",
+        "bannerLink": "",
+        "house": "",
+        "faction": "",
+        "table": [
+          {
+            "k": "Zuständig",
+            "v": "Wachvogt Maeron"
+          },
+          {
+            "k": "Aufgabe",
+            "v": "Unterkunft und Ablösung der örtlichen Wache"
+          },
+          {
+            "k": "Ort",
+            "v": "Caer Ysgellfor · Bannkreis Gwynthor"
+          }
+        ],
+        "text": "Die Wachunterkunft steht innerhalb der Palisade an der Zufahrt zur Hauptburg. Von hier gehen die Ablösungen zu den Toren und auf die Straßenstreife.\n\n[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor&thread=caer-ysgellfor%3A%3Asession%3Acaer-ysgellfor-mannschaftsstube]Interaktive Szene im Almanach öffnen[/URL]",
+        "secret": false
+      },
+      {
+        "id": "ysgellfor-remise",
+        "title": "Wagenremise",
+        "x": 0.52,
+        "y": 0.31,
+        "cat": "ysgellfor-vorraete",
+        "kind": "place",
+        "templateId": "gebaeude",
+        "region": "Caer Ysgellfor · Bannkreis Gwynthor",
+        "pinMarker": "/AleriaAlmanach/assets/caer-ysgellfor/icons/remise.webp",
+        "pinMarkerScale": 0.78,
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/remise.webp",
+        "imgLink": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof&thread=caer-ysgellfor-vorratshof%3A%3Asession%3Acaer-ysgellfor-remise",
+        "crest": "",
+        "crestLink": "",
+        "banner": "",
+        "bannerLink": "",
+        "house": "",
+        "faction": "",
+        "table": [
+          {
+            "k": "Zuständig",
+            "v": "Hofmeierei und Annahme"
+          },
+          {
+            "k": "Aufgabe",
+            "v": "Wagen bereitstellen und abstellen"
+          },
+          {
+            "k": "Ort",
+            "v": "Caer Ysgellfor · Bannkreis Gwynthor"
+          }
+        ],
+        "text": "Unter dem Vordach stehen Wagen und Abdeckplanen für die Versorgung des Bannkreises bereit.\n\n[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof&thread=caer-ysgellfor-vorratshof%3A%3Asession%3Acaer-ysgellfor-remise]Interaktive Szene im Almanach öffnen[/URL]",
+        "secret": false
+      },
+      {
+        "id": "ysgellfor-aehrengarbe-schankstube",
+        "title": "Herberge Zur Ährengarbe",
+        "x": 0.17,
+        "y": 0.73,
+        "cat": "ysgellfor-gewerbe",
+        "kind": "place",
+        "templateId": "gebaeude",
+        "region": "Caer Ysgellfor · Bannkreis Gwynthor",
+        "pinMarker": "/AleriaAlmanach/assets/caer-ysgellfor/icons/herberge.webp",
+        "pinMarkerScale": 0.78,
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/aehrengarbe-schankstube.webp",
+        "imgLink": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-herberge&thread=caer-ysgellfor-herberge%3A%3Asession%3Acaer-ysgellfor-aehrengarbe-schankstube",
+        "crest": "/AleriaAlmanach/assets/caer-ysgellfor/icons/gwenithen-wappen.webp",
+        "crestLink": "/Stammbäume/Stammbaum.html?family=haus-gwenithen&mode=view",
+        "banner": "",
+        "bannerLink": "",
+        "house": "Familie Gwenithen",
+        "faction": "",
+        "residentFamilyIds": [
+          "haus-gwenithen"
+        ],
+        "table": [
+          {
+            "k": "Zuständig",
+            "v": "Familie Gwenithen mit Ifan und Llinos"
+          },
+          {
+            "k": "Aufgabe",
+            "v": "Bewirtung, Übernachtung und Gastpferde"
+          },
+          {
+            "k": "Ort",
+            "v": "Caer Ysgellfor · Bannkreis Gwynthor"
+          }
+        ],
+        "text": "Sioned Gwenithen führt die Straßenherberge mit ihrer Familie. Llinos hilft in Schankstube und Gästekammer. Ifan nimmt Reisepferde im kleinen Gästehof an.\n\n[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-herberge&thread=caer-ysgellfor-herberge%3A%3Asession%3Acaer-ysgellfor-aehrengarbe-schankstube]Interaktive Szene im Almanach öffnen[/URL]",
+        "secret": false
+      },
+      {
+        "id": "ysgellfor-schmiedewerkstatt",
+        "title": "Schmiede und Stellmacherei",
+        "x": 0.72,
+        "y": 0.19,
+        "cat": "ysgellfor-gewerbe",
+        "kind": "place",
+        "templateId": "handwerk",
+        "region": "Caer Ysgellfor · Bannkreis Gwynthor",
+        "pinMarker": "/AleriaAlmanach/assets/caer-ysgellfor/icons/schmiede.webp",
+        "pinMarkerScale": 0.78,
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/schmiedewerkstatt.webp",
+        "imgLink": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-schmiede&thread=caer-ysgellfor-schmiede%3A%3Asession%3Acaer-ysgellfor-schmiedewerkstatt",
+        "crest": "",
+        "crestLink": "",
+        "banner": "",
+        "bannerLink": "",
+        "house": "",
+        "faction": "",
+        "table": [
+          {
+            "k": "Zuständig",
+            "v": "Mabon und Celyn"
+          },
+          {
+            "k": "Aufgabe",
+            "v": "Hufbeschlag, Wagen- und Gerätereparatur"
+          },
+          {
+            "k": "Ort",
+            "v": "Caer Ysgellfor · Bannkreis Gwynthor"
+          }
+        ],
+        "text": "Celyn prüft Wagenholz, Naben und Speichen. Mabon passt Eisenreifen und Beschläge an. Längere Arbeiten werden am Werkstatttor zur Abholung vereinbart.\n\n[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-schmiede&thread=caer-ysgellfor-schmiede%3A%3Asession%3Acaer-ysgellfor-schmiedewerkstatt]Interaktive Szene im Almanach öffnen[/URL]",
+        "secret": false
+      },
+      {
+        "id": "ysgellfor-maesren-kraemerladen",
+        "title": "Maesrens Reisebedarf",
+        "x": 0.709,
+        "y": 0.26,
+        "cat": "ysgellfor-gewerbe",
+        "kind": "place",
+        "templateId": "handel",
+        "region": "Caer Ysgellfor · Bannkreis Gwynthor",
+        "pinMarker": "/AleriaAlmanach/assets/caer-ysgellfor/icons/kraemerladen.webp",
+        "pinMarkerScale": 0.78,
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/maesren-kraemerladen.webp",
+        "imgLink": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-kraemerladen&thread=caer-ysgellfor-kraemerladen%3A%3Asession%3Acaer-ysgellfor-maesren-kraemerladen",
+        "crest": "/AleriaAlmanach/assets/caer-ysgellfor/icons/maesren-wappen.webp",
+        "crestLink": "/Stammbäume/Stammbaum.html?family=haus-maesren&mode=view",
+        "banner": "",
+        "bannerLink": "",
+        "house": "Familie Maesren",
+        "faction": "",
+        "residentFamilyIds": [
+          "haus-maesren"
+        ],
+        "table": [
+          {
+            "k": "Zuständig",
+            "v": "Anwen, Rhufan und Tegan Maesren"
+          },
+          {
+            "k": "Aufgabe",
+            "v": "Alltagswaren und haltbarer Reiseproviant"
+          },
+          {
+            "k": "Ort",
+            "v": "Caer Ysgellfor · Bannkreis Gwynthor"
+          }
+        ],
+        "text": "Am nordöstlichen Straßenrand führen die Maesren einen kleinen Krämerladen. Durchreisende kaufen hier Haltbares und Dinge, die unterwegs fehlen.\n\n[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-kraemerladen&thread=caer-ysgellfor-kraemerladen%3A%3Asession%3Acaer-ysgellfor-maesren-kraemerladen]Interaktive Szene im Almanach öffnen[/URL]",
+        "secret": false
+      },
+      {
+        "id": "ysgellfor-ackerhof",
+        "title": "Kleiner Ackerhof",
+        "x": 0.22,
+        "y": 0.21,
+        "cat": "ysgellfor-vorraete",
+        "kind": "place",
+        "templateId": "landwirtschaft",
+        "region": "Caer Ysgellfor · Bannkreis Gwynthor",
+        "pinMarker": "/AleriaAlmanach/assets/caer-ysgellfor/icons/ackerhof.webp",
+        "pinMarkerScale": 0.78,
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/ackerhof.webp",
+        "imgLink": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-ackerhof&thread=caer-ysgellfor-ackerhof%3A%3Asession%3Acaer-ysgellfor-ackerhof",
+        "crest": "",
+        "crestLink": "",
+        "banner": "",
+        "bannerLink": "",
+        "house": "",
+        "faction": "",
+        "table": [
+          {
+            "k": "Zuständig",
+            "v": "Mair"
+          },
+          {
+            "k": "Aufgabe",
+            "v": "Gemüse, Obst und ein kleiner Getreideacker"
+          },
+          {
+            "k": "Ort",
+            "v": "Caer Ysgellfor · Bannkreis Gwynthor"
+          }
+        ],
+        "text": "Mair hält Saatgut und Wintervorrat zurück und meldet den Ertrag für die Fuhren. Bei der Ernte helfen Nachbarn und bestellte Erntekräfte.\n\n[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-ackerhof&thread=caer-ysgellfor-ackerhof%3A%3Asession%3Acaer-ysgellfor-ackerhof]Interaktive Szene im Almanach öffnen[/URL]",
+        "secret": false
+      },
+      {
+        "id": "ysgellfor-viehhof",
+        "title": "Kleiner Viehhof",
+        "x": 0.76,
+        "y": 0.78,
+        "cat": "ysgellfor-vorraete",
+        "kind": "place",
+        "templateId": "landwirtschaft",
+        "region": "Caer Ysgellfor · Bannkreis Gwynthor",
+        "pinMarker": "/AleriaAlmanach/assets/caer-ysgellfor/icons/viehhof.webp",
+        "pinMarkerScale": 0.78,
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/viehhof.webp",
+        "imgLink": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-viehhof&thread=caer-ysgellfor-viehhof%3A%3Asession%3Acaer-ysgellfor-viehhof",
+        "crest": "",
+        "crestLink": "",
+        "banner": "",
+        "bannerLink": "",
+        "house": "",
+        "faction": "",
+        "table": [
+          {
+            "k": "Zuständig",
+            "v": "Guto"
+          },
+          {
+            "k": "Aufgabe",
+            "v": "Nutzvieh, Winterfutter und Abgaben"
+          },
+          {
+            "k": "Ort",
+            "v": "Caer Ysgellfor · Bannkreis Gwynthor"
+          }
+        ],
+        "text": "Guto versorgt den Bestand und spricht Lieferungen mit der Waage ab. Bei Fuhren übernimmt eine Stallhilfe die Versorgung. Futter und Stallmist tauscht er mit Mair vom Ackerhof.\n\n[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-viehhof&thread=caer-ysgellfor-viehhof%3A%3Asession%3Acaer-ysgellfor-viehhof]Interaktive Szene im Almanach öffnen[/URL]",
+        "secret": false
+      }
+    ],
+    "cats": [
+      {
+        "id": "ysgellfor-burg",
+        "label": "Burg und Zoll",
+        "color": "#685464"
+      },
+      {
+        "id": "ysgellfor-vorraete",
+        "label": "Versorgung",
+        "color": "#6a794a"
+      },
+      {
+        "id": "ysgellfor-gewerbe",
+        "label": "Herberge und Gewerbe",
+        "color": "#9a683d"
+      }
+    ],
+    "dotSize": 22,
+    "lblSize": 13,
+    "showMarkers": true,
+    "showPinLabels": false,
+    "markerPresentation": "symbols",
+    "pinVisibilityVersion": 1,
+    "regionTitle": "Caer Ysgellfor",
+    "regionIcon": "",
+    "mapImages": {
+      "normal": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor.webp",
+      "pins": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor.webp"
+    },
+    "layerNames": {
+      "normal": "Normal",
+      "pins": "Markierungen"
+    },
+    "extraLayers": [],
+    "dominions": [],
+    "dm": {
+      "sessions": [],
+      "notes": "",
+      "groupStatus": {}
+    },
+    "markerCatalog": [
+      {
+        "id": "ysgellfor-zoll",
+        "url": "/AleriaAlmanach/assets/caer-ysgellfor/icons/zoll.webp",
+        "name": "Zollstation",
+        "group": "Caer Ysgellfor"
+      },
+      {
+        "id": "ysgellfor-burg",
+        "url": "/AleriaAlmanach/assets/caer-ysgellfor/icons/burg.webp",
+        "name": "Hauptburg und Burghof",
+        "group": "Caer Ysgellfor"
+      },
+      {
+        "id": "ysgellfor-brunnen",
+        "url": "/AleriaAlmanach/assets/caer-ysgellfor/icons/brunnen.webp",
+        "name": "Brunnenhof",
+        "group": "Caer Ysgellfor"
+      },
+      {
+        "id": "ysgellfor-haus",
+        "url": "/AleriaAlmanach/assets/caer-ysgellfor/icons/haus.webp",
+        "name": "Haus Ysgellfor",
+        "group": "Caer Ysgellfor"
+      },
+      {
+        "id": "ysgellfor-vorratshof",
+        "url": "/AleriaAlmanach/assets/caer-ysgellfor/icons/vorratshof.webp",
+        "name": "Vorratshof und Kornspeicher",
+        "group": "Caer Ysgellfor"
+      },
+      {
+        "id": "ysgellfor-remise",
+        "url": "/AleriaAlmanach/assets/caer-ysgellfor/icons/remise.webp",
+        "name": "Wagenremise",
+        "group": "Caer Ysgellfor"
+      },
+      {
+        "id": "ysgellfor-herberge",
+        "url": "/AleriaAlmanach/assets/caer-ysgellfor/icons/herberge.webp",
+        "name": "Herberge Zur Ährengarbe",
+        "group": "Caer Ysgellfor"
+      },
+      {
+        "id": "ysgellfor-schmiede",
+        "url": "/AleriaAlmanach/assets/caer-ysgellfor/icons/schmiede.webp",
+        "name": "Schmiede und Stellmacherei",
+        "group": "Caer Ysgellfor"
+      },
+      {
+        "id": "ysgellfor-kraemerladen",
+        "url": "/AleriaAlmanach/assets/caer-ysgellfor/icons/kraemerladen.webp",
+        "name": "Maesrens Reisebedarf",
+        "group": "Caer Ysgellfor"
+      },
+      {
+        "id": "ysgellfor-ackerhof",
+        "url": "/AleriaAlmanach/assets/caer-ysgellfor/icons/ackerhof.webp",
+        "name": "Kleiner Ackerhof",
+        "group": "Caer Ysgellfor"
+      },
+      {
+        "id": "ysgellfor-viehhof",
+        "url": "/AleriaAlmanach/assets/caer-ysgellfor/icons/viehhof.webp",
+        "name": "Kleiner Viehhof",
+        "group": "Caer Ysgellfor"
+      }
+    ]
+  }
+}

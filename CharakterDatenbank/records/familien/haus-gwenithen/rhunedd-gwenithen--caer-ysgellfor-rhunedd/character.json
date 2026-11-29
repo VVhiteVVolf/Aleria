@@ -1,0 +1,263 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--caer-ysgellfor-rhunedd",
+  "slug": "rhunedd-gwenithen",
+  "identity": {
+    "name": "Rhunedd Gwenithen",
+    "aliases": [],
+    "worldPersonId": "caer-ysgellfor-rhunedd"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-gwenithen",
+      "label": "Familie Gwenithen"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-gwenithen",
+        "familyTitle": "Familie Gwenithen",
+        "personId": "rhunedd-gwenithen",
+        "worldPersonId": "caer-ysgellfor-rhunedd",
+        "houseId": "house-gwenithen",
+        "houseName": "Familie Gwenithen",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "../Stammbäume/Stammbaum.html?family=haus-gwenithen&mode=view&person=rhunedd-gwenithen",
+        "fingerprint": "{\"name\":\"Rhunedd Gwenithen\",\"title\":\"Mitinhaber und Schankwirt\",\"birth\":\"1704\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-gwenithen\",\"portrait\":\"\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"vater-gwenithen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gwenithen--vater-gwenithen\",\"name\":\"Unbekannter Vater\"},{\"personId\":\"aderys-gwenithen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-aderys\",\"name\":\"Aderys Gwenithen\"}],\"partners\":[],\"children\":[]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "caer-ysgellfor-rhunedd",
+      "documentIds": [
+        "caer-ysgellfor-rhunedd"
+      ],
+      "documents": [
+        {
+          "documentId": "caer-ysgellfor-rhunedd",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-gwenithen",
+        "personId": "rhunedd-gwenithen",
+        "worldPersonId": "caer-ysgellfor-rhunedd",
+        "url": "../Stammbäume/Stammbaum.html?family=haus-gwenithen&mode=view&person=rhunedd-gwenithen"
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Caer Ysgellfor/rhunedd.json",
+    "sourceExportedAt": "2026-11-29T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "caer-ysgellfor-rhunedd"
+    ],
+    "contentHash": "b8c43cde8459797bacd0b857a93add2e0c253d26089facc16c0d18aea751e9b2"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "caer-ysgellfor"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "caer-ysgellfor-rhunedd",
+        "name": "Rhunedd Gwenithen",
+        "title": "Mitinhaber und Schankwirt",
+        "role": "Mitinhaber und Schankwirt",
+        "gender": "männlich",
+        "age": 36,
+        "birth": "1704",
+        "race": "Mensch",
+        "origin": "Rheunwaith · Cenyr",
+        "currentLocation": "Caer Ysgellfor",
+        "portrait": "/Stammbäume/assets/images/placeholders/male.png",
+        "bio": "Rhunedd führt abends den Ausschank und nimmt Ankommende an der Tür in Empfang. Er hält das Gästebuch, weist die Schlafplätze zu und übernimmt die Stallrunde, wenn Ifan seinen freien Tag hat.",
+        "archived": false,
+        "identity": {
+          "worldPersonId": "caer-ysgellfor-rhunedd"
+        },
+        "genealogy": {
+          "worldPersonId": "caer-ysgellfor-rhunedd",
+          "sources": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Rhunedd Gwenithen",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Rhunedd Gwenithen"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "36 Jahre"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Mitinhaber und Schankwirt"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Zur Ährengarbe"
+            }
+          ],
+          "biography": {
+            "portrait": "/Stammbäume/assets/images/placeholders/male.png",
+            "biographyTitle": "Mitinhaber und Schankwirt",
+            "biographyText": "<p>Rhunedd führt abends den Ausschank und nimmt Ankommende an der Tür in Empfang. Er hält das Gästebuch, weist die Schlafplätze zu und übernimmt die Stallrunde, wenn Ifan seinen freien Tag hat.</p>",
+            "documentsTitle": "Arbeitsort",
+            "documents": [
+              {
+                "title": "Zur Ährengarbe",
+                "text": "Die Straßenherberge der Gwenithen mit Schankstube, Gästekammer und kleinem Stallhof",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-herberge"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "caer-ysgellfor-rhunedd",
+    "name": "Rhunedd Gwenithen",
+    "title": "Mitinhaber und Schankwirt",
+    "role": "Mitinhaber und Schankwirt",
+    "gender": "männlich",
+    "age": 36,
+    "birth": "1704",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/Stammbäume/assets/images/placeholders/male.png",
+    "bio": "Rhunedd führt abends den Ausschank und nimmt Ankommende an der Tür in Empfang. Er hält das Gästebuch, weist die Schlafplätze zu und übernimmt die Stallrunde, wenn Ifan seinen freien Tag hat.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-rhunedd"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-rhunedd",
+      "sources": [
+        {
+          "familyId": "haus-gwenithen",
+          "personId": "rhunedd-gwenithen",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-29T00:00:00.000Z",
+          "lastSyncedAt": "2026-11-29T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-gwenithen&mode=view&person=rhunedd-gwenithen",
+          "fingerprint": "{\"name\":\"Rhunedd Gwenithen\",\"title\":\"Mitinhaber und Schankwirt\",\"birth\":\"1704\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-gwenithen\",\"portrait\":\"\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"vater-gwenithen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gwenithen--vater-gwenithen\",\"name\":\"Unbekannter Vater\"},{\"personId\":\"aderys-gwenithen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-aderys\",\"name\":\"Aderys Gwenithen\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "sex": "male",
+      "status": "alive",
+      "birth": "1704",
+      "death": "",
+      "houseId": "house-gwenithen",
+      "houseName": "Familie Gwenithen",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "vater-gwenithen",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-gwenithen--vater-gwenithen",
+            "name": "Unbekannter Vater"
+          },
+          {
+            "personId": "aderys-gwenithen",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-aderys",
+            "name": "Aderys Gwenithen"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Rhunedd Gwenithen",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Rhunedd Gwenithen"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "36 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Mitinhaber und Schankwirt"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Zur Ährengarbe"
+        }
+      ],
+      "biography": {
+        "portrait": "/Stammbäume/assets/images/placeholders/male.png",
+        "biographyTitle": "Mitinhaber und Schankwirt",
+        "biographyText": "<p>Rhunedd führt abends den Ausschank und nimmt Ankommende an der Tür in Empfang. Er hält das Gästebuch, weist die Schlafplätze zu und übernimmt die Stallrunde, wenn Ifan seinen freien Tag hat.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Zur Ährengarbe",
+            "text": "Die Straßenherberge der Gwenithen mit Schankstube, Gästekammer und kleinem Stallhof",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-herberge"
+          }
+        ]
+      }
+    },
+    "aliases": [],
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor"
+  }
+}

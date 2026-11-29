@@ -216,6 +216,7 @@ export const HOUSE_RANKS = Object.freeze({
   "haus-loer": "Ritterherr",
   "haus-macrell": "Einfache Ritterfamilie",
   "haus-maerllys": "Bürgerlich",
+  "haus-maesren": "Bürgerlich",
   "haus-marchwern": "Bürgerlich",
   "haus-mur": "Bürgerliche Familie",
   "haus-myrgath": "Bürgerlich",

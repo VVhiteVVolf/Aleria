@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-29T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/aderys.json",
+  "character": {
+    "id": "caer-ysgellfor-aderys",
+    "name": "Aderys Gwenithen",
+    "title": "Vorrats- und Wäscheführung",
+    "role": "Vorrats- und Wäscheführung",
+    "gender": "weiblich",
+    "age": 70,
+    "birth": "1670",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/Stammbäume/assets/images/placeholders/female.png",
+    "bio": "Aderys ist die verwitwete Mutter von Sioned und Rhunedd. Sie führt die Keller- und Kammerbestände, teilt saubere Wäsche aus und passt auf den Warmhaltetopf auf, wenn Sioned eine Lieferung annimmt.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-aderys"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-aderys",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Aderys Gwenithen",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Aderys Gwenithen"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "70 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Vorrats- und Wäscheführung"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Zur Ährengarbe"
+        }
+      ],
+      "biography": {
+        "portrait": "/Stammbäume/assets/images/placeholders/female.png",
+        "biographyTitle": "Vorrats- und Wäscheführung",
+        "biographyText": "<p>Aderys ist die verwitwete Mutter von Sioned und Rhunedd. Sie führt die Keller- und Kammerbestände, teilt saubere Wäsche aus und passt auf den Warmhaltetopf auf, wenn Sioned eine Lieferung annimmt.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Zur Ährengarbe",
+            "text": "Die Straßenherberge der Gwenithen mit Schankstube, Gästekammer und kleinem Stallhof",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-herberge"
+          }
+        ]
+      }
+    }
+  }
+}

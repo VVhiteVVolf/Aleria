@@ -1,0 +1,281 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--family-tree--angharad-spouse-ysgellfor",
+  "slug": "angharad",
+  "identity": {
+    "name": "Angharad",
+    "aliases": [],
+    "worldPersonId": "person--family-tree--angharad-spouse-ysgellfor"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-ysgellfor",
+      "label": "Familie Ysgellfor"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-ysgellfor",
+        "familyTitle": "Familie Ysgellfor",
+        "personId": "angharad-spouse-ysgellfor",
+        "worldPersonId": "person--family-tree--angharad-spouse-ysgellfor",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "married",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "../Stammbäume/Stammbaum.html?family=haus-ysgellfor&mode=view&person=angharad-spouse-ysgellfor",
+        "fingerprint": "{\"name\":\"Angharad\",\"title\":\"Hofmeierin für Lager und Ausgabe\",\"birth\":\"1696\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/angharad-spouse-ysgellfor.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"madog-ysgellfor\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-ysgellfor--madog-ysgellfor\",\"name\":\"Madog Ysgellfor\"}],\"children\":[{\"personId\":\"gwenonwy-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-ysgellfor--gwenonwy-ysgellfor\",\"name\":\"Gwenonwy Ysgellfor\"},{\"personId\":\"iorwerth-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-ysgellfor--iorwerth-ysgellfor\",\"name\":\"Iorwerth Ysgellfor\"}]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--family-tree--angharad-spouse-ysgellfor",
+      "documentIds": [
+        "person--family-tree--angharad-spouse-ysgellfor"
+      ],
+      "documents": [
+        {
+          "documentId": "person--family-tree--angharad-spouse-ysgellfor",
+          "createdAt": "2026-11-28T00:00:00.000Z",
+          "updatedAt": "2026-11-28T00:00:00.000Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-ysgellfor",
+        "personId": "angharad-spouse-ysgellfor",
+        "worldPersonId": "person--family-tree--angharad-spouse-ysgellfor",
+        "url": "../Stammbäume/Stammbaum.html?family=haus-ysgellfor&mode=view&person=angharad-spouse-ysgellfor"
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Caer Ysgellfor/angharad-spouse-ysgellfor.json",
+    "sourceExportedAt": "2026-11-28T00:00:00.000Z",
+    "sourceUpdatedAt": "2026-11-28T00:00:00.000Z",
+    "sourceDocumentIds": [
+      "person--family-tree--angharad-spouse-ysgellfor"
+    ],
+    "contentHash": "cedf7d28d1a7d28705146e49c278e73ce76499bfc85d400b4b7bc55f15356ceb"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "caer-ysgellfor"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "name": "Angharad",
+        "title": "Hofmeierin für Lager und Ausgabe",
+        "fraktion": "",
+        "role": "Hofmeierin für Lager und Ausgabe",
+        "status": "active",
+        "relevance": "",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+        "currentLocation": "Caer Ysgellfor · Bannkreis Gwynthor",
+        "origin": "Rheunwaith · Cenyr",
+        "plotNode": "",
+        "profileLink": "",
+        "playerOwner": "",
+        "bio": "44 Jahre. Madogs Ehefrau. Führt die Bestandslisten, organisiert die Einlagerung und bestätigt die Ausgabe. Ihre Herkunftsfamilie ist nicht überliefert.",
+        "aliases": [],
+        "archived": false,
+        "createdAt": "2026-11-28T00:00:00.000Z",
+        "updatedAt": "2026-11-28T00:00:00.000Z",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/angharad-spouse-ysgellfor.webp",
+        "emotes": [],
+        "emotesOverride": false,
+        "imageSetSchemaVersion": 0,
+        "imageSets": [],
+        "activeImageSetId": "",
+        "imageSetsOverride": false,
+        "inventory": null,
+        "biography": null,
+        "identity": {
+          "worldPersonId": "person--family-tree--angharad-spouse-ysgellfor"
+        },
+        "genealogy": {
+          "worldPersonId": "person--family-tree--angharad-spouse-ysgellfor",
+          "sex": "female",
+          "status": "alive",
+          "birth": "1696",
+          "death": "",
+          "houseId": "",
+          "houseName": "",
+          "familyRole": "married",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "sources": [
+            {
+              "familyId": "haus-ysgellfor",
+              "personId": "angharad-spouse-ysgellfor",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-11-28T00:00:00.000Z",
+              "lastSyncedAt": "2026-11-28T00:00:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-ysgellfor&mode=view&person=angharad-spouse-ysgellfor",
+              "fingerprint": "{\"name\":\"Angharad\",\"title\":\"Hofmeierin für Lager und Ausgabe\",\"birth\":\"1696\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/angharad-spouse-ysgellfor.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"madog-ysgellfor\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-ysgellfor--madog-ysgellfor\",\"name\":\"Madog Ysgellfor\"}],\"children\":[{\"personId\":\"gwenonwy-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-ysgellfor--gwenonwy-ysgellfor\",\"name\":\"Gwenonwy Ysgellfor\"},{\"personId\":\"iorwerth-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-ysgellfor--iorwerth-ysgellfor\",\"name\":\"Iorwerth Ysgellfor\"}]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [],
+            "partners": [
+              {
+                "personId": "madog-ysgellfor",
+                "type": "marriage",
+                "status": "active",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-ysgellfor--madog-ysgellfor",
+                "name": "Madog Ysgellfor"
+              }
+            ],
+            "children": [
+              {
+                "personId": "gwenonwy-ysgellfor",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-ysgellfor--gwenonwy-ysgellfor",
+                "name": "Gwenonwy Ysgellfor"
+              },
+              {
+                "personId": "iorwerth-ysgellfor",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-ysgellfor--iorwerth-ysgellfor",
+                "name": "Iorwerth Ysgellfor"
+              }
+            ]
+          }
+        },
+        "id": "person--family-tree--angharad-spouse-ysgellfor",
+        "race": "Mensch",
+        "age": 44
+      }
+    ]
+  },
+  "character": {
+    "name": "Angharad",
+    "title": "Hofmeierin für Lager und Ausgabe",
+    "fraktion": "",
+    "role": "Hofmeierin für Lager und Ausgabe",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Caer Ysgellfor · Bannkreis Gwynthor",
+    "origin": "Rheunwaith · Cenyr",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "44 Jahre. Madogs Ehefrau. Führt die Bestandslisten, organisiert die Einlagerung und bestätigt die Ausgabe. Ihre Herkunftsfamilie ist nicht überliefert.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T00:00:00.000Z",
+    "updatedAt": "2026-11-28T00:00:00.000Z",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/angharad-spouse-ysgellfor.webp",
+    "emotes": [],
+    "emotesOverride": false,
+    "imageSetSchemaVersion": 0,
+    "imageSets": [],
+    "activeImageSetId": "",
+    "imageSetsOverride": false,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--family-tree--angharad-spouse-ysgellfor"
+    },
+    "genealogy": {
+      "worldPersonId": "person--family-tree--angharad-spouse-ysgellfor",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1696",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "married",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-ysgellfor",
+          "personId": "angharad-spouse-ysgellfor",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T00:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-ysgellfor&mode=view&person=angharad-spouse-ysgellfor",
+          "fingerprint": "{\"name\":\"Angharad\",\"title\":\"Hofmeierin für Lager und Ausgabe\",\"birth\":\"1696\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/angharad-spouse-ysgellfor.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"madog-ysgellfor\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-ysgellfor--madog-ysgellfor\",\"name\":\"Madog Ysgellfor\"}],\"children\":[{\"personId\":\"gwenonwy-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-ysgellfor--gwenonwy-ysgellfor\",\"name\":\"Gwenonwy Ysgellfor\"},{\"personId\":\"iorwerth-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-ysgellfor--iorwerth-ysgellfor\",\"name\":\"Iorwerth Ysgellfor\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [],
+        "partners": [
+          {
+            "personId": "madog-ysgellfor",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-ysgellfor--madog-ysgellfor",
+            "name": "Madog Ysgellfor"
+          }
+        ],
+        "children": [
+          {
+            "personId": "gwenonwy-ysgellfor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-ysgellfor--gwenonwy-ysgellfor",
+            "name": "Gwenonwy Ysgellfor"
+          },
+          {
+            "personId": "iorwerth-ysgellfor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-ysgellfor--iorwerth-ysgellfor",
+            "name": "Iorwerth Ysgellfor"
+          }
+        ]
+      }
+    },
+    "id": "person--family-tree--angharad-spouse-ysgellfor",
+    "race": "Mensch",
+    "age": 44
+  }
+}

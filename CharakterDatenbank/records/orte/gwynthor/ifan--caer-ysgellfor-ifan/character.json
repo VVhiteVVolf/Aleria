@@ -1,0 +1,208 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--caer-ysgellfor-ifan",
+  "slug": "ifan",
+  "identity": {
+    "name": "Ifan",
+    "aliases": [],
+    "worldPersonId": "caer-ysgellfor-ifan"
+  },
+  "classification": {
+    "primary": {
+      "kind": "place",
+      "id": "gwynthor",
+      "label": "Gwynthor",
+      "source": "archive-tab"
+    },
+    "familyStatus": "pending",
+    "families": [],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "caer-ysgellfor-ifan",
+      "documentIds": [
+        "caer-ysgellfor-ifan"
+      ],
+      "documents": [
+        {
+          "documentId": "caer-ysgellfor-ifan",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Caer Ysgellfor/ifan.json",
+    "sourceExportedAt": "2026-11-29T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "caer-ysgellfor-ifan"
+    ],
+    "contentHash": "95b1081b8192d75109b84a552abe89c83e9e6c73822b6efd775a4a049fd3b6d5"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "caer-ysgellfor"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "caer-ysgellfor-ifan",
+        "name": "Ifan",
+        "title": "Angestellter Stallwart",
+        "role": "Angestellter Stallwart",
+        "gender": "männlich",
+        "age": 30,
+        "birth": "1710",
+        "race": "Mensch",
+        "origin": "Rheunwaith · Cenyr",
+        "currentLocation": "Caer Ysgellfor",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/ifan.webp",
+        "bio": "Als angestellter Stallwart nimmt Ifan die Gastpferde an, tränkt und füttert sie und bereitet die Gespanne vor dem Aufbruch vor. Er teilt die wenigen Wagenplätze im Hof ein. An seinem freien Tag übernimmt Rhunedd die Fütterung.",
+        "archived": false,
+        "identity": {
+          "worldPersonId": "caer-ysgellfor-ifan"
+        },
+        "genealogy": {
+          "worldPersonId": "caer-ysgellfor-ifan",
+          "sources": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Ifan",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Ifan"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "30 Jahre"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Angestellter Stallwart"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Zur Ährengarbe"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/ifan.webp",
+            "biographyTitle": "Angestellter Stallwart",
+            "biographyText": "<p>Als angestellter Stallwart nimmt Ifan die Gastpferde an, tränkt und füttert sie und bereitet die Gespanne vor dem Aufbruch vor. Er teilt die wenigen Wagenplätze im Hof ein. An seinem freien Tag übernimmt Rhunedd die Fütterung.</p>",
+            "documentsTitle": "Arbeitsort",
+            "documents": [
+              {
+                "title": "Zur Ährengarbe",
+                "text": "Die Straßenherberge der Gwenithen mit Schankstube, Gästekammer und kleinem Stallhof",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-herberge"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "caer-ysgellfor-ifan",
+    "name": "Ifan",
+    "title": "Angestellter Stallwart",
+    "role": "Angestellter Stallwart",
+    "gender": "männlich",
+    "age": 30,
+    "birth": "1710",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/ifan.webp",
+    "bio": "Als angestellter Stallwart nimmt Ifan die Gastpferde an, tränkt und füttert sie und bereitet die Gespanne vor dem Aufbruch vor. Er teilt die wenigen Wagenplätze im Hof ein. An seinem freien Tag übernimmt Rhunedd die Fütterung.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-ifan"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-ifan",
+      "sources": [],
+      "sex": "",
+      "status": "",
+      "birth": "",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "",
+      "portraitPlaceholder": "",
+      "tags": [],
+      "relationships": {
+        "parents": [],
+        "partners": [],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Ifan",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Ifan"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "30 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Angestellter Stallwart"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Zur Ährengarbe"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/ifan.webp",
+        "biographyTitle": "Angestellter Stallwart",
+        "biographyText": "<p>Als angestellter Stallwart nimmt Ifan die Gastpferde an, tränkt und füttert sie und bereitet die Gespanne vor dem Aufbruch vor. Er teilt die wenigen Wagenplätze im Hof ein. An seinem freien Tag übernimmt Rhunedd die Fütterung.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Zur Ährengarbe",
+            "text": "Die Straßenherberge der Gwenithen mit Schankstube, Gästekammer und kleinem Stallhof",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-herberge"
+          }
+        ]
+      }
+    },
+    "aliases": []
+  }
+}

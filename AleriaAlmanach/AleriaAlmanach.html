@@ -23,7 +23,7 @@
 <link rel="stylesheet" href="./styles/archive.css?v=20260912-module-manager-v1">
 <link rel="stylesheet" href="./modules/module-section-manager/module-section-manager.css?v=20260912-v1">
 <link rel="stylesheet" href="./modules/archive/archive-shell.css?v=20261127-reader-v1">
-<link rel="stylesheet" href="./modules/dashboard/dashboard.css?v=20261128-scene-grid-v1">
+<link rel="stylesheet" href="./modules/dashboard/dashboard.css?v=20261128-widescreen-v1">
 <link rel="stylesheet" href="./modules/archive/archive-navigation.css?v=20261127-reader-v1">
 <link rel="stylesheet" href="./modules/landing/landing-quest-journal.css?v=20261101-quest-journal-v1">
 <link rel="stylesheet" href="./modules/quests/quest-scene-tracker.css?v=20261101-troetzli-v1">
@@ -159,6 +159,7 @@
 <link rel="stylesheet" href="./modules/module-editor/module-preview.css?v=20260909-template-layout-v1">
   <link rel="stylesheet" href="./modules/organization-network/organization-network.css?v=20260909-newspaper-guilds-v1">
   <link rel="stylesheet" href="./modules/guild-services/guild-services.css?v=20261016-gofrann-scenes-v1">
+  <link rel="stylesheet" href="./modules/family-directory/family-directory.css?v=20261129-v2">
   <link rel="stylesheet" href="./modules/economy-calculator/economy-calculator.css?v=20261019-economy-v2">
   <link rel="stylesheet" href="./modules/theatre-program/theatre-program.css?v=20261017-v1">
   <!-- Firebase -->
@@ -231,6 +232,7 @@
   <script src="./modules/arkaneum/arkaneum-data.js?v=20261020-arkaneum-v1" defer></script>
   <script src="./modules/gwynthor-heime/homes-data.js?v=20261020-heime-v2" defer></script>
   <script src="./modules/gwynthor-landfamilien/landfamilien-data.js?v=20261116-hof-areas-v1" defer></script>
+  <script src="./modules/caer-ysgellfor/ysgellfor-data.js?v=20261129-ortsrevision" defer></script>
   <script src="./modules/gwynthor-heime/household-workplaces.js?v=20261020-heime-v1" defer></script>
   <script src="./modules/pendrwn-general-store/store-data.js?v=20261019-prices-v1" defer></script>
   <script src="./modules/gwregysdu-harbor/harbor-data.js?v=20261018-muenze-v2" defer></script>
@@ -260,11 +262,12 @@
   <script src="./modules/house-warriors/house-warriors-data.js?v=20260712-house-warriors-images-v2" defer></script>
   <script src="./modules/organization-network/organization-network-data.js?v=20261007-affiliated-sites-v1" defer></script>
   <script src="./modules/guild-services/guild-services-data.js?v=20261007-windreiter-v1" defer></script>
+  <script src="./modules/family-directory/family-directory-data.js?v=20261129" defer></script>
   <script src="./modules/theatre-program/theatre-program-data.js?v=20261017-v1" defer></script>
   <script src="./modules/language/language-data.js?v=20260712-language-template-v1" defer></script>
   <script src="./modules/family-tree-embed/family-tree-embed-data.js?v=20260716-family-tree-registry-v1" defer></script>
   <script src="./modules/family-tree-embed/family-tree-embed-catalog.js?v=20261118-demand-v1" defer></script>
-  <script src="./modules/core/app-core.js?v=20261116-hof-areas-v1" defer></script>
+  <script src="./modules/core/app-core.js?v=20261129-familienuebersicht-v1" defer></script>
   <script src="./modules/core/content-safety.js?v=20261112-image-position-v1" defer></script>
   <script src="./modules/core/aleria-calendar.js?v=20260919-play-days-v1" defer></script>
   <script src="./modules/economy-calculator/economy-runtime.global.js?v=20261106-gwernant-staff-v1" defer></script>
@@ -319,7 +322,7 @@
   <script src="./modules/module-editor/module-editor-guest-register.js?v=20260620-guest-register-scroll-size-v1" defer></script>
   <script src="./modules/module-editor/module-editor-house-warriors.js?v=20260712-house-warriors-images-v2" defer></script>
   <script src="./modules/family-tree-embed/family-tree-embed-editor.js?v=20260716-family-tree-registry-v1" defer></script>
-  <script src="./modules/module-editor/module-editor-templates.js?v=20261112-scene-report-v1" defer></script>
+  <script src="./modules/module-editor/module-editor-templates.js?v=20261129-familienuebersicht-v1" defer></script>
   <script src="./modules/module-editor/module-editor-workflow.js?v=20261101-group-systems-v2" defer></script>
   <script src="./modules/module-editor/module-editor-drafts.js?v=20260711-module-drafts-v1" defer></script>
   <script src="./modules/module-editor/module-editor-cast-picker.js?v=20260520-cleanup-v1" defer></script>
@@ -339,6 +342,7 @@
   <script src="./modules/module-editor/module-editor-row-schemas.js?v=20260709-row-schema-pilot-v1" defer></script>
   <script src="./modules/organization-network/organization-network-editor.js?v=20260909-newspaper-guilds-v1" defer></script>
   <script src="./modules/guild-services/guild-services-editor.js?v=20261007-windreiter-v1" defer></script>
+  <script src="./modules/family-directory/family-directory-editor.js?v=20261129" defer></script>
   <script src="./modules/theatre-program/theatre-program-editor.js?v=20261017-v1" defer></script>
   <script src="./modules/inline-editor/inline-editor-row-schemas.js?v=20260709-row-schema-pilot-v1" defer></script>
   <script src="./modules/module-editor/module-editor-house.js?v=20260712-image-tabs-v1" defer></script>
@@ -377,7 +381,7 @@
   <script src="./modules/inline-editor/inline-editor-hierarchy.js?v=20261116-hierarchy-layout-v1" defer></script>
   <script src="./modules/inline-editor/inline-editor-family.js?v=20260715-family-workbench-v2" defer></script>
   <script src="./modules/inline-editor/inline-editor-house-warriors.js?v=20260712-house-warriors-images-v2" defer></script>
-  <script src="./modules/inline-editor/inline-module-editor.js?v=20261113-all-frames-v1" defer></script>
+  <script src="./modules/inline-editor/inline-module-editor.js?v=20261129-familienuebersicht-v1" defer></script>
   <script src="./modules/inline-editor/inline-editor-biography.js?v=20261102-biography-layout-v2" defer></script>
   <script src="./modules/inline-editor/inline-editor-house.js?v=20260709-row-schema-cutover-v1" defer></script>
   <script src="./modules/inline-editor/inline-editor-guild.js?v=20260711-guild-template-v1" defer></script>
@@ -393,6 +397,7 @@
   <script src="./modules/map-template/map-template-renderer.js?v=20260618-map-template-v1" defer></script>
   <script src="./modules/organization-network/organization-network-renderer.js?v=20260909-newspaper-guilds-v1" defer></script>
   <script src="./modules/guild-services/guild-services-renderer.js?v=20261016-gofrann-v1" defer></script>
+  <script src="./modules/family-directory/family-directory-renderer.js?v=20261129" defer></script>
   <script src="./modules/theatre-program/theatre-program-renderer.js?v=20261017-v1" defer></script>
   <script src="./modules/language/language-renderer.js?v=20260712-language-template-v1" defer></script>
   <script src="./modules/name-list/name-list-renderer.js?v=20260913-karnrith-v3" defer></script>
@@ -441,7 +446,7 @@
   <script src="./modules/characters/character-archive-io.js?v=20260808-character-storage-audit-v1" defer></script>
   <script src="./modules/characters/character-inventory-profile.js?v=20261102-equipment-links-v1" defer></script>
   <script type="module" src="./modules/characters/character-combat-profile.js?v=20261102-sheet-workspace-v1"></script>
-  <script type="module" src="./modules/creatures/creature-system.js?v=20261121-encounter-cards-v1"></script>
+  <script type="module" src="./modules/creatures/creature-system.js?v=20261128-ysgellfor-hunde-v1"></script>
   <script type="module" src="./modules/character-archive/character-archive-ui.js?v=20261104-startup-v1"></script>
   <script src="./modules/characters/character-avatar-import.js?v=20261116-avatar-capacity-v1" defer></script>
   <script src="./modules/characters/character-album-import.js?v=20260919-creature-pages-v1" defer></script>
@@ -588,8 +593,8 @@
   <script src="./modules/topic-board/topic-board-overview.js?v=20261108-play-planning-v1" defer></script>
   <script src="./modules/topic-board/topic-board-ui.js?v=20261108-play-planning-v1" defer></script>
   <script src="./modules/topic-board/topic-board-events.js?v=20261108-play-planning-v1" defer></script>
-  <link rel="stylesheet" href="./modules/dashboard/handbook/handbook-shell.css?v=20261127-leather-v2">
-  <link rel="stylesheet" href="./modules/dashboard/handbook/handbook-dashboard.css?v=20261127-leather-v2">
+  <link rel="stylesheet" href="./modules/dashboard/handbook/handbook-shell.css?v=20261128-widescreen-v1">
+  <link rel="stylesheet" href="./modules/dashboard/handbook/handbook-dashboard.css?v=20261128-widescreen-v1">
   <script type="module" src="./modules/dashboard/handbook/handbook-view.js?v=20261127-v1"></script>
 </head>
 <body class="almanach-app">

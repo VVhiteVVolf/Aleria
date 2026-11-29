@@ -2,6 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { LAND_FAMILIEN_ROSTER as roster } from '../assets/js/data/gwynthor-fleischsammler/landfamilien-roster.mjs';
+import { MAESREN_FAMILY, MAESREN_LOCAL_PERSONS } from '../assets/js/data/caer-ysgellfor/maesren-family.js';
+import { FAMILY_REGISTRY } from '../assets/js/data/families.registry.js';
 import { GWYNTHOR_FLEISCHSAMMLER_FAMILIES as families } from '../assets/js/data/gwynthor-fleischsammler/family-records.js';
 import { assertValidFamily, normalizeFamily } from '../assets/js/domain/family-schema.js';
 import { auditFamilyChartLayoutPolicy } from '../assets/js/adapters/family-chart-layout-policy.js';
@@ -106,10 +108,39 @@ test('known source defaults upgrade while personal notes, ages and biographies s
   }
 });
 
-test('the uninvolved Ysgellfor household remains byte-equivalent as a structured source record', () => {
-  for (const before of baseline.filter(family=>family.document.id==='haus-ysgellfor')) {
-    assert.deepEqual(families.find(family=>family.document.id===before.document.id),before);
+test('Ysgellfor gains its draft ancestry and official roles while keeping original identities and local research', () => {
+  const family = current('ysgellfor');
+  const before = baseline.find(record => record.document.id === family.document.id);
+  const old = structuredClone(before);
+  const named = (record, id) => record.persons.find(person => person.id === id);
+  const localMadog = named(old, 'madog-ysgellfor');
+  localMadog.notes = 'Eigene Aufzeichnung über die Familie';
+  named(old, 'angharad-spouse-ysgellfor').portrait = '/eigene-portraits/angharad.webp';
+  const upgraded = resolveRegisteredFamilyUpgrade(family, old);
+  for (const person of before.persons) {
+    const next = named(upgraded, person.id);
+    for (const key of ['worldPersonId', 'name', 'birth', 'sex', 'familyRole']) assert.equal(next[key], person[key]);
   }
+  assert.deepEqual(upgraded.parentages.filter(link => before.parentages.some(record => record.id === link.id)), before.parentages);
+  assert.equal(upgraded.extensions.sourceRevision, 2);
+  assert.deepEqual(upgraded.extensions.houseBiographyModule, family.extensions.houseBiographyModule);
+  assert.equal(upgraded.timeJumps[0].parentPartnershipId, upgraded.lineage.founderPartnershipId);
+  assert.equal(upgraded.parentages.find(link => link.childId === 'idwal-ysgellfor').type, 'claimed');
+  for (const partnership of family.partnerships.filter(record => record.start)) {
+    for (const id of partnership.participantIds) {
+      assert.ok(Number(partnership.start) - Number(named(family, id).birth) >= 26, id);
+    }
+  }
+  assert.equal(family.partnerships.find(record => record.id === 'marriage-madog-angharad-ysgellfor').start, '');
+  assert.equal(named(upgraded, localMadog.id).notes, localMadog.notes);
+  assert.equal(named(upgraded, localMadog.id).title, named(family, localMadog.id).title);
+  assert.equal(named(upgraded, localMadog.id).portrait, named(family, localMadog.id).portrait);
+  assert.equal(named(upgraded, 'angharad-spouse-ysgellfor').portrait, '/eigene-portraits/angharad.webp');
+  const away = upgraded.cadetBranches.find(branch => branch.linkType === 'married-away');
+  assert.equal(away.parentPartnershipId, 'marriage-eluned-ysgellfor');
+  assert.ok(!upgraded.parentages.some(link => link.partnershipId === away.parentPartnershipId));
+  assert.deepEqual(auditFamilyChartLayoutPolicy(upgraded).issues, []);
+  assert.deepEqual(resolveRegisteredFamilyUpgrade(family, upgraded), upgraded);
 });
 
 test('portraits and house pages use one source roster with correct family appearance', () => {
@@ -123,4 +154,20 @@ test('portraits and house pages use one source roster with correct family appear
       if(family.slug==='helfaen') assert.match(person.hairColor,/lockig/);
     }
   }
+});
+
+test('the Maesren shop family registers separately with three current residents and one serial gap', () => {
+  const family = MAESREN_FAMILY;
+  const [anwen, rhufan, tegan] = MAESREN_LOCAL_PERSONS;
+  assert.deepEqual(assertValidFamily(family).diagnostics, []);
+  assert.deepEqual(auditFamilyChartLayoutPolicy(family).issues, []);
+  assert.equal(FAMILY_REGISTRY.filter(entry => entry.id === family.document.id).length, 1);
+  assert.ok(!families.some(household => household.document.id === family.document.id));
+  assert.deepEqual(family.persons.filter(person => person.status === 'alive'), MAESREN_LOCAL_PERSONS);
+  assert.equal(family.timeJumps.length, 1);
+  const parentsOf = id => family.parentages.find(relation => relation.childId === id).parentIds;
+  assert.deepEqual(parentsOf(anwen.id), parentsOf(rhufan.id));
+  assert.ok(parentsOf(tegan.id).includes(anwen.id));
+  assert.equal(family.partnerships.find(pair => pair.participantIds.includes(anwen.id)).status, 'widowed');
+  assert.ok(!family.partnerships.some(pair => pair.participantIds.includes(rhufan.id)));
 });

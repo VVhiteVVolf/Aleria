@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/brenor.json",
+  "character": {
+    "id": "caer-ysgellfor-brenor",
+    "name": "Brenor",
+    "title": "Metzgermeister",
+    "role": "Metzgermeister",
+    "gender": "männlich",
+    "age": 49,
+    "birth": "1691",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/brenor.webp",
+    "bio": "Brenor führt die kleine Nebenstube der Burgküche. Mit Eluned bespricht er ihren Bedarf, mit Tegid die Anlieferung von Wildbret. Er führt den Vorrat der Metzgerei und teilt die Arbeit in der Nebenstube ein.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-brenor"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-brenor",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Brenor",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Brenor"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "49 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Metzgermeister"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Caer Ysgellfor"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/brenor.webp",
+        "biographyTitle": "Metzgermeister",
+        "biographyText": "<p>Brenor führt die kleine Nebenstube der Burgküche. Mit Eluned bespricht er ihren Bedarf, mit Tegid die Anlieferung von Wildbret. Er führt den Vorrat der Metzgerei und teilt die Arbeit in der Nebenstube ein.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Caer Ysgellfor",
+            "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+          }
+        ]
+      }
+    }
+  }
+}

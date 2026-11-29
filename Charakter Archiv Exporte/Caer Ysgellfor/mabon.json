@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/mabon.json",
+  "character": {
+    "id": "caer-ysgellfor-mabon",
+    "name": "Mabon",
+    "title": "Schmiedemeister",
+    "role": "Schmiedemeister",
+    "gender": "männlich",
+    "age": 48,
+    "birth": "1692",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/mabon.webp",
+    "bio": "Mabon fertigt Beschläge und einfache Eisenwaren und richtet verschlissenes Gerät. Ob ein Stück ausgebessert werden kann, entscheidet er nach einem Blick darauf am Werkstatttor.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-mabon"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-mabon",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Mabon",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Mabon"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "48 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Schmiedemeister"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Schmiede & Stellmacherei"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/mabon.webp",
+        "biographyTitle": "Schmiedemeister",
+        "biographyText": "<p>Mabon fertigt Beschläge und einfache Eisenwaren und richtet verschlissenes Gerät. Ob ein Stück ausgebessert werden kann, entscheidet er nach einem Blick darauf am Werkstatttor.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Schmiede & Stellmacherei",
+            "text": "Eisenwaren, Wagenholz und Reparaturen für den täglichen Bedarf",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-schmiede"
+          }
+        ]
+      }
+    }
+  }
+}

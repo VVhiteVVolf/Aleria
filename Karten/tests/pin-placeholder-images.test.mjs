@@ -22,6 +22,11 @@ const placeholders = globalThis.KartoPinPlaceholders;
 const testDirectory = dirname(fileURLToPath(import.meta.url));
 const asset = name => `/Karten/assets/images/pin-placeholders/${name}.webp`;
 const read = path => readFileSync(new URL(path, import.meta.url), 'utf8');
+const sceneMap = globalThis.KartoMapRegistry.byId('caer-ysgellfor');
+const sceneMapWindow = { KartoMapRegistry: globalThis.KartoMapRegistry, KartoCategoryCatalog, KartoPinTablePresets };
+vm.runInNewContext(read(`../${sceneMap.config}`), { window: sceneMapWindow });
+vm.runInNewContext(read('../assets/js/pins/pin-placeholder-images.js'), { window: sceneMapWindow, URL });
+const sceneMapPolicy = sceneMapWindow.KartoPinPlaceholders;
 
 test('pins without an image receive a stable project placeholder', () => {
   const pin = { id: 'gwynthor-markt', title: 'Markt von Gwynthor', x: 42, y: 17 };
@@ -141,7 +146,22 @@ test('legacy artwork falls back to the appropriate template', () => {
   assert.equal(placeholders.resolve({templateId:'militaer'},category).src,asset('template-militaer'));
 });
 
-test('all persisted pin images are validated locality maps or established templates', () => {
+test('the current location can display its configured pin scene without enabling a custom media link', () => {
+  const id = 'ysgellfor-burghof';
+  const img = sceneMapWindow.KARTO_CONFIG.pinSceneImages[id];
+  const pin = { id, img, imgLink: '/untrusted-image-target' };
+  const allowed = sceneMapPolicy.resolve(pin);
+  assert.equal(allowed.src, img);
+  assert.equal(allowed.isPlaceholder, false);
+  assert.equal(allowed.link, '');
+  assert.equal(sceneMapPolicy.isMap(img), false);
+  assert.equal(placeholders.resolve(pin).isPlaceholder, true);
+  assert.equal(sceneMapPolicy.resolve({ ...pin, id: 'ysgellfor-brunnenhof' }).isPlaceholder, true);
+  assert.equal(sceneMapPolicy.resolve({ ...pin, img: '/AleriaAlmanach/assets/caer-ysgellfor/scenes/unlisted.webp' }).isPlaceholder, true);
+  assert.equal(sceneMapPolicy.resolve({ ...pin, img: `https://foreign.invalid${img}` }).isPlaceholder, true);
+});
+
+test('all persisted pin images are validated locality maps, approved local scenes, or established templates', () => {
   const directory = resolve(testDirectory, '..');
   const fileNames = readdirSync(directory, { recursive: true }).filter(file =>
     /(?:^|[\\/])data\.json$/.test(file) && !file.startsWith('node_modules'));
@@ -150,9 +170,10 @@ test('all persisted pin images are validated locality maps or established templa
     const pins = JSON.parse(readFileSync(resolve(directory, file), 'utf8')).state?.pins;
     if (!Array.isArray(pins)) continue;
     maps++;
+    const imagePolicy = file.replace(/\\/g, '/') === sceneMap.dataPath ? sceneMapPolicy : placeholders;
     for (const { img, id } of pins) {
       if (!img) continue;
-      assert.ok(placeholders.isMap(img) || placeholders.sources.includes(img), `${file}/${id}: ${img}`);
+      assert.ok(imagePolicy.isMap(img) || imagePolicy.sources.includes(img) || !imagePolicy.resolve({ img, id }).isPlaceholder, `${file}/${id}: ${img}`);
     }
   }
   assert.ok(maps >= 40);
@@ -200,7 +221,9 @@ test('every imported Gwynthor pin uses its reviewed location motif without chang
     // the actual current farm, images, table, links and all foreign pin data.
     const motifPin = pin.id === pert.pinId ? pert.originalPin : pin;
     if (pin.id === pert.pinId) assert.deepEqual([pin.x, pin.y], pert.position, pin.id);
-    const expected = KartoCategoryCatalog.placeholder(category);
+    const expected = pin.id === 'gwynthor-marking-091'
+      ? '/Karten/' + sceneMap.images.normal
+      : KartoCategoryCatalog.placeholder(category);
     assert.equal(placeholders.resolve(motifPin,state.cats.find(cat => cat.id === motifPin.cat)).src,expected,pin.id);
   }
   assert.equal(unchangedMotifs, 151, 'Every other imported pin retains its exact historical motif');

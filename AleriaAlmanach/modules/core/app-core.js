@@ -281,6 +281,11 @@ function sanitizeModulePage(page, fallbackTitle = '') {
   ['imageSquare', 'imageLandscape', 'imageSemiLandscape', 'imageTall', 'sessionPage', 'wantedPage', 'profilePage', 'houseWarriorsPage', 'bountyFilePage', 'goodsTablePage', 'tradeCatalogPage', 'mapTemplatePage', 'organizationNetworkPage', 'economyCalculationPage', 'languagePage', 'nameListPage', 'scriptTablePage', 'landingPage', 'characterInventoryPage', 'guestRegisterPage', 'tournamentPage', 'tournamentLeaguePage', 'castePage', 'courtPage', 'hierarchyPage', 'familyPage', 'familyTreePage', 'housePage', 'guildPage', 'biographyPage', 'bestiaryPage', 'questFilePage', 'artifactPage', 'recipePage']
     .forEach(flag => { if (page[flag]) next[flag] = true; });
 
+  if (page.familyDirectoryPage) {
+    next.familyDirectoryPage = true;
+    next.familyDirectory = sanitizeFamilyDirectoryData(page.familyDirectory);
+  }
+
   if (Array.isArray(page.sessionCast) && page.sessionCast.length) {
     next.sessionCast = page.sessionCast.map(item => String(item || '').trim()).filter(Boolean);
   }

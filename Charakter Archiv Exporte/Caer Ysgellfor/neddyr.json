@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/neddyr.json",
+  "character": {
+    "id": "caer-ysgellfor-neddyr",
+    "name": "Neddyr",
+    "title": "Kurator der Burgkapelle",
+    "role": "Kurator der Burgkapelle",
+    "gender": "männlich",
+    "age": 24,
+    "birth": "1716",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/neddyr.webp",
+    "bio": "Neddyr kümmert sich mit Eifer um den kleinen Andachtsraum. Er liest Abaelen Eingaben vor, hält Anliegen und Namen fest und spricht die anfallenden Arbeiten am Gräberfeld mit den beiden Totengräbern ab.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-neddyr"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-neddyr",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Neddyr",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Neddyr"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "24 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Kurator der Burgkapelle"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Caer Ysgellfor"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/neddyr.webp",
+        "biographyTitle": "Kurator der Burgkapelle",
+        "biographyText": "<p>Neddyr kümmert sich mit Eifer um den kleinen Andachtsraum. Er liest Abaelen Eingaben vor, hält Anliegen und Namen fest und spricht die anfallenden Arbeiten am Gräberfeld mit den beiden Totengräbern ab.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Caer Ysgellfor",
+            "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+          }
+        ]
+      }
+    }
+  }
+}

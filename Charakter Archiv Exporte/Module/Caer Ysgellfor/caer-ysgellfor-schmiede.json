@@ -1,0 +1,423 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-11-29T00:00:00.000Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Caer Ysgellfor",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "tab": "Völker & Kulturen",
+      "desc": "Die Straßenburg, ihre Amtsfamilie und die Arbeitshöfe von Caer Ysgellfor.",
+      "iconUrl": "/AleriaAlmanach/assets/caer-ysgellfor/icons/burg.webp"
+    },
+    "entry": {
+      "id": "caer-ysgellfor-schmiede",
+      "title": "Schmiede & Stellmacherei",
+      "subtitle": "Eisenwaren, Wagenholz und Reparaturen für den täglichen Bedarf",
+      "type": "Ländliche Handwerkswerkstatt",
+      "category": "Caer Ysgellfor · Bannkreis Gwynthor",
+      "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/schmiedewerkstatt.webp",
+      "previewImage": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/schmiedewerkstatt.webp",
+      "icon": "⌂",
+      "symbol": "/AleriaAlmanach/assets/caer-ysgellfor/icons/schmiede.webp",
+      "stamp": "Schmiede & Stellmacherei",
+      "schemaVersion": 1,
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [
+        "caer-ysgellfor-mabon",
+        "caer-ysgellfor-celyn"
+      ],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Schmiede & Stellmacherei",
+          "commentThreadKey": "ueberblick",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/schmiedewerkstatt.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "stats": [
+            [
+              "Eisen",
+              "Mabon"
+            ],
+            [
+              "Holz und Wagen",
+              "Celyn"
+            ],
+            [
+              "Kundschaft",
+              "Höfe · Fuhrleute · Burg und Herberge"
+            ],
+            [
+              "Ort",
+              "Caer Ysgellfor · Bannkreis Gwynthor"
+            ]
+          ],
+          "description": "<p>Schmiede und Stellmacherei teilen sich den Werkstattbau und den Hof. Mabon nimmt Hufbeschlag, Eisenarbeiten und die Reparatur von Werkzeug an. Celyn prüft Rad, Nabe und Wagenholz. Bei einem lockeren Rad nimmt Celyn das Maß und richtet das Holz, bevor Mabon den Eisenreifen anpasst.</p><p>Kleine Ausbesserungen können Fuhrleute am Tor anfragen. Für längere Arbeiten vereinbaren die beiden eine Abholung. Steht ein beladener Wagen in der Remise, bespricht Celyn mit Briallen vorab, ob umgeladen und der Wagen in die Werkstatt gebracht werden muss.</p><p>Unter dem Vordach lagert Celyn trockenes Holz für Speichen und Stiele. Mabon hält Nägel, Beschläge und einige gebrauchsfertige Stücke bereit. Bei Arbeiten an beladenen Wagen und schweren Rädern bestellen die beiden bei Bedarf tagweise eine Hofhilfe.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur interaktiven Ortskarte</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor\">Zur Burg und Ortsübersicht</a></p><h3>Szenen</h3><ul><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-schmiede&amp;thread=caer-ysgellfor-schmiede%3A%3Asession%3Acaer-ysgellfor-schmiedewerkstatt\">Schmiedewerkstatt</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-schmiede&amp;thread=caer-ysgellfor-schmiede%3A%3Asession%3Acaer-ysgellfor-stellmacherei\">Stellmacherei</a></li></ul>"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Hierarchie · Schmiede & Stellmacherei",
+          "commentThreadKey": "hierarchie",
+          "hierarchyPage": true,
+          "hierarchy": {
+            "organizationTitle": "Hierarchie · Schmiede & Stellmacherei",
+            "eyebrow": "Caer Ysgellfor",
+            "subtitle": "Eisenwaren, Wagenholz und Reparaturen für den täglichen Bedarf",
+            "emblem": "/AleriaAlmanach/assets/caer-ysgellfor/icons/schmiede.webp",
+            "centerLabel": "Bannkreis Gwynthor",
+            "motto": "Ländliche Handwerkswerkstatt",
+            "sideImage": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/schmiedewerkstatt.webp",
+            "description": "<p>Mabon entscheidet über Eisen, Celyn über Wagenholz. Gemeinsame Aufträge teilen sie nach Arbeitsgang auf. Briallen ist ihre Ansprechpartnerin für Wagen in der Remise.</p>",
+            "detailsTitle": "Ort und Aufgaben",
+            "details": [
+              {
+                "label": "Eisen",
+                "value": "Mabon"
+              },
+              {
+                "label": "Holz und Wagen",
+                "value": "Celyn"
+              },
+              {
+                "label": "Kundschaft",
+                "value": "Höfe · Fuhrleute · Burg und Herberge"
+              }
+            ],
+            "chartTitle": "Zuständigkeiten",
+            "treeDisplayMode": "tabs",
+            "levels": [],
+            "trees": [
+              {
+                "id": "werkstatt",
+                "label": "Werkstattbetrieb",
+                "parentTreeId": "",
+                "levels": [
+                  {
+                    "label": "Schmiede und Stellmacherei",
+                    "columns": 2,
+                    "nodes": [
+                      {
+                        "id": "schmiede-mabon",
+                        "title": "Mabon",
+                        "subtitle": "Schmiedemeister",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/mabon.webp",
+                        "text": "<p>Mabon fertigt Beschläge und einfache Eisenwaren und richtet verschlissenes Gerät. Ob ein Stück ausgebessert werden kann, entscheidet er nach einem Blick darauf am Werkstatttor.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-mabon\">Zur Figurenakte</a></p>"
+                      },
+                      {
+                        "id": "schmiede-celyn",
+                        "title": "Celyn",
+                        "subtitle": "Stellmachermeisterin",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/celyn.webp",
+                        "text": "<p>Celyn fertigt Holzteile für Hofgerät und Wagen und passt sie vor Ort ein. Für Beschläge arbeitet sie mit Mabon zusammen. In der Remise kennt sie die Spuren fast jeden Rades.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-celyn\">Zur Figurenakte</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Bei schweren Aufträgen",
+                    "nodes": [
+                      {
+                        "id": "schmiede-hofhilfe",
+                        "title": "Hofhilfe",
+                        "subtitle": "Tagweise bestellt",
+                        "portrait": "",
+                        "text": "<p>Hilft beim Freimachen der Arbeitsfläche, Heben schwerer Räder und Umladen. Mabon und Celyn teilen die Arbeit auf dem Hof ein.</p>"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "commentThreadKey": "schmiede-gueter",
+          "pageTitle": "Eisenwaren für Hof und Straße",
+          "tradeCatalogPage": true,
+          "tradeCatalog": {
+            "headerIcon": "./assets/caer-ysgellfor/goods/hufeisen-v2.webp",
+            "title": "Eisenwaren für Hof und Straße",
+            "subtitle": "Schmiede & Stellmacherei",
+            "allLabel": "Ganzes Angebot",
+            "searchPlaceholder": "Im Angebot suchen …",
+            "categories": [
+              {
+                "id": "beschlaege",
+                "label": "Beschläge und Hofbedarf"
+              },
+              {
+                "id": "fahrzeug-und-stall",
+                "label": "Wagen und Stall"
+              }
+            ],
+            "noteTitle": "Was die Werkstatt vorrätig hält",
+            "noteText": "Nägel, Beschläge und häufig gebrauchte Größen liegen zur Abholung bereit. Aufmaß und Reparaturen vereinbaren Mabon und Celyn bei der Annahme.",
+            "items": [
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Zum Angebot",
+                "originTitle": "Herkunft",
+                "usageTitle": "Ausgabe",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "priceMin": "0,4",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "eisennaegel",
+                "title": "Handgeschmiedete Eisennägel",
+                "category": "beschlaege",
+                "definitionCategory": "werkzeuge",
+                "subtitle": "Alltagsware aus der Schmiede",
+                "unit": "Ein Bund zu zehn Nägeln",
+                "description": "<p>Vierkantnägel mit flachen Köpfen für Reparaturen an Brettern, Kisten und einfachem Hofgerät.</p>",
+                "image": "./assets/caer-ysgellfor/goods/eisennaegel-v2.webp",
+                "usageTags": [
+                  "Abholung in der Werkstatt"
+                ],
+                "origin": "Kleinserie aus der Werkstatt von Mabon und Celyn.",
+                "conditions": "Nach Werkstattvorrat. Anpassung und Einbau werden am Werkstück vereinbart.",
+                "priceOptions": [],
+                "attributes": []
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Zum Angebot",
+                "originTitle": "Herkunft",
+                "usageTitle": "Ausgabe",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "priceMin": "1,4",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "bandscharnier",
+                "title": "Eisernes Bandscharnier",
+                "category": "beschlaege",
+                "definitionCategory": "werkzeuge",
+                "subtitle": "Alltagsware aus der Schmiede",
+                "unit": "Ein Scharnier mit Stift",
+                "description": "<p>Ein schmales, geschmiedetes Scharnier für einen Truhendeckel oder eine leichte Hoftür. Die Befestigung wird zum Holz des Kunden gewählt.</p>",
+                "image": "./assets/caer-ysgellfor/goods/bandscharnier-v2.webp",
+                "usageTags": [
+                  "Abholung in der Werkstatt"
+                ],
+                "origin": "Kleinserie aus der Werkstatt von Mabon und Celyn.",
+                "conditions": "Nach Werkstattvorrat. Anpassung und Einbau werden am Werkstück vereinbart.",
+                "priceOptions": [],
+                "attributes": []
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Zum Angebot",
+                "originTitle": "Herkunft",
+                "usageTitle": "Ausgabe",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "priceMin": "0,95",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "kesselhaken",
+                "title": "Schlichter Kesselhaken",
+                "category": "beschlaege",
+                "definitionCategory": "werkzeuge",
+                "subtitle": "Alltagsware aus der Schmiede",
+                "unit": "Ein S-förmiger Haken",
+                "description": "<p>Ein kräftiger Eisenhaken für die Aufhängung eines gewöhnlichen Kochkessels.</p>",
+                "image": "./assets/caer-ysgellfor/goods/kesselhaken-v2.webp",
+                "usageTags": [
+                  "Abholung in der Werkstatt"
+                ],
+                "origin": "Kleinserie aus der Werkstatt von Mabon und Celyn.",
+                "conditions": "Nach Werkstattvorrat. Anpassung und Einbau werden am Werkstück vereinbart.",
+                "priceOptions": [],
+                "attributes": []
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Zum Angebot",
+                "originTitle": "Herkunft",
+                "usageTitle": "Ausgabe",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "priceMin": "1,2",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "hufeisen",
+                "title": "Eisernes Hufeisen",
+                "category": "fahrzeug-und-stall",
+                "definitionCategory": "werkzeuge",
+                "subtitle": "Alltagsware aus der Schmiede",
+                "unit": "Ein loses Hufeisen in gängiger Größe",
+                "description": "<p>Ein schlichtes Arbeitshufeisen für ein Zug- oder Reitpferd. Für einen passenden Beschlag begutachtet Mabon zuerst das Tier.</p>",
+                "image": "./assets/caer-ysgellfor/goods/hufeisen-v2.webp",
+                "usageTags": [
+                  "Abholung in der Werkstatt"
+                ],
+                "origin": "Kleinserie aus der Werkstatt von Mabon und Celyn.",
+                "conditions": "Nach Werkstattvorrat. Anpassung und Einbau werden am Werkstück vereinbart.",
+                "priceOptions": [],
+                "attributes": []
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Zum Angebot",
+                "originTitle": "Herkunft",
+                "usageTitle": "Ausgabe",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "priceMin": "4,5",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "radreif",
+                "title": "Eiserner Radreif",
+                "category": "fahrzeug-und-stall",
+                "definitionCategory": "werkzeuge",
+                "subtitle": "Alltagsware aus der Schmiede",
+                "unit": "Ein loser Radreifen für ein gewöhnliches Wagenrad",
+                "description": "<p>Ein flacher Eisenreif für ein hölzernes Wagenrad. Die Werkstatt prüft vor dem Kauf, welche der vorrätigen Größen passt.</p>",
+                "image": "./assets/caer-ysgellfor/goods/radreif-v2.webp",
+                "usageTags": [
+                  "Abholung in der Werkstatt"
+                ],
+                "origin": "Kleinserie aus der Werkstatt von Mabon und Celyn.",
+                "conditions": "Nach Werkstattvorrat. Anpassung und Einbau werden am Werkstück vereinbart.",
+                "priceOptions": [],
+                "attributes": []
+              }
+            ]
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "commentThreadKey": "schmiede-dienste",
+          "pageTitle": "Beschlag und Reparaturen",
+          "guildServicesPage": true,
+          "guildServices": {
+            "title": "Beschlag und Reparaturen",
+            "introduction": "<p>Mabon nimmt Eisenarbeiten an, Celyn prüft bei Wagen und Hofgerät auch die Holzteile.</p>",
+            "services": [
+              {
+                "title": "Ein Pferd beschlagen",
+                "description": "<p>Mabon begutachtet zuerst den Huf und nennt den Preis für passende Eisen und Arbeit.</p>",
+                "icon": "./assets/caer-ysgellfor/services/hufbeschlag-v1.webp",
+                "scope": "Ein gewöhnliches Eisen einschließlich Anbringen",
+                "terms": "Ab 2 Kupfertalern · Hufeisen für die beschriebene Leistung enthalten"
+              },
+              {
+                "title": "Wagenbeschlag ausbessern",
+                "description": "<p>Mabon und Celyn prüfen das Rad oder den Beschlag gemeinsam und vereinbaren, was vor der Weiterfahrt instand gesetzt werden kann.</p>",
+                "icon": "./assets/caer-ysgellfor/services/wagenbeschlag-v1.webp",
+                "scope": "Eine kleine Reparatur an Radreifen oder Wagenbeschlag",
+                "terms": "Ab 2,5 Kupfertalern · neue Reife und größere Holzarbeiten nach Angebot"
+              },
+              {
+                "title": "Hofgerät ausbessern",
+                "description": "<p>Die Werkstatt nimmt ein beschädigtes Arbeitsgerät an und prüft Schaft, Verbindung und Eisen auf eine wirtschaftliche Reparatur.</p>",
+                "icon": "./assets/caer-ysgellfor/services/geraetereparatur-v1.webp",
+                "scope": "Ein Gerät · eine kleine Reparatur",
+                "terms": "Ab 80 Pfennig · neues Eisen und größere Schaftarbeiten nach Angebot"
+              }
+            ],
+            "process": "<p>Die Werkstatt vereinbart Umfang, Preis und Abholung, sobald Tier, Wagen oder Gerät begutachtet sind.</p>",
+            "conditions": "<p>Die Einstiegspreise gelten für die jeweils beschriebene kleine Arbeit. Weiterer Material- und Arbeitsaufwand wird vor der Ausführung vereinbart.</p>"
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Schmiedewerkstatt",
+          "commentThreadKey": "caer-ysgellfor-schmiedewerkstatt",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/schmiedewerkstatt.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "caer-ysgellfor-mabon",
+            "caer-ysgellfor-celyn"
+          ],
+          "sessionIntro": "<p>Am Amboss liegen Beschläge, Eisenhaken und ein ausgebrochener Spaten. Mabon schaut am Werkstatttor zuerst auf Huf und Eisen. Bei einem länger dauernden Auftrag vereinbart er eine Abholung. Auf der Werkbank steht ein Rad, für das Celyn am Nachmittag das Maß des neuen Reifens bringt.</p><p><strong>Hier anzutreffen</strong> Mabon, Celyn.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Ländliche Handwerkswerkstatt · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Stellmacherei",
+          "commentThreadKey": "caer-ysgellfor-stellmacherei",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/stellmacherei.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "caer-ysgellfor-celyn",
+            "caer-ysgellfor-mabon"
+          ],
+          "sessionIntro": "<p>Unter dem Vordach trocknen Leisten und Speichen. Celyn prüft an einem Wagen, ob nur der Reifen lose ist oder auch die Nabe Spiel hat. Erst wenn das Holz sitzt, gibt sie das Maß an Mabon. Bei einem beladenen Wagen ruft sie zunächst Briallen herbei, um das Umladen zu besprechen.</p><p><strong>Hier anzutreffen</strong> Celyn, Mabon.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Ländliche Handwerkswerkstatt · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        }
+      ]
+    }
+  }
+}

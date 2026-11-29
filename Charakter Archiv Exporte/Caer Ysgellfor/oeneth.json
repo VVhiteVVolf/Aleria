@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/oeneth.json",
+  "character": {
+    "id": "caer-ysgellfor-oeneth",
+    "name": "Oeneth",
+    "title": "Hofbursche und Zwingerhilfe",
+    "role": "Hofbursche und Zwingerhilfe",
+    "gender": "männlich",
+    "age": 20,
+    "birth": "1720",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/oeneth.webp",
+    "bio": "Oeneth hilft Abaelor bei Wasser, Futter und Einstreu. Er bringt außerdem kleinere Lasten über den Burghof und ist häufig beim Brunnen anzutreffen.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-oeneth"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-oeneth",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Oeneth",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Oeneth"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "20 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Hofbursche und Zwingerhilfe"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Caer Ysgellfor"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/oeneth.webp",
+        "biographyTitle": "Hofbursche und Zwingerhilfe",
+        "biographyText": "<p>Oeneth hilft Abaelor bei Wasser, Futter und Einstreu. Er bringt außerdem kleinere Lasten über den Burghof und ist häufig beim Brunnen anzutreffen.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Caer Ysgellfor",
+            "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+          }
+        ]
+      }
+    }
+  }
+}

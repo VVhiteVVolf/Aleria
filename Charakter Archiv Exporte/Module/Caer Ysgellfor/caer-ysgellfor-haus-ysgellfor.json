@@ -1,0 +1,212 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-11-29T00:00:00.000Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Caer Ysgellfor",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "tab": "Völker & Kulturen",
+      "desc": "Die Straßenburg, ihre Amtsfamilie und die Arbeitshöfe von Caer Ysgellfor.",
+      "iconUrl": "/AleriaAlmanach/assets/caer-ysgellfor/icons/burg.webp"
+    },
+    "entry": {
+      "id": "caer-ysgellfor-haus-ysgellfor",
+      "title": "Haus der Ysgellfor",
+      "subtitle": "Wohnhaus, Familie und zivile Amtsüberlieferung",
+      "type": "Bürgerliches Wohnhaus",
+      "category": "Caer Ysgellfor · Bannkreis Gwynthor",
+      "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/ysgellfor-wohnstube.webp",
+      "previewImage": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/ysgellfor-wohnstube.webp",
+      "icon": "⌂",
+      "symbol": "/AleriaAlmanach/assets/caer-ysgellfor/icons/haus.webp",
+      "stamp": "Haus der Ysgellfor",
+      "schemaVersion": 1,
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [
+        "person--haus-ysgellfor--madog-ysgellfor",
+        "person--family-tree--angharad-spouse-ysgellfor",
+        "person--haus-ysgellfor--rhiwallon-ysgellfor",
+        "person--haus-ysgellfor--gwenonwy-ysgellfor",
+        "person--haus-ysgellfor--iorwerth-ysgellfor"
+      ],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Haus der Ysgellfor",
+          "commentThreadKey": "ueberblick",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/ysgellfor-wohnstube.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "stats": [
+            [
+              "Bewohner",
+              "Madog, Angharad, Rhiwallon, Gwenonwy und Iorwerth"
+            ],
+            [
+              "Aufgaben",
+              "Burgvogtei · Hofmeierei · Zoll · Abgaben"
+            ],
+            [
+              "Ort",
+              "Caer Ysgellfor · Bannkreis Gwynthor"
+            ]
+          ],
+          "description": "<p>Das Wohnhaus der Ysgellfor liegt im Burgbereich. Die Familie empfängt private Gäste am Tisch im Erdgeschoss. Nebenan liegen ihre Abschriften früherer Zollbücher, die bei Fragen zu alten Abgaben herangezogen werden. Laufende Eingaben und amtliche Register führt die Burgschreibstube.</p><p>Die Ysgellfor sind eine bürgerliche Beamtenfamilie. Madog ist der zivile Burgvogt, seine Frau Angharad führt als Hofmeierin den Vorrat, und sein Bruder Rhiwallon verwaltet Zoll und Abgaben. Gwenonwy arbeitet an den Lieferlisten. Ihr jüngerer Bruder Iorwerth lernt die praktische Lagerarbeit. Bei strittigen Abgaben gibt Rhiwallon der Burgschreibstube den alten Eintrag, damit sie ihn bei der Entscheidung beiziehen kann.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur interaktiven Ortskarte</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor\">Zur Burg und Ortsübersicht</a></p><h3>Szenen</h3><ul><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-haus-ysgellfor&amp;thread=caer-ysgellfor-haus-ysgellfor%3A%3Asession%3Acaer-ysgellfor-ysgellfor-wohnstube\">Wohnstube der Ysgellfor</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-haus-ysgellfor&amp;thread=caer-ysgellfor-haus-ysgellfor%3A%3Asession%3Acaer-ysgellfor-ysgellfor-schreibkammer\">Schreibkammer der Ysgellfor</a></li></ul>"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Hierarchie · Haus der Ysgellfor",
+          "commentThreadKey": "hierarchie",
+          "hierarchyPage": true,
+          "hierarchy": {
+            "organizationTitle": "Hierarchie · Haus der Ysgellfor",
+            "eyebrow": "Caer Ysgellfor",
+            "subtitle": "Wohnhaus, Familie und zivile Amtsüberlieferung",
+            "emblem": "/AleriaAlmanach/assets/caer-ysgellfor/icons/haus.webp",
+            "centerLabel": "Bannkreis Gwynthor",
+            "motto": "Bürgerliches Wohnhaus",
+            "sideImage": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/ysgellfor-wohnstube.webp",
+            "description": "<p>Dargestellt sind die Aufgaben im Alltag. Die Familienübersicht der Burg führt zum Stammbaum der Ysgellfor.</p>",
+            "detailsTitle": "Ort und Aufgaben",
+            "details": [
+              {
+                "label": "Bewohner",
+                "value": "Madog, Angharad, Rhiwallon, Gwenonwy und Iorwerth"
+              },
+              {
+                "label": "Aufgaben",
+                "value": "Burgvogtei · Hofmeierei · Zoll · Abgaben"
+              }
+            ],
+            "chartTitle": "Zuständigkeiten",
+            "treeDisplayMode": "tabs",
+            "levels": [],
+            "trees": [
+              {
+                "id": "familie",
+                "label": "Familie und ziviler Dienst",
+                "parentTreeId": "",
+                "levels": [
+                  {
+                    "label": "Burggeschäfte",
+                    "nodes": [
+                      {
+                        "id": "haus-madog",
+                        "title": "Madog Ysgellfor",
+                        "subtitle": "Burgvogt und Leiter der Vorratsannahme",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/madog-ysgellfor.webp",
+                        "text": "<p>Madog ist der zivile Burgvogt. Er führt die Vorratsannahme und legt Rhydric Fragen vor, die seinen eigenen Auftrag überschreiten.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-ysgellfor--madog-ysgellfor\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-ysgellfor&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Hofmeierei und Abgaben",
+                    "nodes": [
+                      {
+                        "id": "haus-angharad",
+                        "title": "Angharad",
+                        "subtitle": "Hofmeierin für Lager und Ausgabe",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/angharad-spouse-ysgellfor.webp",
+                        "text": "<p>Angharad führt als Hofmeierin Lager und Ausgabe. Sie vergleicht die Lieferlisten mit Briallen und achtet darauf, dass empfindliche Ware rechtzeitig auf die nächste Fuhre kommt.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=person--family-tree--angharad-spouse-ysgellfor\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-ysgellfor&amp;mode=view\">Zum Stammbaum</a></p>"
+                      },
+                      {
+                        "id": "haus-rhiwallon",
+                        "title": "Rhiwallon Ysgellfor",
+                        "subtitle": "Zoll- und Abgabenverwalter",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhiwallon-ysgellfor.webp",
+                        "text": "<p>Rhiwallon führt die Zoll- und Abgabenbücher. Bei Fragen zu Fracht, geleisteten Naturalabgaben oder älteren Einträgen kennen die Fuhrleute seinen Schreibtisch.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-ysgellfor--rhiwallon-ysgellfor\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-ysgellfor&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Schreibstube und Vorrat",
+                    "nodes": [
+                      {
+                        "id": "haus-gwenonwy",
+                        "title": "Gwenonwy Ysgellfor",
+                        "subtitle": "Schreiberin bei der Vorratsannahme",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwenonwy-ysgellfor.webp",
+                        "text": "<p>Gwenonwy schreibt Lieferzettel ab und prüft sie gegen die Einträge am Tor und auf dem Vorratshof. Bei ungeklärten Abgaben holt sie Rhiwallon hinzu.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-ysgellfor--gwenonwy-ysgellfor\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-ysgellfor&amp;mode=view\">Zum Stammbaum</a></p>"
+                      },
+                      {
+                        "id": "haus-iorwerth",
+                        "title": "Iorwerth Ysgellfor",
+                        "subtitle": "Lehrling der Vorratswirtschaft",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/iorwerth-ysgellfor.webp",
+                        "text": "<p>Iorwerth lernt die Vorratswirtschaft. Er hilft bei Sackmarken, Handkarren und beim Verladen.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-ysgellfor--iorwerth-ysgellfor\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-ysgellfor&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Wohnstube der Ysgellfor",
+          "commentThreadKey": "caer-ysgellfor-ysgellfor-wohnstube",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/ysgellfor-wohnstube.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "person--haus-ysgellfor--madog-ysgellfor",
+            "person--family-tree--angharad-spouse-ysgellfor",
+            "person--haus-ysgellfor--gwenonwy-ysgellfor",
+            "person--haus-ysgellfor--iorwerth-ysgellfor"
+          ],
+          "sessionIntro": "<p>Dicht an der Mauer des Burgbereichs liegt das Wohnhaus der Ysgellfor. In der Stube stehen der Familientisch und eine niedrige Bank neben dem Ofen. Wer die Familie mit einem privaten Anliegen aufsucht, wird hier empfangen.</p><p><strong>Hier anzutreffen</strong> Madog Ysgellfor, Angharad, Gwenonwy Ysgellfor, Iorwerth Ysgellfor.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Bürgerliches Wohnhaus · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Schreibkammer der Ysgellfor",
+          "commentThreadKey": "caer-ysgellfor-ysgellfor-schreibkammer",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/ysgellfor-schreibkammer.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "person--haus-ysgellfor--rhiwallon-ysgellfor",
+            "person--haus-ysgellfor--gwenonwy-ysgellfor",
+            "person--haus-ysgellfor--madog-ysgellfor"
+          ],
+          "sessionIntro": "<p>Hier bewahren die Ysgellfor ältere Zollbücher, Abschriften und Briefe auf. Gwenonwy gleicht am Fenster einen Ablieferungszettel ab, während Rhiwallon Fragen zu den Abgaben beantworten kann. Urkunden der Statthalterschaft werden in der Burg geführt.</p><p><strong>Hier anzutreffen</strong> Rhiwallon Ysgellfor, Gwenonwy Ysgellfor, Madog Ysgellfor.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Bürgerliches Wohnhaus · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--caer-ysgellfor-briallen",
+  "slug": "briallen",
+  "identity": {
+    "name": "Briallen",
+    "aliases": [],
+    "worldPersonId": "caer-ysgellfor-briallen"
+  },
+  "classification": {
+    "primary": {
+      "kind": "place",
+      "id": "gwynthor",
+      "label": "Gwynthor",
+      "source": "archive-tab"
+    },
+    "familyStatus": "pending",
+    "families": [],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "caer-ysgellfor-briallen",
+      "documentIds": [
+        "caer-ysgellfor-briallen"
+      ],
+      "documents": [
+        {
+          "documentId": "caer-ysgellfor-briallen",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Caer Ysgellfor/briallen.json",
+    "sourceExportedAt": "2026-11-28T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "caer-ysgellfor-briallen"
+    ],
+    "contentHash": "4d99fa4bd01f14df9356f8a19c10da23219e8959a8f05e66339c94098f643e34"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "caer-ysgellfor"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "caer-ysgellfor-briallen",
+        "name": "Briallen",
+        "title": "Waage und Lagerdienst",
+        "role": "Waage und Lagerdienst",
+        "gender": "weiblich",
+        "age": 38,
+        "birth": "1702",
+        "race": "Mensch",
+        "origin": "Rheunwaith · Cenyr",
+        "currentLocation": "Caer Ysgellfor",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/briallen.webp",
+        "bio": "Briallen prüft Gewicht und Zustand eingehender Lieferungen. Bei nassen Säcken oder offenen Kisten verständigt sie Angharad und hält eine Abweichung für die Buchführung fest.",
+        "archived": false,
+        "identity": {
+          "worldPersonId": "caer-ysgellfor-briallen"
+        },
+        "genealogy": {
+          "worldPersonId": "caer-ysgellfor-briallen",
+          "sources": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Briallen",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Briallen"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "38 Jahre"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Waage und Lagerdienst"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Vorratshof und Speicher"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/briallen.webp",
+            "biographyTitle": "Waage und Lagerdienst",
+            "biographyText": "<p>Briallen prüft Gewicht und Zustand eingehender Lieferungen. Bei nassen Säcken oder offenen Kisten verständigt sie Angharad und hält eine Abweichung für die Buchführung fest.</p>",
+            "documentsTitle": "Arbeitsort",
+            "documents": [
+              {
+                "title": "Vorratshof und Speicher",
+                "text": "Waage, Zwischenlager und Wagenremise innerhalb der Befestigung",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "caer-ysgellfor-briallen",
+    "name": "Briallen",
+    "title": "Waage und Lagerdienst",
+    "role": "Waage und Lagerdienst",
+    "gender": "weiblich",
+    "age": 38,
+    "birth": "1702",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/briallen.webp",
+    "bio": "Briallen prüft Gewicht und Zustand eingehender Lieferungen. Bei nassen Säcken oder offenen Kisten verständigt sie Angharad und hält eine Abweichung für die Buchführung fest.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-briallen"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-briallen",
+      "sources": [],
+      "sex": "",
+      "status": "",
+      "birth": "",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "",
+      "portraitPlaceholder": "",
+      "tags": [],
+      "relationships": {
+        "parents": [],
+        "partners": [],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Briallen",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Briallen"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "38 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Waage und Lagerdienst"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Vorratshof und Speicher"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/briallen.webp",
+        "biographyTitle": "Waage und Lagerdienst",
+        "biographyText": "<p>Briallen prüft Gewicht und Zustand eingehender Lieferungen. Bei nassen Säcken oder offenen Kisten verständigt sie Angharad und hält eine Abweichung für die Buchführung fest.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Vorratshof und Speicher",
+            "text": "Waage, Zwischenlager und Wagenremise innerhalb der Befestigung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof"
+          }
+        ]
+      }
+    },
+    "aliases": []
+  }
+}

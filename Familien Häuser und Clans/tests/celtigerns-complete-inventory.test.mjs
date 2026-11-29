@@ -5,6 +5,7 @@ import vm from 'node:vm';
 import { createHash } from 'node:crypto';
 import { loadPublicCenyrCoverageInputs, auditCenyrHouseCoverage } from '../modules/house-coverage/cenyr-house-coverage-node.mjs';
 import { createRuralFamilyCoverageProfile } from '../modules/house-coverage/rural-family-profile.mjs';
+import { GWENITHEN_LOCALITY } from '../../Stammbäume/assets/js/data/caer-ysgellfor/gwenithen-family.js';
 import { FLEISCHSAMMLER_FAMILIES_INDEX } from '../../Stammbäume/assets/js/data/gwynthor-fleischsammler/localities.mjs';
 import warriorSources from '../../Stammbäume/assets/data/source-inventories/gwynthor-warrior-families-20261124.json' with { type: 'json' };
 import countyBaseline from './fixtures/celtigerns-family-cards-baseline-20261104.json' with { type: 'json' };
@@ -25,6 +26,7 @@ const profileCoverage = await auditCenyrHouseCoverage({ allowlistIds: publicCeny
 const localityIds = new Set(FLEISCHSAMMLER_FAMILIES_INDEX.map(record => record.familyId));
 const expandedHouseIds = new Set(['haus-tirfelyn', 'haus-helfaen', 'haus-marchwern']);
 const ruralProfileIds = [...localityIds].filter(id => !expandedHouseIds.has(id));
+ruralProfileIds.push(GWENITHEN_LOCALITY.familyId);
 const sources = new Map();
 for (const record of families) {
   const entry = registry.byId(record.id);
@@ -40,7 +42,7 @@ const admittedGuardHouseRevisions = new Map([
   ['haus-brandyddyn', 6], ['haus-curiad', 6], ['haus-myrgath', 7],
 ]);
 const newReleaseHouseIds = new Set([
-  ...newCenyrHouseIds,
+  ...newCenyrHouseIds, 'haus-maesren',
   ...newGuardHouseIds, 'haus-aurdden', 'haus-halenrhyd', 'haus-caeffyn', 'haus-ruddgraen', 'glynmor', 'haus-chamois',
   'haus-bwach', 'haus-afelwyn', 'haus-caehelyg', 'haus-cyffiniau', 'haus-gwerfil', ...serviceFamilyIds,
 ]);
@@ -86,11 +88,11 @@ test('Die bisherigen Hausseiten samt historischer ID-Prüfsumme und die hinzugek
   }
 });
 
-test('Cochdon, Llythfor und Twyllod behalten ihre Hausbios; fünf Landfamilien behalten Profile und drei besitzen ausgebaute Hausseiten', async () => {
-  assert.equal(ruralProfileIds.length, 5);
+test('Cochdon, Llythfor und Twyllod behalten ihre Hausbios; sechs Landfamilien behalten Profile und drei besitzen ausgebaute Hausseiten', async () => {
+  assert.equal(ruralProfileIds.length, 6);
   assert.deepEqual(familiesWithoutHousePage.map(record => record.id).sort(), ruralProfileIds.sort());
   assert.equal(profileCoverage.ok, true);
-  assert.equal(profileCoverage.records.filter(record => record.existingPage.kind === 'family-record').length, 5);
+  assert.equal(profileCoverage.records.filter(record => record.existingPage.kind === 'family-record').length, 6);
   for (const record of familiesWithoutHousePage) {
     const profile = createRuralFamilyCoverageProfile(record, record.family.extensions.houseBiographyModule);
     const checked = profileCoverage.records.find(row => row.stableId === record.id);

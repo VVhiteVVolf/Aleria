@@ -8,6 +8,7 @@ import { projectStilleEinkehrOriginalPins } from './support/stille-einkehr-pin-h
 import { projectHalenrhydOriginalPins } from './support/halenrhyd-pin-history.mjs';
 import { projectNorthernFarmOriginalPins } from './support/northern-farms-pin-history.mjs';
 import { projectChamoisOriginalPin } from './support/chamois-estate-pin-history.mjs';
+import { projectCaerYsgellforOriginalPin } from './support/caer-ysgellfor-pin-history.mjs';
 
 const root = new URL('../../', import.meta.url);
 const directory = new URL('../Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/', import.meta.url);
@@ -81,7 +82,7 @@ test('every unrelated pin and map setting remains byte-equivalent in its JSON mo
     ['gwynthor-marking-092', 'gwynthor-marking-107', 'gwynthor-marking-115']);
   const profilesById = new Map(priorProfiles.pins.map(item => [item.id, item]));
   const reviewedLocalities = read('fleischsammler-localities.source.json');
-  const priorToChamois = projectChamoisOriginalPin(pins);
+  const priorToChamois = projectChamoisOriginalPin(projectCaerYsgellforOriginalPin(pins));
   const historicalPins = projectStilleEinkehrOriginalPins(projectTirfelynOriginalPinImages(projectHalenrhydOriginalPins(projectNorthernFarmOriginalPins(priorToChamois)))).map(item => {
     const prior = profilesById.get(item.id);
     if (!prior) return item;

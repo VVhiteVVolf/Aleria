@@ -708,7 +708,7 @@ function sanitizeHierarchyTrees(data = {}) {
   const trees = sourceTrees
     .map((tree, index) => sanitizeHierarchyTree(tree, index, usedIds))
     .filter(tree => tree.label || tree.levels.length)
-    .slice(0, 8);
+    .slice(0, 12);
   const keptTreeIds = new Set(trees.map(tree => tree.id));
   return trees
     .map(tree => ({

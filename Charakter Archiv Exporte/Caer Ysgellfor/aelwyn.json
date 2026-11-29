@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/aelwyn.json",
+  "character": {
+    "id": "caer-ysgellfor-aelwyn",
+    "name": "Aelwyn",
+    "title": "Stellvertretender Leutnant",
+    "role": "Stellvertretender Leutnant",
+    "gender": "männlich",
+    "age": 36,
+    "birth": "1704",
+    "race": "Mensch",
+    "origin": "Gwynthor · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/aelwyn.webp",
+    "bio": "Aelwyn stammt aus Gwynthor und vertritt Rhydric im laufenden Dienst. Er nimmt in der Amtsstube Meldungen und Anliegen entgegen und hält Absprachen mit der zivilen Burgvogtei fest.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-aelwyn"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-aelwyn",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Aelwyn",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Aelwyn"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "36 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Stellvertretender Leutnant"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Caer Ysgellfor"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/aelwyn.webp",
+        "biographyTitle": "Stellvertretender Leutnant",
+        "biographyText": "<p>Aelwyn stammt aus Gwynthor und vertritt Rhydric im laufenden Dienst. Er nimmt in der Amtsstube Meldungen und Anliegen entgegen und hält Absprachen mit der zivilen Burgvogtei fest.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Caer Ysgellfor",
+            "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+          }
+        ]
+      }
+    }
+  }
+}

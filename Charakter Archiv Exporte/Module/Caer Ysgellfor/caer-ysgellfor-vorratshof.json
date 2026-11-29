@@ -1,0 +1,320 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-11-29T00:00:00.000Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Caer Ysgellfor",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "tab": "Völker & Kulturen",
+      "desc": "Die Straßenburg, ihre Amtsfamilie und die Arbeitshöfe von Caer Ysgellfor.",
+      "iconUrl": "/AleriaAlmanach/assets/caer-ysgellfor/icons/burg.webp"
+    },
+    "entry": {
+      "id": "caer-ysgellfor-vorratshof",
+      "title": "Vorratshof und Speicher",
+      "subtitle": "Waage, Zwischenlager und Wagenremise innerhalb der Befestigung",
+      "type": "Sammel- und Umschlaghof",
+      "category": "Caer Ysgellfor · Bannkreis Gwynthor",
+      "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/annahmehof.webp",
+      "previewImage": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/annahmehof.webp",
+      "icon": "⌂",
+      "symbol": "/AleriaAlmanach/assets/caer-ysgellfor/icons/vorratshof.webp",
+      "stamp": "Vorratshof und Speicher",
+      "schemaVersion": 1,
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [
+        "person--haus-ysgellfor--madog-ysgellfor",
+        "person--family-tree--angharad-spouse-ysgellfor",
+        "caer-ysgellfor-briallen",
+        "person--haus-ysgellfor--gwenonwy-ysgellfor",
+        "person--haus-ysgellfor--iorwerth-ysgellfor",
+        "caer-ysgellfor-tegid",
+        "caer-ysgellfor-mair",
+        "caer-ysgellfor-guto"
+      ],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Vorratshof und Speicher",
+          "commentThreadKey": "ueberblick",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/annahmehof.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "stats": [
+            [
+              "Vorratswirtschaft",
+              "Madog und Angharad"
+            ],
+            [
+              "Annahme",
+              "Briallen · Gwenonwy"
+            ],
+            [
+              "Ziel",
+              "Gwynthor-Stadt"
+            ],
+            [
+              "Ort",
+              "Caer Ysgellfor · Bannkreis Gwynthor"
+            ]
+          ],
+          "description": "<p>Briallen nimmt die vom Tor eingewiesenen Wagen an der Waage an und prüft Menge und Zustand der Fracht. Gwenonwy übernimmt die Angaben auf den Lieferzettel und vermerkt, ob die Ladung als Abgabe oder im Auftrag eines Lieferanten eingeht. Über strittige Mengen entscheidet Madog mit Rhiwallon.</p><p>Angharad weist den Lagerplatz zu. Trockene Säcke kommen auf Unterlagen in den Kornspeicher. Obst und Gemüse stehen luftig, Fleisch kommt für die kurze Wartezeit in eine kühle Kammer. Holz und Felle bleiben in einem eigenen trockenen Abteil. Auffällige Ware bleibt bis zur Entscheidung getrennt.</p><p>Die Remise hält leere Wagen und Ladegerät bereit. Iorwerth richtet die Säcke und Kisten in der Reihenfolge der nächsten Fahrt her. Je nach Ladung helfen Fuhrleute beim Umladen oder es wird eine Ladehilfe tageweise bestellt. Angharad gibt die Fuhre erst frei, wenn Gwenonwy die Ausgangsliste geprüft hat.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur interaktiven Ortskarte</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor\">Zur Burg und Ortsübersicht</a></p><h3>Szenen</h3><ul><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof&amp;thread=caer-ysgellfor-vorratshof%3A%3Asession%3Acaer-ysgellfor-annahmehof\">Annahmehof und Waage</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof&amp;thread=caer-ysgellfor-vorratshof%3A%3Asession%3Acaer-ysgellfor-kornspeicher\">Kornspeicher</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof&amp;thread=caer-ysgellfor-vorratshof%3A%3Asession%3Acaer-ysgellfor-warenlager\">Warenlager</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof&amp;thread=caer-ysgellfor-vorratshof%3A%3Asession%3Acaer-ysgellfor-remise\">Wagenremise</a></li></ul>"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Hierarchie · Vorratshof und Speicher",
+          "commentThreadKey": "hierarchie",
+          "hierarchyPage": true,
+          "hierarchy": {
+            "organizationTitle": "Hierarchie · Vorratshof und Speicher",
+            "eyebrow": "Caer Ysgellfor",
+            "subtitle": "Waage, Zwischenlager und Wagenremise innerhalb der Befestigung",
+            "emblem": "/AleriaAlmanach/assets/caer-ysgellfor/icons/vorratshof.webp",
+            "centerLabel": "Bannkreis Gwynthor",
+            "motto": "Sammel- und Umschlaghof",
+            "sideImage": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/annahmehof.webp",
+            "description": "<p>Briallen bestätigt die tatsächliche Menge. Gwenonwy dokumentiert Ein- und Ausgang. Angharad entscheidet über Lagerplatz und Freigabe. Die Partnerhöfe und der Jäger liefern auf eigene Rechnung oder nach ihrer Abgabepflicht.</p>",
+            "detailsTitle": "Ort und Aufgaben",
+            "details": [
+              {
+                "label": "Vorratswirtschaft",
+                "value": "Madog und Angharad"
+              },
+              {
+                "label": "Annahme",
+                "value": "Briallen · Gwenonwy"
+              },
+              {
+                "label": "Ziel",
+                "value": "Gwynthor-Stadt"
+              }
+            ],
+            "chartTitle": "Zuständigkeiten",
+            "treeDisplayMode": "tabs",
+            "levels": [],
+            "trees": [
+              {
+                "id": "annahme-lager",
+                "label": "Annahme und Lager",
+                "parentTreeId": "",
+                "levels": [
+                  {
+                    "label": "Aufsicht",
+                    "nodes": [
+                      {
+                        "id": "vorratshof-madog",
+                        "title": "Madog Ysgellfor",
+                        "subtitle": "Burgvogt und Leiter der Vorratsannahme",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/madog-ysgellfor.webp",
+                        "text": "<p>Madog ist der zivile Burgvogt. Er führt die Vorratsannahme und legt Rhydric Fragen vor, die seinen eigenen Auftrag überschreiten.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-ysgellfor--madog-ysgellfor\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-ysgellfor&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Lager- und Ausgabeleitung",
+                    "nodes": [
+                      {
+                        "id": "vorratshof-angharad",
+                        "title": "Angharad",
+                        "subtitle": "Hofmeierin für Lager und Ausgabe",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/angharad-spouse-ysgellfor.webp",
+                        "text": "<p>Angharad führt als Hofmeierin Lager und Ausgabe. Sie vergleicht die Lieferlisten mit Briallen und achtet darauf, dass empfindliche Ware rechtzeitig auf die nächste Fuhre kommt.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=person--family-tree--angharad-spouse-ysgellfor\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-ysgellfor&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Waage und Lieferbuch",
+                    "columns": 2,
+                    "nodes": [
+                      {
+                        "id": "vorratshof-briallen",
+                        "title": "Briallen",
+                        "subtitle": "Waage und Lagerdienst",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/briallen.webp",
+                        "text": "<p>Briallen prüft Gewicht und Zustand eingehender Lieferungen. Bei nassen Säcken oder offenen Kisten verständigt sie Angharad und hält eine Abweichung für die Buchführung fest.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-briallen\">Zur Figurenakte</a></p>"
+                      },
+                      {
+                        "id": "vorratshof-gwenonwy",
+                        "title": "Gwenonwy Ysgellfor",
+                        "subtitle": "Schreiberin bei der Vorratsannahme",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwenonwy-ysgellfor.webp",
+                        "text": "<p>Gwenonwy schreibt Lieferzettel ab und prüft sie gegen die Einträge am Tor und auf dem Vorratshof. Bei ungeklärten Abgaben holt sie Rhiwallon hinzu.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-ysgellfor--gwenonwy-ysgellfor\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-ysgellfor&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Bereitstellung und Verladen",
+                    "columns": 2,
+                    "nodes": [
+                      {
+                        "id": "vorratshof-iorwerth",
+                        "title": "Iorwerth Ysgellfor",
+                        "subtitle": "Lehrling der Vorratswirtschaft",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/iorwerth-ysgellfor.webp",
+                        "text": "<p>Iorwerth lernt die Vorratswirtschaft. Er hilft bei Sackmarken, Handkarren und beim Verladen.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-ysgellfor--iorwerth-ysgellfor\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-ysgellfor&amp;mode=view\">Zum Stammbaum</a></p>"
+                      },
+                      {
+                        "id": "vorratshof-ladehilfe",
+                        "title": "Ladehilfe",
+                        "subtitle": "Bei gebündelten Fuhren",
+                        "portrait": "",
+                        "text": "<p>Fuhrleute und bei Bedarf bestellte Tagelöhner bringen Fracht von der Waage zum zugewiesenen Lagerplatz und verladen sie an der Remise.</p>"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "lieferpartner",
+                "label": "Lieferpartner",
+                "parentTreeId": "",
+                "levels": [
+                  {
+                    "label": "Jagd, Acker und Vieh",
+                    "nodes": [
+                      {
+                        "id": "vorratshof-tegid",
+                        "title": "Tegid",
+                        "subtitle": "Jäger und Lieferant",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/tegid.webp",
+                        "text": "<p>Tegid liefert gelegentlich Wildbret und Felle zur Waage. Bei kleineren Fuhren hilft er beim Tragen. Er arbeitet für eigene Rechnung und kennt die Wege zu den verstreuten Höfen.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-tegid\">Zur Figurenakte</a></p>"
+                      },
+                      {
+                        "id": "vorratshof-mair",
+                        "title": "Mair",
+                        "subtitle": "Bäuerin am Ackerhof",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/mair.webp",
+                        "text": "<p>Mair bewirtschaftet die Beete und schmalen Ackerstücke am Rand des Ortes. Bei der Abgabe rechnet sie nach tatsächlichem Ertrag und hält den Hofbedarf von der lieferbaren Ernte getrennt.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-mair\">Zur Figurenakte</a></p>"
+                      },
+                      {
+                        "id": "vorratshof-guto",
+                        "title": "Guto",
+                        "subtitle": "Viehwart",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/guto.webp",
+                        "text": "<p>Guto kümmert sich um Stall und Koppel. Er kennt den Bedarf seiner Tiere und bespricht mit dem Vorratshof, wann eine Fuhre möglich ist.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-guto\">Zur Figurenakte</a></p>"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Annahmehof und Waage",
+          "commentThreadKey": "caer-ysgellfor-annahmehof",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/annahmehof.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "person--haus-ysgellfor--madog-ysgellfor",
+            "caer-ysgellfor-briallen",
+            "person--haus-ysgellfor--gwenonwy-ysgellfor",
+            "caer-ysgellfor-tegid"
+          ],
+          "sessionIntro": "<p>Briallen legt die Gewichte auf und ruft Gwenonwy die Menge vom Waagebalken zu. Ein feuchter Sack steht abseits, bis Madog entschieden hat, wie er erfasst wird. Tegid wartet mit Wildbret und Fellen auf seinen eigenen Eintrag. Von der Waage aus gehen die Lieferungen in die getrennten Lager.</p><p><strong>Hier anzutreffen</strong> Madog Ysgellfor, Briallen, Gwenonwy Ysgellfor, Tegid.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Sammel- und Umschlaghof · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Kornspeicher",
+          "commentThreadKey": "caer-ysgellfor-kornspeicher",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/kornspeicher.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "person--family-tree--angharad-spouse-ysgellfor",
+            "caer-ysgellfor-briallen",
+            "person--haus-ysgellfor--iorwerth-ysgellfor"
+          ],
+          "sessionIntro": "<p>Sackmarken trennen die Lieferungen aus den Höfen des Bannkreises, Bronhir und Bronfelen. Iorwerth läuft mit der Liste an den trockenen Stapeln entlang. Er legt die Säcke für die nächste Fuhre bereit, wenn Angharad den Posten geprüft hat. Briallen bringt neue Meldungen von der Waage.</p><p><strong>Hier anzutreffen</strong> Angharad, Briallen, Iorwerth Ysgellfor.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Sammel- und Umschlaghof · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Warenlager",
+          "commentThreadKey": "caer-ysgellfor-warenlager",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/warenlager.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "person--family-tree--angharad-spouse-ysgellfor",
+            "caer-ysgellfor-briallen",
+            "caer-ysgellfor-tegid"
+          ],
+          "sessionIntro": "<p>Obst und Gemüse stehen luftig in Kisten. Briallen weist Tegid mit dem Wildbret zur kühlen Kammer und mit den Fellen zum trockenen Abteil. Angharad stellt die ältere Ware zur Tür, damit sie auf die erste Fuhre nach Gwynthor kommt.</p><p><strong>Hier anzutreffen</strong> Angharad, Briallen, Tegid.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Sammel- und Umschlaghof · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Wagenremise",
+          "commentThreadKey": "caer-ysgellfor-remise",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/remise.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "person--haus-ysgellfor--iorwerth-ysgellfor",
+            "caer-ysgellfor-briallen",
+            "caer-ysgellfor-celyn"
+          ],
+          "sessionIntro": "<p>Iorwerth stellt die Fracht in Ladereihenfolge unter das Remisendach. Zwei Fuhrleute rollen ihre leeren Wagen heran. Briallen lässt das Verladen für einen Augenblick warten, während Celyn am rechten Hinterrad nach der lockeren Nabe schaut.</p><p><strong>Hier anzutreffen</strong> Iorwerth Ysgellfor, Briallen, Celyn.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Sammel- und Umschlaghof · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/rhufan-maesren.json",
+  "character": {
+    "name": "Rhufan Maesren",
+    "title": "Packen und Lager",
+    "fraktion": "Familie Maesren",
+    "role": "Packen und Lager",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Caer Ysgellfor · Bannkreis Gwynthor",
+    "origin": "Rheunwaith · Cenyr",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "44 Jahre. Anwens jüngerer Bruder ist ledig. Er nimmt Waren an, packt die Einkäufe und hält das Lager in Ordnung.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T00:00:00.000Z",
+    "updatedAt": "2026-11-28T00:00:00.000Z",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhufan-maesren.webp",
+    "emotes": [],
+    "emotesOverride": false,
+    "imageSetSchemaVersion": 0,
+    "imageSets": [],
+    "activeImageSetId": "",
+    "imageSetsOverride": false,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-maesren--rhufan-maesren"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-maesren--rhufan-maesren",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1696",
+      "death": "",
+      "houseId": "house-maesren",
+      "houseName": "Familie Maesren",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-maesren",
+          "personId": "rhufan-maesren",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T00:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-maesren&mode=view&person=rhufan-maesren",
+          "fingerprint": "{\"name\":\"Rhufan Maesren\",\"title\":\"Packen und Lager\",\"birth\":\"1696\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-maesren\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhufan-maesren.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"maelren-maesren\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-maesren--maelren-maesren\",\"name\":\"Maelren Maesren\"},{\"personId\":\"spouse-maelren-maesren\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--family-tree--spouse-maelren-maesren\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "maelren-maesren",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-maesren--maelren-maesren",
+            "name": "Maelren Maesren"
+          },
+          {
+            "personId": "spouse-maelren-maesren",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--family-tree--spouse-maelren-maesren",
+            "name": "Unbekannte Ehefrau"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--haus-maesren--rhufan-maesren",
+    "race": "Mensch",
+    "age": 44
+  }
+}

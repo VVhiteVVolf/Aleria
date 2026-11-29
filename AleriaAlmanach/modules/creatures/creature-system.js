@@ -51,7 +51,7 @@ import {
   CREATURE_LEVEL_GUIDELINES,
   getBuiltinCreatureTemplates,
   isBuiltinCreatureId
-} from './creature-catalog.js?v=20261121-ysabel-companions-v1';
+} from './creature-catalog.js?v=20261128-ysgellfor-hunde-v1';
 import { getBestiaryEncounterCard } from './catalog/bestiary-encounter-cards.js';
 import { getCreatureClassification } from './creature-classification.js?v=20261013-draig-breeds-v2';
 import { renderCreatureGroups } from './creature-library-view.js?v=20261011-creature-groups-v1';

@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/tegid.json",
+  "character": {
+    "id": "caer-ysgellfor-tegid",
+    "name": "Tegid",
+    "title": "Jäger und Lieferant",
+    "role": "Jäger und Lieferant",
+    "gender": "männlich",
+    "age": 39,
+    "birth": "1701",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/tegid.webp",
+    "bio": "Tegid liefert gelegentlich Wildbret und Felle zur Waage. Bei kleineren Fuhren hilft er beim Tragen. Er arbeitet für eigene Rechnung und kennt die Wege zu den verstreuten Höfen.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-tegid"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-tegid",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Tegid",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Tegid"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "39 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Jäger und Lieferant"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Vorratshof und Speicher"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/tegid.webp",
+        "biographyTitle": "Jäger und Lieferant",
+        "biographyText": "<p>Tegid liefert gelegentlich Wildbret und Felle zur Waage. Bei kleineren Fuhren hilft er beim Tragen. Er arbeitet für eigene Rechnung und kennt die Wege zu den verstreuten Höfen.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Vorratshof und Speicher",
+            "text": "Waage, Zwischenlager und Wagenremise innerhalb der Befestigung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof"
+          }
+        ]
+      }
+    }
+  }
+}

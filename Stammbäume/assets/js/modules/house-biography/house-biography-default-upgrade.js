@@ -5,6 +5,7 @@ import { HOUSE_BIOGRAPHY_DEFAULT_CATALOG } from './house-biography-default-catal
 const REPLACED_DEFAULTS = Object.freeze({
   // Draig revision 8: full biography, replaced by the requested short overview.
   'haus-draig': ['13197:966c96ad:860ab92b', '13211:8bc11338:f9fd47ae'],
+  'haus-ysgellfor': ['2552:b60102d9:ab1c87db'],
 });
 
 export function houseBiographyDefaultUpgrade(registered, local) {

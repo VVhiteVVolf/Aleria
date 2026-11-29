@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-29T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/rhunedd.json",
+  "character": {
+    "id": "caer-ysgellfor-rhunedd",
+    "name": "Rhunedd Gwenithen",
+    "title": "Mitinhaber und Schankwirt",
+    "role": "Mitinhaber und Schankwirt",
+    "gender": "männlich",
+    "age": 36,
+    "birth": "1704",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/Stammbäume/assets/images/placeholders/male.png",
+    "bio": "Rhunedd führt abends den Ausschank und nimmt Ankommende an der Tür in Empfang. Er hält das Gästebuch, weist die Schlafplätze zu und übernimmt die Stallrunde, wenn Ifan seinen freien Tag hat.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-rhunedd"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-rhunedd",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Rhunedd Gwenithen",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Rhunedd Gwenithen"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "36 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Mitinhaber und Schankwirt"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Zur Ährengarbe"
+        }
+      ],
+      "biography": {
+        "portrait": "/Stammbäume/assets/images/placeholders/male.png",
+        "biographyTitle": "Mitinhaber und Schankwirt",
+        "biographyText": "<p>Rhunedd führt abends den Ausschank und nimmt Ankommende an der Tür in Empfang. Er hält das Gästebuch, weist die Schlafplätze zu und übernimmt die Stallrunde, wenn Ifan seinen freien Tag hat.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Zur Ährengarbe",
+            "text": "Die Straßenherberge der Gwenithen mit Schankstube, Gästekammer und kleinem Stallhof",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-herberge"
+          }
+        ]
+      }
+    }
+  }
+}

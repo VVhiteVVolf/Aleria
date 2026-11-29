@@ -45,7 +45,7 @@ const gwynthorFamilyInputs = [
 const economySourceInputs = [
   'economy-calculator', 'economy-pricing', 'item-register', 'trade-catalog', 'gwynthor-geography',
   'kleiner-durst', 'krumme-kanne', 'letzte-rast', 'goettliche-eleganz', 'zum-honigtoertchen',
-  'pendrwn-general-store', 'gwynthor-bathhouse', 'gestiefelte-muschi',
+  'pendrwn-general-store', 'gwynthor-bathhouse', 'gestiefelte-muschi', 'caer-ysgellfor',
   'letzter-heller', 'gofrann-schmiede', 'klingende-krone', 'lachende-nixe',
   'gortach-brauerei', 'brewer-guilds', 'gwregysdu-harbor', 'windreiter', 'rotes-tor', 'arkaneum', 'gwynthor-heime', 'loer-hofjuwelier'
 ].map(feature => `AleriaAlmanach/modules/${feature}/`);
@@ -698,6 +698,32 @@ export const SITE_BUILD_TASKS = [
       testCommand(almanach('gwynthor-landfamilien'), almanach('gwynthor-landfamilien-integration'), almanach('gwynthor-landfamilien-characters'), 'Stammbäume/tests/gwynthor-landfamilien.test.mjs')]
   },
   {
+    id: 'caer-ysgellfor', label: 'Caer Ysgellfor location map, eight archive modules, families and local merchants',
+    inputs: ['Karten/modules/caer-ysgellfor/', 'Karten/tools/build-caer-ysgellfor-map.mjs',
+      'Karten/tools/generated-map-output.mjs', 'Karten/karten.registry.js',
+      'Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/',
+      'Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/data.json',
+      'Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/fleischsammler-localities.source.json',
+      'AleriaAlmanach/modules/caer-ysgellfor/', 'AleriaAlmanach/assets/caer-ysgellfor/',
+      'AleriaAlmanach/modules/family-directory/', 'Charakter Archiv Exporte/Module/Caer Ysgellfor/',
+      'AleriaAlmanach/scripts/build-caer-ysgellfor.mjs', 'AleriaAlmanach/scripts/build-caer-ysgellfor-characters.mjs',
+      'AleriaAlmanach/scripts/build-maesren-characters.mjs', 'Stammbäume/assets/js/data/',
+      'AleriaAlmanach/AleriaAlmanach.html', almanach('caer-ysgellfor'), almanach('caer-ysgellfor-trade'),
+      'AleriaAlmanach/modules/creatures/catalog/ysgellfor-animals.js', 'AleriaAlmanach/modules/creatures/creature-catalog.js',
+      'AleriaAlmanach/modules/creatures/creature-system.js', almanach('caer-ysgellfor-animals'),
+      'Charakter Archiv Exporte/Caer Ysgellfor/', 'CharakterDatenbank/lib/',
+      'CharakterDatenbank/scripts/import-authored-characters.mjs', 'CharakterDatenbank/records/familien/haus-ysgellfor/',
+      'CharakterDatenbank/records/familien/haus-gwenithen/',
+      'CharakterDatenbank/records/orte/gwynthor/', 'CharakterDatenbank/registry.json',
+      'CharakterDatenbank/generated/characters.snapshot.json', 'CharakterDatenbank/generated/sync-report.json',
+      'Stammbäume/assets/js/data/gwynthor-fleischsammler/ysgellfor-family.js'],
+    commands: [['Karten/tools/build-caer-ysgellfor-map.mjs', '--check'],
+      ['AleriaAlmanach/scripts/build-caer-ysgellfor.mjs', '--check'],
+      ['AleriaAlmanach/scripts/build-caer-ysgellfor-characters.mjs', '--check'],
+      ['AleriaAlmanach/scripts/build-maesren-characters.mjs', '--check'],
+      testCommand(almanach('caer-ysgellfor'), almanach('caer-ysgellfor-trade'), almanach('caer-ysgellfor-animals'))]
+  },
+  {
     id: 'inventory-documents', label: 'Readable inventory books, facing pages, shared instance notes and the reviewed investigation report',
     inputs: ['AleriaAlmanach/modules/inventory-documents/', 'AleriaAlmanach/modules/fleischsammler-report/',
       'AleriaAlmanach/modules/character-inventory/', 'AleriaAlmanach/modules/item-builder/', 'AleriaAlmanach/modules/item-definitions/',
@@ -796,6 +822,7 @@ export const SITE_BUILD_TASKS = [
       'AleriaAlmanach/tests/economy-calculator.test.mjs', 'AleriaAlmanach/tests/economy-price-review.test.mjs', 'AleriaAlmanach/AleriaAlmanach.html',
       "AleriaAlmanach/scripts/check-module-template-assets.js",
       "AleriaAlmanach/scripts/check-module-template-roundtrip.js",
+      "AleriaAlmanach/modules/family-directory/",
       "AleriaAlmanach/modules/language/",
       "AleriaAlmanach/modules/name-list/",
       "AleriaAlmanach/modules/script-table/",
@@ -813,6 +840,7 @@ export const SITE_BUILD_TASKS = [
     inputs: ['Gameplay Guide/', 'CharakterDatenbank/generated/characters.snapshot.json',
       'AleriaAlmanach/modules/einion-biography/', 'AleriaAlmanach/modules/rheinallt-biography/',
       'AleriaAlmanach/modules/ysabel-biography/',
+      'AleriaAlmanach/modules/caer-ysgellfor/ysgellfor-animals.mjs',
       'AleriaAlmanach/modules/patrick-biographies/', 'AleriaAlmanach/modules/character-genealogy/',
       'AleriaAlmanach/modules/gawain-duncan/gawain-public-biography.mjs',
       'AleriaAlmanach/modules/fleischsammler-argall/household.mjs',

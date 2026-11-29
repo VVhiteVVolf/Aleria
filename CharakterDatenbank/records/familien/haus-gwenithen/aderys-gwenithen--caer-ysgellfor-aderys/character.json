@@ -1,0 +1,289 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--caer-ysgellfor-aderys",
+  "slug": "aderys-gwenithen",
+  "identity": {
+    "name": "Aderys Gwenithen",
+    "aliases": [],
+    "worldPersonId": "caer-ysgellfor-aderys"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-gwenithen",
+      "label": "Familie Gwenithen"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-gwenithen",
+        "familyTitle": "Familie Gwenithen",
+        "personId": "aderys-gwenithen",
+        "worldPersonId": "caer-ysgellfor-aderys",
+        "houseId": "house-gwenithen",
+        "houseName": "Familie Gwenithen",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "../Stammbäume/Stammbaum.html?family=haus-gwenithen&mode=view&person=aderys-gwenithen",
+        "fingerprint": "{\"name\":\"Aderys Gwenithen\",\"title\":\"Vorrats- und Wäscheführung\",\"birth\":\"1670\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-gwenithen\",\"portrait\":\"\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"haus-gwenithen-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gwenithen--haus-gwenithen-gruender\",\"name\":\"Unbekannter Gründer\"},{\"personId\":\"haus-gwenithen-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gwenithen--haus-gwenithen-gruenderin\",\"name\":\"Unbekannte Gründerin\"}],\"partners\":[{\"personId\":\"vater-gwenithen\",\"type\":\"marriage\",\"status\":\"widowed\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gwenithen--vater-gwenithen\",\"name\":\"Unbekannter Vater\"}],\"children\":[{\"personId\":\"sioned-gwenithen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sioned\",\"name\":\"Sioned Gwenithen\"},{\"personId\":\"rhunedd-gwenithen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-rhunedd\",\"name\":\"Rhunedd Gwenithen\"}]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "caer-ysgellfor-aderys",
+      "documentIds": [
+        "caer-ysgellfor-aderys"
+      ],
+      "documents": [
+        {
+          "documentId": "caer-ysgellfor-aderys",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-gwenithen",
+        "personId": "aderys-gwenithen",
+        "worldPersonId": "caer-ysgellfor-aderys",
+        "url": "../Stammbäume/Stammbaum.html?family=haus-gwenithen&mode=view&person=aderys-gwenithen"
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Caer Ysgellfor/aderys.json",
+    "sourceExportedAt": "2026-11-29T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "caer-ysgellfor-aderys"
+    ],
+    "contentHash": "4cd42ea5038f127cb2a51697ec8afa7d085be7da43e46dfab446ce6c9a6b50af"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "caer-ysgellfor"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "caer-ysgellfor-aderys",
+        "name": "Aderys Gwenithen",
+        "title": "Vorrats- und Wäscheführung",
+        "role": "Vorrats- und Wäscheführung",
+        "gender": "weiblich",
+        "age": 70,
+        "birth": "1670",
+        "race": "Mensch",
+        "origin": "Rheunwaith · Cenyr",
+        "currentLocation": "Caer Ysgellfor",
+        "portrait": "/Stammbäume/assets/images/placeholders/female.png",
+        "bio": "Aderys ist die verwitwete Mutter von Sioned und Rhunedd. Sie führt die Keller- und Kammerbestände, teilt saubere Wäsche aus und passt auf den Warmhaltetopf auf, wenn Sioned eine Lieferung annimmt.",
+        "archived": false,
+        "identity": {
+          "worldPersonId": "caer-ysgellfor-aderys"
+        },
+        "genealogy": {
+          "worldPersonId": "caer-ysgellfor-aderys",
+          "sources": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Aderys Gwenithen",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Aderys Gwenithen"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "70 Jahre"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Vorrats- und Wäscheführung"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Zur Ährengarbe"
+            }
+          ],
+          "biography": {
+            "portrait": "/Stammbäume/assets/images/placeholders/female.png",
+            "biographyTitle": "Vorrats- und Wäscheführung",
+            "biographyText": "<p>Aderys ist die verwitwete Mutter von Sioned und Rhunedd. Sie führt die Keller- und Kammerbestände, teilt saubere Wäsche aus und passt auf den Warmhaltetopf auf, wenn Sioned eine Lieferung annimmt.</p>",
+            "documentsTitle": "Arbeitsort",
+            "documents": [
+              {
+                "title": "Zur Ährengarbe",
+                "text": "Die Straßenherberge der Gwenithen mit Schankstube, Gästekammer und kleinem Stallhof",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-herberge"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "caer-ysgellfor-aderys",
+    "name": "Aderys Gwenithen",
+    "title": "Vorrats- und Wäscheführung",
+    "role": "Vorrats- und Wäscheführung",
+    "gender": "weiblich",
+    "age": 70,
+    "birth": "1670",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/Stammbäume/assets/images/placeholders/female.png",
+    "bio": "Aderys ist die verwitwete Mutter von Sioned und Rhunedd. Sie führt die Keller- und Kammerbestände, teilt saubere Wäsche aus und passt auf den Warmhaltetopf auf, wenn Sioned eine Lieferung annimmt.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-aderys"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-aderys",
+      "sources": [
+        {
+          "familyId": "haus-gwenithen",
+          "personId": "aderys-gwenithen",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-29T00:00:00.000Z",
+          "lastSyncedAt": "2026-11-29T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-gwenithen&mode=view&person=aderys-gwenithen",
+          "fingerprint": "{\"name\":\"Aderys Gwenithen\",\"title\":\"Vorrats- und Wäscheführung\",\"birth\":\"1670\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-gwenithen\",\"portrait\":\"\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"haus-gwenithen-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gwenithen--haus-gwenithen-gruender\",\"name\":\"Unbekannter Gründer\"},{\"personId\":\"haus-gwenithen-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-gwenithen--haus-gwenithen-gruenderin\",\"name\":\"Unbekannte Gründerin\"}],\"partners\":[{\"personId\":\"vater-gwenithen\",\"type\":\"marriage\",\"status\":\"widowed\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gwenithen--vater-gwenithen\",\"name\":\"Unbekannter Vater\"}],\"children\":[{\"personId\":\"sioned-gwenithen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sioned\",\"name\":\"Sioned Gwenithen\"},{\"personId\":\"rhunedd-gwenithen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-rhunedd\",\"name\":\"Rhunedd Gwenithen\"}]}}"
+        }
+      ],
+      "sex": "female",
+      "status": "alive",
+      "birth": "1670",
+      "death": "",
+      "houseId": "house-gwenithen",
+      "houseName": "Familie Gwenithen",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "haus-gwenithen-gruender",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gwenithen--haus-gwenithen-gruender",
+            "name": "Unbekannter Gründer"
+          },
+          {
+            "personId": "haus-gwenithen-gruenderin",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-gwenithen--haus-gwenithen-gruenderin",
+            "name": "Unbekannte Gründerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "vater-gwenithen",
+            "type": "marriage",
+            "status": "widowed",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-gwenithen--vater-gwenithen",
+            "name": "Unbekannter Vater"
+          }
+        ],
+        "children": [
+          {
+            "personId": "sioned-gwenithen",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-sioned",
+            "name": "Sioned Gwenithen"
+          },
+          {
+            "personId": "rhunedd-gwenithen",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-rhunedd",
+            "name": "Rhunedd Gwenithen"
+          }
+        ]
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Aderys Gwenithen",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Aderys Gwenithen"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "70 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Vorrats- und Wäscheführung"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Zur Ährengarbe"
+        }
+      ],
+      "biography": {
+        "portrait": "/Stammbäume/assets/images/placeholders/female.png",
+        "biographyTitle": "Vorrats- und Wäscheführung",
+        "biographyText": "<p>Aderys ist die verwitwete Mutter von Sioned und Rhunedd. Sie führt die Keller- und Kammerbestände, teilt saubere Wäsche aus und passt auf den Warmhaltetopf auf, wenn Sioned eine Lieferung annimmt.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Zur Ährengarbe",
+            "text": "Die Straßenherberge der Gwenithen mit Schankstube, Gästekammer und kleinem Stallhof",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-herberge"
+          }
+        ]
+      }
+    },
+    "aliases": [],
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor"
+  }
+}

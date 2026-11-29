@@ -1,0 +1,69 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/talyfer-gwyllach.json",
+  "character": {
+    "id": "person--haus-gwyllach--talyfer-gwyllach",
+    "name": "Talyfer Gwyllach",
+    "title": "Örtlicher Ermittler",
+    "role": "Örtlicher Ermittler",
+    "race": "Mensch",
+    "age": 22,
+    "portrait": "/Stammbäume/assets/images/portraits/haus-gwyllach/talyfer-gwyllach-v2.webp",
+    "bio": "Talyfer ermittelt in örtlichen Fällen im Auftrag von Hauptmann Rhydric Argall. Er nimmt Anliegen aus dem Burgbereich entgegen und legt seine Berichte Rhydric direkt vor. Seine fachliche Bindung an die Gwyllach bleibt bestehen.",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor · Bannkreis Gwynthor",
+    "identity": {
+      "worldPersonId": "person--haus-gwyllach--talyfer-gwyllach"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-gwyllach--talyfer-gwyllach",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1718",
+      "death": "",
+      "houseId": "house-gwyllach",
+      "houseName": "Haus Gwyllach",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-gwyllach",
+          "personId": "talyfer-gwyllach",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T00:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-gwyllach&mode=view&person=talyfer-gwyllach",
+          "fingerprint": "{\"name\":\"Talyfer Gwyllach\",\"title\":\"\",\"birth\":\"1718\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-gwyllach\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-gwyllach/talyfer-gwyllach.jpg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"meredydd-gwyllach\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gwyllach--meredydd-gwyllach\",\"name\":\"Meredydd Gwyllach\"},{\"personId\":\"unknown-meredydd-spouse\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--unknown-meredydd-spouse\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "meredydd-gwyllach",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-gwyllach--meredydd-gwyllach",
+            "name": "Meredydd Gwyllach"
+          },
+          {
+            "personId": "unknown-meredydd-spouse",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--unknown-meredydd-spouse",
+            "name": "Unbekannte Ehefrau"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "archived": false
+  }
+}

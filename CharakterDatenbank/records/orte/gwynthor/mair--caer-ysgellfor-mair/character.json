@@ -1,0 +1,208 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--caer-ysgellfor-mair",
+  "slug": "mair",
+  "identity": {
+    "name": "Mair",
+    "aliases": [],
+    "worldPersonId": "caer-ysgellfor-mair"
+  },
+  "classification": {
+    "primary": {
+      "kind": "place",
+      "id": "gwynthor",
+      "label": "Gwynthor",
+      "source": "archive-tab"
+    },
+    "familyStatus": "pending",
+    "families": [],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "caer-ysgellfor-mair",
+      "documentIds": [
+        "caer-ysgellfor-mair"
+      ],
+      "documents": [
+        {
+          "documentId": "caer-ysgellfor-mair",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Caer Ysgellfor/mair.json",
+    "sourceExportedAt": "2026-11-28T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "caer-ysgellfor-mair"
+    ],
+    "contentHash": "4e37e913bf1773d699d93a75a04a9d37bf3a4e5382d1adaa554bf1e37f265d02"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "caer-ysgellfor"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "caer-ysgellfor-mair",
+        "name": "Mair",
+        "title": "Bäuerin am Ackerhof",
+        "role": "Bäuerin am Ackerhof",
+        "gender": "weiblich",
+        "age": 46,
+        "birth": "1694",
+        "race": "Mensch",
+        "origin": "Rheunwaith · Cenyr",
+        "currentLocation": "Caer Ysgellfor",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/mair.webp",
+        "bio": "Mair bewirtschaftet die Beete und schmalen Ackerstücke am Rand des Ortes. Bei der Abgabe rechnet sie nach tatsächlichem Ertrag und hält den Hofbedarf von der lieferbaren Ernte getrennt.",
+        "archived": false,
+        "identity": {
+          "worldPersonId": "caer-ysgellfor-mair"
+        },
+        "genealogy": {
+          "worldPersonId": "caer-ysgellfor-mair",
+          "sources": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Mair",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Mair"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "46 Jahre"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Bäuerin am Ackerhof"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Ackerhof bei den Feldern"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/mair.webp",
+            "biographyTitle": "Bäuerin am Ackerhof",
+            "biographyText": "<p>Mair bewirtschaftet die Beete und schmalen Ackerstücke am Rand des Ortes. Bei der Abgabe rechnet sie nach tatsächlichem Ertrag und hält den Hofbedarf von der lieferbaren Ernte getrennt.</p>",
+            "documentsTitle": "Arbeitsort",
+            "documents": [
+              {
+                "title": "Ackerhof bei den Feldern",
+                "text": "Getreidestreifen, Gemüsebeete und Obst am Rand des Ortes",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-ackerhof"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "caer-ysgellfor-mair",
+    "name": "Mair",
+    "title": "Bäuerin am Ackerhof",
+    "role": "Bäuerin am Ackerhof",
+    "gender": "weiblich",
+    "age": 46,
+    "birth": "1694",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/mair.webp",
+    "bio": "Mair bewirtschaftet die Beete und schmalen Ackerstücke am Rand des Ortes. Bei der Abgabe rechnet sie nach tatsächlichem Ertrag und hält den Hofbedarf von der lieferbaren Ernte getrennt.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-mair"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-mair",
+      "sources": [],
+      "sex": "",
+      "status": "",
+      "birth": "",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "",
+      "portraitPlaceholder": "",
+      "tags": [],
+      "relationships": {
+        "parents": [],
+        "partners": [],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Mair",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Mair"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "46 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Bäuerin am Ackerhof"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Ackerhof bei den Feldern"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/mair.webp",
+        "biographyTitle": "Bäuerin am Ackerhof",
+        "biographyText": "<p>Mair bewirtschaftet die Beete und schmalen Ackerstücke am Rand des Ortes. Bei der Abgabe rechnet sie nach tatsächlichem Ertrag und hält den Hofbedarf von der lieferbaren Ernte getrennt.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Ackerhof bei den Feldern",
+            "text": "Getreidestreifen, Gemüsebeete und Obst am Rand des Ortes",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-ackerhof"
+          }
+        ]
+      }
+    },
+    "aliases": []
+  }
+}

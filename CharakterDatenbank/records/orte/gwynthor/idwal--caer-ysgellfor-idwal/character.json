@@ -1,0 +1,208 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--caer-ysgellfor-idwal",
+  "slug": "idwal",
+  "identity": {
+    "name": "Idwal",
+    "aliases": [],
+    "worldPersonId": "caer-ysgellfor-idwal"
+  },
+  "classification": {
+    "primary": {
+      "kind": "place",
+      "id": "gwynthor",
+      "label": "Gwynthor",
+      "source": "archive-tab"
+    },
+    "familyStatus": "pending",
+    "families": [],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "caer-ysgellfor-idwal",
+      "documentIds": [
+        "caer-ysgellfor-idwal"
+      ],
+      "documents": [
+        {
+          "documentId": "caer-ysgellfor-idwal",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Caer Ysgellfor/idwal.json",
+    "sourceExportedAt": "2026-11-28T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "caer-ysgellfor-idwal"
+    ],
+    "contentHash": "7c055a789b3ddc0d0b9621d376471fa59883eef13a77d6c7c68d22f4ab53e42e"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "caer-ysgellfor"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "caer-ysgellfor-idwal",
+        "name": "Idwal",
+        "title": "Torwächter",
+        "role": "Torwächter",
+        "gender": "männlich",
+        "age": 27,
+        "birth": "1713",
+        "race": "Mensch",
+        "origin": "Rheunwaith · Cenyr",
+        "currentLocation": "Caer Ysgellfor",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/idwal.webp",
+        "bio": "Idwal begegnet an der östlichen Station vor allem den ankommenden Fuhren. Bei unklaren Papieren holt er Gwenonwy hinzu. Den pünktlichsten Fuhrleuten kennt er die Rufnamen ihrer Zugtiere.",
+        "archived": false,
+        "identity": {
+          "worldPersonId": "caer-ysgellfor-idwal"
+        },
+        "genealogy": {
+          "worldPersonId": "caer-ysgellfor-idwal",
+          "sources": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Idwal",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Idwal"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "27 Jahre"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Torwächter"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Caer Ysgellfor"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/idwal.webp",
+            "biographyTitle": "Torwächter",
+            "biographyText": "<p>Idwal begegnet an der östlichen Station vor allem den ankommenden Fuhren. Bei unklaren Papieren holt er Gwenonwy hinzu. Den pünktlichsten Fuhrleuten kennt er die Rufnamen ihrer Zugtiere.</p>",
+            "documentsTitle": "Arbeitsort",
+            "documents": [
+              {
+                "title": "Caer Ysgellfor",
+                "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "caer-ysgellfor-idwal",
+    "name": "Idwal",
+    "title": "Torwächter",
+    "role": "Torwächter",
+    "gender": "männlich",
+    "age": 27,
+    "birth": "1713",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/idwal.webp",
+    "bio": "Idwal begegnet an der östlichen Station vor allem den ankommenden Fuhren. Bei unklaren Papieren holt er Gwenonwy hinzu. Den pünktlichsten Fuhrleuten kennt er die Rufnamen ihrer Zugtiere.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-idwal"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-idwal",
+      "sources": [],
+      "sex": "",
+      "status": "",
+      "birth": "",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "",
+      "portraitPlaceholder": "",
+      "tags": [],
+      "relationships": {
+        "parents": [],
+        "partners": [],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Idwal",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Idwal"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "27 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Torwächter"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Caer Ysgellfor"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/idwal.webp",
+        "biographyTitle": "Torwächter",
+        "biographyText": "<p>Idwal begegnet an der östlichen Station vor allem den ankommenden Fuhren. Bei unklaren Papieren holt er Gwenonwy hinzu. Den pünktlichsten Fuhrleuten kennt er die Rufnamen ihrer Zugtiere.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Caer Ysgellfor",
+            "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+          }
+        ]
+      }
+    },
+    "aliases": []
+  }
+}

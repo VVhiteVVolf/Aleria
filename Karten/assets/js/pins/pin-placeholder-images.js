@@ -75,10 +75,16 @@
 
   function resolve(pin = {}, category = {}){
     const explicitSource = String(pin.img || '').trim();
-    const isPlaceholder = !isMap(explicitSource);
+    const mapImage = isMap(explicitSource);
+    // Only the current map's static configuration can approve a scene image
+    // for a specific pin. Pin data and editor inputs cannot add approvals.
+    const scenes = root.KARTO_CONFIG?.pinSceneImages;
+    const sceneImage = explicitSource.startsWith('/AleriaAlmanach/assets/')
+      && scenes && Object.hasOwn(scenes, pin.id) && scenes[pin.id] === explicitSource;
+    const isPlaceholder = !mapImage && !sceneImage;
     return {
       src: isPlaceholder ? select(pin, category) : explicitSource,
-      link: isPlaceholder ? '' : String(pin.imgLink || '').trim(),
+      link: mapImage ? String(pin.imgLink || '').trim() : '',
       isPlaceholder,
     };
   }

@@ -9,6 +9,7 @@ import { loadPublicCenyrCoverageInputs, auditCenyrHouseCoverage } from '../modul
 import { runCenyrCoverageCli } from '../scripts/check-cenyr-house-coverage.mjs';
 import { reconcileFamilyWithProjectOrigin } from '../../Stammbäume/assets/js/modules/family-sync/project-origin-reconciliation.js';
 import { createRuralFamilyCoverageProfile } from '../modules/house-coverage/rural-family-profile.mjs';
+import { GWENITHEN_LOCALITY } from '../../Stammbäume/assets/js/data/caer-ysgellfor/gwenithen-family.js';
 import { FLEISCHSAMMLER_FAMILIES_INDEX } from '../../Stammbäume/assets/js/data/gwynthor-fleischsammler/localities.mjs';
 import { renderHouseBiographyHeader } from '../../Stammbäume/assets/js/modules/house-biography/house-biography-renderer.js';
 
@@ -81,20 +82,20 @@ test('actual house frames, family-profile links and supported biography return l
   }
 });
 
-test('five source-owned rural profiles and three expanded houses retain their biographies and actual local art', () => {
+test('six source-owned rural profiles and three expanded houses retain their biographies and actual local art', () => {
   const expandedIds = new Set(['haus-tirfelyn', 'haus-helfaen', 'haus-marchwern']);
-  const ruralLocalities = FLEISCHSAMMLER_FAMILIES_INDEX.filter(row => !expandedIds.has(row.familyId));
+  const ruralLocalities = [...FLEISCHSAMMLER_FAMILIES_INDEX.filter(row => !expandedIds.has(row.familyId)), GWENITHEN_LOCALITY];
   const profiles = report.records.filter(record => record.existingPage.kind === 'family-record');
   assert.deepEqual(profiles.map(record => record.stableId).sort(), ruralLocalities.map(row => row.familyId).sort());
-  assert.equal(report.summary.familyProfiles, 5);
-  assert.equal(ruralLocalities.length, 5);
+  assert.equal(report.summary.familyProfiles, 6);
+  assert.equal(ruralLocalities.length, 6);
   for (const locality of ruralLocalities) {
     const source = input.projectById.get(locality.familyId);
     const profile = createRuralFamilyCoverageProfile(source, source.family.extensions.houseBiographyModule);
     const row = profiles.find(record => record.stableId === locality.familyId);
     assert.equal(row.existingAuthoring.contentPath, profile.sourcePath);
     assert.ok(fs.statSync(new URL(profile.sourcePath, root)).isFile());
-    assert.equal(row.boundProfileImagePath, 'Stammbäume/' + locality.emblem);
+    assert.equal(row.boundProfileImagePath, locality.emblem.startsWith('/') ? locality.emblem.slice(1) : 'Stammbäume/' + locality.emblem);
     assert.equal(row.profileImageRole, 'family-crest');
     assert.equal(row.boundPageScenePath, '', 'No uncommissioned scene or warrior figure');
     assert.equal(row.availableOriginalArt, false);
@@ -105,7 +106,7 @@ test('five source-owned rural profiles and three expanded houses retain their bi
     assert.ok(header.includes(locality.emblem));
   }
   // These three households now own commissioned house pages and portraits.
-  // Their expansion must not remove coverage from the five source-only profiles.
+  // Their expansion must not remove coverage from the six source-only profiles.
   for (const locality of FLEISCHSAMMLER_FAMILIES_INDEX.filter(row => expandedIds.has(row.familyId))) {
     const row = report.records.find(record => record.stableId === locality.familyId);
     const family = input.projectById.get(locality.familyId).family;

@@ -1,0 +1,208 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--caer-ysgellfor-cefin",
+  "slug": "cefin",
+  "identity": {
+    "name": "Cefin",
+    "aliases": [],
+    "worldPersonId": "caer-ysgellfor-cefin"
+  },
+  "classification": {
+    "primary": {
+      "kind": "place",
+      "id": "gwynthor",
+      "label": "Gwynthor",
+      "source": "archive-tab"
+    },
+    "familyStatus": "pending",
+    "families": [],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "caer-ysgellfor-cefin",
+      "documentIds": [
+        "caer-ysgellfor-cefin"
+      ],
+      "documents": [
+        {
+          "documentId": "caer-ysgellfor-cefin",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Caer Ysgellfor/cefin.json",
+    "sourceExportedAt": "2026-11-28T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "caer-ysgellfor-cefin"
+    ],
+    "contentHash": "85b2192693e7a01b32397bb256c409c27d0ee22c504e90ae8affbbdd5ac755ea"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "caer-ysgellfor"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "caer-ysgellfor-cefin",
+        "name": "Cefin",
+        "title": "Waffenmeister der Burg",
+        "role": "Waffenmeister der Burg",
+        "gender": "männlich",
+        "age": 47,
+        "birth": "1693",
+        "race": "Mensch",
+        "origin": "Rheunwaith · Cenyr",
+        "currentLocation": "Caer Ysgellfor",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/cefin.webp",
+        "bio": "Cefin stammt aus Cenyr. Er führt Bestand und Ausgabe des Dienstgeräts und hat die sechs Waffenknechte unter sich. In der Wachunterkunft nimmt er Schäden und Fehlbestände entgegen.",
+        "archived": false,
+        "identity": {
+          "worldPersonId": "caer-ysgellfor-cefin"
+        },
+        "genealogy": {
+          "worldPersonId": "caer-ysgellfor-cefin",
+          "sources": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Cefin",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Cefin"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "47 Jahre"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Waffenmeister der Burg"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Caer Ysgellfor"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/cefin.webp",
+            "biographyTitle": "Waffenmeister der Burg",
+            "biographyText": "<p>Cefin stammt aus Cenyr. Er führt Bestand und Ausgabe des Dienstgeräts und hat die sechs Waffenknechte unter sich. In der Wachunterkunft nimmt er Schäden und Fehlbestände entgegen.</p>",
+            "documentsTitle": "Arbeitsort",
+            "documents": [
+              {
+                "title": "Caer Ysgellfor",
+                "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "caer-ysgellfor-cefin",
+    "name": "Cefin",
+    "title": "Waffenmeister der Burg",
+    "role": "Waffenmeister der Burg",
+    "gender": "männlich",
+    "age": 47,
+    "birth": "1693",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/cefin.webp",
+    "bio": "Cefin stammt aus Cenyr. Er führt Bestand und Ausgabe des Dienstgeräts und hat die sechs Waffenknechte unter sich. In der Wachunterkunft nimmt er Schäden und Fehlbestände entgegen.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-cefin"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-cefin",
+      "sources": [],
+      "sex": "",
+      "status": "",
+      "birth": "",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "",
+      "portraitPlaceholder": "",
+      "tags": [],
+      "relationships": {
+        "parents": [],
+        "partners": [],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Cefin",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Cefin"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "47 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Waffenmeister der Burg"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Caer Ysgellfor"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/cefin.webp",
+        "biographyTitle": "Waffenmeister der Burg",
+        "biographyText": "<p>Cefin stammt aus Cenyr. Er führt Bestand und Ausgabe des Dienstgeräts und hat die sechs Waffenknechte unter sich. In der Wachunterkunft nimmt er Schäden und Fehlbestände entgegen.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Caer Ysgellfor",
+            "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+          }
+        ]
+      }
+    },
+    "aliases": []
+  }
+}

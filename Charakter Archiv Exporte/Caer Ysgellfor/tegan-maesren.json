@@ -1,0 +1,87 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/tegan-maesren.json",
+  "character": {
+    "name": "Tegan Maesren",
+    "title": "Theke und Warenlisten",
+    "fraktion": "Familie Maesren",
+    "role": "Theke und Warenlisten",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Caer Ysgellfor · Bannkreis Gwynthor",
+    "origin": "Rheunwaith · Cenyr",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "20 Jahre. Anwens Tochter arbeitet an der Theke, führt die Warenlisten und bereitet vorbestellte Einkäufe vor.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T00:00:00.000Z",
+    "updatedAt": "2026-11-28T00:00:00.000Z",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/tegan-maesren.webp",
+    "emotes": [],
+    "emotesOverride": false,
+    "imageSetSchemaVersion": 0,
+    "imageSets": [],
+    "activeImageSetId": "",
+    "imageSetsOverride": false,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-maesren--tegan-maesren"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-maesren--tegan-maesren",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1720",
+      "death": "",
+      "houseId": "house-maesren",
+      "houseName": "Familie Maesren",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-maesren",
+          "personId": "tegan-maesren",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T00:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-maesren&mode=view&person=tegan-maesren",
+          "fingerprint": "{\"name\":\"Tegan Maesren\",\"title\":\"Theke und Warenlisten\",\"birth\":\"1720\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-maesren\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/tegan-maesren.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"anwen-maesren\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-maesren--anwen-maesren\",\"name\":\"Anwen Maesren\"},{\"personId\":\"spouse-anwen-maesren\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--family-tree--spouse-anwen-maesren\",\"name\":\"Unbekannter Ehemann\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "anwen-maesren",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-maesren--anwen-maesren",
+            "name": "Anwen Maesren"
+          },
+          {
+            "personId": "spouse-anwen-maesren",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--family-tree--spouse-anwen-maesren",
+            "name": "Unbekannter Ehemann"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--haus-maesren--tegan-maesren",
+    "race": "Mensch",
+    "age": 20
+  }
+}

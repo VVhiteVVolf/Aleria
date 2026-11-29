@@ -1,0 +1,517 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-11-29T00:00:00.000Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Caer Ysgellfor",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "tab": "Völker & Kulturen",
+      "desc": "Die Straßenburg, ihre Amtsfamilie und die Arbeitshöfe von Caer Ysgellfor.",
+      "iconUrl": "/AleriaAlmanach/assets/caer-ysgellfor/icons/burg.webp"
+    },
+    "entry": {
+      "id": "caer-ysgellfor-herberge",
+      "title": "Zur Ährengarbe",
+      "subtitle": "Die Straßenherberge der Gwenithen mit Schankstube, Gästekammer und kleinem Stallhof",
+      "type": "Herberge und Schankstube",
+      "category": "Caer Ysgellfor · Bannkreis Gwynthor",
+      "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/aehrengarbe-schankstube.webp",
+      "previewImage": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/aehrengarbe-schankstube.webp",
+      "icon": "⌂",
+      "symbol": "/AleriaAlmanach/assets/caer-ysgellfor/icons/herberge.webp",
+      "stamp": "Zur Ährengarbe",
+      "schemaVersion": 1,
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [
+        "caer-ysgellfor-sioned",
+        "caer-ysgellfor-rhunedd",
+        "caer-ysgellfor-aderys",
+        "caer-ysgellfor-ifan",
+        "caer-ysgellfor-llinos"
+      ],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Zur Ährengarbe",
+          "commentThreadKey": "ueberblick",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/aehrengarbe-schankstube.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "stats": [
+            [
+              "Wirtsfamilie",
+              "Gwenithen"
+            ],
+            [
+              "Leitung",
+              "Sioned und Rhunedd Gwenithen"
+            ],
+            [
+              "Angestellte",
+              "Ifan und Llinos"
+            ],
+            [
+              "Unterkunft",
+              "Eine Gästekammer mit zwei Betten · kleiner Gästestall"
+            ],
+            [
+              "Ort",
+              "Caer Ysgellfor · Bannkreis Gwynthor"
+            ]
+          ],
+          "description": "<p>Die Gwenithen wohnen hinter der Schankstube. Sioned leitet die Ährengarbe mit ihrem jüngeren Bruder Rhunedd. Ihre verwitwete Mutter Aderys kümmert sich um die trockenen Vorräte und die Wäsche. Die Familie beschäftigt Ifan für Stall und Hof sowie Llinos für die Gästekammer und das Auftragen.</p><p>Sioned setzt den Kessel früh auf und nimmt die Lieferungen aus dem Ort an. Rhunedd vergibt die Betten und führt das Hausbuch. Gegen Abend steht er am Tresen, während Llinos die Speisen aufträgt. Aderys kennt den Vorrat an Mehl und Leinen und richtet saubere Bettwäsche für den nächsten Wechsel.</p><p>Vor dem Aufbruch kann man bei Sioned Wegzehrung abholen. Ifan füttert und tränkt die Pferde im kleinen Gästehof. Sind die wenigen Plätze belegt, geht eine größere Fuhre zum Vorratshof weiter. Essen, Nachtlager und Pferdeversorgung werden einzeln abgerechnet. Wer sich nach Pferdezucht erkundigen will, kann sich an das Marchwern-Gestüt im Bannkreis wenden.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur interaktiven Ortskarte</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor\">Zur Burg und Ortsübersicht</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=marchwern-gestuet\">Zum Marchwern-Gestüt im Bannkreis</a></p><h3>Szenen</h3><ul><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-herberge&amp;thread=caer-ysgellfor-herberge%3A%3Asession%3Acaer-ysgellfor-aehrengarbe-schankstube\">Schankstube der Ährengarbe</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-herberge&amp;thread=caer-ysgellfor-herberge%3A%3Asession%3Acaer-ysgellfor-aehrengarbe-gaestekammer\">Gästekammer der Ährengarbe</a></li><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-herberge&amp;thread=caer-ysgellfor-herberge%3A%3Asession%3Acaer-ysgellfor-aehrengarbe-stallhof\">Stallhof der Ährengarbe</a></li></ul>"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Hierarchie · Zur Ährengarbe",
+          "commentThreadKey": "hierarchie",
+          "hierarchyPage": true,
+          "hierarchy": {
+            "organizationTitle": "Hierarchie · Zur Ährengarbe",
+            "eyebrow": "Caer Ysgellfor",
+            "subtitle": "Die Straßenherberge der Gwenithen mit Schankstube, Gästekammer und kleinem Stallhof",
+            "emblem": "/AleriaAlmanach/assets/caer-ysgellfor/icons/herberge.webp",
+            "centerLabel": "Bannkreis Gwynthor",
+            "motto": "Herberge und Schankstube",
+            "sideImage": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/aehrengarbe-schankstube.webp",
+            "description": "<p>Sioned verantwortet Herd und Einkauf. Rhunedd führt die Schankstube und regelt die Übernachtungen. Aderys führt Vorrat und Wäsche. Llinos richtet tagsüber die Kammer und hilft abends im Schankraum. Ifan macht Stall und Hof. Rhunedd vertritt ihn dort an seinem freien Tag.</p>",
+            "detailsTitle": "Ort und Aufgaben",
+            "details": [
+              {
+                "label": "Wirtsfamilie",
+                "value": "Gwenithen"
+              },
+              {
+                "label": "Leitung",
+                "value": "Sioned und Rhunedd Gwenithen"
+              },
+              {
+                "label": "Angestellte",
+                "value": "Ifan und Llinos"
+              },
+              {
+                "label": "Unterkunft",
+                "value": "Eine Gästekammer mit zwei Betten · kleiner Gästestall"
+              }
+            ],
+            "chartTitle": "Zuständigkeiten",
+            "treeDisplayMode": "tabs",
+            "levels": [],
+            "trees": [
+              {
+                "id": "betrieb",
+                "label": "Wirtsfamilie Gwenithen",
+                "parentTreeId": "",
+                "levels": [
+                  {
+                    "label": "Betriebsleitung und Küche",
+                    "nodes": [
+                      {
+                        "id": "herberge-sioned",
+                        "title": "Sioned Gwenithen",
+                        "subtitle": "Wirtin und Köchin",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/sioned.webp",
+                        "text": "<p>Sioned führt die Ährengarbe mit ihrem Bruder Rhunedd. Vor dem ersten Frühstück nimmt sie Lieferungen an und setzt den Herd in Gang. Sie entscheidet über die kleine Tageskarte und kann Rhunedd bei der Ankunft von Gästen vertreten.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-sioned\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-gwenithen&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Schankstube, Hausbuch und Vorräte",
+                    "columns": 2,
+                    "nodes": [
+                      {
+                        "id": "herberge-rhunedd",
+                        "title": "Rhunedd Gwenithen",
+                        "subtitle": "Mitinhaber und Schankwirt",
+                        "portrait": "/Stammbäume/assets/images/placeholders/male.png",
+                        "text": "<p>Rhunedd führt abends den Ausschank und nimmt Ankommende an der Tür in Empfang. Er hält das Gästebuch, weist die Schlafplätze zu und übernimmt die Stallrunde, wenn Ifan seinen freien Tag hat.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-rhunedd\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-gwenithen&amp;mode=view\">Zum Stammbaum</a></p>"
+                      },
+                      {
+                        "id": "herberge-aderys",
+                        "title": "Aderys Gwenithen",
+                        "subtitle": "Vorrats- und Wäscheführung",
+                        "portrait": "/Stammbäume/assets/images/placeholders/female.png",
+                        "text": "<p>Aderys ist die verwitwete Mutter von Sioned und Rhunedd. Sie führt die Keller- und Kammerbestände, teilt saubere Wäsche aus und passt auf den Warmhaltetopf auf, wenn Sioned eine Lieferung annimmt.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-aderys\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-gwenithen&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "personal",
+                "label": "Angestellte",
+                "parentTreeId": "betrieb",
+                "levels": [
+                  {
+                    "label": "Stallhof und Gästedienst",
+                    "columns": 2,
+                    "nodes": [
+                      {
+                        "id": "herberge-ifan",
+                        "title": "Ifan",
+                        "subtitle": "Angestellter Stallwart",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/ifan.webp",
+                        "text": "<p>Als angestellter Stallwart nimmt Ifan die Gastpferde an, tränkt und füttert sie und bereitet die Gespanne vor dem Aufbruch vor. Er teilt die wenigen Wagenplätze im Hof ein. An seinem freien Tag übernimmt Rhunedd die Fütterung.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-ifan\">Zur Figurenakte</a></p>"
+                      },
+                      {
+                        "id": "herberge-llinos",
+                        "title": "Llinos",
+                        "subtitle": "Angestellte Schank- und Kammermagd",
+                        "portrait": "/Stammbäume/assets/images/placeholders/female.png",
+                        "text": "<p>Llinos richtet das Waschwasser und die Gästebetten. Vor dem Abendessen legt sie Aderys die benutzte Wäsche zur Seite und wechselt dann in die Schankstube. Dort trägt sie auf und hält den Tresen frei, während Rhunedd die Ankünfte ins Hausbuch schreibt.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-llinos\">Zur Figurenakte</a></p>"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "commentThreadKey": "herberge-gueter",
+          "pageTitle": "Speis und Trank",
+          "tradeCatalogPage": true,
+          "tradeCatalog": {
+            "headerIcon": "./assets/caer-ysgellfor/goods/wurzeleintopf-v2.webp",
+            "title": "Speis und Trank",
+            "subtitle": "Hauskarte der Ährengarbe",
+            "allLabel": "Ganzes Angebot",
+            "searchPlaceholder": "Im Angebot suchen …",
+            "categories": [
+              {
+                "id": "speisen",
+                "label": "Vom Herd und für den Weg"
+              },
+              {
+                "id": "getraenke",
+                "label": "Ausschank"
+              }
+            ],
+            "noteTitle": "Eine kleine Karte für Reisende",
+            "noteText": "Sioned kocht nach Tagesvorrat und richtet kalte Brotzeit und Wegzehrung her. Rhunedd schenkt am Tresen aus, Llinos trägt an den Tischen auf.",
+            "items": [
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Zum Angebot",
+                "originTitle": "Herkunft",
+                "usageTitle": "Ausgabe",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "priceMin": "0,85",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "wurzeleintopf",
+                "title": "Wurzeleintopf mit Brot",
+                "category": "speisen",
+                "definitionCategory": "speisen",
+                "subtitle": "Hausküche",
+                "unit": "Eine Schüssel und eine Scheibe Brot",
+                "description": "<p>Ein dicker Eintopf aus Gerste, Lauch und Wurzeln der Saison. Dazu gibt es eine Scheibe dunkles Brot.</p>",
+                "image": "./assets/caer-ysgellfor/goods/wurzeleintopf-v2.webp",
+                "usageTags": [
+                  "In der Schankstube"
+                ],
+                "origin": "Eigenes Sortiment der Ährengarbe aus bezahltem regionalem Einkauf.",
+                "conditions": "Ausgabe nach Tagesvorrat.",
+                "priceOptions": [],
+                "attributes": []
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Zum Angebot",
+                "originTitle": "Herkunft",
+                "usageTitle": "Ausgabe",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "priceMin": "0,65",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "kaese-brotzeit",
+                "title": "Brotzeit mit Hofkäse",
+                "category": "speisen",
+                "definitionCategory": "speisen",
+                "subtitle": "Hausküche",
+                "unit": "Zwei Brotscheiben, Käse und eingelegtes Gemüse",
+                "description": "<p>Kräftiges Brot, fester Hofkäse und eine Kleinigkeit aus dem Einlegtöpfchen. Die Brotzeit lässt sich auch auf dem Hof essen.</p>",
+                "image": "./assets/caer-ysgellfor/goods/kaese-brotzeit-v2.webp",
+                "usageTags": [
+                  "Auch auf dem Hof"
+                ],
+                "origin": "Eigenes Sortiment der Ährengarbe aus bezahltem regionalem Einkauf.",
+                "conditions": "Ausgabe nach Tagesvorrat.",
+                "priceOptions": [],
+                "attributes": []
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Zum Angebot",
+                "originTitle": "Herkunft",
+                "usageTitle": "Ausgabe",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "priceMin": "1,2",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "raeucherproviant",
+                "title": "Wegbrot mit Räucherfleisch",
+                "category": "speisen",
+                "definitionCategory": "speisen",
+                "subtitle": "Hausküche",
+                "unit": "Ein Bündel in einfachem Packleinen",
+                "description": "<p>Dunkles Brot und eine Handvoll Scheiben Räucherfleisch für die nächste Etappe. Sioned bindet beides zum Mitnehmen in Leinen ein.</p>",
+                "image": "./assets/caer-ysgellfor/goods/raeucherproviant-v2.webp",
+                "usageTags": [
+                  "Zum Mitnehmen"
+                ],
+                "origin": "Eigenes Sortiment der Ährengarbe aus bezahltem regionalem Einkauf.",
+                "conditions": "Ausgabe nach Tagesvorrat.",
+                "priceOptions": [],
+                "attributes": []
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Zum Angebot",
+                "originTitle": "Herkunft",
+                "usageTitle": "Ausgabe",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "priceMin": "0,4",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "apfelmost",
+                "title": "Süßer Apfelmost",
+                "category": "getraenke",
+                "definitionCategory": "getraenke",
+                "subtitle": "Ausschank",
+                "unit": "Ein Becher · 0,25 l",
+                "description": "<p>Trüber, unvergorener Apfelmost aus regionalen Äpfeln, nach Pressung und Vorrat ausgeschenkt.</p>",
+                "image": "./assets/caer-ysgellfor/goods/apfelmost-v2.webp",
+                "usageTags": [
+                  "Am Tresen"
+                ],
+                "origin": "Eigenes Sortiment der Ährengarbe aus bezahltem regionalem Einkauf.",
+                "conditions": "Ausgabe nach Tagesvorrat.",
+                "priceOptions": [],
+                "attributes": []
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Zum Angebot",
+                "originTitle": "Herkunft",
+                "usageTitle": "Ausgabe",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "priceMin": "0,15",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "ysgellfor-duennes-bier",
+                "canonicalKey": "standard:taverne:duennes-bier",
+                "category": "getraenke",
+                "title": "Dünnes gewässertes Bier",
+                "subtitle": "Alkoholisches Getränk",
+                "unit": "Krug",
+                "image": "./assets/caer-ysgellfor/goods/duennes-bier-v2.webp",
+                "attributes": [
+                  {
+                    "label": "Sättigung",
+                    "value": 1
+                  },
+                  {
+                    "label": "Wärme",
+                    "value": 2
+                  },
+                  {
+                    "label": "Frische",
+                    "value": 4
+                  },
+                  {
+                    "label": "Rausch",
+                    "value": 2
+                  },
+                  {
+                    "label": "Reisegut",
+                    "value": 1
+                  },
+                  {
+                    "label": "Preiswert",
+                    "value": 10
+                  }
+                ],
+                "tags": [
+                  "Billig",
+                  "Durst",
+                  "Schwach"
+                ],
+                "features": [],
+                "description": "<p>Helles, stark verdünntes Gerstenbier. Mehr Durstlöscher als Genussmittel, aber sicherer als fragwürdiges Brunnenwasser.</p>",
+                "usageTags": [
+                  "Am Tresen"
+                ],
+                "origin": "Bei Fuhrleuten zugekaufter gewöhnlicher Ausschank.",
+                "conditions": "Nach Fassvorrat."
+              }
+            ]
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "commentThreadKey": "herberge-dienste",
+          "pageTitle": "Bett, Kammer und Pferdestall",
+          "guildServicesPage": true,
+          "guildServices": {
+            "title": "Bett, Kammer und Pferdestall",
+            "introduction": "<p>Rhunedd trägt die Übernachtungen ins Hausbuch ein. Llinos richtet Betten und Waschkrug. Ifan nimmt die Pferde im kleinen Gästehof an.</p>",
+            "services": [
+              {
+                "title": "Ein Bett in der Gästekammer",
+                "description": "<p>Ein Bett mit frischem Leinen, Wolldecke und Zugang zu gemeinsamem Waschwasser.</p>",
+                "icon": "./assets/caer-ysgellfor/services/schlafbett-v1.webp",
+                "scope": "Eine Person · eine Nacht",
+                "terms": "90 Pfennig · geteilte Kammer, Mahlzeiten gesondert"
+              },
+              {
+                "title": "Die ganze Gästekammer",
+                "description": "<p>Eine schlichte Kammer mit zwei Betten, einem Waschkrug und einer abschließbaren Tür.</p>",
+                "icon": "./assets/caer-ysgellfor/services/gastkammer-v1.webp",
+                "scope": "Ganze Kammer · bis zu zwei Personen · eine Nacht",
+                "terms": "2,3 Kupfertaler · wenn beide Betten frei sind, Mahlzeiten gesondert"
+              },
+              {
+                "title": "Ein Pferd im Gästestall",
+                "description": "<p>Ifan weist einen Standplatz zu und übernimmt Wasser, Heu und Einstreu für die Nacht.</p>",
+                "icon": "./assets/caer-ysgellfor/services/pferdestall-v1.webp",
+                "scope": "Ein Pferd · eine Nacht",
+                "terms": "1 Kupfertaler · nach freiem Standplatz"
+              }
+            ],
+            "process": "<p>Rhunedd vergibt eines der beiden Betten oder, wenn beide frei sind, die ganze Kammer. Wer einen Wagen mitbringt, fragt Ifan nach einem freien Platz am Hof.</p>",
+            "conditions": "<p>Der Preis gilt bis zum nächsten Morgen. Eine weitere Nacht wird am Tresen vereinbart. Mahlzeiten werden aus der Hauskarte bestellt.</p>"
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Schankstube der Ährengarbe",
+          "commentThreadKey": "caer-ysgellfor-aehrengarbe-schankstube",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/aehrengarbe-schankstube.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "caer-ysgellfor-sioned",
+            "caer-ysgellfor-rhunedd",
+            "caer-ysgellfor-llinos"
+          ],
+          "sessionIntro": "<p>Fuhrleute und Reisende teilen die wenigen Tische. Sioned lässt den Tageskessel leise köcheln und nimmt Bestellungen für die Wegzehrung entgegen. Rhunedd schenkt am Tresen aus und trägt Übernachtungen ins Hausbuch ein. Llinos kommt mit den Schüsseln vom Herd.</p><p><strong>Hier anzutreffen</strong> Sioned Gwenithen, Rhunedd Gwenithen, Llinos.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Herberge und Schankstube · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Gästekammer der Ährengarbe",
+          "commentThreadKey": "caer-ysgellfor-aehrengarbe-gaestekammer",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/aehrengarbe-gaestekammer.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "caer-ysgellfor-rhunedd",
+            "caer-ysgellfor-aderys",
+            "caer-ysgellfor-llinos"
+          ],
+          "sessionIntro": "<p>In der Kammer stehen zwei Betten, ein Waschkrug und ein Haken für nasse Mäntel. Llinos füllt den Krug und wechselt das Leinen. Aderys bringt eine ausgebesserte Decke. Wer die Kammer allein haben möchte, prüft mit Rhunedd am Hausbuch, ob beide Betten frei sind.</p><p><strong>Hier anzutreffen</strong> Rhunedd Gwenithen, Aderys Gwenithen, Llinos.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Herberge und Schankstube · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Stallhof der Ährengarbe",
+          "commentThreadKey": "caer-ysgellfor-aehrengarbe-stallhof",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/aehrengarbe-stallhof.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "caer-ysgellfor-ifan",
+            "caer-ysgellfor-rhunedd"
+          ],
+          "sessionIntro": "<p>Unter dem Schuppendach ist Platz für wenige Gastpferde. Ifan prüft die Anbinderinge, bringt Wasser und zeigt den Fuhrleuten den freien Platz. Rhunedd kommt aus der Schankstube, wenn zum Bett noch ein Stallplatz gebraucht wird. Größere Warenfuhren fahren zur Annahme am Vorratshof weiter.</p><p><strong>Hier anzutreffen</strong> Ifan, Rhunedd Gwenithen.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Herberge und Schankstube · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        }
+      ]
+    }
+  }
+}

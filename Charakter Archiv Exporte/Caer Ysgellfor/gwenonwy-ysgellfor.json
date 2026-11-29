@@ -1,0 +1,87 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/gwenonwy-ysgellfor.json",
+  "character": {
+    "name": "Gwenonwy Ysgellfor",
+    "title": "Schreiberin bei der Vorratsannahme",
+    "fraktion": "Familie Ysgellfor",
+    "role": "Schreiberin bei der Vorratsannahme",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Caer Ysgellfor · Bannkreis Gwynthor",
+    "origin": "Rheunwaith · Cenyr",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "19 Jahre. Erfasst Lieferungen und gleicht die Fuhren für Gwynthor mit den Begleitzetteln ab.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T00:00:00.000Z",
+    "updatedAt": "2026-11-28T00:00:00.000Z",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwenonwy-ysgellfor.webp",
+    "emotes": [],
+    "emotesOverride": false,
+    "imageSetSchemaVersion": 0,
+    "imageSets": [],
+    "activeImageSetId": "",
+    "imageSetsOverride": false,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-ysgellfor--gwenonwy-ysgellfor"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-ysgellfor--gwenonwy-ysgellfor",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1721",
+      "death": "",
+      "houseId": "house-ysgellfor",
+      "houseName": "Familie Ysgellfor",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-ysgellfor",
+          "personId": "gwenonwy-ysgellfor",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T00:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-ysgellfor&mode=view&person=gwenonwy-ysgellfor",
+          "fingerprint": "{\"name\":\"Gwenonwy Ysgellfor\",\"title\":\"Schreiberin bei der Vorratsannahme\",\"birth\":\"1721\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-ysgellfor\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwenonwy-ysgellfor.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"madog-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-ysgellfor--madog-ysgellfor\",\"name\":\"Madog Ysgellfor\"},{\"personId\":\"angharad-spouse-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--angharad-spouse-ysgellfor\",\"name\":\"Angharad\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "madog-ysgellfor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-ysgellfor--madog-ysgellfor",
+            "name": "Madog Ysgellfor"
+          },
+          {
+            "personId": "angharad-spouse-ysgellfor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--angharad-spouse-ysgellfor",
+            "name": "Angharad"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--haus-ysgellfor--gwenonwy-ysgellfor",
+    "race": "Mensch",
+    "age": 19
+  }
+}

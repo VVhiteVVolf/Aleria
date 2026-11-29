@@ -1,0 +1,547 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-11-29T00:00:00.000Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Caer Ysgellfor",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "tab": "Völker & Kulturen",
+      "desc": "Die Straßenburg, ihre Amtsfamilie und die Arbeitshöfe von Caer Ysgellfor.",
+      "iconUrl": "/AleriaAlmanach/assets/caer-ysgellfor/icons/burg.webp"
+    },
+    "entry": {
+      "id": "caer-ysgellfor-kraemerladen",
+      "title": "Maesrens Reisebedarf",
+      "subtitle": "Alltagswaren und Reisebedarf an der nordöstlichen Durchfahrt",
+      "type": "Kleiner Krämerladen",
+      "category": "Caer Ysgellfor · Bannkreis Gwynthor",
+      "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/maesren-kraemerladen.webp",
+      "previewImage": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/maesren-kraemerladen.webp",
+      "icon": "⌂",
+      "symbol": "/AleriaAlmanach/assets/caer-ysgellfor/icons/kraemerladen.webp",
+      "stamp": "Maesrens Reisebedarf",
+      "schemaVersion": 1,
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [
+        "person--haus-maesren--anwen-maesren",
+        "person--haus-maesren--rhufan-maesren",
+        "person--haus-maesren--tegan-maesren"
+      ],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Maesrens Reisebedarf",
+          "commentThreadKey": "ueberblick",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/maesren-kraemerladen.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "stats": [
+            [
+              "Leitung",
+              "Anwen Maesren"
+            ],
+            [
+              "Mitarbeit",
+              "Rhufan und Tegan Maesren"
+            ],
+            [
+              "Lage",
+              "Offener Straßenrand an der nordöstlichen Durchfahrt"
+            ],
+            [
+              "Ort",
+              "Caer Ysgellfor · Bannkreis Gwynthor"
+            ]
+          ],
+          "description": "<p>Maesrens Reisebedarf steht in einem separaten kleinen Gebäude am offenen Straßenrand an der nordöstlichen Durchfahrt. Fuhrleute, Reisende und Leute aus den nahen Höfen kaufen dort Dinge des täglichen Gebrauchs für den Weg oder für daheim.</p><p>Anwen Maesren führt den Laden und entscheidet, wie viel nachbestellt wird. Ihre Tochter Tegan führt die Verkaufsliste und vermerkt Fehlmengen. Rhufan nimmt den Nachschub entgegen, zählt und packt für die Reise. Meist nutzt die Familie eine ohnehin kommende Fuhre. Frische Ware kauft sie bei den Höfen in der Umgebung, wenn gerade etwas zu bekommen ist.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur interaktiven Ortskarte</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor\">Zur Burg und Ortsübersicht</a></p><h3>Szenen</h3><ul><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-kraemerladen&amp;thread=caer-ysgellfor-kraemerladen%3A%3Asession%3Acaer-ysgellfor-maesren-kraemerladen\">Ladenstube von Maesrens Reisebedarf</a></li></ul>"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Hierarchie · Maesrens Reisebedarf",
+          "commentThreadKey": "hierarchie",
+          "hierarchyPage": true,
+          "hierarchy": {
+            "organizationTitle": "Hierarchie · Maesrens Reisebedarf",
+            "eyebrow": "Caer Ysgellfor",
+            "subtitle": "Alltagswaren und Reisebedarf an der nordöstlichen Durchfahrt",
+            "emblem": "/AleriaAlmanach/assets/caer-ysgellfor/icons/kraemerladen.webp",
+            "centerLabel": "Bannkreis Gwynthor",
+            "motto": "Kleiner Krämerladen",
+            "sideImage": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/maesren-kraemerladen.webp",
+            "description": "<p>Anwen führt Laden und Kasse. Aus Tegans Verkaufs- und Fehlmengenliste macht sie die Bestellung. Rhufan prüft die eintreffende Ware gegen die Liste und füllt den Vorrat nach.</p>",
+            "detailsTitle": "Ort und Aufgaben",
+            "details": [
+              {
+                "label": "Leitung",
+                "value": "Anwen Maesren"
+              },
+              {
+                "label": "Mitarbeit",
+                "value": "Rhufan und Tegan Maesren"
+              },
+              {
+                "label": "Lage",
+                "value": "Offener Straßenrand an der nordöstlichen Durchfahrt"
+              }
+            ],
+            "chartTitle": "Zuständigkeiten",
+            "treeDisplayMode": "tabs",
+            "levels": [],
+            "trees": [
+              {
+                "id": "ladenbetrieb",
+                "label": "Krämerladen",
+                "parentTreeId": "",
+                "levels": [
+                  {
+                    "label": "Ladenführung",
+                    "nodes": [
+                      {
+                        "id": "kraemerladen-anwen",
+                        "title": "Anwen Maesren",
+                        "subtitle": "Krämerin und Ladeninhaberin",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/anwen-maesren.webp",
+                        "text": "<p>Anwen ist 46 Jahre alt und verwitwet. Sie führt den Krämerladen und kennt den Vorrat, die Kundschaft und die Preise. Reisende empfängt sie selbst.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-maesren--anwen-maesren\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-maesren&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Lager, Packen und Verkauf",
+                    "nodes": [
+                      {
+                        "id": "kraemerladen-rhufan",
+                        "title": "Rhufan Maesren",
+                        "subtitle": "Packen und Lager",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhufan-maesren.webp",
+                        "text": "<p>Rhufan ist Anwens jüngerer Bruder, 44 Jahre alt und ledig. Er verwaltet den kleinen Vorrat, füllt die Regale nach und packt die Ware für den Weiterweg ein.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-maesren--rhufan-maesren\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-maesren&amp;mode=view\">Zum Stammbaum</a></p>"
+                      },
+                      {
+                        "id": "kraemerladen-tegan",
+                        "title": "Tegan Maesren",
+                        "subtitle": "Theke und Warenlisten",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/tegan-maesren.webp",
+                        "text": "<p>Tegan ist 20 Jahre alt und Anwens Tochter. Sie bedient an der Theke und hält den Bedarf für den nächsten Einkauf schriftlich fest.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-maesren--tegan-maesren\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-maesren&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "commentThreadKey": "kraemerladen-gueter",
+          "pageTitle": "Reisebedarf und Proviant",
+          "tradeCatalogPage": true,
+          "tradeCatalog": {
+            "title": "Reisebedarf und Proviant",
+            "subtitle": "Maesrens Reisebedarf",
+            "headerIcon": "./assets/caer-ysgellfor/goods/kraemerladen-taschenwachstuch-v2.webp",
+            "allLabel": "Ganzes Sortiment",
+            "searchPlaceholder": "Ware suchen …",
+            "categories": [
+              {
+                "id": "reisebedarf",
+                "label": "Reisebedarf"
+              },
+              {
+                "id": "proviant",
+                "label": "Haltbarer Proviant"
+              }
+            ],
+            "noteTitle": "Nachschub für den Weg",
+            "noteText": "Anwen hält einige Ausrüstungsstücke und trockene Vorräte ganzjährig bereit. Sie verkauft sie in den angegebenen Mengen am Tresen.",
+            "items": [
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Beschreibung",
+                "originTitle": "Bezug",
+                "usageTitle": "Gebrauch",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "conditions": "Reguläres Sortiment nach Ladenbestand.",
+                "priceMin": "6",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "ysgellfor-kraemerladen-seil",
+                "canonicalKey": "standard:gemischtwarenhandler:seil",
+                "category": "reisebedarf",
+                "title": "Seil (Hanf, 15m)",
+                "subtitle": "Ausrüstung",
+                "unit": "1 Bündel",
+                "image": "/AleriaAlmanach/assets/pendrwn-general-store/goods/seil.png",
+                "attributes": [
+                  {
+                    "label": "Nutzen",
+                    "value": 9
+                  },
+                  {
+                    "label": "Haltbarkeit",
+                    "value": 7
+                  },
+                  {
+                    "label": "Tragbarkeit",
+                    "value": 6
+                  },
+                  {
+                    "label": "Alltag",
+                    "value": 5
+                  },
+                  {
+                    "label": "Reise",
+                    "value": 10
+                  },
+                  {
+                    "label": "Preiswert",
+                    "value": 10
+                  }
+                ],
+                "tags": [
+                  "Hanf",
+                  "Klettern",
+                  "Sichern"
+                ],
+                "features": [],
+                "description": "<p>Stabiles Seil aus Hanffasern, belastbar und vielseitig.</p>",
+                "definitionCategory": "werkzeuge",
+                "usageTags": [
+                  "Gepäck und Lasten binden"
+                ],
+                "origin": "Handelsware aus Gwynthor"
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Beschreibung",
+                "originTitle": "Bezug",
+                "usageTitle": "Gebrauch",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "conditions": "Reguläres Sortiment nach Ladenbestand.",
+                "priceMin": "0,6",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "ysgellfor-kraemerladen-lampenoel",
+                "canonicalKey": "standard:gemischtwarenhandler:lampenoel",
+                "category": "reisebedarf",
+                "title": "Lampenöl (Flasche)",
+                "subtitle": "Verbrauchsgut",
+                "unit": "1 Flasche",
+                "image": "/AleriaAlmanach/assets/pendrwn-general-store/goods/lampenoel.png",
+                "attributes": [
+                  {
+                    "label": "Nutzen",
+                    "value": 7
+                  },
+                  {
+                    "label": "Haltbarkeit",
+                    "value": 4
+                  },
+                  {
+                    "label": "Tragbarkeit",
+                    "value": 7
+                  },
+                  {
+                    "label": "Alltag",
+                    "value": 7
+                  },
+                  {
+                    "label": "Reise",
+                    "value": 7
+                  },
+                  {
+                    "label": "Preiswert",
+                    "value": 8
+                  }
+                ],
+                "tags": [
+                  "Öl",
+                  "Brennstoff",
+                  "Verbrauch"
+                ],
+                "features": [],
+                "description": "<p>Brennstoff für Laternen, reicht etwa sechs Stunden.</p>",
+                "definitionCategory": "werkzeuge",
+                "usageTags": [
+                  "Vorrat für eine vorhandene Öllampe"
+                ],
+                "origin": "Handelsware aus Gwynthor"
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Beschreibung",
+                "originTitle": "Bezug",
+                "usageTitle": "Gebrauch",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "conditions": "Reguläres Sortiment nach Ladenbestand.",
+                "priceMin": "1",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "ysgellfor-kraemerladen-nadel-faden",
+                "canonicalKey": "standard:gemischtwarenhandler:nadel-faden",
+                "category": "reisebedarf",
+                "title": "Nadel & Faden",
+                "subtitle": "Werkzeug",
+                "unit": "1 Set",
+                "image": "/AleriaAlmanach/assets/pendrwn-general-store/goods/nadel-faden.png",
+                "attributes": [
+                  {
+                    "label": "Nutzen",
+                    "value": 7
+                  },
+                  {
+                    "label": "Haltbarkeit",
+                    "value": 6
+                  },
+                  {
+                    "label": "Tragbarkeit",
+                    "value": 10
+                  },
+                  {
+                    "label": "Alltag",
+                    "value": 8
+                  },
+                  {
+                    "label": "Reise",
+                    "value": 8
+                  },
+                  {
+                    "label": "Preiswert",
+                    "value": 10
+                  }
+                ],
+                "tags": [
+                  "Nähen",
+                  "Reparatur",
+                  "Garn"
+                ],
+                "features": [],
+                "description": "<p>Set aus Bronze- oder Eisennadel mit Garn.</p>",
+                "definitionCategory": "werkzeuge",
+                "usageTags": [
+                  "Stoff und Packbeutel flicken"
+                ],
+                "origin": "Handelsware aus Gwynthor"
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Beschreibung",
+                "originTitle": "Bezug",
+                "usageTitle": "Gebrauch",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "conditions": "Reguläres Sortiment nach Ladenbestand.",
+                "priceMin": "2,5",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "taschenwachstuch",
+                "title": "Kleines Wachstuch",
+                "category": "reisebedarf",
+                "definitionCategory": "werkzeuge",
+                "subtitle": "Reiseausrüstung",
+                "unit": "Ein Tuch · etwa einen halben Schritt im Quadrat",
+                "image": "./assets/caer-ysgellfor/goods/kraemerladen-taschenwachstuch-v2.webp",
+                "description": "<p>Ein kleines Stück gewachstes Leinen mit gesäumten Kanten für einen Brief, einen Beutel oder ein Stück Wegbrot. Der Wachsüberzug hält Spritzwasser ab.</p>",
+                "usageTags": [
+                  "Brief oder Proviant einwickeln"
+                ],
+                "origin": "Bezahlter Einkauf bei regionalen Höfen und Händlern"
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Beschreibung",
+                "originTitle": "Bezug",
+                "usageTitle": "Gebrauch",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "conditions": "Reguläres Sortiment nach Ladenbestand.",
+                "priceMin": "0,35",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "hartbrot",
+                "title": "Hartbrot für den Weg",
+                "category": "proviant",
+                "definitionCategory": "speisen",
+                "subtitle": "Haltbarer Proviant",
+                "unit": "Vier kleine Stücke im Leinenstreifen",
+                "image": "./assets/caer-ysgellfor/goods/kraemerladen-hartbrot-v2.webp",
+                "description": "<p>Dichtes, trocken ausgebackenes Getreidebrot mit kräftiger Kruste. Die Stücke werden für den Weg in Leinen eingeschlagen.</p>",
+                "usageTags": [
+                  "Als Wegzehrung"
+                ],
+                "origin": "Bezahlter Einkauf bei regionalen Höfen und Händlern"
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Beschreibung",
+                "originTitle": "Bezug",
+                "usageTitle": "Gebrauch",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "conditions": "Reguläres Sortiment nach Ladenbestand.",
+                "priceMin": "0,55",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "doerrobst",
+                "title": "Dörrobst im Leinenbeutel",
+                "category": "proviant",
+                "definitionCategory": "speisen",
+                "subtitle": "Haltbarer Proviant",
+                "unit": "Ein kleiner Beutel",
+                "image": "./assets/caer-ysgellfor/goods/kraemerladen-doerrobst-v2.webp",
+                "description": "<p>Getrocknete Apfelringe und dunkle Dörrpflaumen. Rhufan füllt eine Handvoll aus dem trockenen Vorrat in einen kleinen Leinenbeutel.</p>",
+                "usageTags": [
+                  "Für die nächste Rast"
+                ],
+                "origin": "Bezahlter Einkauf bei regionalen Höfen und Händlern"
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Beschreibung",
+                "originTitle": "Bezug",
+                "usageTitle": "Gebrauch",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "conditions": "Reguläres Sortiment nach Ladenbestand.",
+                "priceMin": "1,5",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "rauchfleischbuendel",
+                "title": "Räucherfleisch im Reisebündel",
+                "category": "proviant",
+                "definitionCategory": "speisen",
+                "subtitle": "Haltbarer Proviant",
+                "unit": "Ein kleines Bündel geschnittenes Rindfleisch",
+                "image": "./assets/caer-ysgellfor/goods/kraemerladen-rauchfleischbuendel-v2.webp",
+                "description": "<p>Dünne Scheiben gepökelten und geräucherten Rindfleischs, trocken in schlichtes Papier gebunden. Eine kleine herzhafte Zugabe zum mitgebrachten Brot.</p>",
+                "usageTags": [
+                  "Als Wegzehrung"
+                ],
+                "origin": "Bezahlter Einkauf bei regionalen Höfen und Händlern"
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Beschreibung",
+                "originTitle": "Bezug",
+                "usageTitle": "Gebrauch",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "conditions": "Reguläres Sortiment nach Ladenbestand.",
+                "priceMin": "0,45",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "haferbeutel",
+                "title": "Hafer im Reisebeutel",
+                "category": "proviant",
+                "definitionCategory": "speisen",
+                "subtitle": "Haltbarer Proviant",
+                "unit": "Ein kleiner Leinenbeutel trockener Haferkörner",
+                "image": "./assets/caer-ysgellfor/goods/kraemerladen-haferbeutel-v2.webp",
+                "description": "<p>Trockener Hafer für einen kleinen Topf Grütze. Der leere Leinenbeutel lässt sich wiederverwenden.</p>",
+                "usageTags": [
+                  "Zum Kochen"
+                ],
+                "origin": "Bezahlter Einkauf bei regionalen Höfen und Händlern"
+              }
+            ]
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Ladenstube von Maesrens Reisebedarf",
+          "commentThreadKey": "caer-ysgellfor-maesren-kraemerladen",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/maesren-kraemerladen.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "person--haus-maesren--anwen-maesren",
+            "person--haus-maesren--rhufan-maesren",
+            "person--haus-maesren--tegan-maesren"
+          ],
+          "sessionIntro": "<p>Am offenen Straßenrand bei der nordöstlichen Durchfahrt gibt Rhufan die gepackte Ware über den Tresen. Tegan streicht den Verkauf in ihrer Liste an und zeigt Anwen, welches Fach leer wird. Anwen möchte die nächste vorbeikommende Fuhre für den Nachschub nutzen und spricht einen Fuhrmann am Tresen darauf an.</p><p><strong>Hier anzutreffen</strong> Anwen Maesren, Rhufan Maesren, Tegan Maesren.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Kleiner Krämerladen · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-29T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/llinos.json",
+  "character": {
+    "id": "caer-ysgellfor-llinos",
+    "name": "Llinos",
+    "title": "Angestellte Schank- und Kammermagd",
+    "role": "Angestellte Schank- und Kammermagd",
+    "gender": "weiblich",
+    "age": 28,
+    "birth": "1712",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/Stammbäume/assets/images/placeholders/female.png",
+    "bio": "Llinos richtet das Waschwasser und die Gästebetten. Vor dem Abendessen legt sie Aderys die benutzte Wäsche zur Seite und wechselt dann in die Schankstube. Dort trägt sie auf und hält den Tresen frei, während Rhunedd die Ankünfte ins Hausbuch schreibt.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-llinos"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-llinos",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Llinos",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Llinos"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "28 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Angestellte Schank- und Kammermagd"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Zur Ährengarbe"
+        }
+      ],
+      "biography": {
+        "portrait": "/Stammbäume/assets/images/placeholders/female.png",
+        "biographyTitle": "Angestellte Schank- und Kammermagd",
+        "biographyText": "<p>Llinos richtet das Waschwasser und die Gästebetten. Vor dem Abendessen legt sie Aderys die benutzte Wäsche zur Seite und wechselt dann in die Schankstube. Dort trägt sie auf und hält den Tresen frei, während Rhunedd die Ankünfte ins Hausbuch schreibt.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Zur Ährengarbe",
+            "text": "Die Straßenherberge der Gwenithen mit Schankstube, Gästekammer und kleinem Stallhof",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-herberge"
+          }
+        ]
+      }
+    }
+  }
+}

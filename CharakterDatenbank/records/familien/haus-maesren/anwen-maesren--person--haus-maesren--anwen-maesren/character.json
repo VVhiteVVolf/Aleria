@@ -1,0 +1,299 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--haus-maesren--anwen-maesren",
+  "slug": "anwen-maesren",
+  "identity": {
+    "name": "Anwen Maesren",
+    "aliases": [],
+    "worldPersonId": "person--haus-maesren--anwen-maesren"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-maesren",
+      "label": "Familie Maesren"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-maesren",
+        "familyTitle": "Familie Maesren",
+        "personId": "anwen-maesren",
+        "worldPersonId": "person--haus-maesren--anwen-maesren",
+        "houseId": "house-maesren",
+        "houseName": "Familie Maesren",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "../Stammbäume/Stammbaum.html?family=haus-maesren&mode=view&person=anwen-maesren",
+        "fingerprint": "{\"name\":\"Anwen Maesren\",\"title\":\"Krämerin und Ladeninhaberin\",\"birth\":\"1694\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-maesren\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/anwen-maesren.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"maelren-maesren\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-maesren--maelren-maesren\",\"name\":\"Maelren Maesren\"},{\"personId\":\"spouse-maelren-maesren\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--family-tree--spouse-maelren-maesren\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"spouse-anwen-maesren\",\"type\":\"marriage\",\"status\":\"widowed\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--family-tree--spouse-anwen-maesren\",\"name\":\"Unbekannter Ehemann\"}],\"children\":[{\"personId\":\"tegan-maesren\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-maesren--tegan-maesren\",\"name\":\"Tegan Maesren\"}]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--haus-maesren--anwen-maesren",
+      "documentIds": [
+        "person--haus-maesren--anwen-maesren"
+      ],
+      "documents": [
+        {
+          "documentId": "person--haus-maesren--anwen-maesren",
+          "createdAt": "2026-11-28T00:00:00.000Z",
+          "updatedAt": "2026-11-28T00:00:00.000Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-maesren",
+        "personId": "anwen-maesren",
+        "worldPersonId": "person--haus-maesren--anwen-maesren",
+        "url": "../Stammbäume/Stammbaum.html?family=haus-maesren&mode=view&person=anwen-maesren"
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Caer Ysgellfor/anwen-maesren.json",
+    "sourceExportedAt": "2026-11-28T00:00:00.000Z",
+    "sourceUpdatedAt": "2026-11-28T00:00:00.000Z",
+    "sourceDocumentIds": [
+      "person--haus-maesren--anwen-maesren"
+    ],
+    "contentHash": "20d13f041b788369cc81992fe86806cbfa9f165ce22e7767e449e59fd1a6d5a7"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "caer-ysgellfor-maesren"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "name": "Anwen Maesren",
+        "title": "Krämerin und Ladeninhaberin",
+        "fraktion": "Familie Maesren",
+        "role": "Krämerin und Ladeninhaberin",
+        "status": "active",
+        "relevance": "",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+        "currentLocation": "Caer Ysgellfor · Bannkreis Gwynthor",
+        "origin": "Rheunwaith · Cenyr",
+        "plotNode": "",
+        "profileLink": "",
+        "playerOwner": "",
+        "bio": "46 Jahre. Die verwitwete Krämerin führt den Laden, besorgt die Waren und entscheidet über Einkäufe für den Betrieb.",
+        "aliases": [],
+        "archived": false,
+        "createdAt": "2026-11-28T00:00:00.000Z",
+        "updatedAt": "2026-11-28T00:00:00.000Z",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/anwen-maesren.webp",
+        "emotes": [],
+        "emotesOverride": false,
+        "imageSetSchemaVersion": 0,
+        "imageSets": [],
+        "activeImageSetId": "",
+        "imageSetsOverride": false,
+        "inventory": null,
+        "biography": null,
+        "identity": {
+          "worldPersonId": "person--haus-maesren--anwen-maesren"
+        },
+        "genealogy": {
+          "worldPersonId": "person--haus-maesren--anwen-maesren",
+          "sex": "female",
+          "status": "alive",
+          "birth": "1694",
+          "death": "",
+          "houseId": "house-maesren",
+          "houseName": "Familie Maesren",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "sources": [
+            {
+              "familyId": "haus-maesren",
+              "personId": "anwen-maesren",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-11-28T00:00:00.000Z",
+              "lastSyncedAt": "2026-11-28T00:00:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-maesren&mode=view&person=anwen-maesren",
+              "fingerprint": "{\"name\":\"Anwen Maesren\",\"title\":\"Krämerin und Ladeninhaberin\",\"birth\":\"1694\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-maesren\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/anwen-maesren.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"maelren-maesren\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-maesren--maelren-maesren\",\"name\":\"Maelren Maesren\"},{\"personId\":\"spouse-maelren-maesren\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--family-tree--spouse-maelren-maesren\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"spouse-anwen-maesren\",\"type\":\"marriage\",\"status\":\"widowed\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--family-tree--spouse-anwen-maesren\",\"name\":\"Unbekannter Ehemann\"}],\"children\":[{\"personId\":\"tegan-maesren\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-maesren--tegan-maesren\",\"name\":\"Tegan Maesren\"}]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "maelren-maesren",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "unknown",
+                "worldPersonId": "person--haus-maesren--maelren-maesren",
+                "name": "Maelren Maesren"
+              },
+              {
+                "personId": "spouse-maelren-maesren",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "unknown",
+                "worldPersonId": "person--family-tree--spouse-maelren-maesren",
+                "name": "Unbekannte Ehefrau"
+              }
+            ],
+            "partners": [
+              {
+                "personId": "spouse-anwen-maesren",
+                "type": "marriage",
+                "status": "widowed",
+                "certainty": "unknown",
+                "worldPersonId": "person--family-tree--spouse-anwen-maesren",
+                "name": "Unbekannter Ehemann"
+              }
+            ],
+            "children": [
+              {
+                "personId": "tegan-maesren",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "unknown",
+                "worldPersonId": "person--haus-maesren--tegan-maesren",
+                "name": "Tegan Maesren"
+              }
+            ]
+          }
+        },
+        "id": "person--haus-maesren--anwen-maesren",
+        "race": "Mensch",
+        "age": 46
+      }
+    ]
+  },
+  "character": {
+    "name": "Anwen Maesren",
+    "title": "Krämerin und Ladeninhaberin",
+    "fraktion": "Familie Maesren",
+    "role": "Krämerin und Ladeninhaberin",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Caer Ysgellfor · Bannkreis Gwynthor",
+    "origin": "Rheunwaith · Cenyr",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "46 Jahre. Die verwitwete Krämerin führt den Laden, besorgt die Waren und entscheidet über Einkäufe für den Betrieb.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T00:00:00.000Z",
+    "updatedAt": "2026-11-28T00:00:00.000Z",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/anwen-maesren.webp",
+    "emotes": [],
+    "emotesOverride": false,
+    "imageSetSchemaVersion": 0,
+    "imageSets": [],
+    "activeImageSetId": "",
+    "imageSetsOverride": false,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-maesren--anwen-maesren"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-maesren--anwen-maesren",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1694",
+      "death": "",
+      "houseId": "house-maesren",
+      "houseName": "Familie Maesren",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-maesren",
+          "personId": "anwen-maesren",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T00:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-maesren&mode=view&person=anwen-maesren",
+          "fingerprint": "{\"name\":\"Anwen Maesren\",\"title\":\"Krämerin und Ladeninhaberin\",\"birth\":\"1694\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-maesren\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/anwen-maesren.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"maelren-maesren\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-maesren--maelren-maesren\",\"name\":\"Maelren Maesren\"},{\"personId\":\"spouse-maelren-maesren\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--family-tree--spouse-maelren-maesren\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"spouse-anwen-maesren\",\"type\":\"marriage\",\"status\":\"widowed\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--family-tree--spouse-anwen-maesren\",\"name\":\"Unbekannter Ehemann\"}],\"children\":[{\"personId\":\"tegan-maesren\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-maesren--tegan-maesren\",\"name\":\"Tegan Maesren\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "maelren-maesren",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-maesren--maelren-maesren",
+            "name": "Maelren Maesren"
+          },
+          {
+            "personId": "spouse-maelren-maesren",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--family-tree--spouse-maelren-maesren",
+            "name": "Unbekannte Ehefrau"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "spouse-anwen-maesren",
+            "type": "marriage",
+            "status": "widowed",
+            "certainty": "unknown",
+            "worldPersonId": "person--family-tree--spouse-anwen-maesren",
+            "name": "Unbekannter Ehemann"
+          }
+        ],
+        "children": [
+          {
+            "personId": "tegan-maesren",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-maesren--tegan-maesren",
+            "name": "Tegan Maesren"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-maesren--anwen-maesren",
+    "race": "Mensch",
+    "age": 46
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/perdwen.json",
+  "character": {
+    "id": "caer-ysgellfor-perdwen",
+    "name": "Perdwen",
+    "title": "Hausmagd",
+    "role": "Hausmagd",
+    "gender": "weiblich",
+    "age": 28,
+    "birth": "1712",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/perdwen.webp",
+    "bio": "Perdwen besorgt Wäsche, saubere Decken und Wasser für die Amts- und Wachräume. Beschädigte Leinensachen legt sie beiseite und bringt sie nach der Arbeit in Ordnung.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-perdwen"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-perdwen",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Perdwen",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Perdwen"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "28 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Hausmagd"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Caer Ysgellfor"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/perdwen.webp",
+        "biographyTitle": "Hausmagd",
+        "biographyText": "<p>Perdwen besorgt Wäsche, saubere Decken und Wasser für die Amts- und Wachräume. Beschädigte Leinensachen legt sie beiseite und bringt sie nach der Arbeit in Ordnung.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Caer Ysgellfor",
+            "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+          }
+        ]
+      }
+    }
+  }
+}

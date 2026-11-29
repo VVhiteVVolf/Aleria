@@ -200,6 +200,50 @@
   }
 
   const MAPS = [
+    // BEGIN CAER_YSGELLFOR_GENERATED
+    {
+      "id": "caer-ysgellfor",
+      "title": "Caer Ysgellfor",
+      "status": "active",
+      "type": "local",
+      "hierarchy": [
+        {
+          "level": "kingdom",
+          "slug": "cenyr",
+          "title": "Cenyr"
+        },
+        {
+          "level": "county",
+          "slug": "celtigerns-wacht",
+          "title": "Celtigerns Wacht"
+        },
+        {
+          "level": "barony",
+          "slug": "llamrais-ankunft",
+          "title": "Llamreis Ankunft"
+        },
+        {
+          "level": "region",
+          "slug": "gwynthor-bannkreis",
+          "title": "Bannkreis Gwynthor"
+        },
+        {
+          "level": "local",
+          "slug": "caer-ysgellfor",
+          "title": "Caer Ysgellfor"
+        }
+      ],
+      "folder": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor",
+      "config": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/template.config.js",
+      "images": {
+        "normal": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor.webp",
+        "pins": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor.webp"
+      },
+      "dataPath": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/data.json",
+      "link": "karte.html?map=caer-ysgellfor",
+      "rulingHouse": "Statthalterschaft Gwynthor"
+    },
+    // END CAER_YSGELLFOR_GENERATED
     // BEGIN TIRFELYN_HOF_GENERATED
     {
       "id": "cenyr-celtigerns-wacht-llamrais-ankunft-gwynthor-bannkreis-tirfelyn-hof",

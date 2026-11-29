@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/abaelor.json",
+  "character": {
+    "id": "caer-ysgellfor-abaelor",
+    "name": "Abaelor",
+    "title": "Zwingermeister",
+    "role": "Zwingermeister",
+    "gender": "männlich",
+    "age": 44,
+    "birth": "1696",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/abaelor.webp",
+    "bio": "Abaelor betreut die sechs Burghunde und hält den Zwinger sauber. Er stimmt den Einsatz der Tiere mit dem Wachvogt ab. Für die Jagdhunde spricht er sich mit Tegid aus, während Oeneth ihm bei der täglichen Versorgung hilft.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-abaelor"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-abaelor",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Abaelor",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Abaelor"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "44 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Zwingermeister"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Caer Ysgellfor"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/abaelor.webp",
+        "biographyTitle": "Zwingermeister",
+        "biographyText": "<p>Abaelor betreut die sechs Burghunde und hält den Zwinger sauber. Er stimmt den Einsatz der Tiere mit dem Wachvogt ab. Für die Jagdhunde spricht er sich mit Tegid aus, während Oeneth ihm bei der täglichen Versorgung hilft.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Caer Ysgellfor",
+            "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+          }
+        ]
+      }
+    }
+  }
+}

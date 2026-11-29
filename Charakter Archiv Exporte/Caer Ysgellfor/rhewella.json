@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/rhewella.json",
+  "character": {
+    "id": "caer-ysgellfor-rhewella",
+    "name": "Rhewella",
+    "title": "Schreiberin der Burg",
+    "role": "Schreiberin der Burg",
+    "gender": "weiblich",
+    "age": 24,
+    "birth": "1716",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhewella.webp",
+    "bio": "Rhewella nimmt Eingaben entgegen, fertigt Abschriften an und prüft Namen auf den Quittungen. Für Zoll- und Frachtfragen stimmt sie sich mit Gwenonwy ab. Reisenden erklärt sie, wer über ihr Anliegen entscheidet.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-rhewella"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-rhewella",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Rhewella",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Rhewella"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "24 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Schreiberin der Burg"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Caer Ysgellfor"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhewella.webp",
+        "biographyTitle": "Schreiberin der Burg",
+        "biographyText": "<p>Rhewella nimmt Eingaben entgegen, fertigt Abschriften an und prüft Namen auf den Quittungen. Für Zoll- und Frachtfragen stimmt sie sich mit Gwenonwy ab. Reisenden erklärt sie, wer über ihr Anliegen entscheidet.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Caer Ysgellfor",
+            "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "dataPath": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/data.json",
-  "revision": 33,
-  "updatedAt": "2026-11-24T00:42:48.909Z",
+  "revision": 34,
+  "updatedAt": "2026-11-29T00:00:00.000Z",
   "state": {
     "pins": [
       {
@@ -6847,8 +6847,8 @@
         "title": "Caer Ysgellfor",
         "cat": "location-festung",
         "kind": "place",
-        "img": "",
-        "imgLink": "",
+        "img": "/Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor.webp",
+        "imgLink": "/Karten/karte.html?map=caer-ysgellfor",
         "crest": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-ysgellfor.png",
         "crestLink": "/Stammbäume/Stammbaum.html?family=haus-ysgellfor&mode=view",
         "banner": "/Stammbäume/assets/images/regions/llamreis-ankunft.png",
@@ -6867,7 +6867,7 @@
           },
           {
             "k": "Befehlshaber",
-            "v": "Rhydric Argall - Burgverwalter und Hauptmann"
+            "v": "Rhydric Argall · Statthalter und Hauptmann seit 1738"
           },
           {
             "k": "Unterstellung",
@@ -6879,7 +6879,7 @@
           },
           {
             "k": "Aufgaben",
-            "v": "Getreide und Vorräte sammeln, Weitertransport nach Gwynthor sichern, Hauptstraße und umliegende Höfe schützen"
+            "v": "Straßendienst, Zoll und Vorratsannahme für Gwynthor, auch aus Bronhir und Bronfelen"
           },
           {
             "k": "Lage",
@@ -6887,14 +6887,14 @@
           },
           {
             "k": "Befestigung",
-            "v": "Kleine, für Wach- und Vorratsdienst ausgelegte Festung"
+            "v": "Runde Holzpalisade um Durchfahrt und Arbeitsplätze. Steinerne Hauptburg südlich der Straße."
           },
           {
             "k": "Zustand",
             "v": "Der fortgesetzte Dienst und die ungelöste Mordserie überfordern den Hauptmann"
           }
         ],
-        "text": "**Caer Ysgellfor** ist eine kleine Festung an der Hauptstraße im östlichen Bannkreis. Hier werden Getreide und andere Vorräte der umliegenden Höfe gesammelt, bevor sie unmittelbar nach Gwynthor weitergehen. Die Besatzung schützt die Straße, die Transporte und die verstreuten Höfe.\n\n**Rhydric Argall** verantwortet Burgverwaltung und Wachdienst als Hauptmann. Er lebt hier mit seinem siebzehnjährigen Sohn **Perwyn Argall**, der ihm als Knappe dient. Der vierzigjährige Hauptmann ist mit dem Fleischsammler vollkommen überfordert: Vorratsbetrieb und Wachdienst laufen weiter, während die Mordserie ungelöst bleibt.\n\n**Madog Ysgellfor und seine Familie** betreuen die zivile Vorratsannahme und Lagerwirtschaft. Die Argall-Hauptfamilie hat ihren Stammsitz weiterhin in Llysfaen.",
+        "text": "**Caer Ysgellfor** sichert die Hauptstraße und die Höfe im östlichen Bannkreis. Die Straße durchquert die Anlage zwischen zwei Zollstationen. Die kleine steinerne Hauptburg liegt südlich der Durchfahrt.\n\nGemüse, Fleisch, Obst, Holz, Felle, Weizen und anderes Getreide werden hier gesammelt. Die Vorräte bleiben bis zur Weiterfahrt nach Gwynthor im Ort. Zur Annahme gehören Ladungen aus dem Nordosten, darunter aus Bronhir und Bronfelen.\n\n**Rhydric Argall** ist seit 1738 Statthalter und Hauptmann. Er folgte auf den verstorbenen Burgherrn. Sein siebzehnjähriger Sohn und Knappe **Perwyn Argall** lebt ebenfalls hier. Der Stammsitz der Argall bleibt Llysfaen.\n\n**Madog Ysgellfor** ist Burgvogt. Die bürgerliche Familie lebt seit dem Bau der Burg hier und stellt das Personal für Zoll, Abgaben und Vorratswirtschaft. Die Anlage trägt ihren Namen zu Ehren ihrer langjährigen Amtsarbeit.\n\nDie ungelöste Mordserie des Fleischsammlers hat den Hauptmann vollkommen überfordert. Vorratsbetrieb und Wachdienst laufen weiter.\n\n[URL=/Karten/karte.html?map=caer-ysgellfor]Ortskarte von Caer Ysgellfor öffnen[/URL]\n\n[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor]Burg und Gebäude im Almanach öffnen[/URL]",
         "secret": false,
         "templateId": "militaer",
         "residentFamilyIds": [

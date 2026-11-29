@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/eluned.json",
+  "character": {
+    "id": "caer-ysgellfor-eluned",
+    "name": "Eluned",
+    "title": "Burgköchin",
+    "role": "Burgköchin",
+    "gender": "weiblich",
+    "age": 52,
+    "birth": "1688",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/eluned.webp",
+    "bio": "Eluned kocht für die Burg und teilt den Küchenvorrat ein. Ob jemand einen Becher Wasser oder eine warme Mahlzeit braucht, erkennt sie oft noch vor der Bitte.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-eluned"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-eluned",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Eluned",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Eluned"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "52 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Burgköchin"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Caer Ysgellfor"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/eluned.webp",
+        "biographyTitle": "Burgköchin",
+        "biographyText": "<p>Eluned kocht für die Burg und teilt den Küchenvorrat ein. Ob jemand einen Becher Wasser oder eine warme Mahlzeit braucht, erkennt sie oft noch vor der Bitte.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Caer Ysgellfor",
+            "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+          }
+        ]
+      }
+    }
+  }
+}

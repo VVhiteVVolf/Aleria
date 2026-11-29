@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/guto.json",
+  "character": {
+    "id": "caer-ysgellfor-guto",
+    "name": "Guto",
+    "title": "Viehwart",
+    "role": "Viehwart",
+    "gender": "männlich",
+    "age": 34,
+    "birth": "1706",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/guto.webp",
+    "bio": "Guto kümmert sich um Stall und Koppel. Er kennt den Bedarf seiner Tiere und bespricht mit dem Vorratshof, wann eine Fuhre möglich ist.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-guto"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-guto",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Guto",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Guto"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "34 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Viehwart"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Viehhof und Koppel"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/guto.webp",
+        "biographyTitle": "Viehwart",
+        "biographyText": "<p>Guto kümmert sich um Stall und Koppel. Er kennt den Bedarf seiner Tiere und bespricht mit dem Vorratshof, wann eine Fuhre möglich ist.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Viehhof und Koppel",
+            "text": "Stallarbeit und Viehversorgung am Ortsrand",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-viehhof"
+          }
+        ]
+      }
+    }
+  }
+}

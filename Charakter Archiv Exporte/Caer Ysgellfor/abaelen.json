@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/abaelen.json",
+  "character": {
+    "id": "caer-ysgellfor-abaelen",
+    "name": "Abaelen",
+    "title": "Burgkaplan",
+    "role": "Burgkaplan",
+    "gender": "männlich",
+    "age": 96,
+    "birth": "1644",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/abaelen.webp",
+    "bio": "Abaelen ist seit Langem blind und steht mit seinen sechsundneunzig Jahren noch aufrecht. Auf seinen schlichten Stab gestützt empfängt er Menschen, die in der Kapelle Ruhe oder ein Gespräch suchen. Er lehrt Neddyr und Saithen, die Aufgaben der Kapelle und das Gedenken an die Verstorbenen weiterzuführen.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-abaelen"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-abaelen",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Abaelen",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Abaelen"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "96 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Burgkaplan"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Caer Ysgellfor"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/abaelen.webp",
+        "biographyTitle": "Burgkaplan",
+        "biographyText": "<p>Abaelen ist seit Langem blind und steht mit seinen sechsundneunzig Jahren noch aufrecht. Auf seinen schlichten Stab gestützt empfängt er Menschen, die in der Kapelle Ruhe oder ein Gespräch suchen. Er lehrt Neddyr und Saithen, die Aufgaben der Kapelle und das Gedenken an die Verstorbenen weiterzuführen.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Caer Ysgellfor",
+            "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+          }
+        ]
+      }
+    }
+  }
+}

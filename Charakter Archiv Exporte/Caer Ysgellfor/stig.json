@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/stig.json",
+  "character": {
+    "id": "caer-ysgellfor-stig",
+    "name": "Stig",
+    "title": "Waffenknecht",
+    "role": "Waffenknecht",
+    "gender": "männlich",
+    "age": 23,
+    "birth": "1717",
+    "race": "Mensch",
+    "origin": "Aldrimar",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/stig.webp",
+    "bio": "Stig stammt aus Aldrimar, ist ledig und hilft Cefin bei der Ausgabe des Dienstgeräts. Er lernt noch die örtlichen Amtsausdrücke und fragt geduldig nach.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-stig"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-stig",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Stig",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Stig"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "23 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Waffenknecht"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Caer Ysgellfor"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/stig.webp",
+        "biographyTitle": "Waffenknecht",
+        "biographyText": "<p>Stig stammt aus Aldrimar, ist ledig und hilft Cefin bei der Ausgabe des Dienstgeräts. Er lernt noch die örtlichen Amtsausdrücke und fragt geduldig nach.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Caer Ysgellfor",
+            "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+          }
+        ]
+      }
+    }
+  }
+}

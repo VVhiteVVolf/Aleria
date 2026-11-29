@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/maeron.json",
+  "character": {
+    "id": "caer-ysgellfor-maeron",
+    "name": "Maeron",
+    "title": "Wachvogt",
+    "role": "Wachvogt",
+    "gender": "männlich",
+    "age": 51,
+    "birth": "1689",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/maeron.webp",
+    "bio": "Maeron führt die zwanzig Ortswachen und hält ihre Meldungen zusammen. Er kennt die meisten Fuhrleute an Stimme oder Gespann. Beunruhigte Reisende führt er zuerst zur Bank in der Wachstube.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-maeron"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-maeron",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Maeron",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Maeron"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "51 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Wachvogt"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Caer Ysgellfor"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/maeron.webp",
+        "biographyTitle": "Wachvogt",
+        "biographyText": "<p>Maeron führt die zwanzig Ortswachen und hält ihre Meldungen zusammen. Er kennt die meisten Fuhrleute an Stimme oder Gespann. Beunruhigte Reisende führt er zuerst zur Bank in der Wachstube.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Caer Ysgellfor",
+            "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -4,12 +4,12 @@
   "moneyUnit": "Kupfertaler",
   "method": "Interne Konsistenzprüfung einer fiktiven Wirtschaft. Vergleichsskala: 24 KT sparsamer Vierpersonenbedarf + 3 KT freie Mittel; 27 KT Hafenlohn bei sechs Diensttagen. Keine historische Preisstatistik.",
   "summary": {
-    "rows": 1613,
+    "rows": 1637,
     "adjusted": 148,
-    "retained": 1258,
+    "retained": 1282,
     "notOffered": 205,
     "unavailable": 2,
-    "eligibleVenues": 23,
+    "eligibleVenues": 26,
     "horseAndLivestockPriceChanges": 0
   },
   "limitations": [
@@ -414,6 +414,118 @@
         "Llamreis Ankunft",
         "Bannkreis Gwynthor",
         "Zum Roten Tor"
+      ],
+      "eligible": true,
+      "reason": "Begehbarer Verkaufsort mit Güterangebot."
+    },
+    {
+      "id": "caer-ysgellfor",
+      "title": "Caer Ysgellfor",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "eligible": false,
+      "reason": "Kein konkret erwerbbares Güter- oder Badeangebot."
+    },
+    {
+      "id": "caer-ysgellfor-haus-ysgellfor",
+      "title": "Haus der Ysgellfor",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "eligible": false,
+      "reason": "Kein konkret erwerbbares Güter- oder Badeangebot."
+    },
+    {
+      "id": "caer-ysgellfor-herberge",
+      "title": "Zur Ährengarbe",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "eligible": true,
+      "reason": "Begehbarer Verkaufsort mit Güterangebot."
+    },
+    {
+      "id": "caer-ysgellfor-schmiede",
+      "title": "Schmiede & Stellmacherei",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "eligible": true,
+      "reason": "Begehbarer Verkaufsort mit Güterangebot."
+    },
+    {
+      "id": "caer-ysgellfor-vorratshof",
+      "title": "Vorratshof und Speicher",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "eligible": false,
+      "reason": "Kein konkret erwerbbares Güter- oder Badeangebot."
+    },
+    {
+      "id": "caer-ysgellfor-ackerhof",
+      "title": "Ackerhof bei den Feldern",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "eligible": false,
+      "reason": "Kein konkret erwerbbares Güter- oder Badeangebot."
+    },
+    {
+      "id": "caer-ysgellfor-viehhof",
+      "title": "Viehhof und Koppel",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "eligible": false,
+      "reason": "Kein konkret erwerbbares Güter- oder Badeangebot."
+    },
+    {
+      "id": "caer-ysgellfor-kraemerladen",
+      "title": "Maesrens Reisebedarf",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
       ],
       "eligible": true,
       "reason": "Begehbarer Verkaufsort mit Güterangebot."
@@ -31280,6 +31392,558 @@
       ],
       "decision": "beibehalten",
       "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
+    },
+    {
+      "source": "Zur Ährengarbe",
+      "moduleId": "caer-ysgellfor-herberge",
+      "pageIndex": 2,
+      "itemIndex": 0,
+      "id": "wurzeleintopf",
+      "optionIndex": 0,
+      "name": "Wurzeleintopf mit Brot",
+      "unit": "Eine Schüssel und eine Scheibe Brot",
+      "price": {
+        "minCopper": 0.85,
+        "maxCopper": 0.85
+      },
+      "category": "speisen",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.85,
+        0.85
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Ährengarbe",
+      "moduleId": "caer-ysgellfor-herberge",
+      "pageIndex": 2,
+      "itemIndex": 1,
+      "id": "kaese-brotzeit",
+      "optionIndex": 0,
+      "name": "Brotzeit mit Hofkäse",
+      "unit": "Zwei Brotscheiben, Käse und eingelegtes Gemüse",
+      "price": {
+        "minCopper": 0.65,
+        "maxCopper": 0.65
+      },
+      "category": "speisen",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.65,
+        0.65
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Ährengarbe",
+      "moduleId": "caer-ysgellfor-herberge",
+      "pageIndex": 2,
+      "itemIndex": 2,
+      "id": "raeucherproviant",
+      "optionIndex": 0,
+      "name": "Wegbrot mit Räucherfleisch",
+      "unit": "Ein Bündel in einfachem Packleinen",
+      "price": {
+        "minCopper": 1.2,
+        "maxCopper": 1.2
+      },
+      "category": "speisen",
+      "status": "available",
+      "before": null,
+      "after": [
+        1.2,
+        1.2
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Ährengarbe",
+      "moduleId": "caer-ysgellfor-herberge",
+      "pageIndex": 2,
+      "itemIndex": 3,
+      "id": "apfelmost",
+      "optionIndex": 0,
+      "name": "Süßer Apfelmost",
+      "unit": "Ein Becher · 0,25 l",
+      "price": {
+        "minCopper": 0.4,
+        "maxCopper": 0.4
+      },
+      "category": "getraenke",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.4,
+        0.4
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Ährengarbe",
+      "moduleId": "caer-ysgellfor-herberge",
+      "pageIndex": 2,
+      "itemIndex": 4,
+      "id": "ysgellfor-duennes-bier",
+      "optionIndex": 0,
+      "name": "Dünnes gewässertes Bier",
+      "unit": "Krug",
+      "price": {
+        "minCopper": 0.15,
+        "maxCopper": 0.15
+      },
+      "category": "getraenke",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.15,
+        0.15
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Ährengarbe",
+      "moduleId": "caer-ysgellfor-herberge",
+      "id": "service-0",
+      "name": "Ein Bett in der Gästekammer",
+      "unit": "Eine Person · eine Nacht",
+      "price": {
+        "minCopper": 0.9,
+        "maxCopper": 0.9
+      },
+      "category": "Dienstleistung",
+      "unchangedService": true,
+      "before": [
+        0.9,
+        0.9
+      ],
+      "after": [
+        0.9,
+        0.9
+      ],
+      "decision": "beibehalten",
+      "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
+    },
+    {
+      "source": "Zur Ährengarbe",
+      "moduleId": "caer-ysgellfor-herberge",
+      "id": "service-1",
+      "name": "Die ganze Gästekammer",
+      "unit": "Ganze Kammer · bis zu zwei Personen · eine Nacht",
+      "price": {
+        "minCopper": 2.3,
+        "maxCopper": 2.3
+      },
+      "category": "Dienstleistung",
+      "unchangedService": true,
+      "before": [
+        2.3,
+        2.3
+      ],
+      "after": [
+        2.3,
+        2.3
+      ],
+      "decision": "beibehalten",
+      "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
+    },
+    {
+      "source": "Zur Ährengarbe",
+      "moduleId": "caer-ysgellfor-herberge",
+      "id": "service-2",
+      "name": "Ein Pferd im Gästestall",
+      "unit": "Ein Pferd · eine Nacht",
+      "price": {
+        "minCopper": 1,
+        "maxCopper": 1
+      },
+      "category": "Dienstleistung",
+      "unchangedService": true,
+      "before": [
+        1,
+        1
+      ],
+      "after": [
+        1,
+        1
+      ],
+      "decision": "beibehalten",
+      "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
+    },
+    {
+      "source": "Schmiede & Stellmacherei",
+      "moduleId": "caer-ysgellfor-schmiede",
+      "pageIndex": 2,
+      "itemIndex": 0,
+      "id": "eisennaegel",
+      "optionIndex": 0,
+      "name": "Handgeschmiedete Eisennägel",
+      "unit": "Ein Bund zu zehn Nägeln",
+      "price": {
+        "minCopper": 0.4,
+        "maxCopper": 0.4
+      },
+      "category": "beschlaege",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.4,
+        0.4
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Schmiede & Stellmacherei",
+      "moduleId": "caer-ysgellfor-schmiede",
+      "pageIndex": 2,
+      "itemIndex": 1,
+      "id": "bandscharnier",
+      "optionIndex": 0,
+      "name": "Eisernes Bandscharnier",
+      "unit": "Ein Scharnier mit Stift",
+      "price": {
+        "minCopper": 1.4,
+        "maxCopper": 1.4
+      },
+      "category": "beschlaege",
+      "status": "available",
+      "before": null,
+      "after": [
+        1.4,
+        1.4
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Schmiede & Stellmacherei",
+      "moduleId": "caer-ysgellfor-schmiede",
+      "pageIndex": 2,
+      "itemIndex": 2,
+      "id": "kesselhaken",
+      "optionIndex": 0,
+      "name": "Schlichter Kesselhaken",
+      "unit": "Ein S-förmiger Haken",
+      "price": {
+        "minCopper": 0.95,
+        "maxCopper": 0.95
+      },
+      "category": "beschlaege",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.95,
+        0.95
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Schmiede & Stellmacherei",
+      "moduleId": "caer-ysgellfor-schmiede",
+      "pageIndex": 2,
+      "itemIndex": 3,
+      "id": "hufeisen",
+      "optionIndex": 0,
+      "name": "Eisernes Hufeisen",
+      "unit": "Ein loses Hufeisen in gängiger Größe",
+      "price": {
+        "minCopper": 1.2,
+        "maxCopper": 1.2
+      },
+      "category": "fahrzeug-und-stall",
+      "status": "available",
+      "before": null,
+      "after": [
+        1.2,
+        1.2
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Schmiede & Stellmacherei",
+      "moduleId": "caer-ysgellfor-schmiede",
+      "pageIndex": 2,
+      "itemIndex": 4,
+      "id": "radreif",
+      "optionIndex": 0,
+      "name": "Eiserner Radreif",
+      "unit": "Ein loser Radreifen für ein gewöhnliches Wagenrad",
+      "price": {
+        "minCopper": 4.5,
+        "maxCopper": 4.5
+      },
+      "category": "fahrzeug-und-stall",
+      "status": "available",
+      "before": null,
+      "after": [
+        4.5,
+        4.5
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Schmiede & Stellmacherei",
+      "moduleId": "caer-ysgellfor-schmiede",
+      "id": "service-0",
+      "name": "Ein Pferd beschlagen",
+      "unit": "Ein gewöhnliches Eisen einschließlich Anbringen",
+      "price": {
+        "minCopper": 2,
+        "maxCopper": 2
+      },
+      "category": "Dienstleistung",
+      "unchangedService": true,
+      "before": [
+        2,
+        2
+      ],
+      "after": [
+        2,
+        2
+      ],
+      "decision": "beibehalten",
+      "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
+    },
+    {
+      "source": "Schmiede & Stellmacherei",
+      "moduleId": "caer-ysgellfor-schmiede",
+      "id": "service-1",
+      "name": "Wagenbeschlag ausbessern",
+      "unit": "Eine kleine Reparatur an Radreifen oder Wagenbeschlag",
+      "price": {
+        "minCopper": 2.5,
+        "maxCopper": 2.5
+      },
+      "category": "Dienstleistung",
+      "unchangedService": true,
+      "before": [
+        2.5,
+        2.5
+      ],
+      "after": [
+        2.5,
+        2.5
+      ],
+      "decision": "beibehalten",
+      "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
+    },
+    {
+      "source": "Schmiede & Stellmacherei",
+      "moduleId": "caer-ysgellfor-schmiede",
+      "id": "service-2",
+      "name": "Hofgerät ausbessern",
+      "unit": "Ein Gerät · eine kleine Reparatur",
+      "price": {
+        "minCopper": 0.8,
+        "maxCopper": 0.8
+      },
+      "category": "Dienstleistung",
+      "unchangedService": true,
+      "before": [
+        0.8,
+        0.8
+      ],
+      "after": [
+        0.8,
+        0.8
+      ],
+      "decision": "beibehalten",
+      "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
+    },
+    {
+      "source": "Maesrens Reisebedarf",
+      "moduleId": "caer-ysgellfor-kraemerladen",
+      "pageIndex": 2,
+      "itemIndex": 0,
+      "id": "ysgellfor-kraemerladen-seil",
+      "optionIndex": 0,
+      "name": "Seil (Hanf, 15m)",
+      "unit": "1 Bündel",
+      "price": {
+        "minCopper": 6,
+        "maxCopper": 6
+      },
+      "category": "reisebedarf",
+      "status": "available",
+      "before": null,
+      "after": [
+        6,
+        6
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Maesrens Reisebedarf",
+      "moduleId": "caer-ysgellfor-kraemerladen",
+      "pageIndex": 2,
+      "itemIndex": 1,
+      "id": "ysgellfor-kraemerladen-lampenoel",
+      "optionIndex": 0,
+      "name": "Lampenöl (Flasche)",
+      "unit": "1 Flasche",
+      "price": {
+        "minCopper": 0.6,
+        "maxCopper": 0.6
+      },
+      "category": "reisebedarf",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.6,
+        0.6
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Maesrens Reisebedarf",
+      "moduleId": "caer-ysgellfor-kraemerladen",
+      "pageIndex": 2,
+      "itemIndex": 2,
+      "id": "ysgellfor-kraemerladen-nadel-faden",
+      "optionIndex": 0,
+      "name": "Nadel & Faden",
+      "unit": "1 Set",
+      "price": {
+        "minCopper": 1,
+        "maxCopper": 1
+      },
+      "category": "reisebedarf",
+      "status": "available",
+      "before": null,
+      "after": [
+        1,
+        1
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Maesrens Reisebedarf",
+      "moduleId": "caer-ysgellfor-kraemerladen",
+      "pageIndex": 2,
+      "itemIndex": 3,
+      "id": "taschenwachstuch",
+      "optionIndex": 0,
+      "name": "Kleines Wachstuch",
+      "unit": "Ein Tuch · etwa einen halben Schritt im Quadrat",
+      "price": {
+        "minCopper": 2.5,
+        "maxCopper": 2.5
+      },
+      "category": "reisebedarf",
+      "status": "available",
+      "before": null,
+      "after": [
+        2.5,
+        2.5
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Maesrens Reisebedarf",
+      "moduleId": "caer-ysgellfor-kraemerladen",
+      "pageIndex": 2,
+      "itemIndex": 4,
+      "id": "hartbrot",
+      "optionIndex": 0,
+      "name": "Hartbrot für den Weg",
+      "unit": "Vier kleine Stücke im Leinenstreifen",
+      "price": {
+        "minCopper": 0.35,
+        "maxCopper": 0.35
+      },
+      "category": "proviant",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.35,
+        0.35
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Maesrens Reisebedarf",
+      "moduleId": "caer-ysgellfor-kraemerladen",
+      "pageIndex": 2,
+      "itemIndex": 5,
+      "id": "doerrobst",
+      "optionIndex": 0,
+      "name": "Dörrobst im Leinenbeutel",
+      "unit": "Ein kleiner Beutel",
+      "price": {
+        "minCopper": 0.55,
+        "maxCopper": 0.55
+      },
+      "category": "proviant",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.55,
+        0.55
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Maesrens Reisebedarf",
+      "moduleId": "caer-ysgellfor-kraemerladen",
+      "pageIndex": 2,
+      "itemIndex": 6,
+      "id": "rauchfleischbuendel",
+      "optionIndex": 0,
+      "name": "Räucherfleisch im Reisebündel",
+      "unit": "Ein kleines Bündel geschnittenes Rindfleisch",
+      "price": {
+        "minCopper": 1.5,
+        "maxCopper": 1.5
+      },
+      "category": "proviant",
+      "status": "available",
+      "before": null,
+      "after": [
+        1.5,
+        1.5
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Maesrens Reisebedarf",
+      "moduleId": "caer-ysgellfor-kraemerladen",
+      "pageIndex": 2,
+      "itemIndex": 7,
+      "id": "haferbeutel",
+      "optionIndex": 0,
+      "name": "Hafer im Reisebeutel",
+      "unit": "Ein kleiner Leinenbeutel trockener Haferkörner",
+      "price": {
+        "minCopper": 0.45,
+        "maxCopper": 0.45
+      },
+      "category": "proviant",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.45,
+        0.45
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
     },
     {
       "source": "Die Krumme Kanne",

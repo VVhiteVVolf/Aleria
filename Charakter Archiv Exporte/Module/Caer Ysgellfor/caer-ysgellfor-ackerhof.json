@@ -1,0 +1,177 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-11-29T00:00:00.000Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Caer Ysgellfor",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "tab": "Völker & Kulturen",
+      "desc": "Die Straßenburg, ihre Amtsfamilie und die Arbeitshöfe von Caer Ysgellfor.",
+      "iconUrl": "/AleriaAlmanach/assets/caer-ysgellfor/icons/burg.webp"
+    },
+    "entry": {
+      "id": "caer-ysgellfor-ackerhof",
+      "title": "Ackerhof bei den Feldern",
+      "subtitle": "Getreidestreifen, Gemüsebeete und Obst am Rand des Ortes",
+      "type": "Kleiner Acker- und Gartenhof",
+      "category": "Caer Ysgellfor · Bannkreis Gwynthor",
+      "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/ackerhof.webp",
+      "previewImage": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/ackerhof.webp",
+      "icon": "⌂",
+      "symbol": "/AleriaAlmanach/assets/caer-ysgellfor/icons/ackerhof.webp",
+      "stamp": "Ackerhof bei den Feldern",
+      "schemaVersion": 1,
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [
+        "caer-ysgellfor-mair",
+        "caer-ysgellfor-guto"
+      ],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Ackerhof bei den Feldern",
+          "commentThreadKey": "ueberblick",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/ackerhof.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "stats": [
+            [
+              "Hofbetrieb",
+              "Mair"
+            ],
+            [
+              "Ertrag",
+              "Gemüse · Getreide · saisonales Obst"
+            ],
+            [
+              "Arbeitsspitzen",
+              "Nachbarschaftshilfe · Erntehilfe"
+            ],
+            [
+              "Ort",
+              "Caer Ysgellfor · Bannkreis Gwynthor"
+            ]
+          ],
+          "description": "<p>Mair bewirtschaftet am Rand des Orts schmale Getreidestreifen, einen Küchengarten und wenige Obstbäume. Saatgut, Eigenbedarf und für die Wintermonate eingelagertes Gemüse rechnet sie aus der verfügbaren Ernte heraus. Erst danach meldet sie Gwenonwy, was zur Abgabe und zur nächsten Fuhre bereitliegt.</p><p>Für Pflügen, Schnitt und das Einbringen der Ernte helfen sich die kleinen Höfe gegenseitig. Guto hilft bei schweren Fuhren. Mair legt dafür Nebenfrüchte und unbrauchbare Pflanzenteile für den Viehhof zurück, soweit sie sich zum Füttern eignen. Bei besonders reicher Ernte bestellt sie zusätzliche Hände zum Binden und Tragen.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur interaktiven Ortskarte</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor\">Zur Burg und Ortsübersicht</a></p><h3>Szenen</h3><ul><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-ackerhof&amp;thread=caer-ysgellfor-ackerhof%3A%3Asession%3Acaer-ysgellfor-ackerhof\">Ackerhof bei den Feldern</a></li></ul>"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Hierarchie · Ackerhof bei den Feldern",
+          "commentThreadKey": "hierarchie",
+          "hierarchyPage": true,
+          "hierarchy": {
+            "organizationTitle": "Hierarchie · Ackerhof bei den Feldern",
+            "eyebrow": "Caer Ysgellfor",
+            "subtitle": "Getreidestreifen, Gemüsebeete und Obst am Rand des Ortes",
+            "emblem": "/AleriaAlmanach/assets/caer-ysgellfor/icons/ackerhof.webp",
+            "centerLabel": "Bannkreis Gwynthor",
+            "motto": "Kleiner Acker- und Gartenhof",
+            "sideImage": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/ackerhof.webp",
+            "description": "<p>Mair führt den Ackerhof und teilt Feldarbeit und Hilfen ein. Guto hilft als Nachbar bei Fuhren. Gwenonwy nimmt die Abgabemeldung für den Vorratshof entgegen.</p>",
+            "detailsTitle": "Ort und Aufgaben",
+            "details": [
+              {
+                "label": "Hofbetrieb",
+                "value": "Mair"
+              },
+              {
+                "label": "Ertrag",
+                "value": "Gemüse · Getreide · saisonales Obst"
+              },
+              {
+                "label": "Arbeitsspitzen",
+                "value": "Nachbarschaftshilfe · Erntehilfe"
+              }
+            ],
+            "chartTitle": "Zuständigkeiten",
+            "treeDisplayMode": "tabs",
+            "levels": [],
+            "trees": [
+              {
+                "id": "hofbetrieb",
+                "label": "Ackerhof",
+                "parentTreeId": "",
+                "levels": [
+                  {
+                    "label": "Hofleitung und Feldarbeit",
+                    "nodes": [
+                      {
+                        "id": "ackerhof-mair",
+                        "title": "Mair",
+                        "subtitle": "Bäuerin am Ackerhof",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/mair.webp",
+                        "text": "<p>Mair bewirtschaftet die Beete und schmalen Ackerstücke am Rand des Ortes. Bei der Abgabe rechnet sie nach tatsächlichem Ertrag und hält den Hofbedarf von der lieferbaren Ernte getrennt.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-mair\">Zur Figurenakte</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Nachbarhilfe bei der Fuhre",
+                    "nodes": [
+                      {
+                        "id": "ackerhof-guto",
+                        "title": "Guto",
+                        "subtitle": "Viehwart",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/guto.webp",
+                        "text": "<p>Guto kümmert sich um Stall und Koppel. Er kennt den Bedarf seiner Tiere und bespricht mit dem Vorratshof, wann eine Fuhre möglich ist.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-guto\">Zur Figurenakte</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Saisonarbeit",
+                    "nodes": [
+                      {
+                        "id": "ackerhof-erntehilfe",
+                        "title": "Erntehilfe",
+                        "subtitle": "Bei Schnitt und Einbringen",
+                        "portrait": "",
+                        "text": "<p>Hilft bei vollem Ernteanfall beim Binden, Sammeln und Tragen. Mair weist die Feldstücke und den trockenen Ablageplatz zu.</p>"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Ackerhof bei den Feldern",
+          "commentThreadKey": "caer-ysgellfor-ackerhof",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/ackerhof.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "caer-ysgellfor-mair",
+            "person--haus-ysgellfor--gwenonwy-ysgellfor",
+            "caer-ysgellfor-guto"
+          ],
+          "sessionIntro": "<p>An das kleine Hofhaus schließen Beete, Obstbäume und schmale Getreidestreifen an. Unter dem Vordach legt Mair Saatgut und Wintervorrat beiseite. Gwenonwy wartet am Hoftisch auf die verfügbare Menge für die Annahme, während Guto den Karren für die Körbe und Säcke an die Tür zieht.</p><p><strong>Hier anzutreffen</strong> Mair, Gwenonwy Ysgellfor, Guto.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Kleiner Acker- und Gartenhof · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        }
+      ]
+    }
+  }
+}

@@ -23,7 +23,7 @@ test('eight rural families have valid contemporary household graphs and one Gwyn
     assert.equal(entry.type, 'commoner');
     assert.equal(f.lineage.crestFrame, 'iron');
     const expanded = ['haus-tirfelyn', 'haus-helfaen', 'haus-marchwern'].includes(f.document.id);
-    assert.equal(f.timeJumps.length, f.document.id === 'haus-ysgellfor' ? 0 : 1);
+    assert.equal(f.timeJumps.length, 1);
     assert.ok(f.persons.every(p => p.name !== '???'));
     assert.equal(f.extensions.courtDecisionPending, undefined);
     assert.equal(f.extensions.houseBiographyModule.schema, 'aleria.house-module');

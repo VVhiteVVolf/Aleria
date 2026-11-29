@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/hakon.json",
+  "character": {
+    "id": "caer-ysgellfor-hakon",
+    "name": "Hakon",
+    "title": "Gefangener im Burgarrest",
+    "role": "Gefangener im Burgarrest",
+    "gender": "männlich",
+    "age": 32,
+    "birth": "1708",
+    "race": "Mensch",
+    "origin": "Aldrimar",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/hakon.webp",
+    "bio": "Hakon ist ein Reisender aus Aldrimar und befindet sich vorläufig im Burgarrest. Über den Anlass der Festhaltung und eine Entscheidung liegt hier keine bestätigte Auskunft vor.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-hakon"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-hakon",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Hakon",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Hakon"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "32 Jahre"
+        },
+        {
+          "label": "Aktenvermerk",
+          "value": "Gefangener im Burgarrest"
+        },
+        {
+          "label": "Aufenthalt",
+          "value": "Caer Ysgellfor"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/hakon.webp",
+        "biographyTitle": "Gefangener im Burgarrest",
+        "biographyText": "<p>Hakon ist ein Reisender aus Aldrimar und befindet sich vorläufig im Burgarrest. Über den Anlass der Festhaltung und eine Entscheidung liegt hier keine bestätigte Auskunft vor.</p>",
+        "documentsTitle": "Aufenthalt",
+        "documents": [
+          {
+            "title": "Caer Ysgellfor",
+            "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+          }
+        ]
+      }
+    }
+  }
+}

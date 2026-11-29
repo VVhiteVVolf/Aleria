@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-29T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/sioned.json",
+  "character": {
+    "id": "caer-ysgellfor-sioned",
+    "name": "Sioned Gwenithen",
+    "title": "Wirtin und Köchin",
+    "role": "Wirtin und Köchin",
+    "gender": "weiblich",
+    "age": 43,
+    "birth": "1697",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/sioned.webp",
+    "bio": "Sioned führt die Ährengarbe mit ihrem Bruder Rhunedd. Vor dem ersten Frühstück nimmt sie Lieferungen an und setzt den Herd in Gang. Sie entscheidet über die kleine Tageskarte und kann Rhunedd bei der Ankunft von Gästen vertreten.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-sioned"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-sioned",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Sioned Gwenithen",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Sioned Gwenithen"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "43 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Wirtin und Köchin"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Zur Ährengarbe"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/sioned.webp",
+        "biographyTitle": "Wirtin und Köchin",
+        "biographyText": "<p>Sioned führt die Ährengarbe mit ihrem Bruder Rhunedd. Vor dem ersten Frühstück nimmt sie Lieferungen an und setzt den Herd in Gang. Sie entscheidet über die kleine Tageskarte und kann Rhunedd bei der Ankunft von Gästen vertreten.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Zur Ährengarbe",
+            "text": "Die Straßenherberge der Gwenithen mit Schankstube, Gästekammer und kleinem Stallhof",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-herberge"
+          }
+        ]
+      }
+    }
+  }
+}

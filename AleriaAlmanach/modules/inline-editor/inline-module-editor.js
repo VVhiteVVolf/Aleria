@@ -491,6 +491,7 @@ function buildInlineComplexEditor(entry, page, type) {
   if (type === 'organization-network') return wrapInlineEditor(`${moduleMeta}${buildInlineOrganizationNetworkEditor(page)}`);
   if (type === 'economy-calculation') return wrapInlineEditor(`${moduleMeta}${AleriaEconomy.buildEditor(page, 'inline')}`);
   if (type === 'guild-services') return wrapInlineEditor(`${moduleMeta}${buildInlineGuildServicesEditor(page)}`);
+  if (type === 'family-directory') return wrapInlineEditor(`${moduleMeta}${buildFamilyDirectoryEditorContent(page, 'inline')}`);
   if (type === 'theatre-program') return wrapInlineEditor(`${moduleMeta}${buildInlineTheatreProgramEditor(page)}`);
   if (type === 'language') return wrapInlineEditor(`${moduleMeta}${buildInlineLanguageEditor(page)}`);
   if (type === 'name-list') return wrapInlineEditor(`${moduleMeta}${buildInlineNameListEditor(page)}`);

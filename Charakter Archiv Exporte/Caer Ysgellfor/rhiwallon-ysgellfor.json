@@ -1,0 +1,105 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-11-28T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/rhiwallon-ysgellfor.json",
+  "character": {
+    "name": "Rhiwallon Ysgellfor",
+    "title": "Zoll- und Abgabenverwalter",
+    "fraktion": "Familie Ysgellfor",
+    "role": "Zoll- und Abgabenverwalter",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Caer Ysgellfor · Bannkreis Gwynthor",
+    "origin": "Rheunwaith · Cenyr",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "43 Jahre. Madogs jüngerer Bruder und Witwer. Er erhebt die geltenden Abgaben am Tor, stellt Quittungen aus und führt die Zollbücher.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T00:00:00.000Z",
+    "updatedAt": "2026-11-28T00:00:00.000Z",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhiwallon-ysgellfor.webp",
+    "emotes": [],
+    "emotesOverride": false,
+    "imageSetSchemaVersion": 0,
+    "imageSets": [],
+    "activeImageSetId": "",
+    "imageSetsOverride": false,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-ysgellfor--rhiwallon-ysgellfor"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-ysgellfor--rhiwallon-ysgellfor",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1697",
+      "death": "",
+      "houseId": "house-ysgellfor",
+      "houseName": "Familie Ysgellfor",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-ysgellfor",
+          "personId": "rhiwallon-ysgellfor",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T00:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-ysgellfor&mode=view&person=rhiwallon-ysgellfor",
+          "fingerprint": "{\"name\":\"Rhiwallon Ysgellfor\",\"title\":\"Zoll- und Abgabenverwalter\",\"birth\":\"1697\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-ysgellfor\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhiwallon-ysgellfor.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"idwal-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-ysgellfor--idwal-ysgellfor\",\"name\":\"Idwal Ysgellfor\"},{\"personId\":\"spouse-idwal-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--family-tree--spouse-idwal-ysgellfor\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"spouse-rhiwallon-ysgellfor\",\"type\":\"marriage\",\"status\":\"ended\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--family-tree--spouse-rhiwallon-ysgellfor\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"tewdwr-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-ysgellfor--tewdwr-ysgellfor\",\"name\":\"Tewdwr Ysgellfor\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "idwal-ysgellfor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-ysgellfor--idwal-ysgellfor",
+            "name": "Idwal Ysgellfor"
+          },
+          {
+            "personId": "spouse-idwal-ysgellfor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--family-tree--spouse-idwal-ysgellfor",
+            "name": "Unbekannte Ehefrau"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "spouse-rhiwallon-ysgellfor",
+            "type": "marriage",
+            "status": "ended",
+            "certainty": "unknown",
+            "worldPersonId": "person--family-tree--spouse-rhiwallon-ysgellfor",
+            "name": "Unbekannte Ehefrau"
+          }
+        ],
+        "children": [
+          {
+            "personId": "tewdwr-ysgellfor",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-ysgellfor--tewdwr-ysgellfor",
+            "name": "Tewdwr Ysgellfor"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-ysgellfor--rhiwallon-ysgellfor",
+    "race": "Mensch",
+    "age": 43
+  }
+}

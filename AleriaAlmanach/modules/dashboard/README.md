@@ -45,6 +45,12 @@ Register und Suche. `handbook-dashboard.css` gestaltet Titelblatt und Übersicht
 Die Farbgebung verbindet weinrotes Buchleder, Messing und warmes Pergament.
 Die bestehenden Archivcontroller besitzen weiterhin Inhalte, Suche und Aktionen.
 
+Auf breiten Bildschirmen wachsen in der Handbuch-Übersicht die Buchseite und
+beide Seitenleisten. Die Übersichtssuche behält diese Breite. Die Kapitelansichten
+nutzen die normale Buchbreite. In beiden Gestaltungen passen sich die Szenenkacheln
+der verfügbaren Inhaltsbreite an und ergeben auf breiten Ansichten vier oder sechs
+Spalten für bis zu zwölf Szenen.
+
 Die ausgelieferten Illustrationen, Kapitelzeichen und OFL-Schriften liegen in
 `public/assets/archive-handbook/`. Generatororiginale, Prompts und Prüfsummen
 liegen unter [Bildquellen](../../docs/art/almanach-handbuch-20261127/).
