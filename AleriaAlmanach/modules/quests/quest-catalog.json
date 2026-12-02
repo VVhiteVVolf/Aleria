@@ -2967,6 +2967,34 @@
       "title": "Innenhof von Caer Ysgellfor"
     },
     {
+      "id": "asketenkloster-stille-einkehr",
+      "title": "Asketenkloster der Stillen Einkehr"
+    },
+    {
+      "id": "asketenkloster-stille-einkehr-uebungs-und-meditationsplatz",
+      "title": "Übungs- und Meditationsplatz"
+    },
+    {
+      "id": "asketenkloster-stille-einkehr-kapelle",
+      "title": "Große Kapelle"
+    },
+    {
+      "id": "asketenkloster-stille-einkehr-krypta",
+      "title": "Krypta und Höhlengewölbe"
+    },
+    {
+      "id": "asketenkloster-stille-einkehr-klosterhoefe",
+      "title": "Klosterhöfe und Außenwege"
+    },
+    {
+      "id": "asketenkloster-stille-einkehr-wohntrakt",
+      "title": "Wohntrakt und Versorgung"
+    },
+    {
+      "id": "asketenkloster-stille-einkehr-imkerei-und-kerzenmacherei",
+      "title": "Imkerei und Kerzenmacherei"
+    },
+    {
       "id": "gwynthor-federkiel",
       "title": "Gilde Federkiel - Gwynthor"
     },
@@ -6286,6 +6314,141 @@
       "moduleId": "castell-ysgellfor"
     },
     {
+      "id": "asketenkloster-stille-einkehr",
+      "title": "Asketenkloster der Stillen Einkehr",
+      "moduleId": "asketenkloster-stille-einkehr"
+    },
+    {
+      "id": "asketenkloster-stille-einkehr::session:klosteransicht",
+      "title": "Asketenkloster der Stillen Einkehr · Das verlassene Kloster",
+      "moduleId": "asketenkloster-stille-einkehr"
+    },
+    {
+      "id": "asketenkloster-stille-einkehr::page:hierarchie",
+      "title": "Asketenkloster der Stillen Einkehr · Die frühere Klosterordnung",
+      "moduleId": "asketenkloster-stille-einkehr"
+    },
+    {
+      "id": "asketenkloster-stille-einkehr-uebungs-und-meditationsplatz",
+      "title": "Übungs- und Meditationsplatz",
+      "moduleId": "asketenkloster-stille-einkehr-uebungs-und-meditationsplatz"
+    },
+    {
+      "id": "asketenkloster-stille-einkehr-uebungs-und-meditationsplatz::session:uebungs-und-meditationsplatz",
+      "title": "Übungs- und Meditationsplatz · Übungs- und Meditationsplatz",
+      "moduleId": "asketenkloster-stille-einkehr-uebungs-und-meditationsplatz"
+    },
+    {
+      "id": "asketenkloster-stille-einkehr-kapelle",
+      "title": "Große Kapelle",
+      "moduleId": "asketenkloster-stille-einkehr-kapelle"
+    },
+    {
+      "id": "asketenkloster-stille-einkehr-kapelle::session:kapellenschiff",
+      "title": "Große Kapelle · Kapellenschiff",
+      "moduleId": "asketenkloster-stille-einkehr-kapelle"
+    },
+    {
+      "id": "asketenkloster-stille-einkehr-kapelle::session:quellaltar",
+      "title": "Große Kapelle · Quellaltar",
+      "moduleId": "asketenkloster-stille-einkehr-kapelle"
+    },
+    {
+      "id": "asketenkloster-stille-einkehr-kapelle::session:stiller-seitenraum",
+      "title": "Große Kapelle · Stiller Seitenraum",
+      "moduleId": "asketenkloster-stille-einkehr-kapelle"
+    },
+    {
+      "id": "asketenkloster-stille-einkehr-krypta",
+      "title": "Krypta und Höhlengewölbe",
+      "moduleId": "asketenkloster-stille-einkehr-krypta"
+    },
+    {
+      "id": "asketenkloster-stille-einkehr-krypta::session:krypta",
+      "title": "Krypta und Höhlengewölbe · Krypta",
+      "moduleId": "asketenkloster-stille-einkehr-krypta"
+    },
+    {
+      "id": "asketenkloster-stille-einkehr-krypta::session:krypta-untergrund",
+      "title": "Krypta und Höhlengewölbe · Untergrund der Krypta",
+      "moduleId": "asketenkloster-stille-einkehr-krypta"
+    },
+    {
+      "id": "asketenkloster-stille-einkehr-krypta::session:hoehlengewoelbe",
+      "title": "Krypta und Höhlengewölbe · Höhlengewölbe",
+      "moduleId": "asketenkloster-stille-einkehr-krypta"
+    },
+    {
+      "id": "asketenkloster-stille-einkehr-krypta::session:tiefengang",
+      "title": "Krypta und Höhlengewölbe · Tiefengang",
+      "moduleId": "asketenkloster-stille-einkehr-krypta"
+    },
+    {
+      "id": "asketenkloster-stille-einkehr-krypta::session:heilige-quellhoehle",
+      "title": "Krypta und Höhlengewölbe · Heilige Quellhöhle",
+      "moduleId": "asketenkloster-stille-einkehr-krypta"
+    },
+    {
+      "id": "asketenkloster-stille-einkehr-klosterhoefe",
+      "title": "Klosterhöfe und Außenwege",
+      "moduleId": "asketenkloster-stille-einkehr-klosterhoefe"
+    },
+    {
+      "id": "asketenkloster-stille-einkehr-klosterhoefe::session:brunnenplatz",
+      "title": "Klosterhöfe und Außenwege · Brunnenplatz",
+      "moduleId": "asketenkloster-stille-einkehr-klosterhoefe"
+    },
+    {
+      "id": "asketenkloster-stille-einkehr-klosterhoefe::session:klosterfriedhof",
+      "title": "Klosterhöfe und Außenwege · Klosterfriedhof",
+      "moduleId": "asketenkloster-stille-einkehr-klosterhoefe"
+    },
+    {
+      "id": "asketenkloster-stille-einkehr-klosterhoefe::session:klostergang",
+      "title": "Klosterhöfe und Außenwege · Klostergang",
+      "moduleId": "asketenkloster-stille-einkehr-klosterhoefe"
+    },
+    {
+      "id": "asketenkloster-stille-einkehr-klosterhoefe::session:quellpfad",
+      "title": "Klosterhöfe und Außenwege · Quellpfad",
+      "moduleId": "asketenkloster-stille-einkehr-klosterhoefe"
+    },
+    {
+      "id": "asketenkloster-stille-einkehr-wohntrakt",
+      "title": "Wohntrakt und Versorgung",
+      "moduleId": "asketenkloster-stille-einkehr-wohntrakt"
+    },
+    {
+      "id": "asketenkloster-stille-einkehr-wohntrakt::session:wohntrakt",
+      "title": "Wohntrakt und Versorgung · Wohntrakt und Zellen",
+      "moduleId": "asketenkloster-stille-einkehr-wohntrakt"
+    },
+    {
+      "id": "asketenkloster-stille-einkehr-wohntrakt::session:kueche-vorratskammer",
+      "title": "Wohntrakt und Versorgung · Küche und Vorratskammer",
+      "moduleId": "asketenkloster-stille-einkehr-wohntrakt"
+    },
+    {
+      "id": "asketenkloster-stille-einkehr-wohntrakt::session:waisenstube",
+      "title": "Wohntrakt und Versorgung · Waisenstube",
+      "moduleId": "asketenkloster-stille-einkehr-wohntrakt"
+    },
+    {
+      "id": "asketenkloster-stille-einkehr-imkerei-und-kerzenmacherei",
+      "title": "Imkerei und Kerzenmacherei",
+      "moduleId": "asketenkloster-stille-einkehr-imkerei-und-kerzenmacherei"
+    },
+    {
+      "id": "asketenkloster-stille-einkehr-imkerei-und-kerzenmacherei::session:imkerei",
+      "title": "Imkerei und Kerzenmacherei · Imkerei",
+      "moduleId": "asketenkloster-stille-einkehr-imkerei-und-kerzenmacherei"
+    },
+    {
+      "id": "asketenkloster-stille-einkehr-imkerei-und-kerzenmacherei::session:kerzenmacherei",
+      "title": "Imkerei und Kerzenmacherei · Kerzenmacherei",
+      "moduleId": "asketenkloster-stille-einkehr-imkerei-und-kerzenmacherei"
+    },
+    {
       "id": "gwynthor-federkiel",
       "title": "Gilde Federkiel - Gwynthor",
       "moduleId": "gwynthor-federkiel"
@@ -8437,6 +8600,7 @@
     "AleriaAlmanach/modules/script-table/script-table-data.js",
     "AleriaAlmanach/modules/selfaen-schmiede/selfaen-data.js",
     "AleriaAlmanach/modules/skalli-retinue/retinue-data.js",
+    "AleriaAlmanach/modules/stille-einkehr/kloster-data.js",
     "AleriaAlmanach/modules/theatre-program/theatre-program-data.js",
     "AleriaAlmanach/modules/uisge-beatha-hueter/uisge-beatha-hueter-data.js",
     "AleriaAlmanach/modules/windreiter/windreiter-data.js",

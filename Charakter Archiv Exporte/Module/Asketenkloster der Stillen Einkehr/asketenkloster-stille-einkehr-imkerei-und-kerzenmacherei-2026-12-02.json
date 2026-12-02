@@ -1,0 +1,84 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-02T00:00:00+01:00",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Asketenkloster der Stillen Einkehr"
+      ],
+      "desc": "Verlassenes Kloster der Sylvanaeth in den Waldhängen nördlich von Caer Ysgellfor.",
+      "iconUrl": "../IconOrdner/Welt Pins/Klostersiedlung.png",
+      "previewImage": "./assets/stille-einkehr/scenes/klosteransicht-v3.webp"
+    },
+    "entry": {
+      "schemaVersion": 1,
+      "id": "asketenkloster-stille-einkehr-imkerei-und-kerzenmacherei",
+      "title": "Imkerei und Kerzenmacherei",
+      "subtitle": "Das Handwerk der Klostergemeinschaft",
+      "type": "Klosterort",
+      "category": "Asketenkloster der Stillen Einkehr",
+      "image": "./assets/stille-einkehr/scenes/imkerei-v3.webp",
+      "previewImage": "./assets/stille-einkehr/scenes/imkerei-v3.webp",
+      "stamp": "Stille Einkehr · Bannkreis Gwynthor",
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [],
+      "sessionCastDetails": [],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Imkerei",
+          "commentThreadKey": "imkerei",
+          "sessionPage": true,
+          "image": "./assets/stille-einkehr/scenes/imkerei-v3.webp",
+          "imageWidth": 32,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionIntro": "<p>Am sonnigen Rand des Klostergartens stehen Bienenstöcke unter einem niedrigen Dach. Der Bienenwart pflegte die Völker und achtete auf Blüten am Waldrand. Der Honig ging in die Küche, das Wachs in die Werkstatt.</p>",
+          "sessionLocation": "Stille Einkehr · Imkerei",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Imkerei",
+          "sessionEmptyText": "Die Anlage ist verlassen. Hier kann eine Szene beginnen.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Kerzenmacherei",
+          "commentThreadKey": "kerzenmacherei",
+          "sessionPage": true,
+          "image": "./assets/stille-einkehr/scenes/kerzenmacherei-v3.webp",
+          "imageWidth": 32,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionIntro": "<p>An der Werkbank hängen Dochte und einfache Kerzen zum Trocknen. Bienenwachs aus der Klosterimkerei lieferte das Licht für Kapelle, Zellen und Winterarbeit. Das Handwerk wurde im Haus nach Zunftregeln weitergegeben.</p>",
+          "sessionLocation": "Stille Einkehr · Kerzenmacherei",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Kerzenmacherei",
+          "sessionEmptyText": "Die Anlage ist verlassen. Hier kann eine Szene beginnen.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        }
+      ]
+    }
+  }
+}

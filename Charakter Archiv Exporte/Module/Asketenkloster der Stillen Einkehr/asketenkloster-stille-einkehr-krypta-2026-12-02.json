@@ -1,0 +1,150 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-02T00:00:00+01:00",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Asketenkloster der Stillen Einkehr"
+      ],
+      "desc": "Verlassenes Kloster der Sylvanaeth in den Waldhängen nördlich von Caer Ysgellfor.",
+      "iconUrl": "../IconOrdner/Welt Pins/Klostersiedlung.png",
+      "previewImage": "./assets/stille-einkehr/scenes/klosteransicht-v3.webp"
+    },
+    "entry": {
+      "schemaVersion": 1,
+      "id": "asketenkloster-stille-einkehr-krypta",
+      "title": "Krypta und Höhlengewölbe",
+      "subtitle": "Von der Grabkammer zur heiligen Quelle",
+      "type": "Klosterort",
+      "category": "Asketenkloster der Stillen Einkehr",
+      "image": "./assets/stille-einkehr/scenes/krypta-v3.webp",
+      "previewImage": "./assets/stille-einkehr/scenes/krypta-v3.webp",
+      "stamp": "Stille Einkehr · Bannkreis Gwynthor",
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [],
+      "sessionCastDetails": [],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Krypta",
+          "commentThreadKey": "krypta",
+          "sessionPage": true,
+          "image": "./assets/stille-einkehr/scenes/krypta-v3.webp",
+          "imageWidth": 32,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionIntro": "<p>Unter der Kapelle liegen steinerne Gräber zwischen den Pfeilern. Die Gemeinschaft gedachte hier der Toten. Am anderen Ende führt ein schmaler Durchgang zu den tieferen Fundamenten.</p>",
+          "sessionLocation": "Stille Einkehr · Krypta",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Krypta",
+          "sessionEmptyText": "Die Anlage ist verlassen. Hier kann eine Szene beginnen.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Untergrund der Krypta",
+          "commentThreadKey": "krypta-untergrund",
+          "sessionPage": true,
+          "image": "./assets/stille-einkehr/scenes/krypta-untergrund-v3.webp",
+          "imageWidth": 32,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionIntro": "<p>Unter dem gemauerten Gewölbe wird der Gang enger. Zwischen älter wirkenden Steinlagen tritt feuchter Fels hervor. Wie alt diese Mauern sind und ob sie zum überlieferten Heiligtum gehörten, lässt sich an ihnen allein nicht erkennen.</p>",
+          "sessionLocation": "Stille Einkehr · Untergrund der Krypta",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Untergrund der Krypta",
+          "sessionEmptyText": "Die Anlage ist verlassen. Hier kann eine Szene beginnen.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Höhlengewölbe",
+          "commentThreadKey": "hoehlengewoelbe",
+          "sessionPage": true,
+          "image": "./assets/stille-einkehr/scenes/hoehlengewoelbe-v3.webp",
+          "imageWidth": 32,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionIntro": "<p>Hinter der letzten gemauerten Schwelle öffnet sich der natürliche Fels. Von der Decke tropft Wasser. Seitlich fällt schwaches Licht aus einer Felsspalte ein. Wo sie endet, führt ein schmaler Durchlass tiefer unter das Kloster.</p>",
+          "sessionLocation": "Stille Einkehr · Höhlengewölbe",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Höhlengewölbe",
+          "sessionEmptyText": "Die Anlage ist verlassen. Hier kann eine Szene beginnen.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Tiefengang",
+          "commentThreadKey": "tiefengang",
+          "sessionPage": true,
+          "image": "./assets/stille-einkehr/scenes/tiefengang-v4.webp",
+          "imageWidth": 32,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionIntro": "<p>Hinter dem Durchlass fällt der Fels ab. Die Wände rücken so nah zusammen, dass einzelne Tropfen von beiden Seiten zu hören sind. Hinter einer Biegung schimmert kaltes Licht auf dem nassen Gestein. Von dort kommt das leise Geräusch fließenden Wassers.</p>",
+          "sessionLocation": "Stille Einkehr · Tiefengang",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Tiefengang",
+          "sessionEmptyText": "Die Anlage ist verlassen. Hier kann eine Szene beginnen.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Heilige Quellhöhle",
+          "commentThreadKey": "heilige-quellhoehle",
+          "sessionPage": true,
+          "image": "./assets/stille-einkehr/scenes/heilige-quellhoehle-v4.webp",
+          "imageWidth": 32,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionIntro": "<p>Nach dem engen Gang öffnet sich tief im Fels die Quellhöhle. Durch ein Loch in der hohen Decke fällt ein schmaler Strahl Tageslicht. Er trifft auf klares Wasser, das aus einer Felsspalte aufsteigt und sich in einer natürlichen Mulde sammelt. Außerhalb des Lichtstrahls verlieren sich die alten Felswände im Dunkel.</p><p>Den Asketen galt diese Quelle als der Sylvanaeth heilig. Sie ließen den Fels, das Wasser und das Ufer in ihrer natürlichen Form.</p>",
+          "sessionLocation": "Stille Einkehr · Heilige Quellhöhle",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Heilige Quellhöhle",
+          "sessionEmptyText": "Die Anlage ist verlassen. Hier kann eine Szene beginnen.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        }
+      ]
+    }
+  }
+}

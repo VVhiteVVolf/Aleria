@@ -1,0 +1,452 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-02T00:00:00+01:00",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Asketenkloster der Stillen Einkehr"
+      ],
+      "desc": "Verlassenes Kloster der Sylvanaeth in den Waldhängen nördlich von Caer Ysgellfor.",
+      "iconUrl": "../IconOrdner/Welt Pins/Klostersiedlung.png",
+      "previewImage": "./assets/stille-einkehr/scenes/klosteransicht-v3.webp"
+    },
+    "entry": {
+      "schemaVersion": 1,
+      "id": "asketenkloster-stille-einkehr",
+      "title": "Asketenkloster der Stillen Einkehr",
+      "subtitle": "Der verlassene Sitz der Sylvanaeth-Asketen",
+      "type": "Kloster",
+      "category": "Asketenkloster der Stillen Einkehr",
+      "image": "./assets/stille-einkehr/scenes/klosteransicht-v3.webp",
+      "previewImage": "./assets/stille-einkehr/scenes/klosteransicht-v3.webp",
+      "stamp": "Stille Einkehr · Bannkreis Gwynthor",
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [],
+      "sessionCastDetails": [],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Das verlassene Kloster",
+          "commentThreadKey": "klosteransicht",
+          "sessionPage": true,
+          "image": "./assets/stille-einkehr/scenes/klosteransicht-v3.webp",
+          "imageWidth": 32,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionIntro": "<p>Nördlich von Caer Ysgellfor liegt die Stille Einkehr über dem See in den bewaldeten Hängen. Die Gemeinschaft der Kampfmönche weihte das Kloster Sylvana, die hier auf Cenyrisch Sylvanaeth genannt wurde. Sie lebte enthaltsam und naturverbunden. Ihr Schutz galt dem Kloster, der Quelle oberhalb des Hangs und dem Ahnenbaum des Fionnbharr auf seiner eigenen Seeinsel.</p><p>Die Gemeinschaft nahm Waisenkinder auf. Wer hier lebte, trug den Nachnamen O'Cenyr. Der Asketenmeister Maelgorn O'Cenyr, ein 450 Jahre alter Kampfmönch und Meister der Kampfweise der Sylvanaeth, ist vor Kurzem gestorben. Arianwen O'Cenyr und Rhydan O'Cenyr sollten ihm gemeinsam nachfolgen. Nach Maelgorns Tod verließen die Schüler das Kloster. Jetzt stehen Kapelle, Werkstätten und Wohntrakt leer.</p><p>Einer alten Überlieferung nach schützte schon ein albisches Heiligtum den Ahnenbaum. Ob es unter dem Kloster lag, bleibt ungewiss. Auch von früheren Besuchen der Druidin Tlachtga wird berichtet.</p><p><a href=\"../Karten/karte.html?map=cenyr-celtigerns-wacht-llamrais-ankunft-gwynthor-bannkreis\">Kloster und Ahnenbaum auf der Bannkreiskarte</a></p>",
+          "sessionLocation": "Stille Einkehr · Das verlassene Kloster",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Das verlassene Kloster",
+          "sessionEmptyText": "Die Anlage ist verlassen. Hier kann eine Szene beginnen.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Die frühere Klosterordnung",
+          "commentThreadKey": "hierarchie",
+          "hierarchyPage": true,
+          "hierarchy": {
+            "organizationTitle": "Asketenkloster der Stillen Einkehr",
+            "eyebrow": "Bannkreis Gwynthor · Celtigerns Wacht",
+            "subtitle": "Die frühere Gemeinschaft der Sylvanaeth",
+            "centerLabel": "Asketenkloster der Stillen Einkehr",
+            "emblem": "../Karten/assets/icons/gottheiten/sylvana.png",
+            "sideImage": "./assets/stille-einkehr/scenes/klostergang-v3.webp",
+            "motto": "Einkehr und Bewahrung",
+            "description": "<p>Wer in der Stillen Einkehr lebte, war als Waise aufgenommen worden und trug den Nachnamen O'Cenyr. Maelgorn O'Cenyr leitete die Gemeinschaft. Seine beiden Hüter sollten ihm gemeinsam nachfolgen. Die Waisenstube, die Lehre, der Kapellendienst und die Werkstätten gehörten zum gemeinsamen Alltag.</p>",
+            "detailsTitle": "Auftrag und Verantwortung",
+            "details": [
+              {
+                "label": "Weihe",
+                "value": "Sylvanaeth (Sylvana)"
+              },
+              {
+                "label": "Schutzauftrag",
+                "value": "Kloster, Quelle und Ahnenbaum des Fionnbharr"
+              },
+              {
+                "label": "Heutiger Zustand",
+                "value": "Verlassen"
+              }
+            ],
+            "chartTitle": "Die frühere Klosterordnung",
+            "chartIntro": "Die ehemalige Leitung und die Dienste des Klosters.",
+            "treeDisplayMode": "tabs",
+            "portraitScale": 72,
+            "cardFontScale": 90,
+            "trees": [
+              {
+                "id": "leitung",
+                "label": "Leitung",
+                "levels": [
+                  {
+                    "label": "Leitung der Stillen Einkehr",
+                    "nodes": [
+                      {
+                        "id": "asketenmeister",
+                        "title": "Maelgorn O'Cenyr",
+                        "subtitle": "Asketenmeister · 450 Jahre · vor Kurzem verstorben",
+                        "text": "<p>Maelgorn wuchs als Waise im Kloster auf. Als Meister der Kampfweise der Sylvanaeth verantwortete er die Lehre, das gemeinsame Leben und die Wacht an den Heiligtümern. Für die Nachfolge bestimmte er seine Schülerin Arianwen und seinen Schüler Rhydan. Das Porträt zeigt ihn zu Lebzeiten in der Meditation.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/asketenmeister-v2.webp"
+                      }
+                    ],
+                    "columns": 1
+                  },
+                  {
+                    "label": "Vorgesehene Nachfolge",
+                    "nodes": [
+                      {
+                        "id": "hueterin",
+                        "title": "Arianwen O'Cenyr",
+                        "subtitle": "Hüterin · 200 Jahre · vorgesehene Nachfolgerin",
+                        "text": "<p>Arianwen wurde als Waisenkind in die Stille Einkehr aufgenommen. Mit zweihundert Jahren wirkte sie wie eine Frau Anfang dreißig. Maelgorn vertraute ihr die Unterweisung und die Einkehr im Kloster an. Sie sollte mit Rhydan die Nachfolge antreten. Ihr heutiger Verbleib ist offen.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/hueterin-v4.webp"
+                      },
+                      {
+                        "id": "hueter",
+                        "title": "Rhydan O'Cenyr",
+                        "subtitle": "Hüter · 200 Jahre · vorgesehener Nachfolger",
+                        "text": "<p>Rhydan wuchs in der Waisenstube auf. Mit zweihundert Jahren wirkte er wie ein Mann Mitte dreißig. Maelgorn vertraute ihm die Wacht an den Wegen und Heiligtümern an. Er sollte mit Arianwen die Nachfolge antreten. Sein heutiger Verbleib ist offen.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/hueter-v4.webp"
+                      }
+                    ],
+                    "columns": 2
+                  }
+                ]
+              },
+              {
+                "id": "uebung-und-wacht",
+                "label": "Übung und Wacht",
+                "parentTreeId": "leitung",
+                "levels": [
+                  {
+                    "label": "Aufsicht",
+                    "nodes": [
+                      {
+                        "id": "uebungsleitung",
+                        "title": "Übungsleitung",
+                        "subtitle": "Ehemaliges Amt",
+                        "text": "<p>Teilte den Übungsplatz ein und führte die Gemeinschaft durch ihre regelmäßigen Übungen und Zeiten der Stille.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-wacht-v3.webp"
+                      }
+                    ],
+                    "columns": 1
+                  },
+                  {
+                    "label": "Täglicher Dienst",
+                    "nodes": [
+                      {
+                        "id": "lehrdienst",
+                        "title": "Lehrdienst",
+                        "subtitle": "Ehemaliges Amt",
+                        "text": "<p>Begleitete Lernende auf dem Übungsplatz und hielt die Formen der Schule im Gedächtnis.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-wacht-v3.webp"
+                      },
+                      {
+                        "id": "tor-und-waldwache",
+                        "title": "Tor- und Waldwache",
+                        "subtitle": "Ehemaliges Amt",
+                        "text": "<p>Hielt am Zugang Wache und begleitete den Weg zwischen Kloster und Waldrand.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-wacht-v3.webp"
+                      }
+                    ],
+                    "columns": 2
+                  },
+                  {
+                    "label": "Schülerinnen und Schüler",
+                    "nodes": [
+                      {
+                        "id": "schuelerplatz-1",
+                        "title": "Schülerplatz",
+                        "subtitle": "Unbesetzt",
+                        "text": "<p>Hier lernten die jungen Asketen unter Anleitung die Formen der Sylvanaeth und die tägliche Einkehr am Übungsplatz.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-schueler-v4.webp"
+                      },
+                      {
+                        "id": "schuelerplatz-2",
+                        "title": "Schülerplatz",
+                        "subtitle": "Unbesetzt",
+                        "text": "<p>Hier lernten die jungen Asketen unter Anleitung die Formen der Sylvanaeth und die tägliche Einkehr am Übungsplatz.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-schueler-v4.webp"
+                      },
+                      {
+                        "id": "schuelerplatz-3",
+                        "title": "Schülerplatz",
+                        "subtitle": "Unbesetzt",
+                        "text": "<p>Hier lernten die jungen Asketen unter Anleitung die Formen der Sylvanaeth und die tägliche Einkehr am Übungsplatz.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-schueler-v4.webp"
+                      },
+                      {
+                        "id": "schuelerplatz-4",
+                        "title": "Schülerplatz",
+                        "subtitle": "Unbesetzt",
+                        "text": "<p>Hier lernten die jungen Asketen unter Anleitung die Formen der Sylvanaeth und die tägliche Einkehr am Übungsplatz.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-schueler-v4.webp"
+                      }
+                    ],
+                    "columns": 2
+                  }
+                ]
+              },
+              {
+                "id": "kapelle-und-heiligtuemer",
+                "label": "Kapelle und Heiligtümer",
+                "parentTreeId": "leitung",
+                "levels": [
+                  {
+                    "label": "Aufsicht",
+                    "nodes": [
+                      {
+                        "id": "kapellenhut",
+                        "title": "Kapellenhut",
+                        "subtitle": "Ehemaliges Amt",
+                        "text": "<p>Ordnete die Einkehrzeiten und hielt Kapelle, Friedhof und Krypta für den Dienst bereit.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-heiligtum-v3.webp"
+                      }
+                    ],
+                    "columns": 1
+                  },
+                  {
+                    "label": "Schutz und Pflege",
+                    "nodes": [
+                      {
+                        "id": "quellwacht",
+                        "title": "Quellwacht",
+                        "subtitle": "Ehemaliges Amt",
+                        "text": "<p>Sah nach der Quelle oberhalb des Klosters und hielt den schmalen Quellpfad begehbar.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-heiligtum-v3.webp"
+                      },
+                      {
+                        "id": "ahnbaumwacht",
+                        "title": "Wacht am Ahnenbaum",
+                        "subtitle": "Ehemaliges Amt",
+                        "text": "<p>Hielt auf der Seeinsel die Ruhe um den Ahnenbaum des Fionnbharr aufrecht.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-heiligtum-v3.webp"
+                      },
+                      {
+                        "id": "totendienst",
+                        "title": "Totendienst",
+                        "subtitle": "Ehemaliges Amt",
+                        "text": "<p>Pflegte Gräber und Grabplatten und bereitete die Stätten für das Totengedenken vor.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-heiligtum-v3.webp"
+                      }
+                    ],
+                    "columns": 3
+                  },
+                  {
+                    "label": "Akolythen",
+                    "nodes": [
+                      {
+                        "id": "akolythenplatz-1",
+                        "title": "Akolythenplatz",
+                        "subtitle": "Unbesetzt",
+                        "text": "<p>Die Akolythen halfen beim Kapellendienst und begleiteten die Wacht an der Quelle. Sie sorgten für Tücher und Leuchten in der Kapelle.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-akolythen-v4.webp"
+                      },
+                      {
+                        "id": "akolythenplatz-2",
+                        "title": "Akolythenplatz",
+                        "subtitle": "Unbesetzt",
+                        "text": "<p>Die Akolythen halfen beim Kapellendienst und begleiteten die Wacht an der Quelle. Sie sorgten für Tücher und Leuchten in der Kapelle.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-akolythen-v4.webp"
+                      },
+                      {
+                        "id": "akolythenplatz-3",
+                        "title": "Akolythenplatz",
+                        "subtitle": "Unbesetzt",
+                        "text": "<p>Die Akolythen halfen beim Kapellendienst und begleiteten die Wacht an der Quelle. Sie sorgten für Tücher und Leuchten in der Kapelle.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-akolythen-v4.webp"
+                      },
+                      {
+                        "id": "akolythenplatz-4",
+                        "title": "Akolythenplatz",
+                        "subtitle": "Unbesetzt",
+                        "text": "<p>Die Akolythen halfen beim Kapellendienst und begleiteten die Wacht an der Quelle. Sie sorgten für Tücher und Leuchten in der Kapelle.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-akolythen-v4.webp"
+                      }
+                    ],
+                    "columns": 2
+                  }
+                ]
+              },
+              {
+                "id": "haus-und-fuersorge",
+                "label": "Haus und Fürsorge",
+                "parentTreeId": "leitung",
+                "levels": [
+                  {
+                    "label": "Aufsicht",
+                    "nodes": [
+                      {
+                        "id": "hauswart",
+                        "title": "Hauswart",
+                        "subtitle": "Ehemaliges Amt",
+                        "text": "<p>Verteilte die Arbeit in den Wohntrakten und trug Sorge für Schlafplätze und die Versorgung im Winter.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-fuersorge-v3.webp"
+                      }
+                    ],
+                    "columns": 1
+                  },
+                  {
+                    "label": "Versorgung und Betreuung",
+                    "nodes": [
+                      {
+                        "id": "kuechendienst",
+                        "title": "Küchen- und Vorratsdienst",
+                        "subtitle": "Ehemaliges Amt",
+                        "text": "<p>Bereitete die Mahlzeiten zu und führte Buch über die Vorräte.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-fuersorge-v3.webp"
+                      },
+                      {
+                        "id": "waisenpflege",
+                        "title": "Waisenpflege",
+                        "subtitle": "Ehemaliges Amt",
+                        "text": "<p>Begleitete die Kinder der Waisenstube, sorgte für Unterricht, Kleidung und den gemeinsamen Tageslauf.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-fuersorge-v3.webp"
+                      },
+                      {
+                        "id": "pflegedienst",
+                        "title": "Pflegedienst",
+                        "subtitle": "Ehemaliges Amt",
+                        "text": "<p>Versorgte kranke Bewohner und hielt Bettzeug und einfache Kräutervorräte bereit.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-fuersorge-v3.webp"
+                      }
+                    ],
+                    "columns": 3
+                  },
+                  {
+                    "label": "Waisenkinder",
+                    "nodes": [
+                      {
+                        "id": "waisenplatz-1",
+                        "title": "Platz in der Waisenstube",
+                        "subtitle": "Unbesetzt",
+                        "text": "<p>Ein Schlafplatz für ein aufgenommenes Waisenkind. Die Kinder lernten und aßen gemeinsam und halfen altersgemäß bei kleinen Arbeiten im Haus.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-waisenkinder-v4.webp"
+                      },
+                      {
+                        "id": "waisenplatz-2",
+                        "title": "Platz in der Waisenstube",
+                        "subtitle": "Unbesetzt",
+                        "text": "<p>Ein Schlafplatz für ein aufgenommenes Waisenkind. Die Kinder lernten und aßen gemeinsam und halfen altersgemäß bei kleinen Arbeiten im Haus.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-waisenkinder-v4.webp"
+                      },
+                      {
+                        "id": "waisenplatz-3",
+                        "title": "Platz in der Waisenstube",
+                        "subtitle": "Unbesetzt",
+                        "text": "<p>Ein Schlafplatz für ein aufgenommenes Waisenkind. Die Kinder lernten und aßen gemeinsam und halfen altersgemäß bei kleinen Arbeiten im Haus.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-waisenkinder-v4.webp"
+                      },
+                      {
+                        "id": "waisenplatz-4",
+                        "title": "Platz in der Waisenstube",
+                        "subtitle": "Unbesetzt",
+                        "text": "<p>Ein Schlafplatz für ein aufgenommenes Waisenkind. Die Kinder lernten und aßen gemeinsam und halfen altersgemäß bei kleinen Arbeiten im Haus.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-waisenkinder-v4.webp"
+                      },
+                      {
+                        "id": "waisenplatz-5",
+                        "title": "Platz in der Waisenstube",
+                        "subtitle": "Unbesetzt",
+                        "text": "<p>Ein Schlafplatz für ein aufgenommenes Waisenkind. Die Kinder lernten und aßen gemeinsam und halfen altersgemäß bei kleinen Arbeiten im Haus.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-waisenkinder-v4.webp"
+                      },
+                      {
+                        "id": "waisenplatz-6",
+                        "title": "Platz in der Waisenstube",
+                        "subtitle": "Unbesetzt",
+                        "text": "<p>Ein Schlafplatz für ein aufgenommenes Waisenkind. Die Kinder lernten und aßen gemeinsam und halfen altersgemäß bei kleinen Arbeiten im Haus.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-waisenkinder-v4.webp"
+                      }
+                    ],
+                    "columns": 3
+                  }
+                ]
+              },
+              {
+                "id": "handwerk",
+                "label": "Handwerk",
+                "parentTreeId": "leitung",
+                "levels": [
+                  {
+                    "label": "Zunftaufsicht",
+                    "nodes": [
+                      {
+                        "id": "zunftwart",
+                        "title": "Zunftwart des Hauses",
+                        "subtitle": "Ehemaliges Amt",
+                        "text": "<p>Teilte die Werkzeit ein, hütete die Gerätschaften und achtete auf die Weitergabe des Handwerks.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-handwerk-v3.webp"
+                      }
+                    ],
+                    "columns": 1
+                  },
+                  {
+                    "label": "Werkstatt und Garten",
+                    "nodes": [
+                      {
+                        "id": "bienenwart",
+                        "title": "Bienenwart",
+                        "subtitle": "Ehemaliges Amt",
+                        "text": "<p>Pflegte die Völker am Gartenrand und gab Honig an die Küche, Wachs an die Kerzenmacherei.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-handwerk-v3.webp"
+                      },
+                      {
+                        "id": "kerzendienst",
+                        "title": "Kerzenmacheramt",
+                        "subtitle": "Ehemaliges Amt",
+                        "text": "<p>Fertigte und verwahrte das Licht für Kapelle, Krypta und Wohntrakt.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-handwerk-v3.webp"
+                      }
+                    ],
+                    "columns": 2
+                  },
+                  {
+                    "label": "Werklehrlinge",
+                    "nodes": [
+                      {
+                        "id": "werklehrplatz-1",
+                        "title": "Werklehrplatz",
+                        "subtitle": "Unbesetzt",
+                        "text": "<p>Hier lernten die Lehrlinge die Arbeit mit Bienenwachs und halfen unter Aufsicht in der Imkerei und Kerzenmacherei.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-schueler-v4.webp"
+                      },
+                      {
+                        "id": "werklehrplatz-2",
+                        "title": "Werklehrplatz",
+                        "subtitle": "Unbesetzt",
+                        "text": "<p>Hier lernten die Lehrlinge die Arbeit mit Bienenwachs und halfen unter Aufsicht in der Imkerei und Kerzenmacherei.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-schueler-v4.webp"
+                      }
+                    ],
+                    "columns": 2
+                  }
+                ]
+              }
+            ],
+            "levels": [],
+            "footerNote": "Die Silhouetten zeigen ehemalige Ämter und die unbesetzten Plätze der verlassenen Anlage.",
+            "nodeDisplayMode": "avatars"
+          }
+        }
+      ]
+    }
+  }
+}

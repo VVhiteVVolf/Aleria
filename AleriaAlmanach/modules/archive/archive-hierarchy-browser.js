@@ -198,6 +198,7 @@ function renderArchiveHierarchyBreadcrumbs(node, model) {
 function renderArchiveHierarchyContentHeading(node, model) {
   const stats = getArchiveHierarchyNodeStats(node);
   const section = getArchiveHierarchySection(node, model.tab);
+  const preview = sanitizeImageSrc(node.section?.previewImage || '');
   const icon = !node.path.length
     ? getArchiveDashboardTabIcon(model.tab, section.iconUrl)
     : typeof AleriaArchiveSectionIcons !== 'undefined'
@@ -213,7 +214,8 @@ function renderArchiveHierarchyContentHeading(node, model) {
         ${description ? `<p>${escapeHtml(description)}</p>` : ''}
         <small>${stats.moduleCount} ${stats.moduleCount === 1 ? 'Modul' : 'Module'} · ${stats.pageCount} ${stats.pageCount === 1 ? 'Seite' : 'Seiten'}</small>
       </div>
-    </header>`;
+    </header>
+    ${preview ? `<img class="archive-hierarchy-section-preview" src="${preview}" alt="" decoding="async">` : ''}`;
 }
 
 function restoreArchiveHierarchyFocus(path, toggle = false) {

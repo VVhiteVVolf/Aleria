@@ -598,11 +598,15 @@ export const SITE_BUILD_TASKS = [
     inputs: ['AleriaAlmanach/modules/', 'AleriaAlmanach/tests/',
       'AleriaAlmanach/app.js', 'AleriaAlmanach/firebase.js', 'AleriaAlmanach/AleriaAlmanach.html',
       'AleriaAlmanach/scripts/build-gwynthor-geography.mjs',
+      'AleriaAlmanach/scripts/build-stille-einkehr.mjs', 'AleriaAlmanach/assets/stille-einkehr/',
+      'Charakter Archiv Exporte/Module/Asketenkloster der Stillen Einkehr/',
       'AleriaAlmanach/styles/character-categories.css', 'AleriaAlmanach/styles/character-genealogy.css',
       'AleriaAlmanach/styles/characters.css', 'IconOrdner/ReiterIcons/Charakterregister/',
       'AleriaAlmanach/package.json', 'AleriaAlmanach/package-lock.json',
       'netlify/functions/', 'netlify/lib/', 'firebase/tests/publisher-access.test.mjs'],
-    commands: [['AleriaAlmanach/scripts/build-gwynthor-geography.mjs', '--check'], testCommand(...[
+    commands: [['AleriaAlmanach/scripts/build-gwynthor-geography.mjs', '--check'],
+      ['AleriaAlmanach/scripts/build-stille-einkehr.mjs', '--check'], testCommand(...[
+      'stille-einkehr',
       'firebase-auth-session', 'firebase-account-actions', 'email-action-controller',
       'comment-activity-repository', 'comment-read-reuse', 'comment-connection-recovery', 'dashboard-scene-activity',
       'comment-foreign-voice',

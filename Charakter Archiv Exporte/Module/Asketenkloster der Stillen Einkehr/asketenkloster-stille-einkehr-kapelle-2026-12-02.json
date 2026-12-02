@@ -1,0 +1,106 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-02T00:00:00+01:00",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Asketenkloster der Stillen Einkehr"
+      ],
+      "desc": "Verlassenes Kloster der Sylvanaeth in den Waldhängen nördlich von Caer Ysgellfor.",
+      "iconUrl": "../IconOrdner/Welt Pins/Klostersiedlung.png",
+      "previewImage": "./assets/stille-einkehr/scenes/klosteransicht-v3.webp"
+    },
+    "entry": {
+      "schemaVersion": 1,
+      "id": "asketenkloster-stille-einkehr-kapelle",
+      "title": "Große Kapelle",
+      "subtitle": "Die Kapelle der Sylvanaeth",
+      "type": "Klosterort",
+      "category": "Asketenkloster der Stillen Einkehr",
+      "image": "./assets/stille-einkehr/scenes/kapellenschiff-v3.webp",
+      "previewImage": "./assets/stille-einkehr/scenes/kapellenschiff-v3.webp",
+      "stamp": "Stille Einkehr · Bannkreis Gwynthor",
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [],
+      "sessionCastDetails": [],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Kapellenschiff",
+          "commentThreadKey": "kapellenschiff",
+          "sessionPage": true,
+          "image": "./assets/stille-einkehr/scenes/kapellenschiff-v3.webp",
+          "imageWidth": 32,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionIntro": "<p>Schlichte Bögen tragen das Schiff der Sylvanaeth. Licht fällt seitlich über die leeren Bänke und auf den Steinboden. Die Gemeinschaft kam hier zur Einkehr zusammen, bevor sie sich über das Haus und seine Wachtplätze verteilte.</p>",
+          "sessionLocation": "Stille Einkehr · Kapellenschiff",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Kapellenschiff",
+          "sessionEmptyText": "Die Anlage ist verlassen. Hier kann eine Szene beginnen.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Quellaltar",
+          "commentThreadKey": "quellaltar",
+          "sessionPage": true,
+          "image": "./assets/stille-einkehr/scenes/quellaltar-v3.webp",
+          "imageWidth": 32,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionIntro": "<p>Im hinteren Bereich der Kapelle steht ein niedriger Altar aus unpoliertem Stein. Wasser rinnt in ein flaches Becken in der Mauer. Es erinnert an den Schutz der Quelle oberhalb des Klosters. Die Tücher am Altar sind ausgebleicht.</p>",
+          "sessionLocation": "Stille Einkehr · Quellaltar",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Quellaltar",
+          "sessionEmptyText": "Die Anlage ist verlassen. Hier kann eine Szene beginnen.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Stiller Seitenraum",
+          "commentThreadKey": "stiller-seitenraum",
+          "sessionPage": true,
+          "image": "./assets/stille-einkehr/scenes/stiller-seitenraum-v3.webp",
+          "imageWidth": 32,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionIntro": "<p>Der kleine Raum neben dem Kapellenschiff hat nur schlichte Sitze und eine Nische für eine Kerze. Hier konnte sich jemand aus dem gemeinsamen Gebet zurückziehen. Bei offener Tür bleibt das Wasser am Altar gerade noch hörbar.</p>",
+          "sessionLocation": "Stille Einkehr · Stiller Seitenraum",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Stiller Seitenraum",
+          "sessionEmptyText": "Die Anlage ist verlassen. Hier kann eine Szene beginnen.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        }
+      ]
+    }
+  }
+}

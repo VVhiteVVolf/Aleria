@@ -1,0 +1,128 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-02T00:00:00+01:00",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Asketenkloster der Stillen Einkehr"
+      ],
+      "desc": "Verlassenes Kloster der Sylvanaeth in den Waldhängen nördlich von Caer Ysgellfor.",
+      "iconUrl": "../IconOrdner/Welt Pins/Klostersiedlung.png",
+      "previewImage": "./assets/stille-einkehr/scenes/klosteransicht-v3.webp"
+    },
+    "entry": {
+      "schemaVersion": 1,
+      "id": "asketenkloster-stille-einkehr-klosterhoefe",
+      "title": "Klosterhöfe und Außenwege",
+      "subtitle": "Vom Brunnenplatz zum Quellpfad",
+      "type": "Klosterort",
+      "category": "Asketenkloster der Stillen Einkehr",
+      "image": "./assets/stille-einkehr/scenes/brunnenplatz-v3.webp",
+      "previewImage": "./assets/stille-einkehr/scenes/brunnenplatz-v3.webp",
+      "stamp": "Stille Einkehr · Bannkreis Gwynthor",
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [],
+      "sessionCastDetails": [],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Brunnenplatz",
+          "commentThreadKey": "brunnenplatz",
+          "sessionPage": true,
+          "image": "./assets/stille-einkehr/scenes/brunnenplatz-v3.webp",
+          "imageWidth": 32,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionIntro": "<p>Der Brunnen liegt zwischen dem Wohntrakt und dem Weg zur Kapelle. Auf seinem abgeriebenen Rand ruhte früher der Eimer. Von hier trug der Hausdienst Wasser in Küche und Zellen.</p>",
+          "sessionLocation": "Stille Einkehr · Brunnenplatz",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Brunnenplatz",
+          "sessionEmptyText": "Die Anlage ist verlassen. Hier kann eine Szene beginnen.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Klosterfriedhof",
+          "commentThreadKey": "klosterfriedhof",
+          "sessionPage": true,
+          "image": "./assets/stille-einkehr/scenes/klosterfriedhof-v3.webp",
+          "imageWidth": 32,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionIntro": "<p>Niedrige Grabsteine liegen zwischen Farn und Laub innerhalb der Einfriedung. Die letzten Reihen stehen im Schatten des Waldes. Ein kurzer Steinweg führt vom Friedhof zur Kapelle zurück.</p>",
+          "sessionLocation": "Stille Einkehr · Klosterfriedhof",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Klosterfriedhof",
+          "sessionEmptyText": "Die Anlage ist verlassen. Hier kann eine Szene beginnen.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Klostergang",
+          "commentThreadKey": "klostergang",
+          "sessionPage": true,
+          "image": "./assets/stille-einkehr/scenes/klostergang-v3.webp",
+          "imageWidth": 32,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionIntro": "<p>Der überdachte Gang verbindet Kapelle und Wohntrakt. In den Öffnungen gegenüber fällt das Licht auf den Hof. Unter den Bögen fanden die Asketen auch bei Regen einen ruhigen Ort für ihre täglichen Gänge.</p>",
+          "sessionLocation": "Stille Einkehr · Klostergang",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Klostergang",
+          "sessionEmptyText": "Die Anlage ist verlassen. Hier kann eine Szene beginnen.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Quellpfad",
+          "commentThreadKey": "quellpfad",
+          "sessionPage": true,
+          "image": "./assets/stille-einkehr/scenes/quellpfad-v3.webp",
+          "imageWidth": 32,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionIntro": "<p>Hinter der Klostermauer steigt der schmale Weg durch den Wald zur Quelle an. Feuchtigkeit dunkelt das Gestein am Hang. Zwischen den Stämmen ist tiefer unten der See zu erkennen. Der Ahnenbaum steht weiter draußen auf seiner Insel.</p>",
+          "sessionLocation": "Stille Einkehr · Quellpfad",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Quellpfad",
+          "sessionEmptyText": "Die Anlage ist verlassen. Hier kann eine Szene beginnen.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        }
+      ]
+    }
+  }
+}

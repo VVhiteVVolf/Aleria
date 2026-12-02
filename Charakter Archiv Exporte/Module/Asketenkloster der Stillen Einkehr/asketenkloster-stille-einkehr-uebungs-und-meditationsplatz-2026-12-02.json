@@ -1,0 +1,62 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-02T00:00:00+01:00",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Asketenkloster der Stillen Einkehr"
+      ],
+      "desc": "Verlassenes Kloster der Sylvanaeth in den Waldhängen nördlich von Caer Ysgellfor.",
+      "iconUrl": "../IconOrdner/Welt Pins/Klostersiedlung.png",
+      "previewImage": "./assets/stille-einkehr/scenes/klosteransicht-v3.webp"
+    },
+    "entry": {
+      "schemaVersion": 1,
+      "id": "asketenkloster-stille-einkehr-uebungs-und-meditationsplatz",
+      "title": "Übungs- und Meditationsplatz",
+      "subtitle": "Der Übungsplatz am Waldrand",
+      "type": "Klosterort",
+      "category": "Asketenkloster der Stillen Einkehr",
+      "image": "./assets/stille-einkehr/scenes/uebungs-und-meditationsplatz-v3.webp",
+      "previewImage": "./assets/stille-einkehr/scenes/uebungs-und-meditationsplatz-v3.webp",
+      "stamp": "Stille Einkehr · Bannkreis Gwynthor",
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [],
+      "sessionCastDetails": [],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Übungs- und Meditationsplatz",
+          "commentThreadKey": "uebungs-und-meditationsplatz",
+          "sessionPage": true,
+          "image": "./assets/stille-einkehr/scenes/uebungs-und-meditationsplatz-v3.webp",
+          "imageWidth": 32,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionIntro": "<p>Der Platz hinter der Mauer öffnet sich zum Wald. Auf den flachen Steinplatten übten die Asketen die Formen ihrer Schule. Entlang der niedrigen Mauer blieben steinerne Sitze für die Meditation frei. Der Wind ist hier lauter als im Kreuzgang.</p>",
+          "sessionLocation": "Stille Einkehr · Übungs- und Meditationsplatz",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Übungs- und Meditationsplatz",
+          "sessionEmptyText": "Die Anlage ist verlassen. Hier kann eine Szene beginnen.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        }
+      ]
+    }
+  }
+}

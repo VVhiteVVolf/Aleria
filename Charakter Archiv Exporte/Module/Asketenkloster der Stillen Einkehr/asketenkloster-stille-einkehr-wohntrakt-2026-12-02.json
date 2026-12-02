@@ -1,0 +1,106 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-02T00:00:00+01:00",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Asketenkloster der Stillen Einkehr"
+      ],
+      "desc": "Verlassenes Kloster der Sylvanaeth in den Waldhängen nördlich von Caer Ysgellfor.",
+      "iconUrl": "../IconOrdner/Welt Pins/Klostersiedlung.png",
+      "previewImage": "./assets/stille-einkehr/scenes/klosteransicht-v3.webp"
+    },
+    "entry": {
+      "schemaVersion": 1,
+      "id": "asketenkloster-stille-einkehr-wohntrakt",
+      "title": "Wohntrakt und Versorgung",
+      "subtitle": "Zellen, Küche, Vorratskammer und Waisenstube",
+      "type": "Klosterort",
+      "category": "Asketenkloster der Stillen Einkehr",
+      "image": "./assets/stille-einkehr/scenes/wohntrakt-v3.webp",
+      "previewImage": "./assets/stille-einkehr/scenes/wohntrakt-v3.webp",
+      "stamp": "Stille Einkehr · Bannkreis Gwynthor",
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [],
+      "sessionCastDetails": [],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Wohntrakt und Zellen",
+          "commentThreadKey": "wohntrakt",
+          "sessionPage": true,
+          "image": "./assets/stille-einkehr/scenes/wohntrakt-v3.webp",
+          "imageWidth": 32,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionIntro": "<p>Schmale Türen führen vom Gang in die Zellen. Ein Bett, ein Haken für die Robe und ein niedriger Schemel genügten den meisten Bewohnern. Die wenigen Fenster geben den Blick auf die Mauer und den Wald frei.</p>",
+          "sessionLocation": "Stille Einkehr · Wohntrakt und Zellen",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Wohntrakt und Zellen",
+          "sessionEmptyText": "Die Anlage ist verlassen. Hier kann eine Szene beginnen.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Küche und Vorratskammer",
+          "commentThreadKey": "kueche-vorratskammer",
+          "sessionPage": true,
+          "image": "./assets/stille-einkehr/scenes/kueche-vorratskammer-v3.webp",
+          "imageWidth": 32,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionIntro": "<p>Neben dem kalten Herd öffnet sich der Durchgang zur Vorratskammer. Im kühlen Nebenraum stehen Regale für Getreide, getrocknete Kräuter und Honig. Der Küchendienst bereitete hier das schlichte gemeinsame Mahl vor.</p>",
+          "sessionLocation": "Stille Einkehr · Küche und Vorratskammer",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Küche und Vorratskammer",
+          "sessionEmptyText": "Die Anlage ist verlassen. Hier kann eine Szene beginnen.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Waisenstube",
+          "commentThreadKey": "waisenstube",
+          "sessionPage": true,
+          "image": "./assets/stille-einkehr/scenes/waisenstube-v3.webp",
+          "imageWidth": 32,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionIntro": "<p>Abseits der Mönchszellen liegt eine helle Stube mit einfachen Schlafplätzen. Kinder ohne Angehörige fanden hier Unterkunft und Betreuung. Die Bänke dienten zum Essen, Lernen und Ausbessern der Kleidung.</p>",
+          "sessionLocation": "Stille Einkehr · Waisenstube",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Waisenstube",
+          "sessionEmptyText": "Die Anlage ist verlassen. Hier kann eine Szene beginnen.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        }
+      ]
+    }
+  }
+}

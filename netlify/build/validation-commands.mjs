@@ -54,6 +54,7 @@ const VALIDATION_CHECKS = new Set([
   "AleriaAlmanach/scripts/build-gwregysdu-harbor.mjs",
   "AleriaAlmanach/scripts/build-gwynthor-erbstreit-assets.mjs",
   "AleriaAlmanach/scripts/build-gwynthor-geography.mjs",
+  "AleriaAlmanach/scripts/build-stille-einkehr.mjs",
   "AleriaAlmanach/scripts/build-gwynthor-heime.mjs",
   "AleriaAlmanach/scripts/build-gwynthor-lotsensuche.mjs",
   "AleriaAlmanach/scripts/build-gwynthor-marktplatz.mjs",
