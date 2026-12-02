@@ -2785,6 +2785,7 @@ test('liefert die Oberfläche standardmäßig schreibgeschützt und ohne Inline-
   const inspectorScript = await readFile(new URL('../assets/js/ui/person-inspector.js', import.meta.url), 'utf8');
   const appController = await readFile(new URL('../assets/js/ui/app-controller.js', import.meta.url), 'utf8');
   const relationActionsScript = await readFile(new URL('../assets/js/ui/relation-actions-dialog.js', import.meta.url), 'utf8');
+  const iconPickerScript = await readFile(new URL('../assets/js/modules/person-biography/person-biography-icon-picker.js', import.meta.url), 'utf8');
   assert.match(html, /id="family-app" data-workspace-mode="view"/);
   assert.match(html, /class="toolbar"[^>]*data-edit-only/);
   assert.match(html, /id="edit-access-dialog"/);
@@ -2797,8 +2798,8 @@ test('liefert die Oberfläche standardmäßig schreibgeschützt und ohne Inline-
   assert.match(html, /\.\.\/AleriaAlmanach\/styles\/module-page-biography\.css/);
   assert.match(html, /\.\.\/AleriaAlmanach\/styles\/module-page-house\.css/);
   assert.match(html, /\.\.\/AleriaAlmanach\/styles\/icon-directory\.css/);
-  assert.match(html, /\.\.\/AleriaAlmanach\/modules\/icon-directory\/icon-directory-data\.js/);
-  assert.match(html, /\.\.\/Familien Häuser und Clans\/haeuser\.registry\.js/);
+  assert.doesNotMatch(html, /icon-directory-data\.js|haeuser\.registry\.js/);
+  assert.match(iconPickerScript, /AleriaAlmanach\/modules\/icon-directory\/icon-directory-data\.js/);
   assert.match(html, /id="person-biography-dialog"/);
   assert.match(html, /id="house-biography-dialog"/);
   assert.match(html, /id="family-emblem-button"[^>]+data-action="open-house-biography"/);
@@ -7958,9 +7959,11 @@ test('Familienregister verlinkt zurück zur Startseite', async () => {
   assert.match(html, /href="index\.html"/);
 });
 
-test('Stammbaum.html bindet JSZip ein und bietet Paket-Export/Import sowie Startseiten-Links', async () => {
+test('Stammbaum.html bietet Paket-Export/Import mit bei Bedarf geladenem JSZip sowie Startseiten-Links', async () => {
   const html = await readFile(new URL('../Stammbaum.html', import.meta.url), 'utf8');
-  assert.match(html, /vendor\/jszip\/3\.10\.1\/jszip\.min\.js/);
+  const zipLoader = await readFile(new URL('../assets/js/services/family-bundle-zip.js', import.meta.url), 'utf8');
+  assert.doesNotMatch(html, /vendor\/jszip/);
+  assert.match(zipLoader, /vendor\/jszip\/3\.10\.1\/jszip\.min\.js/);
   assert.match(html, /data-action="export-family-bundle"/);
   assert.match(html, /data-action="trigger-bundle-import"/);
   assert.match(html, /id="family-bundle-import"/);

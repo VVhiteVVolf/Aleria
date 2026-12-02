@@ -192,8 +192,16 @@ export const HOUSE_CONTENT = {
       "familyId": "craigddu",
       "name": "Hywel Craigddu",
       "role": "Waffenknecht in Gwynthor",
-      "image": "../Stammbäume/assets/images/portraits/haus-craigddu/hywel-craigddu.png",
+      "image": "",
       "detail": "Waffenknecht in Gwynthor"
+    },
+    {
+      "id": "person-0774c56b",
+      "familyId": "craigddu",
+      "name": "Eleri Gwniwr",
+      "role": "Ehefrau von Hywel Craigddu",
+      "image": "",
+      "detail": "Tochter von Emyr Gwniwr und Gwenllian · Mithilfe bei Nadel & Faden"
     }
   ],
   "figuresTitle": "Prägende historische Persönlichkeiten",
@@ -204,7 +212,7 @@ export const HOUSE_CONTENT = {
   "currentHead": "",
   "firstHeir": "",
   "headsNote": "Belegte Aufgaben im heutigen Familienkreis; keine erfundene historische Amtsfolge.",
-  "contentVersion": "20261128-familienzweige",
+  "contentVersion": "20261201-eleri",
   "omitMilitaryProfile": true,
   "biographyManagedExternally": false,
   "illustrationCategory": "Bürgerliche Hausdarstellung",

@@ -317,6 +317,7 @@
           house("pert", "Familie Pert", "Bürgerliches Haus", "Gwynthor · Castell Draig und Hof Maesglas", "Haus Draig", `${commonerRoot}/Pert/pert-emblem.png`),
           house("haus-gwernant", "Familie Gwernant", "Bürgerliche Händlerfamilie", "Gwynthor", "Haus Draig", `${commonerRoot}/Gwernant/gwernant-emblem.png`),
           house("haus-gofrann", "Haus Gofrann", "Bürgerliches Haus", "Gwynthor · Zum Dritten Funken", "Haus Tlawd", `${commonerRoot}/Gofrann.png`),
+          house("haus-selfaen", "Familie Sêlfaen", "Bürgerliches Haus", "Gwynthor · Kirchenschmiede Sêlfaen", "Haus Eneiniog", `${commonerRoot}/Selfaen.png`),
           commonerHouse("braglas", "Braglas"),
           commonerHouse("tonnarth", "Tonnarth"),
           commonerHouse("ysgrif", "Ysgrif"),
@@ -331,6 +332,16 @@
     ]),
 
     merchants: Object.freeze([
+      Object.freeze({ id: "coeddu-schmiede", name: "Coeddu-Auftragsschmiede", category: "handwerk",
+        image: `${commonerRoot}/Coeddu.png`, symbolAlt: "Wappen der Coeddu",
+        trade: "Schwerter · maßgefertigte Plattenharnische", owner: "Maelyrs Haushalt · Haus Coeddu",
+        influence: "Hausmacht und Leibgarde der Draig",
+        description: "Maelyrs Haushalt führt die Auftragsschmiede. Die reguläre Hausmacht und die Leibgarde der Draig bestellen ihre Rüstungen getrennt. Beide haben Vorrang. Andere Ritterhäuser können Aufträge anfragen." }),
+      Object.freeze({ id: "selfaen-schmiede", name: "Kirchenschmiede Sêlfaen", category: "handwerk",
+        image: `${commonerRoot}/Selfaen.png`, symbolAlt: "Wappen der Sêlfaen",
+        trade: "Kirchliches Metallhandwerk · Waffen und Harnische für Kleriker", owner: "Maelion Sêlfaen · Familie Sêlfaen",
+        influence: "Haus Eneiniog und die Kirchen Gwynthors",
+        description: "Die Werkstatt der Sêlfaen fertigt und repariert Reliquienfassungen, Kelche, Leuchter, Siegel und Weihezeichen. Für Kleriker im Waffendienst stellt sie auch Waffen und Harnische her." }),
       Object.freeze({
         name: "Zum Honigtörtchen", category: "handwerk",
         image: "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Melog/melog-emblem.png",

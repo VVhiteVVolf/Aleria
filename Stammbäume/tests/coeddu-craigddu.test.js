@@ -7,6 +7,7 @@ import { assertMirroredCrossFamilyBatch } from '../assets/js/modules/family-sync
 import { createFamilyCandidates } from '../../AleriaAlmanach/modules/character-genealogy/genealogy-mapping.js';
 import { resolveRegisteredFamilyUpgrade } from '../assets/js/services/family-registry-upgrade.js';
 import { auditFamilyChartLayoutPolicy } from '../assets/js/adapters/family-chart-layout-policy.js';
+import { PORTRAIT_PLACEHOLDERS } from '../assets/js/config/portrait-placeholders.js';
 
 const records = ['haus-coeddu', 'craigddu'].map(id => FAMILY_REGISTRY.find(record => record.id === id));
 const [coeddu, craigddu] = records.map(record => assertValidFamily(record.family).family);
@@ -62,6 +63,35 @@ test('Die Ehe verbindet beide Akten mit denselben Weltpersonen; Craigddu behält
   assert.equal(craigddu.parentages.filter(link => link.parentIds.includes('person-28b0e0a3')).length, 7);
 });
 
+test('Catrins gemeinsames Porträt ergänzt alte Coeddu-Entwürfe mit ihrem bisherigen Platzhalter', () => {
+  const catrinCoeddu = family => family.persons.find(person => person.id === 'catrin-craigddu');
+  const catrinCraigddu = craigddu.persons.find(person => person.id === 'person-bc7dd4e8');
+  const canonical = catrinCoeddu(coeddu);
+  const revision = canonical.extensions.registryManagedFieldRevisions.portrait;
+  assert.equal(revision, 9);
+  assert.equal(canonical.worldPersonId, catrinCraigddu.worldPersonId);
+  assert.match(canonical.portrait, /\/haus-craigddu\/person-bc7dd4e8-v1\.webp$/u);
+  assert.equal(canonical.portrait, catrinCraigddu.portrait);
+
+  const customPortrait = 'assets/images/portraits/local-catrin.webp';
+  for (const [savedRevision, previous, expected] of [
+    [revision - 1, '', canonical.portrait],
+    [revision - 1, PORTRAIT_PLACEHOLDERS.female, canonical.portrait],
+    [revision - 1, customPortrait, customPortrait],
+    [revision, '', '']
+  ]) {
+    const saved = structuredClone(coeddu);
+    saved.extensions.sourceRevision = savedRevision;
+    Object.assign(catrinCoeddu(saved), { portrait: previous, notes: 'Eigene Familiennotiz' });
+    const upgraded = resolveRegisteredFamilyUpgrade(coeddu, saved);
+    assert.equal(catrinCoeddu(upgraded).portrait, expected);
+    assert.equal(catrinCoeddu(upgraded).notes, 'Eigene Familiennotiz');
+    assert.deepEqual(upgraded.partnerships, saved.partnerships);
+    assert.deepEqual(upgraded.parentages, saved.parentages);
+    assert.deepEqual(resolveRegisteredFamilyUpgrade(coeddu, upgraded), upgraded);
+  }
+});
+
 test('Craigddu behält seine Gründer und den Zeitsprung zu den historischen Zweigen', () => {
   assert.deepEqual(auditFamilyChartLayoutPolicy(craigddu).issues, []);
   assert.equal(craigddu.persons.length, 34);
@@ -105,25 +135,67 @@ test('Die Craigddu-Töchter erhalten ihre Porträts in gespeicherten Stammbäume
     .map(link => craigddu.persons.find(person => person.id === link.childId));
   assert.equal(daughters.length, 7);
   assert.equal(new Set(daughters.map(person => person.portrait)).size, 7);
-  const saved = structuredClone(craigddu);
-  saved.extensions.sourceRevision = craigddu.extensions.sourceRevision - 1;
+  const portraitRevision = 11;
   for (const person of daughters) {
-    assert.match(person.portrait, /\/haus-craigddu\/person-[a-f0-9]+-v1\.webp$/u);
-    assert.equal(person.extensions.registryManagedFieldRevisions.portrait, craigddu.extensions.sourceRevision);
-    saved.persons.find(entry => entry.id === person.id).portrait = '';
+    assert.match(person.portrait, /\/haus-craigddu\/person-[a-f0-9]+-v2\.webp$/u);
+    assert.equal(person.extensions.registryManagedFieldRevisions.portrait, portraitRevision);
   }
-  const custom = saved.persons.find(person => person.id === daughters[0].id);
-  custom.portrait = 'assets/images/portraits/eigenes-portraet.webp';
-  const updated = resolveRegisteredFamilyUpgrade(craigddu, saved);
-  for (const person of daughters) {
-    const after = updated.persons.find(entry => entry.id === person.id);
-    assert.equal(after.portrait, person.id === custom.id ? custom.portrait : person.portrait);
-    assert.deepEqual([after.worldPersonId, after.birth], [person.worldPersonId, person.birth]);
+
+  for (const savedRevision of [8, 10]) {
+    const saved = structuredClone(craigddu);
+    saved.extensions.sourceRevision = savedRevision;
+    for (const person of daughters) {
+      saved.persons.find(entry => entry.id === person.id).portrait = savedRevision < 9
+        ? '' : person.portrait.replace('-v2.webp', '-v1.webp');
+    }
+    const custom = saved.persons.find(person => person.id === daughters[0].id);
+    custom.portrait = 'assets/images/portraits/eigenes-portraet.webp';
+    const updated = resolveRegisteredFamilyUpgrade(craigddu, saved);
+    for (const person of daughters) {
+      const after = updated.persons.find(entry => entry.id === person.id);
+      assert.equal(after.portrait, person.id === custom.id ? custom.portrait : person.portrait);
+      assert.deepEqual([after.worldPersonId, after.birth], [person.worldPersonId, person.birth]);
+    }
+    assert.deepEqual(updated.parentages, saved.parentages);
+    assert.deepEqual(updated.partnerships, saved.partnerships);
+    assert.equal(updated.persons.length, saved.persons.length);
+    assert.deepEqual(resolveRegisteredFamilyUpgrade(craigddu, updated), updated);
   }
-  assert.deepEqual(updated.parentages, saved.parentages);
-  assert.deepEqual(updated.partnerships, saved.partnerships);
-  assert.equal(updated.persons.length, saved.persons.length);
-  assert.deepEqual(resolveRegisteredFamilyUpgrade(craigddu, updated), updated);
+});
+
+test('Craigddu entfernt die bisherigen Elternporträts und führt Eleris Herkunftshaus', () => {
+  const [hywelId, eleriId] = ['person-28b0e0a3', 'person-0774c56b'];
+  const previousPortraits = [
+    ['assets/images/portraits/haus-craigddu/hywel-craigddu.png', 'assets/images/portraits/gwniwr/person-cf831497.jpg'],
+    ['https://i.imgur.com/8Y1N3SA.png', 'https://i.imgur.com/dKnD2Ru.jpeg']
+  ];
+  for (const [hywelPortrait, eleriPortrait] of previousPortraits) {
+    const saved = structuredClone(craigddu);
+    saved.extensions.sourceRevision = 9;
+    const hywel = saved.persons.find(person => person.id === hywelId);
+    const eleri = saved.persons.find(person => person.id === eleriId);
+    hywel.portrait = hywelPortrait;
+    hywel.notes = 'Eigene Notiz zu Hywel';
+    eleri.portrait = eleriPortrait;
+    eleri.houseId = '';
+
+    const updated = resolveRegisteredFamilyUpgrade(craigddu, saved);
+    const updatedHywel = updated.persons.find(person => person.id === hywelId);
+    const updatedEleri = updated.persons.find(person => person.id === eleriId);
+    assert.deepEqual(assertValidFamily(updated).diagnostics, []);
+    assert.equal(updatedHywel.portrait, '');
+    assert.equal(updatedHywel.notes, hywel.notes);
+    assert.equal(updatedEleri.portrait, '');
+    assert.equal(updatedEleri.houseId, 'house-gwniwr');
+    assert.equal(updatedEleri.familyRole, 'married');
+    assert.equal(updatedEleri.worldPersonId, eleri.worldPersonId);
+    const isOtherPerson = person => ![hywelId, eleriId].includes(person.id);
+    assert.deepEqual(updated.persons.filter(isOtherPerson), saved.persons.filter(isOtherPerson));
+    for (const collection of ['partnerships', 'parentages', 'houses', 'cadetBranches', 'timeJumps']) {
+      assert.deepEqual(updated[collection], saved[collection]);
+    }
+    assert.deepEqual(resolveRegisteredFamilyUpgrade(craigddu, updated), updated);
+  }
 });
 
 test('Bestehende Familienakten erhalten neue Zweige und Hausbios, behalten aber Identitäten und eigene Texte', async () => {

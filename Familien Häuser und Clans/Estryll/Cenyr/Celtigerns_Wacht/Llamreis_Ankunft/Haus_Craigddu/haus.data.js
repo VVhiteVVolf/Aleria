@@ -132,12 +132,6 @@ window.HAEUSER_DATA = {
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=craigddu&mode=view&person=craigddu-gruender",
       "alt": "Iestyn Craigddu",
       "format": "portrait"
-    },
-    "hof-offices-8": {
-      "src": "../Stammbäume/assets/images/portraits/haus-craigddu/hywel-craigddu.png",
-      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=craigddu&mode=view&person=person-28b0e0a3",
-      "alt": "Hywel Craigddu",
-      "format": "portrait"
     }
   },
   "court": {
@@ -200,7 +194,14 @@ window.HAEUSER_DATA = {
             "role": "Waffenknecht in Gwynthor",
             "detail": "Waffenknecht in Gwynthor",
             "href": "../Stammb%C3%A4ume/Stammbaum.html?family=craigddu&mode=view&person=person-28b0e0a3",
-            "imageKey": "hof-offices-8"
+            "imageKey": ""
+          },
+          {
+            "name": "Eleri Gwniwr",
+            "role": "Ehefrau von Hywel Craigddu",
+            "detail": "Tochter von Emyr Gwniwr und Gwenllian · Mithilfe bei Nadel & Faden",
+            "href": "../Stammb%C3%A4ume/Stammbaum.html?family=craigddu&mode=view&person=person-0774c56b",
+            "imageKey": ""
           }
         ]
       }

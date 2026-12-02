@@ -188,7 +188,7 @@ import { HOUSE_BIOGRAPHY as haus_chwedlonol } from "../../../../Familien Häuser
 import { HOUSE_BIOGRAPHY as haus_cludwyr } from "../../../../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Cludwyr/haus.biography.mjs?v=20261024-housebio-v1";
 import { HOUSE_BIOGRAPHY as haus_cochdon } from "../../../../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Cochdon/haus.biography.mjs?v=20261103-cenyr-completeness-v1";
 import { HOUSE_BIOGRAPHY as haus_coeddu } from "../../../../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Coeddu/haus.biography.mjs?v=20261202-coeddu-auftragsschmiede-v1";
-import { HOUSE_BIOGRAPHY as craigddu } from "../../../../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Craigddu/haus.biography.mjs?v=20261128-familienzweige";
+import { HOUSE_BIOGRAPHY as craigddu } from "../../../../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Craigddu/haus.biography.mjs?v=20261201-eleri";
 import { HOUSE_BIOGRAPHY as haus_curiad } from "../../../../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Curiad/haus.biography.mjs?v=20261128-familienzweige";
 import { HOUSE_BIOGRAPHY as haus_cymrath_o_traethlan } from "../../../../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Cymrath_OTraethlan/haus.biography.mjs?v=20261024-housebio-v1";
 import { HOUSE_BIOGRAPHY as haus_draenmelyn } from "../../../../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Draenmelyn/haus.biography.mjs?v=20261128-familienzweige";

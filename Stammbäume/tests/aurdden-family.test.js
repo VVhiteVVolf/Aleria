@@ -7,7 +7,7 @@ import { AURDDEN_FAMILY_PEOPLE, AURDDEN_GUARDS, AURDDEN_PORTRAIT_PEOPLE } from '
 import { HOUSE_LOER_FAMILY } from '../assets/js/data/house-loer-family.js';
 import { withAurddenLoerEngagement, AURDDEN_LOER_ENGAGEMENT_ID } from '../assets/js/data/aurdden-loer-engagement.js';
 import { FAMILY_REGISTRY } from '../assets/js/data/families.registry.js';
-import { assertValidFamily } from '../assets/js/domain/family-schema.js';
+import { assertValidFamily, normalizeFamily } from '../assets/js/domain/family-schema.js';
 import { toFamilyChartData } from '../assets/js/adapters/family-chart-adapter.js';
 import { auditFamilyChartLayoutPolicy } from '../assets/js/adapters/family-chart-layout-policy.js';
 import { resolveRegisteredFamilyUpgrade } from '../assets/js/services/family-registry-upgrade.js';
@@ -17,6 +17,8 @@ import { createHousePageData, createHouseBiography } from '../../Familien Häuse
 
 const member = id => family.persons.find(person => person.id === id);
 const children = id => family.parentages.filter(parentage => parentage.parentIds.includes(id));
+const bankPortraitIds = ['oeneth-aurdden', 'pereth-aurdden', 'ellric-aurdden', 'neddan-aurdden'];
+const bankPortrait = id => `assets/images/portraits/haus-aurdden/${id}-v1.webp`;
 
 test('Aurdden is a single valid civilian Loer family with a serial origin and no isolated fictional generations', () => {
   assert.deepEqual(assertValidFamily(family).diagnostics, []);
@@ -81,7 +83,7 @@ test('away relatives and bastard remain outside shop employment and no engagemen
   }
 });
 
-test('the separate unpictured bank branch is genuinely first-cousin kin and carries no jeweller or licence assignment', () => {
+test('the bank branch is genuinely first-cousin kin and carries no jeweller or licence assignment', () => {
   const bank = AURDDEN_FAMILY_PEOPLE.filter(person => person.branch === 'bank');
   assert.equal(bank.length, 6);
   assert.ok(bank.every(person => person.portrait === '' && !person.portraitNeeded && !person.shopEmployee));
@@ -94,6 +96,46 @@ test('the separate unpictured bank branch is genuinely first-cousin kin and carr
   assert.equal(AURDDEN_GUARDS.length, 2);
   assert.ok(AURDDEN_GUARDS.every(person => !family.persons.some(relative => relative.id === person.id)));
   assert.equal(AURDDEN_PORTRAIT_PEOPLE.length, 29);
+});
+
+test('the four bank bloodline portraits belong to the registered people and fill missing pictures in older drafts', () => {
+  const registered = FAMILY_REGISTRY.find(record => record.id === 'haus-aurdden').family;
+  assert.equal(registered.extensions.sourceRevision, 3);
+  assert.equal(registered.extensions.registryManagedEntitySourceRevision, 1);
+  assert.equal(registered.persons.filter(person => person.portrait).length, 33);
+  const draft = normalizeFamily(registered);
+  draft.extensions.sourceRevision = 2;
+  for (const id of bankPortraitIds) {
+    const person = registered.persons.find(relative => relative.id === id);
+    assert.equal(person.worldPersonId, `person--haus-aurdden--${id}`);
+    assert.equal(person.familyRole, 'core');
+    assert.equal(person.extensions.portraitIntentionallyAbsent, false);
+    assert.equal(person.portrait, bankPortrait(id));
+    const saved = draft.persons.find(relative => relative.id === id);
+    saved.portrait = '';
+    saved.extensions.portraitIntentionallyAbsent = true;
+  }
+  const saved = draft.persons.find(person => person.id === 'pereth-aurdden');
+  saved.portrait = 'assets/images/custom/pereth.webp';
+  saved.notes = 'Eigene Anmerkung zur Bankkorrespondenz.';
+  draft.partnerships.find(relation => relation.id === 'marriage-aurdden-cousin').notes = 'Eigene Beziehungsnotiz.';
+
+  const result = resolveRegisteredFamilyUpgrade(registered, draft);
+  assert.equal(result.extensions.sourceRevision, 3);
+  for (const id of bankPortraitIds) {
+    const person = result.persons.find(relative => relative.id === id);
+    assert.equal(person.portrait, id === saved.id ? saved.portrait : bankPortrait(id));
+    assert.equal(person.extensions.portraitIntentionallyAbsent, false);
+  }
+  for (const id of ['rhewae-spouse-aurdden', 'uffyria-spouse-aurdden']) {
+    const person = result.persons.find(relative => relative.id === id);
+    assert.equal(person.portrait, '');
+    assert.equal(person.extensions.portraitIntentionallyAbsent, true);
+  }
+  assert.equal(result.persons.find(person => person.id === saved.id).notes, saved.notes);
+  assert.deepEqual(result.partnerships, draft.partnerships);
+  assert.deepEqual(result.parentages, draft.parentages);
+  assert.deepEqual(resolveRegisteredFamilyUpgrade(registered, result), result);
 });
 
 test('Avelin and the originally free Aeron share exactly one reciprocal engagement and canonical world identities', async () => {
@@ -143,7 +185,11 @@ test('registered placement, native house outputs and the source roster agree', a
   assert.equal(records.length, 1); assert.equal(records[0].type, 'commoner');
   assert.deepEqual(records[0].folderPath, ['Cenyr', 'Celtigerns Wacht', 'Llamreis Ankunft', 'Gwynthor']);
   assert.equal(HOUSE_CONTENT.figures.length, 33);
-  assert.equal(HOUSE_CONTENT.figures.filter(person => person.image).length, 27);
+  assert.equal(HOUSE_CONTENT.figures.filter(person => person.image).length, 31);
+  for (const id of bankPortraitIds) {
+    assert.equal(HOUSE_CONTENT.figures.find(person => person.id === id).image, `../Stammbäume/${bankPortrait(id)}`);
+  }
+  assert.equal(HOUSE_CONTENT.offices.find(person => person.id === 'pereth-aurdden').image, `../Stammbäume/${bankPortrait('pereth-aurdden')}`);
   assert.equal(HOUSE_CONTENT.omitMilitaryProfile, true);
   assert.equal(HOUSE_CONTENT.relatedRecords[0].link, '../AleriaAlmanach/AleriaAlmanach.html?entry=der-sternenfang-aurdden');
   const directory = new URL('../../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Aurdden/', import.meta.url);

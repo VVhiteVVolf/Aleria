@@ -188,7 +188,7 @@ const linkedFamily = withGwniwrCraigdduLink(HOUSE_CRAIGDDU_FAMILY_BEFORE_TAILORI
 const PARENT_CARD_REVISION = 10;
 const parentCardCorrections = {
   'person-28b0e0a3': { fields: { portrait: '' }, previousPortrait: 'https://i.imgur.com/8Y1N3SA.png' },
-  'person-0774c56b': { fields: { portrait: '' }, previousPortrait: 'https://i.imgur.com/dKnD2Ru.jpeg' }
+  'person-0774c56b': { fields: { portrait: '', houseId: 'house-gwniwr' }, previousPortrait: 'https://i.imgur.com/dKnD2Ru.jpeg' }
 };
 
 export const HOUSE_CRAIGDDU_FAMILY = Object.freeze({
