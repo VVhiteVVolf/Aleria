@@ -43,7 +43,9 @@ test('the explicit later origin-house field upgrades saved trees without reopeni
 test('Hywel and Eleri have one world identity across both families and seven children',()=>{
  const hg=g.persons.find(p=>p.id==='person-e847aa96'),hc=c.persons.find(p=>p.id==='person-28b0e0a3');
  const eg=g.persons.find(p=>p.id==='person-cf831497'),ec=c.persons.find(p=>p.id==='person-0774c56b');
- assert.equal(hg.worldPersonId,hc.worldPersonId);assert.equal(hg.name,'Hywel Craigddu');assert.equal(eg.worldPersonId,ec.worldPersonId);assert.equal(eg.portrait,ec.portrait);
+ assert.equal(hg.worldPersonId,hc.worldPersonId);assert.equal(hg.name,'Hywel Craigddu');assert.equal(eg.worldPersonId,ec.worldPersonId);
+ assert.equal(hc.portrait,'');assert.equal(ec.portrait,'');
+ assert.equal(eg.portrait,'assets/images/portraits/gwniwr/person-cf831497.jpg');
  assert.equal(c.parentages.filter(p=>p.parentIds.includes(hc.id)).length,7);
  assert.equal(g.parentages.filter(p=>p.parentIds.includes(hg.id)).length,0);
  assert.equal(g.partnerships.find(p=>p.id==='partnership-ce644db9').extensions.crossFamilyRelationship.linkId,c.partnerships.find(p=>p.id==='partnership-8ce5d0c5').extensions.crossFamilyRelationship.linkId);
