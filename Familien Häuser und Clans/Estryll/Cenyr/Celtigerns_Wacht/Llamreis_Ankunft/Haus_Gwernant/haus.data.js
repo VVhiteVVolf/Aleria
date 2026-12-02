@@ -130,25 +130,25 @@ window.HAEUSER_DATA = {
       "format": "square"
     },
     "hof-heads-1": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-gwernant/idwal-gwernant-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-gwernant&mode=view&person=idwal-gwernant",
       "alt": "Idwal Gwernant",
       "format": "portrait"
     },
     "hof-offices-1": {
-      "src": "../Stammbäume/assets/images/placeholders/female.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-gwernant/gwenllian-spouse-gwernant-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-gwernant&mode=view&person=gwenllian-spouse-gwernant",
       "alt": "Gwenllian",
       "format": "portrait"
     },
     "hof-offices-2": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-gwernant/emrys-gwernant-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-gwernant&mode=view&person=emrys-gwernant",
       "alt": "Emrys Gwernant",
       "format": "portrait"
     },
     "hof-offices-3": {
-      "src": "../Stammbäume/assets/images/placeholders/female.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-gwernant/nerys-spouse-gwernant-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-gwernant&mode=view&person=nerys-spouse-gwernant",
       "alt": "Nerys",
       "format": "portrait"
@@ -166,43 +166,43 @@ window.HAEUSER_DATA = {
       "format": "portrait"
     },
     "hof-offices-6": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-gwernant/aled-gwernant-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-gwernant&mode=view&person=aled-gwernant",
       "alt": "Aled Gwernant",
       "format": "portrait"
     },
     "haus-figur-1": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-gwernant/bryn-gwernant-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-gwernant&mode=view&person=bryn-gwernant",
       "alt": "Bryn Gwernant",
       "format": "portrait"
     },
     "haus-figur-2": {
-      "src": "../Stammbäume/assets/images/placeholders/female.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-gwernant/mabli-spouse-gwernant-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-gwernant&mode=view&person=mabli-spouse-gwernant",
       "alt": "Mabli",
       "format": "portrait"
     },
     "haus-figur-3": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-gwernant/idwal-gwernant-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-gwernant&mode=view&person=idwal-gwernant",
       "alt": "Idwal Gwernant",
       "format": "portrait"
     },
     "haus-figur-4": {
-      "src": "../Stammbäume/assets/images/placeholders/female.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-gwernant/gwenllian-spouse-gwernant-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-gwernant&mode=view&person=gwenllian-spouse-gwernant",
       "alt": "Gwenllian",
       "format": "portrait"
     },
     "haus-figur-5": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-gwernant/emrys-gwernant-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-gwernant&mode=view&person=emrys-gwernant",
       "alt": "Emrys Gwernant",
       "format": "portrait"
     },
     "haus-figur-6": {
-      "src": "../Stammbäume/assets/images/placeholders/female.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-gwernant/nerys-spouse-gwernant-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-gwernant&mode=view&person=nerys-spouse-gwernant",
       "alt": "Nerys",
       "format": "portrait"
@@ -220,7 +220,7 @@ window.HAEUSER_DATA = {
       "format": "portrait"
     },
     "haus-figur-9": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-gwernant/aled-gwernant-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-gwernant&mode=view&person=aled-gwernant",
       "alt": "Aled Gwernant",
       "format": "portrait"

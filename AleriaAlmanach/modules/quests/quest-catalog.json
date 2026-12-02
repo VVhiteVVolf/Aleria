@@ -2739,6 +2739,14 @@
       "title": "Heim der Celynfor"
     },
     {
+      "id": "coeddu-schmiede",
+      "title": "Coeddu-Auftragsschmiede"
+    },
+    {
+      "id": "selfaen-schmiede",
+      "title": "Kirchenschmiede Sêlfaen"
+    },
+    {
       "id": "der-sternenfang-aurdden",
       "title": "Der Sternenfang"
     },
@@ -4431,6 +4439,86 @@
       "id": "heim-der-celynfor::session:celynfor-wohnstube",
       "title": "Heim der Celynfor · Die Wohnstube",
       "moduleId": "heim-der-celynfor"
+    },
+    {
+      "id": "coeddu-schmiede",
+      "title": "Coeddu-Auftragsschmiede",
+      "moduleId": "coeddu-schmiede"
+    },
+    {
+      "id": "coeddu-schmiede::page:coeddu-einordnung",
+      "title": "Coeddu-Auftragsschmiede · Coeddu-Auftragsschmiede",
+      "moduleId": "coeddu-schmiede"
+    },
+    {
+      "id": "coeddu-schmiede::page:coeddu-werkstatt-bio",
+      "title": "Coeddu-Auftragsschmiede · Die Werkstatt und ihre Familie",
+      "moduleId": "coeddu-schmiede"
+    },
+    {
+      "id": "coeddu-schmiede::page:coeddu-hierarchie",
+      "title": "Coeddu-Auftragsschmiede · Werkstatt, Kontor und Auftraggeber",
+      "moduleId": "coeddu-schmiede"
+    },
+    {
+      "id": "coeddu-schmiede::page:coeddu-dienste",
+      "title": "Coeddu-Auftragsschmiede · Aufträge und Werkstattleistungen",
+      "moduleId": "coeddu-schmiede"
+    },
+    {
+      "id": "coeddu-schmiede::session:coeddu-szene-empfang-und-abnahme",
+      "title": "Coeddu-Auftragsschmiede · Auftragsannahme und Anprobe",
+      "moduleId": "coeddu-schmiede"
+    },
+    {
+      "id": "coeddu-schmiede::session:coeddu-szene-schmiedewerkstatt",
+      "title": "Coeddu-Auftragsschmiede · An den Werkbänken",
+      "moduleId": "coeddu-schmiede"
+    },
+    {
+      "id": "coeddu-schmiede::session:coeddu-szene-kontor-und-ausgabe",
+      "title": "Coeddu-Auftragsschmiede · Kontor und Ausgabe",
+      "moduleId": "coeddu-schmiede"
+    },
+    {
+      "id": "selfaen-schmiede",
+      "title": "Kirchenschmiede Sêlfaen",
+      "moduleId": "selfaen-schmiede"
+    },
+    {
+      "id": "selfaen-schmiede::page:selfaen-uebersicht",
+      "title": "Kirchenschmiede Sêlfaen · Kirchenschmiede Sêlfaen",
+      "moduleId": "selfaen-schmiede"
+    },
+    {
+      "id": "selfaen-schmiede::page:selfaen-werkstattprofil",
+      "title": "Kirchenschmiede Sêlfaen · Die Werkstatt und ihr Dienst",
+      "moduleId": "selfaen-schmiede"
+    },
+    {
+      "id": "selfaen-schmiede::page:selfaen-werkstattleute",
+      "title": "Kirchenschmiede Sêlfaen · Werkstattleute und Aufgaben",
+      "moduleId": "selfaen-schmiede"
+    },
+    {
+      "id": "selfaen-schmiede::page:selfaen-dienste",
+      "title": "Kirchenschmiede Sêlfaen · Dienstleistungen und Maßarbeit",
+      "moduleId": "selfaen-schmiede"
+    },
+    {
+      "id": "selfaen-schmiede::session:selfaen-annahme",
+      "title": "Kirchenschmiede Sêlfaen · Annahme und Anprobe",
+      "moduleId": "selfaen-schmiede"
+    },
+    {
+      "id": "selfaen-schmiede::session:selfaen-schmiedewerkstatt",
+      "title": "Kirchenschmiede Sêlfaen · Esse und Harnischbank",
+      "moduleId": "selfaen-schmiede"
+    },
+    {
+      "id": "selfaen-schmiede::session:selfaen-ordensarbeit",
+      "title": "Kirchenschmiede Sêlfaen · Feinschmiedebank für Kirchenaufträge",
+      "moduleId": "selfaen-schmiede"
     },
     {
       "id": "der-sternenfang-aurdden",
@@ -8276,6 +8364,7 @@
     "AleriaAlmanach/modules/brewer-guilds/brewer-guilds-data.js",
     "AleriaAlmanach/modules/caer-ysgellfor/ysgellfor-data.js",
     "AleriaAlmanach/modules/characters/character-data.js",
+    "AleriaAlmanach/modules/coeddu-schmiede/coeddu-data.js",
     "AleriaAlmanach/modules/comann-braich-alba/comann-braich-alba-data.js",
     "AleriaAlmanach/modules/comments/comments-routing.js",
     "AleriaAlmanach/modules/drachentanz-kampfstil/drachentanz-kampfstil-data.js",
@@ -8346,6 +8435,7 @@
     "AleriaAlmanach/modules/schwarze-zitteraale/zitteraale-data.js",
     "AleriaAlmanach/modules/schwarzfische/schwarzfische-data.js",
     "AleriaAlmanach/modules/script-table/script-table-data.js",
+    "AleriaAlmanach/modules/selfaen-schmiede/selfaen-data.js",
     "AleriaAlmanach/modules/skalli-retinue/retinue-data.js",
     "AleriaAlmanach/modules/theatre-program/theatre-program-data.js",
     "AleriaAlmanach/modules/uisge-beatha-hueter/uisge-beatha-hueter-data.js",

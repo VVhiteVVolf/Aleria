@@ -126,6 +126,186 @@ window.HAEUSER_DATA = {
       "href": "../Kontinente/Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht/Grafschaft Celtigerns Wacht.html",
       "alt": "Herrschaftsbanner von Celtigerns Wacht",
       "format": "square"
+    },
+    "haus-figur-1": {
+      "src": "../Stammbäume/assets/images/portraits/haus-falchdyn/dafydd-falchdyn.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-falchdyn&mode=view&person=dafydd-falchdyn",
+      "alt": "Dafydd Falchdyn",
+      "format": "portrait"
+    },
+    "haus-figur-2": {
+      "src": "../Stammbäume/assets/images/portraits/haus-falchdyn/eirlys-spouse-falchdyn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-falchdyn&mode=view&person=eirlys-spouse-falchdyn",
+      "alt": "Eirlys",
+      "format": "portrait"
+    },
+    "haus-figur-3": {
+      "src": "../Stammbäume/assets/images/portraits/haus-falchdyn/iorwerth-falchdyn.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-falchdyn&mode=view&person=iorwerth-falchdyn",
+      "alt": "Iorwerth Falchdyn",
+      "format": "portrait"
+    },
+    "haus-figur-4": {
+      "src": "../Stammbäume/assets/images/portraits/haus-falchdyn/mabli-spouse-falchdyn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-falchdyn&mode=view&person=mabli-spouse-falchdyn",
+      "alt": "Mabli",
+      "format": "portrait"
+    },
+    "haus-figur-5": {
+      "src": "../Stammbäume/assets/images/portraits/haus-falchdyn/madoc-falchdyn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-falchdyn&mode=view&person=madoc-falchdyn",
+      "alt": "Madoc Falchdyn",
+      "format": "portrait"
+    },
+    "haus-figur-6": {
+      "src": "../Stammbäume/assets/images/portraits/haus-falchdyn/seren-spouse-falchdyn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-falchdyn&mode=view&person=seren-spouse-falchdyn",
+      "alt": "Seren",
+      "format": "portrait"
+    },
+    "haus-figur-7": {
+      "src": "../Stammbäume/assets/images/portraits/haus-falchdyn/aneirin-falchdyn.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-falchdyn&mode=view&person=aneirin-falchdyn",
+      "alt": "Aneirin Falchdyn",
+      "format": "portrait"
+    },
+    "haus-figur-8": {
+      "src": "../Stammbäume/assets/images/portraits/haus-falchdyn/catrin-pencaletwch.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-falchdyn&mode=view&person=catrin-spouse-falchdyn",
+      "alt": "Catrin Pencaletwch",
+      "format": "portrait"
+    },
+    "haus-figur-9": {
+      "src": "../Stammbäume/assets/images/portraits/haus-falchdyn/rhodri-falchdyn.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-falchdyn&mode=view&person=rhodri-falchdyn",
+      "alt": "Rhodri Falchdyn",
+      "format": "portrait"
+    },
+    "haus-figur-10": {
+      "src": "../Stammbäume/assets/images/portraits/haus-falchdyn/enid-braffwrdd.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-falchdyn&mode=view&person=enid-spouse-falchdyn",
+      "alt": "Enid Braffwrdd",
+      "format": "portrait"
+    },
+    "haus-figur-11": {
+      "src": "../Stammbäume/assets/images/portraits/haus-falchdyn/emrys-falchdyn.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-falchdyn&mode=view&person=emrys-falchdyn",
+      "alt": "Emrys Falchdyn",
+      "format": "portrait"
+    },
+    "haus-figur-12": {
+      "src": "../Stammbäume/assets/images/portraits/haus-falchdyn/lowri-llawen.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-falchdyn&mode=view&person=lowri-spouse-falchdyn",
+      "alt": "Lowri Llawen",
+      "format": "portrait"
+    },
+    "haus-figur-13": {
+      "src": "../Stammbäume/assets/images/portraits/haus-falchdyn/owain-falchdyn.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-falchdyn&mode=view&person=owain-falchdyn",
+      "alt": "Owain Falchdyn",
+      "format": "portrait"
+    },
+    "haus-figur-14": {
+      "src": "../Stammbäume/assets/images/portraits/haus-falchdyn/nerys-anfoesgarwch.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-falchdyn&mode=view&person=nerys-spouse-falchdyn",
+      "alt": "Nerys Anfoesgarwch",
+      "format": "portrait"
+    },
+    "haus-figur-15": {
+      "src": "../Stammbäume/assets/images/portraits/haus-maerllys/llio-falchdyn.png",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-falchdyn&mode=view&person=llio-falchdyn",
+      "alt": "Llio Falchdyn",
+      "format": "portrait"
+    },
+    "haus-figur-16": {
+      "src": "../Stammbäume/assets/images/portraits/haus-maerllys/geraint-maerllys.png",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-falchdyn&mode=view&person=geraint-maerllys",
+      "alt": "Geraint Maerllys",
+      "format": "portrait"
+    },
+    "haus-figur-17": {
+      "src": "../Stammbäume/assets/images/portraits/haus-falchdyn/angharad-falchdyn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-falchdyn&mode=view&person=angharad-falchdyn",
+      "alt": "Angharad Falchdyn",
+      "format": "portrait"
+    },
+    "haus-figur-18": {
+      "src": "../Stammbäume/assets/images/portraits/haus-falchdyn/efa-falchdyn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-falchdyn&mode=view&person=efa-falchdyn",
+      "alt": "Efa Falchdyn",
+      "format": "portrait"
+    },
+    "haus-figur-19": {
+      "src": "../Stammbäume/assets/images/portraits/haus-falchdyn/nest-falchdyn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-falchdyn&mode=view&person=nest-falchdyn",
+      "alt": "Nest Falchdyn",
+      "format": "portrait"
+    },
+    "haus-figur-20": {
+      "src": "../Stammbäume/assets/images/portraits/haus-falchdyn/ceredig-falchdyn.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-falchdyn&mode=view&person=ceredig-falchdyn",
+      "alt": "Ceredig Falchdyn",
+      "format": "portrait"
+    },
+    "haus-figur-21": {
+      "src": "../Stammbäume/assets/images/portraits/haus-falchdyn/branwen-falchdyn.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-falchdyn&mode=view&person=branwen-falchdyn",
+      "alt": "Branwen Falchdyn",
+      "format": "portrait"
+    },
+    "haus-figur-22": {
+      "src": "../Stammbäume/assets/images/portraits/haus-falchdyn/taliesin-falchdyn.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-falchdyn&mode=view&person=taliesin-falchdyn",
+      "alt": "Taliesin Falchdyn",
+      "format": "portrait"
+    },
+    "haus-figur-23": {
+      "src": "../Stammbäume/assets/images/portraits/haus-falchdyn/tegid-falchdyn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-falchdyn&mode=view&person=tegid-falchdyn",
+      "alt": "Tegid Falchdyn",
+      "format": "portrait"
+    },
+    "haus-figur-24": {
+      "src": "../Stammbäume/assets/images/portraits/haus-falchdyn/eluned-falchdyn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-falchdyn&mode=view&person=eluned-falchdyn",
+      "alt": "Eluned Falchdyn",
+      "format": "portrait"
+    },
+    "haus-figur-25": {
+      "src": "../Stammbäume/../AleriaAlmanach/assets/gwynthor-erbstreit/portraits/gethin-falchdyn.png",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-falchdyn&mode=view&person=gethin-falchdyn",
+      "alt": "Gethin Falchdyn",
+      "format": "portrait"
+    },
+    "haus-figur-26": {
+      "src": "../Stammbäume/assets/images/portraits/haus-falchdyn/seren-falchdyn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-falchdyn&mode=view&person=seren-falchdyn",
+      "alt": "Seren Falchdyn",
+      "format": "portrait"
+    },
+    "haus-figur-27": {
+      "src": "../Stammbäume/assets/images/portraits/haus-falchdyn/aled-falchdyn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-falchdyn&mode=view&person=aled-falchdyn",
+      "alt": "Aled Falchdyn",
+      "format": "portrait"
+    },
+    "haus-figur-28": {
+      "src": "../Stammbäume/assets/images/portraits/haus-falchdyn/maredudd-falchdyn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-falchdyn&mode=view&person=maredudd-falchdyn",
+      "alt": "Maredudd Falchdyn",
+      "format": "portrait"
+    },
+    "haus-figur-29": {
+      "src": "../Stammbäume/assets/images/portraits/haus-falchdyn/ffion-falchdyn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-falchdyn&mode=view&person=ffion-falchdyn",
+      "alt": "Ffion Falchdyn",
+      "format": "portrait"
+    },
+    "haus-figur-30": {
+      "src": "../Stammbäume/assets/images/portraits/haus-falchdyn/idris-falchdyn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-falchdyn&mode=view&person=idris-falchdyn",
+      "alt": "Idris Falchdyn",
+      "format": "portrait"
     }
   },
   "court": {
@@ -135,7 +315,219 @@ window.HAEUSER_DATA = {
   "figures": {
     "heading": "11. Historische Figuren",
     "tableTitle": "Persönlichkeiten des Hauses",
-    "entries": []
+    "entries": [
+      {
+        "group": "Persönlichkeiten des Hauses",
+        "role": "Seniorautor · Stimme der Leserschaft",
+        "name": "Dafydd Falchdyn",
+        "description": "Geboren 1660",
+        "imageKey": "haus-figur-1"
+      },
+      {
+        "group": "Persönlichkeiten des Hauses",
+        "role": "Ehefrau Dafydd Falchdyns",
+        "name": "Eirlys",
+        "description": "Geboren 1664 · Gestorben 1736",
+        "imageKey": "haus-figur-2"
+      },
+      {
+        "group": "Persönlichkeiten des Hauses",
+        "role": "Chronist und Quellenprüfer",
+        "name": "Iorwerth Falchdyn",
+        "description": "Geboren 1663",
+        "imageKey": "haus-figur-3"
+      },
+      {
+        "group": "Persönlichkeiten des Hauses",
+        "role": "Ehefrau Iorwerth Falchdyns",
+        "name": "Mabli",
+        "description": "Geboren 1667 · Gestorben 1738",
+        "imageKey": "haus-figur-4"
+      },
+      {
+        "group": "Persönlichkeiten des Hauses",
+        "role": "Schreiber · Vater von vier wegverheirateten Töchtern",
+        "name": "Madoc Falchdyn",
+        "description": "Geboren 1666 · Gestorben 1737",
+        "imageKey": "haus-figur-5"
+      },
+      {
+        "group": "Persönlichkeiten des Hauses",
+        "role": "Ehefrau Madoc Falchdyns",
+        "name": "Seren",
+        "description": "Geboren 1669",
+        "imageKey": "haus-figur-6"
+      },
+      {
+        "group": "Persönlichkeiten des Hauses",
+        "role": "Oberhaupt des Hauses · Herausgeber von Celtigerns Echo",
+        "name": "Aneirin Falchdyn",
+        "description": "Geboren 1687",
+        "imageKey": "haus-figur-7"
+      },
+      {
+        "group": "Persönlichkeiten des Hauses",
+        "role": "Autorin bei Celtigerns Echo",
+        "name": "Catrin Pencaletwch",
+        "description": "Geboren 1690",
+        "imageKey": "haus-figur-8"
+      },
+      {
+        "group": "Persönlichkeiten des Hauses",
+        "role": "Leiter des Korrespondentennetzes",
+        "name": "Rhodri Falchdyn",
+        "description": "Geboren 1690",
+        "imageKey": "haus-figur-9"
+      },
+      {
+        "group": "Persönlichkeiten des Hauses",
+        "role": "Autorin bei Celtigerns Echo",
+        "name": "Enid Braffwrdd",
+        "description": "Geboren 1693",
+        "imageKey": "haus-figur-10"
+      },
+      {
+        "group": "Persönlichkeiten des Hauses",
+        "role": "Politikbeobachter und Kolumnist",
+        "name": "Emrys Falchdyn",
+        "description": "Geboren 1691",
+        "imageKey": "haus-figur-11"
+      },
+      {
+        "group": "Persönlichkeiten des Hauses",
+        "role": "Autorin bei Celtigerns Echo",
+        "name": "Lowri Llawen",
+        "description": "Geboren 1694",
+        "imageKey": "haus-figur-12"
+      },
+      {
+        "group": "Persönlichkeiten des Hauses",
+        "role": "Ausbilder und Redaktionsverwalter",
+        "name": "Owain Falchdyn",
+        "description": "Geboren 1694",
+        "imageKey": "haus-figur-13"
+      },
+      {
+        "group": "Persönlichkeiten des Hauses",
+        "role": "Autorin bei Celtigerns Echo",
+        "name": "Nerys Anfoesgarwch",
+        "description": "Geboren 1697",
+        "imageKey": "haus-figur-14"
+      },
+      {
+        "group": "Persönlichkeiten des Hauses",
+        "role": "Nähstube und Serienfertigung · Naht & Siegel",
+        "name": "Llio Falchdyn",
+        "description": "Geboren 1692",
+        "imageKey": "haus-figur-15"
+      },
+      {
+        "group": "Persönlichkeiten des Hauses",
+        "role": "Werkstattleitung und Livreeschnitt · Naht & Siegel",
+        "name": "Geraint Maerllys",
+        "description": "Geboren 1691",
+        "imageKey": "haus-figur-16"
+      },
+      {
+        "group": "Persönlichkeiten des Hauses",
+        "role": "Wegverheiratete Tochter Madoc Falchdyns",
+        "name": "Angharad Falchdyn",
+        "description": "Geboren 1695",
+        "imageKey": "haus-figur-17"
+      },
+      {
+        "group": "Persönlichkeiten des Hauses",
+        "role": "Wegverheiratete Tochter Madoc Falchdyns",
+        "name": "Efa Falchdyn",
+        "description": "Geboren 1698",
+        "imageKey": "haus-figur-18"
+      },
+      {
+        "group": "Persönlichkeiten des Hauses",
+        "role": "Wegverheiratete Tochter Madoc Falchdyns",
+        "name": "Nest Falchdyn",
+        "description": "Geboren 1701",
+        "imageKey": "haus-figur-19"
+      },
+      {
+        "group": "Persönlichkeiten des Hauses",
+        "role": "Lokalreporter von Gwynthors Bannkreis",
+        "name": "Ceredig Falchdyn",
+        "description": "Geboren 1712",
+        "imageKey": "haus-figur-20"
+      },
+      {
+        "group": "Persönlichkeiten des Hauses",
+        "role": "Freche Nachwuchsreporterin",
+        "name": "Branwen Falchdyn",
+        "description": "Geboren 1715",
+        "imageKey": "haus-figur-21"
+      },
+      {
+        "group": "Persönlichkeiten des Hauses",
+        "role": "Karikaturist und Satiriker",
+        "name": "Taliesin Falchdyn",
+        "description": "Geboren 1719",
+        "imageKey": "haus-figur-22"
+      },
+      {
+        "group": "Persönlichkeiten des Hauses",
+        "role": "",
+        "name": "Tegid Falchdyn",
+        "description": "Geboren 1716",
+        "imageKey": "haus-figur-23"
+      },
+      {
+        "group": "Persönlichkeiten des Hauses",
+        "role": "",
+        "name": "Eluned Falchdyn",
+        "description": "Geboren 1720",
+        "imageKey": "haus-figur-24"
+      },
+      {
+        "group": "Persönlichkeiten des Hauses",
+        "role": "Fürsprecher · vom gräflichen Hof für Gwrgan Cochdon bestellt",
+        "name": "Gethin Falchdyn",
+        "description": "Geboren 1714",
+        "imageKey": "haus-figur-25"
+      },
+      {
+        "group": "Persönlichkeiten des Hauses",
+        "role": "",
+        "name": "Seren Falchdyn",
+        "description": "Geboren 1718",
+        "imageKey": "haus-figur-26"
+      },
+      {
+        "group": "Persönlichkeiten des Hauses",
+        "role": "",
+        "name": "Aled Falchdyn",
+        "description": "Geboren 1723",
+        "imageKey": "haus-figur-27"
+      },
+      {
+        "group": "Persönlichkeiten des Hauses",
+        "role": "",
+        "name": "Maredudd Falchdyn",
+        "description": "Geboren 1717",
+        "imageKey": "haus-figur-28"
+      },
+      {
+        "group": "Persönlichkeiten des Hauses",
+        "role": "",
+        "name": "Ffion Falchdyn",
+        "description": "Geboren 1721",
+        "imageKey": "haus-figur-29"
+      },
+      {
+        "group": "Persönlichkeiten des Hauses",
+        "role": "",
+        "name": "Idris Falchdyn",
+        "description": "Geboren 1725",
+        "imageKey": "haus-figur-30"
+      }
+    ],
+    "mobileLayout": "stacked"
   },
   "familyTreeEmbed": {
     "src": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-falchdyn&mode=view",

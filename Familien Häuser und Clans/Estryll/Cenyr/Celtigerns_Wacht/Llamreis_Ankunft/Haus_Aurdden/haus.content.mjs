@@ -2,9 +2,10 @@ import { HOUSE_AURDDEN_FAMILY as family } from '../../../../../../Stammbäume/as
 import { AURDDEN_FAMILY_PEOPLE } from '../../../../../../Stammbäume/assets/js/data/aurdden-people.js';
 
 const treeImage = source => source ? `../Stammbäume/${source}` : '';
+const portraitById = new Map(family.persons.map(person => [person.id, person.portrait]));
 const card = source => ({
   id: source.id, familyId: family.document.id, name: source.name, role: source.title,
-  image: treeImage(source.portrait), silhouette: source.sex === 'female' ? 'female' : 'male',
+  image: treeImage(portraitById.get(source.id)), silhouette: source.sex === 'female' ? 'female' : 'male',
   detail: source.death ? `${source.birth}–${source.death}` : `${source.birth} · ${source.age} Jahre`, description: source.notes
 });
 const personCard = id => card(AURDDEN_FAMILY_PEOPLE.find(person => person.id === id));
@@ -20,7 +21,7 @@ export const HOUSE_CONTENT = {
   territoryId: 'grafschaft-celtigerns-wacht', territoryName: 'Celtigerns Wacht',
   territoryHref: '../Kontinente/Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht/Grafschaft Celtigerns Wacht.html',
   extinct: false, showMotto: true, registerPage: true, prepared: false,
-  contentVersion: '20261113-kyria-caeffyn-v1', biographySourceRevision: 2,
+  contentVersion: '20261202-aurdden-bank-portraits-v1', biographySourceRevision: 2,
   biographyIntroTitle: 'Über die Aurdden', biographyHistoryTitle: 'Goldschmiede und Bankzweig',
   biographySummary: {
     overview: 'Wohlhabende bürgerliche Goldschmiede-, Juwelier- und Bankfamilie aus Gwynthor im unmittelbaren Dienst der Loer. Die drei Brüder Kyrwyn, Thalan und Saithen führen den Sternenfang, Gwynthors vornehmsten Juwelier in der Klingenden Münze. Ihr erster Vetter Pereth betreut den gesonderten Bankzweig.',
@@ -53,10 +54,10 @@ export const HOUSE_CONTENT = {
     cultureReligion: 'Die Familie ist in Gwynthors cenyrischem Handwerks- und Handelsleben verwurzelt. Das runde Wappen zeigt einen goldenen Schwan und drei Saphirsterne auf Purpur: Licht über dunklem Wasser. Ein eigener Kult oder eine besondere religiöse Befugnis ist nicht festgelegt.',
     conflictsAlliances: relations,
     court: 'Kyrwyn verantwortet Entwurf und Leitung, Thalan Werkstatt und Edelsteine, Saithen Beratung und Sonderaufträge. Avelena, Firwen und Perdella haben eigene Aufgaben im Juwelier; ältere Kinder arbeiten oder lernen unter Aufsicht. Die jüngsten Kinder besitzen keine selbstständigen Ladenposten. Zwei aldrimarische Söldner bewachen den Laden als fremde Beschäftigte. Pereth, Uffyria, Ellric und Neddan gehören zum Bankzweig. Kyria ist mit Maelrig Caeffyn verheiratet und verwaltet die Finanzen von Rhosmeres Rösser – Gwynthor; ihre frühere Korrespondenzstelle bleibt als unbesetzte Rolle erhalten.',
-    familyTree: 'Unbekanntes Gründerpaar → Hausknoten → ein serieller Zeitsprung → Heledric und Lleirwen. Von deren Söhnen Iwrwyn und Oeneth gehen der Juwelier- und der Bankzweig aus. Kyria bleibt als Tochter Pereths sichtbar und ist mit direktem Familienlink an Maelrig Caeffyn verheiratet. Nur sie erhält im bisherigen Bankzweig ein neues Porträt. Die Verlobung Avelins mit Aeron bleibt in beiden Herkunftsakten erhalten.',
+    familyTree: 'Unbekanntes Gründerpaar → Hausknoten → ein serieller Zeitsprung → Heledric und Lleirwen. Von deren Söhnen Iwrwyn und Oeneth gehen der Juwelier- und der Bankzweig aus. Kyria bleibt als Tochter Pereths sichtbar und ist mit direktem Familienlink an Maelrig Caeffyn verheiratet. Die Verlobung Avelins mit Aeron bleibt in beiden Herkunftsakten erhalten.',
     historicalFigures: 'Die folgenden Karten enthalten alle 33 benannten Familienangehörigen. Unbekannte Gründer, Ehemänner und Cyrions unbekannte Mutter bleiben unbenannte Platzhalter im Stammbaum.'
   },
-  images: { crest: treeImage(family.document.emblem), scene: treeImage(AURDDEN_FAMILY_PEOPLE.find(person => person.id === 'kyrwyn-aurdden').portrait),
+  images: { crest: treeImage(family.document.emblem), scene: treeImage(portraitById.get('kyrwyn-aurdden')),
     sceneAlt: 'Kyrwyn Aurdden, 55 Jahre · Goldschmied und ältester der drei Juweliersbrüder', banner: '../Stammbäume/assets/images/regions/celtigerns-wacht.png' },
   illustrationCategory: 'Bürgerliches Familienporträt · Kyrwyn Aurdden',
   placeholders: { male: '../Stammbäume/assets/images/placeholders/male.png', female: '../Stammbäume/assets/images/placeholders/female.png' },

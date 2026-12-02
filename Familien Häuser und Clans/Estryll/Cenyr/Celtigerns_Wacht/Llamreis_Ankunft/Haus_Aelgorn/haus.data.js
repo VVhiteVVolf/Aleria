@@ -130,13 +130,13 @@ window.HAEUSER_DATA = {
       "format": "square"
     },
     "hof-heads-1": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-aelgorn/gwalrhan-aelgorn-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-aelgorn&mode=view&person=gwalrhan-aelgorn",
       "alt": "Gwalrhan Aelgorn",
       "format": "portrait"
     },
     "hof-heirs-1": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-aelgorn/lleithryn-aelgorn-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-aelgorn&mode=view&person=lleithryn-aelgorn",
       "alt": "Lleithryn Aelgorn",
       "format": "portrait"
@@ -166,15 +166,129 @@ window.HAEUSER_DATA = {
       "format": "portrait"
     },
     "haus-figur-4": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-aelgorn/aerveth-aelgorn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-aelgorn&mode=view&person=aerveth-aelgorn",
+      "alt": "Aerveth Aelgorn",
+      "format": "portrait"
+    },
+    "haus-figur-5": {
+      "src": "../Stammbäume/assets/images/portraits/haus-aelgorn/gwalrhan-aelgorn-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-aelgorn&mode=view&person=gwalrhan-aelgorn",
       "alt": "Gwalrhan Aelgorn",
       "format": "portrait"
     },
-    "haus-figur-5": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+    "haus-figur-6": {
+      "src": "../Stammbäume/assets/images/portraits/haus-aelgorn/rhedwen-aelgorn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-aelgorn&mode=view&person=rhedwen-aelgorn",
+      "alt": "Rhedwen Aelgorn",
+      "format": "portrait"
+    },
+    "haus-figur-7": {
+      "src": "../Stammbäume/assets/images/portraits/haus-aelgorn/mordrien-aelgorn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-aelgorn&mode=view&person=mordrien-aelgorn",
+      "alt": "Mordrien Aelgorn",
+      "format": "portrait"
+    },
+    "haus-figur-8": {
+      "src": "../Stammbäume/assets/images/portraits/haus-aelgorn/fflaerwen-aelgorn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-aelgorn&mode=view&person=fflaerwen-aelgorn",
+      "alt": "Fflaerwen Aelgorn",
+      "format": "portrait"
+    },
+    "haus-figur-9": {
+      "src": "../Stammbäume/assets/images/portraits/haus-aelgorn/lleithryn-aelgorn-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-aelgorn&mode=view&person=lleithryn-aelgorn",
       "alt": "Lleithryn Aelgorn",
+      "format": "portrait"
+    },
+    "haus-figur-10": {
+      "src": "../Stammbäume/assets/images/portraits/haus-aelgorn/caerfyl-aelgorn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-aelgorn&mode=view&person=caerfyl-aelgorn",
+      "alt": "Caerfyl Aelgorn",
+      "format": "portrait"
+    },
+    "haus-figur-11": {
+      "src": "../Stammbäume/assets/images/portraits/haus-aelgorn/gwydren-aelgorn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-aelgorn&mode=view&person=gwydren-aelgorn",
+      "alt": "Gwydren Aelgorn",
+      "format": "portrait"
+    },
+    "haus-figur-12": {
+      "src": "../Stammbäume/assets/images/portraits/haus-aelgorn/gwerina-aelgorn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-aelgorn&mode=view&person=gwerina-aelgorn",
+      "alt": "Gwerina Aelgorn",
+      "format": "portrait"
+    },
+    "haus-figur-13": {
+      "src": "../Stammbäume/assets/images/portraits/haus-aelgorn/eifryn-aelgorn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-aelgorn&mode=view&person=eifryn-aelgorn",
+      "alt": "Eifryn Aelgorn",
+      "format": "portrait"
+    },
+    "haus-figur-14": {
+      "src": "../Stammbäume/assets/images/portraits/haus-aelgorn/heulrith-aelgorn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-aelgorn&mode=view&person=heulrith-aelgorn",
+      "alt": "Heulrith Aelgorn",
+      "format": "portrait"
+    },
+    "haus-figur-15": {
+      "src": "../Stammbäume/assets/images/portraits/haus-aelgorn/elidweth-aelgorn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-aelgorn&mode=view&person=elidweth-aelgorn",
+      "alt": "Elidweth Aelgorn",
+      "format": "portrait"
+    },
+    "haus-figur-16": {
+      "src": "../Stammbäume/assets/images/portraits/haus-aelgorn/janwyn-aelgorn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-aelgorn&mode=view&person=janwyn-aelgorn",
+      "alt": "Janwyn Aelgorn",
+      "format": "portrait"
+    },
+    "haus-figur-17": {
+      "src": "../Stammbäume/assets/images/portraits/haus-aelgorn/delrith-aelgorn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-aelgorn&mode=view&person=delrith-aelgorn",
+      "alt": "Delrith Aelgorn",
+      "format": "portrait"
+    },
+    "haus-figur-18": {
+      "src": "../Stammbäume/assets/images/portraits/haus-aelgorn/cenferth-aelgorn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-aelgorn&mode=view&person=cenferth-aelgorn",
+      "alt": "Cenferth Aelgorn",
+      "format": "portrait"
+    },
+    "haus-figur-19": {
+      "src": "../Stammbäume/assets/images/portraits/haus-aelgorn/gwenelder-aelgorn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-aelgorn&mode=view&person=gwenelder-aelgorn",
+      "alt": "Gwenelder Aelgorn",
+      "format": "portrait"
+    },
+    "haus-figur-20": {
+      "src": "../Stammbäume/assets/images/portraits/haus-aelgorn/maredwyn-aelgorn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-aelgorn&mode=view&person=maredwyn-aelgorn",
+      "alt": "Maredwyn Aelgorn",
+      "format": "portrait"
+    },
+    "haus-figur-21": {
+      "src": "../Stammbäume/assets/images/portraits/haus-aelgorn/gwethen-aelgorn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-aelgorn&mode=view&person=gwethen-aelgorn",
+      "alt": "Gwethen Aelgorn",
+      "format": "portrait"
+    },
+    "haus-figur-22": {
+      "src": "../Stammbäume/assets/images/portraits/haus-aelgorn/rhialwen-aelgorn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-aelgorn&mode=view&person=rhialwen-aelgorn",
+      "alt": "Rhialwen Aelgorn",
+      "format": "portrait"
+    },
+    "haus-figur-23": {
+      "src": "../Stammbäume/assets/images/portraits/haus-aelgorn/fridhaearn-aelgorn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-aelgorn&mode=view&person=fridhaearn-aelgorn",
+      "alt": "Fridhaearn Aelgorn",
+      "format": "portrait"
+    },
+    "haus-figur-24": {
+      "src": "../Stammbäume/assets/images/portraits/haus-aelgorn/rhewald-aelgorn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-aelgorn&mode=view&person=rhewald-aelgorn",
+      "alt": "Rhewald Aelgorn",
       "format": "portrait"
     }
   },
@@ -250,17 +364,150 @@ window.HAEUSER_DATA = {
       },
       {
         "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Aerveth Aelgorn",
+        "description": "",
+        "imageKey": "haus-figur-4"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
         "role": "Oberhaupt",
         "name": "Gwalrhan Aelgorn",
         "description": "",
-        "imageKey": "haus-figur-4"
+        "imageKey": "haus-figur-5"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Rhedwen Aelgorn",
+        "description": "",
+        "imageKey": "haus-figur-6"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Mordrien Aelgorn",
+        "description": "",
+        "imageKey": "haus-figur-7"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Fflaerwen Aelgorn",
+        "description": "",
+        "imageKey": "haus-figur-8"
       },
       {
         "group": "Namentlich bekannte Angehörige",
         "role": "Erbe",
         "name": "Lleithryn Aelgorn",
         "description": "",
-        "imageKey": "haus-figur-5"
+        "imageKey": "haus-figur-9"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Caerfyl Aelgorn",
+        "description": "",
+        "imageKey": "haus-figur-10"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Gwydren Aelgorn",
+        "description": "",
+        "imageKey": "haus-figur-11"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Gwerina Aelgorn",
+        "description": "",
+        "imageKey": "haus-figur-12"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Eifryn Aelgorn",
+        "description": "",
+        "imageKey": "haus-figur-13"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Heulrith Aelgorn",
+        "description": "",
+        "imageKey": "haus-figur-14"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Elidweth Aelgorn",
+        "description": "",
+        "imageKey": "haus-figur-15"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Janwyn Aelgorn",
+        "description": "",
+        "imageKey": "haus-figur-16"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Delrith Aelgorn",
+        "description": "",
+        "imageKey": "haus-figur-17"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Cenferth Aelgorn",
+        "description": "",
+        "imageKey": "haus-figur-18"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Gwenelder Aelgorn",
+        "description": "",
+        "imageKey": "haus-figur-19"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Maredwyn Aelgorn",
+        "description": "",
+        "imageKey": "haus-figur-20"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Gwethen Aelgorn",
+        "description": "",
+        "imageKey": "haus-figur-21"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Rhialwen Aelgorn",
+        "description": "",
+        "imageKey": "haus-figur-22"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Fridhaearn Aelgorn",
+        "description": "",
+        "imageKey": "haus-figur-23"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Rhewald Aelgorn",
+        "description": "",
+        "imageKey": "haus-figur-24"
       }
     ],
     "mobileLayout": "stacked"

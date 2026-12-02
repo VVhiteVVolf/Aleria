@@ -13,19 +13,22 @@ const registrations = buildYsgellforRegistrations();
 const entries = registrations.map(registration => registration.entry);
 const section = { ...registrations[0], entries };
 const venues = [
-  { id: 'caer-ysgellfor-herberge', itemPrices: [85, 65, 120, 40, 15], servicePrices: [90, 230, 100] },
+  { id: 'caer-ysgellfor-herberge', itemPrices: [85, 65, 120, 40, 35, 15, 25, 110, 85, 20, 120, 85, 50, 60, 25], servicePrices: [90, 230, 100] },
   { id: 'caer-ysgellfor-schmiede', itemPrices: [40, 140, 95, 120, 450], servicePrices: [200, 250, 80] },
-  { id: 'caer-ysgellfor-kraemerladen', itemPrices: [600, 60, 100, 250, 35, 55, 150, 45], servicePrices: [] }
+  { id: 'caer-ysgellfor-kraemerladen', itemPrices: [600, 60, 100, 200, 25, 150, 30, 20, 200, 50, 100, 50, 100,
+    250, 35, 55, 150, 45, 40, 80, 140, 50, 35, 75], servicePrices: [] }
 ];
 const offers = buildModuleOffers(entries, STANDARD_ITEMS);
 
-test('all three private shops project their full selections and unchanged prices', () => {
+test('all three private shops project distinct offers at their intended prices', () => {
   assert.deepEqual(new Set(offers.map(offer => offer.moduleId)), new Set(venues.map(venue => venue.id)));
-  assert.equal(new Set(offers.map(offer => offer.id)).size, 18);
-  assert.equal(new Set(offers.map(offer => offer.image)).size, 18);
+  assert.equal(new Set(offers.map(offer => offer.id)).size, 44);
+  assert.equal(new Set(offers.map(offer => offer.image)).size, 44);
   const localIcons = offers.filter(offer => offer.image.includes('/caer-ysgellfor/goods/'));
-  assert.equal(localIcons.length, 15);
-  assert(localIcons.every(offer => offer.image.endsWith('-v2.webp')));
+  assert.equal(localIcons.length, 31);
+  assert.equal(localIcons.filter(offer => offer.image.endsWith('-v3.webp')).length, 10);
+  assert.equal(localIcons.filter(offer => offer.image.endsWith('-v2.webp')).length, 5);
+  assert.equal(localIcons.filter(offer => offer.image.endsWith('-v1.webp')).length, 16);
   for (const venue of venues) {
     const venueOffers = offers.filter(offer => offer.moduleId === venue.id);
     assert.deepEqual(venueOffers.map(offer => toMinor(offer.priceRange.minCopper)), venue.itemPrices);
@@ -34,13 +37,18 @@ test('all three private shops project their full selections and unchanged prices
   }
   const smallBeer = offers.find(offer => offer.templateId === 'standard:taverne:duennes-bier');
   assert.equal(smallBeer?.definitionRef.id, 'standard:taverne:duennes-bier');
-  assert.match(smallBeer.image, /caer-ysgellfor\/goods\/duennes-bier-v2\.webp$/);
+  assert.match(smallBeer.image, /caer-ysgellfor\/goods\/duennes-bier-v3\.webp$/);
+  const inn = offers.filter(offer => offer.moduleId === 'caer-ysgellfor-herberge');
+  assert.equal(inn.filter(offer => offer.category === 'speisen').length, 10);
+  assert.equal(inn.filter(offer => offer.category === 'getraenke').length, 5);
+  assert(inn.every(offer => offer.inventoryUseMode === 'consume'));
 });
 
-test('Maesren keeps three standard artworks and inventory definitions and five local products', () => {
+test('Maesren reuses thirteen standard artworks and definitions beside eleven local products', () => {
   const store = offers.filter(offer => offer.moduleId === 'caer-ysgellfor-kraemerladen');
   const standards = store.filter(offer => offer.templateId);
-  assert.deepEqual(standards.map(offer => offer.templateId), ['seil', 'lampenoel', 'nadel-faden']
+  assert.deepEqual(standards.map(offer => offer.templateId), ['seil', 'lampenoel', 'nadel-faden', 'feuerstein-stahl',
+    'fackel', 'trinkschlauch-klein', 'tonbecher', 'talgkerze', 'leinentasche', 'seife', 'leinenband', 'lederflicken', 'holzkamm']
     .map(id => `standard:gemischtwarenhandler:${id}`));
   for (const offer of standards) {
     const definition = STANDARD_ITEMS.find(item => item.id === offer.templateId);
@@ -49,8 +57,8 @@ test('Maesren keeps three standard artworks and inventory definitions and five l
     assert.equal(offer.image, definition.image);
   }
   const local = store.filter(offer => !offer.templateId);
-  assert.equal(local.length, 5);
-  assert.equal(local.filter(offer => offer.category === 'speisen').length, 4);
+  assert.equal(local.length, 11);
+  assert.equal(local.filter(offer => offer.category === 'speisen').length, 7);
   assert(local.every(offer => offer.image.includes('/goods/kraemerladen-')));
 });
 

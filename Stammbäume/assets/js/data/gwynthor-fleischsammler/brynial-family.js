@@ -1,4 +1,5 @@
 import { createFamilyPerson, createMarriage, createParentages } from '../family-record-builders.js';
+import { withGwynthorHouseholdPortraits } from '../gwynthor-household-portrait-upgrade.js';
 import { createGwynthorRuralFamily } from './family-foundation.js';
 import { RURAL_HOUSEHOLD_EXTENSIONS } from './rural-household-extensions.js';
 
@@ -7,7 +8,7 @@ const parents = ['rhydderch-brynial', 'gwenith-spouse-brynial'];
 const marriage = createMarriage('marriage-rhydderch-gwenith-brynial', ...parents, { end: '1740', status: 'widowed' });
 const children = ['ianto-brynial', 'anwen-brynial'];
 
-export const BRYNIAL_FAMILY = createGwynthorRuralFamily({
+export const BRYNIAL_FAMILY = withGwynthorHouseholdPortraits(createGwynthorRuralFamily({
   slug: 'brynial', householdMarriageId: marriage.id, focusPersonId: parents[0], continuation: RURAL_HOUSEHOLD_EXTENSIONS.brynial,
   description: 'Unscheinbare Rheunwaith-Landfamilie auf der Brynial-Kate. Der kleine Haushalt betreibt etwas Ackerbau und Viehhaltung; Gwenith, die Ehefrau, gehört zu den Mordopfern.',
   people: [
@@ -25,4 +26,4 @@ export const BRYNIAL_FAMILY = createGwynthorRuralFamily({
   historyText: '<p>Rhydderch Brynial hat seine Frau Gwenith verloren. Die zweiunddreißigjährige Mutter von Ianto und Anwen gehört zu den Opfern des Fleischsammlers. Die Kinder und ihr Vater müssen mit ihrem Verlust leben und die alltägliche Arbeit weiterführen.</p>',
   works: ['Bescheidener Ackerbau für den Haushalt.', 'Haltung weniger Tiere.', 'Versorgung der beiden Kinder und Weiterführen der Kate.'],
   sourceNote: 'Der Tod der Ehefrau ist Nutzerfestlegung; Namen, ihr Alter 32 und der kleine Haushalt sind heutige Ausarbeitung.'
-});
+}));

@@ -1,0 +1,143 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-02T03:37:33.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Kirchenschmiede Sêlfaen/eirfyd-selfaen.json",
+  "character": {
+    "name": "Eirfyd Sêlfaen",
+    "title": "Lieferungen · Bücher und Abnahmen",
+    "fraktion": "Familie Sêlfaen",
+    "role": "Lieferungen · Bücher und Abnahmen",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Gwynthor-Stadt · nahe dem Kathedralbezirk",
+    "origin": "Rheunwaith · Cenyr",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "Aelthuns ältester Sohn nimmt Aufträge, Materiallieferungen und zurückgebrachte Werkstücke entgegen. Er vermerkt die Abnahmen und hält Rückfragen für die Werkstatt fest.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-02T03:37:33.000Z",
+    "updatedAt": "2026-12-02T03:37:33.000Z",
+    "portrait": "/Stammbäume/assets/images/portraits/haus-selfaen/eirfyd-selfaen-v1.webp",
+    "emotes": [],
+    "emotesOverride": false,
+    "imageSetSchemaVersion": 0,
+    "imageSets": [],
+    "activeImageSetId": "",
+    "imageSetsOverride": false,
+    "inventory": null,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Eirfyd Sêlfaen",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Eirfyd Sêlfaen"
+        },
+        {
+          "label": "Geburt",
+          "value": "1709"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "31 Jahre"
+        },
+        {
+          "label": "Aufgabe",
+          "value": "Lieferungen · Bücher und Abnahmen"
+        }
+      ],
+      "biography": {
+        "portrait": "/Stammbäume/assets/images/portraits/haus-selfaen/eirfyd-selfaen-v1.webp",
+        "biographyTitle": "Familie und Werkstatt",
+        "biographyText": "<p>Aelthuns ältester Sohn nimmt Aufträge, Materiallieferungen und zurückgebrachte Werkstücke entgegen. Er vermerkt die Abnahmen und hält Rückfragen für die Werkstatt fest.</p>",
+        "documentsTitle": "Verknüpfte Akten",
+        "documents": [
+          {
+            "title": "Familie Sêlfaen",
+            "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Selfaen.png",
+            "text": "Die Familienakte der Gwynthorer Handwerker mit den Lebenswegen ihrer Angehörigen.",
+            "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-selfaen"
+          },
+          {
+            "title": "Person im Stammbaum",
+            "text": "Lebensdaten und Verwandtschaft in der Familienakte.",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-selfaen&mode=view&person=eirfyd-selfaen"
+          },
+          {
+            "title": "Kirchenschmiede Sêlfaen",
+            "text": "Werkstattleute, Güter, Dienste und Szenen in der Kirchenschmiede.",
+            "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=selfaen-schmiede"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--haus-selfaen--eirfyd-selfaen"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-selfaen--eirfyd-selfaen",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1709",
+      "death": "",
+      "houseId": "house-selfaen",
+      "houseName": "Familie Sêlfaen",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-selfaen",
+          "personId": "eirfyd-selfaen",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-02T03:37:33.000Z",
+          "lastSyncedAt": "2026-12-02T03:37:33.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-selfaen&mode=view&person=eirfyd-selfaen",
+          "fingerprint": "{\"name\":\"Eirfyd Sêlfaen\",\"title\":\"Lieferungen · Bücher und Abnahmen\",\"birth\":\"1709\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-selfaen\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-selfaen/eirfyd-selfaen-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"aelthun-selfaen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-selfaen--aelthun-selfaen\",\"name\":\"Aelthun Sêlfaen\"},{\"personId\":\"aelthun-selfaen-spouse\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--aelthun-selfaen-spouse\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"eirfyd-selfaen-spouse\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--eirfyd-selfaen-spouse\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "aelthun-selfaen",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-selfaen--aelthun-selfaen",
+            "name": "Aelthun Sêlfaen"
+          },
+          {
+            "personId": "aelthun-selfaen-spouse",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--aelthun-selfaen-spouse",
+            "name": "Unbekannte Ehefrau"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "eirfyd-selfaen-spouse",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--eirfyd-selfaen-spouse",
+            "name": "Unbekannte Ehefrau"
+          }
+        ],
+        "children": []
+      }
+    },
+    "id": "person--haus-selfaen--eirfyd-selfaen",
+    "race": "Mensch",
+    "age": 31
+  }
+}

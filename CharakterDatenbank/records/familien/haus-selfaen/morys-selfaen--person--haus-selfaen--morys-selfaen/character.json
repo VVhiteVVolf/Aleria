@@ -1,0 +1,355 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--haus-selfaen--morys-selfaen",
+  "slug": "morys-selfaen",
+  "identity": {
+    "name": "Morys Sêlfaen",
+    "aliases": [],
+    "worldPersonId": "person--haus-selfaen--morys-selfaen"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-selfaen",
+      "label": "Familie Sêlfaen"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-selfaen",
+        "familyTitle": "Familie Sêlfaen",
+        "personId": "morys-selfaen",
+        "worldPersonId": "person--haus-selfaen--morys-selfaen",
+        "houseId": "house-selfaen",
+        "houseName": "Familie Sêlfaen",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "",
+        "fingerprint": "{\"name\":\"Morys Sêlfaen\",\"title\":\"Feinschmied · Siegel und Weihezeichen\",\"birth\":\"1713\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-selfaen\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-selfaen/morys-selfaen-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"aelthun-selfaen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-selfaen--aelthun-selfaen\",\"name\":\"Aelthun Sêlfaen\"},{\"personId\":\"aelthun-selfaen-spouse\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--aelthun-selfaen-spouse\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--haus-selfaen--morys-selfaen",
+      "documentIds": [
+        "person--haus-selfaen--morys-selfaen"
+      ],
+      "documents": [
+        {
+          "documentId": "person--haus-selfaen--morys-selfaen",
+          "createdAt": "2026-12-02T03:37:33.000Z",
+          "updatedAt": "2026-12-02T03:37:33.000Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-selfaen",
+        "personId": "morys-selfaen",
+        "worldPersonId": "person--haus-selfaen--morys-selfaen",
+        "url": ""
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Kirchenschmiede Sêlfaen/morys-selfaen.json",
+    "sourceExportedAt": "2026-12-02T03:37:33.000Z",
+    "sourceUpdatedAt": "2026-12-02T03:37:33.000Z",
+    "sourceDocumentIds": [
+      "person--haus-selfaen--morys-selfaen"
+    ],
+    "contentHash": "3646827fb2d4ff6b468cc96ce2e12eed4a7c5acbdd02234bc24e0971217f8833"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "selfaen-schmiede"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "name": "Morys Sêlfaen",
+        "title": "Feinschmied · Siegel und Weihezeichen",
+        "fraktion": "Familie Sêlfaen",
+        "role": "Feinschmied · Siegel und Weihezeichen",
+        "status": "active",
+        "relevance": "",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+        "currentLocation": "Gwynthor-Stadt · nahe dem Kathedralbezirk",
+        "origin": "Rheunwaith · Cenyr",
+        "plotNode": "",
+        "profileLink": "",
+        "playerOwner": "",
+        "bio": "Der jüngere Sohn Aelthuns fertigt Siegel und Weihezeichen. Er prüft Abdrücke, bevor er ein Siegel zur Abnahme bringt. Er ist unverheiratet.",
+        "aliases": [],
+        "archived": false,
+        "createdAt": "2026-12-02T03:37:33.000Z",
+        "updatedAt": "2026-12-02T03:37:33.000Z",
+        "portrait": "/Stammbäume/assets/images/portraits/haus-selfaen/morys-selfaen-v1.webp",
+        "emotes": [],
+        "emotesOverride": false,
+        "imageSetSchemaVersion": 0,
+        "imageSets": [],
+        "activeImageSetId": "",
+        "imageSetsOverride": false,
+        "inventory": null,
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Morys Sêlfaen",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Morys Sêlfaen"
+            },
+            {
+              "label": "Geburt",
+              "value": "1713"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "27 Jahre"
+            },
+            {
+              "label": "Aufgabe",
+              "value": "Feinschmied · Siegel und Weihezeichen"
+            }
+          ],
+          "biography": {
+            "portrait": "/Stammbäume/assets/images/portraits/haus-selfaen/morys-selfaen-v1.webp",
+            "biographyTitle": "Familie und Werkstatt",
+            "biographyText": "<p>Der jüngere Sohn Aelthuns fertigt Siegel und Weihezeichen. Er prüft Abdrücke, bevor er ein Siegel zur Abnahme bringt. Er ist unverheiratet.</p>",
+            "documentsTitle": "Verknüpfte Akten",
+            "documents": [
+              {
+                "title": "Familie Sêlfaen",
+                "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Selfaen.png",
+                "text": "Die Familienakte der Gwynthorer Handwerker mit den Lebenswegen ihrer Angehörigen.",
+                "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-selfaen"
+              },
+              {
+                "title": "Person im Stammbaum",
+                "text": "Lebensdaten und Verwandtschaft in der Familienakte.",
+                "link": "../Stammbäume/Stammbaum.html?family=haus-selfaen&mode=view&person=morys-selfaen"
+              },
+              {
+                "title": "Kirchenschmiede Sêlfaen",
+                "text": "Werkstattleute, Güter, Dienste und Szenen in der Kirchenschmiede.",
+                "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=selfaen-schmiede"
+              }
+            ]
+          }
+        },
+        "identity": {
+          "worldPersonId": "person--haus-selfaen--morys-selfaen"
+        },
+        "genealogy": {
+          "worldPersonId": "person--haus-selfaen--morys-selfaen",
+          "sex": "male",
+          "status": "alive",
+          "birth": "1713",
+          "death": "",
+          "houseId": "house-selfaen",
+          "houseName": "Familie Sêlfaen",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "sources": [
+            {
+              "familyId": "haus-selfaen",
+              "personId": "morys-selfaen",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-12-02T03:37:33.000Z",
+              "lastSyncedAt": "2026-12-02T03:37:33.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-selfaen&mode=view&person=morys-selfaen",
+              "fingerprint": "{\"name\":\"Morys Sêlfaen\",\"title\":\"Feinschmied · Siegel und Weihezeichen\",\"birth\":\"1713\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-selfaen\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-selfaen/morys-selfaen-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"aelthun-selfaen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-selfaen--aelthun-selfaen\",\"name\":\"Aelthun Sêlfaen\"},{\"personId\":\"aelthun-selfaen-spouse\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--aelthun-selfaen-spouse\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "aelthun-selfaen",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-selfaen--aelthun-selfaen",
+                "name": "Aelthun Sêlfaen"
+              },
+              {
+                "personId": "aelthun-selfaen-spouse",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--family-tree--aelthun-selfaen-spouse",
+                "name": "Unbekannte Ehefrau"
+              }
+            ],
+            "partners": [],
+            "children": []
+          }
+        },
+        "id": "person--haus-selfaen--morys-selfaen",
+        "race": "Mensch",
+        "age": 27
+      }
+    ]
+  },
+  "character": {
+    "name": "Morys Sêlfaen",
+    "title": "Feinschmied · Siegel und Weihezeichen",
+    "fraktion": "Familie Sêlfaen",
+    "role": "Feinschmied · Siegel und Weihezeichen",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Gwynthor-Stadt · nahe dem Kathedralbezirk",
+    "origin": "Rheunwaith · Cenyr",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "Der jüngere Sohn Aelthuns fertigt Siegel und Weihezeichen. Er prüft Abdrücke, bevor er ein Siegel zur Abnahme bringt. Er ist unverheiratet.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-02T03:37:33.000Z",
+    "updatedAt": "2026-12-02T03:37:33.000Z",
+    "portrait": "/Stammbäume/assets/images/portraits/haus-selfaen/morys-selfaen-v1.webp",
+    "emotes": [],
+    "emotesOverride": false,
+    "imageSetSchemaVersion": 0,
+    "imageSets": [],
+    "activeImageSetId": "",
+    "imageSetsOverride": false,
+    "inventory": null,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Morys Sêlfaen",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Morys Sêlfaen"
+        },
+        {
+          "label": "Geburt",
+          "value": "1713"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "27 Jahre"
+        },
+        {
+          "label": "Aufgabe",
+          "value": "Feinschmied · Siegel und Weihezeichen"
+        }
+      ],
+      "biography": {
+        "portrait": "/Stammbäume/assets/images/portraits/haus-selfaen/morys-selfaen-v1.webp",
+        "biographyTitle": "Familie und Werkstatt",
+        "biographyText": "<p>Der jüngere Sohn Aelthuns fertigt Siegel und Weihezeichen. Er prüft Abdrücke, bevor er ein Siegel zur Abnahme bringt. Er ist unverheiratet.</p>",
+        "documentsTitle": "Verknüpfte Akten",
+        "documents": [
+          {
+            "title": "Familie Sêlfaen",
+            "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Selfaen.png",
+            "text": "Die Familienakte der Gwynthorer Handwerker mit den Lebenswegen ihrer Angehörigen.",
+            "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-selfaen"
+          },
+          {
+            "title": "Person im Stammbaum",
+            "text": "Lebensdaten und Verwandtschaft in der Familienakte.",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-selfaen&mode=view&person=morys-selfaen"
+          },
+          {
+            "title": "Kirchenschmiede Sêlfaen",
+            "text": "Werkstattleute, Güter, Dienste und Szenen in der Kirchenschmiede.",
+            "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=selfaen-schmiede"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--haus-selfaen--morys-selfaen"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-selfaen--morys-selfaen",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1713",
+      "death": "",
+      "houseId": "house-selfaen",
+      "houseName": "Familie Sêlfaen",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-selfaen",
+          "personId": "morys-selfaen",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-02T03:37:33.000Z",
+          "lastSyncedAt": "2026-12-02T03:37:33.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-selfaen&mode=view&person=morys-selfaen",
+          "fingerprint": "{\"name\":\"Morys Sêlfaen\",\"title\":\"Feinschmied · Siegel und Weihezeichen\",\"birth\":\"1713\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-selfaen\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-selfaen/morys-selfaen-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"aelthun-selfaen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-selfaen--aelthun-selfaen\",\"name\":\"Aelthun Sêlfaen\"},{\"personId\":\"aelthun-selfaen-spouse\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--aelthun-selfaen-spouse\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "aelthun-selfaen",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-selfaen--aelthun-selfaen",
+            "name": "Aelthun Sêlfaen"
+          },
+          {
+            "personId": "aelthun-selfaen-spouse",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--aelthun-selfaen-spouse",
+            "name": "Unbekannte Ehefrau"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--haus-selfaen--morys-selfaen",
+    "race": "Mensch",
+    "age": 27
+  }
+}

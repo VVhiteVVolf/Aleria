@@ -103,7 +103,7 @@ window.HAEUSER_DATA = {
     "cultureReligion": "Die Familie ist in Gwynthors cenyrischem Handwerks- und Handelsleben verwurzelt. Das runde Wappen zeigt einen goldenen Schwan und drei Saphirsterne auf Purpur: Licht über dunklem Wasser. Ein eigener Kult oder eine besondere religiöse Befugnis ist nicht festgelegt.",
     "conflictsAlliances": "Die unmittelbare Dienst- und Geschäftsbindung gilt Haus Loer. Avelin Aurdden (27) und Aeron Loer (28) sind verlobt; ihre Ehe ist noch nicht geschlossen. Die älteren Loer-Ehen bleiben unverändert. Cyrwen und Lleirena sind an unbekannte Ehemänner und Häuser wegverheiratet. Pereth ist über die Brüder Iwrwyn und Oeneth ein echter erster Vetter der drei Ladenführer.",
     "court": "Kyrwyn verantwortet Entwurf und Leitung, Thalan Werkstatt und Edelsteine, Saithen Beratung und Sonderaufträge. Avelena, Firwen und Perdella haben eigene Aufgaben im Juwelier; ältere Kinder arbeiten oder lernen unter Aufsicht. Die jüngsten Kinder besitzen keine selbstständigen Ladenposten. Zwei aldrimarische Söldner bewachen den Laden als fremde Beschäftigte. Pereth, Uffyria, Ellric und Neddan gehören zum Bankzweig. Kyria ist mit Maelrig Caeffyn verheiratet und verwaltet die Finanzen von Rhosmeres Rösser – Gwynthor; ihre frühere Korrespondenzstelle bleibt als unbesetzte Rolle erhalten.",
-    "familyTree": "Unbekanntes Gründerpaar → Hausknoten → ein serieller Zeitsprung → Heledric und Lleirwen. Von deren Söhnen Iwrwyn und Oeneth gehen der Juwelier- und der Bankzweig aus. Kyria bleibt als Tochter Pereths sichtbar und ist mit direktem Familienlink an Maelrig Caeffyn verheiratet. Nur sie erhält im bisherigen Bankzweig ein neues Porträt. Die Verlobung Avelins mit Aeron bleibt in beiden Herkunftsakten erhalten.",
+    "familyTree": "Unbekanntes Gründerpaar → Hausknoten → ein serieller Zeitsprung → Heledric und Lleirwen. Von deren Söhnen Iwrwyn und Oeneth gehen der Juwelier- und der Bankzweig aus. Kyria bleibt als Tochter Pereths sichtbar und ist mit direktem Familienlink an Maelrig Caeffyn verheiratet. Die Verlobung Avelins mit Aeron bleibt in beiden Herkunftsakten erhalten.",
     "historicalFigures": "Die folgenden Karten enthalten alle 33 benannten Familienangehörigen. Unbekannte Gründer, Ehemänner und Cyrions unbekannte Mutter bleiben unbenannte Platzhalter im Stammbaum."
   },
   "sectionTitles": {
@@ -166,7 +166,7 @@ window.HAEUSER_DATA = {
       "format": "portrait"
     },
     "hof-offices-4": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-aurdden/pereth-aurdden-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-aurdden&mode=view&person=pereth-aurdden",
       "alt": "Pereth Aurdden",
       "format": "portrait"
@@ -340,7 +340,7 @@ window.HAEUSER_DATA = {
       "format": "portrait"
     },
     "haus-figur-27": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-aurdden/oeneth-aurdden-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-aurdden&mode=view&person=oeneth-aurdden",
       "alt": "Oeneth Aurdden",
       "format": "portrait"
@@ -352,7 +352,7 @@ window.HAEUSER_DATA = {
       "format": "portrait"
     },
     "haus-figur-29": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-aurdden/pereth-aurdden-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-aurdden&mode=view&person=pereth-aurdden",
       "alt": "Pereth Aurdden",
       "format": "portrait"
@@ -364,7 +364,7 @@ window.HAEUSER_DATA = {
       "format": "portrait"
     },
     "haus-figur-31": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-aurdden/ellric-aurdden-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-aurdden&mode=view&person=ellric-aurdden",
       "alt": "Ellric Aurdden",
       "format": "portrait"
@@ -376,7 +376,7 @@ window.HAEUSER_DATA = {
       "format": "portrait"
     },
     "haus-figur-33": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-aurdden/neddan-aurdden-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-aurdden&mode=view&person=neddan-aurdden",
       "alt": "Neddan Aurdden",
       "format": "portrait"

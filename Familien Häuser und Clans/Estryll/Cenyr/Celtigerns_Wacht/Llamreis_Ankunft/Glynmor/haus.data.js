@@ -127,7 +127,7 @@ window.HAEUSER_DATA = {
       "format": "portrait"
     },
     "haus-figur-1": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-glynmor/glynmor-gruender-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=glynmor&mode=view&person=glynmor-gruender",
       "alt": "Cynfal Glynmor",
       "format": "portrait"
@@ -139,7 +139,7 @@ window.HAEUSER_DATA = {
       "format": "portrait"
     },
     "haus-figur-3": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-glynmor/person-e9652261-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=glynmor&mode=view&person=person-e9652261",
       "alt": "Iestyn Glynmor",
       "format": "portrait"
@@ -151,7 +151,7 @@ window.HAEUSER_DATA = {
       "format": "portrait"
     },
     "haus-figur-5": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-glynmor/person-3ccbd57f-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=glynmor&mode=view&person=person-3ccbd57f",
       "alt": "Iorwerth Glynmor",
       "format": "portrait"
@@ -163,19 +163,19 @@ window.HAEUSER_DATA = {
       "format": "portrait"
     },
     "haus-figur-7": {
-      "src": "../Stammbäume/assets/images/placeholders/female.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-glynmor/person-62ba96a8-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=glynmor&mode=view&person=person-62ba96a8",
       "alt": "Llinos Glynmor",
       "format": "portrait"
     },
     "haus-figur-8": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-glynmor/person-587736d0-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=glynmor&mode=view&person=person-587736d0",
       "alt": "Tewdwr Glynmor",
       "format": "portrait"
     },
     "haus-figur-9": {
-      "src": "../Stammbäume/assets/images/placeholders/female.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-glynmor/person-a8c037f7-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=glynmor&mode=view&person=person-a8c037f7",
       "alt": "Eirlys Glynmor",
       "format": "portrait"
@@ -211,37 +211,37 @@ window.HAEUSER_DATA = {
       "format": "portrait"
     },
     "haus-figur-15": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-glynmor/person-0b1973c0-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=glynmor&mode=view&person=person-0b1973c0",
       "alt": "Meilyr Glynmor",
       "format": "portrait"
     },
     "haus-figur-16": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-glynmor/person-6acfc5a4-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=glynmor&mode=view&person=person-6acfc5a4",
       "alt": "Gwyndaf Glynmor",
       "format": "portrait"
     },
     "haus-figur-17": {
-      "src": "../Stammbäume/assets/images/placeholders/female.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-glynmor/person-317d5918-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=glynmor&mode=view&person=person-317d5918",
       "alt": "Tegid Glynmor",
       "format": "portrait"
     },
     "haus-figur-18": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-glynmor/person-fd713153-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=glynmor&mode=view&person=person-fd713153",
       "alt": "Aled Glynmor",
       "format": "portrait"
     },
     "haus-figur-19": {
-      "src": "../Stammbäume/assets/images/placeholders/female.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-glynmor/person-0040586f-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=glynmor&mode=view&person=person-0040586f",
       "alt": "Tesni Glynmor",
       "format": "portrait"
     },
     "haus-figur-20": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-glynmor/person-9176e0d0-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=glynmor&mode=view&person=person-9176e0d0",
       "alt": "Lleirwg Glynmor",
       "format": "portrait"
@@ -265,13 +265,13 @@ window.HAEUSER_DATA = {
       "format": "portrait"
     },
     "haus-figur-24": {
-      "src": "../Stammbäume/assets/images/placeholders/female.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-glynmor/person-0289ab3e-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=glynmor&mode=view&person=person-0289ab3e",
       "alt": "Euron Glynmor",
       "format": "portrait"
     },
     "haus-figur-25": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-glynmor/person-e2cc718f-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=glynmor&mode=view&person=person-e2cc718f",
       "alt": "Tathan Glynmor",
       "format": "portrait"
@@ -463,7 +463,8 @@ window.HAEUSER_DATA = {
         "name": "Tathan Glynmor",
         "imageKey": "haus-figur-25"
       }
-    ]
+    ],
+    "mobileLayout": "stacked"
   },
   "familyTreeEmbed": {
     "src": "../Stammb%C3%A4ume/Stammbaum.html?family=glynmor&mode=view",

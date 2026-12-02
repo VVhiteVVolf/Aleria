@@ -1,5 +1,19 @@
 // Redaktionelle Quelle für Hausseite und Stammbaum-Bio.
 // Quellenabgleich: diagnostics/celtigerns-house-refresh-2026-10-24/README.md.
+import { HOUSE_FALCHDYN_FAMILY } from '../../../../../../Stammbäume/assets/js/data/house-falchdyn-family.js';
+import { buildFamilyPersonDisplayName } from '../../../../../../js/world-identity/family-person-names.js';
+
+const family = HOUSE_FALCHDYN_FAMILY;
+const figures = family.persons.filter(person => person.portrait).map(person => ({
+  id: person.id, familyId: family.document.id,
+  name: buildFamilyPersonDisplayName(family, person), role: person.title,
+  description: [
+    /^\d{4}$/.test(person.birth) && `Geboren ${person.birth}`,
+    /^\d{4}$/.test(person.death) && `Gestorben ${person.death}`
+  ].filter(Boolean).join(' · '),
+  image: `../Stammbäume/${person.portrait}`
+}));
+
 export const HOUSE_CONTENT = {
   "id": "haus-falchdyn",
   "name": "Haus Falchdyn",
@@ -124,7 +138,8 @@ export const HOUSE_CONTENT = {
   "heirs": [],
   "offices": [],
   "figuresTitle": "Persönlichkeiten des Hauses",
-  "figures": [],
+  "figuresMobileLayout": "stacked",
+  "figures": figures,
   "trivia": [
     "Folgt …"
   ],
@@ -132,7 +147,7 @@ export const HOUSE_CONTENT = {
   "firstHeir": "",
   "headsNote": "Überlieferte Oberhäupter. Zeitangaben werden nur übernommen, soweit sie belegt sind.",
   "biographyManagedExternally": true,
-  "contentVersion": "20261024-housebio-v1",
+  "contentVersion": "20261202-falchdyn-portraets-v1",
   "omitMilitaryProfile": true,
   "illustrationCategory": "Bürgerliche Hausdarstellung"
 };

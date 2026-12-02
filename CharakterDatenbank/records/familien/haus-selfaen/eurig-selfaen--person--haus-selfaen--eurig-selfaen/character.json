@@ -1,0 +1,355 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--haus-selfaen--eurig-selfaen",
+  "slug": "eurig-selfaen",
+  "identity": {
+    "name": "Eurig Sêlfaen",
+    "aliases": [],
+    "worldPersonId": "person--haus-selfaen--eurig-selfaen"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-selfaen",
+      "label": "Familie Sêlfaen"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-selfaen",
+        "familyTitle": "Familie Sêlfaen",
+        "personId": "eurig-selfaen",
+        "worldPersonId": "person--haus-selfaen--eurig-selfaen",
+        "houseId": "house-selfaen",
+        "houseName": "Familie Sêlfaen",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "",
+        "fingerprint": "{\"name\":\"Eurig Sêlfaen\",\"title\":\"Instandsetzung liturgischer Geräte\",\"birth\":\"1710\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-selfaen\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-selfaen/eurig-selfaen-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"gwyndren-selfaen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-selfaen--gwyndren-selfaen\",\"name\":\"Gwyndren Sêlfaen\"},{\"personId\":\"gwyndren-selfaen-spouse\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--gwyndren-selfaen-spouse\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--haus-selfaen--eurig-selfaen",
+      "documentIds": [
+        "person--haus-selfaen--eurig-selfaen"
+      ],
+      "documents": [
+        {
+          "documentId": "person--haus-selfaen--eurig-selfaen",
+          "createdAt": "2026-12-02T03:37:33.000Z",
+          "updatedAt": "2026-12-02T03:37:33.000Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-selfaen",
+        "personId": "eurig-selfaen",
+        "worldPersonId": "person--haus-selfaen--eurig-selfaen",
+        "url": ""
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Kirchenschmiede Sêlfaen/eurig-selfaen.json",
+    "sourceExportedAt": "2026-12-02T03:37:33.000Z",
+    "sourceUpdatedAt": "2026-12-02T03:37:33.000Z",
+    "sourceDocumentIds": [
+      "person--haus-selfaen--eurig-selfaen"
+    ],
+    "contentHash": "45bf35b3045ff0b13ad4bfba7d3016cc65f79cdd3b0bc2203310550f74e978d7"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "selfaen-schmiede"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "name": "Eurig Sêlfaen",
+        "title": "Instandsetzung liturgischer Geräte",
+        "fraktion": "Familie Sêlfaen",
+        "role": "Instandsetzung liturgischer Geräte",
+        "status": "active",
+        "relevance": "",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+        "currentLocation": "Gwynthor-Stadt · nahe dem Kathedralbezirk",
+        "origin": "Rheunwaith · Cenyr",
+        "plotNode": "",
+        "profileLink": "",
+        "playerOwner": "",
+        "bio": "Der jüngste Sohn Gwyndrens arbeitet vor allem an beschädigten Leuchtern, Kelchen und anderen liturgischen Geräten. Er hält alte Verbindungen instand, wenn das Stück dadurch weiter im Gebrauch bleiben kann. Er ist unverheiratet.",
+        "aliases": [],
+        "archived": false,
+        "createdAt": "2026-12-02T03:37:33.000Z",
+        "updatedAt": "2026-12-02T03:37:33.000Z",
+        "portrait": "/Stammbäume/assets/images/portraits/haus-selfaen/eurig-selfaen-v1.webp",
+        "emotes": [],
+        "emotesOverride": false,
+        "imageSetSchemaVersion": 0,
+        "imageSets": [],
+        "activeImageSetId": "",
+        "imageSetsOverride": false,
+        "inventory": null,
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Eurig Sêlfaen",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Eurig Sêlfaen"
+            },
+            {
+              "label": "Geburt",
+              "value": "1710"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "30 Jahre"
+            },
+            {
+              "label": "Aufgabe",
+              "value": "Instandsetzung liturgischer Geräte"
+            }
+          ],
+          "biography": {
+            "portrait": "/Stammbäume/assets/images/portraits/haus-selfaen/eurig-selfaen-v1.webp",
+            "biographyTitle": "Familie und Werkstatt",
+            "biographyText": "<p>Der jüngste Sohn Gwyndrens arbeitet vor allem an beschädigten Leuchtern, Kelchen und anderen liturgischen Geräten. Er hält alte Verbindungen instand, wenn das Stück dadurch weiter im Gebrauch bleiben kann. Er ist unverheiratet.</p>",
+            "documentsTitle": "Verknüpfte Akten",
+            "documents": [
+              {
+                "title": "Familie Sêlfaen",
+                "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Selfaen.png",
+                "text": "Die Familienakte der Gwynthorer Handwerker mit den Lebenswegen ihrer Angehörigen.",
+                "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-selfaen"
+              },
+              {
+                "title": "Person im Stammbaum",
+                "text": "Lebensdaten und Verwandtschaft in der Familienakte.",
+                "link": "../Stammbäume/Stammbaum.html?family=haus-selfaen&mode=view&person=eurig-selfaen"
+              },
+              {
+                "title": "Kirchenschmiede Sêlfaen",
+                "text": "Werkstattleute, Güter, Dienste und Szenen in der Kirchenschmiede.",
+                "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=selfaen-schmiede"
+              }
+            ]
+          }
+        },
+        "identity": {
+          "worldPersonId": "person--haus-selfaen--eurig-selfaen"
+        },
+        "genealogy": {
+          "worldPersonId": "person--haus-selfaen--eurig-selfaen",
+          "sex": "male",
+          "status": "alive",
+          "birth": "1710",
+          "death": "",
+          "houseId": "house-selfaen",
+          "houseName": "Familie Sêlfaen",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "sources": [
+            {
+              "familyId": "haus-selfaen",
+              "personId": "eurig-selfaen",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-12-02T03:37:33.000Z",
+              "lastSyncedAt": "2026-12-02T03:37:33.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-selfaen&mode=view&person=eurig-selfaen",
+              "fingerprint": "{\"name\":\"Eurig Sêlfaen\",\"title\":\"Instandsetzung liturgischer Geräte\",\"birth\":\"1710\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-selfaen\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-selfaen/eurig-selfaen-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"gwyndren-selfaen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-selfaen--gwyndren-selfaen\",\"name\":\"Gwyndren Sêlfaen\"},{\"personId\":\"gwyndren-selfaen-spouse\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--gwyndren-selfaen-spouse\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "gwyndren-selfaen",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-selfaen--gwyndren-selfaen",
+                "name": "Gwyndren Sêlfaen"
+              },
+              {
+                "personId": "gwyndren-selfaen-spouse",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--family-tree--gwyndren-selfaen-spouse",
+                "name": "Unbekannte Ehefrau"
+              }
+            ],
+            "partners": [],
+            "children": []
+          }
+        },
+        "id": "person--haus-selfaen--eurig-selfaen",
+        "race": "Mensch",
+        "age": 30
+      }
+    ]
+  },
+  "character": {
+    "name": "Eurig Sêlfaen",
+    "title": "Instandsetzung liturgischer Geräte",
+    "fraktion": "Familie Sêlfaen",
+    "role": "Instandsetzung liturgischer Geräte",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Gwynthor-Stadt · nahe dem Kathedralbezirk",
+    "origin": "Rheunwaith · Cenyr",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "Der jüngste Sohn Gwyndrens arbeitet vor allem an beschädigten Leuchtern, Kelchen und anderen liturgischen Geräten. Er hält alte Verbindungen instand, wenn das Stück dadurch weiter im Gebrauch bleiben kann. Er ist unverheiratet.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-02T03:37:33.000Z",
+    "updatedAt": "2026-12-02T03:37:33.000Z",
+    "portrait": "/Stammbäume/assets/images/portraits/haus-selfaen/eurig-selfaen-v1.webp",
+    "emotes": [],
+    "emotesOverride": false,
+    "imageSetSchemaVersion": 0,
+    "imageSets": [],
+    "activeImageSetId": "",
+    "imageSetsOverride": false,
+    "inventory": null,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Eurig Sêlfaen",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Eurig Sêlfaen"
+        },
+        {
+          "label": "Geburt",
+          "value": "1710"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "30 Jahre"
+        },
+        {
+          "label": "Aufgabe",
+          "value": "Instandsetzung liturgischer Geräte"
+        }
+      ],
+      "biography": {
+        "portrait": "/Stammbäume/assets/images/portraits/haus-selfaen/eurig-selfaen-v1.webp",
+        "biographyTitle": "Familie und Werkstatt",
+        "biographyText": "<p>Der jüngste Sohn Gwyndrens arbeitet vor allem an beschädigten Leuchtern, Kelchen und anderen liturgischen Geräten. Er hält alte Verbindungen instand, wenn das Stück dadurch weiter im Gebrauch bleiben kann. Er ist unverheiratet.</p>",
+        "documentsTitle": "Verknüpfte Akten",
+        "documents": [
+          {
+            "title": "Familie Sêlfaen",
+            "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Selfaen.png",
+            "text": "Die Familienakte der Gwynthorer Handwerker mit den Lebenswegen ihrer Angehörigen.",
+            "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-selfaen"
+          },
+          {
+            "title": "Person im Stammbaum",
+            "text": "Lebensdaten und Verwandtschaft in der Familienakte.",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-selfaen&mode=view&person=eurig-selfaen"
+          },
+          {
+            "title": "Kirchenschmiede Sêlfaen",
+            "text": "Werkstattleute, Güter, Dienste und Szenen in der Kirchenschmiede.",
+            "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=selfaen-schmiede"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--haus-selfaen--eurig-selfaen"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-selfaen--eurig-selfaen",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1710",
+      "death": "",
+      "houseId": "house-selfaen",
+      "houseName": "Familie Sêlfaen",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-selfaen",
+          "personId": "eurig-selfaen",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-02T03:37:33.000Z",
+          "lastSyncedAt": "2026-12-02T03:37:33.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-selfaen&mode=view&person=eurig-selfaen",
+          "fingerprint": "{\"name\":\"Eurig Sêlfaen\",\"title\":\"Instandsetzung liturgischer Geräte\",\"birth\":\"1710\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-selfaen\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-selfaen/eurig-selfaen-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"gwyndren-selfaen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-selfaen--gwyndren-selfaen\",\"name\":\"Gwyndren Sêlfaen\"},{\"personId\":\"gwyndren-selfaen-spouse\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--gwyndren-selfaen-spouse\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "gwyndren-selfaen",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-selfaen--gwyndren-selfaen",
+            "name": "Gwyndren Sêlfaen"
+          },
+          {
+            "personId": "gwyndren-selfaen-spouse",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--gwyndren-selfaen-spouse",
+            "name": "Unbekannte Ehefrau"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--haus-selfaen--eurig-selfaen",
+    "race": "Mensch",
+    "age": 30
+  }
+}

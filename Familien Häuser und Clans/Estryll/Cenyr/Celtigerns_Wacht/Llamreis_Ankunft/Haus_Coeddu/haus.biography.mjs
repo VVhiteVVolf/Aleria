@@ -62,7 +62,7 @@ export const HOUSE_BIOGRAPHY = {
         "position": "afterWorks",
         "mode": "text",
         "title": "Besitz und Lebensgrundlage",
-        "text": "Die Waffenschmiede ist als Familienbetrieb belegt. Tätigkeiten einzelner Angehöriger in anderen Betrieben bleiben eigenständige Arbeitsverbindungen."
+        "text": "Maelyrs Haushalt führt die Waffenschmiede der Coeddu. Die Werkstatt fertigt vor allem Schwerter und Plattenrüstungen. Zu ihren wiederkehrenden Aufträgen gehören die regulären Draig-Rüstungen und die Rüstungen der Draig-Leibgarde. Tätigkeiten einzelner Angehöriger in anderen Betrieben bleiben eigenständige Arbeitsverbindungen."
       }
     ],
     "triviaTitle": "Besonderheiten",
@@ -85,6 +85,12 @@ export const HOUSE_BIOGRAPHY = {
         "title": "Haus Coeddu · vollständige Hausseite",
         "text": "Familiengeschichte, Lebensgrundlage und verlinkte Angehörige.",
         "link": "../Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-coeddu"
+      },
+      {
+        "title": "Coeddu-Auftragsschmiede",
+        "text": "Maelyrs Werkstatt für Schwerter und maßgefertigte Plattenharnische.",
+        "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=coeddu-schmiede",
+        "icon": ""
       }
     ],
     "footer": ""

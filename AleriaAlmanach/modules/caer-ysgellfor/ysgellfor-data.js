@@ -1795,7 +1795,7 @@
           "pageTitle": "Speis und Trank",
           "tradeCatalogPage": true,
           "tradeCatalog": {
-            "headerIcon": "./assets/caer-ysgellfor/goods/wurzeleintopf-v2.webp",
+            "headerIcon": "./assets/caer-ysgellfor/goods/wurzeleintopf-v3.webp",
             "title": "Speis und Trank",
             "subtitle": "Hauskarte der Ährengarbe",
             "allLabel": "Ganzes Angebot",
@@ -1810,8 +1810,8 @@
                 "label": "Ausschank"
               }
             ],
-            "noteTitle": "Eine kleine Karte für Reisende",
-            "noteText": "Sioned kocht nach Tagesvorrat und richtet kalte Brotzeit und Wegzehrung her. Rhunedd schenkt am Tresen aus, Llinos trägt an den Tischen auf.",
+            "noteTitle": "Aus der Küche der Gwenithen",
+            "noteText": "Zum Frühstück gibt es Grütze oder Eier mit Speck. Sioned richtet Brotzeit und Wegzehrung her und kocht warme Gerichte nach Tagesvorrat. Rhunedd schenkt am Tresen aus.",
             "items": [
               {
                 "status": "available",
@@ -1837,7 +1837,7 @@
                 "subtitle": "Hausküche",
                 "unit": "Eine Schüssel und eine Scheibe Brot",
                 "description": "<p>Ein dicker Eintopf aus Gerste, Lauch und Wurzeln der Saison. Dazu gibt es eine Scheibe dunkles Brot.</p>",
-                "image": "./assets/caer-ysgellfor/goods/wurzeleintopf-v2.webp",
+                "image": "./assets/caer-ysgellfor/goods/wurzeleintopf-v3.webp",
                 "usageTags": [
                   "In der Schankstube"
                 ],
@@ -1870,7 +1870,7 @@
                 "subtitle": "Hausküche",
                 "unit": "Zwei Brotscheiben, Käse und eingelegtes Gemüse",
                 "description": "<p>Kräftiges Brot, fester Hofkäse und eine Kleinigkeit aus dem Einlegtöpfchen. Die Brotzeit lässt sich auch auf dem Hof essen.</p>",
-                "image": "./assets/caer-ysgellfor/goods/kaese-brotzeit-v2.webp",
+                "image": "./assets/caer-ysgellfor/goods/kaese-brotzeit-v3.webp",
                 "usageTags": [
                   "Auch auf dem Hof"
                 ],
@@ -1903,7 +1903,7 @@
                 "subtitle": "Hausküche",
                 "unit": "Ein Bündel in einfachem Packleinen",
                 "description": "<p>Dunkles Brot und eine Handvoll Scheiben Räucherfleisch für die nächste Etappe. Sioned bindet beides zum Mitnehmen in Leinen ein.</p>",
-                "image": "./assets/caer-ysgellfor/goods/raeucherproviant-v2.webp",
+                "image": "./assets/caer-ysgellfor/goods/raeucherproviant-v3.webp",
                 "usageTags": [
                   "Zum Mitnehmen"
                 ],
@@ -1936,9 +1936,42 @@
                 "subtitle": "Ausschank",
                 "unit": "Ein Becher · 0,25 l",
                 "description": "<p>Trüber, unvergorener Apfelmost aus regionalen Äpfeln, nach Pressung und Vorrat ausgeschenkt.</p>",
-                "image": "./assets/caer-ysgellfor/goods/apfelmost-v2.webp",
+                "image": "./assets/caer-ysgellfor/goods/apfelmost-v3.webp",
                 "usageTags": [
                   "Am Tresen"
+                ],
+                "origin": "Eigenes Sortiment der Ährengarbe aus bezahltem regionalem Einkauf.",
+                "conditions": "Ausgabe nach Tagesvorrat.",
+                "priceOptions": [],
+                "attributes": []
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Zum Angebot",
+                "originTitle": "Herkunft",
+                "usageTitle": "Ausgabe",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "priceMin": "0,35",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "apfel-haferkuchen",
+                "title": "Apfel-Haferkuchen",
+                "category": "speisen",
+                "definitionCategory": "speisen",
+                "subtitle": "Hausküche",
+                "unit": "Ein Stück",
+                "description": "<p>Ein Stück Haferkuchen mit Apfelspalten. Aderys schneidet es vom Blech und wickelt es auf Wunsch zum Mitnehmen ein.</p>",
+                "image": "./assets/caer-ysgellfor/goods/apfel-haferkuchen-v1.webp",
+                "usageTags": [
+                  "Zum Aufguss oder mit auf den Weg"
                 ],
                 "origin": "Eigenes Sortiment der Ährengarbe aus bezahltem regionalem Einkauf.",
                 "conditions": "Ausgabe nach Tagesvorrat.",
@@ -1968,7 +2001,7 @@
                 "title": "Dünnes gewässertes Bier",
                 "subtitle": "Alkoholisches Getränk",
                 "unit": "Krug",
-                "image": "./assets/caer-ysgellfor/goods/duennes-bier-v2.webp",
+                "image": "./assets/caer-ysgellfor/goods/duennes-bier-v3.webp",
                 "attributes": [
                   {
                     "label": "Sättigung",
@@ -2007,6 +2040,573 @@
                 ],
                 "origin": "Bei Fuhrleuten zugekaufter gewöhnlicher Ausschank.",
                 "conditions": "Nach Fassvorrat."
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Zum Angebot",
+                "originTitle": "Herkunft",
+                "usageTitle": "Ausgabe",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "priceMin": "0,25",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "ysgellfor-hafergruetze",
+                "canonicalKey": "standard:taverne:hafergruetze",
+                "category": "speisen",
+                "title": "Hafergrütze mit Schmalz",
+                "subtitle": "Speise",
+                "unit": "Schale",
+                "image": "./assets/caer-ysgellfor/goods/hafergruetze-v1.webp",
+                "attributes": [
+                  {
+                    "label": "Sättigung",
+                    "value": 6
+                  },
+                  {
+                    "label": "Wärme",
+                    "value": 7
+                  },
+                  {
+                    "label": "Frische",
+                    "value": 4
+                  },
+                  {
+                    "label": "Rausch",
+                    "value": 0
+                  },
+                  {
+                    "label": "Reisegut",
+                    "value": 3
+                  },
+                  {
+                    "label": "Preiswert",
+                    "value": 10
+                  }
+                ],
+                "tags": [
+                  "Einfach",
+                  "Warm",
+                  "Billig"
+                ],
+                "features": [],
+                "description": "<p>Grob geschroteter Hafer, langsam mit Wasser und Salz zu einer dicken Grütze gekocht. Ein Klecks Schmalz macht sie herzhaft, warm und zuverlässig sättigend.</p>",
+                "usageTags": [
+                  "Zum Frühstück"
+                ],
+                "origin": "In der Ährengarbe aus regionalen Einkäufen zubereitet.",
+                "conditions": "Nach Tagesvorrat."
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Zum Angebot",
+                "originTitle": "Herkunft",
+                "usageTitle": "Ausgabe",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "priceMin": "1,1",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "ysgellfor-blutwurst-kraut",
+                "canonicalKey": "standard:taverne:blutwurst-kraut",
+                "category": "speisen",
+                "title": "Blutwurst & Kraut",
+                "subtitle": "Speise",
+                "unit": "Teller",
+                "image": "./assets/caer-ysgellfor/goods/blutwurst-kraut-v1.webp",
+                "attributes": [
+                  {
+                    "label": "Sättigung",
+                    "value": 8
+                  },
+                  {
+                    "label": "Wärme",
+                    "value": 7
+                  },
+                  {
+                    "label": "Frische",
+                    "value": 4
+                  },
+                  {
+                    "label": "Rausch",
+                    "value": 0
+                  },
+                  {
+                    "label": "Reisegut",
+                    "value": 2
+                  },
+                  {
+                    "label": "Preiswert",
+                    "value": 8
+                  }
+                ],
+                "tags": [
+                  "Deftig",
+                  "Sauer",
+                  "Brot"
+                ],
+                "features": [],
+                "description": "<p>Dicke Scheiben Blutwurst, scharf angebraten, mit heißem Sauerkraut, Kümmel, Lorbeer und dunklem Brot. Rustikal, kräftig und beliebt bei ehrlichen Essern.</p>",
+                "usageTags": [
+                  "Warm aus der Küche"
+                ],
+                "origin": "In der Ährengarbe aus regionalen Einkäufen zubereitet.",
+                "conditions": "Nach Tagesvorrat."
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Zum Angebot",
+                "originTitle": "Herkunft",
+                "usageTitle": "Ausgabe",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "priceMin": "0,85",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "ysgellfor-bohneneintopf",
+                "canonicalKey": "standard:taverne:bohneneintopf",
+                "category": "speisen",
+                "title": "Bohneneintopf",
+                "subtitle": "Speise",
+                "unit": "Schale",
+                "image": "./assets/caer-ysgellfor/goods/bohneneintopf-v1.webp",
+                "attributes": [
+                  {
+                    "label": "Sättigung",
+                    "value": 8
+                  },
+                  {
+                    "label": "Wärme",
+                    "value": 8
+                  },
+                  {
+                    "label": "Frische",
+                    "value": 5
+                  },
+                  {
+                    "label": "Rausch",
+                    "value": 0
+                  },
+                  {
+                    "label": "Reisegut",
+                    "value": 2
+                  },
+                  {
+                    "label": "Preiswert",
+                    "value": 9
+                  }
+                ],
+                "tags": [
+                  "Bohnen",
+                  "Speck",
+                  "Brot"
+                ],
+                "features": [],
+                "description": "<p>Sämiger Eintopf aus weißen und braunen Bohnen, Lauch, Thymian und gerösteten Speckwürfeln. Rauchig, wärmend und bis zum letzten Löffel sättigend.</p>",
+                "usageTags": [
+                  "Warm aus der Küche"
+                ],
+                "origin": "In der Ährengarbe aus regionalen Einkäufen zubereitet.",
+                "conditions": "Nach Tagesvorrat."
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Zum Angebot",
+                "originTitle": "Herkunft",
+                "usageTitle": "Ausgabe",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "priceMin": "0,2",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "ysgellfor-bauernbrot",
+                "canonicalKey": "standard:taverne:bauernbrot",
+                "category": "speisen",
+                "title": "Geröstetes Bauernbrot",
+                "subtitle": "Beilage",
+                "unit": "2 Scheiben",
+                "image": "./assets/caer-ysgellfor/goods/bauernbrot-v1.webp",
+                "attributes": [
+                  {
+                    "label": "Sättigung",
+                    "value": 4
+                  },
+                  {
+                    "label": "Wärme",
+                    "value": 5
+                  },
+                  {
+                    "label": "Frische",
+                    "value": 5
+                  },
+                  {
+                    "label": "Rausch",
+                    "value": 0
+                  },
+                  {
+                    "label": "Reisegut",
+                    "value": 5
+                  },
+                  {
+                    "label": "Preiswert",
+                    "value": 10
+                  }
+                ],
+                "tags": [
+                  "Brot",
+                  "Beilage",
+                  "Knoblauch"
+                ],
+                "features": [],
+                "description": "<p>Dicke Scheiben Landbrot, über Feuer angeröstet und mit Salzschmalz oder Knoblauchfett bestrichen. Einfach, würzig und gut zu Bier.</p>",
+                "usageTags": [
+                  "Als Beilage oder Brotzeit"
+                ],
+                "origin": "In der Ährengarbe aus regionalen Einkäufen zubereitet.",
+                "conditions": "Nach Tagesvorrat."
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Zum Angebot",
+                "originTitle": "Herkunft",
+                "usageTitle": "Ausgabe",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "priceMin": "1,2",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "ysgellfor-fruehstuecksteller",
+                "canonicalKey": "standard:taverne:fruehstuecksteller",
+                "category": "speisen",
+                "title": "Frühstücksteller",
+                "subtitle": "Speise",
+                "unit": "Teller",
+                "image": "./assets/caer-ysgellfor/goods/fruehstuecksteller-v1.webp",
+                "attributes": [
+                  {
+                    "label": "Sättigung",
+                    "value": 6
+                  },
+                  {
+                    "label": "Wärme",
+                    "value": 5
+                  },
+                  {
+                    "label": "Frische",
+                    "value": 6
+                  },
+                  {
+                    "label": "Rausch",
+                    "value": 0
+                  },
+                  {
+                    "label": "Reisegut",
+                    "value": 2
+                  },
+                  {
+                    "label": "Preiswert",
+                    "value": 9
+                  }
+                ],
+                "tags": [
+                  "Frühstück",
+                  "Speck",
+                  "Ei"
+                ],
+                "features": [],
+                "description": "<p>Knusprige Speckstreifen, Spiegelei und gereifter Hartkäse in dicken Streifen. Ein deftiger Start für Reisende, Handwerker und Leute mit frühem Hunger.</p>",
+                "usageTags": [
+                  "Zum Frühstück"
+                ],
+                "origin": "In der Ährengarbe aus regionalen Einkäufen zubereitet.",
+                "conditions": "Nach Tagesvorrat."
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Zum Angebot",
+                "originTitle": "Herkunft",
+                "usageTitle": "Ausgabe",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "priceMin": "0,85",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "ysgellfor-teigtaschen",
+                "canonicalKey": "standard:taverne:teigtaschen",
+                "category": "speisen",
+                "title": "Teigtaschen",
+                "subtitle": "Speise",
+                "unit": "Portion",
+                "image": "./assets/caer-ysgellfor/goods/teigtaschen-v1.webp",
+                "attributes": [
+                  {
+                    "label": "Sättigung",
+                    "value": 7
+                  },
+                  {
+                    "label": "Wärme",
+                    "value": 7
+                  },
+                  {
+                    "label": "Frische",
+                    "value": 5
+                  },
+                  {
+                    "label": "Rausch",
+                    "value": 0
+                  },
+                  {
+                    "label": "Reisegut",
+                    "value": 3
+                  },
+                  {
+                    "label": "Preiswert",
+                    "value": 8
+                  }
+                ],
+                "tags": [
+                  "Warm",
+                  "Füllung",
+                  "Sättigend"
+                ],
+                "features": [],
+                "description": "<p>Handgemachte Teigtaschen mit Kraut, Pilzen oder Käse, serviert mit Bratensauce oder Kräuterrahm. Nie ganz gleich, aber fast immer sättigend.</p>",
+                "usageTags": [
+                  "Warm aus der Küche"
+                ],
+                "origin": "In der Ährengarbe aus regionalen Einkäufen zubereitet.",
+                "conditions": "Nach Tagesvorrat."
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Zum Angebot",
+                "originTitle": "Herkunft",
+                "usageTitle": "Ausgabe",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "priceMin": "0,5",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "ysgellfor-starkbier",
+                "canonicalKey": "standard:taverne:starkbier",
+                "category": "getraenke",
+                "title": "Einfaches Starkbier",
+                "subtitle": "Alkoholisches Getränk",
+                "unit": "Krug",
+                "image": "./assets/caer-ysgellfor/goods/starkbier-v1.webp",
+                "attributes": [
+                  {
+                    "label": "Sättigung",
+                    "value": 2
+                  },
+                  {
+                    "label": "Wärme",
+                    "value": 4
+                  },
+                  {
+                    "label": "Frische",
+                    "value": 5
+                  },
+                  {
+                    "label": "Rausch",
+                    "value": 6
+                  },
+                  {
+                    "label": "Reisegut",
+                    "value": 1
+                  },
+                  {
+                    "label": "Preiswert",
+                    "value": 8
+                  }
+                ],
+                "tags": [
+                  "Dunkel",
+                  "Malz",
+                  "Söldner"
+                ],
+                "features": [],
+                "description": "<p>Dunkles, malzreiches Bier mit kräftigem Körper, Karamellnote und solider Hopfenbasis. Stark, sättigend und ehrlich gebraut.</p>",
+                "usageTags": [
+                  "Am Tresen"
+                ],
+                "origin": "Ausschank aus regionalem Einkauf.",
+                "conditions": "Nach Fassvorrat."
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Zum Angebot",
+                "originTitle": "Herkunft",
+                "usageTitle": "Ausgabe",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "priceMin": "0,6",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "ysgellfor-apfelwein",
+                "canonicalKey": "standard:taverne:apfelwein",
+                "category": "getraenke",
+                "title": "Apfelwein",
+                "subtitle": "Alkoholisches Getränk",
+                "unit": "Becher",
+                "image": "./assets/caer-ysgellfor/goods/apfelwein-v1.webp",
+                "attributes": [
+                  {
+                    "label": "Sättigung",
+                    "value": 1
+                  },
+                  {
+                    "label": "Wärme",
+                    "value": 2
+                  },
+                  {
+                    "label": "Frische",
+                    "value": 7
+                  },
+                  {
+                    "label": "Rausch",
+                    "value": 4
+                  },
+                  {
+                    "label": "Reisegut",
+                    "value": 1
+                  },
+                  {
+                    "label": "Preiswert",
+                    "value": 8
+                  }
+                ],
+                "tags": [
+                  "Herb",
+                  "Obst",
+                  "Leicht"
+                ],
+                "features": [],
+                "description": "<p>Klarer, herber Wein aus Äpfeln, frisch vergoren und in Holzfässern gereift. Trocken, leicht prickelnd und angenehm für lange Abende.</p>",
+                "usageTags": [
+                  "Am Tresen"
+                ],
+                "origin": "Ausschank aus regionalem Einkauf.",
+                "conditions": "Nach Fassvorrat."
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Zum Angebot",
+                "originTitle": "Herkunft",
+                "usageTitle": "Ausgabe",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "priceMin": "0,25",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "ysgellfor-kraeuteraufguss",
+                "canonicalKey": "standard:taverne:kraeuteraufguss",
+                "category": "getraenke",
+                "title": "Kräuteraufguss",
+                "subtitle": "Tee",
+                "unit": "Becher",
+                "image": "./assets/caer-ysgellfor/goods/kraeuteraufguss-v1.webp",
+                "attributes": [
+                  {
+                    "label": "Sättigung",
+                    "value": 1
+                  },
+                  {
+                    "label": "Wärme",
+                    "value": 7
+                  },
+                  {
+                    "label": "Frische",
+                    "value": 7
+                  },
+                  {
+                    "label": "Rausch",
+                    "value": 0
+                  },
+                  {
+                    "label": "Reisegut",
+                    "value": 1
+                  },
+                  {
+                    "label": "Preiswert",
+                    "value": 9
+                  }
+                ],
+                "tags": [
+                  "Tee",
+                  "Warm",
+                  "Beruhigend"
+                ],
+                "features": [],
+                "description": "<p>Dampfender Aufguss aus getrockneten Kräutern, je nach Vorrat mit Minze, Kamille, Thymian oder Fenchel. Wohltuend an kalten Morgen und langen Abenden.</p>",
+                "usageTags": [
+                  "Heiß am Tisch"
+                ],
+                "origin": "Ausschank aus regionalem Einkauf.",
+                "conditions": "Nach Tagesvorrat."
               }
             ]
           }
@@ -3475,7 +4075,7 @@
           "tradeCatalog": {
             "title": "Reisebedarf und Proviant",
             "subtitle": "Maesrens Reisebedarf",
-            "headerIcon": "./assets/caer-ysgellfor/goods/kraemerladen-taschenwachstuch-v2.webp",
+            "headerIcon": "./assets/caer-ysgellfor/goods/kraemerladen-taschenwachstuch-v3.webp",
             "allLabel": "Ganzes Sortiment",
             "searchPlaceholder": "Ware suchen …",
             "categories": [
@@ -3484,12 +4084,16 @@
                 "label": "Reisebedarf"
               },
               {
+                "id": "flickzeug",
+                "label": "Flickzeug und Pflege"
+              },
+              {
                 "id": "proviant",
                 "label": "Haltbarer Proviant"
               }
             ],
             "noteTitle": "Nachschub für den Weg",
-            "noteText": "Anwen hält einige Ausrüstungsstücke und trockene Vorräte ganzjährig bereit. Sie verkauft sie in den angegebenen Mengen am Tresen.",
+            "noteText": "Anwen verkauft Reisebedarf, Flickzeug und trockene Vorräte in kleinen Mengen. Rhufan füllt Getreide und Erbsen für die nächste Rast in Beutel ab.",
             "items": [
               {
                 "status": "available",
@@ -3639,7 +4243,7 @@
                 "currencyIcon": "◈",
                 "id": "ysgellfor-kraemerladen-nadel-faden",
                 "canonicalKey": "standard:gemischtwarenhandler:nadel-faden",
-                "category": "reisebedarf",
+                "category": "flickzeug",
                 "title": "Nadel & Faden",
                 "subtitle": "Werkzeug",
                 "unit": "1 Set",
@@ -3696,6 +4300,646 @@
                 "priceFill": 25,
                 "conditionsTitle": "Verfügbarkeit",
                 "conditions": "Reguläres Sortiment nach Ladenbestand.",
+                "priceMin": "2",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "ysgellfor-kraemerladen-feuerstein-stahl",
+                "canonicalKey": "standard:gemischtwarenhandler:feuerstein-stahl",
+                "category": "reisebedarf",
+                "title": "Feuerstein & Stahl",
+                "subtitle": "Werkzeug",
+                "unit": "1 Set",
+                "image": "/AleriaAlmanach/assets/pendrwn-general-store/goods/feuerstein-stahl.png",
+                "attributes": [
+                  {
+                    "label": "Nutzen",
+                    "value": 8
+                  },
+                  {
+                    "label": "Haltbarkeit",
+                    "value": 9
+                  },
+                  {
+                    "label": "Tragbarkeit",
+                    "value": 9
+                  },
+                  {
+                    "label": "Alltag",
+                    "value": 6
+                  },
+                  {
+                    "label": "Reise",
+                    "value": 10
+                  },
+                  {
+                    "label": "Preiswert",
+                    "value": 10
+                  }
+                ],
+                "tags": [
+                  "Feuer",
+                  "Werkzeug",
+                  "Langlebig"
+                ],
+                "features": [],
+                "description": "<p>Zum Entzünden von Feuer, langlebig und zuverlässig.</p>",
+                "definitionCategory": "werkzeuge",
+                "usageTags": [
+                  "Ein Feuer an einer Raststelle entzünden"
+                ],
+                "origin": "Handelsware aus Gwynthor"
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Beschreibung",
+                "originTitle": "Bezug",
+                "usageTitle": "Gebrauch",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "conditions": "Reguläres Sortiment nach Ladenbestand.",
+                "priceMin": "0,25",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "ysgellfor-kraemerladen-fackel",
+                "canonicalKey": "standard:gemischtwarenhandler:fackel",
+                "category": "reisebedarf",
+                "title": "Fackel",
+                "subtitle": "Lichtquelle",
+                "unit": "1 Stück",
+                "image": "/AleriaAlmanach/assets/pendrwn-general-store/goods/fackel.png",
+                "attributes": [
+                  {
+                    "label": "Nutzen",
+                    "value": 6
+                  },
+                  {
+                    "label": "Haltbarkeit",
+                    "value": 3
+                  },
+                  {
+                    "label": "Tragbarkeit",
+                    "value": 8
+                  },
+                  {
+                    "label": "Alltag",
+                    "value": 4
+                  },
+                  {
+                    "label": "Reise",
+                    "value": 8
+                  },
+                  {
+                    "label": "Preiswert",
+                    "value": 10
+                  }
+                ],
+                "tags": [
+                  "Licht",
+                  "Verbrauch",
+                  "Pech"
+                ],
+                "features": [],
+                "description": "<p>Holzfackel mit Pech, brennt etwa eine Stunde.</p>",
+                "definitionCategory": "werkzeuge",
+                "usageTags": [
+                  "Licht für ein kurzes Wegstück"
+                ],
+                "origin": "Handelsware aus Gwynthor"
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Beschreibung",
+                "originTitle": "Bezug",
+                "usageTitle": "Gebrauch",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "conditions": "Reguläres Sortiment nach Ladenbestand.",
+                "priceMin": "1,5",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "ysgellfor-kraemerladen-trinkschlauch-klein",
+                "canonicalKey": "standard:gemischtwarenhandler:trinkschlauch-klein",
+                "category": "reisebedarf",
+                "title": "Trinkschlauch (klein)",
+                "subtitle": "Behälter",
+                "unit": "1 Stück",
+                "image": "/AleriaAlmanach/assets/pendrwn-general-store/goods/trinkschlauch-klein.png",
+                "attributes": [
+                  {
+                    "label": "Nutzen",
+                    "value": 6
+                  },
+                  {
+                    "label": "Haltbarkeit",
+                    "value": 5
+                  },
+                  {
+                    "label": "Tragbarkeit",
+                    "value": 9
+                  },
+                  {
+                    "label": "Alltag",
+                    "value": 8
+                  },
+                  {
+                    "label": "Reise",
+                    "value": 9
+                  },
+                  {
+                    "label": "Preiswert",
+                    "value": 10
+                  }
+                ],
+                "tags": [
+                  "Behälter",
+                  "Leder",
+                  "Trinken"
+                ],
+                "features": [],
+                "description": "<p>Fassungsvermögen 0,5 L, gut für Wein oder Wasser.</p>",
+                "definitionCategory": "werkzeuge",
+                "usageTags": [
+                  "Wasser für unterwegs abfüllen"
+                ],
+                "origin": "Handelsware aus Gwynthor"
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Beschreibung",
+                "originTitle": "Bezug",
+                "usageTitle": "Gebrauch",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "conditions": "Reguläres Sortiment nach Ladenbestand.",
+                "priceMin": "0,3",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "ysgellfor-kraemerladen-tonbecher",
+                "canonicalKey": "standard:gemischtwarenhandler:tonbecher",
+                "category": "reisebedarf",
+                "title": "Tonbecher",
+                "subtitle": "Geschirr",
+                "unit": "1 Stück",
+                "image": "/AleriaAlmanach/assets/pendrwn-general-store/goods/tonbecher.png",
+                "attributes": [
+                  {
+                    "label": "Nutzen",
+                    "value": 4
+                  },
+                  {
+                    "label": "Haltbarkeit",
+                    "value": 5
+                  },
+                  {
+                    "label": "Tragbarkeit",
+                    "value": 8
+                  },
+                  {
+                    "label": "Alltag",
+                    "value": 10
+                  },
+                  {
+                    "label": "Reise",
+                    "value": 5
+                  },
+                  {
+                    "label": "Preiswert",
+                    "value": 10
+                  }
+                ],
+                "tags": [
+                  "Ton",
+                  "Becher",
+                  "Alltag"
+                ],
+                "features": [],
+                "description": "<p>Schlichter Becher aus gebranntem Ton.</p>",
+                "definitionCategory": "werkzeuge",
+                "usageTags": [
+                  "Zum Trinken an der Raststelle"
+                ],
+                "origin": "Handelsware aus Gwynthor"
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Beschreibung",
+                "originTitle": "Bezug",
+                "usageTitle": "Gebrauch",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "conditions": "Reguläres Sortiment nach Ladenbestand.",
+                "priceMin": "0,2",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "ysgellfor-kraemerladen-talgkerze",
+                "canonicalKey": "standard:gemischtwarenhandler:talgkerze",
+                "category": "reisebedarf",
+                "title": "Talgkerze",
+                "subtitle": "Lichtquelle",
+                "unit": "1 Stück",
+                "image": "/AleriaAlmanach/assets/pendrwn-general-store/goods/talgkerze.png",
+                "attributes": [
+                  {
+                    "label": "Nutzen",
+                    "value": 5
+                  },
+                  {
+                    "label": "Haltbarkeit",
+                    "value": 3
+                  },
+                  {
+                    "label": "Tragbarkeit",
+                    "value": 9
+                  },
+                  {
+                    "label": "Alltag",
+                    "value": 7
+                  },
+                  {
+                    "label": "Reise",
+                    "value": 7
+                  },
+                  {
+                    "label": "Preiswert",
+                    "value": 10
+                  }
+                ],
+                "tags": [
+                  "Licht",
+                  "Talg",
+                  "Kerze"
+                ],
+                "features": [],
+                "description": "<p>Einfache Kerze, brennt etwa zwei Stunden.</p>",
+                "definitionCategory": "werkzeuge",
+                "usageTags": [
+                  "Licht in Kammer und Zelt"
+                ],
+                "origin": "Handelsware aus Gwynthor"
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Beschreibung",
+                "originTitle": "Bezug",
+                "usageTitle": "Gebrauch",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "conditions": "Reguläres Sortiment nach Ladenbestand.",
+                "priceMin": "2",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "ysgellfor-kraemerladen-leinentasche",
+                "canonicalKey": "standard:gemischtwarenhandler:leinentasche",
+                "category": "reisebedarf",
+                "title": "Leinentasche",
+                "subtitle": "Ausrüstung",
+                "unit": "1 Stück",
+                "image": "/AleriaAlmanach/assets/pendrwn-general-store/goods/leinentasche.png",
+                "attributes": [
+                  {
+                    "label": "Nutzen",
+                    "value": 6
+                  },
+                  {
+                    "label": "Haltbarkeit",
+                    "value": 4
+                  },
+                  {
+                    "label": "Tragbarkeit",
+                    "value": 9
+                  },
+                  {
+                    "label": "Alltag",
+                    "value": 8
+                  },
+                  {
+                    "label": "Reise",
+                    "value": 8
+                  },
+                  {
+                    "label": "Preiswert",
+                    "value": 10
+                  }
+                ],
+                "tags": [
+                  "Beutel",
+                  "Leinen",
+                  "Tragen"
+                ],
+                "features": [],
+                "description": "<p>Grober Stoffbeutel mit Trägern.</p>",
+                "definitionCategory": "werkzeuge",
+                "usageTags": [
+                  "Kleinen Einkauf oder Proviant tragen"
+                ],
+                "origin": "Handelsware aus Gwynthor"
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Beschreibung",
+                "originTitle": "Bezug",
+                "usageTitle": "Gebrauch",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "conditions": "Reguläres Sortiment nach Ladenbestand.",
+                "priceMin": "0,5",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "ysgellfor-kraemerladen-seife",
+                "canonicalKey": "standard:gemischtwarenhandler:seife",
+                "category": "flickzeug",
+                "title": "Seife",
+                "subtitle": "Hygiene",
+                "unit": "1 Stück",
+                "image": "/AleriaAlmanach/assets/pendrwn-general-store/goods/seife.png",
+                "attributes": [
+                  {
+                    "label": "Nutzen",
+                    "value": 6
+                  },
+                  {
+                    "label": "Haltbarkeit",
+                    "value": 4
+                  },
+                  {
+                    "label": "Tragbarkeit",
+                    "value": 9
+                  },
+                  {
+                    "label": "Alltag",
+                    "value": 10
+                  },
+                  {
+                    "label": "Reise",
+                    "value": 6
+                  },
+                  {
+                    "label": "Preiswert",
+                    "value": 10
+                  }
+                ],
+                "tags": [
+                  "Hygiene",
+                  "Kräuter",
+                  "Kernseife"
+                ],
+                "features": [],
+                "description": "<p>Einfache Kernseife mit leichtem Kräuterduft.</p>",
+                "definitionCategory": "werkzeuge",
+                "usageTags": [
+                  "Zum Waschen unterwegs"
+                ],
+                "origin": "Handelsware aus Gwynthor"
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Beschreibung",
+                "originTitle": "Bezug",
+                "usageTitle": "Gebrauch",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "conditions": "Reguläres Sortiment nach Ladenbestand.",
+                "priceMin": "1",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "ysgellfor-kraemerladen-leinenband",
+                "canonicalKey": "standard:gemischtwarenhandler:leinenband",
+                "category": "flickzeug",
+                "title": "Leinenband (5m)",
+                "subtitle": "Verbrauchsgut",
+                "unit": "1 Rolle",
+                "image": "/AleriaAlmanach/assets/pendrwn-general-store/goods/leinenband.png",
+                "attributes": [
+                  {
+                    "label": "Nutzen",
+                    "value": 6
+                  },
+                  {
+                    "label": "Haltbarkeit",
+                    "value": 4
+                  },
+                  {
+                    "label": "Tragbarkeit",
+                    "value": 10
+                  },
+                  {
+                    "label": "Alltag",
+                    "value": 8
+                  },
+                  {
+                    "label": "Reise",
+                    "value": 8
+                  },
+                  {
+                    "label": "Preiswert",
+                    "value": 10
+                  }
+                ],
+                "tags": [
+                  "Leinen",
+                  "Binden",
+                  "Rolle"
+                ],
+                "features": [],
+                "description": "<p>Vielseitiges Stoffband, zum Binden, Verpacken oder Versorgen.</p>",
+                "definitionCategory": "werkzeuge",
+                "usageTags": [
+                  "Rollen und Bündel zusammenbinden"
+                ],
+                "origin": "Handelsware aus Gwynthor"
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Beschreibung",
+                "originTitle": "Bezug",
+                "usageTitle": "Gebrauch",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "conditions": "Reguläres Sortiment nach Ladenbestand.",
+                "priceMin": "0,5",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "ysgellfor-kraemerladen-lederflicken",
+                "canonicalKey": "standard:gemischtwarenhandler:lederflicken",
+                "category": "flickzeug",
+                "title": "Lederflicken",
+                "subtitle": "Werkstoff",
+                "unit": "1 Stück",
+                "image": "/AleriaAlmanach/assets/pendrwn-general-store/goods/lederflicken.png",
+                "attributes": [
+                  {
+                    "label": "Nutzen",
+                    "value": 5
+                  },
+                  {
+                    "label": "Haltbarkeit",
+                    "value": 6
+                  },
+                  {
+                    "label": "Tragbarkeit",
+                    "value": 10
+                  },
+                  {
+                    "label": "Alltag",
+                    "value": 7
+                  },
+                  {
+                    "label": "Reise",
+                    "value": 8
+                  },
+                  {
+                    "label": "Preiswert",
+                    "value": 10
+                  }
+                ],
+                "tags": [
+                  "Leder",
+                  "Reparatur",
+                  "Werkstoff"
+                ],
+                "features": [],
+                "description": "<p>Kleines Lederstück zum Reparieren.</p>",
+                "definitionCategory": "werkzeuge",
+                "usageTags": [
+                  "Schuh oder Ledertasche ausbessern"
+                ],
+                "origin": "Handelsware aus Gwynthor"
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Beschreibung",
+                "originTitle": "Bezug",
+                "usageTitle": "Gebrauch",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "conditions": "Reguläres Sortiment nach Ladenbestand.",
+                "priceMin": "1",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "ysgellfor-kraemerladen-holzkamm",
+                "canonicalKey": "standard:gemischtwarenhandler:holzkamm",
+                "category": "flickzeug",
+                "title": "Holzkamm",
+                "subtitle": "Hygiene",
+                "unit": "1 Stück",
+                "image": "/AleriaAlmanach/assets/pendrwn-general-store/goods/holzkamm.png",
+                "attributes": [
+                  {
+                    "label": "Nutzen",
+                    "value": 4
+                  },
+                  {
+                    "label": "Haltbarkeit",
+                    "value": 5
+                  },
+                  {
+                    "label": "Tragbarkeit",
+                    "value": 10
+                  },
+                  {
+                    "label": "Alltag",
+                    "value": 9
+                  },
+                  {
+                    "label": "Reise",
+                    "value": 6
+                  },
+                  {
+                    "label": "Preiswert",
+                    "value": 10
+                  }
+                ],
+                "tags": [
+                  "Hygiene",
+                  "Holz",
+                  "Pflege"
+                ],
+                "features": [],
+                "description": "<p>Einfacher Kamm aus geschnitztem Holz.</p>",
+                "definitionCategory": "werkzeuge",
+                "usageTags": [
+                  "Für die Morgenwäsche"
+                ],
+                "origin": "Handelsware aus Gwynthor"
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Beschreibung",
+                "originTitle": "Bezug",
+                "usageTitle": "Gebrauch",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "conditions": "Reguläres Sortiment nach Ladenbestand.",
                 "priceMin": "2,5",
                 "priceMax": "",
                 "currencyCode": "KT",
@@ -3707,7 +4951,7 @@
                 "definitionCategory": "werkzeuge",
                 "subtitle": "Reiseausrüstung",
                 "unit": "Ein Tuch · etwa einen halben Schritt im Quadrat",
-                "image": "./assets/caer-ysgellfor/goods/kraemerladen-taschenwachstuch-v2.webp",
+                "image": "./assets/caer-ysgellfor/goods/kraemerladen-taschenwachstuch-v3.webp",
                 "description": "<p>Ein kleines Stück gewachstes Leinen mit gesäumten Kanten für einen Brief, einen Beutel oder ein Stück Wegbrot. Der Wachsüberzug hält Spritzwasser ab.</p>",
                 "usageTags": [
                   "Brief oder Proviant einwickeln"
@@ -3738,7 +4982,7 @@
                 "definitionCategory": "speisen",
                 "subtitle": "Haltbarer Proviant",
                 "unit": "Vier kleine Stücke im Leinenstreifen",
-                "image": "./assets/caer-ysgellfor/goods/kraemerladen-hartbrot-v2.webp",
+                "image": "./assets/caer-ysgellfor/goods/kraemerladen-hartbrot-v3.webp",
                 "description": "<p>Dichtes, trocken ausgebackenes Getreidebrot mit kräftiger Kruste. Die Stücke werden für den Weg in Leinen eingeschlagen.</p>",
                 "usageTags": [
                   "Als Wegzehrung"
@@ -3769,7 +5013,7 @@
                 "definitionCategory": "speisen",
                 "subtitle": "Haltbarer Proviant",
                 "unit": "Ein kleiner Beutel",
-                "image": "./assets/caer-ysgellfor/goods/kraemerladen-doerrobst-v2.webp",
+                "image": "./assets/caer-ysgellfor/goods/kraemerladen-doerrobst-v3.webp",
                 "description": "<p>Getrocknete Apfelringe und dunkle Dörrpflaumen. Rhufan füllt eine Handvoll aus dem trockenen Vorrat in einen kleinen Leinenbeutel.</p>",
                 "usageTags": [
                   "Für die nächste Rast"
@@ -3800,7 +5044,7 @@
                 "definitionCategory": "speisen",
                 "subtitle": "Haltbarer Proviant",
                 "unit": "Ein kleines Bündel geschnittenes Rindfleisch",
-                "image": "./assets/caer-ysgellfor/goods/kraemerladen-rauchfleischbuendel-v2.webp",
+                "image": "./assets/caer-ysgellfor/goods/kraemerladen-rauchfleischbuendel-v3.webp",
                 "description": "<p>Dünne Scheiben gepökelten und geräucherten Rindfleischs, trocken in schlichtes Papier gebunden. Eine kleine herzhafte Zugabe zum mitgebrachten Brot.</p>",
                 "usageTags": [
                   "Als Wegzehrung"
@@ -3831,10 +5075,196 @@
                 "definitionCategory": "speisen",
                 "subtitle": "Haltbarer Proviant",
                 "unit": "Ein kleiner Leinenbeutel trockener Haferkörner",
-                "image": "./assets/caer-ysgellfor/goods/kraemerladen-haferbeutel-v2.webp",
+                "image": "./assets/caer-ysgellfor/goods/kraemerladen-haferbeutel-v3.webp",
                 "description": "<p>Trockener Hafer für einen kleinen Topf Grütze. Der leere Leinenbeutel lässt sich wiederverwenden.</p>",
                 "usageTags": [
                   "Zum Kochen"
+                ],
+                "origin": "Bezahlter Einkauf bei regionalen Höfen und Händlern"
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Beschreibung",
+                "originTitle": "Bezug",
+                "usageTitle": "Gebrauch",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "conditions": "Reguläres Sortiment nach Ladenbestand.",
+                "priceMin": "0,4",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "trockenerbsen",
+                "title": "Getrocknete Erbsen",
+                "category": "proviant",
+                "definitionCategory": "speisen",
+                "subtitle": "Haltbarer Proviant",
+                "unit": "Ein kleiner Beutel für einen Topf",
+                "image": "./assets/caer-ysgellfor/goods/kraemerladen-trockenerbsen-v1.webp",
+                "description": "<p>Rhufan füllt trockene Erbsen von den umliegenden Höfen ab. Mit Wasser und einer Prise Salz werden sie im Reisetopf weich gekocht.</p>",
+                "usageTags": [
+                  "Für die Rast mit Kochfeuer"
+                ],
+                "origin": "Bezahlter Einkauf bei regionalen Höfen und Händlern"
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Beschreibung",
+                "originTitle": "Bezug",
+                "usageTitle": "Gebrauch",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "conditions": "Reguläres Sortiment nach Ladenbestand.",
+                "priceMin": "0,8",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "hartkaese",
+                "title": "Hartkäse für die Reise",
+                "category": "proviant",
+                "definitionCategory": "speisen",
+                "subtitle": "Haltbarer Proviant",
+                "unit": "Ein Keil im Leinenstreifen",
+                "image": "./assets/caer-ysgellfor/goods/kraemerladen-hartkaese-v1.webp",
+                "description": "<p>Ein Stück kräftiger, lange gereifter Hofkäse. Die trockene Rinde hält den Keil im Reisebeutel länger frisch.</p>",
+                "usageTags": [
+                  "Zu Hartbrot oder Dörrobst"
+                ],
+                "origin": "Bezahlter Einkauf bei regionalen Höfen und Händlern"
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Beschreibung",
+                "originTitle": "Bezug",
+                "usageTitle": "Gebrauch",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "conditions": "Reguläres Sortiment nach Ladenbestand.",
+                "priceMin": "1,4",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "topfhonig",
+                "title": "Honig im Tontopf",
+                "category": "proviant",
+                "definitionCategory": "speisen",
+                "subtitle": "Haltbarer Proviant",
+                "unit": "Ein kleiner verschlossener Tontopf",
+                "image": "./assets/caer-ysgellfor/goods/kraemerladen-topfhonig-v1.webp",
+                "description": "<p>Ein kleiner Topf fester Blütenhonig mit einem Wachstuch über der Öffnung. Anwen verkauft ihn samt Topf.</p>",
+                "usageTags": [
+                  "Zum Süßen von Brei und Aufguss"
+                ],
+                "origin": "Bezahlter Einkauf bei regionalen Höfen und Händlern"
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Beschreibung",
+                "originTitle": "Bezug",
+                "usageTitle": "Gebrauch",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "conditions": "Reguläres Sortiment nach Ladenbestand.",
+                "priceMin": "0,5",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "saubere-leinenbinde",
+                "title": "Saubere Leinenbinde",
+                "category": "flickzeug",
+                "definitionCategory": "werkzeuge",
+                "subtitle": "Flickzeug und Pflege",
+                "unit": "Ein sauberer gerollter Leinenstreifen",
+                "image": "./assets/caer-ysgellfor/goods/kraemerladen-saubere-leinenbinde-v1.webp",
+                "description": "<p>Ein ausgewaschener, trocken gerollter Streifen aus schlichtem Leinen. Tegan hält die Rollen in einer eigenen verschlossenen Kiste.</p>",
+                "usageTags": [
+                  "Als trockener Stoffstreifen auf Reisen"
+                ],
+                "origin": "Bezahlter Einkauf bei regionalen Höfen und Händlern"
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Beschreibung",
+                "originTitle": "Bezug",
+                "usageTitle": "Gebrauch",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "conditions": "Reguläres Sortiment nach Ladenbestand.",
+                "priceMin": "0,35",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "lederschnur",
+                "title": "Lederschnur",
+                "category": "flickzeug",
+                "definitionCategory": "werkzeuge",
+                "subtitle": "Flickzeug und Pflege",
+                "unit": "Zwei kurze Lederriemen",
+                "image": "./assets/caer-ysgellfor/goods/kraemerladen-lederschnur-v1.webp",
+                "description": "<p>Zwei schmale Riemen aus weichem Leder, zugeschnitten für einen Schuh oder einen kleinen Reisebeutel.</p>",
+                "usageTags": [
+                  "Schnürung ersetzen oder einen Beutel binden"
+                ],
+                "origin": "Bezahlter Einkauf bei regionalen Höfen und Händlern"
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Beschreibung",
+                "originTitle": "Bezug",
+                "usageTitle": "Gebrauch",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "conditions": "Reguläres Sortiment nach Ladenbestand.",
+                "priceMin": "0,75",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "talgdose",
+                "title": "Lederfett in der Dose",
+                "category": "flickzeug",
+                "definitionCategory": "werkzeuge",
+                "subtitle": "Flickzeug und Pflege",
+                "unit": "Eine kleine Dose mit Deckel",
+                "image": "./assets/caer-ysgellfor/goods/kraemerladen-talgdose-v1.webp",
+                "description": "<p>Eine kleine Dose festen Lederfetts aus Talg. Reisende nehmen etwas davon auf ein Tuch und reiben damit spröde Stiefel ein.</p>",
+                "usageTags": [
+                  "Trockene Stiefel und Riemen pflegen"
                 ],
                 "origin": "Bezahlter Einkauf bei regionalen Höfen und Händlern"
               }

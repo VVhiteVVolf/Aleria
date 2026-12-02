@@ -1016,6 +1016,11 @@
     "Charakter Archiv Exporte/Haus-Siegelringe 2026-11-02/yLJ0Rr5suTSLa42sL743.json",
     "Charakter Archiv Exporte/Haus-Siegelringe 2026-11-02/zitteraale-schwarzer-zitteraal.json",
     "Charakter Archiv Exporte/J4wpNQON98GsdPzsaIUk-tierbegleiter-2026-10-11.json",
+    "Charakter Archiv Exporte/Kirchenschmiede Sêlfaen/eirfyd-selfaen.json",
+    "Charakter Archiv Exporte/Kirchenschmiede Sêlfaen/eurig-selfaen.json",
+    "Charakter Archiv Exporte/Kirchenschmiede Sêlfaen/iorwerin-selfaen.json",
+    "Charakter Archiv Exporte/Kirchenschmiede Sêlfaen/maelion-selfaen.json",
+    "Charakter Archiv Exporte/Kirchenschmiede Sêlfaen/morys-selfaen.json",
     "Charakter Archiv Exporte/Melog Honigtoertchen/person-02518ead.json",
     "Charakter Archiv Exporte/Melog Honigtoertchen/person-0c68dade.json",
     "Charakter Archiv Exporte/Melog Honigtoertchen/person-157c1853.json",
@@ -1293,8 +1298,8 @@
     "Charakter Archiv Exporte/zitteraale-schlickzahn-2026-10-21.json",
     "Charakter Archiv Exporte/zitteraale-schwarzer-zitteraal-2026-10-21.json"
   ],
-  "sourceExportedAt": "2026-11-29T15:35:20.000Z",
-  "count": 860,
+  "sourceExportedAt": "2026-12-02T03:37:33.000Z",
+  "count": 865,
   "records": [
     {
       "recordId": "character--kCmUm4WvMZDYetqrSWQ0",
@@ -51855,6 +51860,306 @@
           }
         }
       }
+    },
+    {
+      "recordId": "character--person--haus-selfaen--maelion-selfaen",
+      "name": "Maelion Sêlfaen",
+      "aliases": [],
+      "worldPersonId": "person--haus-selfaen--maelion-selfaen",
+      "firestoreDocumentId": "person--haus-selfaen--maelion-selfaen",
+      "firestoreDocumentIds": [
+        "person--haus-selfaen--maelion-selfaen"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-selfaen",
+        "label": "Familie Sêlfaen"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-selfaen/maelion-selfaen--person--haus-selfaen--maelion-selfaen/character.json",
+      "contentHash": "feac01a12d193c9dd48406693af2b8bf8d1e705072ea90ab70468743cfd4f3f0",
+      "directory": {
+        "sourceHash": "feac01a12d193c9dd48406693af2b8bf8d1e705072ea90ab70468743cfd4f3f0",
+        "fields": {
+          "name": "Maelion Sêlfaen",
+          "title": "Werkstattleitung · Reliquienfassungen",
+          "portrait": "/Stammbäume/assets/images/portraits/haus-selfaen/maelion-selfaen-v1.webp",
+          "aliases": [],
+          "fraktion": "Familie Sêlfaen",
+          "role": "Werkstattleitung · Reliquienfassungen",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Gwynthor-Stadt · nahe dem Kathedralbezirk",
+          "origin": "Rheunwaith · Cenyr",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-02T03:37:33.000Z",
+          "updatedAt": "2026-12-02T03:37:33.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-selfaen--maelion-selfaen"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-selfaen--maelion-selfaen",
+            "houseId": "house-selfaen",
+            "houseName": "Familie Sêlfaen",
+            "birth": "1700",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-selfaen",
+                "personId": "maelion-selfaen"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-selfaen--maelion-selfaen"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-selfaen--iorwerin-selfaen",
+      "name": "Iorwerin Sêlfaen",
+      "aliases": [],
+      "worldPersonId": "person--haus-selfaen--iorwerin-selfaen",
+      "firestoreDocumentId": "person--haus-selfaen--iorwerin-selfaen",
+      "firestoreDocumentIds": [
+        "person--haus-selfaen--iorwerin-selfaen"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-selfaen",
+        "label": "Familie Sêlfaen"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-selfaen/iorwerin-selfaen--person--haus-selfaen--iorwerin-selfaen/character.json",
+      "contentHash": "8a346e324d3c9fe455d3c2477918322ea4f3262fb901a7437e5bc6bc9508a5c3",
+      "directory": {
+        "sourceHash": "8a346e324d3c9fe455d3c2477918322ea4f3262fb901a7437e5bc6bc9508a5c3",
+        "fields": {
+          "name": "Iorwerin Sêlfaen",
+          "title": "Werkstattmeister · Waffen und Harnische",
+          "portrait": "/Stammbäume/assets/images/portraits/haus-selfaen/iorwerin-selfaen-v1.webp",
+          "aliases": [],
+          "fraktion": "Familie Sêlfaen",
+          "role": "Werkstattmeister · Waffen und Harnische",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Gwynthor-Stadt · nahe dem Kathedralbezirk",
+          "origin": "Rheunwaith · Cenyr",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-02T03:37:33.000Z",
+          "updatedAt": "2026-12-02T03:37:33.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-selfaen--iorwerin-selfaen"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-selfaen--iorwerin-selfaen",
+            "houseId": "house-selfaen",
+            "houseName": "Familie Sêlfaen",
+            "birth": "1706",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-selfaen",
+                "personId": "iorwerin-selfaen"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-selfaen--iorwerin-selfaen"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-selfaen--eurig-selfaen",
+      "name": "Eurig Sêlfaen",
+      "aliases": [],
+      "worldPersonId": "person--haus-selfaen--eurig-selfaen",
+      "firestoreDocumentId": "person--haus-selfaen--eurig-selfaen",
+      "firestoreDocumentIds": [
+        "person--haus-selfaen--eurig-selfaen"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-selfaen",
+        "label": "Familie Sêlfaen"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-selfaen/eurig-selfaen--person--haus-selfaen--eurig-selfaen/character.json",
+      "contentHash": "45bf35b3045ff0b13ad4bfba7d3016cc65f79cdd3b0bc2203310550f74e978d7",
+      "directory": {
+        "sourceHash": "45bf35b3045ff0b13ad4bfba7d3016cc65f79cdd3b0bc2203310550f74e978d7",
+        "fields": {
+          "name": "Eurig Sêlfaen",
+          "title": "Instandsetzung liturgischer Geräte",
+          "portrait": "/Stammbäume/assets/images/portraits/haus-selfaen/eurig-selfaen-v1.webp",
+          "aliases": [],
+          "fraktion": "Familie Sêlfaen",
+          "role": "Instandsetzung liturgischer Geräte",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Gwynthor-Stadt · nahe dem Kathedralbezirk",
+          "origin": "Rheunwaith · Cenyr",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-02T03:37:33.000Z",
+          "updatedAt": "2026-12-02T03:37:33.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-selfaen--eurig-selfaen"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-selfaen--eurig-selfaen",
+            "houseId": "house-selfaen",
+            "houseName": "Familie Sêlfaen",
+            "birth": "1710",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-selfaen",
+                "personId": "eurig-selfaen"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-selfaen--eurig-selfaen"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-selfaen--eirfyd-selfaen",
+      "name": "Eirfyd Sêlfaen",
+      "aliases": [],
+      "worldPersonId": "person--haus-selfaen--eirfyd-selfaen",
+      "firestoreDocumentId": "person--haus-selfaen--eirfyd-selfaen",
+      "firestoreDocumentIds": [
+        "person--haus-selfaen--eirfyd-selfaen"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-selfaen",
+        "label": "Familie Sêlfaen"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-selfaen/eirfyd-selfaen--person--haus-selfaen--eirfyd-selfaen/character.json",
+      "contentHash": "f4ed6a0301c434b8a7e07cba0b048ea3c648a903cbe30d90db59ed938bbd67a9",
+      "directory": {
+        "sourceHash": "f4ed6a0301c434b8a7e07cba0b048ea3c648a903cbe30d90db59ed938bbd67a9",
+        "fields": {
+          "name": "Eirfyd Sêlfaen",
+          "title": "Lieferungen · Bücher und Abnahmen",
+          "portrait": "/Stammbäume/assets/images/portraits/haus-selfaen/eirfyd-selfaen-v1.webp",
+          "aliases": [],
+          "fraktion": "Familie Sêlfaen",
+          "role": "Lieferungen · Bücher und Abnahmen",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Gwynthor-Stadt · nahe dem Kathedralbezirk",
+          "origin": "Rheunwaith · Cenyr",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-02T03:37:33.000Z",
+          "updatedAt": "2026-12-02T03:37:33.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-selfaen--eirfyd-selfaen"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-selfaen--eirfyd-selfaen",
+            "houseId": "house-selfaen",
+            "houseName": "Familie Sêlfaen",
+            "birth": "1709",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-selfaen",
+                "personId": "eirfyd-selfaen"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-selfaen--eirfyd-selfaen"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-selfaen--morys-selfaen",
+      "name": "Morys Sêlfaen",
+      "aliases": [],
+      "worldPersonId": "person--haus-selfaen--morys-selfaen",
+      "firestoreDocumentId": "person--haus-selfaen--morys-selfaen",
+      "firestoreDocumentIds": [
+        "person--haus-selfaen--morys-selfaen"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-selfaen",
+        "label": "Familie Sêlfaen"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-selfaen/morys-selfaen--person--haus-selfaen--morys-selfaen/character.json",
+      "contentHash": "3646827fb2d4ff6b468cc96ce2e12eed4a7c5acbdd02234bc24e0971217f8833",
+      "directory": {
+        "sourceHash": "3646827fb2d4ff6b468cc96ce2e12eed4a7c5acbdd02234bc24e0971217f8833",
+        "fields": {
+          "name": "Morys Sêlfaen",
+          "title": "Feinschmied · Siegel und Weihezeichen",
+          "portrait": "/Stammbäume/assets/images/portraits/haus-selfaen/morys-selfaen-v1.webp",
+          "aliases": [],
+          "fraktion": "Familie Sêlfaen",
+          "role": "Feinschmied · Siegel und Weihezeichen",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Gwynthor-Stadt · nahe dem Kathedralbezirk",
+          "origin": "Rheunwaith · Cenyr",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-02T03:37:33.000Z",
+          "updatedAt": "2026-12-02T03:37:33.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-selfaen--morys-selfaen"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-selfaen--morys-selfaen",
+            "houseId": "house-selfaen",
+            "houseName": "Familie Sêlfaen",
+            "birth": "1713",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-selfaen",
+                "personId": "morys-selfaen"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-selfaen--morys-selfaen"
+            ]
+          }
+        }
+      }
     }
   ],
   "directoryVersion": 1,
@@ -52319,7 +52624,12 @@
         "caer-ysgellfor-nia-gwenithen",
         "caer-ysgellfor-rhunedd-ehefrau",
         "caer-ysgellfor-bedwyr-gwenithen",
-        "caer-ysgellfor-iestyn-gwenithen"
+        "caer-ysgellfor-iestyn-gwenithen",
+        "person--haus-selfaen--maelion-selfaen",
+        "person--haus-selfaen--iorwerin-selfaen",
+        "person--haus-selfaen--eurig-selfaen",
+        "person--haus-selfaen--eirfyd-selfaen",
+        "person--haus-selfaen--morys-selfaen"
       ],
       "Dun Athar": [
         "2bCru7S3YGrzjFnYpnN9",

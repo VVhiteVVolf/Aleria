@@ -52,8 +52,9 @@ test('every affected family has exactly one distinct matching victim; exceptions
   assert.ok(FAMILY_REPORTS.filter(row => !row.victim).every(row => ['haus-helfaen', 'haus-ysgellfor'].includes(row.familyId)));
   assert.equal(families.find(f => f.document.id === 'haus-helfaen').persons.filter(p => p.status === 'dead' && p.death === '1740').length, 1); // external Ceridwen card
 });
-test('household expansions upgrade existing IDs and retain personal notes without adding portraits', () => {
+test('household expansions retain IDs and personal notes, and portrait assignments skip unknown founders', () => {
   const previous = JSON.parse(readFileSync(new URL('../../Stammbäume/tests/fixtures/gwynthor-landfamilien-revision1.json', import.meta.url), 'utf8'));
+  const remembrance = '../Anzeigetafeln/assets/images/notices/castell-ysgellfor/gedenken';
   for (const slug of ['dolweth', 'bragwen', 'brynial', 'eiddfer']) {
     const family = families.find(f => f.document.id === `haus-${slug}`), old = previous.find(f => f.document.id === family.document.id);
     const draft = structuredClone(old); draft.persons[0].notes += ' Persönliche Prüfnotiz.';
@@ -63,7 +64,13 @@ test('household expansions upgrade existing IDs and retain personal notes withou
     assert.match(upgraded.persons.find(p => p.id === draft.persons[0].id).notes, /Persönliche Prüfnotiz/);
     for (const person of old.persons) assert.equal(upgraded.persons.find(p => p.id === person.id).worldPersonId, person.worldPersonId);
     const additions = family.persons.filter(p => !old.persons.some(o => o.id === p.id));
-    assert.ok(additions.length >= 6 && additions.every(p => !p.portrait));
+    assert.ok(additions.length >= 6);
+    for (const person of additions) {
+      const expectedPortrait = person.name.startsWith('Unbekannt') ? '' : person.id === 'morwen-eiddfer'
+        ? `${remembrance}/morwen-eiddfer-v2.webp` : `assets/images/portraits/${family.document.id}/${person.id}-v1.webp`;
+      assert.equal(person.portrait, expectedPortrait, person.id);
+      assert.equal(upgraded.persons.find(p => p.id === person.id).portrait, expectedPortrait, person.id);
+    }
     assert.equal(resolveRegisteredFamilyUpgrade(family, upgraded).persons.length, upgraded.persons.length);
   }
 });

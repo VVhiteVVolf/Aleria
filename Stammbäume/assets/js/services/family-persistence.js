@@ -33,13 +33,18 @@ export function clearPersistedFamily(storage = globalThis.localStorage) {
   }
 }
 
-export function loadSavedFamilyRecords(storage = globalThis.localStorage) {
+export function loadSavedFamilyRecords(storage = globalThis.localStorage, { familyId } = {}) {
   try {
     const serialized = storage?.getItem(SAVED_FAMILIES_KEY);
     const records = serialized ? JSON.parse(serialized) : [];
     if (!Array.isArray(records)) return [];
     return records.flatMap(record => {
       try {
+        if (familyId !== undefined) {
+          const documentId = record?.family?.document?.id;
+          const storedId = String(record?.id || (typeof documentId === 'string' ? documentId.trim() : 'family-tree'));
+          if (storedId !== familyId) return [];
+        }
         const family = assertValidFamily(record.family).family;
         return [{
           id: String(record.id || family.document.id),

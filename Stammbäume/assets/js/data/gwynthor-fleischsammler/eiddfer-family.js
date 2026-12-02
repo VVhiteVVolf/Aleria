@@ -1,4 +1,5 @@
 import { createFamilyPerson, createMarriage, createParentages, createMarriedAwayBranch } from '../family-record-builders.js';
+import { withGwynthorHouseholdPortraits } from '../gwynthor-household-portrait-upgrade.js';
 import { createGwynthorRuralFamily } from './family-foundation.js';
 import { RURAL_HOUSEHOLD_EXTENSIONS } from './rural-household-extensions.js';
 import { fleischsammlerFamilyLocality } from './localities.mjs';
@@ -10,7 +11,7 @@ const marriage = createMarriage('marriage-cadell-ffion-eiddfer', ...parents);
 const children = [RHIAIN_EIDDFER.id, 'tegid-eiddfer'];
 const other = fleischsammlerFamilyLocality('bragwen');
 
-export const EIDDFER_FAMILY = createGwynthorRuralFamily({
+export const EIDDFER_FAMILY = withGwynthorHouseholdPortraits(createGwynthorRuralFamily({
   slug: 'eiddfer', householdMarriageId: marriage.id, focusPersonId: parents[0], continuation: RURAL_HOUSEHOLD_EXTENSIONS.eiddfer,
   description: 'Rheunwaith-Brauerfamilie, die gemeinsam mit den verschwägerten Bragwen den Brauerhof bei Gwynthor betreibt. Partner der Teyrngarch Brauerzunft.',
   people: [
@@ -32,4 +33,4 @@ export const EIDDFER_FAMILY = createGwynthorRuralFamily({
   works: ['Gemeinsame Produktion und Hofarbeit mit Familie Bragwen.', 'Vorbereitung und Weiterleitung der Lieferungen nach Gwynthor.', 'Kooperation mit der Teyrngarch Brauerzunft.'],
   connections: [{ name: 'Familie Bragwen', detail: 'Verschwägerte Mitbetreiber desselben Brauerhofes.' },
     { name: 'Teyrngarch Brauerzunft', detail: 'Kooperationspartner des Brauerhofes.' }]
-});
+}));

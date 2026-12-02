@@ -1,5 +1,8 @@
 // Redaktionelle Quelle für Hausseite und Stammbaum-Bio.
 // Quellenabgleich: diagnostics/celtigerns-house-refresh-2026-10-24/README.md.
+// Die Spezialisierung und die Draig-Aufträge folgen der Nutzervorgabe vom 2. Dezember 2026.
+const familyForge = 'Maelyrs Haushalt führt die Waffenschmiede der Coeddu. Die Werkstatt fertigt vor allem Schwerter und Plattenrüstungen. Zu ihren wiederkehrenden Aufträgen gehören die regulären Draig-Rüstungen und die Rüstungen der Draig-Leibgarde.';
+
 export const HOUSE_CONTENT = {
   "id": "haus-coeddu",
   "name": "Haus Coeddu",
@@ -15,13 +18,15 @@ export const HOUSE_CONTENT = {
   "showMotto": false,
   "prepared": false,
   "registerPage": true,
-  "biographySourceRevision": 7,
+  "biographySourceRevision": 11,
   "biographyPreviousDefaultFingerprints": [
     "3003:a901ad8d:a5e6fdbb",
     "2223:5a8fd8ce:2d6090ec",
     "2237:9f388769:e74117ff",
     "3425:4b60914f:81ca0081",
-    "3270:90b2e9e6:5dc9af94"
+    "3270:90b2e9e6:5dc9af94",
+    "3349:64b02109:c18a5837",
+    "3528:fcb56d3b:e0660579"
   ],
   "biographyIntroTitle": "Über das Haus",
   "biographyHistoryTitle": "Geschichte",
@@ -29,8 +34,11 @@ export const HOUSE_CONTENT = {
     "overview": "Kriegerisches Bürgerhaus aus Gwynthor im Dienst der Draig. Brenrics Linie stellt Waffenknechte und Ritter. Der Zweig seines Vetters Dyrban führt die Waffenschmiede und versieht ebenfalls Wachdienst.",
     "history": "Brenric Coeddu diente im Großen Krieg unter Sir Maredudd. Gelenk- und Fußbeschwerden führten zunächst zum Rückzug aus dem Felddienst. Heute dient er den Draigs als persönlicher Ritter und Kriegswart der Aufklärung: Unter Sir Maredudd wertet er Meldungen aus, führt Lagekarten und ordnet Boten- sowie Signalberichte in Abstimmung mit Efael. Mit Gweneth hat er die Kinder Rhydian, Llywelyn, Maelwen und Thalor. Llywelyn ist Waffenknecht und mit Catrin Craigddu verheiratet; ihr Sohn heißt Ellian.\n\nNeben Brenric führt die Linie seines Vetters Dyrban weiter. Dyrban fiel 1720 im Großen Krieg. Maelyrs Haushalt führt die Waffenschmiede. Neddban und Firan dienen den Draig im Wachdienst beziehungsweise als Ritter.",
     "character": "Llywelyns Freundschaft mit Hywel Craigddu und die Ehe mit dessen Schwester Catrin verbinden die beiden Bürgerhäuser. Maelwens Ehe mit Tiberian Raves führt in den kaufmännischen Familienkreis. Brenrics neues Amt ist eine persönliche Aufgabe im Dienst der Draigs; Haus Coeddu bleibt bürgerlich.",
-    "holdings": "Die Waffenschmiede ist als Familienbetrieb belegt. Tätigkeiten einzelner Angehöriger in anderen Betrieben bleiben eigenständige Arbeitsverbindungen."
+    "holdings": `${familyForge} Tätigkeiten einzelner Angehöriger in anderen Betrieben bleiben eigenständige Arbeitsverbindungen.`
   },
+  "relatedRecords": [
+    { title: 'Coeddu-Auftragsschmiede', text: 'Maelyrs Werkstatt für Schwerter und maßgefertigte Plattenharnische.', link: '../AleriaAlmanach/AleriaAlmanach.html?entry=coeddu-schmiede' }
+  ],
   "placeholders": {
     "male": "../Stammbäume/assets/images/placeholders/male.png",
     "female": "../Stammbäume/assets/images/placeholders/female.png"
@@ -113,7 +121,7 @@ export const HOUSE_CONTENT = {
     "traditions": "Besondere Hausbräuche sind bislang nicht überliefert.",
     "knighthood": "Die Familie gehört dem bürgerlichen Stand an. Persönliche Dienststellungen einzelner Angehöriger sind in der Familienakte verzeichnet.",
     "succession": "Der aktuelle Familienkreis und die belegten Verbindungen stehen in der bestehenden Stammbaumakte. Eine nicht überlieferte Erb- oder Amtsfolge wird nicht ergänzt.",
-    "holdings": "Die Waffenschmiede ist als Familienbetrieb belegt. Tätigkeiten einzelner Angehöriger in anderen Betrieben bleiben eigenständige Arbeitsverbindungen.",
+    "holdings": `${familyForge} Tätigkeiten einzelner Angehöriger in anderen Betrieben bleiben eigenständige Arbeitsverbindungen.`,
     "cultureReligion": "Eine besondere religiöse Überlieferung des Hauses ist bislang nicht beschrieben.",
     "conflictsAlliances": "Weitere Hausallianzen und Fehden sind bisher nicht belegt.",
     "values": "Llywelyns Freundschaft mit Hywel Craigddu und die Ehe mit dessen Schwester Catrin verbinden die beiden Bürgerhäuser. Maelwens Ehe mit Tiberian Raves führt in den kaufmännischen Familienkreis. Brenrics neues Amt ist eine persönliche Aufgabe im Dienst der Draigs; Haus Coeddu bleibt bürgerlich.",
@@ -173,7 +181,7 @@ export const HOUSE_CONTENT = {
   "currentHead": "",
   "firstHeir": "",
   "headsNote": "Belegte Aufgaben im heutigen Familienkreis; keine erfundene historische Amtsfolge.",
-  "contentVersion": "20261128-familienzweige",
+  "contentVersion": "20261202-coeddu-auftragsschmiede-v1",
   "omitMilitaryProfile": true,
   "biographyManagedExternally": false,
   "illustrationCategory": "Bürgerliche Hausdarstellung",

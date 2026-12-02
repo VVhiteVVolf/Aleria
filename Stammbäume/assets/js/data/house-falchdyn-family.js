@@ -3,6 +3,7 @@ import { DEFAULT_RELATIONSHIP_COLORS } from '../config/family-colors.js';
 import { createFounderTimeJumpPlaceholderHouseFamily } from './blank-house-family-factory.js';
 import { GWYNTHOR_COMMONER_HOUSE_PROFILES } from './celtigerns-wacht-house-profiles.js';
 import { FALCHDYN_MAERLLYS_MARRIAGE } from './falchdyn-maerllys-marriage.js';
+import { withFalchdynPortraits } from './house-falchdyn-portrait-upgrade.js';
 import { HOUSE_FALCHDYN_PORTRAITS } from './house-falchdyn-portraits.js';
 import {
   createFamilyPerson,
@@ -555,4 +556,4 @@ const HOUSE_FALCHDYN_FAMILY_BEFORE_TAILORING = Object.freeze({
   })
 });
 
-export const HOUSE_FALCHDYN_FAMILY = withMaerllysTailoringContent(HOUSE_FALCHDYN_FAMILY_BEFORE_TAILORING);
+export const HOUSE_FALCHDYN_FAMILY = withFalchdynPortraits(withMaerllysTailoringContent(HOUSE_FALCHDYN_FAMILY_BEFORE_TAILORING));

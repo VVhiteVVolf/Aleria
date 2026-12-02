@@ -5,7 +5,8 @@ export function buildStudHouseContent(key) {
   const venue = STUD_PLACES.find(p => p.key === key), family = key === 'halenrhyd' ? HOUSE_HALENRHYD_FAMILY : HOUSE_CAEFFYN_FAMILY;
   const people = key === 'halenrhyd' ? STUD_PEOPLE.filter(p => p.familyId === family.document.id) : STUD_PEOPLE.filter(p => [venue.ownerId, venue.wifeId].includes(p.id));
   const owner = people.find(p => p.id === venue.ownerId), wife = people.find(p => p.id === venue.wifeId);
-  const card = p => ({ id: p.id, familyId: family.document.id, name: p.name, role: p.title, image: p.portrait, silhouette: p.sex === 'female' ? 'female' : 'male',
+  const familyPortraits = new Map(family.persons.filter(p => p.portrait).map(p => [p.id, `../Stammbäume/${p.portrait}`]));
+  const card = p => ({ id: p.id, familyId: family.document.id, name: p.name, role: p.title, image: p.portrait || familyPortraits.get(p.id) || '', silhouette: p.sex === 'female' ? 'female' : 'male',
     detail: p.death ? `${p.birth}–${p.death}` : `${p.age} Jahre`, description: p.notes });
   const overview = key === 'halenrhyd' ? venue.history : 'Maelrig Caeffyn stammt aus dem Ährental und lebt mit seiner Frau Kyria Aurdden in Gwynthor. Er leitet die Niederlassung von Rhosmeres Rösser; sie führt als Hofverwalterin deren Finanzen. Die Niederlassung ist ein Gildenbetrieb und kein durch die Ehe erworbenes Privatgestüt.';
   const history = key === 'halenrhyd' ? 'Nach den unbekannten historischen Gründern und einer Überlieferungslücke beginnt die namentlich ausgearbeitete Familie mit Idren und Branessa. Ihre drei Söhne Gorweth, Odrig und Bryndor führen heute die städtischen, landwirtschaftlichen und züchterischen Aufgaben fort. Mehrere Kinder und Enkel gehören zu den drei Haushalten.' : `${owner.notes} ${wife.notes}`;

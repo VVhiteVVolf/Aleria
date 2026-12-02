@@ -1,12 +1,22 @@
 import { createFounderTimeJumpPlaceholderHouseFamily } from './blank-house-family-factory.js';
 import { createFamilyPerson, createMarriage, createParentages } from './family-record-builders.js';
 import { createHouseProfileFromFolderPath } from '../domain/house-profile.js';
+import { withSourcePortraitFieldUpgrade } from './source-portrait-field-upgrade.js';
 
 export const GWERNANT_EMBLEM = 'assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Gwernant/gwernant-emblem.png';
 export const GWERNANT_HOUSE_ID = 'house-gwernant';
+const portraitRoot = 'assets/images/portraits/haus-gwernant';
+const originalPortraits = {
+  'catrin-gwernant': `${portraitRoot}/catrin-gwernant.png`,
+  'efa-gwernant': `${portraitRoot}/efa-gwernant.png`
+};
+const addedPortraits = Object.fromEntries([
+  'bryn-gwernant', 'mabli-spouse-gwernant',
+  'idwal-gwernant', 'gwenllian-spouse-gwernant',
+  'emrys-gwernant', 'nerys-spouse-gwernant', 'aled-gwernant'
+].map(id => [id, `${portraitRoot}/${id}-v1.webp`]));
 export const GWERNANT_PORTRAITS = Object.freeze({
-  'catrin-gwernant': 'assets/images/portraits/haus-gwernant/catrin-gwernant.png',
-  'efa-gwernant': 'assets/images/portraits/haus-gwernant/efa-gwernant.png'
+  ...originalPortraits, ...addedPortraits
 });
 
 const base = createFounderTimeJumpPlaceholderHouseFamily({
@@ -25,7 +35,7 @@ const member = (id, name, sex, birth, title, notes, options = {}) => createFamil
   houseId: options.married ? '' : GWERNANT_HOUSE_ID,
   familyRole: options.married ? 'married' : 'core',
   lineageRole: options.head ? 'head' : 'branch',
-  death: options.death || '', portrait: GWERNANT_PORTRAITS[id] || '',
+  death: options.death || '', portrait: originalPortraits[id] || '',
   extensions: { authoredSource: 'gwernant-20261106', ...(options.extensions || {}) }
 });
 
@@ -43,7 +53,7 @@ const uncleMarriage = createMarriage('marriage-emrys-nerys-gwernant', ...uncle, 
   start: '1719', extensions: { chartAlignParentPairOverChildPersonId: 'aled-gwernant' }
 });
 
-export const HOUSE_GWERNANT_FAMILY = Object.freeze({
+const gwernantFamily = {
   ...base,
   persons: [
     ...base.persons.map(person => createFamilyPerson({ ...person,
@@ -94,4 +104,14 @@ export const HOUSE_GWERNANT_FAMILY = Object.freeze({
     authoredOn: '2026-11-06',
     sourceNote: 'Neue Familie auf ausdrücklichen Nutzerauftrag vom 6. November 2026. Catrin26 und Efa22, ihre Ledigkeit, Eltern Idwal52 und Gwenllian49 sowie der gewöhnliche örtliche Leinen-/Kurzwarenhandel folgen dem angenommenen Entwurf. Großeltern, kleiner Onkelzweig und ältere Lebensdaten sind autorisierte redaktionelle Ausgestaltung. Neun benannte Personen und zwei unbekannte Gründer, drei konkrete Generationen, ein serieller Zeitsprung. Keine besondere Abstammung, kein Adel, kein neuer Kartenpin, kein separates Shopmodul und keine Beziehungen zu bestehenden Namensgleichen. Herkunftshäuser der eingeheirateten Frauen bleiben offen.'
   }
-});
+};
+
+export const HOUSE_GWERNANT_FAMILY = Object.freeze(withSourcePortraitFieldUpgrade(gwernantFamily, {
+  revision: 3,
+  collections: {
+    persons: Object.fromEntries(Object.entries(addedPortraits).map(([id, portrait]) => [id, { portrait }]))
+  }
+}, {
+  inventory: 'gwernant-portraits-20261202',
+  marker: 'gwernantPortraitInventory'
+}));

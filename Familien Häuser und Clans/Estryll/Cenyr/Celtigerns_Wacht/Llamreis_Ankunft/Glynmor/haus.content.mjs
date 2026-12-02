@@ -27,7 +27,7 @@ export const HOUSE_CONTENT = {
   county: 'Celtigerns Wacht', liege: 'Haus Draig', parentHouseId: 'haus-draig',
   territoryId: 'grafschaft-celtigerns-wacht', territoryName: 'Celtigerns Wacht',
   territoryHref: '../Kontinente/Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht/Grafschaft Celtigerns Wacht.html',
-  showMotto: false, registerPage: true, prepared: false, contentVersion: '20261122-glynmor-v1',
+  showMotto: false, registerPage: true, prepared: false, contentVersion: '20261202-glynmor-portraits-v1',
   biographySourceRevision: 2, omitMilitaryProfile: true,
   biographyIntroTitle: 'Über die Familie', biographyHistoryTitle: 'Von der Kerzenzieherei zum Dienst bei Haus Wyrm',
   biographySummary: { overview, history, character, holdings, relations, customs, culture },
@@ -63,7 +63,7 @@ export const HOUSE_CONTENT = {
   },
   illustrationCategory: 'Kerzenzieherei · Gwynthor-Stadt',
   headsTitle: 'Familienoberhaupt', heads: [figure(head)], currentHead: head.name,
-  figuresTitle: 'Belegte Angehörige',
+  figuresTitle: 'Belegte Angehörige', figuresMobileLayout: 'stacked',
   figures: family.persons.filter(person => isNamedGlynmorPerson(person.name)).map(figure),
   allies: [], cadets: [], heirs: [], offices: []
 };

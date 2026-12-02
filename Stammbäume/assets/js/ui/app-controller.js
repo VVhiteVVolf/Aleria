@@ -82,14 +82,6 @@ function findPartnershipId(family, participantIds) {
   ))?.id || '';
 }
 
-// Verlinkt das Stammwappen auf die zugehörige Lore-Seite unter "Familien Häuser und
-// Clans", sofern dort bereits ein Eintrag für dieses Haus existiert.
-function buildHouseLoreLink(runtime, houseId) {
-  const registry = runtime.HaeuserRegistry;
-  if (!registry || !houseId || !registry.byId(houseId)) return '';
-  return encodeURI(`../Familien Häuser und Clans/${registry.linkFor(houseId)}`);
-}
-
 export function createAppController({
   store,
   almanachCharacterRepository = null,
@@ -121,13 +113,10 @@ export function createAppController({
     loadById: familyId => loadFamilyById(familyId, runtime.localStorage),
     listRecords: () => listFamilyRecords(runtime.localStorage)
   });
-  let registeredHouses = new Map();
-
-  function refreshRegisteredHouses() {
-    registeredHouses = buildRegisteredHouseIndex(localFamilySource.listRecords?.() || []);
-  }
+  let registeredHouses;
 
   function resolveRegisteredHouse(houseId) {
+    registeredHouses ||= buildRegisteredHouseIndex(localFamilySource.listRecords?.() || []);
     return registeredHouses.get(houseId) || null;
   }
   let chartSession = null;
@@ -864,7 +853,7 @@ export function createAppController({
     }
     try {
       hideChartStatus();
-      refreshRegisteredHouses();
+      registeredHouses = null;
       chartSession = createFamilyChartSession({
         container: chartContainer,
         family,
@@ -953,7 +942,7 @@ export function createAppController({
     try {
       hideChartStatus();
       if (event?.affectsFamily) {
-        refreshRegisteredHouses();
+        registeredHouses = null;
         chartSession.update(state.family, state.family.view);
       }
     } catch (error) {
@@ -1391,7 +1380,7 @@ export function createAppController({
   async function handleBundleImport(file) {
     if (!file) return;
     try {
-      await importFamilyBundle({ file, store, assetRepository, runtime, notify: toast });
+      await importFamilyBundle({ file, store, assetRepository, runtime, documentRef, notify: toast });
     } catch (error) {
       toast(error.message || 'Das Paket konnte nicht importiert werden.', { error: true, duration: 5000 });
     } finally {

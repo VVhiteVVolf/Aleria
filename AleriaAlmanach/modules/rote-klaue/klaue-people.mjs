@@ -11,7 +11,7 @@ export const KLAUE_FAMILY = Object.freeze([
   person('decian', 'Decian Valerus', 'male', 69, 'Gründer · ehemaliger Söldner der Roten Kompanie',
     '1667–1736. Nach langen Dienstjahren bei der Roten Kompanie gründete Decian 1712 mit seinem angesparten Sold und seiner Pension die Rote Klaue in Gwynthor. Er starb an einer Lebensmittelvergiftung. Einzelne Nachlassforderungen und die abschließende Teilung seines Vermögens sind weiterhin ungeklärt.',
     'Verstorbener Vater der Zwillinge; sein Harnisch wird im Laden auf einer Büste verwahrt.',
-    { birth: '1667', death: '1736', culture: 'Venalys', portrait: '', familyRole: 'head' }),
+    { birth: '1667', death: '1736', culture: 'Venalys', portrait: `${KLAUE_ART}/portraits/decian-v1.webp`, familyRole: 'head' }),
   person('severina', 'Severina', 'female', 51, 'Mutter der Zwillinge · verstorben',
     '1678–1729. Decians Gemahlin und Mutter von Lucan und Camilla. Ihre Herkunftsfamilie ist nicht ausgearbeitet.',
     'Keine individuelle Bildüberlieferung.', { birth: '1678', death: '1729', culture: 'Venalys', portrait: '', familyRole: 'married' }),

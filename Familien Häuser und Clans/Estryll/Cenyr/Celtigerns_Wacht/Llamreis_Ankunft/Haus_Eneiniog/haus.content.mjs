@@ -1,5 +1,8 @@
 // Redaktionelle Quelle für Hausseite und Stammbaum-Bio.
 // Quellenabgleich: diagnostics/celtigerns-house-refresh-2026-10-24/README.md.
+// Die Sêlfaen sind die neue Handwerkerfamilie aus der Nutzervorgabe vom 2. Dezember 2026.
+const churchWorkshop = 'Die Sêlfaen sind eine bürgerliche Gwynthorer Handwerkerfamilie im Dienst der Eneiniog. Für die Kirchen fertigen und reparieren sie Reliquienfassungen, Kelche, Leuchter, Siegel und Weihezeichen. Für Kleriker im Waffendienst fertigen sie auch Waffen und Harnische. Ihre kirchlichen Arbeiten folgen dem schlichten, haltbaren Stil der Eneiniog.';
+
 export const HOUSE_CONTENT = {
   "id": "haus-eneiniog",
   "name": "Haus Eneiniog",
@@ -15,7 +18,7 @@ export const HOUSE_CONTENT = {
   "showMotto": false,
   "prepared": false,
   "registerPage": true,
-  "biographySourceRevision": 3,
+  "biographySourceRevision": 5,
   "biographyIntroTitle": "Über das Haus",
   "biographyHistoryTitle": "Geschichte",
   "biographySummary": {
@@ -23,7 +26,7 @@ export const HOUSE_CONTENT = {
     "history": "Der Kämmerer Tyrnog minderte eigenmächtig überhöhte Forderungen, damit die Schuldner zahlen und auf ihrem Land bleiben konnten. Sein Herr erkannte die Weitsicht dieser Tat und erhob ihn zum Ritterherrn.",
     "character": "Pflicht, Maß und Menschlichkeit gelten als zentrale Werte. Maredog führt das Haus; Owain ist sein erster Erbe.",
     "customs": "Die Eneiniog bauen ihr Haus nicht auf Blutlinien oder prunkvolle Titel, sondern auf drei feste Säulen: Verwaltung, Glaube und Rittertum. Diese Dreiteilung gilt nicht als Ideal, sondern als Pflicht – jedes Mitglied des Hauses muss in mindestens einem dieser Bereiche dienen, viele in mehr als einem. Talent entscheidet über den Weg, nicht Geburt oder Rang.",
-    "holdings": "Der Besitz der Eneiniog ist überschaubar, zweckmäßig und bewusst unspektakulär. Ihr Sitz ist eine beschauliche Burg innerhalb Gwynthors, mehr Verwaltungs- und Wehrpunkt als repräsentatives Machtzeichen. Die Mauern sind alt, gepflegt und funktional; nichts an ihr soll beeindrucken, alles soll bestehen.",
+    "holdings": `Der Besitz der Eneiniog ist überschaubar, zweckmäßig und bewusst unspektakulär. Ihr Sitz ist eine beschauliche Burg innerhalb Gwynthors, mehr Verwaltungs- und Wehrpunkt als repräsentatives Machtzeichen. Die Mauern sind alt, gepflegt und funktional; nichts an ihr soll beeindrucken, alles soll bestehen.\n\n${churchWorkshop}`,
     "culture": "Die Eneiniog sind fromme Mitglieder der Alerischen Kirche und fördern den geistlichen Dienst aktiv, ohne ihn zu erzwingen. In nahezu jeder Generation finden sich ein oder zwei Priester oder Paladine, ohne dass dies für alle Familienmitglieder erwartet wird."
   },
   "placeholders": {
@@ -37,6 +40,10 @@ export const HOUSE_CONTENT = {
       "image": "../Stammbäume/assets/images/houses/Llamreis Ankunft/haus-saethwyr.png",
       "imageFormat": "square"
     }
+  ],
+  "relatedRecords": [
+    { title: 'Familie Sêlfaen', text: 'Bürgerliche Metallhandwerkerfamilie in Gwynthor im Dienst der Eneiniog.', link: '../Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-selfaen' },
+    { title: 'Kirchenschmiede Sêlfaen', text: 'Die beauftragte Familienwerkstatt im Almanach.', link: '../AleriaAlmanach/AleriaAlmanach.html?entry=selfaen-schmiede' }
   ],
   "hierarchy": [
     {
@@ -122,6 +129,7 @@ export const HOUSE_CONTENT = {
     "knighthood": "Folgt …",
     "succession": "Folgt …",
     "holdings": [
+      churchWorkshop,
       "Der Besitz der Eneiniog ist überschaubar, zweckmäßig und bewusst unspektakulär. Ihr Sitz ist eine beschauliche Burg innerhalb Gwynthors, mehr Verwaltungs- und Wehrpunkt als repräsentatives Machtzeichen. Die Mauern sind alt, gepflegt und funktional; nichts an ihr soll beeindrucken, alles soll bestehen.",
       "Zum Hausgut gehören mehrere Minen im Umland Gwynthors, deren Erträge das wirtschaftliche Rückgrat der Eneiniog bilden. Eisen, einfache Metalle und begrenzte Edelmetalladern werden nicht auf maximale Ausbeutung getrieben, sondern stetig und kontrolliert. Ergänzt wird dies durch Schmieden, Werkstätten und Handwerksbetriebe, die direkt dem Haus unterstehen und vor allem der regionalen Versorgung dienen. Besondere Bedeutung kommt den Gold- und Schmuckschmieden der Eneiniog zu. Diese existieren ausdrücklich nicht für Prunk, Reichtum oder Selbstdarstellung des Hauses. Ihr Hauptzweck liegt im Dienst am Klerus: Reliquienfassungen, liturgische Geräte, Siegel, Weihezeichen und sakrale Arbeiten. Schlicht, würdig und haltbar – Wert ohne Überfluss. Ein Eneiniog-Werkstück soll im Gottesdienst bestehen, nicht im Bankettssaal glänzen. Für das Haus Saethwyr gelten sie als erste Anlaufstelle, wenn es darum geht, kirchliche Ämter zu besetzen oder geistliche Aufgaben mit weltlicher Verantwortung zu verbinden. Ihre Nähe zur Verwaltung, ihr Ruf für Maß und ihre traditionsgeprägte Frömmigkeit machen sie zu natürlichen Mittlern zwischen Altar und Amt. So bleibt der Besitz der Eneiniog kein Zeichen von Macht, sondern von Verfügbarkeit: Land, Erz und Handwerk stehen nicht für Expansion, sondern dafür bereit, gebraucht zu werden – von Lehnsherr, Kirche und Ordnung gleichermaßen."
     ],
@@ -241,10 +249,12 @@ export const HOUSE_CONTENT = {
   "firstHeir": "Owain Eneiniog",
   "scenes": [],
   "headsNote": "Überlieferte Oberhäupter. Zeitangaben werden nur übernommen, soweit sie belegt sind.",
-  "contentVersion": "20261024-housebio-v1",
+  "contentVersion": "20261202-eneiniog-selfaen-v1",
   "omitMilitaryProfile": true,
   "illustrationCategory": "Hausdarstellung",
   "biographyPreviousDefaultFingerprints": [
-    "2526:7329ebef:bd0ac4c9"
+    "2526:7329ebef:bd0ac4c9",
+    "3978:ab71256c:ed4d4ad2",
+    "4322:ddaca94f:77cc2581"
   ]
 };

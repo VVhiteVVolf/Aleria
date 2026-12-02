@@ -1,6 +1,9 @@
 // Existing release checks have a validation-only contract. Keep explicit entry
 // points: an unknown script does not become checkpointable by taking --check.
 const VALIDATION_CHECKS = new Set([
+  "AleriaAlmanach/scripts/build-coeddu-schmiede.mjs",
+  "AleriaAlmanach/scripts/build-selfaen-schmiede.mjs",
+  "AleriaAlmanach/scripts/build-selfaen-characters.mjs",
   "AleriaAlmanach/scripts/build-caer-ysgellfor.mjs",
   "AleriaAlmanach/scripts/build-caer-ysgellfor-characters.mjs",
   "AleriaAlmanach/scripts/build-maesren-characters.mjs",

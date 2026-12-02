@@ -123,6 +123,12 @@ window.HAEUSER_DATA = {
       "alt": "Herrschaftsbanner von Celtigerns Wacht",
       "format": "square"
     },
+    "hof-founder-1": {
+      "src": "../AleriaAlmanach/assets/rote-klaue/portraits/decian-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-valerus&mode=view&person=klaue-decian",
+      "alt": "Decian Valerus",
+      "format": "portrait"
+    },
     "hof-heads-1": {
       "src": "../Stammbäume/../AleriaAlmanach/assets/rote-klaue/portraits/lucan.png",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-valerus&mode=view&person=klaue-lucan",
@@ -140,6 +146,12 @@ window.HAEUSER_DATA = {
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-valerus&mode=view&person=klaue-aerwen",
       "alt": "Aerwen",
       "format": "portrait"
+    },
+    "haus-figur-1": {
+      "src": "../AleriaAlmanach/assets/rote-klaue/portraits/decian-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-valerus&mode=view&person=klaue-decian",
+      "alt": "Decian Valerus",
+      "format": "portrait"
     }
   },
   "court": {
@@ -153,7 +165,7 @@ window.HAEUSER_DATA = {
             "role": "Gründer · ehemaliger Söldner der Roten Kompanie",
             "detail": "Gründer · ehemaliger Söldner der Roten Kompanie",
             "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-valerus&mode=view&person=klaue-decian",
-            "imageKey": ""
+            "imageKey": "hof-founder-1"
           }
         ]
       },

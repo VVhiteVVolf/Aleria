@@ -1,0 +1,1254 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-02T00:00:00+01:00",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Gwynthor-Stadt",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Gwynthor-Stadt"
+      ],
+      "desc": "",
+      "iconUrl": "../IconOrdner/Länder und Häuser Icons/Haus Draig/Gwynthor.png"
+    },
+    "entry": {
+      "id": "selfaen-schmiede",
+      "title": "Kirchenschmiede Sêlfaen",
+      "subtitle": "Kirchliches Metallwerk und Ausrüstung · Familie Sêlfaen im Dienst der Eneiniog",
+      "type": "Kirchenschmiede und Harnischwerkstatt",
+      "category": "Gwynthor · Geschäfte",
+      "image": "./assets/selfaen-schmiede/scenes/aussenansicht.webp",
+      "previewImage": "./assets/selfaen-schmiede/scenes/aussenansicht.webp",
+      "symbol": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Selfaen.png",
+      "icon": "✦",
+      "stamp": "GWYNTHOR · FAMILIE SÊLFAEN",
+      "schemaVersion": 1,
+      "multipage": true,
+      "appendCommentsPage": true,
+      "enablePageComments": true,
+      "sessionCast": [
+        "person--haus-selfaen--maelion-selfaen",
+        "person--haus-selfaen--iorwerin-selfaen",
+        "person--haus-selfaen--eurig-selfaen",
+        "person--haus-selfaen--eirfyd-selfaen",
+        "person--haus-selfaen--morys-selfaen"
+      ],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Kirchenschmiede Sêlfaen",
+          "commentThreadKey": "selfaen-uebersicht",
+          "image": "./assets/selfaen-schmiede/scenes/aussenansicht.webp",
+          "imageWidth": 36,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "imageTall": true,
+          "stats": [
+            [
+              "Werkstatt",
+              "Kirchenschmiede Sêlfaen"
+            ],
+            [
+              "Ort",
+              "Gwynthor-Stadt · nahe dem Kathedralbezirk"
+            ],
+            [
+              "Inhaber",
+              "Familie Sêlfaen"
+            ],
+            [
+              "Leitung",
+              "Maelion Sêlfaen"
+            ],
+            [
+              "Dienstverhältnis",
+              "Haus Eneiniog"
+            ],
+            [
+              "Handwerk",
+              "Kirchliches Metallwerk, Waffen, Harnische und Eisenwaren"
+            ]
+          ],
+          "description": "<p>In den Gassen nahe dem Kathedralbezirk zeigt das Schild der Sêlfaen zur Werkstatttür. Von innen fällt Licht über den Tresen auf ein Stück blankes Metall. Hinter der Annahme tragen Stufen und eine Schwelle die Spuren vieler Lieferungen.</p><p>Die Sêlfaen fertigen und reparieren Metallwerk für die Kirchen. Ein Leuchter für eine Seitenkapelle liegt hier ebenso auf der Werkbank wie ein Kelch mit lockerem Fuß. In der Esse arbeitet Iorwerin an Waffen und Harnischen für Kleriker im Waffendienst. Die Familie hält auch einfache Eisenwaren für den Alltag bereit.</p><p>Die Werkstatt steht im Dienst der Eneiniog. Maelion führt die Aufträge. Wer ein älteres Stück mitbringt oder für eine Kirchenarbeit eine bestätigte Vorlage hat, kann sie mit Eirfyd bei der Annahme durchgehen.</p>",
+          "commentSequence": []
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Die Werkstatt und ihr Dienst",
+          "commentThreadKey": "selfaen-werkstattprofil",
+          "guildPage": true,
+          "image": "./assets/selfaen-schmiede/scenes/werkstattprofil.webp",
+          "imageWidth": 36,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "imageTall": true,
+          "stats": [
+            [
+              "Werkstatt",
+              "Kirchenschmiede Sêlfaen"
+            ],
+            [
+              "Ort",
+              "Gwynthor-Stadt · nahe dem Kathedralbezirk"
+            ],
+            [
+              "Inhaber",
+              "Familie Sêlfaen"
+            ],
+            [
+              "Leitung",
+              "Maelion Sêlfaen"
+            ],
+            [
+              "Dienstverhältnis",
+              "Haus Eneiniog"
+            ],
+            [
+              "Handwerk",
+              "Kirchliches Metallwerk, Waffen, Harnische und Eisenwaren"
+            ]
+          ],
+          "guild": {
+            "crestImage": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Selfaen.png",
+            "sideWidth": 100,
+            "biographyTitle": "Von der Abnahme zurück zum Werkstück",
+            "biographyText": "<p>Die Sêlfaen sind ein bürgerliches Handwerkerhaus in Gwynthor und stehen im Dienst der Eneiniog. In ihrer Werkstatt entstehen Fassungen, Kelche, Leuchter, Siegel und Weihezeichen für die Kirchen. Für Kleriker im Waffendienst arbeiten sie auch an Klingen und Harnischen.</p><p>Bei älteren Arbeiten lassen sie brauchbare Teile am Stück. Deshalb liegen in der Annahme mitunter Blätter mit Maßen, Spuren und Reparaturstellen zusammen mit den Aufträgen für neue Ware. Maelion und Eirfyd besprechen mit der Kundschaft, woran die fertige Arbeit später gemessen wird.</p>",
+            "abilitiesTitle": "Die Handschrift der Werkstatt",
+            "abilities": [
+              {
+                "title": "Erhalten und pflegen",
+                "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Selfaen.png",
+                "detail": "Ein verbogenes Scharnier oder ein lockerer Fuß kann am Stück bleiben, wenn die Verbindung danach wieder verlässlich hält."
+              },
+              {
+                "title": "Ein lesbares Zeichen",
+                "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/haus-eneiniog.png",
+                "detail": "Die kirchlichen Arbeiten folgen dem schlichten, haltbaren Stil der Eneiniog. Ein Siegel soll sauber lesbar bleiben und eine Gravur beim Gebrauch weder hängen noch scheuern."
+              },
+              {
+                "title": "Die Person trägt das Maß",
+                "icon": "../IconOrdner/Big Traits/Trait_diligent.png",
+                "detail": "Maßaufträge beginnen mit dem vorgesehenen Unterzeug und einer Anprobe beim Werkstattmeister."
+              }
+            ],
+            "historyTitle": "Die Arbeit von Eurddans Kindern",
+            "historyText": "<p>Mit dem Siegelgießer Eurddan setzt die namentliche Überlieferung ein. Sein ältester Sohn Gwyndren fertigte Kelche und Reliquienfassungen. Sein jüngerer Sohn Aelthun arbeitete an Waffen und Harnischen für Kleriker im Dienst.</p><p>Heute führt Gwyndrens ältester Sohn Maelion die Werkstatt. Seine Brüder Iorwerin und Eurig arbeiten an Ausrüstung und liturgischem Gerät. Eirfyd und Morys, die Söhne Aelthuns, halten die Abnahmen und die Arbeit an kirchlichen Zeichen in der Familie.</p>",
+            "worksTitle": "Arbeiten aus der Werkstatt",
+            "works": [
+              "Kirchliche Metallarbeiten nach Muster, Maß und bestätigter Vorlage.",
+              "Instandsetzung von Kelchen, Leuchtern, Fassungen und Rauchfässern.",
+              "Waffen und Harnische für Kleriker im Waffendienst, von der Anprobe bis zur Abnahme.",
+              "Eisenwaren für Stadt und Haushalt sowie kleinere Beschlagarbeiten."
+            ],
+            "connectionsTitle": "Werkstattfamilie und Auftraggeber",
+            "connections": [
+              {
+                "name": "Maelion Sêlfaen",
+                "detail": "Werkstattleitung · Reliquienfassungen",
+                "image": "/Stammbäume/assets/images/portraits/haus-selfaen/maelion-selfaen-v1.webp",
+                "imageFormat": "portrait"
+              },
+              {
+                "name": "Iorwerin Sêlfaen",
+                "detail": "Werkstattmeister · Waffen und Harnische",
+                "image": "/Stammbäume/assets/images/portraits/haus-selfaen/iorwerin-selfaen-v1.webp",
+                "imageFormat": "portrait"
+              },
+              {
+                "name": "Eurig Sêlfaen",
+                "detail": "Instandsetzung liturgischer Geräte",
+                "image": "/Stammbäume/assets/images/portraits/haus-selfaen/eurig-selfaen-v1.webp",
+                "imageFormat": "portrait"
+              },
+              {
+                "name": "Eirfyd Sêlfaen",
+                "detail": "Lieferungen · Bücher und Abnahmen",
+                "image": "/Stammbäume/assets/images/portraits/haus-selfaen/eirfyd-selfaen-v1.webp",
+                "imageFormat": "portrait"
+              },
+              {
+                "name": "Morys Sêlfaen",
+                "detail": "Feinschmied · Siegel und Weihezeichen",
+                "image": "/Stammbäume/assets/images/portraits/haus-selfaen/morys-selfaen-v1.webp",
+                "imageFormat": "portrait"
+              },
+              {
+                "name": "Haus Eneiniog",
+                "detail": "Die Sêlfaen stehen im Dienst des Ritterhauses.",
+                "image": "../Stammbäume/assets/images/houses/Llamreis Ankunft/haus-eneiniog.png",
+                "imageFormat": "square"
+              }
+            ],
+            "contractsTitle": "Auftrag und Abnahme",
+            "contracts": [
+              {
+                "title": "Kirchliches Gerät",
+                "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/haus-eneiniog.png",
+                "text": "Die Werkstatt hält Maße und Arbeiten fest. Für Siegel und Zeichen bestätigt der kirchliche Auftraggeber die Vorlage. Er verwahrt auch den Inhalt von Reliquienfassungen."
+              },
+              {
+                "title": "Ausrüstung im Waffendienst",
+                "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Selfaen.png",
+                "text": "Die Arbeit wird am Träger abgenommen. Einzelheiten zur Tragweise und zur Zier werden vor der Fertigung eingetragen."
+              }
+            ],
+            "documentsTitle": "Familie und Dienst",
+            "documents": [
+              {
+                "title": "Familie Sêlfaen",
+                "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Selfaen.png",
+                "text": "Die Familienakte der Gwynthorer Handwerker mit den Lebenswegen ihrer Angehörigen.",
+                "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-selfaen"
+              },
+              {
+                "title": "Stammbaum der Sêlfaen",
+                "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Selfaen.png",
+                "text": "Der Stammbaum widmet sich der ältesten überlieferten Generation, den Werkstattleuten und den jüngeren Angehörigen.",
+                "link": "../Stammbäume/Stammbaum.html?family=haus-selfaen&mode=view"
+              },
+              {
+                "title": "Haus Eneiniog",
+                "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/haus-eneiniog.png",
+                "text": "Das Ritterhaus verbindet Verwaltung, Glauben und Rittertum. Die Sêlfaen fertigen in seinem Dienst kirchliches Metallwerk und Ausrüstung für Kleriker im Waffendienst.",
+                "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-eneiniog"
+              }
+            ],
+            "footer": "Kirchenschmiede Sêlfaen · Im Dienst der Eneiniog"
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Maelion und Iorwerin Sêlfaen",
+          "commentThreadKey": "selfaen-meister",
+          "biographyPage": true,
+          "image": "./assets/selfaen-schmiede/scenes/meister.webp",
+          "imageWidth": 36,
+          "imageFit": "contain",
+          "imagePosition": "center top",
+          "imageTall": true,
+          "stats": [
+            [
+              "Maelion Sêlfaen",
+              "40 Jahre · Werkstattleitung · Reliquienfassungen"
+            ],
+            [
+              "Iorwerin Sêlfaen",
+              "34 Jahre · Werkstattmeister · Waffen und Harnische"
+            ]
+          ],
+          "biography": {
+            "biographyTitle": "Zwei Brüder an unterschiedlichen Werkbänken",
+            "biographyText": "<p><strong>Maelion Sêlfaen.</strong> Der älteste Sohn Gwyndrens führt die Werkstatt und spricht Aufträge mit den Eneiniog ab. Er nimmt Maß an alten Fassungen und entscheidet mit dem Auftraggeber, welche Teile erneuert werden müssen.</p><p><strong>Iorwerin Sêlfaen.</strong> Iorwerin bearbeitet Aufträge für Kleriker im Waffendienst. Anproben hält er knapp und gründlich. Seine Tochter Olwedd wächst im Familienhaushalt auf.</p>",
+            "abilitiesTitle": "Wo ihre Arbeit ansetzt",
+            "abilities": [
+              {
+                "title": "Fassungen beurteilen",
+                "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Selfaen.png",
+                "detail": "Maelion bringt alte und neue Maße zusammen, damit die Reparatur eines Teils nicht das nächste schwächt."
+              },
+              {
+                "title": "Beweglichkeit bei der Anprobe",
+                "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/haus-eneiniog.png",
+                "detail": "Iorwerin reagiert auf die Bewegung der tragenden Person. Kanten und Riemen werden dort geändert, wo sie sich im Gebrauch bemerkbar machen."
+              }
+            ],
+            "worksTitle": "Ihre Aufgaben",
+            "works": [
+              "Maelion verantwortet Werkstatt, kirchliche Aufträge und Fassungen.",
+              "Iorwerin verantwortet Arbeiten an Waffen und Harnischen."
+            ],
+            "connectionsTitle": "Ihre Familie in der Werkstatt",
+            "connections": [
+              {
+                "name": "Iorwerin Sêlfaen",
+                "detail": "Werkstattmeister · Waffen und Harnische",
+                "image": "/Stammbäume/assets/images/portraits/haus-selfaen/iorwerin-selfaen-v1.webp",
+                "imageFormat": "portrait"
+              },
+              {
+                "name": "Eurig Sêlfaen",
+                "detail": "Instandsetzung liturgischer Geräte",
+                "image": "/Stammbäume/assets/images/portraits/haus-selfaen/eurig-selfaen-v1.webp",
+                "imageFormat": "portrait"
+              },
+              {
+                "name": "Eirfyd Sêlfaen",
+                "detail": "Lieferungen · Bücher und Abnahmen",
+                "image": "/Stammbäume/assets/images/portraits/haus-selfaen/eirfyd-selfaen-v1.webp",
+                "imageFormat": "portrait"
+              },
+              {
+                "name": "Morys Sêlfaen",
+                "detail": "Feinschmied · Siegel und Weihezeichen",
+                "image": "/Stammbäume/assets/images/portraits/haus-selfaen/morys-selfaen-v1.webp",
+                "imageFormat": "portrait"
+              }
+            ],
+            "documentsTitle": "Die Familie",
+            "documents": [
+              {
+                "title": "Stammbaum der Sêlfaen",
+                "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Selfaen.png",
+                "text": "Der Stammbaum widmet sich der ältesten überlieferten Generation, den Werkstattleuten und den jüngeren Angehörigen.",
+                "link": "../Stammbäume/Stammbaum.html?family=haus-selfaen&mode=view"
+              }
+            ]
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Werkstattleute und Aufgaben",
+          "commentThreadKey": "selfaen-werkstattleute",
+          "hierarchyPage": true,
+          "image": "./assets/selfaen-schmiede/scenes/hierarchie.webp",
+          "imageWidth": 36,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "imageTall": true,
+          "hierarchy": {
+            "eyebrow": "Familie Sêlfaen · Im Dienst der Eneiniog",
+            "organizationTitle": "Kirchenschmiede Sêlfaen",
+            "centerLabel": "Kirchenschmiede Sêlfaen",
+            "subtitle": "Drei Arbeitsbereiche von der Annahme bis zur Abnahme",
+            "emblem": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Selfaen.png",
+            "sideImage": "./assets/selfaen-schmiede/scenes/hierarchie.webp",
+            "description": "<p>Maelion prüft die kirchlichen Aufträge und verantwortet die Fassungen. Die Feinschmiede arbeitet bei empfindlichen Stücken an einer eigenen Bank. Iorwerin führt die Arbeit an Waffen und Harnischen. Eirfyd verbindet beide Werkstattbereiche mit den Auftraggebern.</p>",
+            "chartTitle": "Werkstattleute und Aufgaben",
+            "chartIntro": "Die Karten zeigen die Familie und ihre unbenannten Angestellten bei der Arbeit in der Schmiede.",
+            "layoutMode": "vertical",
+            "treeDisplayMode": "tabs",
+            "portraitScale": 105,
+            "cardFontScale": 100,
+            "details": [
+              {
+                "icon": "✦",
+                "label": "Leitung",
+                "value": "Maelion Sêlfaen"
+              },
+              {
+                "icon": "✦",
+                "label": "Ort",
+                "value": "Gwynthor-Stadt · nahe dem Kathedralbezirk"
+              },
+              {
+                "icon": "✦",
+                "label": "Verbindung",
+                "value": "Werkstatt im Dienst der Eneiniog"
+              }
+            ],
+            "trees": [
+              {
+                "id": "feinschmiede",
+                "label": "Leitung und Feinschmiede",
+                "parentTreeId": "",
+                "levels": [
+                  {
+                    "label": "Werkstattleitung und Fassungen",
+                    "nodes": [
+                      {
+                        "id": "selfaen-post-maelion-selfaen",
+                        "title": "Maelion Sêlfaen",
+                        "subtitle": "Werkstattleitung · Reliquienfassungen · 40 Jahre",
+                        "portrait": "/Stammbäume/assets/images/portraits/haus-selfaen/maelion-selfaen-v1.webp",
+                        "text": "<p>Der älteste Sohn Gwyndrens führt die Werkstatt und spricht Aufträge mit den Eneiniog ab. Er nimmt Maß an alten Fassungen und entscheidet mit dem Auftraggeber, welche Teile erneuert werden müssen.</p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Erhalt und Zeichnung",
+                    "nodes": [
+                      {
+                        "id": "selfaen-post-eurig-selfaen",
+                        "title": "Eurig Sêlfaen",
+                        "subtitle": "Instandsetzung liturgischer Geräte · 30 Jahre",
+                        "portrait": "/Stammbäume/assets/images/portraits/haus-selfaen/eurig-selfaen-v1.webp",
+                        "text": "<p>Der jüngste Sohn Gwyndrens arbeitet vor allem an beschädigten Leuchtern, Kelchen und anderen liturgischen Geräten. Er hält alte Verbindungen instand, wenn das Stück dadurch weiter im Gebrauch bleiben kann. Er ist unverheiratet.</p>"
+                      },
+                      {
+                        "id": "selfaen-post-morys-selfaen",
+                        "title": "Morys Sêlfaen",
+                        "subtitle": "Feinschmied · Siegel und Weihezeichen · 27 Jahre",
+                        "portrait": "/Stammbäume/assets/images/portraits/haus-selfaen/morys-selfaen-v1.webp",
+                        "text": "<p>Der jüngere Sohn Aelthuns fertigt Siegel und Weihezeichen. Er prüft Abdrücke, bevor er ein Siegel zur Abnahme bringt. Er ist unverheiratet.</p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Arbeit unter Aufsicht",
+                    "nodes": [
+                      {
+                        "id": "selfaen-vacancy-feinschmiedegeselle",
+                        "title": "Feinschmiedegeselle",
+                        "subtitle": "Unbenannter Werkstattangehöriger",
+                        "portrait": "",
+                        "text": "<p>Bereitet Bleche und Fassungen vor, reinigt Werkstücke und legt sie dem verantwortlichen Sêlfaen zur Kontrolle vor.</p>"
+                      },
+                      {
+                        "id": "selfaen-vacancy-werkbanklehre",
+                        "title": "Lehrling an der Feinschmiedebank",
+                        "subtitle": "Unbenannter Werkstattangehöriger",
+                        "portrait": "",
+                        "text": "<p>Übt erst an Probeblechen. Lernt, Gebrauchsspuren von Rissen zu unterscheiden und kleine Werkzeuge sicher zu führen.</p>"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "waffen-harnische",
+                "label": "Waffen und Harnische",
+                "parentTreeId": "feinschmiede",
+                "levels": [
+                  {
+                    "label": "Werkstattmeister",
+                    "nodes": [
+                      {
+                        "id": "selfaen-post-iorwerin-selfaen",
+                        "title": "Iorwerin Sêlfaen",
+                        "subtitle": "Werkstattmeister · Waffen und Harnische · 34 Jahre",
+                        "portrait": "/Stammbäume/assets/images/portraits/haus-selfaen/iorwerin-selfaen-v1.webp",
+                        "text": "<p>Iorwerin bearbeitet Aufträge für Kleriker im Waffendienst. Anproben hält er knapp und gründlich. Seine Tochter Olwedd wächst im Familienhaushalt auf.</p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Arbeit an Esse und Richtbank",
+                    "nodes": [
+                      {
+                        "id": "selfaen-vacancy-harnischgeselle",
+                        "title": "Harnischgeselle",
+                        "subtitle": "Unbenannter Werkstattangehöriger",
+                        "portrait": "",
+                        "text": "<p>Bereitet Platten und Gelenke vor und begleitet die Sitzprobe bei belasteten Stellen.</p>"
+                      },
+                      {
+                        "id": "selfaen-vacancy-schmiedegeselle",
+                        "title": "Schmiedegeselle",
+                        "subtitle": "Unbenannter Werkstattangehöriger",
+                        "portrait": "",
+                        "text": "<p>Hält Werkzeuge bereit, übernimmt gewöhnliche Eisenarbeiten und unterstützt die Prüfung von Klingen.</p>"
+                      },
+                      {
+                        "id": "selfaen-vacancy-riemer",
+                        "title": "Riemer und Nieter",
+                        "subtitle": "Unbenannter Werkstattangehöriger",
+                        "portrait": "",
+                        "text": "<p>Erneuert Riemen und Schnallen und arbeitet an den Verbindungen zwischen Metall und Unterzeug.</p>"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "annahme",
+                "label": "Annahme und Übergabe",
+                "parentTreeId": "feinschmiede",
+                "levels": [
+                  {
+                    "label": "Bücher, Lieferungen und Abnahmen",
+                    "nodes": [
+                      {
+                        "id": "selfaen-post-eirfyd-selfaen",
+                        "title": "Eirfyd Sêlfaen",
+                        "subtitle": "Lieferungen · Bücher und Abnahmen · 31 Jahre",
+                        "portrait": "/Stammbäume/assets/images/portraits/haus-selfaen/eirfyd-selfaen-v1.webp",
+                        "text": "<p>Aelthuns ältester Sohn nimmt Aufträge, Materiallieferungen und zurückgebrachte Werkstücke entgegen. Er vermerkt die Abnahmen und hält Rückfragen für die Werkstatt fest.</p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Wege und Fracht",
+                    "nodes": [
+                      {
+                        "id": "selfaen-vacancy-lieferhilfe",
+                        "title": "Werkstatthilfe für Lieferung und Ausgabe",
+                        "subtitle": "Unbenannter Werkstattangehöriger",
+                        "portrait": "",
+                        "text": "<p>Begleitet zugestellte Aufträge, schützt feine Oberflächen beim Verpacken und bringt Empfangsvermerke zurück.</p>"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "levels": [
+              {
+                "label": "Werkstattleitung und Fassungen",
+                "nodes": [
+                  {
+                    "id": "selfaen-post-maelion-selfaen",
+                    "title": "Maelion Sêlfaen",
+                    "subtitle": "Werkstattleitung · Reliquienfassungen · 40 Jahre",
+                    "portrait": "/Stammbäume/assets/images/portraits/haus-selfaen/maelion-selfaen-v1.webp",
+                    "text": "<p>Der älteste Sohn Gwyndrens führt die Werkstatt und spricht Aufträge mit den Eneiniog ab. Er nimmt Maß an alten Fassungen und entscheidet mit dem Auftraggeber, welche Teile erneuert werden müssen.</p>"
+                  }
+                ]
+              },
+              {
+                "label": "Erhalt und Zeichnung",
+                "nodes": [
+                  {
+                    "id": "selfaen-post-eurig-selfaen",
+                    "title": "Eurig Sêlfaen",
+                    "subtitle": "Instandsetzung liturgischer Geräte · 30 Jahre",
+                    "portrait": "/Stammbäume/assets/images/portraits/haus-selfaen/eurig-selfaen-v1.webp",
+                    "text": "<p>Der jüngste Sohn Gwyndrens arbeitet vor allem an beschädigten Leuchtern, Kelchen und anderen liturgischen Geräten. Er hält alte Verbindungen instand, wenn das Stück dadurch weiter im Gebrauch bleiben kann. Er ist unverheiratet.</p>"
+                  },
+                  {
+                    "id": "selfaen-post-morys-selfaen",
+                    "title": "Morys Sêlfaen",
+                    "subtitle": "Feinschmied · Siegel und Weihezeichen · 27 Jahre",
+                    "portrait": "/Stammbäume/assets/images/portraits/haus-selfaen/morys-selfaen-v1.webp",
+                    "text": "<p>Der jüngere Sohn Aelthuns fertigt Siegel und Weihezeichen. Er prüft Abdrücke, bevor er ein Siegel zur Abnahme bringt. Er ist unverheiratet.</p>"
+                  }
+                ]
+              },
+              {
+                "label": "Arbeit unter Aufsicht",
+                "nodes": [
+                  {
+                    "id": "selfaen-vacancy-feinschmiedegeselle",
+                    "title": "Feinschmiedegeselle",
+                    "subtitle": "Unbenannter Werkstattangehöriger",
+                    "portrait": "",
+                    "text": "<p>Bereitet Bleche und Fassungen vor, reinigt Werkstücke und legt sie dem verantwortlichen Sêlfaen zur Kontrolle vor.</p>"
+                  },
+                  {
+                    "id": "selfaen-vacancy-werkbanklehre",
+                    "title": "Lehrling an der Feinschmiedebank",
+                    "subtitle": "Unbenannter Werkstattangehöriger",
+                    "portrait": "",
+                    "text": "<p>Übt erst an Probeblechen. Lernt, Gebrauchsspuren von Rissen zu unterscheiden und kleine Werkzeuge sicher zu führen.</p>"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Güterregister",
+          "commentThreadKey": "selfaen-gueter",
+          "tradeCatalogPage": true,
+          "image": "./assets/selfaen-schmiede/scenes/gueter.webp",
+          "imageWidth": 36,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "imageTall": true,
+          "tradeCatalog": {
+            "headerIcon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Selfaen.png",
+            "title": "Güterregister",
+            "subtitle": "Kirchliches Metallwerk, Eisenwaren und Standardausrüstung",
+            "categories": [
+              {
+                "id": "altar-und-raum",
+                "label": "Altar und Kirchenraum"
+              },
+              {
+                "id": "andacht-und-zeichen",
+                "label": "Andacht und Weihezeichen"
+              },
+              {
+                "id": "beschlaege",
+                "label": "Beschläge und Eisenwaren"
+              },
+              {
+                "id": "waffen",
+                "label": "Standardwaffen"
+              },
+              {
+                "id": "ruestungen",
+                "label": "Standardrüstungen"
+              }
+            ],
+            "allLabel": "Alle Stücke",
+            "filterLabel": "Das Sortiment",
+            "searchPlaceholder": "Nach Gefäß, Beschlag oder Waffe suchen …",
+            "noteTitle": "Ein Muster für den Auftrag",
+            "noteText": "Die Karten zeigen gewöhnliche Ausführungen. Wenn neue Stücke zu vorhandenem Gerät passen müssen, bringt der Auftraggeber zuerst Maße, eine Zeichnung oder ein altes Gegenstück mit.",
+            "items": [
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 320,
+                "descriptionTitle": "Ausführung und Gebrauch",
+                "usageTitle": "Verwendung",
+                "priceTitle": "Preis",
+                "originTitle": "Herkunft",
+                "conditionsTitle": "Bestellung und Abholung",
+                "priceMin": "38",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "selfaen-altarleuchter",
+                "category": "altar-und-raum",
+                "definitionCategory": "sonstiges",
+                "title": "Eiserner Altarleuchter",
+                "subtitle": "Kirchliches Metallwerk",
+                "badge": "Sêlfaen · Hausarbeit",
+                "unit": "Ein Leuchter",
+                "image": "./assets/selfaen-schmiede/goods/altarleuchter-v2.png",
+                "imageFormat": "square",
+                "description": "<p>Der Leuchter steht auf einem breiten, achteckigen Sockel und bleibt auch auf einem schmalen Sims standfest. Die weite Platte lässt sich zum Reinigen abnehmen.</p>",
+                "featuresTitle": "Werkstoff",
+                "features": [
+                  {
+                    "icon": "✦",
+                    "text": "Geschwärztes Schmiedeeisen mit breiter Wachsplatte"
+                  }
+                ],
+                "usageTags": [
+                  "Altar und Seitenkapelle"
+                ],
+                "tags": [
+                  "Kirchliches Metallwerk"
+                ],
+                "origin": "Gefertigt in der Kirchenschmiede Sêlfaen in Gwynthor.",
+                "priceNote": "Der Preis gilt für das beschriebene Stück in der gezeigten Ausführung.",
+                "conditions": "Gewöhnliche Ausführung für eine Kerze. Kerze und Paarbestellung werden gesondert berechnet.",
+                "attributes": [],
+                "priceOptions": []
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 320,
+                "descriptionTitle": "Ausführung und Gebrauch",
+                "usageTitle": "Verwendung",
+                "priceTitle": "Preis",
+                "originTitle": "Herkunft",
+                "conditionsTitle": "Bestellung und Abholung",
+                "priceMin": "112",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "selfaen-rauchfass",
+                "category": "altar-und-raum",
+                "definitionCategory": "sonstiges",
+                "title": "Kirchliches Rauchfass",
+                "subtitle": "Kirchliches Metallwerk",
+                "badge": "Sêlfaen · Hausarbeit",
+                "unit": "Ein Rauchfass mit Ketten und Haken",
+                "image": "./assets/selfaen-schmiede/goods/rauchfass-v2.png",
+                "imageFormat": "square",
+                "description": "<p>Das Schälchen lässt sich zum Säubern herausnehmen. Der Deckel hebt sich an einem eigenen Zug, damit die Hand beim Nachlegen Abstand zum heißen Gefäß hält.</p>",
+                "featuresTitle": "Werkstoff",
+                "features": [
+                  {
+                    "icon": "✦",
+                    "text": "Bronzegehäuse mit durchbrochenem Deckel und drei Trageketten"
+                  }
+                ],
+                "usageTags": [
+                  "Räucherwerk in der Liturgie"
+                ],
+                "tags": [
+                  "Kirchliches Metallwerk"
+                ],
+                "origin": "Gefertigt in der Kirchenschmiede Sêlfaen in Gwynthor.",
+                "priceNote": "Der Preis gilt für das beschriebene Stück in der gezeigten Ausführung.",
+                "conditions": "Passende Kohle und Räucherwerk bringt der Auftraggeber mit. Einzelne Kettenglieder können später ausgetauscht werden.",
+                "attributes": [],
+                "priceOptions": []
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 320,
+                "descriptionTitle": "Ausführung und Gebrauch",
+                "usageTitle": "Verwendung",
+                "priceTitle": "Preis",
+                "originTitle": "Herkunft",
+                "conditionsTitle": "Bestellung und Abholung",
+                "priceMin": "75",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "selfaen-kelch",
+                "category": "altar-und-raum",
+                "definitionCategory": "sonstiges",
+                "title": "Schlichter Altarkelch",
+                "subtitle": "Kirchliches Metallwerk",
+                "badge": "Sêlfaen · Hausarbeit",
+                "unit": "Ein Kelch",
+                "image": "./assets/selfaen-schmiede/goods/kelch-v2.png",
+                "imageFormat": "square",
+                "description": "<p>Der schmale Griff über dem Fuß lässt Platz für zwei Finger. Eurig prüft den Übergang zur Schale, damit sich bei der Reinigung an der Verbindung kein Rückstand sammelt.</p>",
+                "featuresTitle": "Werkstoff",
+                "features": [
+                  {
+                    "icon": "✦",
+                    "text": "Versilberter Kelch mit schwerem Fuß und glatter Trinkschale"
+                  }
+                ],
+                "usageTags": [
+                  "Altardienst"
+                ],
+                "tags": [
+                  "Kirchliches Metallwerk"
+                ],
+                "origin": "Gefertigt in der Kirchenschmiede Sêlfaen in Gwynthor.",
+                "priceNote": "Der Preis gilt für das beschriebene Stück in der gezeigten Ausführung.",
+                "conditions": "Maß, Versilberung und persönliche Gravur können bei Bestellung vereinbart werden.",
+                "attributes": [],
+                "priceOptions": []
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 320,
+                "descriptionTitle": "Ausführung und Gebrauch",
+                "usageTitle": "Verwendung",
+                "priceTitle": "Preis",
+                "originTitle": "Herkunft",
+                "conditionsTitle": "Bestellung und Abholung",
+                "priceMin": "45",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "selfaen-patene",
+                "category": "altar-und-raum",
+                "definitionCategory": "sonstiges",
+                "title": "Patene für den Altardienst",
+                "subtitle": "Kirchliches Metallwerk",
+                "badge": "Sêlfaen · Hausarbeit",
+                "unit": "Eine flache Patene",
+                "image": "./assets/selfaen-schmiede/goods/patene-v2.png",
+                "imageFormat": "square",
+                "description": "<p>Die flache Schale wird am breiten Rand gehalten. Ihre Unterseite liegt eben auf dem Altartuch und die unvertiefte Mitte lässt sich leicht abwischen.</p>",
+                "featuresTitle": "Werkstoff",
+                "features": [
+                  {
+                    "icon": "✦",
+                    "text": "Versilberte Kupferschale mit flachem, umgelegtem Rand"
+                  }
+                ],
+                "usageTags": [
+                  "Schale für das Brot im Altardienst"
+                ],
+                "tags": [
+                  "Kirchliches Metallwerk"
+                ],
+                "origin": "Gefertigt in der Kirchenschmiede Sêlfaen in Gwynthor.",
+                "priceNote": "Der Preis gilt für das beschriebene Stück in der gezeigten Ausführung.",
+                "conditions": "Einzelstück in einfacher Größe. Soll die Patene zu einem vorhandenen Kelch passen, nimmt die Werkstatt zuerst dessen Maß.",
+                "attributes": [],
+                "priceOptions": []
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 320,
+                "descriptionTitle": "Ausführung und Gebrauch",
+                "usageTitle": "Verwendung",
+                "priceTitle": "Preis",
+                "originTitle": "Herkunft",
+                "conditionsTitle": "Bestellung und Abholung",
+                "priceMin": "88",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "selfaen-ewiglichtampel",
+                "category": "altar-und-raum",
+                "definitionCategory": "sonstiges",
+                "title": "Ewiglichtampel",
+                "subtitle": "Kirchliches Metallwerk",
+                "badge": "Sêlfaen · Hausarbeit",
+                "unit": "Eine Ampel mit Ölschale und Aufhängung",
+                "image": "./assets/selfaen-schmiede/goods/ewiglichtampel-v2.png",
+                "imageFormat": "square",
+                "description": "<p>Eine tiefere Schale fängt Tropfen und kleine Dochtreste auf. Der Reif hält sie waagerecht und lässt genug Platz, um das Licht zum Nachfüllen abzunehmen.</p>",
+                "featuresTitle": "Werkstoff",
+                "features": [
+                  {
+                    "icon": "✦",
+                    "text": "Schmiedeeiserner Reif mit herausnehmbarer Bronzeschale"
+                  }
+                ],
+                "usageTags": [
+                  "Aufgehängtes Andachtslicht"
+                ],
+                "tags": [
+                  "Kirchliches Metallwerk"
+                ],
+                "origin": "Gefertigt in der Kirchenschmiede Sêlfaen in Gwynthor.",
+                "priceNote": "Der Preis gilt für das beschriebene Stück in der gezeigten Ausführung.",
+                "conditions": "Wandarm, Aufhängung am Bau, Docht und Öl werden nach Ort und Bedarf gesondert bestellt.",
+                "attributes": [],
+                "priceOptions": []
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 320,
+                "descriptionTitle": "Ausführung und Gebrauch",
+                "usageTitle": "Verwendung",
+                "priceTitle": "Preis",
+                "originTitle": "Herkunft",
+                "conditionsTitle": "Bestellung und Abholung",
+                "priceMin": "145",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "selfaen-reise-reliquiar",
+                "category": "andacht-und-zeichen",
+                "definitionCategory": "sonstiges",
+                "title": "Fassung für ein Reisereliquiar",
+                "subtitle": "Kirchliches Metallwerk",
+                "badge": "Sêlfaen · Hausarbeit",
+                "unit": "Eine leere Fassung",
+                "image": "./assets/selfaen-schmiede/goods/reise-reliquiar-v2.png",
+                "imageFormat": "square",
+                "description": "<p>Die leere Fassung schützt empfindlichen Inhalt beim Tragen. Ihr Scharnier liegt verdeckt am Rücken und lässt sich bei der Instandsetzung von innen erreichen.</p>",
+                "featuresTitle": "Werkstoff",
+                "features": [
+                  {
+                    "icon": "✦",
+                    "text": "Handgroßes Gehäuse aus verzinntem Kupfer, mit Öse und Sicherungsstift"
+                  }
+                ],
+                "usageTags": [
+                  "Sicherung eines vom Auftraggeber verwahrten Stückes"
+                ],
+                "tags": [
+                  "Kirchliches Metallwerk"
+                ],
+                "origin": "Gefertigt in der Kirchenschmiede Sêlfaen in Gwynthor.",
+                "priceNote": "Der Preis gilt für das beschriebene Stück in der gezeigten Ausführung.",
+                "conditions": "Die Grundgröße ist handbreit. Innenmaß und Auskleidung können nach einer vom Auftraggeber gelieferten Vorlage angepasst werden.",
+                "attributes": [],
+                "priceOptions": []
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 320,
+                "descriptionTitle": "Ausführung und Gebrauch",
+                "usageTitle": "Verwendung",
+                "priceTitle": "Preis",
+                "originTitle": "Herkunft",
+                "conditionsTitle": "Bestellung und Abholung",
+                "priceMin": "18",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "selfaen-weihezeichen",
+                "category": "andacht-und-zeichen",
+                "definitionCategory": "sonstiges",
+                "title": "Geprägtes Weihezeichen",
+                "subtitle": "Kirchliches Metallwerk",
+                "badge": "Sêlfaen · Hausarbeit",
+                "unit": "Eine geprägte Metallmarke",
+                "image": "./assets/selfaen-schmiede/goods/weihezeichen-v2.png",
+                "imageFormat": "square",
+                "description": "<p>Die Marke kennzeichnet ein Stück, das in ein Kirchenverzeichnis aufgenommen wird. Eine einfache Linie am Rand hält die Fläche für das bestätigte Zeichen oder eine laufende Nummer frei.</p>",
+                "featuresTitle": "Werkstoff",
+                "features": [
+                  {
+                    "icon": "✦",
+                    "text": "Messingmarke mit geglätteten Kanten und einer gerollten Öse"
+                  }
+                ],
+                "usageTags": [
+                  "Kennzeichnung von Geräten und Ausrüstung"
+                ],
+                "tags": [
+                  "Kirchliches Metallwerk"
+                ],
+                "origin": "Gefertigt in der Kirchenschmiede Sêlfaen in Gwynthor.",
+                "priceNote": "Der Preis gilt für das beschriebene Stück in der gezeigten Ausführung.",
+                "conditions": "Der Preis gilt für einen vorhandenen Stempel. Neue Matrizen werden nach Vorlage und bestätigtem Auftrag gesondert gefertigt.",
+                "attributes": [],
+                "priceOptions": []
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 320,
+                "descriptionTitle": "Ausführung und Gebrauch",
+                "usageTitle": "Verwendung",
+                "priceTitle": "Preis",
+                "originTitle": "Herkunft",
+                "conditionsTitle": "Bestellung und Abholung",
+                "priceMin": "6",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "selfaen-beschlagset",
+                "category": "beschlaege",
+                "definitionCategory": "werkzeuge",
+                "title": "Eiserner Beschlagsatz",
+                "subtitle": "Eisenware",
+                "badge": "Sêlfaen · Hausarbeit",
+                "unit": "Zwei Scharniere, zwei Eckbeschläge und vier Nägel",
+                "image": "./assets/selfaen-schmiede/goods/beschlagset-v2.png",
+                "imageFormat": "square",
+                "description": "<p>Die Scharniere und Eckbeschläge sind für oft geöffnete Truhen und Kisten gedacht. Eine einfache Wachsschicht schützt die Oberfläche bei gewöhnlichem Gebrauch.</p>",
+                "featuresTitle": "Werkstoff",
+                "features": [
+                  {
+                    "icon": "✦",
+                    "text": "Schmiedeeisen mit gestauchten Köpfen und flachen Bandenden"
+                  }
+                ],
+                "usageTags": [
+                  "Truhe, Gerätekasten oder leichte Tür"
+                ],
+                "tags": [
+                  "Eisenware"
+                ],
+                "origin": "Gefertigt in der Kirchenschmiede Sêlfaen in Gwynthor.",
+                "priceNote": "Der Preis gilt für das beschriebene Stück in der gezeigten Ausführung.",
+                "conditions": "Für eine schwere Tür wählt die Werkstatt kräftigere Bänder und nimmt vorher die Maße auf.",
+                "attributes": [],
+                "priceOptions": []
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 320,
+                "descriptionTitle": "Ausführung und Gebrauch",
+                "usageTitle": "Verwendung",
+                "priceTitle": "Preis",
+                "originTitle": "Herkunft",
+                "conditionsTitle": "Bestellung und Abholung",
+                "imageFormat": "square",
+                "badge": "Standardsortiment",
+                "conditions": "Nach Werkstattvorrat. Termine für Änderungen und Anproben stehen im Dienstangebot.",
+                "origin": "Gängige Ausführung aus geprüftem Bestand der Werkstatt.",
+                "priceNote": "Die Standardpreise gelten für das jeweilige Stück. Sonderanfertigungen erhalten ein eigenes Angebot.",
+                "priceMin": "80",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "selfaen-standard-dolch",
+                "canonicalKey": "standard:waffen-rustungen:dolch",
+                "category": "waffen",
+                "title": "Dolch",
+                "subtitle": "Dolch",
+                "unit": "",
+                "image": "/AleriaAlmanach/public/assets/weapon-standards/dolch.png",
+                "attributes": [],
+                "tags": [
+                  "Weitere Waffenstandards",
+                  "Einhändig · Finesse · Leicht · Wurfwaffe",
+                  "1W4 Stich"
+                ],
+                "features": [
+                  ""
+                ],
+                "description": "<p>Eine kurze, beidseitig geschliffene Stahlklinge für den unmittelbaren Nahkampf. Als Wurfwaffe verwendet sie ihre angegebene Reichweite; nach dem Wurf muss sie wieder geborgen werden.</p>"
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 320,
+                "descriptionTitle": "Ausführung und Gebrauch",
+                "usageTitle": "Verwendung",
+                "priceTitle": "Preis",
+                "originTitle": "Herkunft",
+                "conditionsTitle": "Bestellung und Abholung",
+                "imageFormat": "square",
+                "badge": "Standardsortiment",
+                "conditions": "Nach Werkstattvorrat. Termine für Änderungen und Anproben stehen im Dienstangebot.",
+                "origin": "Gängige Ausführung aus geprüftem Bestand der Werkstatt.",
+                "priceNote": "Die Standardpreise gelten für das jeweilige Stück. Sonderanfertigungen erhalten ein eigenes Angebot.",
+                "priceMin": "250",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "selfaen-standard-kurzschwert",
+                "canonicalKey": "standard:waffen-rustungen:kurzschwert",
+                "category": "waffen",
+                "title": "Kurzschwert",
+                "subtitle": "Kurzschwert",
+                "unit": "",
+                "image": "/AleriaAlmanach/public/assets/weapon-standards/kurzschwert.png",
+                "attributes": [],
+                "tags": [
+                  "Weitere Waffenstandards",
+                  "Einhändig · Finesse · Leicht",
+                  "1W6 Stich"
+                ],
+                "features": [
+                  ""
+                ],
+                "description": "<p>Eine handliche gerade Klinge mit kurzer Parierstange. Das Kurzschwert lässt wenig Raum zwischen Hand und Ziel und dient als Maßstab für leichte Seitenklingen.</p>"
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 320,
+                "descriptionTitle": "Ausführung und Gebrauch",
+                "usageTitle": "Verwendung",
+                "priceTitle": "Preis",
+                "originTitle": "Herkunft",
+                "conditionsTitle": "Bestellung und Abholung",
+                "imageFormat": "square",
+                "badge": "Standardsortiment",
+                "conditions": "Nach Werkstattvorrat. Termine für Änderungen und Anproben stehen im Dienstangebot.",
+                "origin": "Gängige Ausführung aus geprüftem Bestand der Werkstatt.",
+                "priceNote": "Die Standardpreise gelten für das jeweilige Stück. Sonderanfertigungen erhalten ein eigenes Angebot.",
+                "priceMin": "1.000",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "selfaen-standard-kettenruestung",
+                "canonicalKey": "standard:waffen-rustungen:kettenruestung",
+                "category": "ruestungen",
+                "title": "Kettenrüstung",
+                "subtitle": "Mittel",
+                "unit": "",
+                "image": "./assets/selfaen-schmiede/goods/standard-kettenruestung-v2.png",
+                "attributes": [],
+                "tags": [
+                  "Mittel",
+                  "Schnittschutz",
+                  "Söldner"
+                ],
+                "features": [
+                  ""
+                ],
+                "description": "<p>Die Kettenrüstung besteht aus vielen verflochtenen Metallringen. Sie schützt gut gegen Schnitte und Hiebe, braucht Pflege und hilft gegen harte Wucht nur begrenzt.</p>"
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 320,
+                "descriptionTitle": "Ausführung und Gebrauch",
+                "usageTitle": "Verwendung",
+                "priceTitle": "Preis",
+                "originTitle": "Herkunft",
+                "conditionsTitle": "Bestellung und Abholung",
+                "imageFormat": "square",
+                "badge": "Standardsortiment",
+                "conditions": "Nach Werkstattvorrat. Termine für Änderungen und Anproben stehen im Dienstangebot.",
+                "origin": "Gängige Ausführung aus geprüftem Bestand der Werkstatt.",
+                "priceNote": "Die Standardpreise gelten für das jeweilige Stück. Sonderanfertigungen erhalten ein eigenes Angebot.",
+                "priceMin": "2.000",
+                "priceMax": "5.000",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "selfaen-standard-brigantine",
+                "canonicalKey": "standard:waffen-rustungen:brigantine",
+                "category": "ruestungen",
+                "title": "Brigantine-Plattenrüstung",
+                "subtitle": "Mittel",
+                "unit": "",
+                "image": "./assets/selfaen-schmiede/goods/standard-brigantine-v2.png",
+                "attributes": [],
+                "tags": [
+                  "Mittel",
+                  "Leibwache",
+                  "Unscheinbar"
+                ],
+                "features": [
+                  ""
+                ],
+                "description": "<p>Die Brigantine verbirgt viele kleine Metallplatten unter Stoff oder Leder. Sie schützt stark, bleibt beweglicher als Vollplatte und wirkt von aussen oft harmloser als sie ist.</p>"
+              }
+            ],
+            "footerCards": [
+              {
+                "icon": "✦",
+                "title": "Vorlage und Passform",
+                "text": "Morys prüft bei Kirchenzeichen das bestätigte Muster. Maelion nimmt das Maß für Fassungen auf."
+              },
+              {
+                "icon": "✦",
+                "title": "Weitere Ausführungen",
+                "text": "Das Dienstangebot führt Aufmaß, Reparaturen und Sonderanfertigungen für Kleriker im Waffendienst."
+              }
+            ]
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Dienstleistungen und Maßarbeit",
+          "commentThreadKey": "selfaen-dienste",
+          "guildServicesPage": true,
+          "image": "./assets/selfaen-schmiede/scenes/dienste.webp",
+          "imageWidth": 36,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "imageTall": true,
+          "guildServices": {
+            "title": "Dienstleistungen · Erhalt und Maßarbeit",
+            "introduction": "<p>In der Annahme wird zuerst festgehalten, wie das Stück gebraucht wird. Die Werkstatt vereinbart bei Reparaturen, welche alten Teile bleiben können. Für kirchliche Fassungen, Siegel und Ausrüstung bespricht sie die Vorlage mit dem zuständigen Auftraggeber.</p>",
+            "services": [
+              {
+                "title": "Prüfung und Kostenvoranschlag",
+                "icon": "./assets/selfaen-schmiede/services/pruefung.webp",
+                "description": "<p>Die Werkstatt sieht das Stück bei ruhigem Licht an, prüft belastete Stellen und hält fest, was erhalten werden kann. Der Auftraggeber erhält einen Vorschlag für Arbeit, Preis und Termin.</p>",
+                "clients": "Jede Kundschaft mit mitgebrachtem Stück",
+                "scope": "Eine kurze Prüfung eines einzelnen Werkstücks",
+                "terms": "5 Kupfertaler. Wird bei anschließender Reparatur desselben Stücks angerechnet."
+              },
+              {
+                "title": "Liturgisches Gerät instand setzen",
+                "icon": "./assets/selfaen-schmiede/services/reparatur-liturgie.webp",
+                "description": "<p>Eurig untersucht lockere Leuchterfüße, beschädigte Ösen oder klemmende Deckel. Er stimmt ab, ob er die ursprüngliche Verbindung erhalten oder ein Teil neu anfertigen soll.</p>",
+                "clients": "Kirchen und Kapellen",
+                "scope": "Eine kleine Reparatur an einem zugänglichen Einzelteil",
+                "terms": "Ab 14 Kupfertalern. Neue Kettensätze, Versilberung und Arbeiten an mehreren Stellen nach Angebot."
+              },
+              {
+                "title": "Reliquienfassung nach Maß",
+                "icon": "./assets/selfaen-schmiede/services/reliquienfassung.webp",
+                "description": "<p>Maelion sieht sich eine leere alte Fassung oder die vom Auftraggeber freigegebene Maßvorlage an. Er vereinbart Gehäuse, Auskleidung und Zugriff für die spätere Pflege. Über die Aufnahme des Inhalts entscheidet die Kirche.</p>",
+                "clients": "Kirchen mit bestätigtem Auftrag",
+                "scope": "Aufmaß, Entwurf und Fertigung einer einzelnen Metallfassung",
+                "terms": "25 Kupfertaler für Aufmaß und Entwurf, bei Fertigung angerechnet. Werkpreis nach Größe und Material."
+              },
+              {
+                "title": "Siegelmatrize und Weihezeichen fertigen",
+                "icon": "./assets/selfaen-schmiede/services/siegelarbeit.webp",
+                "description": "<p>Morys überträgt das freigegebene Zeichen auf die Arbeitsfläche. Ein Probeabdruck muss auch nach dem Abnehmen der Matrize sauber lesbar sein. Eirfyd notiert die bestätigte Vorlage für eine spätere Nachbestellung.</p>",
+                "clients": "Bevollmächtigte Auftraggeber für kirchliche Zeichen",
+                "scope": "Entwurf nach Vorlage, einfache Matrize und Probeabdruck",
+                "terms": "Ab 48 Kupfertalern. Mehrteilige Zeichen und zusätzliche Marken nach gesondertem Angebot."
+              },
+              {
+                "title": "Klinge für Kleriker im Waffendienst",
+                "icon": "./assets/selfaen-schmiede/services/klerikerklinge.webp",
+                "description": "<p>Iorwerin bespricht mit der tragenden Person Griff, Ausführung und die passende gewöhnliche Waffengattung. Eine zurückhaltende Gravur am Knauf oder an der Parierstange kann in den Auftrag aufgenommen werden.</p>",
+                "clients": "Kleriker im Waffendienst und ihre Auftraggeber",
+                "scope": "Eine Waffe auf Basis der vereinbarten Standardausführung",
+                "terms": "Basiswaffe nach Güterregister oder Werkstattangebot. Aufmaß und Sonderarbeit werden vor Beginn gesondert berechnet."
+              },
+              {
+                "title": "Harnisch für Kleriker im Waffendienst",
+                "icon": "./assets/selfaen-schmiede/services/klerikerharnisch.webp",
+                "description": "<p>Iorwerin nimmt das Maß über dem vorgesehenen Unterzeug und bestimmt, welche gewöhnliche Rüstung zum Gebrauch passt. Beim nächsten Termin prüft er, ob der Träger sich darin hinknien und wieder aufrichten kann. Die Zier auf Wunsch bleibt flach und schlicht.</p>",
+                "clients": "Kleriker im Waffendienst und ihre Auftraggeber",
+                "scope": "Ein Maßharnisch nach vereinbarter Bauart mit Anproben",
+                "terms": "80 Kupfertaler für die erste Maßarbeit. Bauart, Material, weitere Anproben und Gesamtpreis werden im Auftrag ausgewiesen."
+              },
+              {
+                "title": "Passform, Verschlüsse und Riemen",
+                "icon": "./assets/selfaen-schmiede/services/passform.webp",
+                "description": "<p>Die Werkstatt prüft anhand des vorhandenen Unterzeugs, wo ein Riemen zieht oder eine Kante scheuert. Eine kleine Korrektur lässt sich bei der Abholung gemeinsam überprüfen.</p>",
+                "clients": "Träger vorhandener Rüstungen",
+                "scope": "Anprobe und eine begrenzte Änderung an einer Stelle",
+                "terms": "Ab 12 Kupfertalern. Ersatz größerer Teile und umfassende Anpassungen nach Angebot."
+              },
+              {
+                "title": "Truhen- und Türbeschläge anpassen",
+                "icon": "./assets/selfaen-schmiede/services/beschlaege.webp",
+                "description": "<p>Für eine Truhe, ein Kirchenfach oder eine leichte Tür prüft die Werkstatt Maße und vorhandene Bohrungen. Eirfyd hält fest, welche Maße der Auftraggeber bei einer späteren Ersatzbestellung angeben muss.</p>",
+                "clients": "Stadtbewohner, Kirchen und Handwerksbetriebe",
+                "scope": "Ein kleiner Beschlag nach Muster oder Maß",
+                "terms": "Ab 3 Kupfertalern für die Anpassung. Werkstück und Einbau werden gesondert berechnet."
+              }
+            ],
+            "process": "<p>Eirfyd vermerkt den Zustand, die vereinbarte Arbeit und die Abholung im Auftragsbuch. Bei einer Maßarbeit folgen Aufmaß und Probe. Bei der Übergabe gehen Werkstatt und Auftraggeber die vermerkten Arbeiten gemeinsam durch.</p>",
+            "conditions": "<p>Die Einstiegspreise gelten für den beschriebenen Umfang. Änderungen, zusätzliches Material und Lieferungen werden vorher vereinbart. Zur Annahme von kirchlichen Zeichen und Fassungen gehört die Bestätigung der Vorlage durch den Auftraggeber.</p>",
+            "footer": "Kirchenschmiede Sêlfaen · Gwynthor · Im Dienst der Eneiniog"
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Annahme und Anprobe",
+          "commentThreadKey": "selfaen-annahme",
+          "sessionPage": true,
+          "sessionCast": [
+            "person--haus-selfaen--eirfyd-selfaen",
+            "person--haus-selfaen--maelion-selfaen",
+            "person--haus-selfaen--iorwerin-selfaen"
+          ],
+          "image": "./assets/selfaen-schmiede/scenes/annahme.webp",
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "imageWidth": 38,
+          "sessionIntro": "<p>Auf dem Tresen liegt ein dickes Tuch für mitgebrachte Stücke. Eirfyd schlägt das Auftragsbuch auf. Neben der Tür steht eine kurze Bank, auf der bei einer Anprobe das Unterzeug gewechselt wird. Wer aus einer Kirche kommt, kann Auftrag und Vorlage mit Eirfyd durchgehen.</p>",
+          "sessionHint": "Ein beschädigtes Stück vorlegen, einen Auftrag nachfragen oder zur Anprobe kommen.",
+          "sessionEmptyTitle": "Das Auftragsbuch liegt bereit",
+          "sessionEmptyText": "Eirfyd hat die letzte Abholung ausgestrichen und schaut zur Tür.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Esse und Harnischbank",
+          "commentThreadKey": "selfaen-schmiedewerkstatt",
+          "sessionPage": true,
+          "sessionCast": [
+            "person--haus-selfaen--iorwerin-selfaen",
+            "person--haus-selfaen--eurig-selfaen"
+          ],
+          "image": "./assets/selfaen-schmiede/scenes/schmiedewerkstatt.webp",
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "imageWidth": 38,
+          "sessionIntro": "<p>In der Esse steht das Feuer tief. An der Harnischbank hängt ein Schulterstück neben seinem Riemen. Iorwerin greift nach dem Unterzeug, bevor er den Verschluss prüft. Eurig kann an der Seitentür zeigen, welche beschädigten Metallteile sich mit zur Feinschmiedebank nehmen lassen.</p>",
+          "sessionHint": "Mit Iorwerin über den Gebrauch eines Harnischs reden oder prüfen lassen, welcher alte Beschlag erhalten werden kann.",
+          "sessionEmptyTitle": "Die Werkstatt wartet auf die Sitzprobe",
+          "sessionEmptyText": "Auf der Werkbank liegt Platz für das mitgebrachte Stück frei.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Feinschmiedebank für Kirchenaufträge",
+          "commentThreadKey": "selfaen-ordensarbeit",
+          "sessionPage": true,
+          "sessionCast": [
+            "person--haus-selfaen--maelion-selfaen",
+            "person--haus-selfaen--eurig-selfaen",
+            "person--haus-selfaen--morys-selfaen"
+          ],
+          "image": "./assets/selfaen-schmiede/scenes/ordensarbeit.webp",
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "imageWidth": 38,
+          "sessionIntro": "<p>Das Fenster beleuchtet die saubere Seite der Werkbank. Unter einem Leinentuch liegt eine leere Fassung zur Abnahme. Zwischen Stempeln, Punzen und einem reparierten Leuchter hält Morys ein Stück weiches Wachs für den nächsten Probeabdruck bereit. Eurig legt lose Teile eines alten Scharniers in eine beschriftete Schale.</p>",
+          "sessionHint": "Eine Fassung mit Maelion begutachten, eine Instandsetzung mit Eurig absprechen oder ein bestätigtes Zeichen mit Morys vergleichen.",
+          "sessionEmptyTitle": "Der nächste Probeabdruck ist vorbereitet",
+          "sessionEmptyText": "Das Tuch bleibt über der Fassung, bis die Abnahme beginnt.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        }
+      ]
+    }
+  }
+}

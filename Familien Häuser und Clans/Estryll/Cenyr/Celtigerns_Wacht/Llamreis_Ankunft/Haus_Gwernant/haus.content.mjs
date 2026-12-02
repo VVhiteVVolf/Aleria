@@ -24,7 +24,7 @@ export const HOUSE_CONTENT = {
   territoryId: 'grafschaft-celtigerns-wacht', territoryName: 'Celtigerns Wacht',
   territoryHref: '../Kontinente/Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht/Grafschaft Celtigerns Wacht.html',
   extinct: false, showMotto: false, registerPage: true, prepared: false,
-  contentVersion: '20261106-gwernant-v1', biographySourceRevision: 1,
+  contentVersion: '20261202-gwernant-portraits-v1', biographySourceRevision: 1,
   biographyIntroTitle: 'Über die Familie', biographyHistoryTitle: 'Drei Generationen im örtlichen Handel',
   biographySummary: {
     overview: 'Kleine bürgerliche Leinen- und Kurzwarenhändlerfamilie aus Gwynthor. Idwal Gwernant führt den gemeinsamen Familienladen; sein Bruder Emrys unterstützt Einkauf und Lieferwege. Catrin und Efa arbeiten unter Maelwen Coeddu in der Göttlichen Eleganz und behalten ihre Gwernant-Identität.',

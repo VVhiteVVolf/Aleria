@@ -1,5 +1,9 @@
 // Redaktionelle Quelle für Hausseite und Stammbaum-Bio.
 // Quellenabgleich: diagnostics/celtigerns-house-refresh-2026-10-24/README.md.
+import { klauePerson } from '../../../../../../AleriaAlmanach/modules/rote-klaue/klaue-people.mjs';
+
+const decianPortrait = klauePerson('decian').portrait.replace('./assets/', '../AleriaAlmanach/assets/');
+
 export const HOUSE_CONTENT = {
   "id": "haus-valerus",
   "name": "Haus Valerus",
@@ -113,7 +117,7 @@ export const HOUSE_CONTENT = {
     "familyId": "haus-valerus",
     "name": "Decian Valerus",
     "role": "Gründer · ehemaliger Söldner der Roten Kompanie",
-    "image": "",
+    "image": decianPortrait,
     "detail": "Gründer · ehemaliger Söldner der Roten Kompanie"
   },
   "heads": [
@@ -152,7 +156,7 @@ export const HOUSE_CONTENT = {
       "familyId": "haus-valerus",
       "name": "Decian Valerus",
       "role": "Gründer · ehemaliger Söldner der Roten Kompanie",
-      "image": "",
+      "image": decianPortrait,
       "detail": "Gründer · ehemaliger Söldner der Roten Kompanie",
       "description": "1667–1736. Nach langen Dienstjahren bei der Roten Kompanie gründete Decian 1712 mit seinem angesparten Sold und seiner Pension die Rote Klaue in Gwynthor. Er starb an einer Lebensmittelvergiftung. Einzelne Nachlassforderungen und die abschließende Teilung seines Vermögens sind weiterhin ungeklärt."
     }
@@ -162,7 +166,7 @@ export const HOUSE_CONTENT = {
   ],
   "currentHead": "Lucan und Camilla Valerus",
   "firstHeir": "",
-  "contentVersion": "20261024-housebio-v1",
+  "contentVersion": "20261202-valerus-portraet-v1",
   "omitMilitaryProfile": true,
   "prepared": false,
   "biographyManagedExternally": false,

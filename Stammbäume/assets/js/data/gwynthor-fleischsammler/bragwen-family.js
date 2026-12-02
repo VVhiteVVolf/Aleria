@@ -1,4 +1,5 @@
 import { createFamilyPerson, createMarriage, createParentages } from '../family-record-builders.js';
+import { withGwynthorHouseholdPortraits } from '../gwynthor-household-portrait-upgrade.js';
 import { createGwynthorRuralFamily } from './family-foundation.js';
 import { RURAL_HOUSEHOLD_EXTENSIONS } from './rural-household-extensions.js';
 import { fleischsammlerFamilyLocality } from './localities.mjs';
@@ -10,7 +11,7 @@ const marriage = createMarriage('marriage-owain-eleri-bragwen', ...parents);
 const children = [IESTYN_BRAGWEN.id, 'catrin-bragwen'];
 const other = fleischsammlerFamilyLocality('eiddfer');
 
-export const BRAGWEN_FAMILY = createGwynthorRuralFamily({
+export const BRAGWEN_FAMILY = withGwynthorHouseholdPortraits(createGwynthorRuralFamily({
   slug: 'bragwen', householdMarriageId: marriage.id, focusPersonId: parents[0], continuation: RURAL_HOUSEHOLD_EXTENSIONS.bragwen,
   description: 'Rheunwaith-Brauerfamilie am gemeinsam mit den Eiddfer geführten Brauerhof. Die verschwägerten Betreiber arbeiten mit der Teyrngarch Brauerzunft zusammen und beliefern Gwynthor.',
   people: [
@@ -33,4 +34,4 @@ export const BRAGWEN_FAMILY = createGwynthorRuralFamily({
   connections: [{ name: 'Familie Eiddfer', detail: 'Verschwägerte Mitbetreiber desselben Brauerhofes.' },
     { name: 'Teyrngarch Brauerzunft', detail: 'Kooperationspartner für die Bierproduktion und Versorgung Gwynthors.' }],
   sourceNote: 'Die beiden Betreiberfamilien und der Tod einer Tochter sind Nutzerfestlegungen. Catrins Name und Alter 20 sowie die konkrete verbindende Ehe wurden neu ausgearbeitet.'
-});
+}));

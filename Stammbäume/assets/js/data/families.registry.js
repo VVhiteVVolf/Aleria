@@ -1,4 +1,4 @@
-import { HOUSE_AURDDEN_FAMILY } from './house-aurdden-family.js?v=20261109-aurdden-v1';
+import { HOUSE_AURDDEN_FAMILY } from './house-aurdden-family.js?v=20261202-aurdden-bank-portraits-v1';
 import { HOUSE_FFALS_FAMILY } from './house-ffals-family.js?v=20261109-ffals-real-v1';
 import { HOUSE_GWNIWR_FAMILY } from './house-gwniwr-family.js';
 import { HOUSE_DRAIG_FAMILY } from './house-draig-family.js?v=20261104-lore-fixes-v1';
@@ -67,6 +67,7 @@ import { HOUSE_GWREGYSDU_FAMILY } from './house-gwregysdu-family.js';
 import { HOUSE_BIELLE_FAMILY, HOUSE_DESELE_FAMILY } from './brevanor-desele-bielle-records.js';
 import { HOUSE_LOTHAIRE_FAMILY } from './house-lothaire-family.js';
 import { HOUSE_VALERUS_FAMILY } from './house-valerus-family.js';
+import { HOUSE_SELFAEN_FAMILY } from './house-selfaen-family.js';
 import { GWYNTHOR_SMALL_HOUSEHOLD_FAMILIES } from './gwynthor-small-households.js';
 import { CELTIGERNS_WACHT_SERVICE_FAMILIES } from './celtigerns-wacht-families/family-records.js';
 import { HOUSE_GWLANNOR_BRANCH_BASE, withCenyrFamilyBranches } from './cenyr-family-branches/expansion.js';
@@ -193,6 +194,7 @@ export const FAMILY_REGISTRY = Object.freeze([
   familyRecord({ id: 'haus-caeffyn', title: 'Familie Caeffyn', family: HOUSE_CAEFFYN_FAMILY, type: 'commoner' }),
   familyRecord({ id: 'haus-ruddgraen', title: 'Familie Ruddgraen', family: HOUSE_RUDDGRAEN_FAMILY, type: 'commoner' }),
   familyRecord({ id: 'haus-aurdden', title: 'Familie Aurdden', family: HOUSE_AURDDEN_FAMILY, type: 'commoner' }),
+  familyRecord({ id: HOUSE_SELFAEN_FAMILY.document.id, title: HOUSE_SELFAEN_FAMILY.document.title, family: HOUSE_SELFAEN_FAMILY, type: 'commoner' }),
   familyRecord({ id: 'haus-ffals', title: 'Familie Ffals', family: HOUSE_FFALS_FAMILY, type: 'commoner' }),
   familyRecord({ id: 'gwniwr', title: 'Familie Gwniwr', family: HOUSE_GWNIWR_FAMILY, type: 'commoner' }),
   familyRecord({ id: 'pert', title: 'Familie Pert', family: HOUSE_PERT_FAMILY, type: 'commoner' }),

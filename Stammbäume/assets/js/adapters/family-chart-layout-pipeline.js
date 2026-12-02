@@ -25,13 +25,15 @@ import { updateFamilyChartLayoutBounds } from './family-chart-layout-bounds.js';
 import { applyFamilyChartReferenceSpacing } from './family-chart-reference-spacing.js';
 import { createFamilyChartAppearanceLayout } from './family-chart-appearance-layout.js';
 import { applyFamilyChartBranchCompaction } from './family-chart-branch-compaction.js';
+import { compactFamilyChartGaps } from './family-chart-gap-compaction.js';
+import { alignFamilyChartSerialOrigin } from './family-chart-serial-origin-alignment.js';
 
 /**
  * Owns the order of every post-library layout pass.
  *
  * Concrete partner occurrences are resolved before local alignment. The
- * lineage origin and collision guard follow; label spacing and fit bounds
- * are measured last. This pipeline never changes the genealogical graph.
+ * lineage origin, collision guard and compaction follow. Label spacing and
+ * fit bounds are measured last. This pipeline never changes the genealogical graph.
  */
 export function applyFamilyChartLayoutPipeline({
   tree,
@@ -98,6 +100,14 @@ export function applyFamilyChartLayoutPipeline({
     maximumScale: maximumSpacingScale
   });
   const branchCompaction = applyFamilyChartBranchCompaction({ tree, family: layoutFamily, orientation });
+  const alignedGroups = [
+    ...descendantAlignment.appliedRoutes.map(route => [route.parentPersonIds, [route.childPersonId]]),
+    ...descendantAlignment.appliedChildGroupRoutes.map(route => [route.parentPersonIds, route.childPersonIds]),
+    ...partnerAlignment.partnerOverChildren.map(route => [[route.partnerPersonId], route.childIds]),
+    ...partnerAlignment.centeredPeople.map(route => [[route.centeredPersonId], route.partnerPersonIds || route.spousePersonIds || []])
+  ];
+  const gapCompaction = compactFamilyChartGaps({ tree, orientation, alignedGroups });
+  if (!partnerPlan.lineageOriginRoute) alignFamilyChartSerialOrigin({ tree, family: layoutFamily, orientation });
   const referenceSpacing = applyFamilyChartReferenceSpacing({ tree, family: layoutFamily, orientation });
   const bounds = updateFamilyChartLayoutBounds(tree);
 
@@ -115,6 +125,7 @@ export function applyFamilyChartLayoutPipeline({
     pairPlacement,
     pairCompaction,
     branchCompaction,
+    gapCompaction,
     houseLinkAlignment,
     lineageOriginAlignment,
     bounds,

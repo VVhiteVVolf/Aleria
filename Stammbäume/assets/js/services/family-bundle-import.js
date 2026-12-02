@@ -1,5 +1,6 @@
 import { cloneValue } from '../domain/family-schema.js';
 import { parseFamilyJson } from './family-transfer.js';
+import { loadFamilyBundleZipConstructor } from './family-bundle-zip.js';
 
 export function buildImageRefKey(kind, ownerId) {
   return `${kind}::${ownerId || ''}`;
@@ -97,11 +98,14 @@ export async function importFamilyBundle({
   store,
   assetRepository = null,
   runtime = globalThis,
+  documentRef = globalThis.document,
   notify = () => {}
 }) {
   if (!file) return { uploadedCount: 0, sessionOnlyCount: 0 };
-  const arrayBuffer = await file.arrayBuffer();
-  const { family, images } = await parseFamilyBundleZip(arrayBuffer, { JSZipCtor: runtime.JSZip });
+  const [arrayBuffer, JSZipCtor] = await Promise.all([
+    file.arrayBuffer(), loadFamilyBundleZipConstructor(runtime, documentRef)
+  ]);
+  const { family, images } = await parseFamilyBundleZip(arrayBuffer, { JSZipCtor });
 
   const resolvedByKey = new Map();
   let uploadedCount = 0;

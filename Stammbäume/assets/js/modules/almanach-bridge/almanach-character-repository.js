@@ -1,21 +1,24 @@
-import {
-  collection,
-  doc,
-  getDocs,
-  orderBy,
-  query,
-  updateDoc
-} from 'https://www.gstatic.com/firebasejs/12.15.0/firebase-firestore.js';
+import { readFirebaseRuntimeOptions } from '../firebase-platform/firebase-config.js';
+
+const loadFirestore = () => import('https://www.gstatic.com/firebasejs/12.15.0/firebase-firestore.js');
 
 export function createAlmanachCharacterRepository(firebaseClient) {
+  let defaultClient;
+
   async function database() {
-    const services = await firebaseClient.initialize();
+    if (!firebaseClient && readFirebaseRuntimeOptions().enabled) {
+      defaultClient ||= import('../firebase-platform/firebase-client.js')
+        .then(({ createFirebaseClient }) => createFirebaseClient());
+    }
+    const client = firebaseClient || await defaultClient;
+    const services = await client?.initialize();
     if (!services?.almanachDb) throw new Error('Die Almanach-Datenbank ist in dieser Umgebung nicht verfügbar.');
     return services.almanachDb;
   }
 
   async function loadCharacters() {
     const almanachDb = await database();
+    const { collection, getDocs, orderBy, query } = await loadFirestore();
     const snapshot = await getDocs(query(collection(almanachDb, 'characters'), orderBy('name', 'asc')));
     return snapshot.docs.map(item => Object.freeze({ id: item.id, ...item.data() }));
   }
@@ -27,6 +30,7 @@ export function createAlmanachCharacterRepository(firebaseClient) {
       throw new Error('Charakter und Personen-ID werden für die Verknüpfung benötigt.');
     }
     const almanachDb = await database();
+    const { doc, updateDoc } = await loadFirestore();
     await updateDoc(doc(almanachDb, 'characters', safeCharacterId), {
       'identity.worldPersonId': safeWorldPersonId,
       'genealogy.worldPersonId': safeWorldPersonId,

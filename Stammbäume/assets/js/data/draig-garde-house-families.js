@@ -4,6 +4,7 @@ import { GWYNTHOR_COMMONER_HOUSE_PROFILES } from './celtigerns-wacht-house-profi
 import { TAL_DER_MILANE_HOUSE_EMBLEMS, TAL_DER_MILANE_HOUSE_PROFILES } from './tal-der-milane-house-profiles.js';
 import { DRAIG_GARDE_PEOPLE_BY_ID as people, DRAIG_GARDE_EURGAIN_PARENTAGE } from './draig-garde-people.js';
 import { BRANDYDDYN_LINE } from './gwynthor-warrior-families/brandyddyn.js';
+import { withWarriorFamilyPortraits } from './gwynthor-warrior-families/portraits.js';
 import { expandWarriorFamily, extendBrandyddynHousehold } from './gwynthor-warrior-families/family-expansion.js';
 import { OTHER_WARRIOR_FAMILY_LINES } from './gwynthor-warrior-families/other-lines.js';
 
@@ -144,9 +145,10 @@ export const DRAIG_GARDE_COMMONER_HOUSE_FAMILIES = Object.freeze(
       roots: record.members.filter(id => id !== 'eurgain-brandyddyn'),
       members: brandyddyn ? [...record.members, 'ysabel-bronnor'] : record.members
     });
-    return brandyddyn
+    const family = brandyddyn
       ? expandWarriorFamily(extendBrandyddynHousehold(base, { incomingYsabel: true }), record, BRANDYDDYN_LINE)
       : expandWarriorFamily(base, record, OTHER_WARRIOR_FAMILY_LINES[record.slug]);
+    return withWarriorFamilyPortraits(family);
   })
 );
 

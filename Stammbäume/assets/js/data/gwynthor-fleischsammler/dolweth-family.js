@@ -1,4 +1,5 @@
 import { createFamilyPerson, createMarriage, createParentages } from '../family-record-builders.js';
+import { withGwynthorHouseholdPortraits } from '../gwynthor-household-portrait-upgrade.js';
 import { createGwynthorRuralFamily } from './family-foundation.js';
 import { RURAL_HOUSEHOLD_EXTENSIONS } from './rural-household-extensions.js';
 
@@ -7,7 +8,7 @@ const parents = ['aled-dolweth', 'sioned-spouse-dolweth'];
 const marriage = createMarriage('marriage-aled-sioned-dolweth', ...parents);
 const children = ['lleian-dolweth', 'peredur-dolweth'];
 
-export const DOLWETH_FAMILY = createGwynthorRuralFamily({
+export const DOLWETH_FAMILY = withGwynthorHouseholdPortraits(createGwynthorRuralFamily({
   slug: 'dolweth', householdMarriageId: marriage.id, focusPersonId: parents[0], continuation: RURAL_HOUSEHOLD_EXTENSIONS.dolweth,
   description: 'Kleine Rheunwaith-Familie auf der Dolweth-Kate mit bescheidenem Viehbestand. Sie trauert um ihre achtzehnjährige Tochter Lleian, die vor wenigen Tagen ermordet wurde.',
   people: [
@@ -25,4 +26,4 @@ export const DOLWETH_FAMILY = createGwynthorRuralFamily({
   historyText: '<p>Aled und Sioned leben mit ihrem Sohn Peredur in tiefer Trauer. Ihre Tochter Lleian wurde achtzehn Jahre alt. Vor wenigen Tagen wurde sie Opfer des Fleischsammlers. Die Familie hat den Verlust noch nicht verarbeitet.</p>',
   works: ['Versorgung weniger eigener Tiere.', 'Kleine Überschüsse für die Umgebung.', 'Weiterführen des Haushalts trotz des frischen Verlusts.'],
   sourceNote: 'Lleians Alter und der wenige Tage zurückliegende Tod sind Nutzerfestlegungen; Name und übriger Haushalt wurden neu ausgearbeitet.'
-});
+}));

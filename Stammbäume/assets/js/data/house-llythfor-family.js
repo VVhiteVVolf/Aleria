@@ -1,6 +1,7 @@
 import { createFounderTimeJumpPlaceholderHouseFamily } from './blank-house-family-factory.js';
 import { createFamilyPerson, createMarriage, createParentages } from './family-record-builders.js';
 import { createHouseProfileFromFolderPath } from '../domain/house-profile.js';
+import { withGwynthorHouseholdPortraits } from './gwynthor-household-portrait-upgrade.js';
 import { createLlythforPerson, createLlythforPenruddMarriage } from './llythfor-penrudd-marriage.js';
 import { TROETZLI_PEOPLE, LLYTHFOR_EMBLEM, LLYTHFOR_MARRIAGE_ID } from '../../../../AleriaAlmanach/modules/gwynthor-troetzli/troetzli-household.mjs';
 import { LLYTHFOR_RELATIVES, LLYTHFOR_PARENTS_MARRIAGE_ID, LLYTHFOR_BROTHER_MARRIAGE_ID } from '../../../../AleriaAlmanach/modules/gwynthor-troetzli/llythfor-relatives.mjs';
@@ -41,7 +42,7 @@ function relativePerson(key, person) {
   });
 }
 
-export const HOUSE_LLYTHFOR_FAMILY = Object.freeze({
+export const HOUSE_LLYTHFOR_FAMILY = withGwynthorHouseholdPortraits({
   ...base,
   houses: [...base.houses.map(house => ({ ...house, extensions: {
     registryManagedFields: ['emblem'], registryManagedFieldRevisions: { emblem: 6 },

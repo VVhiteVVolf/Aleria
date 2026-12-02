@@ -22,7 +22,6 @@
         "Cenyr",
         "Celtigerns Wacht",
         "Llamreis Ankunft",
-        "Bürgerliche",
         "Gwynthor"
       ],
       "regionEmblems": {
@@ -92,7 +91,7 @@
       "status": "dead",
       "birth": "1667",
       "death": "1736",
-      "portrait": "",
+      "portrait": "../AleriaAlmanach/assets/rote-klaue/portraits/decian-v1.webp",
       "portraitPlaceholder": "auto",
       "houseId": "house-valerus",
       "familyRole": "head",
@@ -114,7 +113,13 @@
         "registryManagedExtensionFields": [
           "appearance",
           "twinGroupId"
-        ]
+        ],
+        "registryManagedFieldRevisions": {
+          "portrait": 3
+        },
+        "registryManagedFieldFillOnlyRevisions": {
+          "portrait": 3
+        }
       }
     },
     {
@@ -417,8 +422,18 @@
     "blankFamily": false,
     "preparedTimeJump": true,
     "pendingDescendantReview": false,
-    "sourceRevision": 1,
+    "sourceRevision": 3,
     "chartLayoutPolicy": "strict-v1",
+    "registryManagedEntitySourceRevision": 1,
+    "registryManagedHouseProfileFields": [
+      "folderPath"
+    ],
+    "registryManagedHouseProfileFieldRevisions": {
+      "folderPath": 2
+    },
+    "registryManagedRecordFields": [
+      "folderPath"
+    ],
     "sourceNote": "Ausarbeitung vom 21.10.2026. Unbekannte Gründer → Hausknoten → ein serieller Zeitsprung → Decian und Severina → die Zwillinge. Camilla ist unverheiratet; nur Lucan hat eine Gemahlin. Keine Kinder oder weiteren Geschwister angelegt. Decian starb an Lebensmittelvergiftung; daraus folgt keine bestätigte Mordgeschichte. Die Erbteilung bleibt ungeklärt, die gemeinsame Betriebsführung der Zwillinge besteht dennoch. Aerwen trägt vorerst nur ihren Vornamen; ihr Herkunftshaus in Aberon bleibt offen."
   }
 }

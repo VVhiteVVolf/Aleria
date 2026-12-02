@@ -2,7 +2,7 @@ import {
   FAMILY_REGISTRY,
   getRegisteredFamily,
   RETIRED_FAMILY_IDS
-} from '../data/families.registry.js?v=20261104-content-lore-v1';
+} from '../data/families.registry.js?v=20261202-gwynthor-v1';
 import { normalizeFamily } from '../domain/family-schema.js';
 import { createHouseProfileFromFolderPath } from '../domain/house-profile.js';
 import {
@@ -84,7 +84,7 @@ export function listFamilyRecords(storage = globalThis.localStorage) {
 export function loadFamilyById(familyId, storage = globalThis.localStorage) {
   const normalizedId = normalizeFamilyId(familyId);
   if (RETIRED_FAMILY_IDS.includes(normalizedId)) return null;
-  const local = loadSavedFamilyRecords(storage).find(record => record.id === normalizedId);
+  const [local] = loadSavedFamilyRecords(storage, { familyId: normalizedId });
   const registered = getRegisteredFamily(normalizedId);
   return resolveFamilyRecord(registered, local);
 }

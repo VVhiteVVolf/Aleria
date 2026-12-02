@@ -130,13 +130,13 @@ window.HAEUSER_DATA = {
       "format": "square"
     },
     "hof-heads-1": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-caelrith/rhydwald-caelrith-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-caelrith&mode=view&person=rhydwald-caelrith",
       "alt": "Rhydwald Caelrith",
       "format": "portrait"
     },
     "hof-heirs-1": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-caelrith/gwerddren-caelrith-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-caelrith&mode=view&person=gwerddren-caelrith",
       "alt": "Gwerddren Caelrith",
       "format": "portrait"
@@ -166,15 +166,135 @@ window.HAEUSER_DATA = {
       "format": "portrait"
     },
     "haus-figur-4": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-caelrith/tegwern-caelrith-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-caelrith&mode=view&person=tegwern-caelrith",
+      "alt": "Tegwern Caelrith",
+      "format": "portrait"
+    },
+    "haus-figur-5": {
+      "src": "../Stammbäume/assets/images/portraits/haus-caelrith/rhydwald-caelrith-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-caelrith&mode=view&person=rhydwald-caelrith",
       "alt": "Rhydwald Caelrith",
       "format": "portrait"
     },
-    "haus-figur-5": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+    "haus-figur-6": {
+      "src": "../Stammbäume/assets/images/portraits/haus-caelrith/gwaenarr-caelrith-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-caelrith&mode=view&person=gwaenarr-caelrith",
+      "alt": "Gwaenarr Caelrith",
+      "format": "portrait"
+    },
+    "haus-figur-7": {
+      "src": "../Stammbäume/assets/images/portraits/haus-caelrith/meinwyra-caelrith-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-caelrith&mode=view&person=meinwyra-caelrith",
+      "alt": "Meinwyra Caelrith",
+      "format": "portrait"
+    },
+    "haus-figur-8": {
+      "src": "../Stammbäume/assets/images/portraits/haus-caelrith/dyfranwen-caelrith-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-caelrith&mode=view&person=dyfranwen-caelrith",
+      "alt": "Dyfranwen Caelrith",
+      "format": "portrait"
+    },
+    "haus-figur-9": {
+      "src": "../Stammbäume/assets/images/portraits/haus-caelrith/gwerddren-caelrith-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-caelrith&mode=view&person=gwerddren-caelrith",
       "alt": "Gwerddren Caelrith",
+      "format": "portrait"
+    },
+    "haus-figur-10": {
+      "src": "../Stammbäume/assets/images/portraits/haus-caelrith/mellgair-caelrith-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-caelrith&mode=view&person=mellgair-caelrith",
+      "alt": "Mellgair Caelrith",
+      "format": "portrait"
+    },
+    "haus-figur-11": {
+      "src": "../Stammbäume/assets/images/portraits/haus-caelrith/aelhelyg-caelrith-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-caelrith&mode=view&person=aelhelyg-caelrith",
+      "alt": "Aelhelyg Caelrith",
+      "format": "portrait"
+    },
+    "haus-figur-12": {
+      "src": "../Stammbäume/assets/images/portraits/haus-caelrith/telyna-caelrith-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-caelrith&mode=view&person=telyna-caelrith",
+      "alt": "Telyna Caelrith",
+      "format": "portrait"
+    },
+    "haus-figur-13": {
+      "src": "../Stammbäume/assets/images/portraits/haus-caelrith/gwyndral-caelrith-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-caelrith&mode=view&person=gwyndral-caelrith",
+      "alt": "Gwyndral Caelrith",
+      "format": "portrait"
+    },
+    "haus-figur-14": {
+      "src": "../Stammbäume/assets/images/portraits/haus-caelrith/ffioneth-caelrith-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-caelrith&mode=view&person=ffioneth-caelrith",
+      "alt": "Ffioneth Caelrith",
+      "format": "portrait"
+    },
+    "haus-figur-15": {
+      "src": "../Stammbäume/assets/images/portraits/haus-caelrith/caegryn-caelrith-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-caelrith&mode=view&person=caegryn-caelrith",
+      "alt": "Caegryn Caelrith",
+      "format": "portrait"
+    },
+    "haus-figur-16": {
+      "src": "../Stammbäume/assets/images/portraits/haus-caelrith/maelorin-caelrith-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-caelrith&mode=view&person=maelorin-caelrith",
+      "alt": "Maelorin Caelrith",
+      "format": "portrait"
+    },
+    "haus-figur-17": {
+      "src": "../Stammbäume/assets/images/portraits/haus-caelrith/cyror-caelrith-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-caelrith&mode=view&person=cyror-caelrith",
+      "alt": "Cyror Caelrith",
+      "format": "portrait"
+    },
+    "haus-figur-18": {
+      "src": "../Stammbäume/assets/images/portraits/haus-caelrith/hefynog-caelrith-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-caelrith&mode=view&person=hefynog-caelrith",
+      "alt": "Hefynog Caelrith",
+      "format": "portrait"
+    },
+    "haus-figur-19": {
+      "src": "../Stammbäume/assets/images/portraits/haus-caelrith/oenys-caelrith-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-caelrith&mode=view&person=oenys-caelrith",
+      "alt": "Oenys Caelrith",
+      "format": "portrait"
+    },
+    "haus-figur-20": {
+      "src": "../Stammbäume/assets/images/portraits/haus-caelrith/celywen-caelrith-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-caelrith&mode=view&person=celywen-caelrith",
+      "alt": "Celywen Caelrith",
+      "format": "portrait"
+    },
+    "haus-figur-21": {
+      "src": "../Stammbäume/assets/images/portraits/haus-caelrith/iardd-caelrith-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-caelrith&mode=view&person=iardd-caelrith",
+      "alt": "Iardd Caelrith",
+      "format": "portrait"
+    },
+    "haus-figur-22": {
+      "src": "../Stammbäume/assets/images/portraits/haus-caelrith/heleddren-caelrith-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-caelrith&mode=view&person=heleddren-caelrith",
+      "alt": "Heleddren Caelrith",
+      "format": "portrait"
+    },
+    "haus-figur-23": {
+      "src": "../Stammbäume/assets/images/portraits/haus-caelrith/maelhefin-caelrith-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-caelrith&mode=view&person=maelhefin-caelrith",
+      "alt": "Maelhefin Caelrith",
+      "format": "portrait"
+    },
+    "haus-figur-24": {
+      "src": "../Stammbäume/assets/images/portraits/haus-caelrith/lleirdis-caelrith-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-caelrith&mode=view&person=lleirdis-caelrith",
+      "alt": "Lleirdis Caelrith",
+      "format": "portrait"
+    },
+    "haus-figur-25": {
+      "src": "../Stammbäume/assets/images/portraits/haus-caelrith/durnhal-caelrith-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-caelrith&mode=view&person=durnhal-caelrith",
+      "alt": "Durnhal Caelrith",
       "format": "portrait"
     }
   },
@@ -250,17 +370,157 @@ window.HAEUSER_DATA = {
       },
       {
         "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Tegwern Caelrith",
+        "description": "",
+        "imageKey": "haus-figur-4"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
         "role": "Oberhaupt",
         "name": "Rhydwald Caelrith",
         "description": "",
-        "imageKey": "haus-figur-4"
+        "imageKey": "haus-figur-5"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Gwaenarr Caelrith",
+        "description": "",
+        "imageKey": "haus-figur-6"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Meinwyra Caelrith",
+        "description": "",
+        "imageKey": "haus-figur-7"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Dyfranwen Caelrith",
+        "description": "",
+        "imageKey": "haus-figur-8"
       },
       {
         "group": "Namentlich bekannte Angehörige",
         "role": "Erbe",
         "name": "Gwerddren Caelrith",
         "description": "",
-        "imageKey": "haus-figur-5"
+        "imageKey": "haus-figur-9"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Mellgair Caelrith",
+        "description": "",
+        "imageKey": "haus-figur-10"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Aelhelyg Caelrith",
+        "description": "",
+        "imageKey": "haus-figur-11"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Telyna Caelrith",
+        "description": "",
+        "imageKey": "haus-figur-12"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Gwyndral Caelrith",
+        "description": "",
+        "imageKey": "haus-figur-13"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Ffioneth Caelrith",
+        "description": "",
+        "imageKey": "haus-figur-14"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Caegryn Caelrith",
+        "description": "",
+        "imageKey": "haus-figur-15"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Maelorin Caelrith",
+        "description": "",
+        "imageKey": "haus-figur-16"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Cyror Caelrith",
+        "description": "",
+        "imageKey": "haus-figur-17"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Hefynog Caelrith",
+        "description": "",
+        "imageKey": "haus-figur-18"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Oenys Caelrith",
+        "description": "",
+        "imageKey": "haus-figur-19"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Celywen Caelrith",
+        "description": "",
+        "imageKey": "haus-figur-20"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Iardd Caelrith",
+        "description": "",
+        "imageKey": "haus-figur-21"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Heleddren Caelrith",
+        "description": "",
+        "imageKey": "haus-figur-22"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Maelhefin Caelrith",
+        "description": "",
+        "imageKey": "haus-figur-23"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Lleirdis Caelrith",
+        "description": "",
+        "imageKey": "haus-figur-24"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Durnhal Caelrith",
+        "description": "",
+        "imageKey": "haus-figur-25"
       }
     ],
     "mobileLayout": "stacked"

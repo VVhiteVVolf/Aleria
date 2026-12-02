@@ -99,7 +99,9 @@ function createChartHouseIndex(family, options) {
 
   return new Map([...referencedHouseIds].map(houseId => {
     const localHouse = localHouseById.get(houseId);
-    const registeredHouse = options.resolveHouse?.(houseId);
+    const registeredHouse = localHouse?.name && localHouse?.emblem
+      ? null
+      : options.resolveHouse?.(houseId);
     const emblem = localHouse?.emblem
       || registeredHouse?.emblem
       || options.resolveHouseEmblem?.(houseId)

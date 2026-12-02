@@ -1,3 +1,7 @@
+import { loadWorkspaceScript } from './workspace-script-loader.js';
+
+const PNG_RENDERER = new URL('../../../vendor/html2canvas/1.4.1/html2canvas.min.js', import.meta.url);
+
 function safeFileName(value) {
   return String(value || 'stammbaum')
     .toLocaleLowerCase('de')
@@ -17,7 +21,8 @@ export async function exportChartAsPng({
   documentRef = document
 }) {
   if (typeof runtime.html2canvas !== 'function') {
-    throw new Error('Der PNG-Renderer ist nicht verfügbar.');
+    await loadWorkspaceScript(PNG_RENDERER, documentRef);
+    if (typeof runtime.html2canvas !== 'function') throw new Error('Der PNG-Renderer ist nicht verfügbar.');
   }
   fitChart?.();
   await documentRef.fonts?.ready;

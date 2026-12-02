@@ -2,6 +2,8 @@ import { FAMILY_CHART_CARD_LAYOUT } from './family-chart-card-renderer.js';
 import {
   FAMILY_CHART_CARD_GAP,
   cardRectangle,
+  cardStepForAxis,
+  collectForbiddenCrossAxisShifts,
   findCollisionFreeGroupShift,
   rectanglesOverlap,
   shiftNodeAlongCrossAxis
@@ -62,7 +64,7 @@ function comparePriority(first, second) {
     || first.priority[1] - second.priority[1];
 }
 
-function localCollisionResolution(nodes, family, graph, collision, axis) {
+function localCollisionResolution(nodes, family, graph, collision, axis, minimumGap) {
   const firstId = collision.firstId;
   const secondId = collision.secondId;
   const branchCandidates = [
@@ -101,23 +103,27 @@ function localCollisionResolution(nodes, family, graph, collision, axis) {
 
   for (const candidate of candidates) {
     const movingNodeSet = new Set(candidate.movingNodes);
+    const movesFirst = movingNodeSet.has(collision.first);
+    if (movesFirst === movingNodeSet.has(collision.second)) continue;
     const stationaryNodes = nodes.filter(node => !movingNodeSet.has(node));
-    const collisionPartner = candidate.movingNodes.includes(collision.first)
-      ? collision.second
-      : collision.first;
-    if (movingNodeSet.has(collisionPartner)) continue;
-    const movingCoordinate = Number(candidate.movingNodes[0]?.[axis]);
-    const partnerCoordinate = Number(collisionPartner?.[axis]);
-    const preferredDirection = Number.isFinite(movingCoordinate) && Number.isFinite(partnerCoordinate)
-      ? (movingCoordinate <= partnerCoordinate ? -1 : 1)
-      : 0;
-    const delta = findCollisionFreeGroupShift(
-      candidate.movingNodes,
-      stationaryNodes,
-      axis,
-      { preferredDirection }
-    );
-    if (!Number.isFinite(delta) || delta === 0) continue;
+    const [movingCard, collisionPartner] = movesFirst
+      ? [collision.first, collision.second]
+      : [collision.second, collision.first];
+    const forbidden = collectForbiddenCrossAxisShifts(candidate.movingNodes, stationaryNodes, axis, minimumGap);
+    const interval = forbidden.find(([left, right]) => left < 0 && right > 0);
+    if (!interval) continue;
+    const [left, right] = interval;
+    const direction = movingCard[axis] <= collisionPartner[axis] ? -1 : 1;
+    const nearest = -left === right ? (direction < 0 ? left : right) : (-left < right ? left : right);
+    // Keep established slot spacing if it already fits within one card step
+    // of the precise result. Use the tighter slot for larger detours or when
+    // the regular slot search leaves an unresolved collision.
+    const regular = findCollisionFreeGroupShift(candidate.movingNodes, stationaryNodes, axis, {
+      preferredDirection: candidate.movingNodes[0][axis] <= collisionPartner[axis] ? -1 : 1
+    });
+    const regularFits = regular && Math.abs(regular) - Math.abs(nearest) < cardStepForAxis(axis)
+      && !forbidden.some(([start, end]) => start < regular && regular < end);
+    const delta = regularFits ? regular : nearest;
     return { ...candidate, delta, collision };
   }
   return null;
@@ -135,7 +141,7 @@ function resolveLocalBranchCollisions(nodes, family, axis, minimumGap) {
     // pixels. That must not stop repairs of actual overlaps elsewhere.
     let selected = null;
     for (const collision of collisions) {
-      selected = localCollisionResolution(nodes, family, graph, collision, axis);
+      selected = localCollisionResolution(nodes, family, graph, collision, axis, minimumGap);
       if (selected) break;
     }
     if (!selected) break;

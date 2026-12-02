@@ -132,6 +132,60 @@ window.HAEUSER_DATA = {
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-llythfor&mode=view&person=cynddelw-llythfor",
       "alt": "Cynddelw Llythfor",
       "format": "portrait"
+    },
+    "haus-figur-1": {
+      "src": "../Stammbäume/assets/images/portraits/haus-llythfor/gwyddno-llythfor-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-llythfor&mode=view&person=gwyddno-llythfor",
+      "alt": "Gwyddno Llythfor",
+      "format": "portrait"
+    },
+    "haus-figur-2": {
+      "src": "../Stammbäume/assets/images/portraits/haus-llythfor/gwenddydd-spouse-llythfor-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-llythfor&mode=view&person=gwenddydd-spouse-llythfor",
+      "alt": "Gwenddydd",
+      "format": "portrait"
+    },
+    "haus-figur-3": {
+      "src": "../Stammbäume/assets/images/portraits/haus-llythfor/edern-llythfor-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-llythfor&mode=view&person=edern-llythfor",
+      "alt": "Edern Llythfor",
+      "format": "portrait"
+    },
+    "haus-figur-4": {
+      "src": "../Stammbäume/assets/images/portraits/haus-llythfor/efrddyl-spouse-llythfor-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-llythfor&mode=view&person=efrddyl-spouse-llythfor",
+      "alt": "Efrddyl",
+      "format": "portrait"
+    },
+    "haus-figur-5": {
+      "src": "../Stammbäume/assets/images/portraits/haus-llythfor/lliwen-llythfor-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-llythfor&mode=view&person=lliwen-llythfor",
+      "alt": "Lliwen Llythfor",
+      "format": "portrait"
+    },
+    "haus-figur-6": {
+      "src": "../Stammbäume/assets/images/portraits/haus-llythfor/gwrhyr-llythfor-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-llythfor&mode=view&person=gwrhyr-llythfor",
+      "alt": "Gwrhyr Llythfor",
+      "format": "portrait"
+    },
+    "haus-figur-7": {
+      "src": "../Stammbäume/../AleriaAlmanach/assets/gwynthor-troetzli/portraits/cynddelw-llythfor.png",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-llythfor&mode=view&person=cynddelw-llythfor",
+      "alt": "Cynddelw Llythfor",
+      "format": "portrait"
+    },
+    "haus-figur-8": {
+      "src": "../Stammbäume/../AleriaAlmanach/assets/gwynthor-troetzli/portraits/esyllt-penrudd.png",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-llythfor&mode=view&person=esyllt-penrudd",
+      "alt": "Esyllt Penrudd",
+      "format": "portrait"
+    },
+    "haus-figur-9": {
+      "src": "../Stammbäume/../AleriaAlmanach/assets/gwynthor-troetzli/portraits/eirlys-llythfor.png",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-llythfor&mode=view&person=eirlys-llythfor",
+      "alt": "Eirlys Llythfor",
+      "format": "portrait"
     }
   },
   "court": {
@@ -156,7 +210,72 @@ window.HAEUSER_DATA = {
   "figures": {
     "heading": "11. Historische Figuren",
     "tableTitle": "Historische Persönlichkeiten",
-    "entries": []
+    "entries": [
+      {
+        "group": "Historische Persönlichkeiten",
+        "role": "Schuhflicker im Ruhestand · Cynddelws Vater",
+        "name": "Gwyddno Llythfor",
+        "description": "Geboren 1670",
+        "imageKey": "haus-figur-1"
+      },
+      {
+        "group": "Historische Persönlichkeiten",
+        "role": "Cynddelws Mutter · früher Wäscherin",
+        "name": "Gwenddydd",
+        "description": "Geboren 1672",
+        "imageKey": "haus-figur-2"
+      },
+      {
+        "group": "Historische Persönlichkeiten",
+        "role": "Schuhflicker · Cynddelws älterer Bruder",
+        "name": "Edern Llythfor",
+        "description": "Geboren 1695",
+        "imageKey": "haus-figur-3"
+      },
+      {
+        "group": "Historische Persönlichkeiten",
+        "role": "Wäscherin · Ederns Frau",
+        "name": "Efrddyl",
+        "description": "Geboren 1697",
+        "imageKey": "haus-figur-4"
+      },
+      {
+        "group": "Historische Persönlichkeiten",
+        "role": "Näherin · Cynddelws jüngere Schwester",
+        "name": "Lliwen Llythfor",
+        "description": "Geboren 1703",
+        "imageKey": "haus-figur-5"
+      },
+      {
+        "group": "Historische Persönlichkeiten",
+        "role": "Lernt das Schuhflicken · Cynddelws Neffe",
+        "name": "Gwrhyr Llythfor",
+        "description": "Geboren 1722",
+        "imageKey": "haus-figur-6"
+      },
+      {
+        "group": "Historische Persönlichkeiten",
+        "role": "Berichterstatter bei Celtigerns Echo",
+        "name": "Cynddelw Llythfor",
+        "description": "Geboren 1698",
+        "imageKey": "haus-figur-7"
+      },
+      {
+        "group": "Historische Persönlichkeiten",
+        "role": "Jüngste Tochter Tudurs · lebt in Gwynthor",
+        "name": "Esyllt Penrudd",
+        "description": "Geboren 1706",
+        "imageKey": "haus-figur-8"
+      },
+      {
+        "group": "Historische Persönlichkeiten",
+        "role": "Tochter Cynddelws und Esyllts",
+        "name": "Eirlys Llythfor",
+        "description": "Geboren 1730",
+        "imageKey": "haus-figur-9"
+      }
+    ],
+    "mobileLayout": "stacked"
   },
   "familyTreeEmbed": {
     "src": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-llythfor&mode=view",

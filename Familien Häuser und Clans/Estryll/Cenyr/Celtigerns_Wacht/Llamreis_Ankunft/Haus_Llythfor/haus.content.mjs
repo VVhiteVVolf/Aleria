@@ -1,4 +1,15 @@
 // Current curated house source. Genealogy remains in its existing family record.
+import { HOUSE_LLYTHFOR_FAMILY } from '../../../../../../Stammbäume/assets/js/data/house-llythfor-family.js';
+import { buildFamilyPersonDisplayName } from '../../../../../../js/world-identity/family-person-names.js';
+
+const family = HOUSE_LLYTHFOR_FAMILY;
+const figures = family.persons.filter(person => person.portrait).map(person => ({
+  id: person.id, familyId: family.document.id,
+  name: buildFamilyPersonDisplayName(family, person), role: person.title,
+  image: `../Stammbäume/${person.portrait}`,
+  description: [person.birth && `Geboren ${person.birth}`, person.death && `Gestorben ${person.death}`].filter(Boolean).join(' · ')
+}));
+
 export const HOUSE_CONTENT = {
   "id": "haus-llythfor",
   "name": "Haus Llythfor",
@@ -14,7 +25,7 @@ export const HOUSE_CONTENT = {
   "showMotto": false,
   "registerPage": true,
   "prepared": false,
-  "contentVersion": "20261103-cenyr-editorial-v2",
+  "contentVersion": "20261202-llythfor-portraets-v1",
   "biographyManagedExternally": false,
   "biographySourceRevision": 8,
   "biographyPreviousDefaultFingerprints": [
@@ -136,7 +147,8 @@ export const HOUSE_CONTENT = {
   "heirs": [],
   "offices": [],
   "figuresTitle": "Historische Persönlichkeiten",
-  "figures": [],
+  "figuresMobileLayout": "stacked",
+  "figures": figures,
   "trivia": [],
   "currentHead": "",
   "firstHeir": "",

@@ -19,10 +19,53 @@ import { changeFamilyChartZoom } from '../assets/js/adapters/family-chart-zoom.j
 import { updateFamilyChartLayoutBounds } from '../assets/js/adapters/family-chart-layout-bounds.js';
 import { applyFamilyChartSpacingGuard } from '../assets/js/adapters/family-chart-spacing-guard.js';
 import { applyFamilyChartReferenceSpacing } from '../assets/js/adapters/family-chart-reference-spacing.js';
+import { toFamilyChartData } from '../assets/js/adapters/family-chart-adapter.js';
+import { loadWorkspaceScript } from '../assets/js/services/workspace-script-loader.js';
 
 function pair(first, second, options = {}) {
   return { firstId: 'a', secondId: 'b', first, second, type: 'affair', ...options };
 }
+
+test('Hausdetails lösen Registerabfragen nur bei fehlendem Namen oder Wappen aus', () => {
+  const lookedUp = [];
+  const chart = toFamilyChartData({
+    persons: [{ id: 'a', name: 'Alwen', houseId: 'local' }, { id: 'b', name: 'Bera', houseId: 'incomplete' }],
+    houses: [
+      { id: 'local', name: 'Lokales Haus', emblem: 'local.webp' },
+      { id: 'incomplete', name: 'Anderes Haus' }
+    ]
+  }, { resolveHouse(id) {
+    lookedUp.push(id);
+    return { name: 'Registername', emblem: 'registry.webp' };
+  } });
+  assert.deepEqual(lookedUp, ['incomplete']);
+  const cards = new Map(chart.data.map(card => [card.id, card.data]));
+  assert.equal(cards.get('a').house, 'Lokales Haus');
+  assert.equal(cards.get('b').house, 'Anderes Haus');
+  assert.equal(cards.get('b').crest, 'registry.webp');
+});
+
+test('Optionale Werkzeuge teilen einen Scriptdownload und können nach einem Fehler neu laden', async () => {
+  const scripts = [];
+  const documentRef = {
+    head: { appendChild: script => scripts.push(script) },
+    createElement() {
+      return Object.assign(new EventTarget(), { remove() { this.removed = true; } });
+    }
+  };
+  const source = '/test-only.js';
+  const first = loadWorkspaceScript(source, documentRef);
+  assert.equal(loadWorkspaceScript(source, documentRef), first);
+  assert.equal(scripts.length, 1);
+  scripts[0].dispatchEvent(new Event('error'));
+  await assert.rejects(first, /erneut versuchen/);
+  assert.equal(scripts[0].removed, true);
+  const second = loadWorkspaceScript(source, documentRef);
+  assert.equal(scripts.length, 2);
+  scripts[1].dispatchEvent(new Event('load'));
+  await second;
+  assert.equal(loadWorkspaceScript(source, documentRef), second);
+});
 
 test('Fernbeziehungen erhalten genau zwei benannte Verweise und behalten die Personen-IDs', () => {
   const partnership = pair({ x: 0, y: 0 }, { x: 2300, y: 0 }, { firstName: 'Vater', secondName: 'Mutter' });

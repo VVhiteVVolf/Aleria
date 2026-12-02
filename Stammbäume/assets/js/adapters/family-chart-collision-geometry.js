@@ -1,6 +1,7 @@
 import { FAMILY_CHART_CARD_LAYOUT } from './family-chart-card-renderer.js';
 
 export const FAMILY_CHART_CARD_GAP = 32;
+const GEOMETRY_EPSILON = 1e-7;
 
 export function shiftNodeAlongCrossAxis(node, axis, delta) {
   const coordinate = Number(node?.[axis]);
@@ -28,10 +29,10 @@ export function cardRectangle(node, deltaAxis = '', delta = 0) {
 export function rectanglesOverlap(first, second, padding = 8) {
   if (!first || !second) return false;
   return !(
-    first.right + padding <= second.left
-    || second.right + padding <= first.left
-    || first.bottom + padding <= second.top
-    || second.bottom + padding <= first.top
+    first.right + padding <= second.left + GEOMETRY_EPSILON
+    || second.right + padding <= first.left + GEOMETRY_EPSILON
+    || first.bottom + padding <= second.top + GEOMETRY_EPSILON
+    || second.bottom + padding <= first.top + GEOMETRY_EPSILON
   );
 }
 
@@ -51,6 +52,28 @@ export function cardStepForAxis(axis) {
     ? FAMILY_CHART_CARD_LAYOUT.width
     : FAMILY_CHART_CARD_LAYOUT.height;
   return cardSize + FAMILY_CHART_CARD_GAP;
+}
+
+/** Open intervals of cross-axis shifts that would collide with another card. */
+export function collectForbiddenCrossAxisShifts(moving, stationary, axis, gap = FAMILY_CHART_CARD_GAP) {
+  const [crossStart, crossEnd, mainStart, mainEnd] = axis === 'x'
+    ? ['left', 'right', 'top', 'bottom']
+    : ['top', 'bottom', 'left', 'right'];
+  const intervals = [];
+  const movingCards = moving.map(node => cardRectangle(node)).filter(Boolean);
+  const obstacles = stationary.map(node => cardRectangle(node)).filter(Boolean);
+  for (const card of movingCards) for (const obstacle of obstacles) {
+    if (card[mainEnd] + gap <= obstacle[mainStart] || obstacle[mainEnd] + gap <= card[mainStart]) continue;
+    intervals.push([obstacle[crossStart] - gap - card[crossEnd], obstacle[crossEnd] + gap - card[crossStart]]);
+  }
+
+  const merged = [];
+  for (const interval of intervals.sort((a, b) => a[0] - b[0])) {
+    const previous = merged.at(-1);
+    if (previous && interval[0] < previous[1]) previous[1] = Math.max(previous[1], interval[1]);
+    else merged.push(interval);
+  }
+  return merged;
 }
 
 export function findCollisionFreeGroupShift(

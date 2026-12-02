@@ -1,5 +1,5 @@
 import { createFamilyChartBranchGraph, collectFamilyChartBranchNodes } from './family-chart-branch-membership.js';
-import { cardRectangle, cardStepForAxis, FAMILY_CHART_CARD_GAP, shiftNodeAlongCrossAxis } from './family-chart-collision-geometry.js';
+import { cardStepForAxis, collectForbiddenCrossAxisShifts, shiftNodeAlongCrossAxis } from './family-chart-collision-geometry.js';
 
 const idOf = node => String(node?.data?.id || node?.id || '');
 
@@ -57,31 +57,6 @@ function movementBounds(nodes, moving, graph, origin, root, axis, step) {
   return { withinChart, sameSiblingOrder: { minimum, maximum } };
 }
 
-function forbiddenShifts(moving, stationary, axis) {
-  const intervals = [], horizontal = axis === 'x';
-  const movingCards = moving.map(node => cardRectangle(node)).filter(Boolean);
-  const obstacles = stationary.map(node => cardRectangle(node)).filter(Boolean);
-  for (const a of movingCards) for (const b of obstacles) {
-    const mainOverlaps = horizontal
-      ? a.bottom + FAMILY_CHART_CARD_GAP > b.top && b.bottom + FAMILY_CHART_CARD_GAP > a.top
-      : a.right + FAMILY_CHART_CARD_GAP > b.left && b.right + FAMILY_CHART_CARD_GAP > a.left;
-    if (!mainOverlaps) continue;
-    intervals.push(horizontal
-      ? [b.left - FAMILY_CHART_CARD_GAP - a.right, b.right + FAMILY_CHART_CARD_GAP - a.left]
-      : [b.top - FAMILY_CHART_CARD_GAP - a.bottom, b.bottom + FAMILY_CHART_CARD_GAP - a.top]);
-  }
-  // A large branch can produce thousands of overlapping constraints. Merge
-  // their open intervals once instead of testing every candidate against every
-  // individual card pair. Touching endpoints remain valid free positions.
-  const merged = [];
-  for (const interval of intervals.sort((a, b) => a[0] - b[0])) {
-    const previous = merged.at(-1);
-    if (previous && interval[0] < previous[1]) previous[1] = Math.max(previous[1], interval[1]);
-    else merged.push([...interval]);
-  }
-  return merged;
-}
-
 function nearestFreeShift(ideal, intervals, { minimum, maximum }) {
   if (minimum > maximum) return 0;
   const desired = Math.max(minimum, Math.min(maximum, ideal));
@@ -115,7 +90,7 @@ export function applyFamilyChartBranchCompaction({ tree, family, orientation = '
       const moving = collectFamilyChartBranchNodes(nodes, graph, origin.childId, { closed: true });
       if (!moving.length || !isClosedBranch(moving, graph, origin.childId)) continue;
       const movingSet = new Set(moving), stationary = nodes.filter(node => !movingSet.has(node));
-      const intervals = forbiddenShifts(moving, stationary, axis);
+      const intervals = collectForbiddenCrossAxisShifts(moving, stationary, axis);
       const bounds = movementBounds(nodes, moving, graph, origin, root, axis, step);
       const orderedShift = nearestFreeShift(ideal, intervals, bounds.sameSiblingOrder);
       const flexibleShift = nearestFreeShift(ideal, intervals, bounds.withinChart);

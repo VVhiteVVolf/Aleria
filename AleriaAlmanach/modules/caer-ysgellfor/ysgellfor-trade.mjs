@@ -2,30 +2,48 @@ import { STANDARD_ITEMS } from '../item-register/item-register-standard.js';
 import { fixedTradePrice, standardItemToTradeItem } from '../trade-catalog/standard-goods-conversion.mjs';
 
 const art = './assets/caer-ysgellfor';
-const goodImage = id => `${art}/goods/${id}-v2.webp`;
+const goodImage = (id, version = 2) => `${art}/goods/${id}-v${version}.webp`;
 const serviceImage = id => `${art}/services/${id}-v1.webp`;
 
 const innGoods = [
   {
-    id: 'wurzeleintopf', title: 'Wurzeleintopf mit Brot', category: 'speisen',
+    id: 'wurzeleintopf', title: 'Wurzeleintopf mit Brot', category: 'speisen', imageVersion: 3,
     price: '85 Pfennig', unit: 'Eine Schüssel und eine Scheibe Brot', usage: 'In der Schankstube',
     description: 'Ein dicker Eintopf aus Gerste, Lauch und Wurzeln der Saison. Dazu gibt es eine Scheibe dunkles Brot.'
   },
   {
-    id: 'kaese-brotzeit', title: 'Brotzeit mit Hofkäse', category: 'speisen',
+    id: 'kaese-brotzeit', title: 'Brotzeit mit Hofkäse', category: 'speisen', imageVersion: 3,
     price: '65 Pfennig', unit: 'Zwei Brotscheiben, Käse und eingelegtes Gemüse', usage: 'Auch auf dem Hof',
     description: 'Kräftiges Brot, fester Hofkäse und eine Kleinigkeit aus dem Einlegtöpfchen. Die Brotzeit lässt sich auch auf dem Hof essen.'
   },
   {
-    id: 'raeucherproviant', title: 'Wegbrot mit Räucherfleisch', category: 'speisen',
+    id: 'raeucherproviant', title: 'Wegbrot mit Räucherfleisch', category: 'speisen', imageVersion: 3,
     price: '1,2 Kupfertaler', unit: 'Ein Bündel in einfachem Packleinen', usage: 'Zum Mitnehmen',
     description: 'Dunkles Brot und eine Handvoll Scheiben Räucherfleisch für die nächste Etappe. Sioned bindet beides zum Mitnehmen in Leinen ein.'
   },
   {
-    id: 'apfelmost', title: 'Süßer Apfelmost', category: 'getraenke',
+    id: 'apfelmost', title: 'Süßer Apfelmost', category: 'getraenke', imageVersion: 3,
     price: '40 Pfennig', unit: 'Ein Becher · 0,25 l', usage: 'Am Tresen',
     description: 'Trüber, unvergorener Apfelmost aus regionalen Äpfeln, nach Pressung und Vorrat ausgeschenkt.'
+  },
+  {
+    id: 'apfel-haferkuchen', title: 'Apfel-Haferkuchen', category: 'speisen', imageVersion: 1,
+    price: '35 Pfennig', unit: 'Ein Stück', usage: 'Zum Aufguss oder mit auf den Weg',
+    description: 'Ein Stück Haferkuchen mit Apfelspalten. Aderys schneidet es vom Blech und wickelt es auf Wunsch zum Mitnehmen ein.'
   }
+];
+
+const innStandardGoods = [
+  { id: 'duennes-bier', imageVersion: 3, origin: 'Bei Fuhrleuten zugekaufter gewöhnlicher Ausschank.', conditions: 'Nach Fassvorrat.' },
+  { id: 'hafergruetze', usage: 'Zum Frühstück' },
+  { id: 'blutwurst-kraut', usage: 'Warm aus der Küche' },
+  { id: 'bohneneintopf', usage: 'Warm aus der Küche' },
+  { id: 'bauernbrot', usage: 'Als Beilage oder Brotzeit' },
+  { id: 'fruehstuecksteller', usage: 'Zum Frühstück' },
+  { id: 'teigtaschen', usage: 'Warm aus der Küche' },
+  { id: 'starkbier', conditions: 'Nach Fassvorrat.' },
+  { id: 'apfelwein', conditions: 'Nach Fassvorrat.' },
+  { id: 'kraeuteraufguss', usage: 'Heiß am Tisch' }
 ];
 
 const smithGoods = [
@@ -112,7 +130,7 @@ const itemAppearance = Object.freeze({
   conditionsTitle: 'Verfügbarkeit'
 });
 
-function tradeItem({ id, title, category, price, unit, description, usage }, { subtitle, origin, conditions, definitionCategory }) {
+function tradeItem({ id, title, category, price, unit, description, usage, imageVersion }, { subtitle, origin, conditions, definitionCategory }) {
   return {
     ...itemAppearance,
     ...fixedTradePrice(price),
@@ -123,7 +141,7 @@ function tradeItem({ id, title, category, price, unit, description, usage }, { s
     subtitle,
     unit,
     description: `<p>${description}</p>`,
-    image: goodImage(id),
+    image: goodImage(id, imageVersion),
     usageTags: [usage || 'Abholung in der Werkstatt'],
     origin,
     conditions,
@@ -132,17 +150,18 @@ function tradeItem({ id, title, category, price, unit, description, usage }, { s
   };
 }
 
-function innBeer() {
-  const id = 'duennes-bier';
+function innStandardGood({ id, imageVersion = 1, usage = 'Am Tresen', origin, conditions = 'Nach Tagesvorrat.' }) {
   const standard = STANDARD_ITEMS.find(item => item.id === `standard:taverne:${id}`);
-  if (!standard) throw new Error('Das Standardangebot Dünnbier fehlt.');
+  if (!standard) throw new Error(`Standardangebot der Ährengarbe fehlt: ${id}`);
   return {
     ...standardItemToTradeItem(standard, { defaults: itemAppearance, idPrefix: 'ysgellfor' }),
-    image: goodImage(id),
+    image: goodImage(id, imageVersion),
     features: [],
-    usageTags: ['Am Tresen'],
-    origin: 'Bei Fuhrleuten zugekaufter gewöhnlicher Ausschank.',
-    conditions: 'Nach Fassvorrat.'
+    usageTags: [usage],
+    origin: origin || (standard.category === 'getraenke'
+      ? 'Ausschank aus regionalem Einkauf.'
+      : 'In der Ährengarbe aus regionalen Einkäufen zubereitet.'),
+    conditions
   };
 }
 
@@ -192,11 +211,11 @@ export function buildYsgellforHerbergeTradePages() {
     conditions: 'Ausgabe nach Tagesvorrat.'
   }));
   return [
-    goodsPage('herberge', 'Speis und Trank', 'Hauskarte der Ährengarbe', goodImage('wurzeleintopf'),
+    goodsPage('herberge', 'Speis und Trank', 'Hauskarte der Ährengarbe', goodImage('wurzeleintopf', 3),
       [{ id: 'speisen', label: 'Vom Herd und für den Weg' }, { id: 'getraenke', label: 'Ausschank' }],
-      'Eine kleine Karte für Reisende',
-      'Sioned kocht nach Tagesvorrat und richtet kalte Brotzeit und Wegzehrung her. Rhunedd schenkt am Tresen aus, Llinos trägt an den Tischen auf.',
-      [...items, innBeer()]),
+      'Aus der Küche der Gwenithen',
+      'Zum Frühstück gibt es Grütze oder Eier mit Speck. Sioned richtet Brotzeit und Wegzehrung her und kocht warme Gerichte nach Tagesvorrat. Rhunedd schenkt am Tresen aus.',
+      [...items, ...innStandardGoods.map(innStandardGood)]),
     servicesPage('herberge', 'Bett, Kammer und Pferdestall',
       'Rhunedd trägt die Übernachtungen ins Hausbuch ein. Llinos richtet Betten und Waschkrug. Ifan nimmt die Pferde im kleinen Gästehof an.',
       innServices,

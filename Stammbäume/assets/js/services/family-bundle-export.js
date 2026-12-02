@@ -1,4 +1,5 @@
 import { serializeFamily } from './family-transfer.js';
+import { loadFamilyBundleZipConstructor } from './family-bundle-zip.js';
 
 const CONTENT_TYPE_EXTENSIONS = Object.freeze({
   'image/png': '.png',
@@ -119,7 +120,8 @@ function safeFileNameFor(family) {
 }
 
 export async function downloadFamilyBundle(family, { documentRef = globalThis.document, runtime = globalThis } = {}) {
-  const { blob, failedCount, imageCount } = await buildFamilyBundleZip(family, { runtime });
+  const JSZipCtor = await loadFamilyBundleZipConstructor(runtime, documentRef);
+  const { blob, failedCount, imageCount } = await buildFamilyBundleZip(family, { runtime, JSZipCtor });
   const url = URL.createObjectURL(blob);
   const anchor = documentRef.createElement('a');
   anchor.href = url;

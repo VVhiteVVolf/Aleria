@@ -89,13 +89,13 @@ window.HAEUSER_DATA = {
       "format": "portrait"
     },
     "haus-figur-1": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-halenrhyd/idren-halenrhyd-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-halenrhyd&mode=view&person=idren-halenrhyd",
       "alt": "Idren Halenrhyd",
       "format": "portrait"
     },
     "haus-figur-2": {
-      "src": "../Stammbäume/assets/images/placeholders/female.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-halenrhyd/branessa-halenrhyd-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-halenrhyd&mode=view&person=branessa-halenrhyd",
       "alt": "Branessa",
       "format": "portrait"
@@ -113,127 +113,127 @@ window.HAEUSER_DATA = {
       "format": "portrait"
     },
     "haus-figur-5": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-halenrhyd/odrig-halenrhyd-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-halenrhyd&mode=view&person=odrig-halenrhyd",
       "alt": "Odrig Halenrhyd",
       "format": "portrait"
     },
     "haus-figur-6": {
-      "src": "../Stammbäume/assets/images/placeholders/female.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-halenrhyd/rhaenna-halenrhyd-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-halenrhyd&mode=view&person=rhaenna-halenrhyd",
       "alt": "Rhaenna",
       "format": "portrait"
     },
     "haus-figur-7": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-halenrhyd/bryndor-halenrhyd-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-halenrhyd&mode=view&person=bryndor-halenrhyd",
       "alt": "Bryndor Halenrhyd",
       "format": "portrait"
     },
     "haus-figur-8": {
-      "src": "../Stammbäume/assets/images/placeholders/female.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-halenrhyd/melyssa-halenrhyd-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-halenrhyd&mode=view&person=melyssa-halenrhyd",
       "alt": "Melyssa",
       "format": "portrait"
     },
     "haus-figur-9": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-halenrhyd/rhydor-halenrhyd-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-halenrhyd&mode=view&person=rhydor-halenrhyd",
       "alt": "Rhydor Halenrhyd",
       "format": "portrait"
     },
     "haus-figur-10": {
-      "src": "../Stammbäume/assets/images/placeholders/female.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-halenrhyd/gwenessa-halenrhyd-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-halenrhyd&mode=view&person=gwenessa-halenrhyd",
       "alt": "Gwenessa",
       "format": "portrait"
     },
     "haus-figur-11": {
-      "src": "../Stammbäume/assets/images/placeholders/female.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-halenrhyd/cerydd-halenrhyd-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-halenrhyd&mode=view&person=cerydd-halenrhyd",
       "alt": "Cerydd Halenrhyd",
       "format": "portrait"
     },
     "haus-figur-12": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-halenrhyd/talwern-halenrhyd-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-halenrhyd&mode=view&person=talwern-halenrhyd",
       "alt": "Talwern Halenrhyd",
       "format": "portrait"
     },
     "haus-figur-13": {
-      "src": "../Stammbäume/assets/images/placeholders/female.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-halenrhyd/eilrann-halenrhyd-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-halenrhyd&mode=view&person=eilrann-halenrhyd",
       "alt": "Eilrann Halenrhyd",
       "format": "portrait"
     },
     "haus-figur-14": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-halenrhyd/iffryn-halenrhyd-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-halenrhyd&mode=view&person=iffryn-halenrhyd",
       "alt": "Iffryn Halenrhyd",
       "format": "portrait"
     },
     "haus-figur-15": {
-      "src": "../Stammbäume/assets/images/placeholders/female.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-halenrhyd/enora-halenrhyd-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-halenrhyd&mode=view&person=enora-halenrhyd",
       "alt": "Enora Halenrhyd",
       "format": "portrait"
     },
     "haus-figur-16": {
-      "src": "../Stammbäume/assets/images/placeholders/female.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-halenrhyd/brialeth-halenrhyd-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-halenrhyd&mode=view&person=brialeth-halenrhyd",
       "alt": "Brialeth Halenrhyd",
       "format": "portrait"
     },
     "haus-figur-17": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-halenrhyd/odrann-halenrhyd-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-halenrhyd&mode=view&person=odrann-halenrhyd",
       "alt": "Odrann Halenrhyd",
       "format": "portrait"
     },
     "haus-figur-18": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-halenrhyd/gwelric-halenrhyd-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-halenrhyd&mode=view&person=gwelric-halenrhyd",
       "alt": "Gwelric Halenrhyd",
       "format": "portrait"
     },
     "haus-figur-19": {
-      "src": "../Stammbäume/assets/images/placeholders/female.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-halenrhyd/neryssa-halenrhyd-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-halenrhyd&mode=view&person=neryssa-halenrhyd",
       "alt": "Neryssa Halenrhyd",
       "format": "portrait"
     },
     "haus-figur-20": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-halenrhyd/cynradd-halenrhyd-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-halenrhyd&mode=view&person=cynradd-halenrhyd",
       "alt": "Cynradd Halenrhyd",
       "format": "portrait"
     },
     "haus-figur-21": {
-      "src": "../Stammbäume/assets/images/placeholders/female.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-halenrhyd/ffionna-halenrhyd-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-halenrhyd&mode=view&person=ffionna-halenrhyd",
       "alt": "Ffionna",
       "format": "portrait"
     },
     "haus-figur-22": {
-      "src": "../Stammbäume/assets/images/placeholders/female.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-halenrhyd/mairfena-halenrhyd-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-halenrhyd&mode=view&person=mairfena-halenrhyd",
       "alt": "Mairfena Halenrhyd",
       "format": "portrait"
     },
     "haus-figur-23": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-halenrhyd/dewrann-halenrhyd-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-halenrhyd&mode=view&person=dewrann-halenrhyd",
       "alt": "Dewrann Halenrhyd",
       "format": "portrait"
     },
     "haus-figur-24": {
-      "src": "../Stammbäume/assets/images/placeholders/female.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-halenrhyd/gwenrith-halenrhyd-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-halenrhyd&mode=view&person=gwenrith-halenrhyd",
       "alt": "Gwenrith Halenrhyd",
       "format": "portrait"
     },
     "haus-figur-25": {
-      "src": "../Stammbäume/assets/images/placeholders/female.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-halenrhyd/eirwenna-halenrhyd-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-halenrhyd&mode=view&person=eirwenna-halenrhyd",
       "alt": "Eirwenna Halenrhyd",
       "format": "portrait"

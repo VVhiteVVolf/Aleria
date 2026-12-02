@@ -4,12 +4,12 @@
   "moneyUnit": "Kupfertaler",
   "method": "Interne Konsistenzprüfung einer fiktiven Wirtschaft. Vergleichsskala: 24 KT sparsamer Vierpersonenbedarf + 3 KT freie Mittel; 27 KT Hafenlohn bei sechs Diensttagen. Keine historische Preisstatistik.",
   "summary": {
-    "rows": 1637,
+    "rows": 1682,
     "adjusted": 148,
-    "retained": 1282,
+    "retained": 1327,
     "notOffered": 205,
     "unavailable": 2,
-    "eligibleVenues": 26,
+    "eligibleVenues": 27,
     "horseAndLivestockPriceChanges": 0
   },
   "limitations": [
@@ -228,6 +228,34 @@
       ],
       "eligible": false,
       "reason": "Kalkulation für diesen Ort ausdrücklich zurückgestellt."
+    },
+    {
+      "id": "coeddu-schmiede",
+      "title": "Coeddu-Auftragsschmiede",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Gwynthor-Stadt"
+      ],
+      "eligible": false,
+      "reason": "Kein konkret erwerbbares Güter- oder Badeangebot."
+    },
+    {
+      "id": "selfaen-schmiede",
+      "title": "Kirchenschmiede Sêlfaen",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Gwynthor-Stadt"
+      ],
+      "eligible": true,
+      "reason": "Begehbarer Verkaufsort mit Güterangebot."
     },
     {
       "id": "der-sternenfang-aurdden",
@@ -22977,6 +23005,443 @@
       "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
     },
     {
+      "source": "Kirchenschmiede Sêlfaen",
+      "moduleId": "selfaen-schmiede",
+      "pageIndex": 4,
+      "itemIndex": 0,
+      "id": "selfaen-altarleuchter",
+      "optionIndex": 0,
+      "name": "Eiserner Altarleuchter",
+      "unit": "Ein Leuchter",
+      "price": {
+        "minCopper": 38,
+        "maxCopper": 38
+      },
+      "category": "altar-und-raum",
+      "status": "available",
+      "before": null,
+      "after": [
+        38,
+        38
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Kirchenschmiede Sêlfaen",
+      "moduleId": "selfaen-schmiede",
+      "pageIndex": 4,
+      "itemIndex": 1,
+      "id": "selfaen-rauchfass",
+      "optionIndex": 0,
+      "name": "Kirchliches Rauchfass",
+      "unit": "Ein Rauchfass mit Ketten und Haken",
+      "price": {
+        "minCopper": 112,
+        "maxCopper": 112
+      },
+      "category": "altar-und-raum",
+      "status": "available",
+      "before": null,
+      "after": [
+        112,
+        112
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Kirchenschmiede Sêlfaen",
+      "moduleId": "selfaen-schmiede",
+      "pageIndex": 4,
+      "itemIndex": 2,
+      "id": "selfaen-kelch",
+      "optionIndex": 0,
+      "name": "Schlichter Altarkelch",
+      "unit": "Ein Kelch",
+      "price": {
+        "minCopper": 75,
+        "maxCopper": 75
+      },
+      "category": "altar-und-raum",
+      "status": "available",
+      "before": null,
+      "after": [
+        75,
+        75
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Kirchenschmiede Sêlfaen",
+      "moduleId": "selfaen-schmiede",
+      "pageIndex": 4,
+      "itemIndex": 3,
+      "id": "selfaen-patene",
+      "optionIndex": 0,
+      "name": "Patene für den Altardienst",
+      "unit": "Eine flache Patene",
+      "price": {
+        "minCopper": 45,
+        "maxCopper": 45
+      },
+      "category": "altar-und-raum",
+      "status": "available",
+      "before": null,
+      "after": [
+        45,
+        45
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Kirchenschmiede Sêlfaen",
+      "moduleId": "selfaen-schmiede",
+      "pageIndex": 4,
+      "itemIndex": 4,
+      "id": "selfaen-ewiglichtampel",
+      "optionIndex": 0,
+      "name": "Ewiglichtampel",
+      "unit": "Eine Ampel mit Ölschale und Aufhängung",
+      "price": {
+        "minCopper": 88,
+        "maxCopper": 88
+      },
+      "category": "altar-und-raum",
+      "status": "available",
+      "before": null,
+      "after": [
+        88,
+        88
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Kirchenschmiede Sêlfaen",
+      "moduleId": "selfaen-schmiede",
+      "pageIndex": 4,
+      "itemIndex": 5,
+      "id": "selfaen-reise-reliquiar",
+      "optionIndex": 0,
+      "name": "Fassung für ein Reisereliquiar",
+      "unit": "Eine leere Fassung",
+      "price": {
+        "minCopper": 145,
+        "maxCopper": 145
+      },
+      "category": "andacht-und-zeichen",
+      "status": "available",
+      "before": null,
+      "after": [
+        145,
+        145
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Kirchenschmiede Sêlfaen",
+      "moduleId": "selfaen-schmiede",
+      "pageIndex": 4,
+      "itemIndex": 6,
+      "id": "selfaen-weihezeichen",
+      "optionIndex": 0,
+      "name": "Geprägtes Weihezeichen",
+      "unit": "Eine geprägte Metallmarke",
+      "price": {
+        "minCopper": 18,
+        "maxCopper": 18
+      },
+      "category": "andacht-und-zeichen",
+      "status": "available",
+      "before": null,
+      "after": [
+        18,
+        18
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Kirchenschmiede Sêlfaen",
+      "moduleId": "selfaen-schmiede",
+      "pageIndex": 4,
+      "itemIndex": 7,
+      "id": "selfaen-beschlagset",
+      "optionIndex": 0,
+      "name": "Eiserner Beschlagsatz",
+      "unit": "Zwei Scharniere, zwei Eckbeschläge und vier Nägel",
+      "price": {
+        "minCopper": 6,
+        "maxCopper": 6
+      },
+      "category": "beschlaege",
+      "status": "available",
+      "before": null,
+      "after": [
+        6,
+        6
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Kirchenschmiede Sêlfaen",
+      "moduleId": "selfaen-schmiede",
+      "pageIndex": 4,
+      "itemIndex": 8,
+      "id": "selfaen-standard-dolch",
+      "optionIndex": 0,
+      "name": "Dolch",
+      "unit": "",
+      "price": {
+        "minCopper": 80,
+        "maxCopper": 80
+      },
+      "category": "waffen",
+      "status": "available",
+      "before": null,
+      "after": [
+        80,
+        80
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Kirchenschmiede Sêlfaen",
+      "moduleId": "selfaen-schmiede",
+      "pageIndex": 4,
+      "itemIndex": 9,
+      "id": "selfaen-standard-kurzschwert",
+      "optionIndex": 0,
+      "name": "Kurzschwert",
+      "unit": "",
+      "price": {
+        "minCopper": 250,
+        "maxCopper": 250
+      },
+      "category": "waffen",
+      "status": "available",
+      "before": null,
+      "after": [
+        250,
+        250
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Kirchenschmiede Sêlfaen",
+      "moduleId": "selfaen-schmiede",
+      "pageIndex": 4,
+      "itemIndex": 10,
+      "id": "selfaen-standard-kettenruestung",
+      "optionIndex": 0,
+      "name": "Kettenrüstung",
+      "unit": "",
+      "price": {
+        "minCopper": 1000,
+        "maxCopper": 1000
+      },
+      "category": "ruestungen",
+      "status": "available",
+      "before": null,
+      "after": [
+        1000,
+        1000
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Kirchenschmiede Sêlfaen",
+      "moduleId": "selfaen-schmiede",
+      "pageIndex": 4,
+      "itemIndex": 11,
+      "id": "selfaen-standard-brigantine",
+      "optionIndex": 0,
+      "name": "Brigantine-Plattenrüstung",
+      "unit": "",
+      "price": {
+        "minCopper": 2000,
+        "maxCopper": 5000
+      },
+      "category": "ruestungen",
+      "status": "available",
+      "before": null,
+      "after": [
+        2000,
+        5000
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Kirchenschmiede Sêlfaen",
+      "moduleId": "selfaen-schmiede",
+      "id": "service-0",
+      "name": "Prüfung und Kostenvoranschlag",
+      "unit": "Eine kurze Prüfung eines einzelnen Werkstücks",
+      "price": {
+        "minCopper": 5,
+        "maxCopper": 5
+      },
+      "category": "Dienstleistung",
+      "unchangedService": true,
+      "before": [
+        5,
+        5
+      ],
+      "after": [
+        5,
+        5
+      ],
+      "decision": "beibehalten",
+      "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
+    },
+    {
+      "source": "Kirchenschmiede Sêlfaen",
+      "moduleId": "selfaen-schmiede",
+      "id": "service-1",
+      "name": "Liturgisches Gerät instand setzen",
+      "unit": "Eine kleine Reparatur an einem zugänglichen Einzelteil",
+      "price": {
+        "minCopper": 14,
+        "maxCopper": 14
+      },
+      "category": "Dienstleistung",
+      "unchangedService": true,
+      "before": [
+        14,
+        14
+      ],
+      "after": [
+        14,
+        14
+      ],
+      "decision": "beibehalten",
+      "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
+    },
+    {
+      "source": "Kirchenschmiede Sêlfaen",
+      "moduleId": "selfaen-schmiede",
+      "id": "service-2",
+      "name": "Reliquienfassung nach Maß",
+      "unit": "Aufmaß, Entwurf und Fertigung einer einzelnen Metallfassung",
+      "price": {
+        "minCopper": 25,
+        "maxCopper": 25
+      },
+      "category": "Dienstleistung",
+      "unchangedService": true,
+      "before": [
+        25,
+        25
+      ],
+      "after": [
+        25,
+        25
+      ],
+      "decision": "beibehalten",
+      "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
+    },
+    {
+      "source": "Kirchenschmiede Sêlfaen",
+      "moduleId": "selfaen-schmiede",
+      "id": "service-3",
+      "name": "Siegelmatrize und Weihezeichen fertigen",
+      "unit": "Entwurf nach Vorlage, einfache Matrize und Probeabdruck",
+      "price": {
+        "minCopper": 48,
+        "maxCopper": 48
+      },
+      "category": "Dienstleistung",
+      "unchangedService": true,
+      "before": [
+        48,
+        48
+      ],
+      "after": [
+        48,
+        48
+      ],
+      "decision": "beibehalten",
+      "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
+    },
+    {
+      "source": "Kirchenschmiede Sêlfaen",
+      "moduleId": "selfaen-schmiede",
+      "id": "service-5",
+      "name": "Harnisch für Kleriker im Waffendienst",
+      "unit": "Ein Maßharnisch nach vereinbarter Bauart mit Anproben",
+      "price": {
+        "minCopper": 80,
+        "maxCopper": 80
+      },
+      "category": "Dienstleistung",
+      "unchangedService": true,
+      "before": [
+        80,
+        80
+      ],
+      "after": [
+        80,
+        80
+      ],
+      "decision": "beibehalten",
+      "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
+    },
+    {
+      "source": "Kirchenschmiede Sêlfaen",
+      "moduleId": "selfaen-schmiede",
+      "id": "service-6",
+      "name": "Passform, Verschlüsse und Riemen",
+      "unit": "Anprobe und eine begrenzte Änderung an einer Stelle",
+      "price": {
+        "minCopper": 12,
+        "maxCopper": 12
+      },
+      "category": "Dienstleistung",
+      "unchangedService": true,
+      "before": [
+        12,
+        12
+      ],
+      "after": [
+        12,
+        12
+      ],
+      "decision": "beibehalten",
+      "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
+    },
+    {
+      "source": "Kirchenschmiede Sêlfaen",
+      "moduleId": "selfaen-schmiede",
+      "id": "service-7",
+      "name": "Truhen- und Türbeschläge anpassen",
+      "unit": "Ein kleiner Beschlag nach Muster oder Maß",
+      "price": {
+        "minCopper": 3,
+        "maxCopper": 3
+      },
+      "category": "Dienstleistung",
+      "unchangedService": true,
+      "before": [
+        3,
+        3
+      ],
+      "after": [
+        3,
+        3
+      ],
+      "decision": "beibehalten",
+      "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
+    },
+    {
       "source": "Der Sternenfang",
       "moduleId": "der-sternenfang-aurdden",
       "pageIndex": 4,
@@ -31504,6 +31969,29 @@
       "moduleId": "caer-ysgellfor-herberge",
       "pageIndex": 2,
       "itemIndex": 4,
+      "id": "apfel-haferkuchen",
+      "optionIndex": 0,
+      "name": "Apfel-Haferkuchen",
+      "unit": "Ein Stück",
+      "price": {
+        "minCopper": 0.35,
+        "maxCopper": 0.35
+      },
+      "category": "speisen",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.35,
+        0.35
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Ährengarbe",
+      "moduleId": "caer-ysgellfor-herberge",
+      "pageIndex": 2,
+      "itemIndex": 5,
       "id": "ysgellfor-duennes-bier",
       "optionIndex": 0,
       "name": "Dünnes gewässertes Bier",
@@ -31518,6 +32006,213 @@
       "after": [
         0.15,
         0.15
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Ährengarbe",
+      "moduleId": "caer-ysgellfor-herberge",
+      "pageIndex": 2,
+      "itemIndex": 6,
+      "id": "ysgellfor-hafergruetze",
+      "optionIndex": 0,
+      "name": "Hafergrütze mit Schmalz",
+      "unit": "Schale",
+      "price": {
+        "minCopper": 0.25,
+        "maxCopper": 0.25
+      },
+      "category": "speisen",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.25,
+        0.25
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Ährengarbe",
+      "moduleId": "caer-ysgellfor-herberge",
+      "pageIndex": 2,
+      "itemIndex": 7,
+      "id": "ysgellfor-blutwurst-kraut",
+      "optionIndex": 0,
+      "name": "Blutwurst & Kraut",
+      "unit": "Teller",
+      "price": {
+        "minCopper": 1.1,
+        "maxCopper": 1.1
+      },
+      "category": "speisen",
+      "status": "available",
+      "before": null,
+      "after": [
+        1.1,
+        1.1
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Ährengarbe",
+      "moduleId": "caer-ysgellfor-herberge",
+      "pageIndex": 2,
+      "itemIndex": 8,
+      "id": "ysgellfor-bohneneintopf",
+      "optionIndex": 0,
+      "name": "Bohneneintopf",
+      "unit": "Schale",
+      "price": {
+        "minCopper": 0.85,
+        "maxCopper": 0.85
+      },
+      "category": "speisen",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.85,
+        0.85
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Ährengarbe",
+      "moduleId": "caer-ysgellfor-herberge",
+      "pageIndex": 2,
+      "itemIndex": 9,
+      "id": "ysgellfor-bauernbrot",
+      "optionIndex": 0,
+      "name": "Geröstetes Bauernbrot",
+      "unit": "2 Scheiben",
+      "price": {
+        "minCopper": 0.2,
+        "maxCopper": 0.2
+      },
+      "category": "speisen",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.2,
+        0.2
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Ährengarbe",
+      "moduleId": "caer-ysgellfor-herberge",
+      "pageIndex": 2,
+      "itemIndex": 10,
+      "id": "ysgellfor-fruehstuecksteller",
+      "optionIndex": 0,
+      "name": "Frühstücksteller",
+      "unit": "Teller",
+      "price": {
+        "minCopper": 1.2,
+        "maxCopper": 1.2
+      },
+      "category": "speisen",
+      "status": "available",
+      "before": null,
+      "after": [
+        1.2,
+        1.2
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Ährengarbe",
+      "moduleId": "caer-ysgellfor-herberge",
+      "pageIndex": 2,
+      "itemIndex": 11,
+      "id": "ysgellfor-teigtaschen",
+      "optionIndex": 0,
+      "name": "Teigtaschen",
+      "unit": "Portion",
+      "price": {
+        "minCopper": 0.85,
+        "maxCopper": 0.85
+      },
+      "category": "speisen",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.85,
+        0.85
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Ährengarbe",
+      "moduleId": "caer-ysgellfor-herberge",
+      "pageIndex": 2,
+      "itemIndex": 12,
+      "id": "ysgellfor-starkbier",
+      "optionIndex": 0,
+      "name": "Einfaches Starkbier",
+      "unit": "Krug",
+      "price": {
+        "minCopper": 0.5,
+        "maxCopper": 0.5
+      },
+      "category": "getraenke",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.5,
+        0.5
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Ährengarbe",
+      "moduleId": "caer-ysgellfor-herberge",
+      "pageIndex": 2,
+      "itemIndex": 13,
+      "id": "ysgellfor-apfelwein",
+      "optionIndex": 0,
+      "name": "Apfelwein",
+      "unit": "Becher",
+      "price": {
+        "minCopper": 0.6,
+        "maxCopper": 0.6
+      },
+      "category": "getraenke",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.6,
+        0.6
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Ährengarbe",
+      "moduleId": "caer-ysgellfor-herberge",
+      "pageIndex": 2,
+      "itemIndex": 14,
+      "id": "ysgellfor-kraeuteraufguss",
+      "optionIndex": 0,
+      "name": "Kräuteraufguss",
+      "unit": "Becher",
+      "price": {
+        "minCopper": 0.25,
+        "maxCopper": 0.25
+      },
+      "category": "getraenke",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.25,
+        0.25
       ],
       "decision": "beibehalten",
       "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
@@ -31834,7 +32529,7 @@
         "minCopper": 1,
         "maxCopper": 1
       },
-      "category": "reisebedarf",
+      "category": "flickzeug",
       "status": "available",
       "before": null,
       "after": [
@@ -31849,6 +32544,236 @@
       "moduleId": "caer-ysgellfor-kraemerladen",
       "pageIndex": 2,
       "itemIndex": 3,
+      "id": "ysgellfor-kraemerladen-feuerstein-stahl",
+      "optionIndex": 0,
+      "name": "Feuerstein & Stahl",
+      "unit": "1 Set",
+      "price": {
+        "minCopper": 2,
+        "maxCopper": 2
+      },
+      "category": "reisebedarf",
+      "status": "available",
+      "before": null,
+      "after": [
+        2,
+        2
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Maesrens Reisebedarf",
+      "moduleId": "caer-ysgellfor-kraemerladen",
+      "pageIndex": 2,
+      "itemIndex": 4,
+      "id": "ysgellfor-kraemerladen-fackel",
+      "optionIndex": 0,
+      "name": "Fackel",
+      "unit": "1 Stück",
+      "price": {
+        "minCopper": 0.25,
+        "maxCopper": 0.25
+      },
+      "category": "reisebedarf",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.25,
+        0.25
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Maesrens Reisebedarf",
+      "moduleId": "caer-ysgellfor-kraemerladen",
+      "pageIndex": 2,
+      "itemIndex": 5,
+      "id": "ysgellfor-kraemerladen-trinkschlauch-klein",
+      "optionIndex": 0,
+      "name": "Trinkschlauch (klein)",
+      "unit": "1 Stück",
+      "price": {
+        "minCopper": 1.5,
+        "maxCopper": 1.5
+      },
+      "category": "reisebedarf",
+      "status": "available",
+      "before": null,
+      "after": [
+        1.5,
+        1.5
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Maesrens Reisebedarf",
+      "moduleId": "caer-ysgellfor-kraemerladen",
+      "pageIndex": 2,
+      "itemIndex": 6,
+      "id": "ysgellfor-kraemerladen-tonbecher",
+      "optionIndex": 0,
+      "name": "Tonbecher",
+      "unit": "1 Stück",
+      "price": {
+        "minCopper": 0.3,
+        "maxCopper": 0.3
+      },
+      "category": "reisebedarf",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.3,
+        0.3
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Maesrens Reisebedarf",
+      "moduleId": "caer-ysgellfor-kraemerladen",
+      "pageIndex": 2,
+      "itemIndex": 7,
+      "id": "ysgellfor-kraemerladen-talgkerze",
+      "optionIndex": 0,
+      "name": "Talgkerze",
+      "unit": "1 Stück",
+      "price": {
+        "minCopper": 0.2,
+        "maxCopper": 0.2
+      },
+      "category": "reisebedarf",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.2,
+        0.2
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Maesrens Reisebedarf",
+      "moduleId": "caer-ysgellfor-kraemerladen",
+      "pageIndex": 2,
+      "itemIndex": 8,
+      "id": "ysgellfor-kraemerladen-leinentasche",
+      "optionIndex": 0,
+      "name": "Leinentasche",
+      "unit": "1 Stück",
+      "price": {
+        "minCopper": 2,
+        "maxCopper": 2
+      },
+      "category": "reisebedarf",
+      "status": "available",
+      "before": null,
+      "after": [
+        2,
+        2
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Maesrens Reisebedarf",
+      "moduleId": "caer-ysgellfor-kraemerladen",
+      "pageIndex": 2,
+      "itemIndex": 9,
+      "id": "ysgellfor-kraemerladen-seife",
+      "optionIndex": 0,
+      "name": "Seife",
+      "unit": "1 Stück",
+      "price": {
+        "minCopper": 0.5,
+        "maxCopper": 0.5
+      },
+      "category": "flickzeug",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.5,
+        0.5
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Maesrens Reisebedarf",
+      "moduleId": "caer-ysgellfor-kraemerladen",
+      "pageIndex": 2,
+      "itemIndex": 10,
+      "id": "ysgellfor-kraemerladen-leinenband",
+      "optionIndex": 0,
+      "name": "Leinenband (5m)",
+      "unit": "1 Rolle",
+      "price": {
+        "minCopper": 1,
+        "maxCopper": 1
+      },
+      "category": "flickzeug",
+      "status": "available",
+      "before": null,
+      "after": [
+        1,
+        1
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Maesrens Reisebedarf",
+      "moduleId": "caer-ysgellfor-kraemerladen",
+      "pageIndex": 2,
+      "itemIndex": 11,
+      "id": "ysgellfor-kraemerladen-lederflicken",
+      "optionIndex": 0,
+      "name": "Lederflicken",
+      "unit": "1 Stück",
+      "price": {
+        "minCopper": 0.5,
+        "maxCopper": 0.5
+      },
+      "category": "flickzeug",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.5,
+        0.5
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Maesrens Reisebedarf",
+      "moduleId": "caer-ysgellfor-kraemerladen",
+      "pageIndex": 2,
+      "itemIndex": 12,
+      "id": "ysgellfor-kraemerladen-holzkamm",
+      "optionIndex": 0,
+      "name": "Holzkamm",
+      "unit": "1 Stück",
+      "price": {
+        "minCopper": 1,
+        "maxCopper": 1
+      },
+      "category": "flickzeug",
+      "status": "available",
+      "before": null,
+      "after": [
+        1,
+        1
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Maesrens Reisebedarf",
+      "moduleId": "caer-ysgellfor-kraemerladen",
+      "pageIndex": 2,
+      "itemIndex": 13,
       "id": "taschenwachstuch",
       "optionIndex": 0,
       "name": "Kleines Wachstuch",
@@ -31871,7 +32796,7 @@
       "source": "Maesrens Reisebedarf",
       "moduleId": "caer-ysgellfor-kraemerladen",
       "pageIndex": 2,
-      "itemIndex": 4,
+      "itemIndex": 14,
       "id": "hartbrot",
       "optionIndex": 0,
       "name": "Hartbrot für den Weg",
@@ -31894,7 +32819,7 @@
       "source": "Maesrens Reisebedarf",
       "moduleId": "caer-ysgellfor-kraemerladen",
       "pageIndex": 2,
-      "itemIndex": 5,
+      "itemIndex": 15,
       "id": "doerrobst",
       "optionIndex": 0,
       "name": "Dörrobst im Leinenbeutel",
@@ -31917,7 +32842,7 @@
       "source": "Maesrens Reisebedarf",
       "moduleId": "caer-ysgellfor-kraemerladen",
       "pageIndex": 2,
-      "itemIndex": 6,
+      "itemIndex": 16,
       "id": "rauchfleischbuendel",
       "optionIndex": 0,
       "name": "Räucherfleisch im Reisebündel",
@@ -31940,7 +32865,7 @@
       "source": "Maesrens Reisebedarf",
       "moduleId": "caer-ysgellfor-kraemerladen",
       "pageIndex": 2,
-      "itemIndex": 7,
+      "itemIndex": 17,
       "id": "haferbeutel",
       "optionIndex": 0,
       "name": "Hafer im Reisebeutel",
@@ -31955,6 +32880,144 @@
       "after": [
         0.45,
         0.45
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Maesrens Reisebedarf",
+      "moduleId": "caer-ysgellfor-kraemerladen",
+      "pageIndex": 2,
+      "itemIndex": 18,
+      "id": "trockenerbsen",
+      "optionIndex": 0,
+      "name": "Getrocknete Erbsen",
+      "unit": "Ein kleiner Beutel für einen Topf",
+      "price": {
+        "minCopper": 0.4,
+        "maxCopper": 0.4
+      },
+      "category": "proviant",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.4,
+        0.4
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Maesrens Reisebedarf",
+      "moduleId": "caer-ysgellfor-kraemerladen",
+      "pageIndex": 2,
+      "itemIndex": 19,
+      "id": "hartkaese",
+      "optionIndex": 0,
+      "name": "Hartkäse für die Reise",
+      "unit": "Ein Keil im Leinenstreifen",
+      "price": {
+        "minCopper": 0.8,
+        "maxCopper": 0.8
+      },
+      "category": "proviant",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.8,
+        0.8
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Maesrens Reisebedarf",
+      "moduleId": "caer-ysgellfor-kraemerladen",
+      "pageIndex": 2,
+      "itemIndex": 20,
+      "id": "topfhonig",
+      "optionIndex": 0,
+      "name": "Honig im Tontopf",
+      "unit": "Ein kleiner verschlossener Tontopf",
+      "price": {
+        "minCopper": 1.4,
+        "maxCopper": 1.4
+      },
+      "category": "proviant",
+      "status": "available",
+      "before": null,
+      "after": [
+        1.4,
+        1.4
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Maesrens Reisebedarf",
+      "moduleId": "caer-ysgellfor-kraemerladen",
+      "pageIndex": 2,
+      "itemIndex": 21,
+      "id": "saubere-leinenbinde",
+      "optionIndex": 0,
+      "name": "Saubere Leinenbinde",
+      "unit": "Ein sauberer gerollter Leinenstreifen",
+      "price": {
+        "minCopper": 0.5,
+        "maxCopper": 0.5
+      },
+      "category": "flickzeug",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.5,
+        0.5
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Maesrens Reisebedarf",
+      "moduleId": "caer-ysgellfor-kraemerladen",
+      "pageIndex": 2,
+      "itemIndex": 22,
+      "id": "lederschnur",
+      "optionIndex": 0,
+      "name": "Lederschnur",
+      "unit": "Zwei kurze Lederriemen",
+      "price": {
+        "minCopper": 0.35,
+        "maxCopper": 0.35
+      },
+      "category": "flickzeug",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.35,
+        0.35
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Maesrens Reisebedarf",
+      "moduleId": "caer-ysgellfor-kraemerladen",
+      "pageIndex": 2,
+      "itemIndex": 23,
+      "id": "talgdose",
+      "optionIndex": 0,
+      "name": "Lederfett in der Dose",
+      "unit": "Eine kleine Dose mit Deckel",
+      "price": {
+        "minCopper": 0.75,
+        "maxCopper": 0.75
+      },
+      "category": "flickzeug",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.75,
+        0.75
       ],
       "decision": "beibehalten",
       "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."

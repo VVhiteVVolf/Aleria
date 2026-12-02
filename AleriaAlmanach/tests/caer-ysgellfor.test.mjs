@@ -185,7 +185,10 @@ test('Maesrens Reisebedarf uses its own scene, service roster and goods register
   const store = entries.find(entry => entry.id === 'caer-ysgellfor-kraemerladen');
   assert.equal(store.title, 'Maesrens Reisebedarf');
   assert.equal(store.pages.filter(page => page.tradeCatalogPage).length, 1);
-  assert.equal(store.pages.find(page => page.tradeCatalogPage).tradeCatalog.items.length, 8);
+  const { categories, items } = store.pages.find(page => page.tradeCatalogPage).tradeCatalog;
+  assert.deepEqual(categories.map(({ id }) => [id, items.filter(item => item.category === id).length]), [
+    ['reisebedarf', 9], ['flickzeug', 8], ['proviant', 7]
+  ]);
   const [scene] = store.pages.filter(page => page.sessionPage);
   assert.equal(scene.commentThreadKey, 'caer-ysgellfor-maesren-kraemerladen');
   assert.deepEqual(scene.sessionCast, ['anwen', 'rhufan', 'tegan'].map(firstName => `person--haus-maesren--${firstName}-maesren`));

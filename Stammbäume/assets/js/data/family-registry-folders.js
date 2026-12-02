@@ -10,6 +10,10 @@ import { ACCEPTED_REALM_FOLDERS } from './accepted-realm-families.js';
 
 // Beschreibungen und belegte Gebiete ohne Familienakte ergänzen den Familienkatalog.
 export const FAMILY_REGISTRY_FOLDERS = withReviewedAlbicFolders([
+  {
+    path: ['Cenyr', 'Celtigerns Wacht', 'Llamreis Ankunft', 'Gwynthor'],
+    formerPaths: [['Cenyr', 'Celtigerns Wacht', 'Llamreis Ankunft', 'Bürgerliche', 'Gwynthor']]
+  },
   ...ACCEPTED_REALM_FOLDERS,
   ...VENNYR_REGISTRY_FOLDERS,
   ...FJORDHEIM_REGISTRY_FOLDERS,

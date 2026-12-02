@@ -6,9 +6,18 @@ import { openVenueBrowserPreview } from './support/venue-browser-preview.mjs';
 const preview = await openVenueBrowserPreview('caer-ysgellfor-trade', { localOnly: true });
 const { page } = preview;
 const sections = [
-  { id: 'caer-ysgellfor-herberge', key: 'herberge', count: 5, serviceCount: 3, filter: 'getraenke', filterCount: 2, search: 'Räucherfleisch' },
-  { id: 'caer-ysgellfor-schmiede', key: 'schmiede', count: 5, serviceCount: 3, filter: 'fahrzeug-und-stall', filterCount: 2, search: 'Eisennägel' },
-  { id: 'caer-ysgellfor-kraemerladen', key: 'kraemerladen', count: 8, serviceCount: 0, filter: 'proviant', filterCount: 4, search: 'Dörrobst' }
+  {
+    id: 'caer-ysgellfor-herberge', key: 'herberge', count: 15, newImages: 15, serviceCount: 3,
+    categories: { speisen: 10, getraenke: 5 }, search: 'Teigtaschen'
+  },
+  {
+    id: 'caer-ysgellfor-schmiede', key: 'schmiede', count: 5, newImages: 0, serviceCount: 3,
+    categories: { beschlaege: 3, 'fahrzeug-und-stall': 2 }, search: 'Eisennägel'
+  },
+  {
+    id: 'caer-ysgellfor-kraemerladen', key: 'kraemerladen', count: 24, newImages: 11, serviceCount: 0,
+    categories: { reisebedarf: 9, flickzeug: 8, proviant: 7 }, search: 'Getrocknete Erbsen'
+  }
 ];
 const cases = [];
 const missingAssets = [];
@@ -43,16 +52,21 @@ try {
       await page.setViewportSize({ width, height: width > 1000 ? 1000 : 844 });
       await preview.openPage(entry, goodsIndex);
       const items = modal.locator('.trade-catalog-item:visible');
+      const [[initialCategory, initialCount]] = Object.entries(section.categories);
+      assert.equal(await modal.locator('.trade-catalog-tab.active').getAttribute('data-trade-filter'), initialCategory);
+      assert.equal(await items.count(), initialCount);
       await modal.locator('[data-trade-filter="all"]').click();
       assert.equal(await items.count(), section.count);
       assert.equal(await items.locator('.trade-catalog-use-tags').count(), section.count);
       if (section.key === 'kraemerladen') assert.match(await modal.locator('.trade-catalog-note').innerText(), /Anwen/);
       await preview.decodeImages('#modal-overlay .trade-catalog-item img[src*="/goods/"]');
       assert.equal(await items.locator('.trade-catalog-image img[src*="/goods/"]').count(), section.count);
-      assert.equal(await items.locator('.trade-catalog-image img[src*="/caer-ysgellfor/goods/"][src$="-v2.webp"]').count(), 5);
+      assert.equal(await items.locator('.trade-catalog-image img[src*="/caer-ysgellfor/goods/"]:is([src$="-v1.webp"], [src$="-v3.webp"])').count(), section.newImages);
       const catalog = await capture(`${section.key}-sortiment-${width}`);
-      await modal.locator(`[data-trade-filter="${section.filter}"]`).click();
-      assert.equal(await items.count(), section.filterCount);
+      for (const [category, count] of Object.entries(section.categories)) {
+        await modal.locator(`[data-trade-filter="${category}"]`).click();
+        assert.equal(await items.count(), count);
+      }
       await modal.locator('[data-trade-filter="all"]').click();
       await modal.locator('[data-trade-search-input]').fill(section.search);
       assert.equal(await items.count(), 1);

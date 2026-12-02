@@ -1,5 +1,8 @@
 import { escapeHtml } from '../../ui/dom.js';
 import { sanitizeBiographyImageSource } from './person-biography-content.js';
+import { loadWorkspaceScript } from '../../services/workspace-script-loader.js';
+
+const ICON_DIRECTORY = new URL('../../../../../AleriaAlmanach/modules/icon-directory/icon-directory-data.js?v=20260909-establishment-icons-v1', import.meta.url);
 
 function normalizeSearchText(value) {
   return String(value || '')
@@ -23,6 +26,7 @@ export function createPersonBiographyIconPicker({ documentRef = document, runtim
   let search = '';
   let folder = 'all';
   let selectionHandler = null;
+  let opening = 0;
 
   function items() {
     return Array.isArray(runtime.ALERIA_ICON_DIRECTORY) ? runtime.ALERIA_ICON_DIRECTORY : [];
@@ -83,7 +87,28 @@ export function createPersonBiographyIconPicker({ documentRef = document, runtim
     folder = 'all';
     render();
     dialog.showModal();
-    dialog.querySelector('[data-biography-icon-field="search"]')?.focus();
+    const focusSearch = () => dialog.querySelector('[data-biography-icon-field="search"]')?.focus();
+    focusSearch();
+    if (Array.isArray(runtime.ALERIA_ICON_DIRECTORY)) return;
+
+    const attempt = ++opening;
+    const setStatus = message => {
+      dialog.querySelector('[data-biography-icon-status]').textContent = message;
+      dialog.querySelector('[data-biography-icon-grid]').replaceChildren();
+    };
+    setStatus('Icon-Verzeichnis wird geladen …');
+    void loadWorkspaceScript(ICON_DIRECTORY, documentRef).then(() => {
+      if (!dialog.open || opening !== attempt) return;
+      if (!Array.isArray(runtime.ALERIA_ICON_DIRECTORY)) {
+        setStatus('Das Icon-Verzeichnis ist derzeit nicht verfügbar.');
+        return;
+      }
+      const restoreFocus = dialog.contains(documentRef.activeElement);
+      render();
+      if (restoreFocus) focusSearch();
+    }, error => {
+      if (dialog.open && opening === attempt) setStatus(error.message);
+    });
   }
 
   function close() {

@@ -1,7 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { applyFamilyChartBranchCompaction } from '../assets/js/adapters/family-chart-branch-compaction.js';
-import { collectFamilyChartCardCollisions } from '../assets/js/adapters/family-chart-spacing-guard.js';
+import { applyFamilyChartSpacingGuard, collectFamilyChartCardCollisions } from '../assets/js/adapters/family-chart-spacing-guard.js';
+import { compactFamilyChartGaps } from '../assets/js/adapters/family-chart-gap-compaction.js';
+import { alignFamilyChartSerialOrigin } from '../assets/js/adapters/family-chart-serial-origin-alignment.js';
 
 function fixture() {
   const node = (id, x, y, parents = []) => ({ x, y, sx: x,
@@ -102,4 +104,73 @@ test('small distances and multiple parentage origins are preserved', () => {
   assert.deepEqual(applyFamilyChartBranchCompaction({ tree, family }).resolutions, []);
   const empty = applyFamilyChartBranchCompaction({ tree: { data: [] }, family: {} });
   assert.deepEqual(empty.resolutions, []);
+});
+
+test('empty strips contract across all generations without stretching or reordering local pairs', () => {
+  const tree = { data: [
+    { x: 0, y: 0, sx: 0 }, { x: 430, y: 0, sx: 430 },
+    { x: 1800, y: 326, sx: 1800 }, { x: 2230, y: 326, sx: 2230 }, { x: 2015, y: 652, sx: 2015 }
+  ] };
+  const before = structuredClone(tree.data);
+  assert.equal(compactFamilyChartGaps({ tree }).length, 1);
+  const shift = tree.data[2].x - before[2].x;
+  assert.ok(shift < -600);
+  assert.deepEqual(tree.data.map(node => node.x), [0, 430, 1800 + shift, 2230 + shift, 2015 + shift]);
+  assert.ok(tree.data.every((node, index) => node.y === before[index].y && node.sx === node.x));
+  assert.equal(collectFamilyChartCardCollisions(tree.data).length, 0);
+  assert.deepEqual(compactFamilyChartGaps({ tree }), []);
+});
+
+test('a centered partner group protects its span and stale centering does not reserve a gap', () => {
+  const tree = { data: ['a', 'hub', 'b'].map((id, index) => ({ x: 0, y: index * 1100, data: { id } })) };
+  const alignedGroups = [[['hub'], ['a', 'b']]];
+  const config = { tree, alignedGroups, orientation: 'horizontal' };
+  assert.deepEqual(compactFamilyChartGaps(config), []);
+  tree.data[1].y += 50;
+  assert.equal(compactFamilyChartGaps(config).length, 2);
+  assert.ok(span(tree, 'y') < 1000);
+  assert.equal(span(tree), 0);
+});
+
+test('collision repair uses the nearest available clearance without a whole-card jump', () => {
+  const tree = { data: ['a', 'b'].map((id, index) => ({ x: index * 350, y: 0, data: { id } })) };
+  const family = { persons: tree.data.map(node => ({ id: node.data.id })) };
+  const result = applyFamilyChartSpacingGuard({ tree, family, maximumScale: 1 });
+  assert.equal(Math.abs(result.localResolutions[0].delta), 2);
+  assert.equal(result.remainingCollisions.length, 0);
+  assert.equal(span(tree), 352);
+});
+
+function originFixture() {
+  const node = (id, x, y, nodeKind, parents = [], children = [], spouses = []) => ({
+    x, y, sx: x, data: { id, data: { nodeKind }, rels: { parents, children, spouses } }
+  });
+  return { data: [
+    node('a', 2500, 0, 'person', [], ['crest'], ['b']), node('b', 2930, 0, 'person', [], ['crest'], ['a']),
+    node('crest', 2715, 326, 'house-crest', ['a', 'b'], ['jump']),
+    node('jump', 3200, 652, 'time-jump', ['crest'], ['late-a', 'late-b']),
+    node('late-a', 0, 978, 'person', ['jump']), node('late-b', 2000, 978, 'person', ['jump'])
+  ] };
+}
+
+test('a freestanding founding block centers over the visible continuation', () => {
+  const tree = originFixture();
+  const before = structuredClone(tree.data);
+  alignFamilyChartSerialOrigin({ tree });
+  assert.deepEqual(tree.data.map(node => node.x), [785, 1215, 1000, 1000, 0, 2000]);
+  assert.deepEqual(tree.data.map(node => node.y), before.map(node => node.y));
+  assert.deepEqual(tree.data.map(node => node.data), before.map(node => node.data));
+  assert.equal(collectFamilyChartCardCollisions(tree.data).length, 0);
+});
+
+test('a founders’ branch with another child or a blocked target retains its position', () => {
+  const branched = originFixture();
+  branched.data[0].data.rels.children.push('another-line');
+  const blocked = originFixture();
+  blocked.data.push({ x: 950, y: 326, data: { id: 'outside-crest' } });
+  for (const tree of [branched, blocked]) {
+    const before = structuredClone(tree);
+    alignFamilyChartSerialOrigin({ tree });
+    assert.deepEqual(tree, before);
+  }
 });

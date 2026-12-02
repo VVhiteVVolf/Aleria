@@ -16,6 +16,10 @@ const json = async path => JSON.parse((await read(path)).toString().replace(/^\u
 const hash = buffer => createHash('sha256').update(buffer).digest('hex');
 const sources = 'Stammbäume/assets/data/source-inventories/glynmor-20261122';
 const [record] = FAMILY_REGISTRY.filter(row => row.id === GLYNMOR_FAMILY_ID);
+const graphData = entities => entities.map(({ extensions = {}, ...entity }) => {
+  const { registryManagedSourceRevision, registryManagedFieldRevisions, ...graphExtensions } = extensions;
+  return { ...entity, extensions: graphExtensions };
+});
 
 test('Glynmor keeps the original family graph and upgrades the existing published version in place', async () => {
   const { family: before } = await json(`${sources}/originals/published-glynmor-rev1.json`);
@@ -24,8 +28,8 @@ test('Glynmor keeps the original family graph and upgrades the existing publishe
   assert.equal(record.houseProfile.liegeHouseId, 'house-draig');
   assert.equal(FAMILY_REGISTRY.filter(row => row.id === GLYNMOR_FAMILY_ID).length, 1);
   assert.deepEqual(current.persons.map(person => [person.id, person.worldPersonId]), before.persons.map(person => [person.id, person.worldPersonId]));
-  assert.deepEqual(current.parentages, before.parentages);
-  assert.deepEqual(current.timeJumps, before.timeJumps);
+  assert.deepEqual(graphData(current.parentages), graphData(before.parentages));
+  assert.deepEqual(graphData(current.timeJumps), graphData(before.timeJumps));
   assert.equal(current.partnerships.find(relation => relation.id === 'partnership-a99a2fa6').status, 'widowed');
   assert.equal(current.extensions.houseBiographyModule.pageTitle, 'Familie Glynmor');
 
@@ -34,7 +38,8 @@ test('Glynmor keeps the original family graph and upgrades the existing publishe
   localPortrait.portrait = 'assets/images/custom-meera.png';
   const upgraded = reconcileFamilyWithProjectOrigin({ family: before, projectOriginFamily: current });
   assert.equal(upgraded.upgraded, true);
-  assert.equal(upgraded.family.extensions.sourceRevision, 3);
+  assert.equal(upgraded.family.extensions.sourceRevision, 4);
+  assert.equal(upgraded.family.persons.filter(person => person.portrait).length, 25);
   const { bloodNames, unknownPartnerName } = await json(`${sources}/chart-names.json`);
   for (const [id, name] of Object.entries(bloodNames)) {
     assert.equal(upgraded.family.persons.find(person => person.id === id).name, name);

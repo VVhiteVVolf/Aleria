@@ -264,7 +264,7 @@
           "pageTitle": "Speis und Trank",
           "tradeCatalogPage": true,
           "tradeCatalog": {
-            "headerIcon": "./assets/caer-ysgellfor/goods/wurzeleintopf-v2.webp",
+            "headerIcon": "./assets/caer-ysgellfor/goods/wurzeleintopf-v3.webp",
             "title": "Speis und Trank",
             "subtitle": "Hauskarte der Ährengarbe",
             "allLabel": "Ganzes Angebot",
@@ -279,8 +279,8 @@
                 "label": "Ausschank"
               }
             ],
-            "noteTitle": "Eine kleine Karte für Reisende",
-            "noteText": "Sioned kocht nach Tagesvorrat und richtet kalte Brotzeit und Wegzehrung her. Rhunedd schenkt am Tresen aus, Llinos trägt an den Tischen auf.",
+            "noteTitle": "Aus der Küche der Gwenithen",
+            "noteText": "Zum Frühstück gibt es Grütze oder Eier mit Speck. Sioned richtet Brotzeit und Wegzehrung her und kocht warme Gerichte nach Tagesvorrat. Rhunedd schenkt am Tresen aus.",
             "items": [
               {
                 "status": "available",
@@ -306,7 +306,7 @@
                 "subtitle": "Hausküche",
                 "unit": "Eine Schüssel und eine Scheibe Brot",
                 "description": "<p>Ein dicker Eintopf aus Gerste, Lauch und Wurzeln der Saison. Dazu gibt es eine Scheibe dunkles Brot.</p>",
-                "image": "./assets/caer-ysgellfor/goods/wurzeleintopf-v2.webp",
+                "image": "./assets/caer-ysgellfor/goods/wurzeleintopf-v3.webp",
                 "usageTags": [
                   "In der Schankstube"
                 ],
@@ -339,7 +339,7 @@
                 "subtitle": "Hausküche",
                 "unit": "Zwei Brotscheiben, Käse und eingelegtes Gemüse",
                 "description": "<p>Kräftiges Brot, fester Hofkäse und eine Kleinigkeit aus dem Einlegtöpfchen. Die Brotzeit lässt sich auch auf dem Hof essen.</p>",
-                "image": "./assets/caer-ysgellfor/goods/kaese-brotzeit-v2.webp",
+                "image": "./assets/caer-ysgellfor/goods/kaese-brotzeit-v3.webp",
                 "usageTags": [
                   "Auch auf dem Hof"
                 ],
@@ -372,7 +372,7 @@
                 "subtitle": "Hausküche",
                 "unit": "Ein Bündel in einfachem Packleinen",
                 "description": "<p>Dunkles Brot und eine Handvoll Scheiben Räucherfleisch für die nächste Etappe. Sioned bindet beides zum Mitnehmen in Leinen ein.</p>",
-                "image": "./assets/caer-ysgellfor/goods/raeucherproviant-v2.webp",
+                "image": "./assets/caer-ysgellfor/goods/raeucherproviant-v3.webp",
                 "usageTags": [
                   "Zum Mitnehmen"
                 ],
@@ -405,9 +405,42 @@
                 "subtitle": "Ausschank",
                 "unit": "Ein Becher · 0,25 l",
                 "description": "<p>Trüber, unvergorener Apfelmost aus regionalen Äpfeln, nach Pressung und Vorrat ausgeschenkt.</p>",
-                "image": "./assets/caer-ysgellfor/goods/apfelmost-v2.webp",
+                "image": "./assets/caer-ysgellfor/goods/apfelmost-v3.webp",
                 "usageTags": [
                   "Am Tresen"
+                ],
+                "origin": "Eigenes Sortiment der Ährengarbe aus bezahltem regionalem Einkauf.",
+                "conditions": "Ausgabe nach Tagesvorrat.",
+                "priceOptions": [],
+                "attributes": []
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Zum Angebot",
+                "originTitle": "Herkunft",
+                "usageTitle": "Ausgabe",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "priceMin": "0,35",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "apfel-haferkuchen",
+                "title": "Apfel-Haferkuchen",
+                "category": "speisen",
+                "definitionCategory": "speisen",
+                "subtitle": "Hausküche",
+                "unit": "Ein Stück",
+                "description": "<p>Ein Stück Haferkuchen mit Apfelspalten. Aderys schneidet es vom Blech und wickelt es auf Wunsch zum Mitnehmen ein.</p>",
+                "image": "./assets/caer-ysgellfor/goods/apfel-haferkuchen-v1.webp",
+                "usageTags": [
+                  "Zum Aufguss oder mit auf den Weg"
                 ],
                 "origin": "Eigenes Sortiment der Ährengarbe aus bezahltem regionalem Einkauf.",
                 "conditions": "Ausgabe nach Tagesvorrat.",
@@ -437,7 +470,7 @@
                 "title": "Dünnes gewässertes Bier",
                 "subtitle": "Alkoholisches Getränk",
                 "unit": "Krug",
-                "image": "./assets/caer-ysgellfor/goods/duennes-bier-v2.webp",
+                "image": "./assets/caer-ysgellfor/goods/duennes-bier-v3.webp",
                 "attributes": [
                   {
                     "label": "Sättigung",
@@ -476,6 +509,573 @@
                 ],
                 "origin": "Bei Fuhrleuten zugekaufter gewöhnlicher Ausschank.",
                 "conditions": "Nach Fassvorrat."
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Zum Angebot",
+                "originTitle": "Herkunft",
+                "usageTitle": "Ausgabe",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "priceMin": "0,25",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "ysgellfor-hafergruetze",
+                "canonicalKey": "standard:taverne:hafergruetze",
+                "category": "speisen",
+                "title": "Hafergrütze mit Schmalz",
+                "subtitle": "Speise",
+                "unit": "Schale",
+                "image": "./assets/caer-ysgellfor/goods/hafergruetze-v1.webp",
+                "attributes": [
+                  {
+                    "label": "Sättigung",
+                    "value": 6
+                  },
+                  {
+                    "label": "Wärme",
+                    "value": 7
+                  },
+                  {
+                    "label": "Frische",
+                    "value": 4
+                  },
+                  {
+                    "label": "Rausch",
+                    "value": 0
+                  },
+                  {
+                    "label": "Reisegut",
+                    "value": 3
+                  },
+                  {
+                    "label": "Preiswert",
+                    "value": 10
+                  }
+                ],
+                "tags": [
+                  "Einfach",
+                  "Warm",
+                  "Billig"
+                ],
+                "features": [],
+                "description": "<p>Grob geschroteter Hafer, langsam mit Wasser und Salz zu einer dicken Grütze gekocht. Ein Klecks Schmalz macht sie herzhaft, warm und zuverlässig sättigend.</p>",
+                "usageTags": [
+                  "Zum Frühstück"
+                ],
+                "origin": "In der Ährengarbe aus regionalen Einkäufen zubereitet.",
+                "conditions": "Nach Tagesvorrat."
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Zum Angebot",
+                "originTitle": "Herkunft",
+                "usageTitle": "Ausgabe",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "priceMin": "1,1",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "ysgellfor-blutwurst-kraut",
+                "canonicalKey": "standard:taverne:blutwurst-kraut",
+                "category": "speisen",
+                "title": "Blutwurst & Kraut",
+                "subtitle": "Speise",
+                "unit": "Teller",
+                "image": "./assets/caer-ysgellfor/goods/blutwurst-kraut-v1.webp",
+                "attributes": [
+                  {
+                    "label": "Sättigung",
+                    "value": 8
+                  },
+                  {
+                    "label": "Wärme",
+                    "value": 7
+                  },
+                  {
+                    "label": "Frische",
+                    "value": 4
+                  },
+                  {
+                    "label": "Rausch",
+                    "value": 0
+                  },
+                  {
+                    "label": "Reisegut",
+                    "value": 2
+                  },
+                  {
+                    "label": "Preiswert",
+                    "value": 8
+                  }
+                ],
+                "tags": [
+                  "Deftig",
+                  "Sauer",
+                  "Brot"
+                ],
+                "features": [],
+                "description": "<p>Dicke Scheiben Blutwurst, scharf angebraten, mit heißem Sauerkraut, Kümmel, Lorbeer und dunklem Brot. Rustikal, kräftig und beliebt bei ehrlichen Essern.</p>",
+                "usageTags": [
+                  "Warm aus der Küche"
+                ],
+                "origin": "In der Ährengarbe aus regionalen Einkäufen zubereitet.",
+                "conditions": "Nach Tagesvorrat."
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Zum Angebot",
+                "originTitle": "Herkunft",
+                "usageTitle": "Ausgabe",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "priceMin": "0,85",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "ysgellfor-bohneneintopf",
+                "canonicalKey": "standard:taverne:bohneneintopf",
+                "category": "speisen",
+                "title": "Bohneneintopf",
+                "subtitle": "Speise",
+                "unit": "Schale",
+                "image": "./assets/caer-ysgellfor/goods/bohneneintopf-v1.webp",
+                "attributes": [
+                  {
+                    "label": "Sättigung",
+                    "value": 8
+                  },
+                  {
+                    "label": "Wärme",
+                    "value": 8
+                  },
+                  {
+                    "label": "Frische",
+                    "value": 5
+                  },
+                  {
+                    "label": "Rausch",
+                    "value": 0
+                  },
+                  {
+                    "label": "Reisegut",
+                    "value": 2
+                  },
+                  {
+                    "label": "Preiswert",
+                    "value": 9
+                  }
+                ],
+                "tags": [
+                  "Bohnen",
+                  "Speck",
+                  "Brot"
+                ],
+                "features": [],
+                "description": "<p>Sämiger Eintopf aus weißen und braunen Bohnen, Lauch, Thymian und gerösteten Speckwürfeln. Rauchig, wärmend und bis zum letzten Löffel sättigend.</p>",
+                "usageTags": [
+                  "Warm aus der Küche"
+                ],
+                "origin": "In der Ährengarbe aus regionalen Einkäufen zubereitet.",
+                "conditions": "Nach Tagesvorrat."
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Zum Angebot",
+                "originTitle": "Herkunft",
+                "usageTitle": "Ausgabe",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "priceMin": "0,2",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "ysgellfor-bauernbrot",
+                "canonicalKey": "standard:taverne:bauernbrot",
+                "category": "speisen",
+                "title": "Geröstetes Bauernbrot",
+                "subtitle": "Beilage",
+                "unit": "2 Scheiben",
+                "image": "./assets/caer-ysgellfor/goods/bauernbrot-v1.webp",
+                "attributes": [
+                  {
+                    "label": "Sättigung",
+                    "value": 4
+                  },
+                  {
+                    "label": "Wärme",
+                    "value": 5
+                  },
+                  {
+                    "label": "Frische",
+                    "value": 5
+                  },
+                  {
+                    "label": "Rausch",
+                    "value": 0
+                  },
+                  {
+                    "label": "Reisegut",
+                    "value": 5
+                  },
+                  {
+                    "label": "Preiswert",
+                    "value": 10
+                  }
+                ],
+                "tags": [
+                  "Brot",
+                  "Beilage",
+                  "Knoblauch"
+                ],
+                "features": [],
+                "description": "<p>Dicke Scheiben Landbrot, über Feuer angeröstet und mit Salzschmalz oder Knoblauchfett bestrichen. Einfach, würzig und gut zu Bier.</p>",
+                "usageTags": [
+                  "Als Beilage oder Brotzeit"
+                ],
+                "origin": "In der Ährengarbe aus regionalen Einkäufen zubereitet.",
+                "conditions": "Nach Tagesvorrat."
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Zum Angebot",
+                "originTitle": "Herkunft",
+                "usageTitle": "Ausgabe",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "priceMin": "1,2",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "ysgellfor-fruehstuecksteller",
+                "canonicalKey": "standard:taverne:fruehstuecksteller",
+                "category": "speisen",
+                "title": "Frühstücksteller",
+                "subtitle": "Speise",
+                "unit": "Teller",
+                "image": "./assets/caer-ysgellfor/goods/fruehstuecksteller-v1.webp",
+                "attributes": [
+                  {
+                    "label": "Sättigung",
+                    "value": 6
+                  },
+                  {
+                    "label": "Wärme",
+                    "value": 5
+                  },
+                  {
+                    "label": "Frische",
+                    "value": 6
+                  },
+                  {
+                    "label": "Rausch",
+                    "value": 0
+                  },
+                  {
+                    "label": "Reisegut",
+                    "value": 2
+                  },
+                  {
+                    "label": "Preiswert",
+                    "value": 9
+                  }
+                ],
+                "tags": [
+                  "Frühstück",
+                  "Speck",
+                  "Ei"
+                ],
+                "features": [],
+                "description": "<p>Knusprige Speckstreifen, Spiegelei und gereifter Hartkäse in dicken Streifen. Ein deftiger Start für Reisende, Handwerker und Leute mit frühem Hunger.</p>",
+                "usageTags": [
+                  "Zum Frühstück"
+                ],
+                "origin": "In der Ährengarbe aus regionalen Einkäufen zubereitet.",
+                "conditions": "Nach Tagesvorrat."
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Zum Angebot",
+                "originTitle": "Herkunft",
+                "usageTitle": "Ausgabe",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "priceMin": "0,85",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "ysgellfor-teigtaschen",
+                "canonicalKey": "standard:taverne:teigtaschen",
+                "category": "speisen",
+                "title": "Teigtaschen",
+                "subtitle": "Speise",
+                "unit": "Portion",
+                "image": "./assets/caer-ysgellfor/goods/teigtaschen-v1.webp",
+                "attributes": [
+                  {
+                    "label": "Sättigung",
+                    "value": 7
+                  },
+                  {
+                    "label": "Wärme",
+                    "value": 7
+                  },
+                  {
+                    "label": "Frische",
+                    "value": 5
+                  },
+                  {
+                    "label": "Rausch",
+                    "value": 0
+                  },
+                  {
+                    "label": "Reisegut",
+                    "value": 3
+                  },
+                  {
+                    "label": "Preiswert",
+                    "value": 8
+                  }
+                ],
+                "tags": [
+                  "Warm",
+                  "Füllung",
+                  "Sättigend"
+                ],
+                "features": [],
+                "description": "<p>Handgemachte Teigtaschen mit Kraut, Pilzen oder Käse, serviert mit Bratensauce oder Kräuterrahm. Nie ganz gleich, aber fast immer sättigend.</p>",
+                "usageTags": [
+                  "Warm aus der Küche"
+                ],
+                "origin": "In der Ährengarbe aus regionalen Einkäufen zubereitet.",
+                "conditions": "Nach Tagesvorrat."
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Zum Angebot",
+                "originTitle": "Herkunft",
+                "usageTitle": "Ausgabe",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "priceMin": "0,5",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "ysgellfor-starkbier",
+                "canonicalKey": "standard:taverne:starkbier",
+                "category": "getraenke",
+                "title": "Einfaches Starkbier",
+                "subtitle": "Alkoholisches Getränk",
+                "unit": "Krug",
+                "image": "./assets/caer-ysgellfor/goods/starkbier-v1.webp",
+                "attributes": [
+                  {
+                    "label": "Sättigung",
+                    "value": 2
+                  },
+                  {
+                    "label": "Wärme",
+                    "value": 4
+                  },
+                  {
+                    "label": "Frische",
+                    "value": 5
+                  },
+                  {
+                    "label": "Rausch",
+                    "value": 6
+                  },
+                  {
+                    "label": "Reisegut",
+                    "value": 1
+                  },
+                  {
+                    "label": "Preiswert",
+                    "value": 8
+                  }
+                ],
+                "tags": [
+                  "Dunkel",
+                  "Malz",
+                  "Söldner"
+                ],
+                "features": [],
+                "description": "<p>Dunkles, malzreiches Bier mit kräftigem Körper, Karamellnote und solider Hopfenbasis. Stark, sättigend und ehrlich gebraut.</p>",
+                "usageTags": [
+                  "Am Tresen"
+                ],
+                "origin": "Ausschank aus regionalem Einkauf.",
+                "conditions": "Nach Fassvorrat."
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Zum Angebot",
+                "originTitle": "Herkunft",
+                "usageTitle": "Ausgabe",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "priceMin": "0,6",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "ysgellfor-apfelwein",
+                "canonicalKey": "standard:taverne:apfelwein",
+                "category": "getraenke",
+                "title": "Apfelwein",
+                "subtitle": "Alkoholisches Getränk",
+                "unit": "Becher",
+                "image": "./assets/caer-ysgellfor/goods/apfelwein-v1.webp",
+                "attributes": [
+                  {
+                    "label": "Sättigung",
+                    "value": 1
+                  },
+                  {
+                    "label": "Wärme",
+                    "value": 2
+                  },
+                  {
+                    "label": "Frische",
+                    "value": 7
+                  },
+                  {
+                    "label": "Rausch",
+                    "value": 4
+                  },
+                  {
+                    "label": "Reisegut",
+                    "value": 1
+                  },
+                  {
+                    "label": "Preiswert",
+                    "value": 8
+                  }
+                ],
+                "tags": [
+                  "Herb",
+                  "Obst",
+                  "Leicht"
+                ],
+                "features": [],
+                "description": "<p>Klarer, herber Wein aus Äpfeln, frisch vergoren und in Holzfässern gereift. Trocken, leicht prickelnd und angenehm für lange Abende.</p>",
+                "usageTags": [
+                  "Am Tresen"
+                ],
+                "origin": "Ausschank aus regionalem Einkauf.",
+                "conditions": "Nach Fassvorrat."
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Zum Angebot",
+                "originTitle": "Herkunft",
+                "usageTitle": "Ausgabe",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "priceMin": "0,25",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "ysgellfor-kraeuteraufguss",
+                "canonicalKey": "standard:taverne:kraeuteraufguss",
+                "category": "getraenke",
+                "title": "Kräuteraufguss",
+                "subtitle": "Tee",
+                "unit": "Becher",
+                "image": "./assets/caer-ysgellfor/goods/kraeuteraufguss-v1.webp",
+                "attributes": [
+                  {
+                    "label": "Sättigung",
+                    "value": 1
+                  },
+                  {
+                    "label": "Wärme",
+                    "value": 7
+                  },
+                  {
+                    "label": "Frische",
+                    "value": 7
+                  },
+                  {
+                    "label": "Rausch",
+                    "value": 0
+                  },
+                  {
+                    "label": "Reisegut",
+                    "value": 1
+                  },
+                  {
+                    "label": "Preiswert",
+                    "value": 9
+                  }
+                ],
+                "tags": [
+                  "Tee",
+                  "Warm",
+                  "Beruhigend"
+                ],
+                "features": [],
+                "description": "<p>Dampfender Aufguss aus getrockneten Kräutern, je nach Vorrat mit Minze, Kamille, Thymian oder Fenchel. Wohltuend an kalten Morgen und langen Abenden.</p>",
+                "usageTags": [
+                  "Heiß am Tisch"
+                ],
+                "origin": "Ausschank aus regionalem Einkauf.",
+                "conditions": "Nach Tagesvorrat."
               }
             ]
           }

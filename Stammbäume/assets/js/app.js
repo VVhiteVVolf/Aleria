@@ -1,7 +1,6 @@
 import { HOUSE_ARWYDD_FAMILY } from './data/house-arwydd-family.js';
 import { configureFamilyEmbedView } from './modules/family-embed/family-embed-view.js';
-import { RETIRED_FAMILY_IDS } from './data/families.registry.js?v=20261128-familienzweige-v1';
-import { createFirebaseClient } from './modules/firebase-platform/firebase-client.js';
+import { RETIRED_FAMILY_IDS } from './data/families.registry.js?v=20261202-gwynthor-v1';
 import { createLocalImageDraftRepository } from './modules/family-assets/local-image-draft-repository.js';
 import { createGitHubFamilyRepository } from './modules/github-publication/github-family-repository.js';
 import { createAlmanachCharacterRepository } from './modules/almanach-bridge/almanach-character-repository.js';
@@ -41,7 +40,6 @@ if (requestedQuery.get('action') === 'start-tree-generator') {
   globalThis.history.replaceState({}, '', cleanedUrl.href);
 }
 const workspaceAccess = resolveWorkspaceAccess(globalThis.location, globalThis.sessionStorage);
-const firebaseClient = createFirebaseClient();
 const cloudRepository = createGitHubFamilyRepository();
 const localRepository = createLocalFamilyRepository(globalThis.localStorage);
 const latestLocalFamilySource = createLatestLocalFamilySource({
@@ -49,7 +47,7 @@ const latestLocalFamilySource = createLatestLocalFamilySource({
   storage: globalThis.localStorage
 });
 const assetRepository = createLocalImageDraftRepository();
-const almanachCharacterRepository = createAlmanachCharacterRepository(firebaseClient);
+const almanachCharacterRepository = createAlmanachCharacterRepository();
 const registeredOrSavedFamily = requestedFamilyId ? loadFamilyById(requestedFamilyId) : null;
 const storedLocalDraft = requestedFamilyId ? localRepository.loadDraft(requestedFamilyId) : null;
 const initialDraftReconciliation = reconcileInitialFamilyDraft({
@@ -74,7 +72,7 @@ const localDraftRecord = localDraft ? { ...localDraft, source: 'local-draft' } :
 const requestedFamily = workspaceAccess.mode === WORKSPACE_MODE.edit
   ? localDraftRecord || registeredOrSavedFamily
   : registeredOrSavedFamily || localDraftRecord;
-const persistedFamily = loadPersistedFamily();
+const persistedFamily = requestedFamily ? null : loadPersistedFamily();
 const availablePersistedFamily = persistedFamily && !RETIRED_FAMILY_IDS.includes(persistedFamily.document.id)
   ? persistedFamily
   : null;

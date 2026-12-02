@@ -990,6 +990,23 @@ export const SITE_BUILD_TASKS = [
       testCommand('Kontinente/tests/aldrimar.test.mjs', 'Kontinente/tests/roriksheim.test.mjs', 'Karten/tests/roriksheim-transfer.test.mjs')]
   },
   {
+    id: 'gwynthor-forges', label: 'Coeddu and Sêlfaen workshops, catalogs, scenes and family links',
+    inputs: ['AleriaAlmanach/modules/coeddu-schmiede/', 'AleriaAlmanach/modules/selfaen-schmiede/',
+      'AleriaAlmanach/assets/coeddu-schmiede/', 'AleriaAlmanach/assets/selfaen-schmiede/',
+      'AleriaAlmanach/scripts/build-coeddu-schmiede.mjs', 'AleriaAlmanach/scripts/build-selfaen-schmiede.mjs', 'AleriaAlmanach/scripts/build-selfaen-characters.mjs',
+      'AleriaAlmanach/modules/archive/archive-section-registration.mjs', 'AleriaAlmanach/modules/guild-services/',
+      'AleriaAlmanach/modules/trade-catalog/', 'AleriaAlmanach/modules/item-register/', 'AleriaAlmanach/AleriaAlmanach.html',
+      'shared/selfaen/', 'CharakterDatenbank/registry.json', 'CharakterDatenbank/generated/characters.snapshot.json',
+      ...['Haus_Coeddu', 'Haus_Eneiniog', 'Haus_Selfaen'].map(leaf => `Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/${leaf}/`),
+      'Stammbäume/assets/js/', 'Stammbäume/assets/images/portraits/haus-selfaen/', 'Stammbäume/tests/selfaen-family.test.mjs',
+      almanach('coeddu-schmiede'), almanach('selfaen-schmiede')],
+    commands: [['AleriaAlmanach/scripts/build-coeddu-schmiede.mjs', '--check'],
+      ['AleriaAlmanach/scripts/build-selfaen-schmiede.mjs', '--check'],
+      ['AleriaAlmanach/scripts/build-selfaen-characters.mjs', '--check'],
+      ['Familien Häuser und Clans/scripts/build-house-content.mjs', '--check', '--houses=haus-coeddu,haus-eneiniog,haus-selfaen'],
+      testCommand(almanach('coeddu-schmiede'), almanach('selfaen-schmiede'), 'Stammbäume/tests/selfaen-family.test.mjs')]
+  },
+  {
     id: 'family-charts', label: 'Family chart release and browser geometry',
     inputs: ['Stammbäume/assets/js/', 'Stammbäume/assets/css/', 'Stammbäume/assets/data/',
       'AleriaAlmanach/modules/einion-biography/', 'AleriaAlmanach/modules/rheinallt-biography/', 'AleriaAlmanach/assets/einion-biography/',

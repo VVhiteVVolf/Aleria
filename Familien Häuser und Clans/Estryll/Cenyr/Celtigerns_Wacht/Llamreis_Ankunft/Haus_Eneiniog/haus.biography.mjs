@@ -80,7 +80,7 @@ export const HOUSE_BIOGRAPHY = {
         "position": "afterWorks",
         "mode": "text",
         "title": "Besitz und Lebensgrundlage",
-        "text": "Der Besitz der Eneiniog ist überschaubar, zweckmäßig und bewusst unspektakulär. Ihr Sitz ist eine beschauliche Burg innerhalb Gwynthors, mehr Verwaltungs- und Wehrpunkt als repräsentatives Machtzeichen. Die Mauern sind alt, gepflegt und funktional; nichts an ihr soll beeindrucken, alles soll bestehen."
+        "text": "Der Besitz der Eneiniog ist überschaubar, zweckmäßig und bewusst unspektakulär. Ihr Sitz ist eine beschauliche Burg innerhalb Gwynthors, mehr Verwaltungs- und Wehrpunkt als repräsentatives Machtzeichen. Die Mauern sind alt, gepflegt und funktional; nichts an ihr soll beeindrucken, alles soll bestehen.\n\nDie Sêlfaen sind eine bürgerliche Gwynthorer Handwerkerfamilie im Dienst der Eneiniog. Für die Kirchen fertigen und reparieren sie Reliquienfassungen, Kelche, Leuchter, Siegel und Weihezeichen. Für Kleriker im Waffendienst fertigen sie auch Waffen und Harnische. Ihre kirchlichen Arbeiten folgen dem schlichten, haltbaren Stil der Eneiniog."
       },
       {
         "position": "afterWorks",
@@ -109,6 +109,18 @@ export const HOUSE_BIOGRAPHY = {
         "title": "Haus Eneiniog · vollständige Hausseite",
         "text": "Chronik, Besitz, Wappen und Hof mit verlinkten Portraits.",
         "link": "../Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-eneiniog"
+      },
+      {
+        "title": "Familie Sêlfaen",
+        "text": "Bürgerliche Metallhandwerkerfamilie in Gwynthor im Dienst der Eneiniog.",
+        "link": "../Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-selfaen",
+        "icon": ""
+      },
+      {
+        "title": "Kirchenschmiede Sêlfaen",
+        "text": "Die beauftragte Familienwerkstatt im Almanach.",
+        "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=selfaen-schmiede",
+        "icon": ""
       }
     ],
     "footer": ""
