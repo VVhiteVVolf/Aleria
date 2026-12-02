@@ -124,7 +124,7 @@ export function withCenyrFamilyBranches(family) {
   const portraits = { ...cenyrBranchPortraits[id], ...recoveredCenyrPortraits[id] };
   const portraitRevision = plan.revision + (cenyrBranchPortraits[id] ? 1 : 0);
   const { existingPortraitRevisions = {} } = plan;
-  const revision = Math.max(portraitRevision, ...Object.values(existingPortraitRevisions));
+  const revision = Math.max(base.extensions.sourceRevision || 0, portraitRevision, ...Object.values(existingPortraitRevisions));
   const additions = plan.members.map(entry => makeMember(entry, home, portraits, portraitRevision));
   const existing = base.persons.map(person => existingPersonUpdate(person, plan, portraits,
     existingPortraitRevisions[person.id] ?? portraitRevision));

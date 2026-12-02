@@ -10,6 +10,7 @@ import { houseRankLabel } from '../../Kontinente/modules/territory-directory/hou
 import { HOUSE_RANKS } from '../modules/house-content/house-ranks.generated.mjs';
 import { createHouseBiography, createHousePageData } from '../modules/house-content/house-content-outputs.mjs';
 import { reviewedBiographySourceRevision, reviewedGraphFingerprint } from './house-lore-reviewed-expectations.mjs';
+import { projectReviewedLaterFamilySource } from '../../Kontinente/tests/support/reviewed-later-family-source-projection.mjs';
 import { shouldPublish } from '../../netlify/build/site-publish.mjs';
 
 const root = new URL('../../', import.meta.url);
@@ -71,7 +72,7 @@ test('Alle 18 bestehenden Stammbäume bleiben gegenüber dem gesicherten Graphbe
   for (const baseline of before) {
     const record = records.get(baseline.id);
     assert.ok(record, baseline.id);
-    assert.equal(sha256(JSON.stringify(graph(record.family))),
+    assert.equal(sha256(JSON.stringify(graph(projectReviewedLaterFamilySource(record).family))),
       reviewedGraphFingerprint(baseline.id, baseline.graphFingerprint), baseline.id);
   }
 });

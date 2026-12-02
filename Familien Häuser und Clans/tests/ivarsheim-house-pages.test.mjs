@@ -9,6 +9,7 @@ import { normalizeFamily, validateFamily } from '../../Stammbäume/assets/js/dom
 import { resolveRegisteredFamilyUpgrade } from '../../Stammbäume/assets/js/services/family-registry-upgrade.js';
 import { createHouseBiography, createHousePageData } from '../modules/house-content/house-content-outputs.mjs';
 import { reviewedGraphFingerprint } from './house-lore-reviewed-expectations.mjs';
+import { projectReviewedLaterFamilySource } from '../../Kontinente/tests/support/reviewed-later-family-source-projection.mjs';
 
 const root = new URL('../../', import.meta.url);
 const feature = new URL('../', import.meta.url);
@@ -76,7 +77,7 @@ test('zwölf vorhandene Ivarsheim-Familien und der neue Clan Hrafnvald besitzen 
 test('sämtliche zwölf alten Graphen, Hausprofile, Titel und Ortsordner bleiben unverändert', () => {
   for (const [id, previous] of initial) {
     const record = records.get(id), family = record.family;
-    assert.equal(sha(JSON.stringify(graph(family))), reviewedGraphFingerprint(id, previous.graphFingerprint), id);
+    assert.equal(sha(JSON.stringify(graph(projectReviewedLaterFamilySource(record).family))), reviewedGraphFingerprint(id, previous.graphFingerprint), id);
     assert.deepEqual(family.document.houseProfile, previous.profile, id);
     assert.deepEqual(record.houseProfile, previous.profile, id);
     assert.deepEqual(record.folderPath, previous.folderPath, id);
@@ -90,9 +91,10 @@ test('sämtliche zwölf alten Graphen, Hausprofile, Titel und Ortsordner bleiben
 
 test('Wolfshorn, Bleiddorn und Trachwylls Vennyr-Ursprung bleiben eigenständige unveränderte Akten', () => {
   for (const previous of fixture.protectedRelatedRecords) {
-    const family = records.get(previous.id)?.family;
+    const record = records.get(previous.id);
+    const family = record?.family;
     assert.ok(family, previous.id);
-    assert.equal(sha(JSON.stringify(graph(family))), reviewedGraphFingerprint(previous.id, previous.graphFingerprint), previous.id);
+    assert.equal(sha(JSON.stringify(graph(projectReviewedLaterFamilySource(record).family))), reviewedGraphFingerprint(previous.id, previous.graphFingerprint), previous.id);
     assert.deepEqual(family.document.houseProfile, previous.profile, previous.id);
     assert.equal(family.document.title, previous.title, previous.id);
   }

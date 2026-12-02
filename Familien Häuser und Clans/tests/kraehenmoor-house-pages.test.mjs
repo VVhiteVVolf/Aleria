@@ -10,6 +10,7 @@ import { resolveRegisteredFamilyUpgrade } from '../../Stammbäume/assets/js/serv
 import { createHouseBiography, createHousePageData } from '../modules/house-content/house-content-outputs.mjs';
 import { reviewedBiographySourceRevision, reviewedContentVersion,
   reviewedGraphFingerprint } from './house-lore-reviewed-expectations.mjs';
+import { projectReviewedLaterFamilySource } from '../../Kontinente/tests/support/reviewed-later-family-source-projection.mjs';
 
 const root = new URL('../../', import.meta.url);
 const feature = new URL('../', import.meta.url);
@@ -77,7 +78,7 @@ test('alle 26 öffentlichen Krähenmoor-Familien besitzen registrierte Hausseite
 test('sämtliche Graphen, Personen, Ränge, Hausprofile, Titel und Ortsordner bleiben unverändert', () => {
   for (const [id, previous] of initial) {
     const record = records.get(id), family = record.family;
-    assert.equal(sha(JSON.stringify(graph(family))), reviewedGraphFingerprint(id, previous.graphFingerprint), id);
+    assert.equal(sha(JSON.stringify(graph(projectReviewedLaterFamilySource(record).family))), reviewedGraphFingerprint(id, previous.graphFingerprint), id);
     assert.deepEqual(record.houseProfile, previous.profile, id);
     assert.deepEqual(family.document.houseProfile, previous.profile, id);
     assert.deepEqual(record.folderPath, previous.folderPath, id);

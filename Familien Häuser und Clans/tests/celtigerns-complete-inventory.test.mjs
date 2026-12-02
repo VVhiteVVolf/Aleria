@@ -42,9 +42,10 @@ const serviceFamilyIds = new Set(['haus-caws', 'haus-gofal', 'haus-hwylbren', 'h
 const newCenyrHouseIds = new Set(['haus-gwlannor']);
 const admittedGuardHouseRevisions = new Map([
   ['haus-brandyddyn', 6], ['haus-curiad', 6], ['haus-myrgath', 7],
+  ['haus-caelrith', 5], ['haus-aelgorn', 5],
 ]);
 const newReleaseHouseIds = new Set([
-  ...newCenyrHouseIds, 'haus-maesren',
+  ...newCenyrHouseIds, 'haus-maesren', 'haus-selfaen',
   ...newGuardHouseIds, 'haus-aurdden', 'haus-halenrhyd', 'haus-caeffyn', 'haus-ruddgraen', 'glynmor', 'haus-chamois',
   'haus-bwach', 'haus-afelwyn', 'haus-caehelyg', 'haus-cyffiniau', 'haus-gwerfil', ...serviceFamilyIds,
 ]);
