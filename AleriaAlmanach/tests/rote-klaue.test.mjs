@@ -48,7 +48,12 @@ test('family is serial, twins are siblings, and only Lucan has a spouse', () => 
   assert.ok(!family.partnerships.some(p => p.participantIds.includes('klaue-camilla')));
   const married = family.partnerships.find(p => p.participantIds.includes('klaue-lucan'));
   assert.deepEqual(married.participantIds, ['klaue-lucan', 'klaue-aerwen']);
-  assert.ok(KLAUE_FAMILY.filter(p => p.death).every(p => !p.portrait));
+  assert.deepEqual(KLAUE_FAMILY.filter(p => p.death).map(p => [p.key, p.portrait]), [
+    ['decian', './assets/rote-klaue/portraits/decian-v1.webp'],
+    ['severina', '']
+  ]);
+  assert.equal(family.persons.find(p => p.id === 'klaue-decian').portrait, '../AleriaAlmanach/assets/rote-klaue/portraits/decian-v1.webp');
+  assert.ok(!entry.sessionCast.includes('person--rote-klaue--decian'));
   assert.match(entry.pages[2].familyTree.source, /family=haus-valerus/);
 });
 test('staff contains three distinct legionaries and two explicitly vacant runners', async () => {
@@ -102,5 +107,7 @@ test('local assets retain their generated sources and authorized alpha changes o
     }
     if (asset.postprocess) assert.equal(asset.postprocess.rgbUnchanged, true);
   }
-  for (const p of KLAUE_LIVING) await access(new URL(p.portrait, new URL('../', import.meta.url)));
+  for (const p of [...KLAUE_FAMILY, ...KLAUE_STAFF].filter(p => p.portrait)) {
+    await access(new URL(p.portrait, new URL('../', import.meta.url)));
+  }
 });
