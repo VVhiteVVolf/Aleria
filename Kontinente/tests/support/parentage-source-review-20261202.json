@@ -1,0 +1,14 @@
+{
+  "schema": "aleria.reviewed-parentage-source-successor",
+  "schemaVersion": 1,
+  "base": "98d4c4d57d6c036f6c56880c850fbf31dede5d30",
+  "path": "Stammbäume/assets/js/adapters/family-chart-adapter.js",
+  "predecessorSha256": "03b8e3028b5fff148d1c9384cb189ad3973a2a75e5acb35966ca356a842d346b",
+  "currentSha256": "ed2f5ea5393070c6c20c02a71dbecca0a63c00e96ea10b78fc8ea1dc64223bed",
+  "hunks": [
+    {
+      "before": "    const registeredHouse = options.resolveHouse?.(houseId);",
+      "after": "    const registeredHouse = localHouse?.name && localHouse?.emblem\n      ? null\n      : options.resolveHouse?.(houseId);"
+    }
+  ]
+}

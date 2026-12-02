@@ -1,3 +1,4 @@
+import performanceReview from './parentage-source-review-20261202.json' with { type:'json' };
 import cenyrReview from './parentage-source-review-20261128.json' with { type:'json' };
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -14,7 +15,11 @@ export function reviewedParentageSourceHash(source,bytes) {
   assert.equal(review.hunks.length,2,label+'/hunks');
   assert.equal(cenyrReview.path,layoutReview.path,label+'/cenyr-successor-path');
   assert.equal(cenyrReview.predecessorSha256,layoutReview.currentSha256,label+'/cenyr-successor-chain');
-  const publicNovember=restoreReviewedSource(bytes,cenyrReview,label+'/cenyr');
+  assert.equal(performanceReview.path,cenyrReview.path,label+'/performance-successor-path');
+  assert.equal(performanceReview.predecessorSha256,cenyrReview.currentSha256,label+'/performance-successor-chain');
+  assert.equal(performanceReview.hunks.length,1,label+'/performance-hunks');
+  const november28=restoreReviewedSource(bytes,performanceReview,label+'/performance');
+  const publicNovember=restoreReviewedSource(november28,cenyrReview,label+'/cenyr');
   const predecessor=restoreReviewedSource(publicNovember,layoutReview,label+'/layout');
   restoreReviewedSource(predecessor,review,label);
   return source.sha256;

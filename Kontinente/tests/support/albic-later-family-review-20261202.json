@@ -1,0 +1,1755 @@
+{
+  "reason": "Reviewed marriage counterpart portraits, existing Eneiniog house profile and exact Valerus portrait and register placement. Historical proofs retain their existing byte hashes.",
+  "publicCommit": "98d4c4d57d6c036f6c56880c850fbf31dede5d30",
+  "candidateCommit": "27092474d51900eec9d19ac4a9b0f2d14747ed9a",
+  "reviews": [
+    {
+      "familyId": "haus-aelmor",
+      "proof": {
+        "expectedCurrentSha256": "b69abcb0490ab97244e971cfe25e0a79dfd8486f542350530a870f7f215de9ef",
+        "expectedHistoricalSha256": "f73fb1f120b5be6ea582da1bdac83cf0ffe9c49a75b99ee96962ad0b7af55d7b"
+      },
+      "fields": [
+        {
+          "path": [
+            "family",
+            "persons",
+            "@bryn-braglas",
+            "portrait"
+          ],
+          "beforePresent": true,
+          "before": "",
+          "afterPresent": true,
+          "after": "assets/images/portraits/haus-braglas/bryn-braglas-v1.webp"
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@bryn-braglas",
+            "extensions",
+            "registryManagedFieldRevisions"
+          ],
+          "beforePresent": true,
+          "before": {},
+          "afterPresent": true,
+          "after": {
+            "portrait": 6
+          }
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@bryn-braglas",
+            "extensions",
+            "registryManagedFieldPreviousValues"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": {
+            "portrait": [
+              "",
+              ""
+            ]
+          }
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@bryn-braglas",
+            "extensions",
+            "registryManagedFields"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": [
+            "portrait"
+          ]
+        },
+        {
+          "path": [
+            "family",
+            "extensions",
+            "sourceRevision"
+          ],
+          "beforePresent": true,
+          "before": 5,
+          "afterPresent": true,
+          "after": 6
+        },
+        {
+          "path": [
+            "family",
+            "extensions",
+            "marriagePortraitInventory"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": "assets/data/source-inventories/marriage-portraits-20261201.json"
+        }
+      ],
+      "historicalObjectOrders": []
+    },
+    {
+      "familyId": "haus-blach",
+      "proof": {
+        "expectedCurrentSha256": "4db4cf255149632e2f032e3a50b0fcd05cbaa6b5b9b794c7d1a05bac0a59d6b4",
+        "expectedHistoricalSha256": "10768643107788ef678e506d11f569be0aa35ef42ca366522c7428a74b93da94"
+      },
+      "fields": [
+        {
+          "path": [
+            "family",
+            "persons",
+            "@meiriona-morforwyn",
+            "portrait"
+          ],
+          "beforePresent": true,
+          "before": "",
+          "afterPresent": true,
+          "after": "assets/images/portraits/haus-morforwyn/meiriona-morforwyn.png"
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@meiriona-morforwyn",
+            "extensions",
+            "registryManagedFieldPreviousValues"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": {
+            "portrait": [
+              "",
+              ""
+            ]
+          }
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@meiriona-morforwyn",
+            "extensions",
+            "registryManagedFieldRevisions"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": {
+            "portrait": 4
+          }
+        },
+        {
+          "path": [
+            "family",
+            "extensions",
+            "sourceRevision"
+          ],
+          "beforePresent": true,
+          "before": 3,
+          "afterPresent": true,
+          "after": 4
+        },
+        {
+          "path": [
+            "family",
+            "extensions",
+            "marriagePortraitInventory"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": "assets/data/source-inventories/marriage-portraits-20261201.json"
+        }
+      ],
+      "historicalObjectOrders": []
+    },
+    {
+      "familyId": "haus-braglas",
+      "proof": {
+        "expectedCurrentSha256": "e8d8b7fcf593a2f215e98e2689e4bf2c3b785aac73e628e88207a031f67077ef",
+        "expectedHistoricalSha256": "e86fa243cbc6bd27f49635d8d689595d58defd6db37dbbfccae8b1edf8cc4db9"
+      },
+      "fields": [
+        {
+          "path": [
+            "family",
+            "persons",
+            "@anwen-aelmor",
+            "portrait"
+          ],
+          "beforePresent": true,
+          "before": "",
+          "afterPresent": true,
+          "after": "assets/images/portraits/haus-aelmor/anwen-aelmor-v1.webp"
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@anwen-aelmor",
+            "extensions",
+            "registryManagedFieldRevisions"
+          ],
+          "beforePresent": true,
+          "before": {},
+          "afterPresent": true,
+          "after": {
+            "portrait": 6
+          }
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@anwen-aelmor",
+            "extensions",
+            "registryManagedFieldPreviousValues"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": {
+            "portrait": [
+              "",
+              ""
+            ]
+          }
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@anwen-aelmor",
+            "extensions",
+            "registryManagedFields"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": [
+            "portrait"
+          ]
+        },
+        {
+          "path": [
+            "family",
+            "extensions",
+            "sourceRevision"
+          ],
+          "beforePresent": true,
+          "before": 5,
+          "afterPresent": true,
+          "after": 6
+        },
+        {
+          "path": [
+            "family",
+            "extensions",
+            "marriagePortraitInventory"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": "assets/data/source-inventories/marriage-portraits-20261201.json"
+        }
+      ],
+      "historicalObjectOrders": []
+    },
+    {
+      "familyId": "haus-eneiniog",
+      "proof": {
+        "expectedCurrentSha256": "16796b5d51b033bbd4b90a5608327f9d38c76f5c3978ee33705841a65ac1e5b2",
+        "expectedHistoricalSha256": "40aeffed60d7f31e75133429eb209e7bc5477c946eea4c35a93eda37fa7f0768"
+      },
+      "fields": [
+        {
+          "path": [
+            "family",
+            "extensions",
+            "sourceRevision"
+          ],
+          "beforePresent": true,
+          "before": 3,
+          "afterPresent": true,
+          "after": 5
+        },
+        {
+          "path": [
+            "family",
+            "extensions",
+            "houseBiographyModule",
+            "house",
+            "extraSections",
+            "2",
+            "text"
+          ],
+          "beforePresent": true,
+          "before": "Der Besitz der Eneiniog ist überschaubar, zweckmäßig und bewusst unspektakulär. Ihr Sitz ist eine beschauliche Burg innerhalb Gwynthors, mehr Verwaltungs- und Wehrpunkt als repräsentatives Machtzeichen. Die Mauern sind alt, gepflegt und funktional; nichts an ihr soll beeindrucken, alles soll bestehen.",
+          "afterPresent": true,
+          "after": "Der Besitz der Eneiniog ist überschaubar, zweckmäßig und bewusst unspektakulär. Ihr Sitz ist eine beschauliche Burg innerhalb Gwynthors, mehr Verwaltungs- und Wehrpunkt als repräsentatives Machtzeichen. Die Mauern sind alt, gepflegt und funktional; nichts an ihr soll beeindrucken, alles soll bestehen.\n\nDie Sêlfaen sind eine bürgerliche Gwynthorer Handwerkerfamilie im Dienst der Eneiniog. Für die Kirchen fertigen und reparieren sie Reliquienfassungen, Kelche, Leuchter, Siegel und Weihezeichen. Für Kleriker im Waffendienst fertigen sie auch Waffen und Harnische. Ihre kirchlichen Arbeiten folgen dem schlichten, haltbaren Stil der Eneiniog."
+        },
+        {
+          "path": [
+            "family",
+            "extensions",
+            "houseBiographyModule",
+            "house",
+            "documents"
+          ],
+          "beforePresent": true,
+          "before": [
+            {
+              "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/haus-eneiniog.png",
+              "title": "Haus Eneiniog · vollständige Hausseite",
+              "text": "Chronik, Besitz, Wappen und Hof mit verlinkten Portraits.",
+              "link": "../Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-eneiniog"
+            }
+          ],
+          "afterPresent": true,
+          "after": [
+            {
+              "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/haus-eneiniog.png",
+              "title": "Haus Eneiniog · vollständige Hausseite",
+              "text": "Chronik, Besitz, Wappen und Hof mit verlinkten Portraits.",
+              "link": "../Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-eneiniog"
+            },
+            {
+              "title": "Familie Sêlfaen",
+              "text": "Bürgerliche Metallhandwerkerfamilie in Gwynthor im Dienst der Eneiniog.",
+              "link": "../Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-selfaen",
+              "icon": ""
+            },
+            {
+              "title": "Kirchenschmiede Sêlfaen",
+              "text": "Die beauftragte Familienwerkstatt im Almanach.",
+              "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=selfaen-schmiede",
+              "icon": ""
+            }
+          ]
+        }
+      ],
+      "historicalObjectOrders": []
+    },
+    {
+      "familyId": "haus-estmere",
+      "proof": {
+        "expectedCurrentSha256": "c0fccd7cd8f839cdf761fd87fd8097caa79336dea54d117950599d0f36f45240",
+        "expectedHistoricalSha256": "6f62643fd5ff078998b660a389717a0e0309ee486c144bc50528cf0707eb6f64"
+      },
+      "fields": [
+        {
+          "path": [
+            "family",
+            "persons",
+            "@person-1334198a",
+            "portrait"
+          ],
+          "beforePresent": true,
+          "before": "",
+          "afterPresent": true,
+          "after": "assets/images/portraits/haus-pysgod/aethelbeth-estmere.jpg"
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@person-1334198a",
+            "extensions",
+            "registryManagedFieldPreviousValues"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": {
+            "portrait": [
+              "",
+              ""
+            ]
+          }
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@person-1334198a",
+            "extensions",
+            "registryManagedFieldRevisions"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": {
+            "portrait": 6
+          }
+        },
+        {
+          "path": [
+            "family",
+            "extensions",
+            "sourceRevision"
+          ],
+          "beforePresent": true,
+          "before": 5,
+          "afterPresent": true,
+          "after": 6
+        },
+        {
+          "path": [
+            "family",
+            "extensions",
+            "marriagePortraitInventory"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": "assets/data/source-inventories/marriage-portraits-20261201.json"
+        }
+      ],
+      "historicalObjectOrders": []
+    },
+    {
+      "familyId": "haus-feuerherz",
+      "proof": {
+        "expectedCurrentSha256": "17af4b859883c3160ff69aef21db1d932a8332fc10634b1b57b9c202d31979df",
+        "expectedHistoricalSha256": "a9df55235e8deb5e5f3182a9b4510b596a7a559d0bfeeb551eac8c85690bf8bd"
+      },
+      "fields": [
+        {
+          "path": [
+            "family",
+            "persons",
+            "@nvjar-goldglanz",
+            "portrait"
+          ],
+          "beforePresent": true,
+          "before": "",
+          "afterPresent": true,
+          "after": "assets/images/portraits/haus-goldglanz/nvjar-goldglanz.png"
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@nvjar-goldglanz",
+            "extensions",
+            "registryManagedFieldRevisions"
+          ],
+          "beforePresent": true,
+          "before": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          },
+          "afterPresent": true,
+          "after": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 9,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@nvjar-goldglanz",
+            "extensions",
+            "registryManagedFieldPreviousValues"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": {
+            "portrait": [
+              "",
+              ""
+            ]
+          }
+        },
+        {
+          "path": [
+            "family",
+            "extensions",
+            "sourceRevision"
+          ],
+          "beforePresent": true,
+          "before": 8,
+          "afterPresent": true,
+          "after": 9
+        },
+        {
+          "path": [
+            "family",
+            "extensions",
+            "marriagePortraitInventory"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": "assets/data/source-inventories/marriage-portraits-20261201.json"
+        }
+      ],
+      "historicalObjectOrders": []
+    },
+    {
+      "familyId": "haus-morthwyll",
+      "proof": {
+        "expectedCurrentSha256": "bce9b9371575e3960710c8bc5b38d8b5c7bf84a9100d7c8e22eef703ffdb8fc2",
+        "expectedHistoricalSha256": "8b4889d5bba3d22b60f7a86d752b72ab3f98cde98d565f73782028db54f690f3"
+      },
+      "fields": [
+        {
+          "path": [
+            "family",
+            "persons",
+            "@ursula-skogg",
+            "portrait"
+          ],
+          "beforePresent": true,
+          "before": "",
+          "afterPresent": true,
+          "after": "assets/images/portraits/haus-skogg/ursula-skogg.png"
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@ursula-skogg",
+            "extensions",
+            "registryManagedFieldRevisions"
+          ],
+          "beforePresent": true,
+          "before": {
+            "worldPersonId": 3,
+            "name": 3,
+            "title": 3,
+            "sex": 3,
+            "status": 3,
+            "birth": 3,
+            "death": 3,
+            "portrait": 3,
+            "portraitPlaceholder": 3,
+            "houseId": 3,
+            "familyRole": 3,
+            "lineageRole": 3,
+            "tags": 3,
+            "notes": 3
+          },
+          "afterPresent": true,
+          "after": {
+            "worldPersonId": 3,
+            "name": 3,
+            "title": 3,
+            "sex": 3,
+            "status": 3,
+            "birth": 3,
+            "death": 3,
+            "portrait": 6,
+            "portraitPlaceholder": 3,
+            "houseId": 3,
+            "familyRole": 3,
+            "lineageRole": 3,
+            "tags": 3,
+            "notes": 3
+          }
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@ursula-skogg",
+            "extensions",
+            "registryManagedFieldPreviousValues"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": {
+            "portrait": [
+              "",
+              ""
+            ]
+          }
+        },
+        {
+          "path": [
+            "family",
+            "extensions",
+            "sourceRevision"
+          ],
+          "beforePresent": true,
+          "before": 5,
+          "afterPresent": true,
+          "after": 6
+        },
+        {
+          "path": [
+            "family",
+            "extensions",
+            "marriagePortraitInventory"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": "assets/data/source-inventories/marriage-portraits-20261201.json"
+        }
+      ],
+      "historicalObjectOrders": []
+    },
+    {
+      "familyId": "haus-neidr",
+      "proof": {
+        "expectedCurrentSha256": "0817b22466949e701d0c59f166f2a285322575e38e249ee653e187664f254e56",
+        "expectedHistoricalSha256": "8cc11c096fd37ae2086442b102a89ee86657f4fbac839324d7efec71f1ff8461"
+      },
+      "fields": [
+        {
+          "path": [
+            "family",
+            "persons",
+            "@iowaneth-pyrth",
+            "portrait"
+          ],
+          "beforePresent": true,
+          "before": "",
+          "afterPresent": true,
+          "after": "assets/images/portraits/haus-pyrth/iowaneth-pyrth.png"
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@iowaneth-pyrth",
+            "extensions",
+            "registryManagedFieldRevisions"
+          ],
+          "beforePresent": true,
+          "before": {},
+          "afterPresent": true,
+          "after": {
+            "portrait": 12
+          }
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@iowaneth-pyrth",
+            "extensions",
+            "registryManagedFieldPreviousValues"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": {
+            "portrait": [
+              "",
+              ""
+            ]
+          }
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@iowaneth-pyrth",
+            "extensions",
+            "registryManagedFields"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": [
+            "portrait"
+          ]
+        },
+        {
+          "path": [
+            "family",
+            "extensions",
+            "sourceRevision"
+          ],
+          "beforePresent": true,
+          "before": 11,
+          "afterPresent": true,
+          "after": 12
+        },
+        {
+          "path": [
+            "family",
+            "extensions",
+            "marriagePortraitInventory"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": "assets/data/source-inventories/marriage-portraits-20261201.json"
+        }
+      ],
+      "historicalObjectOrders": []
+    },
+    {
+      "familyId": "haus-pendrag",
+      "proof": {
+        "expectedCurrentSha256": "36621167b38fc7f35f7b54afa6b085cc3928d87940902fb55b4c5076e3846970",
+        "expectedHistoricalSha256": "a6dc4107424b72fc152f99b4ac92bb63b5b84f81d42ca82431f3c79bade8ba27"
+      },
+      "fields": [
+        {
+          "path": [
+            "family",
+            "persons",
+            "@annegrit-vaeren",
+            "portrait"
+          ],
+          "beforePresent": true,
+          "before": "",
+          "afterPresent": true,
+          "after": "assets/images/portraits/haus-vaeren/annegrit-vaeren.png"
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@annegrit-vaeren",
+            "extensions",
+            "registryManagedFieldRevisions"
+          ],
+          "beforePresent": true,
+          "before": {
+            "birth": 8
+          },
+          "afterPresent": true,
+          "after": {
+            "birth": 8,
+            "portrait": 9
+          }
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@annegrit-vaeren",
+            "extensions",
+            "registryManagedFields"
+          ],
+          "beforePresent": true,
+          "before": [
+            "birth"
+          ],
+          "afterPresent": true,
+          "after": [
+            "birth",
+            "portrait"
+          ]
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@annegrit-vaeren",
+            "extensions",
+            "registryManagedFieldPreviousValues"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": {
+            "portrait": [
+              "",
+              ""
+            ]
+          }
+        },
+        {
+          "path": [
+            "family",
+            "extensions",
+            "sourceRevision"
+          ],
+          "beforePresent": true,
+          "before": 8,
+          "afterPresent": true,
+          "after": 9
+        },
+        {
+          "path": [
+            "family",
+            "extensions",
+            "marriagePortraitInventory"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": "assets/data/source-inventories/marriage-portraits-20261201.json"
+        }
+      ],
+      "historicalObjectOrders": []
+    },
+    {
+      "familyId": "haus-pendrwn",
+      "proof": {
+        "expectedCurrentSha256": "29ec01a42bf02a0a379a4c090193e29df6f83a71b9b6e5e02e73252a44434b8f",
+        "expectedHistoricalSha256": "83ddba2315d816fe0fb7c117ddfd7be189b2df1fd263e3d3073e6d182c41d7d4"
+      },
+      "fields": [
+        {
+          "path": [
+            "family",
+            "persons",
+            "@meilyr-pendrwn",
+            "extensions",
+            "registryManagedFieldRevisions"
+          ],
+          "beforePresent": true,
+          "before": {
+            "portrait": 3
+          },
+          "afterPresent": true,
+          "after": {
+            "portrait": 7
+          }
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@meilyr-pendrwn",
+            "extensions",
+            "registryManagedFieldPreviousValues"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": {
+            "portrait": [
+              "assets/images/portraits/haus-pendrwn/meilyr-pendrwn.png",
+              ""
+            ]
+          }
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@eirwen-swyll",
+            "portrait"
+          ],
+          "beforePresent": true,
+          "before": "",
+          "afterPresent": true,
+          "after": "assets/images/portraits/haus-swyll/eirwen-swyll-v1.webp"
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@eirwen-swyll",
+            "extensions",
+            "registryManagedFieldRevisions"
+          ],
+          "beforePresent": true,
+          "before": {},
+          "afterPresent": true,
+          "after": {
+            "portrait": 7
+          }
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@eirwen-swyll",
+            "extensions",
+            "registryManagedFieldPreviousValues"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": {
+            "portrait": [
+              "",
+              ""
+            ]
+          }
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@eirwen-swyll",
+            "extensions",
+            "registryManagedFields"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": [
+            "portrait"
+          ]
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@gwenith-pendrwn",
+            "extensions",
+            "registryManagedFieldRevisions"
+          ],
+          "beforePresent": true,
+          "before": {
+            "portrait": 3
+          },
+          "afterPresent": true,
+          "after": {
+            "portrait": 7
+          }
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@gwenith-pendrwn",
+            "extensions",
+            "registryManagedFieldPreviousValues"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": {
+            "portrait": [
+              "assets/images/portraits/haus-pendrwn/gwenith-pendrwn.png",
+              ""
+            ]
+          }
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@caradog-draenmelyn",
+            "portrait"
+          ],
+          "beforePresent": true,
+          "before": "",
+          "afterPresent": true,
+          "after": "assets/images/portraits/haus-draenmelyn/caradog-draenmelyn-v1.webp"
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@caradog-draenmelyn",
+            "extensions",
+            "registryManagedFieldRevisions"
+          ],
+          "beforePresent": true,
+          "before": {},
+          "afterPresent": true,
+          "after": {
+            "portrait": 7
+          }
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@caradog-draenmelyn",
+            "extensions",
+            "registryManagedFieldPreviousValues"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": {
+            "portrait": [
+              "",
+              ""
+            ]
+          }
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@caradog-draenmelyn",
+            "extensions",
+            "registryManagedFields"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": [
+            "portrait"
+          ]
+        },
+        {
+          "path": [
+            "family",
+            "extensions",
+            "sourceRevision"
+          ],
+          "beforePresent": true,
+          "before": 6,
+          "afterPresent": true,
+          "after": 7
+        },
+        {
+          "path": [
+            "family",
+            "extensions",
+            "marriagePortraitInventory"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": "assets/data/source-inventories/marriage-portraits-20261201.json"
+        }
+      ],
+      "historicalObjectOrders": []
+    },
+    {
+      "familyId": "haus-skogg",
+      "proof": {
+        "expectedCurrentSha256": "dcb432095aba9b576027c319f1fe6cf9b5511edf9cb6450fb1a3c4847b3c0dc1",
+        "expectedHistoricalSha256": "4df69db2afe53b204fb6cd3036d1225d9ad178dff6fd4d5608060448ecf79b4f"
+      },
+      "fields": [
+        {
+          "path": [
+            "family",
+            "persons",
+            "@freydis-freiwinter",
+            "portrait"
+          ],
+          "beforePresent": true,
+          "before": "",
+          "afterPresent": true,
+          "after": "assets/images/portraits/haus-freiwinter/freydis-freiwinter.png"
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@freydis-freiwinter",
+            "extensions",
+            "registryManagedFieldPreviousValues"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": {
+            "portrait": [
+              "",
+              ""
+            ]
+          }
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@freydis-freiwinter",
+            "extensions",
+            "registryManagedFieldRevisions"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": {
+            "portrait": 6
+          }
+        },
+        {
+          "path": [
+            "family",
+            "extensions",
+            "sourceRevision"
+          ],
+          "beforePresent": true,
+          "before": 5,
+          "afterPresent": true,
+          "after": 6
+        },
+        {
+          "path": [
+            "family",
+            "extensions",
+            "marriagePortraitInventory"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": "assets/data/source-inventories/marriage-portraits-20261201.json"
+        }
+      ],
+      "historicalObjectOrders": []
+    },
+    {
+      "familyId": "haus-ui-talamh",
+      "proof": {
+        "expectedCurrentSha256": "0fe1e6e0354d7bb8b643d010e2440ee787bc0c2abd1703fd88e8807117c2fea8",
+        "expectedHistoricalSha256": "cb673d7e884f4cfb45d2938958dcbd48832a7fab63f28afa2c4400f16860c584"
+      },
+      "fields": [
+        {
+          "path": [
+            "family",
+            "persons",
+            "@daithin-cumhail",
+            "portrait"
+          ],
+          "beforePresent": true,
+          "before": "",
+          "afterPresent": true,
+          "after": "assets/images/portraits/haus-mac-ard-cumhaill/daithin-cumhail.jpg"
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@daithin-cumhail",
+            "extensions",
+            "registryManagedFieldPreviousValues"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": {
+            "portrait": [
+              "",
+              ""
+            ]
+          }
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@daithin-cumhail",
+            "extensions",
+            "registryManagedFields"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": [
+            "portrait"
+          ]
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@daithin-cumhail",
+            "extensions",
+            "registryManagedFieldRevisions"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": {
+            "portrait": 3
+          }
+        },
+        {
+          "path": [
+            "family",
+            "extensions",
+            "sourceRevision"
+          ],
+          "beforePresent": true,
+          "before": 2,
+          "afterPresent": true,
+          "after": 3
+        },
+        {
+          "path": [
+            "family",
+            "extensions",
+            "marriagePortraitInventory"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": "assets/data/source-inventories/marriage-portraits-20261201.json"
+        }
+      ],
+      "historicalObjectOrders": []
+    },
+    {
+      "familyId": "haus-valerus",
+      "proof": {
+        "expectedCurrentSha256": "14658fd3e53107345b58686b7d7f8a9425f6554e97f49e9be81f01ab2d10f62d",
+        "expectedHistoricalSha256": "d8055f04f806537c13dc98fc9a074e51d626e9b4465027146f2fcb711decd080"
+      },
+      "fields": [
+        {
+          "path": [
+            "folderPath"
+          ],
+          "beforePresent": true,
+          "before": [
+            "Cenyr",
+            "Celtigerns Wacht",
+            "Llamreis Ankunft",
+            "Bürgerliche",
+            "Gwynthor"
+          ],
+          "afterPresent": true,
+          "after": [
+            "Cenyr",
+            "Celtigerns Wacht",
+            "Llamreis Ankunft",
+            "Gwynthor"
+          ]
+        },
+        {
+          "path": [
+            "houseProfile",
+            "folderPath"
+          ],
+          "beforePresent": true,
+          "before": [
+            "Cenyr",
+            "Celtigerns Wacht",
+            "Llamreis Ankunft",
+            "Bürgerliche",
+            "Gwynthor"
+          ],
+          "afterPresent": true,
+          "after": [
+            "Cenyr",
+            "Celtigerns Wacht",
+            "Llamreis Ankunft",
+            "Gwynthor"
+          ]
+        },
+        {
+          "path": [
+            "hierarchy"
+          ],
+          "beforePresent": true,
+          "before": [
+            {
+              "level": "kingdom",
+              "slug": "cenyr",
+              "title": "Cenyr"
+            },
+            {
+              "level": "county",
+              "slug": "celtigerns-wacht",
+              "title": "Celtigerns Wacht"
+            },
+            {
+              "level": "barony",
+              "slug": "llamreis-ankunft",
+              "title": "Llamreis Ankunft"
+            },
+            {
+              "level": "holding",
+              "slug": "burgerliche",
+              "title": "Bürgerliche"
+            },
+            {
+              "level": "folder",
+              "slug": "gwynthor",
+              "title": "Gwynthor"
+            },
+            {
+              "level": "family",
+              "slug": "haus-valerus",
+              "title": "Haus Valerus"
+            }
+          ],
+          "afterPresent": true,
+          "after": [
+            {
+              "level": "kingdom",
+              "slug": "cenyr",
+              "title": "Cenyr"
+            },
+            {
+              "level": "county",
+              "slug": "celtigerns-wacht",
+              "title": "Celtigerns Wacht"
+            },
+            {
+              "level": "barony",
+              "slug": "llamreis-ankunft",
+              "title": "Llamreis Ankunft"
+            },
+            {
+              "level": "holding",
+              "slug": "gwynthor",
+              "title": "Gwynthor"
+            },
+            {
+              "level": "family",
+              "slug": "haus-valerus",
+              "title": "Haus Valerus"
+            }
+          ]
+        },
+        {
+          "path": [
+            "family",
+            "document",
+            "houseProfile",
+            "folderPath"
+          ],
+          "beforePresent": true,
+          "before": [
+            "Cenyr",
+            "Celtigerns Wacht",
+            "Llamreis Ankunft",
+            "Bürgerliche",
+            "Gwynthor"
+          ],
+          "afterPresent": true,
+          "after": [
+            "Cenyr",
+            "Celtigerns Wacht",
+            "Llamreis Ankunft",
+            "Gwynthor"
+          ]
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@klaue-decian",
+            "portrait"
+          ],
+          "beforePresent": true,
+          "before": "",
+          "afterPresent": true,
+          "after": "../AleriaAlmanach/assets/rote-klaue/portraits/decian-v1.webp"
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@klaue-decian",
+            "extensions",
+            "registryManagedFieldRevisions"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": {
+            "portrait": 3
+          }
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@klaue-decian",
+            "extensions",
+            "registryManagedFieldFillOnlyRevisions"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": {
+            "portrait": 3
+          }
+        },
+        {
+          "path": [
+            "family",
+            "extensions",
+            "sourceRevision"
+          ],
+          "beforePresent": true,
+          "before": 2,
+          "afterPresent": true,
+          "after": 3
+        },
+        {
+          "path": [
+            "family",
+            "extensions",
+            "registryManagedHouseProfileFieldRevisions"
+          ],
+          "beforePresent": true,
+          "before": {},
+          "afterPresent": true,
+          "after": {
+            "folderPath": 2
+          }
+        },
+        {
+          "path": [
+            "family",
+            "extensions",
+            "registryManagedHouseProfileFields"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": [
+            "folderPath"
+          ]
+        },
+        {
+          "path": [
+            "family",
+            "extensions",
+            "registryManagedRecordFields"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": [
+            "folderPath"
+          ]
+        }
+      ],
+      "historicalObjectOrders": [
+        {
+          "path": [
+            "family",
+            "extensions"
+          ],
+          "keys": [
+            "blankFamily",
+            "preparedTimeJump",
+            "pendingDescendantReview",
+            "sourceRevision",
+            "chartLayoutPolicy",
+            "sourceNote",
+            "registryManagedDocumentFieldRevisions",
+            "registryManagedHouseProfileFieldRevisions",
+            "registryManagedExtensionFieldRevisions",
+            "registryManagedViewFieldRevisions",
+            "registryManagedLineageFieldRevisions",
+            "registryManagedEntitySourceRevision",
+            "houseBiographyModule"
+          ]
+        }
+      ],
+      "previousSourceMetadataProvenance": {
+        "fields": [
+          {
+            "path": [
+              "family",
+              "extensions",
+              "registryManagedDocumentFieldRevisions"
+            ],
+            "beforePresent": false,
+            "afterPresent": true,
+            "after": {}
+          },
+          {
+            "path": [
+              "family",
+              "extensions",
+              "registryManagedHouseProfileFieldRevisions"
+            ],
+            "beforePresent": false,
+            "afterPresent": true,
+            "after": {}
+          },
+          {
+            "path": [
+              "family",
+              "extensions",
+              "registryManagedExtensionFieldRevisions"
+            ],
+            "beforePresent": false,
+            "afterPresent": true,
+            "after": {}
+          },
+          {
+            "path": [
+              "family",
+              "extensions",
+              "registryManagedViewFieldRevisions"
+            ],
+            "beforePresent": false,
+            "afterPresent": true,
+            "after": {}
+          },
+          {
+            "path": [
+              "family",
+              "extensions",
+              "registryManagedLineageFieldRevisions"
+            ],
+            "beforePresent": false,
+            "afterPresent": true,
+            "after": {}
+          }
+        ],
+        "historicalObjectOrders": [
+          {
+            "path": [
+              "family",
+              "extensions"
+            ],
+            "keys": [
+              "blankFamily",
+              "preparedTimeJump",
+              "pendingDescendantReview",
+              "sourceRevision",
+              "chartLayoutPolicy",
+              "sourceNote",
+              "registryManagedEntitySourceRevision",
+              "houseBiographyModule"
+            ]
+          }
+        ]
+      },
+      "currentSourceMetadataProvenance": {
+        "fields": [
+          {
+            "path": [
+              "family",
+              "extensions",
+              "registryManagedDocumentFieldRevisions"
+            ],
+            "beforePresent": false,
+            "afterPresent": true,
+            "after": {}
+          },
+          {
+            "path": [
+              "family",
+              "extensions",
+              "registryManagedExtensionFieldRevisions"
+            ],
+            "beforePresent": false,
+            "afterPresent": true,
+            "after": {}
+          },
+          {
+            "path": [
+              "family",
+              "extensions",
+              "registryManagedViewFieldRevisions"
+            ],
+            "beforePresent": false,
+            "afterPresent": true,
+            "after": {}
+          },
+          {
+            "path": [
+              "family",
+              "extensions",
+              "registryManagedLineageFieldRevisions"
+            ],
+            "beforePresent": false,
+            "afterPresent": true,
+            "after": {}
+          }
+        ],
+        "historicalObjectOrders": [
+          {
+            "path": [
+              "family",
+              "extensions"
+            ],
+            "keys": [
+              "blankFamily",
+              "preparedTimeJump",
+              "pendingDescendantReview",
+              "sourceRevision",
+              "chartLayoutPolicy",
+              "registryManagedEntitySourceRevision",
+              "registryManagedHouseProfileFields",
+              "registryManagedHouseProfileFieldRevisions",
+              "registryManagedRecordFields",
+              "sourceNote",
+              "houseBiographyModule"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "familyId": "haus-varangr",
+      "proof": {
+        "expectedCurrentSha256": "a9a190b8592283891982aafa3a5107f098c017518bf620210ef0069b9ea69fab",
+        "expectedHistoricalSha256": "e9248ca0d25d2746659b82ad0f12904852535068c614d9c7265c35e551ec0253"
+      },
+      "fields": [
+        {
+          "path": [
+            "family",
+            "persons",
+            "@siglif-skogg",
+            "portrait"
+          ],
+          "beforePresent": true,
+          "before": "",
+          "afterPresent": true,
+          "after": "assets/images/portraits/haus-skogg/siglif-skogg.png"
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@siglif-skogg",
+            "extensions",
+            "registryManagedFieldRevisions"
+          ],
+          "beforePresent": true,
+          "before": {
+            "worldPersonId": 7,
+            "name": 7,
+            "title": 7,
+            "sex": 7,
+            "status": 7,
+            "birth": 7,
+            "death": 7,
+            "portrait": 7,
+            "portraitPlaceholder": 7,
+            "houseId": 7,
+            "familyRole": 7,
+            "lineageRole": 7,
+            "tags": 7,
+            "notes": 7
+          },
+          "afterPresent": true,
+          "after": {
+            "worldPersonId": 7,
+            "name": 7,
+            "title": 7,
+            "sex": 7,
+            "status": 7,
+            "birth": 7,
+            "death": 7,
+            "portrait": 13,
+            "portraitPlaceholder": 7,
+            "houseId": 7,
+            "familyRole": 7,
+            "lineageRole": 7,
+            "tags": 7,
+            "notes": 7
+          }
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@siglif-skogg",
+            "extensions",
+            "registryManagedFieldPreviousValues"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": {
+            "portrait": [
+              "",
+              ""
+            ]
+          }
+        },
+        {
+          "path": [
+            "family",
+            "extensions",
+            "sourceRevision"
+          ],
+          "beforePresent": true,
+          "before": 12,
+          "afterPresent": true,
+          "after": 13
+        },
+        {
+          "path": [
+            "family",
+            "extensions",
+            "marriagePortraitInventory"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": "assets/data/source-inventories/marriage-portraits-20261201.json"
+        }
+      ],
+      "historicalObjectOrders": []
+    },
+    {
+      "familyId": "haus-wylan",
+      "proof": {
+        "expectedCurrentSha256": "bcf3c009a430765067d0a1f879aa8dfef36982b9603df9e1f91ef8e36f56c8b6",
+        "expectedHistoricalSha256": "0b11e198ac469c275637d67a28578d5d1be1e4fd07968cf25c34b5953ad66f08"
+      },
+      "fields": [
+        {
+          "path": [
+            "family",
+            "persons",
+            "@tyreke-wylan",
+            "portrait"
+          ],
+          "beforePresent": true,
+          "before": "",
+          "afterPresent": true,
+          "after": "assets/images/portraits/haus-tir-addawol/tyreke-wylan.jpg"
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@tyreke-wylan",
+            "extensions",
+            "registryManagedFieldRevisions"
+          ],
+          "beforePresent": true,
+          "before": {},
+          "afterPresent": true,
+          "after": {
+            "portrait": 13
+          }
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@tyreke-wylan",
+            "extensions",
+            "registryManagedFieldPreviousValues"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": {
+            "portrait": [
+              "",
+              ""
+            ]
+          }
+        },
+        {
+          "path": [
+            "family",
+            "persons",
+            "@tyreke-wylan",
+            "extensions",
+            "registryManagedFields"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": [
+            "portrait"
+          ]
+        },
+        {
+          "path": [
+            "family",
+            "extensions",
+            "sourceRevision"
+          ],
+          "beforePresent": true,
+          "before": 12,
+          "afterPresent": true,
+          "after": 13
+        },
+        {
+          "path": [
+            "family",
+            "extensions",
+            "marriagePortraitInventory"
+          ],
+          "beforePresent": false,
+          "afterPresent": true,
+          "after": "assets/data/source-inventories/marriage-portraits-20261201.json"
+        }
+      ],
+      "historicalObjectOrders": []
+    }
+  ]
+}

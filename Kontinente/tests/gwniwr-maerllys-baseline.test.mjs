@@ -2,15 +2,41 @@ import { projectReviewedCenyrSource } from './support/reviewed-cenyr-family-sour
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
-import {FAMILY_REGISTRY,getRegisteredSourceMetadataProvenance} from '../../Stammbäume/assets/js/data/families.registry.js';
+import {FAMILY_REGISTRY} from '../../Stammbäume/assets/js/data/families.registry.js';
+import {getReviewedCenyrSourceMetadataProvenance,projectReviewedLaterFamilySource} from './support/reviewed-later-family-source-projection.mjs';
 import review from './support/gwniwr-maerllys-family-review-20261108.json' with {type:'json'};
 import {applyFamilyMetadataReview} from './support/apply-family-metadata-review.mjs';
 import {projectReviewedTailoringSource} from './support/tailoring-family-baseline-projection.mjs';
 import {protectedAlbicFamilies,reviewHash} from './support/albic-review-baseline.mjs';
 import {projectReviewedFamilyRevisions} from './support/reviewed-family-revisions.mjs';
 const current=id=>structuredClone(FAMILY_REGISTRY.find(record=>record.id===id));
-const afterDynamic=id=>{const record=projectReviewedCenyrSource(current(id)),provenance=getRegisteredSourceMetadataProvenance(id);if(provenance.fields.length)applyFamilyMetadataReview(record,{familyId:id,...provenance});return record;};
+const afterDynamic=id=>{const record=projectReviewedCenyrSource(current(id)),provenance=getReviewedCenyrSourceMetadataProvenance(id);if(provenance.fields.length)applyFamilyMetadataReview(record,{familyId:id,...provenance});return record;};
 const at=(object,segments)=>segments.reduce((value,key)=>key.startsWith('@')?value.find(row=>row.id===key.slice(1)):value[key],object);
+
+test('the newly reviewed portrait and house revisions reject unrelated or altered fields', () => {
+  for (const id of ['craigddu', 'haus-falchdyn', 'haus-coeddu']) {
+    const source = current(id);
+    const before = structuredClone(source);
+    projectReviewedLaterFamilySource(source);
+    assert.deepEqual(source, before);
+    const predecessor = projectReviewedLaterFamilySource(source);
+    const priorPortrait = new Map(predecessor.family.persons.map(person => [person.id, person.portrait]));
+    const card = source.family.persons.find(person => person.portrait !== priorPortrait.get(person.id));
+    for (const mutate of [
+      value => { value.family.persons[0].birth = '1234'; },
+      value => { value.family.persons[0].worldPersonId = 'unexpected'; },
+      value => { value.family.parentages.pop(); },
+      value => { value.family.extensions.sourceRevision++; },
+      value => { value.family.persons.find(person => person.id === card.id).portrait = 'unexpected.webp'; },
+    ]) {
+      const changed = structuredClone(source);
+      mutate(changed);
+      const mutated = structuredClone(changed);
+      assert.throws(() => projectReviewedLaterFamilySource(changed), /approved-metadata\/later-family-source/);
+      assert.deepEqual(changed, mutated);
+    }
+  }
+});
 
 test('later family revisions preserve exact predecessors and reject unrelated prose, edges and migration metadata',()=>{
  for(const id of ['craigddu','haus-coeddu','haus-bronnor','haus-brandyddyn','haus-loer']) {
