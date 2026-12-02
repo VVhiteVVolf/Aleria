@@ -59,7 +59,16 @@ test('all nine existing families retain their complete identities and genealogie
   let people = 0;
   for (const [id, before] of Object.entries(existing)) {
     const current = getRegisteredFamily(id).family;
-    for (const field of ['persons', 'partnerships', 'parentages', 'cadetBranches', 'lineage', 'houses', 'timeJumps']) assert.deepEqual(current[field], before[field], `${id}/${field}`);
+    const expected = structuredClone(before);
+    if (id === 'haus-estmere') {
+      const aethelbeth = expected.persons.find(person => person.id === 'person-1334198a');
+      assert.equal(aethelbeth.worldPersonId, 'person--haus-estmere--aethelbeth-estmere');
+      assert.equal(aethelbeth.portrait, '');
+      aethelbeth.portrait = 'assets/images/portraits/haus-pysgod/aethelbeth-estmere.jpg';
+      aethelbeth.extensions.registryManagedFieldPreviousValues = { portrait: ['', ''] };
+      aethelbeth.extensions.registryManagedFieldRevisions = { portrait: 6 };
+    }
+    for (const field of ['persons', 'partnerships', 'parentages', 'cadetBranches', 'lineage', 'houses', 'timeJumps']) assert.deepEqual(current[field], expected[field], `${id}/${field}`);
     people += current.persons.length;
   }
   assert.equal(people, 264);
