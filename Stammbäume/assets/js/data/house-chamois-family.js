@@ -10,7 +10,7 @@ const base = createFounderTimeJumpPlaceholderHouseFamily({
   id: CHAMOIS_FAMILY_ID, title: CHAMOIS_NAME, emblem: CHAMOIS_EMBLEM,
   description: CHAMOIS_OVERVIEW,
   houseProfile: {
-    rankId: 'knight-simple', seat: 'Gwynthor', barony: 'Llamreis Ankunft', county: 'Celtigerns Wacht', kingdom: 'Cenyr',
+    rankId: 'knight', seat: 'Gwynthor', barony: 'Llamreis Ankunft', county: 'Celtigerns Wacht', kingdom: 'Cenyr',
     liegeHouseId: 'house-gafyr', liegeHouseName: 'Haus Gafyr',
     regionEmblems: {
       seat: `${regionRoot}/gwynthor.png`, barony: `${regionRoot}/llamreis-ankunft.png`,

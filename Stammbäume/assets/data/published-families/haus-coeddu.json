@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "familyId": "haus-coeddu",
-  "revision": 8,
-  "updatedAt": "2026-11-12T18:28:42.482Z",
+  "revision": 9,
+  "updatedAt": "2026-12-02T04:28:03.358Z",
   "family": {
     "schema": "aleria.family-tree",
     "schemaVersion": 1,
@@ -10,7 +10,7 @@
       "id": "haus-coeddu",
       "title": "Haus Coeddu",
       "motto": "",
-      "description": "Kriegerisches Bürgerhaus aus Gwynthor mit einer beliebten Waffenschmiede. Die Coeddu dienen Haus Draig seit Generationen als Wachen, Waffenknechte und vereinzelt als Ritter. Brenric ist Veteran des Großen Krieges und heute Kriegswart der Aufklärung; sein Sohn Llywelyn dient als Waffenknecht.",
+      "description": "Kriegerisches Bürgerhaus aus Gwynthor im Dienst der Draig. Brenrics Linie stellt Waffenknechte und Ritter. Der Zweig seines Vetters Dyrban führt die Waffenschmiede und versieht ebenfalls Wachdienst.",
       "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Coeddu.png",
       "houseProfile": {
         "rankId": "commoner",
@@ -315,7 +315,7 @@
         "status": "alive",
         "birth": "1707",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-coeddu/rhydian-coeddu-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-coeddu",
         "familyRole": "core",
@@ -324,7 +324,15 @@
         "notes": "",
         "extensions": {
           "registryManagedSourceRevision": 4,
-          "registryManagedFieldRevisions": {}
+          "registryManagedFieldRevisions": {},
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ]
         }
       },
       {
@@ -572,7 +580,7 @@
         "status": "alive",
         "birth": "1716",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-coeddu/thalor-coeddu-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-coeddu",
         "familyRole": "core",
@@ -581,7 +589,15 @@
         "notes": "",
         "extensions": {
           "registryManagedSourceRevision": 4,
-          "registryManagedFieldRevisions": {}
+          "registryManagedFieldRevisions": {},
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ]
         }
       },
       {
@@ -593,7 +609,7 @@
         "status": "alive",
         "birth": "1712",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-craigddu/person-bc7dd4e8-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-craigddu",
         "familyRole": "married",
@@ -602,7 +618,16 @@
         "notes": "",
         "extensions": {
           "registryManagedSourceRevision": 4,
-          "registryManagedFieldRevisions": {}
+          "registryManagedFieldRevisions": {},
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              "",
+              "assets/images/placeholders/female.png"
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ]
         }
       },
       {
@@ -614,7 +639,7 @@
         "status": "alive",
         "birth": "1735",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-coeddu/ellian-coeddu-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-coeddu",
         "familyRole": "core",
@@ -623,7 +648,15 @@
         "notes": "Junger Sohn Llywelyns und Catrins; im Jahr 1740 fünf Jahre alt.",
         "extensions": {
           "registryManagedSourceRevision": 4,
-          "registryManagedFieldRevisions": {}
+          "registryManagedFieldRevisions": {},
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ]
         }
       },
       {
@@ -654,6 +687,494 @@
             "notes": 4,
             "portrait": 4
           }
+        }
+      },
+      {
+        "id": "dyrban-coeddu",
+        "worldPersonId": "person--haus-coeddu--dyrban-coeddu",
+        "name": "Dyrban Coeddu",
+        "title": "Waffenknecht der Draig · 1720 gefallen",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1668",
+        "death": "1720",
+        "portrait": "assets/images/portraits/haus-coeddu/dyrban-coeddu-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-coeddu",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "fallenInGreatWar": true,
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 8
+          }
+        }
+      },
+      {
+        "id": "maelyr-coeddu",
+        "worldPersonId": "person--haus-coeddu--maelyr-coeddu",
+        "name": "Maelyr Coeddu",
+        "title": "Waffenschmied",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1694",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-coeddu/maelyr-coeddu-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-coeddu",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 8
+          }
+        }
+      },
+      {
+        "id": "neddban-coeddu",
+        "worldPersonId": "person--haus-coeddu--neddban-coeddu",
+        "name": "Neddban Coeddu",
+        "title": "Waffenknecht der Draig",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1698",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-coeddu/neddban-coeddu-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-coeddu",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 8
+          }
+        }
+      },
+      {
+        "id": "perdin-coeddu",
+        "worldPersonId": "person--haus-coeddu--perdin-coeddu",
+        "name": "Perdin Coeddu",
+        "title": "Arbeitet an der Ausstattung der Waffenschmiede",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1701",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-coeddu/perdin-coeddu-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-coeddu",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 8
+          }
+        }
+      },
+      {
+        "id": "firan-coeddu",
+        "worldPersonId": "person--haus-coeddu--firan-coeddu",
+        "name": "Firan Coeddu",
+        "title": "Ritter im Dienst des Hauses Draig",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1704",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-coeddu/firan-coeddu-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-coeddu",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 8
+          }
+        }
+      },
+      {
+        "id": "ellwen-coeddu",
+        "worldPersonId": "person--haus-coeddu--ellwen-coeddu",
+        "name": "Ellwen Coeddu",
+        "title": "Junge Schwertfegerin",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1720",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-coeddu/ellwen-coeddu-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-coeddu",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 8
+          }
+        }
+      },
+      {
+        "id": "cyrban-coeddu",
+        "worldPersonId": "person--haus-coeddu--cyrban-coeddu",
+        "name": "Cyrban Coeddu",
+        "title": "Lernt in der Waffenschmiede",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1722",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-coeddu/cyrban-coeddu-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-coeddu",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 8
+          }
+        }
+      },
+      {
+        "id": "saireth-coeddu",
+        "worldPersonId": "person--haus-coeddu--saireth-coeddu",
+        "name": "Saireth Coeddu",
+        "title": "Lernt die Arbeit in der Werkstatt",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1725",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-coeddu/saireth-coeddu-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-coeddu",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 8
+          }
+        }
+      },
+      {
+        "id": "thalban-coeddu",
+        "worldPersonId": "person--haus-coeddu--thalban-coeddu",
+        "name": "Thalban Coeddu",
+        "title": "Kind des Hauses",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1729",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-coeddu/thalban-coeddu-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-coeddu",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 8
+          }
+        }
+      },
+      {
+        "id": "dynwen-coeddu",
+        "worldPersonId": "person--haus-coeddu--dynwen-coeddu",
+        "name": "Dynwen Coeddu",
+        "title": "Jüngstes Kind des Schmiedezweigs",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1734",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-coeddu/dynwen-coeddu-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-coeddu",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 8
+          }
+        }
+      },
+      {
+        "id": "saithan-coeddu",
+        "worldPersonId": "person--haus-coeddu--saithan-coeddu",
+        "name": "Saithan Coeddu",
+        "title": "Lernt Wachtdienst und Reiten",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1724",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-coeddu/saithan-coeddu-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-coeddu",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 8
+          }
+        }
+      },
+      {
+        "id": "helygeth-coeddu",
+        "worldPersonId": "person--haus-coeddu--helygeth-coeddu",
+        "name": "Helygeth Coeddu",
+        "title": "Lernt in der Werkstatt",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1727",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-coeddu/helygeth-coeddu-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-coeddu",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 8
+          }
+        }
+      },
+      {
+        "id": "peran-coeddu",
+        "worldPersonId": "person--haus-coeddu--peran-coeddu",
+        "name": "Peran Coeddu",
+        "title": "Kind des Hauses",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1731",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-coeddu/peran-coeddu-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-coeddu",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 8
+          }
+        }
+      },
+      {
+        "id": "partner-dyrban-coeddu",
+        "worldPersonId": "person--haus-coeddu--partner-dyrban-coeddu",
+        "name": "Unbekannte Partnerin",
+        "title": "",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Herkunft und genaue Lebensdaten sind offen.",
+        "extensions": {
+          "preparedPlaceholder": true,
+          "portraitIntentionallyAbsent": true
+        }
+      },
+      {
+        "id": "partner-maelyr-coeddu",
+        "worldPersonId": "person--haus-coeddu--partner-maelyr-coeddu",
+        "name": "Unbekannte Partnerin",
+        "title": "",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Herkunft und genaue Lebensdaten sind offen.",
+        "extensions": {
+          "preparedPlaceholder": true,
+          "portraitIntentionallyAbsent": true
+        }
+      },
+      {
+        "id": "partner-neddban-coeddu",
+        "worldPersonId": "person--haus-coeddu--partner-neddban-coeddu",
+        "name": "Unbekannte Partnerin",
+        "title": "",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Herkunft und genaue Lebensdaten sind offen.",
+        "extensions": {
+          "preparedPlaceholder": true,
+          "portraitIntentionallyAbsent": true
+        }
+      },
+      {
+        "id": "partner-perdin-coeddu",
+        "worldPersonId": "person--haus-coeddu--partner-perdin-coeddu",
+        "name": "Unbekannter Partner",
+        "title": "",
+        "sex": "male",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Herkunft und genaue Lebensdaten sind offen.",
+        "extensions": {
+          "preparedPlaceholder": true,
+          "portraitIntentionallyAbsent": true
         }
       }
     ],
@@ -736,6 +1257,76 @@
           },
           "registryManagedSourceRevision": 4,
           "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-dyrban-coeddu",
+        "participantIds": [
+          "dyrban-coeddu",
+          "partner-dyrban-coeddu"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "1694",
+        "end": "1720",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Verbindung im redaktionellen Arbeitsstammbaum.",
+        "extensions": {
+          "minimumAgeAtMarriage": 26
+        }
+      },
+      {
+        "id": "marriage-maelyr-coeddu",
+        "participantIds": [
+          "maelyr-coeddu",
+          "partner-maelyr-coeddu"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1720",
+        "end": "",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Verbindung im redaktionellen Arbeitsstammbaum.",
+        "extensions": {
+          "minimumAgeAtMarriage": 26,
+          "chartAlignChildGroupBelowParentPair": true
+        }
+      },
+      {
+        "id": "marriage-neddban-coeddu",
+        "participantIds": [
+          "neddban-coeddu",
+          "partner-neddban-coeddu"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1724",
+        "end": "",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Verbindung im redaktionellen Arbeitsstammbaum.",
+        "extensions": {
+          "minimumAgeAtMarriage": 26,
+          "chartAlignChildGroupBelowParentPair": true
+        }
+      },
+      {
+        "id": "marriage-perdin-coeddu",
+        "participantIds": [
+          "perdin-coeddu",
+          "partner-perdin-coeddu"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1728",
+        "end": "",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Verbindung im redaktionellen Arbeitsstammbaum.",
+        "extensions": {
+          "minimumAgeAtMarriage": 26
         }
       }
     ],
@@ -848,6 +1439,203 @@
           "registryManagedSourceRevision": 4,
           "registryManagedFieldRevisions": {}
         }
+      },
+      {
+        "id": "parentage-dyrban-coeddu",
+        "childId": "dyrban-coeddu",
+        "parentIds": [
+          "haus-coeddu-gruender",
+          "haus-coeddu-gruenderin"
+        ],
+        "partnershipId": "marriage-haus-coeddu-founders",
+        "type": "claimed",
+        "legitimacy": "unknown",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Herkunft über den Zeitsprung.",
+        "extensions": {
+          "timeJumpId": "gap-coeddu-to-1682"
+        }
+      },
+      {
+        "id": "parentage-maelyr-coeddu",
+        "childId": "maelyr-coeddu",
+        "parentIds": [
+          "dyrban-coeddu",
+          "partner-dyrban-coeddu"
+        ],
+        "partnershipId": "marriage-dyrban-coeddu",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-neddban-coeddu",
+        "childId": "neddban-coeddu",
+        "parentIds": [
+          "dyrban-coeddu",
+          "partner-dyrban-coeddu"
+        ],
+        "partnershipId": "marriage-dyrban-coeddu",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-perdin-coeddu",
+        "childId": "perdin-coeddu",
+        "parentIds": [
+          "dyrban-coeddu",
+          "partner-dyrban-coeddu"
+        ],
+        "partnershipId": "marriage-dyrban-coeddu",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-firan-coeddu",
+        "childId": "firan-coeddu",
+        "parentIds": [
+          "dyrban-coeddu",
+          "partner-dyrban-coeddu"
+        ],
+        "partnershipId": "marriage-dyrban-coeddu",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-ellwen-coeddu",
+        "childId": "ellwen-coeddu",
+        "parentIds": [
+          "maelyr-coeddu",
+          "partner-maelyr-coeddu"
+        ],
+        "partnershipId": "marriage-maelyr-coeddu",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-cyrban-coeddu",
+        "childId": "cyrban-coeddu",
+        "parentIds": [
+          "maelyr-coeddu",
+          "partner-maelyr-coeddu"
+        ],
+        "partnershipId": "marriage-maelyr-coeddu",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-saireth-coeddu",
+        "childId": "saireth-coeddu",
+        "parentIds": [
+          "maelyr-coeddu",
+          "partner-maelyr-coeddu"
+        ],
+        "partnershipId": "marriage-maelyr-coeddu",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-thalban-coeddu",
+        "childId": "thalban-coeddu",
+        "parentIds": [
+          "maelyr-coeddu",
+          "partner-maelyr-coeddu"
+        ],
+        "partnershipId": "marriage-maelyr-coeddu",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-dynwen-coeddu",
+        "childId": "dynwen-coeddu",
+        "parentIds": [
+          "maelyr-coeddu",
+          "partner-maelyr-coeddu"
+        ],
+        "partnershipId": "marriage-maelyr-coeddu",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-saithan-coeddu",
+        "childId": "saithan-coeddu",
+        "parentIds": [
+          "neddban-coeddu",
+          "partner-neddban-coeddu"
+        ],
+        "partnershipId": "marriage-neddban-coeddu",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-helygeth-coeddu",
+        "childId": "helygeth-coeddu",
+        "parentIds": [
+          "neddban-coeddu",
+          "partner-neddban-coeddu"
+        ],
+        "partnershipId": "marriage-neddban-coeddu",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-peran-coeddu",
+        "childId": "peran-coeddu",
+        "parentIds": [
+          "neddban-coeddu",
+          "partner-neddban-coeddu"
+        ],
+        "partnershipId": "marriage-neddban-coeddu",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
       }
     ],
     "houses": [
@@ -906,6 +1694,26 @@
           "registryManagedSourceRevision": 4,
           "registryManagedFieldRevisions": {}
         }
+      },
+      {
+        "id": "wegverheiratet-perdin-coeddu",
+        "name": "Unbekanntes Haus",
+        "subtitle": "Wegverheiratet",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-perdin-coeddu",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "iron",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-unbekannt",
+        "notes": "",
+        "extensions": {
+          "chartAlignBelowPartnership": true
+        }
       }
     ],
     "timeJumps": [
@@ -915,17 +1723,36 @@
         "sharedParentPartnershipIds": [],
         "parentPersonId": "",
         "childIds": [
+          "dyrban-coeddu",
           "brenric-coeddu"
         ],
         "years": 0,
         "fromYear": "",
-        "toYear": "1682",
-        "label": "Nicht einzeln überlieferte Generationen bis Brenric",
+        "toYear": "1668",
+        "label": "Nicht einzeln überlieferte Generationen",
         "notes": "Der Zeitsprung ist der alleinige absolute Generationentrenner unter dem Hauswappen. Bekannte Nachkommen werden später ausschließlich hinter diesem Knoten ergänzt.",
         "extensions": {
           "preparedPlaceholder": false,
           "registryManagedSourceRevision": 4,
-          "registryManagedFieldRevisions": {}
+          "registryManagedFieldRevisions": {},
+          "registryManagedFieldPreviousValues": {
+            "childIds": [
+              [
+                "brenric-coeddu"
+              ]
+            ],
+            "toYear": [
+              "1682"
+            ],
+            "label": [
+              "Nicht einzeln überlieferte Generationen bis Brenric"
+            ]
+          },
+          "registryManagedFields": [
+            "childIds",
+            "toYear",
+            "label"
+          ]
         }
       }
     ],
@@ -992,14 +1819,14 @@
     },
     "extensions": {
       "blankFamily": false,
-      "sourceRevision": 6,
+      "sourceRevision": 9,
       "registryManagedDocumentFields": [
         "description"
       ],
       "registryManagedDocumentFieldRevisions": {
-        "description": 6
+        "description": 7
       },
-      "sourceNote": "Benutzervorgaben vom 27.09.2026. Llywelyn ist 1740 dreißig Jahre alt; Catrin, ihre Lebensdaten und die Ehe stammen aus der bestehenden Craigddu-Akte. Ergänzte Namen Brenric, Gweneth, Rhydian, Maelwen, Thalor und Ellian folgen dem Rheunwaith-Namensarchiv. Ihre Lebensjahre sind erzählerische Ergänzungen. Der historische Ursprung bleibt ausdrücklich unbekannt.",
+      "sourceNote": "Benutzervorgaben vom 27.09.2026. Llywelyn ist 1740 dreißig Jahre alt; Catrin, ihre Lebensdaten und die Ehe stammen aus der bestehenden Craigddu-Akte. Ergänzte Namen Brenric, Gweneth, Rhydian, Maelwen, Thalor und Ellian folgen dem Rheunwaith-Namensarchiv. Ihre Lebensjahre sind erzählerische Ergänzungen. Der historische Ursprung bleibt ausdrücklich unbekannt. Dyrban, Brenrics älterer Vetter, fiel im Großen Krieg. Maelyrs Haushalt setzt die Schmiedetradition fort, während Neddban und Firan im Dienst der Draig stehen.",
       "registryTombstones": {
         "persons": [
           "serafina-raves"
@@ -1017,14 +1844,16 @@
       ],
       "registryManagedHouseProfileFieldRevisions": {},
       "registryManagedExtensionFieldRevisions": {
-        "fatherPortraitInventory": 6
+        "fatherPortraitInventory": 6,
+        "sourceNote": 7
       },
       "registryManagedViewFieldRevisions": {},
       "registryManagedLineageFieldRevisions": {},
       "registryManagedEntitySourceRevision": 4,
       "fatherPortraitInventory": "assets/images/portraits/haus-coeddu/portrait-sources.json",
       "registryManagedExtensionFields": [
-        "fatherPortraitInventory"
+        "fatherPortraitInventory",
+        "sourceNote"
       ],
       "houseBiographyModule": {
         "schema": "aleria.house-module",
@@ -1035,7 +1864,7 @@
         "imageWidth": 38,
         "imageSquare": false,
         "imageTall": true,
-        "description": "Die Coeddu sind ein kriegerisches Bürgerhaus aus Gwynthor mit einer beliebten Waffenschmiede. Seit Generationen dienen Angehörige als Wachen und Waffenknechte, vereinzelt auch als Ritter, den Draigs. Das Handwerk und der persönliche Waffendienst stehen nebeneinander.",
+        "description": "Kriegerisches Bürgerhaus aus Gwynthor im Dienst der Draig. Brenrics Linie stellt Waffenknechte und Ritter. Der Zweig seines Vetters Dyrban führt die Waffenschmiede und versieht ebenfalls Wachdienst.",
         "quote": "",
         "quoteBy": "",
         "commentSequence": [],
@@ -1071,11 +1900,11 @@
           "connectionPortraitHeight": 80,
           "connectionTextOffset": 0,
           "biographyTitle": "Über das Haus",
-          "biographyText": "Die Coeddu sind ein kriegerisches Bürgerhaus aus Gwynthor mit einer beliebten Waffenschmiede. Seit Generationen dienen Angehörige als Wachen und Waffenknechte, vereinzelt auch als Ritter, den Draigs. Das Handwerk und der persönliche Waffendienst stehen nebeneinander.",
+          "biographyText": "Kriegerisches Bürgerhaus aus Gwynthor im Dienst der Draig. Brenrics Linie stellt Waffenknechte und Ritter. Der Zweig seines Vetters Dyrban führt die Waffenschmiede und versieht ebenfalls Wachdienst.",
           "abilitiesTitle": "Einfluss und Aufgaben",
           "abilities": [],
           "historyTitle": "Geschichte",
-          "historyText": "Brenric Coeddu diente im Großen Krieg unter Sir Maredudd. Gelenk- und Fußbeschwerden führten zunächst zum Rückzug aus dem Felddienst. Heute dient er den Draigs als persönlicher Ritter und Kriegswart der Aufklärung: Unter Sir Maredudd wertet er Meldungen aus, führt Lagekarten und ordnet Boten- sowie Signalberichte in Abstimmung mit Efael. Mit Gweneth hat er die Kinder Rhydian, Llywelyn, Maelwen und Thalor. Llywelyn ist Waffenknecht und mit Catrin Craigddu verheiratet; ihr Sohn heißt Ellian.",
+          "historyText": "Brenric Coeddu diente im Großen Krieg unter Sir Maredudd. Gelenk- und Fußbeschwerden führten zunächst zum Rückzug aus dem Felddienst. Heute dient er den Draigs als persönlicher Ritter und Kriegswart der Aufklärung: Unter Sir Maredudd wertet er Meldungen aus, führt Lagekarten und ordnet Boten- sowie Signalberichte in Abstimmung mit Efael. Mit Gweneth hat er die Kinder Rhydian, Llywelyn, Maelwen und Thalor. Llywelyn ist Waffenknecht und mit Catrin Craigddu verheiratet; ihr Sohn heißt Ellian.\n\nNeben Brenric führt die Linie seines Vetters Dyrban weiter. Dyrban fiel 1720 im Großen Krieg. Maelyrs Haushalt führt die Waffenschmiede. Neddban und Firan dienen den Draig im Wachdienst beziehungsweise als Ritter.",
           "worksTitle": "Prägende Ereignisse",
           "works": [],
           "extraSections": [
@@ -1089,7 +1918,7 @@
               "position": "afterWorks",
               "mode": "text",
               "title": "Besitz und Lebensgrundlage",
-              "text": "Die Waffenschmiede ist als Familienbetrieb belegt. Tätigkeiten einzelner Angehöriger in anderen Betrieben bleiben eigenständige Arbeitsverbindungen."
+              "text": "Maelyrs Haushalt führt die Waffenschmiede der Coeddu. Die Werkstatt fertigt vor allem Schwerter und Plattenrüstungen. Zu ihren wiederkehrenden Aufträgen gehören die regulären Draig-Rüstungen und die Rüstungen der Draig-Leibgarde. Tätigkeiten einzelner Angehöriger in anderen Betrieben bleiben eigenständige Arbeitsverbindungen."
             }
           ],
           "triviaTitle": "Besonderheiten",
@@ -1112,10 +1941,21 @@
               "title": "Haus Coeddu · vollständige Hausseite",
               "text": "Familiengeschichte, Lebensgrundlage und verlinkte Angehörige.",
               "link": "../Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-coeddu"
+            },
+            {
+              "title": "Coeddu-Auftragsschmiede",
+              "text": "Maelyrs Werkstatt für Schwerter und maßgefertigte Plattenharnische.",
+              "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=coeddu-schmiede",
+              "icon": ""
             }
           ],
           "footer": ""
         }
+      },
+      "authoredOn": "2026-11-28",
+      "registryUpgrade": {
+        "fromRevision": 6,
+        "toRevision": 9
       }
     }
   }

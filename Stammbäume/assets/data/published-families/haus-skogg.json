@@ -1,0 +1,4931 @@
+{
+  "schemaVersion": 1,
+  "familyId": "haus-skogg",
+  "revision": 1,
+  "updatedAt": "2026-12-02T04:28:03.358Z",
+  "family": {
+    "schema": "aleria.family-tree",
+    "schemaVersion": 1,
+    "document": {
+      "id": "haus-skogg",
+      "title": "Clan Skogg",
+      "motto": "",
+      "description": "Thanenclan von Saatgrund mit Sitz in Kornweiler. Heimdall, ein von Cíaran Tir An Bórach ausgebildeter Nordmann, begründete den Clan gemeinsam mit Uathach Bórach.",
+      "emblem": "assets/images/houses/Aldrimar/Ivarsheim/clan-skogg.png",
+      "houseProfile": {
+        "rankId": "thane",
+        "seat": "Kornweiler",
+        "barony": "Saatgrund",
+        "county": "Ivarsheim",
+        "kingdom": "Aldrimar",
+        "secondarySeats": [],
+        "liegeHouseId": "house-wargh",
+        "liegeHouseName": "Clan Wargh",
+        "regionEmblems": {
+          "seat": "assets/images/regions/aldrimar-stadt.png",
+          "barony": "assets/images/regions/aldrimar-saatgrund.png",
+          "county": "assets/images/regions/aldrimar-ivarsheim.png",
+          "kingdom": "assets/images/regions/aldrimar.png"
+        }
+      }
+    },
+    "persons": [
+      {
+        "id": "heimdall-skogg",
+        "worldPersonId": "person--haus-skogg--heimdall-skogg",
+        "name": "Heimdall Skogg",
+        "title": "Gründer und erster Thane des Clans Skogg",
+        "sex": "male",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "assets/images/portraits/haus-skogg/heimdall-skogg.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "Einstiger Nordmann und Schüler Cíarans Tir An Bórach; begründete mit Uathach Bórach die Skogg-Linie.",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "uathach-borach",
+        "worldPersonId": "person--haus-an-borach--uathach-borach",
+        "name": "Uathach Bórach",
+        "title": "Mitgründerin des Clans Skogg",
+        "sex": "female",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-an-borach",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "edmund-skogg",
+        "worldPersonId": "person--haus-skogg--edmund-skogg",
+        "name": "Edmund Skogg",
+        "title": "Thane des Clans Skogg",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1561",
+        "death": "1659",
+        "portrait": "assets/images/portraits/haus-skogg/edmund-skogg.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "solveig-1565-skogg",
+        "worldPersonId": "person--haus-skogg--solveig-1565-skogg",
+        "name": "Solveig Skogg",
+        "title": "Wegverheiratet an Haus Blutklinge",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1565",
+        "death": "1627",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "glodis-silberzunge",
+        "worldPersonId": "person--haus-silberzunge--glodis-silberzunge",
+        "name": "Glódís Silberzunge",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1564",
+        "death": "1630",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-silberzunge",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "garkon-blutklinge",
+        "worldPersonId": "person--haus-blutklinge--garkon-blutklinge",
+        "name": "Garkon Blutklinge",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1560",
+        "death": "1720",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blutklinge",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "kolstein-skogg",
+        "worldPersonId": "person--haus-skogg--kolstein-skogg",
+        "name": "Kolstein Skogg",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1582",
+        "death": "1629",
+        "portrait": "assets/images/portraits/haus-skogg/kolstein-skogg.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "mainline",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "eyrun-skogg",
+        "worldPersonId": "person--haus-skogg--eyrun-skogg",
+        "name": "Eyrún Skogg",
+        "title": "Wegverheiratet an Clan Wargh",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1587",
+        "death": "1605",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "hati-windhueter",
+        "worldPersonId": "person--haus-windhueter--hati-windhueter",
+        "name": "Hati Windhüter",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1583",
+        "death": "1629",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-windhueter",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "harald-wargh",
+        "worldPersonId": "person--haus-wargh--harald-wargh",
+        "name": "Harald Wargh",
+        "title": "Jarl des Clans Wargh",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1586",
+        "death": "1627",
+        "portrait": "assets/images/portraits/haus-wargh/harald-wargh.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-wargh",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "hellbrand-skogg",
+        "worldPersonId": "person--haus-skogg--hellbrand-skogg",
+        "name": "Hellbrand Skogg",
+        "title": "Thane des Clans Skogg",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1599",
+        "death": "1675",
+        "portrait": "assets/images/portraits/haus-skogg/hellbrand-skogg.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "sunniva-skogg",
+        "worldPersonId": "person--haus-skogg--sunniva-skogg",
+        "name": "Sunniva Skogg",
+        "title": "Wegverheiratet an Clan Hyrmgarthr",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1603",
+        "death": "1681",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "sigurd-skogg",
+        "worldPersonId": "person--haus-skogg--sigurd-skogg",
+        "name": "Sigurd Skogg",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1600",
+        "death": "1671",
+        "portrait": "assets/images/portraits/haus-skogg/sigurd-skogg.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "solveig-skogg-spouse",
+        "worldPersonId": "person--haus-skogg--solveig-skogg-spouse",
+        "name": "Solveig",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1610",
+        "death": "1700",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "astrid-skogg-affair",
+        "worldPersonId": "person--haus-skogg--astrid-skogg-affair",
+        "name": "Astrid",
+        "title": "Affäre Hellbrands · Mutter Tryggvars",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1644",
+        "death": "1675",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "affair",
+        "lineageRole": "branch",
+        "tags": [
+          "Affäre"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "yrthinn-hyrmgardr",
+        "worldPersonId": "person--haus-hyrmgardr--yrthinn-hyrmgardr",
+        "name": "Yrthinn Hyrmgarthr",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1599",
+        "death": "1692",
+        "portrait": "assets/images/portraits/haus-skogg/yrthinn-hyrmgardr.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-hyrmgardr",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "finngunn-skjegg",
+        "worldPersonId": "person--haus-skjegg--finngunn-skjegg",
+        "name": "Finngunn Skjegg",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1604",
+        "death": "1688",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skjegg",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "stigandr-skogg",
+        "worldPersonId": "person--haus-skogg--stigandr-skogg",
+        "name": "Stigandr Skogg",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1629",
+        "death": "1675",
+        "portrait": "assets/images/portraits/haus-skogg/stigandr-skogg.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "mainline",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "skadi-skogg",
+        "worldPersonId": "person--haus-skogg--skadi-skogg",
+        "name": "Skadi Skogg",
+        "title": "Wegverheiratet an Clan Grendel",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1633",
+        "death": "1698",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "tryggvar-skogg",
+        "worldPersonId": "person--haus-skogg--tryggvar-skogg",
+        "name": "Tryggvar Skogg",
+        "title": "Bastardsohn Hellbrands und Astrids",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1664",
+        "death": "1720",
+        "portrait": "assets/images/portraits/haus-skogg/tryggvar-skogg.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "bastard",
+        "lineageRole": "branch",
+        "tags": [
+          "Bastard"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "dagrun-skogg",
+        "worldPersonId": "person--haus-skogg--dagrun-skogg",
+        "name": "Dagrún Skogg",
+        "title": "Wegverheiratet an Clan Graumähne",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1622",
+        "death": "1691",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "ubbe-skogg",
+        "worldPersonId": "person--haus-skogg--ubbe-skogg",
+        "name": "Ubbe Skogg",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1624",
+        "death": "1699",
+        "portrait": "assets/images/portraits/haus-skogg/ubbe-skogg.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "gudrun-schattenherz",
+        "worldPersonId": "person--haus-schattenherz--gudrun-schattenherz",
+        "name": "Gudrun Schattenherz",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1630",
+        "death": "1699",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-schattenherz",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "thorfinn-grendel",
+        "worldPersonId": "person--haus-grendel--thorfinn-grendel",
+        "name": "Thorfinn Grendel",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1634",
+        "death": "1679",
+        "portrait": "assets/images/portraits/haus-skogg/thorfinn-grendel.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-grendel",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "gleipnir-graumahne",
+        "worldPersonId": "person--haus-graumahne--gleipnir-graumahne",
+        "name": "Gleipnir Graumähne",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1618",
+        "death": "1700",
+        "portrait": "assets/images/portraits/haus-skogg/gleipnir-graumahne.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-graumahne",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "gundel-skogg-spouse",
+        "worldPersonId": "person--haus-skogg--gundel-skogg-spouse",
+        "name": "Gundel",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1629",
+        "death": "1674",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "sigvaldr-skogg",
+        "worldPersonId": "person--haus-skogg--sigvaldr-skogg",
+        "name": "Sigvaldr Skogg",
+        "title": "Thane des Clans Skogg",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1648",
+        "death": "1723",
+        "portrait": "assets/images/portraits/haus-skogg/sigvaldr-skogg.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "svanlaug-skogg",
+        "worldPersonId": "person--haus-skogg--svanlaug-skogg",
+        "name": "Svanlaug Skogg",
+        "title": "Wegverheiratet an Clan Feuerhaar",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1650",
+        "death": "1711",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "gudrun-skogg",
+        "worldPersonId": "person--haus-skogg--gudrun-skogg",
+        "name": "Gudrun Skogg",
+        "title": "Wegverheiratet an Clan Skaal",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1651",
+        "death": "1725",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "skirnir-skogg",
+        "worldPersonId": "person--haus-skogg--skirnir-skogg",
+        "name": "Skirnir Skogg",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1653",
+        "death": "1720",
+        "portrait": "assets/images/portraits/haus-skogg/skirnir-skogg.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "magnhild-hyrmgardr",
+        "worldPersonId": "person--haus-hyrmgardr--magnhild-hyrmgardr",
+        "name": "Magnhild Hyrmgarthr",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1650",
+        "death": "1738",
+        "portrait": "assets/images/portraits/haus-hyrmgarthr/magnhild-hyrmgardr.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-hyrmgardr",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "fjornir-feuerhaar",
+        "worldPersonId": "person--haus-feuerhaar--fjornir-feuerhaar",
+        "name": "Fjornir Feuerhaar",
+        "title": "Thane des Clans Feuerhaar",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1648",
+        "death": "1702",
+        "portrait": "assets/images/portraits/haus-feuerhaar/fjornir-feuerhaar.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-feuerhaar",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "sigvard-skaal",
+        "worldPersonId": "person--haus-skaal--sigvard-skaal",
+        "name": "Sigvard Skaal",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1648",
+        "death": "1719",
+        "portrait": "assets/images/portraits/haus-skaal/sigvard-skaal.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skaal",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "reginleif-hrafn",
+        "worldPersonId": "person--haus-hrafn--reginleif-hrafn",
+        "name": "Reginleif Hrafn",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1652",
+        "death": "1711",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-hrafn",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "kjallak-skogg",
+        "worldPersonId": "person--haus-skogg--kjallak-skogg",
+        "name": "Kjallak Skogg",
+        "title": "Thane des Clans Skogg seit 1723",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1669",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-skogg/kjallak-skogg.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "siglif-skogg",
+        "worldPersonId": "person--haus-skogg--siglif-skogg",
+        "name": "Siglíf Skogg",
+        "title": "Wegverheiratet an Clan Varangr",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1674",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-skogg/siglif-skogg.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "eldridd-skogg",
+        "worldPersonId": "person--haus-skogg--eldridd-skogg",
+        "name": "Eldridd Skogg",
+        "title": "Wegverheiratet an Clan Schwarzdorn",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1669",
+        "death": "1734",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "skule-skogg",
+        "worldPersonId": "person--haus-skogg--skule-skogg",
+        "name": "Skule Skogg",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1672",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-skogg/skule-skogg.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "sten-skogg",
+        "worldPersonId": "person--haus-skogg--sten-skogg",
+        "name": "Sten Skogg",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1670",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-skogg/sten-skogg.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "sverker-skogg",
+        "worldPersonId": "person--haus-skogg--sverker-skogg",
+        "name": "Sverker Skogg",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1675",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-skogg/sverker-skogg.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "eldkatla-silberzunge",
+        "worldPersonId": "person--haus-silberzunge--eldkatla-silberzunge",
+        "name": "Eldkatla Silberzunge",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1675",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-skogg/eldkatla-silberzunge.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-silberzunge",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "inghtor-varangr",
+        "worldPersonId": "person--haus-varangr--inghtor-varangr",
+        "name": "Inghtor Varangr",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1672",
+        "death": "1720",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-varangr",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "jormund-schwarzdorn",
+        "worldPersonId": "person--haus-schwarzdorn--jormund-schwarzdorn",
+        "name": "Jormund Schwarzdorn",
+        "title": "Hesir des Clans Schwarzdorn",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1667",
+        "death": "1720",
+        "portrait": "assets/images/portraits/haus-schwarzdorn/jormund-schwarzdorn.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-schwarzdorn",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "freydis-freiwinter",
+        "worldPersonId": "person--haus-freiwinter--freydis-freiwinter",
+        "name": "Freydis Freiwinter",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1673",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-freiwinter/freydis-freiwinter.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-freiwinter",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              "",
+              ""
+            ]
+          },
+          "registryManagedFieldRevisions": {
+            "portrait": 6
+          }
+        }
+      },
+      {
+        "id": "siriol-morfil",
+        "worldPersonId": "person--haus-morfil--siriol-morfil",
+        "name": "Siriol Morfil",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1674",
+        "death": "1735",
+        "portrait": "assets/images/portraits/haus-morfil/siriol-morfil.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-morfil",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "saoirse-midgna",
+        "worldPersonId": "person--haus-midgna--saoirse-midgna",
+        "name": "Saoirse Midgna",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1679",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-midgna",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "starkad-skogg",
+        "worldPersonId": "person--haus-skogg--starkad-skogg",
+        "name": "Starkad Skogg",
+        "title": "Erster Erbe des Clans Skogg",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1695",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-skogg/starkad-skogg.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "mainline",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "freygunn-skogg",
+        "worldPersonId": "person--haus-skogg--freygunn-skogg",
+        "name": "Freygunn Skogg",
+        "title": "Wegverheiratet an Clan Wargh",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1699",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-skogg/freygunn-skogg.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "bodvild-skogg",
+        "worldPersonId": "person--haus-skogg--bodvild-skogg",
+        "name": "Bodvild Skogg",
+        "title": "Wegverheiratet an Clan Varulv",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1700",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-skogg/bodvild-skogg.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "skeldar-skogg",
+        "worldPersonId": "person--haus-skogg--skeldar-skogg",
+        "name": "Skeldar Skogg",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1695",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-skogg/skeldar-skogg.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "ursula-skogg",
+        "worldPersonId": "person--haus-skogg--ursula-skogg",
+        "name": "Ursula Skogg",
+        "title": "Wegverheiratet an Haus Morthwyll O'Caer Morben",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1699",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-skogg/ursula-skogg.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "stenulf-skogg",
+        "worldPersonId": "person--haus-skogg--stenulf-skogg",
+        "name": "Stenulf Skogg",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1693",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-skogg/stenulf-skogg.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "sigrod-skogg",
+        "worldPersonId": "person--haus-skogg--sigrod-skogg",
+        "name": "Sigrod Skogg",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1699",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-skogg/sigrod-skogg.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "sigrid-grendel",
+        "worldPersonId": "person--haus-grendel--sigrid-grendel",
+        "name": "Sigrid Grendel",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1699",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-skogg/sigrid-grendel.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-grendel",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "thorgil-wargh",
+        "worldPersonId": "person--haus-wargh--thorgil-wargh",
+        "name": "Thorgil Wargh",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1695",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-wargh/thorgil-wargh.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-wargh",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "skirnir-varulv",
+        "worldPersonId": "person--haus-varulv--skirnir-varulv",
+        "name": "Skirnir Varulv",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1700",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-varulv/skirnir-varulv.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-varulv",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "gwendolyn-trachwyll",
+        "worldPersonId": "person--haus-trachwyll--gwendolyn-trachwyll",
+        "name": "Gwendolyn Trachwyll",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1700",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-skogg/gwendolyn-trachwyll.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-trachwyll",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "laufey-skogg-affair",
+        "worldPersonId": "person--haus-skogg--laufey-skogg-affair",
+        "name": "Laufey",
+        "title": "Affäre Skeldars · Mutter Kjallaks",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1705",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "affair",
+        "lineageRole": "branch",
+        "tags": [
+          "Affäre"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "kynwrig-morthwyll",
+        "worldPersonId": "person--haus-morthwyll--kynwrig-morthwyll",
+        "name": "Kynwrig Morthwyll",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1700",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-morthwyll/kynwrig-morthwyll.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-morthwyll",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "fenkatla-feuerherz",
+        "worldPersonId": "person--haus-feuerherz--fenkatla-feuerherz",
+        "name": "Fenkatla Feuerherz",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1697",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-skogg/fenkatla-feuerherz.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-feuerherz",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "eldkatla-kaltherz",
+        "worldPersonId": "person--haus-kaltherz--eldkatla-kaltherz",
+        "name": "Eldkatla Kaltherz",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1700",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-skogg/eldkatla-kaltherz.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-kaltherz",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "embla-skogg-affair",
+        "worldPersonId": "person--haus-skogg--embla-skogg-affair",
+        "name": "Embla",
+        "title": "Affäre Sigrods · Mutter Glumrs",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1709",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "affair",
+        "lineageRole": "branch",
+        "tags": [
+          "Affäre"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "sveinar-skogg",
+        "worldPersonId": "person--haus-skogg--sveinar-skogg",
+        "name": "Sveinar Skogg",
+        "title": "Zweiter Erbe des Clans Skogg",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1718",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-skogg/sveinar-skogg.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "mainline",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "sigmona-skogg",
+        "worldPersonId": "person--haus-skogg--sigmona-skogg",
+        "name": "Sigmóna Skogg",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1723",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-skogg/sigmona-skogg.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "svantje-skogg",
+        "worldPersonId": "person--haus-skogg--svantje-skogg",
+        "name": "Svantje Skogg",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1725",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-skogg/svantje-skogg.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "leiknir-silberzunge",
+        "worldPersonId": "person--haus-silberzunge--leiknir-silberzunge",
+        "name": "Leiknir Silberzunge",
+        "title": "Aufgenommenes Mündel des Clans Skogg",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1729",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-silberzunge/leiknir-silberzunge.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-silberzunge",
+        "familyRole": "ward",
+        "lineageRole": "branch",
+        "tags": [
+          "Mündel",
+          "Aufgenommen"
+        ],
+        "notes": "Die Silberzungen-Quelle zeigt Leiknir im dunkelblauen Mündelrahmen mit dem Wappen des Clans Skogg; ein persönlicher Vormund wird dort nicht genannt.",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "erik-ragnulf",
+        "worldPersonId": "person--haus-ragnulf--erik-ragnulf",
+        "name": "Erik Ragnulf",
+        "title": "Aufgenommenes Mündel Starkad Skoggs",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1723",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-skogg/erik-ragnulf.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-ragnulf",
+        "familyRole": "ward",
+        "lineageRole": "branch",
+        "tags": [
+          "Mündel",
+          "Aufgenommen"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "ingulf-varangr",
+        "worldPersonId": "person--haus-varangr--ingulf-varangr",
+        "name": "Ingulf Varangr",
+        "title": "Aufgenommenes Mündel Starkad Skoggs",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1726",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-skogg/ingulf-varangr.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-varangr",
+        "familyRole": "ward",
+        "lineageRole": "branch",
+        "tags": [
+          "Mündel",
+          "Aufgenommen"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "svanleif-skogg",
+        "worldPersonId": "person--haus-skogg--svanleif-skogg",
+        "name": "Svanleif Skogg",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1720",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-skogg/svanleif-skogg.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "sifkar-skogg",
+        "worldPersonId": "person--haus-skogg--sifkar-skogg",
+        "name": "Sifkar Skogg",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1723",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-skogg/sifkar-skogg.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "sverri-skogg",
+        "worldPersonId": "person--haus-skogg--sverri-skogg",
+        "name": "Sverri Skogg",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1725",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-skogg/sverri-skogg.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "svart-eisenbieger",
+        "worldPersonId": "person--haus-eisenbieger--svart-eisenbieger",
+        "name": "Svart Eisenbieger",
+        "title": "Aufgenommenes Mündel Skeldar Skoggs",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1724",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-skogg/svart-eisenbieger.jpeg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-eisenbieger",
+        "familyRole": "ward",
+        "lineageRole": "branch",
+        "tags": [
+          "Mündel",
+          "Aufgenommen"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "kjallak-1728-skogg",
+        "worldPersonId": "person--haus-skogg--kjallak-1728-skogg",
+        "name": "Kjallak Skogg",
+        "title": "Bastardsohn Skeldars und Laufeys",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1728",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-skogg/kjallak-1728-skogg.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "bastard",
+        "lineageRole": "branch",
+        "tags": [
+          "Bastard"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "sorli-skogg",
+        "worldPersonId": "person--haus-skogg--sorli-skogg",
+        "name": "Sörli Skogg",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1719",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-skogg/sorli-skogg.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "siglaug-skogg",
+        "worldPersonId": "person--haus-skogg--siglaug-skogg",
+        "name": "Siglaug Skogg",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1727",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-skogg/siglaug-skogg.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "jurgen-silberblut",
+        "worldPersonId": "person--haus-silberblut--jurgen-silberblut",
+        "name": "Jurgen Silberblut",
+        "title": "Aufgenommenes Mündel Stenulf Skoggs",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1727",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-skogg/jurgen-silberblut.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-silberblut",
+        "familyRole": "ward",
+        "lineageRole": "branch",
+        "tags": [
+          "Mündel",
+          "Aufgenommen"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "skarpi-skogg",
+        "worldPersonId": "person--haus-skogg--skarpi-skogg",
+        "name": "Skarpi Skogg",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1726",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-skogg/skarpi-skogg.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "glumr-skogg",
+        "worldPersonId": "person--haus-skogg--glumr-skogg",
+        "name": "Glumr Skogg",
+        "title": "Bastardsohn Sigrods und Emblas",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1733",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-skogg/glumr-skogg.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "bastard",
+        "lineageRole": "branch",
+        "tags": [
+          "Bastard"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      }
+    ],
+    "partnerships": [
+      {
+        "id": "marriage-heimdall-uathach-skogg",
+        "participantIds": [
+          "heimdall-skogg",
+          "uathach-borach"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-edmund-glodis-skogg",
+        "participantIds": [
+          "edmund-skogg",
+          "glodis-silberzunge"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1630",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-solveig-garkon-skogg",
+        "participantIds": [
+          "solveig-1565-skogg",
+          "garkon-blutklinge"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1627",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-kolstein-hati-skogg",
+        "participantIds": [
+          "kolstein-skogg",
+          "hati-windhueter"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1629",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-harald-eyrun-wargh",
+        "participantIds": [
+          "harald-wargh",
+          "eyrun-skogg"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1605",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-hellbrand-solveig-skogg",
+        "participantIds": [
+          "hellbrand-skogg",
+          "solveig-skogg-spouse"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1675",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "affair-hellbrand-astrid-skogg",
+        "participantIds": [
+          "hellbrand-skogg",
+          "astrid-skogg-affair"
+        ],
+        "type": "affair",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "chartAlignPartnerOverChildrenPersonId": "astrid-skogg-affair",
+          "registryManagedExtensionFields": [
+            "chartAlignPartnerOverChildrenPersonId"
+          ]
+        }
+      },
+      {
+        "id": "marriage-sunniva-yrthinn-skogg",
+        "participantIds": [
+          "sunniva-skogg",
+          "yrthinn-hyrmgardr"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1681",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-sigurd-finngunn-skogg",
+        "participantIds": [
+          "sigurd-skogg",
+          "finngunn-skjegg"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1671",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-stigandr-gudrun-skogg",
+        "participantIds": [
+          "stigandr-skogg",
+          "gudrun-schattenherz"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1675",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-skadi-thorfinn-skogg",
+        "participantIds": [
+          "skadi-skogg",
+          "thorfinn-grendel"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1679",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-dagrun-gleipnir-skogg",
+        "participantIds": [
+          "dagrun-skogg",
+          "gleipnir-graumahne"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1691",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-ubbe-gundel-skogg",
+        "participantIds": [
+          "ubbe-skogg",
+          "gundel-skogg-spouse"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1674",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-sigvaldr-magnhild-skogg",
+        "participantIds": [
+          "sigvaldr-skogg",
+          "magnhild-hyrmgardr"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1723",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-fjornir-svanlaug-feuerhaar",
+        "participantIds": [
+          "fjornir-feuerhaar",
+          "svanlaug-skogg"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1702",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-sigvard-gudrun-skaal",
+        "participantIds": [
+          "sigvard-skaal",
+          "gudrun-skogg"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1719",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-skirnir-reginleif-skogg",
+        "participantIds": [
+          "skirnir-skogg",
+          "reginleif-hrafn"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1711",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-kjallak-eldkatla-skogg",
+        "participantIds": [
+          "kjallak-skogg",
+          "eldkatla-silberzunge"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-siglif-inghtor-skogg",
+        "participantIds": [
+          "siglif-skogg",
+          "inghtor-varangr"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1720",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-jormund-eldridd-schwarzdorn",
+        "participantIds": [
+          "jormund-schwarzdorn",
+          "eldridd-skogg"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1720",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-freydis-skule-freiwinter",
+        "participantIds": [
+          "freydis-freiwinter",
+          "skule-skogg"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-sten-siriol-morfil",
+        "participantIds": [
+          "sten-skogg",
+          "siriol-morfil"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1735",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-sverker-saoirse-skogg",
+        "participantIds": [
+          "sverker-skogg",
+          "saoirse-midgna"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-starkad-sigrid-skogg",
+        "participantIds": [
+          "starkad-skogg",
+          "sigrid-grendel"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-thorgil-freygunn-wargh",
+        "participantIds": [
+          "thorgil-wargh",
+          "freygunn-skogg"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-skirnir-bodvild-varulv",
+        "participantIds": [
+          "skirnir-varulv",
+          "bodvild-skogg"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-skeldar-gwendolyn-skogg",
+        "participantIds": [
+          "skeldar-skogg",
+          "gwendolyn-trachwyll"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "affair-skeldar-laufey-skogg",
+        "participantIds": [
+          "skeldar-skogg",
+          "laufey-skogg-affair"
+        ],
+        "type": "affair",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "chartAlignPartnerOverChildrenPersonId": "laufey-skogg-affair",
+          "registryManagedExtensionFields": [
+            "chartAlignPartnerOverChildrenPersonId"
+          ]
+        }
+      },
+      {
+        "id": "marriage-kynwrig-ursula-morthwyll",
+        "participantIds": [
+          "kynwrig-morthwyll",
+          "ursula-skogg"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-stenulf-fenkatla-skogg",
+        "participantIds": [
+          "stenulf-skogg",
+          "fenkatla-feuerherz"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-sigrod-eldkatla-skogg",
+        "participantIds": [
+          "sigrod-skogg",
+          "eldkatla-kaltherz"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "affair-sigrod-embla-skogg",
+        "participantIds": [
+          "sigrod-skogg",
+          "embla-skogg-affair"
+        ],
+        "type": "affair",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "chartAlignPartnerOverChildrenPersonId": "embla-skogg-affair",
+          "registryManagedExtensionFields": [
+            "chartAlignPartnerOverChildrenPersonId"
+          ]
+        }
+      }
+    ],
+    "parentages": [
+      {
+        "id": "skogg-parentage-edmund-skogg",
+        "childId": "edmund-skogg",
+        "parentIds": [
+          "heimdall-skogg",
+          "uathach-borach"
+        ],
+        "partnershipId": "marriage-heimdall-uathach-skogg",
+        "type": "claimed",
+        "legitimacy": "unknown",
+        "certainty": "probable",
+        "visibility": "public",
+        "notes": "Nicht einzeln überlieferte Generationen verbinden das Gründerpaar mit Edmund und Solveig.",
+        "extensions": {
+          "timeJumpId": "gap-heimdall-to-edmund-skogg"
+        }
+      },
+      {
+        "id": "skogg-parentage-solveig-1565-skogg",
+        "childId": "solveig-1565-skogg",
+        "parentIds": [
+          "heimdall-skogg",
+          "uathach-borach"
+        ],
+        "partnershipId": "marriage-heimdall-uathach-skogg",
+        "type": "claimed",
+        "legitimacy": "unknown",
+        "certainty": "probable",
+        "visibility": "public",
+        "notes": "Nicht einzeln überlieferte Generationen verbinden das Gründerpaar mit Edmund und Solveig.",
+        "extensions": {
+          "timeJumpId": "gap-heimdall-to-edmund-skogg"
+        }
+      },
+      {
+        "id": "skogg-parentage-kolstein-skogg",
+        "childId": "kolstein-skogg",
+        "parentIds": [
+          "edmund-skogg",
+          "glodis-silberzunge"
+        ],
+        "partnershipId": "marriage-edmund-glodis-skogg",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-eyrun-skogg",
+        "childId": "eyrun-skogg",
+        "parentIds": [
+          "edmund-skogg",
+          "glodis-silberzunge"
+        ],
+        "partnershipId": "marriage-edmund-glodis-skogg",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-hellbrand-skogg",
+        "childId": "hellbrand-skogg",
+        "parentIds": [
+          "kolstein-skogg",
+          "hati-windhueter"
+        ],
+        "partnershipId": "marriage-kolstein-hati-skogg",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-sunniva-skogg",
+        "childId": "sunniva-skogg",
+        "parentIds": [
+          "kolstein-skogg",
+          "hati-windhueter"
+        ],
+        "partnershipId": "marriage-kolstein-hati-skogg",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-sigurd-skogg",
+        "childId": "sigurd-skogg",
+        "parentIds": [
+          "kolstein-skogg",
+          "hati-windhueter"
+        ],
+        "partnershipId": "marriage-kolstein-hati-skogg",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-stigandr-skogg",
+        "childId": "stigandr-skogg",
+        "parentIds": [
+          "hellbrand-skogg",
+          "solveig-skogg-spouse"
+        ],
+        "partnershipId": "marriage-hellbrand-solveig-skogg",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-skadi-skogg",
+        "childId": "skadi-skogg",
+        "parentIds": [
+          "hellbrand-skogg",
+          "solveig-skogg-spouse"
+        ],
+        "partnershipId": "marriage-hellbrand-solveig-skogg",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-tryggvar-skogg",
+        "childId": "tryggvar-skogg",
+        "parentIds": [
+          "hellbrand-skogg",
+          "astrid-skogg-affair"
+        ],
+        "partnershipId": "affair-hellbrand-astrid-skogg",
+        "type": "biological",
+        "legitimacy": "illegitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "Tryggvar entstammt ausschließlich Hellbrands Affäre mit Astrid.",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-dagrun-skogg",
+        "childId": "dagrun-skogg",
+        "parentIds": [
+          "sigurd-skogg",
+          "finngunn-skjegg"
+        ],
+        "partnershipId": "marriage-sigurd-finngunn-skogg",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-ubbe-skogg",
+        "childId": "ubbe-skogg",
+        "parentIds": [
+          "sigurd-skogg",
+          "finngunn-skjegg"
+        ],
+        "partnershipId": "marriage-sigurd-finngunn-skogg",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-sigvaldr-skogg",
+        "childId": "sigvaldr-skogg",
+        "parentIds": [
+          "stigandr-skogg",
+          "gudrun-schattenherz"
+        ],
+        "partnershipId": "marriage-stigandr-gudrun-skogg",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-svanlaug-skogg",
+        "childId": "svanlaug-skogg",
+        "parentIds": [
+          "stigandr-skogg",
+          "gudrun-schattenherz"
+        ],
+        "partnershipId": "marriage-stigandr-gudrun-skogg",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-gudrun-skogg",
+        "childId": "gudrun-skogg",
+        "parentIds": [
+          "ubbe-skogg",
+          "gundel-skogg-spouse"
+        ],
+        "partnershipId": "marriage-ubbe-gundel-skogg",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-skirnir-skogg",
+        "childId": "skirnir-skogg",
+        "parentIds": [
+          "ubbe-skogg",
+          "gundel-skogg-spouse"
+        ],
+        "partnershipId": "marriage-ubbe-gundel-skogg",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-kjallak-skogg",
+        "childId": "kjallak-skogg",
+        "parentIds": [
+          "sigvaldr-skogg",
+          "magnhild-hyrmgardr"
+        ],
+        "partnershipId": "marriage-sigvaldr-magnhild-skogg",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-siglif-skogg",
+        "childId": "siglif-skogg",
+        "parentIds": [
+          "sigvaldr-skogg",
+          "magnhild-hyrmgardr"
+        ],
+        "partnershipId": "marriage-sigvaldr-magnhild-skogg",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-eldridd-skogg",
+        "childId": "eldridd-skogg",
+        "parentIds": [
+          "sigvaldr-skogg",
+          "magnhild-hyrmgardr"
+        ],
+        "partnershipId": "marriage-sigvaldr-magnhild-skogg",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-skule-skogg",
+        "childId": "skule-skogg",
+        "parentIds": [
+          "sigvaldr-skogg",
+          "magnhild-hyrmgardr"
+        ],
+        "partnershipId": "marriage-sigvaldr-magnhild-skogg",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-sten-skogg",
+        "childId": "sten-skogg",
+        "parentIds": [
+          "skirnir-skogg",
+          "reginleif-hrafn"
+        ],
+        "partnershipId": "marriage-skirnir-reginleif-skogg",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-sverker-skogg",
+        "childId": "sverker-skogg",
+        "parentIds": [
+          "skirnir-skogg",
+          "reginleif-hrafn"
+        ],
+        "partnershipId": "marriage-skirnir-reginleif-skogg",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-starkad-skogg",
+        "childId": "starkad-skogg",
+        "parentIds": [
+          "kjallak-skogg",
+          "eldkatla-silberzunge"
+        ],
+        "partnershipId": "marriage-kjallak-eldkatla-skogg",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-freygunn-skogg",
+        "childId": "freygunn-skogg",
+        "parentIds": [
+          "kjallak-skogg",
+          "eldkatla-silberzunge"
+        ],
+        "partnershipId": "marriage-kjallak-eldkatla-skogg",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-bodvild-skogg",
+        "childId": "bodvild-skogg",
+        "parentIds": [
+          "kjallak-skogg",
+          "eldkatla-silberzunge"
+        ],
+        "partnershipId": "marriage-kjallak-eldkatla-skogg",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-skeldar-skogg",
+        "childId": "skeldar-skogg",
+        "parentIds": [
+          "freydis-freiwinter",
+          "skule-skogg"
+        ],
+        "partnershipId": "marriage-freydis-skule-freiwinter",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-ursula-skogg",
+        "childId": "ursula-skogg",
+        "parentIds": [
+          "freydis-freiwinter",
+          "skule-skogg"
+        ],
+        "partnershipId": "marriage-freydis-skule-freiwinter",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-stenulf-skogg",
+        "childId": "stenulf-skogg",
+        "parentIds": [
+          "sten-skogg",
+          "siriol-morfil"
+        ],
+        "partnershipId": "marriage-sten-siriol-morfil",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-sigrod-skogg",
+        "childId": "sigrod-skogg",
+        "parentIds": [
+          "sverker-skogg",
+          "saoirse-midgna"
+        ],
+        "partnershipId": "marriage-sverker-saoirse-skogg",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-sveinar-skogg",
+        "childId": "sveinar-skogg",
+        "parentIds": [
+          "starkad-skogg",
+          "sigrid-grendel"
+        ],
+        "partnershipId": "marriage-starkad-sigrid-skogg",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-sigmona-skogg",
+        "childId": "sigmona-skogg",
+        "parentIds": [
+          "starkad-skogg",
+          "sigrid-grendel"
+        ],
+        "partnershipId": "marriage-starkad-sigrid-skogg",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-svantje-skogg",
+        "childId": "svantje-skogg",
+        "parentIds": [
+          "starkad-skogg",
+          "sigrid-grendel"
+        ],
+        "partnershipId": "marriage-starkad-sigrid-skogg",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-foster-parentage-leiknir-silberzunge",
+        "childId": "leiknir-silberzunge",
+        "parentIds": [
+          "kjallak-skogg"
+        ],
+        "partnershipId": "",
+        "type": "foster",
+        "legitimacy": "unknown",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "Leiknir Silberzunge ist ein aufgenommenes Mündel des Clans Skogg. Da die Quelle keinen persönlichen Vormund nennt, wird die Clanobhut am amtierenden Thane Kjallak verankert.",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-foster-parentage-erik-ragnulf",
+        "childId": "erik-ragnulf",
+        "parentIds": [
+          "starkad-skogg"
+        ],
+        "partnershipId": "",
+        "type": "foster",
+        "legitimacy": "unknown",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "Erik Ragnulf und Ingulf Varangr sind Starkads aufgenommene Mündel, nicht seine leiblichen Kinder.",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-foster-parentage-ingulf-varangr",
+        "childId": "ingulf-varangr",
+        "parentIds": [
+          "starkad-skogg"
+        ],
+        "partnershipId": "",
+        "type": "foster",
+        "legitimacy": "unknown",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "Erik Ragnulf und Ingulf Varangr sind Starkads aufgenommene Mündel, nicht seine leiblichen Kinder.",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-svanleif-skogg",
+        "childId": "svanleif-skogg",
+        "parentIds": [
+          "skeldar-skogg",
+          "gwendolyn-trachwyll"
+        ],
+        "partnershipId": "marriage-skeldar-gwendolyn-skogg",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-sifkar-skogg",
+        "childId": "sifkar-skogg",
+        "parentIds": [
+          "skeldar-skogg",
+          "gwendolyn-trachwyll"
+        ],
+        "partnershipId": "marriage-skeldar-gwendolyn-skogg",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-sverri-skogg",
+        "childId": "sverri-skogg",
+        "parentIds": [
+          "skeldar-skogg",
+          "gwendolyn-trachwyll"
+        ],
+        "partnershipId": "marriage-skeldar-gwendolyn-skogg",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-kjallak-1728-skogg",
+        "childId": "kjallak-1728-skogg",
+        "parentIds": [
+          "skeldar-skogg",
+          "laufey-skogg-affair"
+        ],
+        "partnershipId": "affair-skeldar-laufey-skogg",
+        "type": "biological",
+        "legitimacy": "illegitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "Kjallak entstammt ausschließlich Skeldars Affäre mit Laufey.",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-foster-parentage-svart-eisenbieger",
+        "childId": "svart-eisenbieger",
+        "parentIds": [
+          "skeldar-skogg"
+        ],
+        "partnershipId": "",
+        "type": "foster",
+        "legitimacy": "unknown",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "Svart Eisenbieger ist Skeldars aufgenommenes Mündel und kein leiblicher Skogg-Spross.",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-sorli-skogg",
+        "childId": "sorli-skogg",
+        "parentIds": [
+          "stenulf-skogg",
+          "fenkatla-feuerherz"
+        ],
+        "partnershipId": "marriage-stenulf-fenkatla-skogg",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-siglaug-skogg",
+        "childId": "siglaug-skogg",
+        "parentIds": [
+          "stenulf-skogg",
+          "fenkatla-feuerherz"
+        ],
+        "partnershipId": "marriage-stenulf-fenkatla-skogg",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-foster-parentage-jurgen-silberblut",
+        "childId": "jurgen-silberblut",
+        "parentIds": [
+          "stenulf-skogg"
+        ],
+        "partnershipId": "",
+        "type": "foster",
+        "legitimacy": "unknown",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "Jurgen Silberblut ist Stenulfs aufgenommenes Mündel und kein leiblicher Skogg-Spross.",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-skarpi-skogg",
+        "childId": "skarpi-skogg",
+        "parentIds": [
+          "sigrod-skogg",
+          "eldkatla-kaltherz"
+        ],
+        "partnershipId": "marriage-sigrod-eldkatla-skogg",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "skogg-parentage-glumr-skogg",
+        "childId": "glumr-skogg",
+        "parentIds": [
+          "sigrod-skogg",
+          "embla-skogg-affair"
+        ],
+        "partnershipId": "affair-sigrod-embla-skogg",
+        "type": "biological",
+        "legitimacy": "illegitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "Glumr entstammt ausschließlich Sigrods Affäre mit Embla.",
+        "extensions": {}
+      }
+    ],
+    "houses": [
+      {
+        "id": "house-skogg",
+        "name": "Clan Skogg",
+        "motto": "",
+        "emblem": "assets/images/houses/Aldrimar/Ivarsheim/clan-skogg.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ]
+        }
+      },
+      {
+        "id": "house-an-borach",
+        "name": "Haus An Bórach",
+        "motto": "",
+        "emblem": "assets/images/houses/Aldrimar/Ivarsheim/haus-an-borach.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ]
+        }
+      },
+      {
+        "id": "house-silberzunge",
+        "name": "Clan Silberzunge",
+        "motto": "",
+        "emblem": "assets/images/houses/Aldrimar/Ivarsheim/clan-silberzunge.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ]
+        }
+      },
+      {
+        "id": "house-blutklinge",
+        "name": "Haus Blutklinge",
+        "motto": "",
+        "emblem": "assets/images/houses/Aldrimar/Ivarsheim/haus-blutklinge.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ]
+        }
+      },
+      {
+        "id": "house-windhueter",
+        "name": "Haus Windhüter",
+        "motto": "",
+        "emblem": "assets/images/houses/Aldrimar/Ivarsheim/haus-windhueter.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ]
+        }
+      },
+      {
+        "id": "house-wargh",
+        "name": "Clan Wargh",
+        "motto": "",
+        "emblem": "assets/images/houses/Aldrimar/clan-wargh.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ]
+        }
+      },
+      {
+        "id": "house-hyrmgardr",
+        "name": "Clan Hyrmgarthr",
+        "motto": "",
+        "emblem": "assets/images/houses/Aldrimar/Ivarsheim/clan-hyrmgarthr.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ]
+        }
+      },
+      {
+        "id": "house-skjegg",
+        "name": "Clan Skjegg",
+        "motto": "",
+        "emblem": "assets/images/houses/Aldrimar/Roriksheim/clan-skjegg.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ]
+        }
+      },
+      {
+        "id": "house-grendel",
+        "name": "Clan Grendel",
+        "motto": "",
+        "emblem": "assets/images/houses/Aldrimar/Ivarsheim/clan-grendel.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ]
+        }
+      },
+      {
+        "id": "house-graumahne",
+        "name": "Clan Graumähne",
+        "motto": "",
+        "emblem": "",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ]
+        }
+      },
+      {
+        "id": "house-schattenherz",
+        "name": "Clan Schattenherz",
+        "motto": "",
+        "emblem": "",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ]
+        }
+      },
+      {
+        "id": "house-feuerhaar",
+        "name": "Clan Feuerhaar",
+        "motto": "",
+        "emblem": "assets/images/houses/Aldrimar/Ivarsheim/clan-feuerhaar.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ]
+        }
+      },
+      {
+        "id": "house-skaal",
+        "name": "Clan Skaal",
+        "motto": "",
+        "emblem": "assets/images/houses/Aldrimar/Roriksheim/clan-skaal.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ]
+        }
+      },
+      {
+        "id": "house-hrafn",
+        "name": "Clan Hrafn",
+        "motto": "",
+        "emblem": "",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ]
+        }
+      },
+      {
+        "id": "house-varangr",
+        "name": "Clan Varangr",
+        "motto": "",
+        "emblem": "assets/images/houses/Aldrimar/clan-varangr.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ]
+        }
+      },
+      {
+        "id": "house-varulv",
+        "name": "Clan Varulv",
+        "motto": "",
+        "emblem": "assets/images/houses/Aldrimar/clan-varulv.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ]
+        }
+      },
+      {
+        "id": "house-schwarzdorn",
+        "name": "Clan Schwarzdorn",
+        "motto": "",
+        "emblem": "assets/images/houses/Aldrimar/Roriksheim/clan-schwarzdorn.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ]
+        }
+      },
+      {
+        "id": "house-freiwinter",
+        "name": "Clan Freiwinter",
+        "motto": "",
+        "emblem": "assets/images/houses/Aldrimar/Roriksheim/clan-freiwinter.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ]
+        }
+      },
+      {
+        "id": "house-morfil",
+        "name": "Haus Morfil O'Talsarn",
+        "motto": "",
+        "emblem": "assets/images/houses/Graue Weite/Grauküste/haus-morfil.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ]
+        }
+      },
+      {
+        "id": "house-midgna",
+        "name": "Clan Midgna",
+        "motto": "",
+        "emblem": "",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ]
+        }
+      },
+      {
+        "id": "house-ragnulf",
+        "name": "Clan Ragnulf",
+        "motto": "",
+        "emblem": "assets/images/houses/Aldrimar/clan-ragnulf.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ]
+        }
+      },
+      {
+        "id": "house-eisenbieger",
+        "name": "Clan Eisenbieger",
+        "motto": "",
+        "emblem": "",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ]
+        }
+      },
+      {
+        "id": "house-trachwyll",
+        "name": "Haus Trachwyll",
+        "motto": "",
+        "emblem": "assets/images/houses/Aldrimar/Ivarsheim/haus-trachwyll.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ]
+        }
+      },
+      {
+        "id": "house-morthwyll",
+        "name": "Haus Morthwyll O'Caer Morben",
+        "motto": "",
+        "emblem": "assets/images/houses/Klaueninsel/haus-morthwyll.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ]
+        }
+      },
+      {
+        "id": "house-feuerherz",
+        "name": "Clan Feuerherz",
+        "motto": "",
+        "emblem": "",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ]
+        }
+      },
+      {
+        "id": "house-kaltherz",
+        "name": "Clan Kaltherz",
+        "motto": "",
+        "emblem": "",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ]
+        }
+      },
+      {
+        "id": "house-silberblut",
+        "name": "Clan Silberblut",
+        "motto": "",
+        "emblem": "",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ]
+        }
+      }
+    ],
+    "cadetBranches": [
+      {
+        "id": "married-away-solveig-skogg-blutklinge",
+        "name": "Haus Blutklinge",
+        "subtitle": "Wegverheiratet an Haus Blutklinge",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-solveig-garkon-skogg",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-blutklinge",
+        "emblem": "assets/images/houses/Aldrimar/Ivarsheim/haus-blutklinge.png",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-blutklinge",
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "parentPartnershipId",
+            "houseId",
+            "targetFamilyId",
+            "emblem",
+            "subtitle"
+          ]
+        }
+      },
+      {
+        "id": "married-away-eyrun-skogg-wargh",
+        "name": "Clan Wargh",
+        "subtitle": "Wegverheiratet an Clan Wargh",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-harald-eyrun-wargh",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-wargh",
+        "emblem": "assets/images/houses/Aldrimar/clan-wargh.png",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-wargh",
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "parentPartnershipId",
+            "houseId",
+            "targetFamilyId",
+            "emblem",
+            "subtitle"
+          ]
+        }
+      },
+      {
+        "id": "married-away-sunniva-skogg-hyrmgardr",
+        "name": "Clan Hyrmgarthr",
+        "subtitle": "Wegverheiratet an Clan Hyrmgarthr",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-sunniva-yrthinn-skogg",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-hyrmgardr",
+        "emblem": "assets/images/houses/Aldrimar/Ivarsheim/clan-hyrmgarthr.png",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-hyrmgardr",
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "parentPartnershipId",
+            "houseId",
+            "targetFamilyId",
+            "emblem",
+            "subtitle"
+          ]
+        }
+      },
+      {
+        "id": "married-away-skadi-skogg-grendel",
+        "name": "Clan Grendel",
+        "subtitle": "Wegverheiratet an Clan Grendel",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-skadi-thorfinn-skogg",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-grendel",
+        "emblem": "assets/images/houses/Aldrimar/Ivarsheim/clan-grendel.png",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-grendel",
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "parentPartnershipId",
+            "houseId",
+            "targetFamilyId",
+            "emblem",
+            "subtitle"
+          ]
+        }
+      },
+      {
+        "id": "married-away-dagrun-skogg-graumahne",
+        "name": "Clan Graumähne",
+        "subtitle": "Wegverheiratet an Clan Graumähne",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-dagrun-gleipnir-skogg",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-graumahne",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-graumahne",
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "parentPartnershipId",
+            "houseId",
+            "targetFamilyId",
+            "emblem",
+            "subtitle"
+          ]
+        }
+      },
+      {
+        "id": "married-away-svanlaug-skogg-feuerhaar",
+        "name": "Clan Feuerhaar",
+        "subtitle": "Wegverheiratet an Clan Feuerhaar",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-fjornir-svanlaug-feuerhaar",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-feuerhaar",
+        "emblem": "assets/images/houses/Aldrimar/Ivarsheim/clan-feuerhaar.png",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-feuerhaar",
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "parentPartnershipId",
+            "houseId",
+            "targetFamilyId",
+            "emblem",
+            "subtitle"
+          ]
+        }
+      },
+      {
+        "id": "married-away-gudrun-skogg-skaal",
+        "name": "Clan Skaal",
+        "subtitle": "Wegverheiratet an Clan Skaal",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-sigvard-gudrun-skaal",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-skaal",
+        "emblem": "assets/images/houses/Aldrimar/Roriksheim/clan-skaal.png",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-skaal",
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "parentPartnershipId",
+            "houseId",
+            "targetFamilyId",
+            "emblem",
+            "subtitle"
+          ]
+        }
+      },
+      {
+        "id": "married-away-siglif-skogg-varangr",
+        "name": "Clan Varangr",
+        "subtitle": "Wegverheiratet an Clan Varangr",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-siglif-inghtor-skogg",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-varangr",
+        "emblem": "assets/images/houses/Aldrimar/clan-varangr.png",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-varangr",
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "parentPartnershipId",
+            "houseId",
+            "targetFamilyId",
+            "emblem",
+            "subtitle"
+          ]
+        }
+      },
+      {
+        "id": "married-away-eldridd-skogg-schwarzdorn",
+        "name": "Clan Schwarzdorn",
+        "subtitle": "Wegverheiratet an Clan Schwarzdorn",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-jormund-eldridd-schwarzdorn",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-schwarzdorn",
+        "emblem": "assets/images/houses/Aldrimar/Roriksheim/clan-schwarzdorn.png",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-schwarzdorn",
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "parentPartnershipId",
+            "houseId",
+            "targetFamilyId",
+            "emblem",
+            "subtitle"
+          ]
+        }
+      },
+      {
+        "id": "married-away-freygunn-skogg-wargh",
+        "name": "Clan Wargh",
+        "subtitle": "Wegverheiratet an Clan Wargh",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-thorgil-freygunn-wargh",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-wargh",
+        "emblem": "assets/images/houses/Aldrimar/clan-wargh.png",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-wargh",
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "parentPartnershipId",
+            "houseId",
+            "targetFamilyId",
+            "emblem",
+            "subtitle"
+          ]
+        }
+      },
+      {
+        "id": "married-away-bodvild-skogg-varulv",
+        "name": "Clan Varulv",
+        "subtitle": "Wegverheiratet an Clan Varulv",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-skirnir-bodvild-varulv",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-varulv",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-varulv",
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "parentPartnershipId",
+            "houseId",
+            "targetFamilyId",
+            "emblem",
+            "subtitle"
+          ]
+        }
+      },
+      {
+        "id": "married-away-ursula-skogg-morthwyll",
+        "name": "Haus Morthwyll O'Caer Morben",
+        "subtitle": "Wegverheiratet an Haus Morthwyll O'Caer Morben",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-kynwrig-ursula-morthwyll",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-morthwyll",
+        "emblem": "assets/images/houses/Klaueninsel/haus-morthwyll.png",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-morthwyll",
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "parentPartnershipId",
+            "houseId",
+            "targetFamilyId",
+            "emblem",
+            "subtitle"
+          ]
+        }
+      }
+    ],
+    "timeJumps": [
+      {
+        "id": "gap-heimdall-to-edmund-skogg",
+        "parentPartnershipId": "marriage-heimdall-uathach-skogg",
+        "sharedParentPartnershipIds": [],
+        "parentPersonId": "",
+        "childIds": [
+          "edmund-skogg",
+          "solveig-1565-skogg"
+        ],
+        "years": 0,
+        "fromYear": "????",
+        "toYear": "1561",
+        "label": "Nicht einzeln überlieferte Generationen",
+        "notes": "Absoluter serieller Generationentrenner unter dem Gründerwappen.",
+        "extensions": {}
+      }
+    ],
+    "lineage": {
+      "founderPartnershipId": "marriage-heimdall-uathach-skogg",
+      "houseId": "house-skogg",
+      "crestSubtitle": "Thanenclan von Saatgrund · Sitz Kornweiler",
+      "crestEmblemScale": 0.86,
+      "crestFrame": "gold",
+      "crestFrameScale": 1,
+      "timeGap": {
+        "enabled": false,
+        "years": 0,
+        "fromYear": "",
+        "toYear": "",
+        "label": ""
+      },
+      "originHouse": {
+        "enabled": false,
+        "id": "lineage-origin-house",
+        "houseId": "",
+        "name": "Ursprungshaus",
+        "subtitle": "",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "childIds": [],
+        "targetFamilyId": "",
+        "notes": "",
+        "timeGap": {
+          "enabled": false,
+          "years": 0,
+          "fromYear": "",
+          "toYear": "",
+          "label": ""
+        }
+      }
+    },
+    "presentation": {
+      "relationshipColors": {
+        "marriage": "#326c4a",
+        "engagement": "#b88b37",
+        "union": "#8e2724",
+        "affair": "#704485",
+        "concubinage": "#704485",
+        "political": "#9d7d48",
+        "forced": "#c7a974",
+        "biological": "#8e2724",
+        "adoptive": "#2f75a8",
+        "foster": "#2f75a8",
+        "step": "#7eb4d7",
+        "magical": "#704485",
+        "claimed": "#62615e"
+      }
+    },
+    "view": {
+      "focusPersonId": "heimdall-skogg",
+      "orientation": "vertical",
+      "ancestorDepth": 32,
+      "descendantDepth": 32,
+      "limitGenerations": false,
+      "showSiblings": true
+    },
+    "extensions": {
+      "blankFamily": false,
+      "sourceRevision": 6,
+      "sourceModule": "Clan Skogg (bereitgestellte Altdaten)",
+      "sourceNote": "Der vollständige Stammbaum wurde ohne Personenfokus übernommen. Heimdall Skogg und Uathach Bórach stehen vor dem goldenen Clanwappen; genau ein serieller Zeitsprung führt danach zu Edmund und Solveig. Die Stammtafel nennt den frühen Clanchef Edmund, während der Fließtext einmal Emund schreibt; wegen der eindeutigen Personentafel wird Edmund verwendet. Die Quelle schreibt bei Thorfinn und Sigrid „Grindel“; gemäß der bereits festgelegten Registerkorrektur wird der Clanname als Grendel normalisiert. Hellbrands Sohn Tryggvar, Skeldars Sohn Kjallak und Sigrods Sohn Glumr sind ausschließlich ihren jeweiligen Affären zugeordnet. Leiknir Silberzunge wird in der Silberzungen-Quelle als an Clan Skogg vermitteltes Mündel gezeigt; mangels benannten persönlichen Vormunds ist seine Clanobhut am amtierenden Thane Kjallak verankert. Erik Ragnulf, Ingulf Varangr, Svart Eisenbieger und Jurgen Silberblut sind ebenfalls aufgenommene Mündel und keine biologischen Skogg-Kinder. Rafn Feuerhaar gehört ausdrücklich nicht zum Clan Skogg und wird migrationsfest vollständig aus dieser Akte entfernt. Frauen mit belegter Ehe in eine andere Linie erhalten direkte Wegverheiratet-Knoten; Nachkommen dieser Ehen werden ausschließlich in der fortführenden Gegenakte gezeigt. Standardsilhouetten wurden nicht als individuelle Porträts gespeichert.",
+      "registryTombstones": {
+        "persons": [
+          "haus-skogg-gruender",
+          "haus-skogg-gruenderin",
+          "rafn-feuerhaar"
+        ],
+        "partnerships": [
+          "marriage-haus-skogg-founders"
+        ],
+        "parentages": [
+          "skogg-foster-parentage-rafn-feuerhaar"
+        ]
+      },
+      "registryManagedExtensionFields": [
+        "blankFamily",
+        "sourceNote"
+      ],
+      "registryManagedHouseProfileFields": [
+        "rankId",
+        "seat",
+        "barony",
+        "county",
+        "kingdom",
+        "liegeHouseId",
+        "liegeHouseName",
+        "secondarySeats",
+        "regionEmblems"
+      ],
+      "registryManagedRecordFields": [
+        "folderPath"
+      ],
+      "registryManagedLineageFields": [
+        "founderPartnershipId"
+      ],
+      "registryManagedViewFields": [
+        "focusPersonId",
+        "limitGenerations"
+      ],
+      "registryManagedDocumentFieldRevisions": {},
+      "registryManagedHouseProfileFieldRevisions": {
+        "rankId": 4,
+        "seat": 4,
+        "barony": 4,
+        "county": 4,
+        "kingdom": 4,
+        "liegeHouseId": 4,
+        "liegeHouseName": 4,
+        "secondarySeats": 4,
+        "regionEmblems": 4
+      },
+      "registryManagedExtensionFieldRevisions": {
+        "blankFamily": 4,
+        "sourceNote": 4
+      },
+      "registryManagedViewFieldRevisions": {
+        "focusPersonId": 4,
+        "limitGenerations": 4
+      },
+      "registryManagedLineageFieldRevisions": {
+        "founderPartnershipId": 4
+      },
+      "registryManagedEntitySourceRevision": 4,
+      "houseBiographyModule": {
+        "schema": "aleria.house-module",
+        "schemaVersion": 1,
+        "pageTitle": "Clan Skogg",
+        "housePage": true,
+        "image": "../Stammbäume/assets/images/references/haus-skogg/krieger.png",
+        "imageWidth": 38,
+        "imageSquare": false,
+        "imageTall": true,
+        "description": "Die Skogg sind der Thanenclan von Kornweiler in Saatgrund und Vasallen der Wargh. Landwirtschaft, Naturverbundenheit und der Schutz der Höfe bestimmen ihre Stellung in der Kornkammer Ivarsheims.",
+        "quote": "",
+        "quoteBy": "",
+        "commentSequence": [],
+        "stats": [
+          [
+            "Voller Name",
+            "Clan Skogg"
+          ],
+          [
+            "Rang",
+            "Thane"
+          ],
+          [
+            "Stammsitz",
+            "Kornweiler"
+          ],
+          [
+            "Jarltum",
+            "Ivarsheim"
+          ],
+          [
+            "Oberhaupt",
+            "Kjallak Skogg"
+          ],
+          [
+            "Erbe",
+            "Starkad Skogg"
+          ],
+          [
+            "Lehnsherr",
+            "Clan Wargh"
+          ]
+        ],
+        "house": {
+          "crestImage": "../Stammbäume/assets/images/houses/Aldrimar/Ivarsheim/clan-skogg.png",
+          "sideWidth": 100,
+          "connectionPortraitHeight": 80,
+          "connectionTextOffset": 0,
+          "biographyTitle": "Über den Clan",
+          "biographyText": "Die Skogg sind der Thanenclan von Kornweiler in Saatgrund und Vasallen der Wargh. Landwirtschaft, Naturverbundenheit und der Schutz der Höfe bestimmen ihre Stellung in der Kornkammer Ivarsheims.",
+          "abilitiesTitle": "Einfluss und Aufgaben",
+          "abilities": [],
+          "historyTitle": "Geschichte",
+          "historyText": "Der Nordmann Heimdall wurde nach einem Unfall von Bewohnern Tir An Bórachs aufgenommen. Durch Cíaran, einen alten Fianna, lernte er die Kultur der Alben kennen. Als Nordmänner die Stadt überfielen, entschied er sich gegen seine früheren Gefährten und verteidigte die Bedrängten mit Cíarans Schwert. Heimdall und Uathach Bórach stehen am Anfang der Skogg und ihrer Verbindung beider Kulturen.",
+          "worksTitle": "Prägende Ereignisse",
+          "works": [],
+          "extraSections": [
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Werte und Stellung",
+              "text": "Loyalität, Gemeinschaft und ein besonnener Umgang mit dem Land stehen im Mittelpunkt. Die Skogg schätzen Tradition, wollen sich aber nicht von starren Vorstellungen beherrschen lassen. Stärke soll Sicherheit schaffen und dem gemeinsamen Lebensunterhalt dienen."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Traditionen und Hausleben",
+              "text": "Das Erstgeburtsrecht ist anerkannt. Holmgänge, die früher vorkamen, werden heute dagegen abgelehnt und möglichst unterbunden. Die Ausbildung ihrer Krieger verbindet nordische Kampfweisen mit dem überlieferten albischen Erbe."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Besitz und Lebensgrundlage",
+              "text": "Kornweiler und die fruchtbaren Siedlungen Saatgrunds tragen Landwirtschaft, Viehhaltung und Rosszucht. Wälder liefern Bauholz, befestigte Orte sichern Wege und Übergänge. Winterwacht bildet eine eigene Unterherrschaft unter den Skogg."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Kultur und Glaube",
+              "text": "Die Erinnerung an Heimdalls Entscheidung verkörpert den Mut, alte Wege zu verlassen. Schutz und Verantwortung zeigen sich auch in den Saatkriegern, einer vom Clan gegründeten Söldner- und Versicherungsgilde für bedrohte Höfe."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Verbindungen",
+              "text": "Die Hyrmgarthr von Winterfeste dienen den Skogg. Im Prätendentenkrieg beschränkte sich der Clan weitgehend auf seine Pflichten und hielt sich aus den Kämpfen heraus. Seine Beziehungen zu anderen Clans blieben deshalb überwiegend erhalten."
+            }
+          ],
+          "triviaTitle": "Besonderheiten",
+          "trivia": [],
+          "quotesTitle": "Hausmotto",
+          "quotes": [],
+          "connectionsTitle": "Verbündete und Kadettenhäuser",
+          "connections": [],
+          "documentsTitle": "Mehr über das Haus",
+          "documents": [
+            {
+              "icon": "../Stammbäume/assets/images/houses/Aldrimar/Ivarsheim/clan-skogg.png",
+              "title": "Clan Skogg · vollständige Hausseite",
+              "text": "Chronik, Besitz, Wappen und Hof mit verlinkten Portraits.",
+              "link": "../Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-skogg"
+            }
+          ],
+          "footer": ""
+        }
+      },
+      "marriagePortraitInventory": "assets/data/source-inventories/marriage-portraits-20261201.json"
+    }
+  }
+}

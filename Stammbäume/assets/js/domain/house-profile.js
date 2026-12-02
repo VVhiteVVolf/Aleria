@@ -1,4 +1,4 @@
-// Rangfolge in Cenyr: König > Graf > Baron > Ritterfürst > Ritterherr > einfacher Ritter > Bürger.
+// Rangfolge in Cenyr: König > Graf > Baron > Ritterfürst > niederes Rittergeschlecht > Bürger.
 // Albische Clans verwenden eigene Titel: Ri Tiarna=König/Kaiser, Ard Tiarna=Fürst,
 // Mor Tiarna=Graf, Dún Tiarna=Baron und Laird=Ritterfürst. Unter einem Laird stehen
 // keine Ritter- oder Huskarlherren, sondern Septen. Deren Septherren und zivile
@@ -28,7 +28,6 @@ const RANK_DEFINITIONS = Object.freeze({
   'knightly-order': Object.freeze({ id: 'knightly-order', label: 'Geistlicher Ritterorden', order: 50 }),
   'sept-lord': Object.freeze({ id: 'sept-lord', label: 'Septherr (Ritterherrenrang)', order: 60 }),
   magnarian: Object.freeze({ id: 'magnarian', label: 'Magnarierhaus', order: 60 }),
-  'knight-simple': Object.freeze({ id: 'knight-simple', label: 'Einfache Ritterfamilie', order: 70 }),
   commoner: Object.freeze({ id: 'commoner', label: 'Bürgerfamilie', order: 80 }),
   'sept-head': Object.freeze({ id: 'sept-head', label: 'Septoberhaupt (bürgerlicher Rang)', order: 80 }),
   mercantian: Object.freeze({ id: 'mercantian', label: 'Mercantierhaus', order: 80 }),
@@ -36,6 +35,14 @@ const RANK_DEFINITIONS = Object.freeze({
 });
 
 export const HOUSE_RANKS = RANK_DEFINITIONS;
+
+const KNIGHT_RANK_NAMES = Object.freeze([
+  'Niederes Rittergeschlecht', 'Niederes Ritterhaus', 'Einfaches Ritterhaus',
+  'Einfache Ritterfamilie'
+]);
+const KNIGHT_RANK_ALIASES = new Set([
+  'knight-simple', ...KNIGHT_RANK_NAMES.map(name => name.toLocaleLowerCase('de'))
+]);
 
 // Stand-Icons zeigen den Rang eines Hauses; nicht jeder Rang hat bislang ein eigenes Icon.
 const RANK_ICONS = Object.freeze({
@@ -56,7 +63,6 @@ const RANK_ICONS = Object.freeze({
   knight: 'assets/images/ranks/ritterherr.png',
   ministerial: 'assets/images/ranks/ritterherr.png',
   'sept-lord': 'assets/images/ranks/ritterherr.png',
-  'knight-simple': 'assets/images/ranks/ritter.png',
   // Platzhalter, bis ein eigenes Bürgerlich-Icon vorliegt.
   commoner: 'assets/images/ranks/page.png',
   'sept-head': 'assets/images/ranks/page.png'
@@ -121,7 +127,9 @@ export function listHouseRanks() {
 }
 
 export function getHouseRank(rankId) {
-  return RANK_DEFINITIONS[rankId] || RANK_DEFINITIONS.unknown;
+  const key = cleanText(rankId).toLocaleLowerCase('de');
+  if (KNIGHT_RANK_ALIASES.has(key)) return RANK_DEFINITIONS.knight;
+  return Object.hasOwn(RANK_DEFINITIONS, key) ? RANK_DEFINITIONS[key] : RANK_DEFINITIONS.unknown;
 }
 
 export function normalizeHouseProfile(profile = {}) {
@@ -245,6 +253,7 @@ export function getHouseProfileSearchTerms(profile = {}) {
   const normalized = normalizeHouseProfile(profile);
   return [...new Set([
     getHouseRank(normalized.rankId).label,
+    ...(normalized.rankId === 'knight' ? KNIGHT_RANK_NAMES : []),
     normalized.seat,
     normalized.barony,
     normalized.county,

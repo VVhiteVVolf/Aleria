@@ -179,7 +179,12 @@ test('Die neuen Linien bestehen aus datierten ehelichen Haushalten und offenen W
         const givenName = person.name.split(' ')[0].toLowerCase();
         assert.ok(!names.has(givenName), givenName);
         names.add(givenName);
-        if (family.document.id !== 'haus-brandyddyn') assert.equal(person.portrait, '');
+        if (['haus-caelrith', 'haus-aelgorn'].includes(family.document.id)) {
+          assert.equal(person.portrait, `assets/images/portraits/${family.document.id}/${person.id}-v1.webp`);
+          assert.equal(person.extensions.registryManagedFieldFillOnlyRevisions.portrait, 5);
+        } else if (family.document.id !== 'haus-brandyddyn') {
+          assert.equal(person.portrait, '');
+        }
         if (person.extensions.appearance?.hairColor === 'grau') assert.ok(calculateAge(person) >= 64);
       }
       if (person.id.startsWith('partner-')) {

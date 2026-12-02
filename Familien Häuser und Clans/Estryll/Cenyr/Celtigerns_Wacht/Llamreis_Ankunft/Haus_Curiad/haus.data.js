@@ -94,7 +94,7 @@ window.HAEUSER_DATA = {
   "showMotto": false,
   "sections": {
     "overview": "Haus Curiad ist eine bürgerliche Kriegerfamilie aus Gwynthor-Stadt. Marared Curiad, Mathon Curiad, Morcant Curiad dienen in der Draig-Leibgarde. Das Haus wartet noch auf seine Erhebung. Einzelne Angehörige führen bereits persönliche Rittertitel.",
-    "history": "Auf das unbekannte Gründerpaar und das Hauswappen folgt eine Überlieferungslücke. Die namentlich bekannte Linie beginnt mit Gweryd Curiad (1640–1724).",
+    "history": "Auf das unbekannte Gründerpaar und das Hauswappen folgt eine Überlieferungslücke. Die namentlich bekannte Linie beginnt mit Gweryd Curiad (1640–1724).\n\nMarareds Bruder Kyrar fiel 1720 im Krieg. Marareds jüngerer Sohn Morcant ist im Jahr 1740 dreiundzwanzig Jahre alt und dient wie seine älteren Angehörigen den Draig.",
     "traditions": "Eigene Hausbräuche sind noch nicht überliefert.",
     "knighthood": "Das Haus wartet noch auf seine Erhebung. Einzelne Angehörige führen bereits persönliche Rittertitel.",
     "holdings": "Eine genaue Wohnstätte, weitere Besitzungen und Einnahmequellen sind nicht belegt.",
@@ -103,7 +103,7 @@ window.HAEUSER_DATA = {
     "values": "Eine silberne gepanzerte Faust mit aufrechter Streitkeule auf dunkelrotem Grund. Der geschlossene Eisenring trägt ein keltisches Knotenmuster. Die Symbolik ist ein neu gestaltetes Hauszeichen; aus ihr werden keine zusätzlichen Berufe, Besitzungen oder historischen Ereignisse abgeleitet.",
     "succession": "Marared Curiad ist das Oberhaupt. Rhudden Curiad ist der Erbe.",
     "court": "Marared Curiad · Hauptmann der Leibgarde\nMathon Curiad · Ritter der Leibgarde\nMorcant Curiad · Leibgardist",
-    "familyTree": "Haus Curiad ist eine Kriegerfamilie aus Gwynthor-Stadt. Marareds sechs Kinder verbinden die Gardelinie um Mathon und Morcant mit den jüngeren Zweigen von Rhudden und Cadfaen. Erwains Sohn Maelgris hat zwei Kinder. Clydwen heiratete fort und Tudraig blieb ledig.",
+    "familyTree": "Gwynthorer Kriegerhaus mit einzelnen Rittern und vielen Waffenknechten. Marared führt die Hauptlinie. Der dreiundzwanzigjährige Morcant gehört zur jüngeren Generation.",
     "historicalFigures": "Die Karten führen zu den jeweiligen Personen im Stammbaum."
   },
   "sectionTitles": {
@@ -136,7 +136,7 @@ window.HAEUSER_DATA = {
       "format": "portrait"
     },
     "hof-heirs-1": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-curiad/rhudden-curiad-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-curiad&mode=view&person=rhudden-curiad",
       "alt": "Rhudden Curiad",
       "format": "portrait"
@@ -190,9 +190,141 @@ window.HAEUSER_DATA = {
       "format": "portrait"
     },
     "haus-figur-6": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-curiad/gweryd-curiad-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-curiad&mode=view&person=gweryd-curiad",
+      "alt": "Gweryd Curiad",
+      "format": "portrait"
+    },
+    "haus-figur-7": {
+      "src": "../Stammbäume/assets/images/portraits/haus-curiad/clydwen-curiad-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-curiad&mode=view&person=clydwen-curiad",
+      "alt": "Clydwen Curiad",
+      "format": "portrait"
+    },
+    "haus-figur-8": {
+      "src": "../Stammbäume/assets/images/portraits/haus-curiad/erwain-curiad-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-curiad&mode=view&person=erwain-curiad",
+      "alt": "Erwain Curiad",
+      "format": "portrait"
+    },
+    "haus-figur-9": {
+      "src": "../Stammbäume/assets/images/portraits/haus-curiad/tudraig-curiad-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-curiad&mode=view&person=tudraig-curiad",
+      "alt": "Tudraig Curiad",
+      "format": "portrait"
+    },
+    "haus-figur-10": {
+      "src": "../Stammbäume/assets/images/portraits/haus-curiad/gwenferch-curiad-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-curiad&mode=view&person=gwenferch-curiad",
+      "alt": "Gwenferch Curiad",
+      "format": "portrait"
+    },
+    "haus-figur-11": {
+      "src": "../Stammbäume/assets/images/portraits/haus-curiad/rhudden-curiad-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-curiad&mode=view&person=rhudden-curiad",
       "alt": "Rhudden Curiad",
+      "format": "portrait"
+    },
+    "haus-figur-12": {
+      "src": "../Stammbäume/assets/images/portraits/haus-curiad/maelgris-curiad-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-curiad&mode=view&person=maelgris-curiad",
+      "alt": "Maelgris Curiad",
+      "format": "portrait"
+    },
+    "haus-figur-13": {
+      "src": "../Stammbäume/assets/images/portraits/haus-curiad/cadfaen-curiad-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-curiad&mode=view&person=cadfaen-curiad",
+      "alt": "Cadfaen Curiad",
+      "format": "portrait"
+    },
+    "haus-figur-14": {
+      "src": "../Stammbäume/assets/images/portraits/haus-curiad/esgwyn-curiad-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-curiad&mode=view&person=esgwyn-curiad",
+      "alt": "Esgwyn Curiad",
+      "format": "portrait"
+    },
+    "haus-figur-15": {
+      "src": "../Stammbäume/assets/images/portraits/haus-curiad/gwerdfa-curiad-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-curiad&mode=view&person=gwerdfa-curiad",
+      "alt": "Gwerdfa Curiad",
+      "format": "portrait"
+    },
+    "haus-figur-16": {
+      "src": "../Stammbäume/assets/images/portraits/haus-curiad/taelwyd-curiad-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-curiad&mode=view&person=taelwyd-curiad",
+      "alt": "Taelwyd Curiad",
+      "format": "portrait"
+    },
+    "haus-figur-17": {
+      "src": "../Stammbäume/assets/images/portraits/haus-curiad/rhiwena-curiad-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-curiad&mode=view&person=rhiwena-curiad",
+      "alt": "Rhiwena Curiad",
+      "format": "portrait"
+    },
+    "haus-figur-18": {
+      "src": "../Stammbäume/assets/images/portraits/haus-curiad/eirweth-curiad-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-curiad&mode=view&person=eirweth-curiad",
+      "alt": "Eirweth Curiad",
+      "format": "portrait"
+    },
+    "haus-figur-19": {
+      "src": "../Stammbäume/assets/images/portraits/haus-curiad/cadfaeth-curiad-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-curiad&mode=view&person=cadfaeth-curiad",
+      "alt": "Cadfaeth Curiad",
+      "format": "portrait"
+    },
+    "haus-figur-20": {
+      "src": "../Stammbäume/assets/images/portraits/haus-curiad/gwernys-curiad-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-curiad&mode=view&person=gwernys-curiad",
+      "alt": "Gwernys Curiad",
+      "format": "portrait"
+    },
+    "haus-figur-21": {
+      "src": "../Stammbäume/assets/images/portraits/haus-curiad/ardelyn-curiad-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-curiad&mode=view&person=ardelyn-curiad",
+      "alt": "Ardelyn Curiad",
+      "format": "portrait"
+    },
+    "haus-figur-22": {
+      "src": "../Stammbäume/assets/images/portraits/haus-curiad/gwranel-curiad-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-curiad&mode=view&person=gwranel-curiad",
+      "alt": "Gwranel Curiad",
+      "format": "portrait"
+    },
+    "haus-figur-23": {
+      "src": "../Stammbäume/assets/images/portraits/haus-curiad/aelffrwd-curiad-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-curiad&mode=view&person=aelffrwd-curiad",
+      "alt": "Aelffrwd Curiad",
+      "format": "portrait"
+    },
+    "haus-figur-24": {
+      "src": "../Stammbäume/assets/images/portraits/haus-curiad/rhiwgar-curiad-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-curiad&mode=view&person=rhiwgar-curiad",
+      "alt": "Rhiwgar Curiad",
+      "format": "portrait"
+    },
+    "haus-figur-25": {
+      "src": "../Stammbäume/assets/images/portraits/haus-curiad/llinweth-curiad-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-curiad&mode=view&person=llinweth-curiad",
+      "alt": "Llinweth Curiad",
+      "format": "portrait"
+    },
+    "haus-figur-26": {
+      "src": "../Stammbäume/assets/images/portraits/haus-curiad/melynra-curiad-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-curiad&mode=view&person=melynra-curiad",
+      "alt": "Melynra Curiad",
+      "format": "portrait"
+    },
+    "haus-figur-27": {
+      "src": "../Stammbäume/assets/images/portraits/haus-curiad/celyr-curiad-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-curiad&mode=view&person=celyr-curiad",
+      "alt": "Celyr Curiad",
+      "format": "portrait"
+    },
+    "haus-figur-28": {
+      "src": "../Stammbäume/assets/images/portraits/haus-curiad/kyrar-curiad-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-curiad&mode=view&person=kyrar-curiad",
+      "alt": "Kyrar Curiad",
       "format": "portrait"
     }
   },
@@ -218,7 +350,7 @@ window.HAEUSER_DATA = {
         "entries": [
           {
             "name": "Rhudden Curiad",
-            "role": "Erbe",
+            "role": "Erbe · Wachtmeister im Dienst der Draig",
             "detail": "",
             "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-curiad&mode=view&person=rhudden-curiad",
             "imageKey": "hof-heirs-1"
@@ -291,15 +423,169 @@ window.HAEUSER_DATA = {
         "group": "Namentlich bekannte Angehörige",
         "role": "Leibgardist",
         "name": "Morcant Curiad",
-        "description": "Alterserscheinung: etwa 20–30 Jahre; reine Schätzung nach dem aktuellen Portrait, keine gesicherten Lebensdaten.",
+        "description": "Alterserscheinung: 23 Jahre; reine Schätzung nach dem aktuellen Portrait, keine gesicherten Lebensdaten.",
         "imageKey": "haus-figur-5"
       },
       {
         "group": "Namentlich bekannte Angehörige",
-        "role": "Erbe",
-        "name": "Rhudden Curiad",
+        "role": "",
+        "name": "Gweryd Curiad",
         "description": "",
         "imageKey": "haus-figur-6"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Clydwen Curiad",
+        "description": "",
+        "imageKey": "haus-figur-7"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "Ehemaliger Waffenknecht der Draig",
+        "name": "Erwain Curiad",
+        "description": "",
+        "imageKey": "haus-figur-8"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Tudraig Curiad",
+        "description": "Tudraig blieb ledig. Die jüngeren Curiad bitten ihn oft, zwischen ihnen zu vermitteln.",
+        "imageKey": "haus-figur-9"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Gwenferch Curiad",
+        "description": "",
+        "imageKey": "haus-figur-10"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "Erbe · Wachtmeister im Dienst der Draig",
+        "name": "Rhudden Curiad",
+        "description": "",
+        "imageKey": "haus-figur-11"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "Ritter im Dienst des Hauses Draig",
+        "name": "Maelgris Curiad",
+        "description": "",
+        "imageKey": "haus-figur-12"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "Waffenknecht der Draig",
+        "name": "Cadfaen Curiad",
+        "description": "",
+        "imageKey": "haus-figur-13"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Esgwyn Curiad",
+        "description": "",
+        "imageKey": "haus-figur-14"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Gwerdfa Curiad",
+        "description": "",
+        "imageKey": "haus-figur-15"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Taelwyd Curiad",
+        "description": "",
+        "imageKey": "haus-figur-16"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Rhiwena Curiad",
+        "description": "",
+        "imageKey": "haus-figur-17"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Eirweth Curiad",
+        "description": "",
+        "imageKey": "haus-figur-18"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Cadfaeth Curiad",
+        "description": "",
+        "imageKey": "haus-figur-19"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Gwernys Curiad",
+        "description": "",
+        "imageKey": "haus-figur-20"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Ardelyn Curiad",
+        "description": "",
+        "imageKey": "haus-figur-21"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Gwranel Curiad",
+        "description": "",
+        "imageKey": "haus-figur-22"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Aelffrwd Curiad",
+        "description": "",
+        "imageKey": "haus-figur-23"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Rhiwgar Curiad",
+        "description": "",
+        "imageKey": "haus-figur-24"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Llinweth Curiad",
+        "description": "",
+        "imageKey": "haus-figur-25"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Melynra Curiad",
+        "description": "",
+        "imageKey": "haus-figur-26"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Celyr Curiad",
+        "description": "",
+        "imageKey": "haus-figur-27"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "Waffenknecht der Draig · 1720 gefallen",
+        "name": "Kyrar Curiad",
+        "description": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "imageKey": "haus-figur-28"
       }
     ],
     "mobileLayout": "stacked"

@@ -4,11 +4,12 @@ import { createRegistryBrowserIndex, groupRegistryFamilies, registryPathKey, res
 import { renderRegistryContent, renderRegistryNavigation } from '../assets/js/modules/family-registry/registry-browser-view.js';
 import { FAMILY_REGISTRY } from '../assets/js/data/families.registry.js';
 import { FAMILY_REGISTRY_FOLDERS } from '../assets/js/data/family-registry-folders.js';
-import { listFamilyRecords } from '../assets/js/services/family-library.js';
+import { listFamilyRecords, loadFamilyById } from '../assets/js/services/family-library.js';
 import { saveFamilyRecord } from '../assets/js/services/family-persistence.js';
 import { resolveRegisteredFamilyUpgrade } from '../assets/js/services/family-registry-upgrade.js';
 import { mergePublishedRegistryRecords } from '../assets/js/modules/family-registry/published-registry-merge.js';
 import { normalizeFamily } from '../assets/js/domain/family-schema.js';
+import { getHouseRank, getHouseRankIcon, listHouseRanks } from '../assets/js/domain/house-profile.js';
 
 const record = (id, path, extra = {}) => ({ id, title: `Haus ${id}`, folderPath: path, rankId: 'commoner', ...extra });
 const records = [
@@ -22,7 +23,76 @@ const records = [
 
 const gwynthorPath = ['Cenyr', 'Celtigerns Wacht', 'Llamreis Ankunft', 'Gwynthor'];
 const legacyGwynthorPath = [...gwynthorPath.slice(0, -1), 'Bannkreis Gwynthor'];
+const formerValerusPath = [...gwynthorPath.slice(0, -1), 'Bürgerliche', 'Gwynthor'];
 const registeredFamily = id => FAMILY_REGISTRY.find(record => record.id === id);
+
+test('single-family lookup also finds saved legacy entries without a record ID', () => {
+  const family = normalizeFamily({ document: { id: 'local-family', title: 'Lokal gespeichert' } });
+  family.document.id = ' local-family ';
+  const storage = { getItem: () => JSON.stringify([null, { family }, { id: 'unrelated', family: {} }]) };
+  const found = loadFamilyById('local-family', storage);
+  assert.equal(found.id, 'local-family');
+  assert.equal(found.family.document.title, 'Lokal gespeichert');
+  assert.equal(found.source, 'local');
+});
+
+test('Valerus shares the canonical Gwynthor location, including links to the old path', () => {
+  const index = createRegistryBrowserIndex(FAMILY_REGISTRY, FAMILY_REGISTRY_FOLDERS);
+  const gwynthor = resolveRegistryLocation(index, gwynthorPath);
+  assert.equal(resolveRegistryLocation(index, formerValerusPath), gwynthor);
+  assert.equal(index.nodes.has(registryPathKey(formerValerusPath)), false);
+  const gwynthorResults = searchRegistry(index, 'Gwynthor').folders.filter(node => node.name === 'Gwynthor');
+  assert.deepEqual(gwynthorResults, [gwynthor]);
+  const valerus = gwynthor.records.find(record => record.id === 'haus-valerus');
+  assert.equal(valerus.houseProfile.rankId, 'commoner');
+  assert.equal(valerus.link, 'Stammbaum.html?family=haus-valerus&mode=view');
+  assert.deepEqual(valerus.houseProfile.secondarySeats, ['Die rote Klaue · Marktviertel Gwynthors']);
+});
+
+test('older Valerus snapshots use the corrected location and fill Decian’s missing portrait', () => {
+  const registered = registeredFamily('haus-valerus');
+  const prior = normalizeFamily(structuredClone(registered.family));
+  prior.extensions.sourceRevision = 1;
+  prior.document.houseProfile.folderPath = formerValerusPath;
+  prior.persons.at(-1).notes = 'Lokale Notiz';
+  const decian = prior.persons.find(person => person.id === 'klaue-decian');
+  const defaultPortrait = decian.portrait;
+  decian.portrait = '';
+  const upgraded = resolveRegisteredFamilyUpgrade(registered.family, prior);
+  assert.deepEqual(upgraded.document.houseProfile.folderPath, gwynthorPath);
+  assert.deepEqual(upgraded.persons, prior.persons.map(person => (
+    person.id === decian.id ? { ...person, portrait: defaultPortrait } : person
+  )));
+  decian.portrait = 'assets/images/portraits/custom-decian.png';
+  const withLocalPortrait = resolveRegisteredFamilyUpgrade(registered.family, prior);
+  for (const collection of ['persons', 'partnerships', 'parentages', 'cadetBranches', 'timeJumps']) {
+    assert.deepEqual(withLocalPortrait[collection], prior[collection], collection);
+  }
+  const [published] = mergePublishedRegistryRecords([registered], [{
+    id: registered.id, sourceRevision: 1, folderPath: formerValerusPath, houseProfile: prior.document.houseProfile
+  }]);
+  assert.deepEqual(published.folderPath, gwynthorPath);
+  assert.deepEqual(published.houseProfile.folderPath, gwynthorPath);
+});
+
+test('historical simple knight names and IDs share the lower-knight rank and grouping', () => {
+  const canonicalRank = getHouseRank('knight');
+  for (const oldValue of ['knight-simple', 'Einfaches Ritterhaus', 'Einfache Ritterfamilie', 'Niederes Ritterhaus', 'Niederes Rittergeschlecht']) {
+    assert.equal(getHouseRank(oldValue), canonicalRank);
+    assert.equal(getHouseRankIcon(oldValue), getHouseRankIcon('knight'));
+  }
+  assert.ok(!listHouseRanks().some(rank => rank.id === 'knight-simple'));
+  const index = createRegistryBrowserIndex(FAMILY_REGISTRY, FAMILY_REGISTRY_FOLDERS);
+  const entries = [
+    { record: record('legacy-rank', gwynthorPath, { rankId: 'knight-simple' }) },
+    ...['haus-chamois', 'haus-macrell'].map(id => ({ record: registeredFamily(id) }))
+  ];
+  assert.ok(entries.slice(1).every(entry => entry.record.houseProfile.rankId === 'knight'));
+  const groups = groupRegistryFamilies(entries);
+  assert.deepEqual(groups.map(group => group.rank.id), ['knight']);
+  assert.equal(groups[0].entries.length, 3);
+  assert.ok(searchRegistry(index, 'Einfaches Ritterhaus Chamois').families.some(entry => entry.record.id === 'haus-chamois'));
+});
 
 test('Falto lives only under Venalys; Twyllod and Penrudd share the existing Gwynthor location', () => {
   const index = createRegistryBrowserIndex(FAMILY_REGISTRY, FAMILY_REGISTRY_FOLDERS);

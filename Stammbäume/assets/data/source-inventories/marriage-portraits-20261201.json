@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-01",
+  "registerFamilies": 816,
+  "scope": "Beidseitig dargestellte öffentliche Ehen, abgeglichen anhand der Weltpersonenkennungen beider Partner.",
+  "establishedBlankCards": [
+    {
+      "familyId": "craigddu",
+      "personId": "person-28b0e0a3"
+    },
+    {
+      "familyId": "craigddu",
+      "personId": "person-0774c56b"
+    }
+  ],
+  "entries": [
+    {
+      "name": "Bryn Braglas",
+      "worldPersonId": "person--haus-braglas--bryn-braglas",
+      "target": {
+        "familyId": "haus-aelmor",
+        "personId": "bryn-braglas",
+        "previousSourceRevision": 5,
+        "sourceRevision": 6
+      },
+      "donors": [
+        {
+          "familyId": "haus-braglas",
+          "personId": "bryn-braglas",
+          "spouseWorldPersonIds": [
+            "person--haus-aelmor--anwen-aelmor"
+          ]
+        }
+      ],
+      "portrait": "assets/images/portraits/haus-braglas/bryn-braglas-v1.webp",
+      "sha256": "a39f4844514907e2a60f7e750e7a48ff6523f7875bffa8d836b547572882ec53",
+      "savedSnapshotOnly": false
+    },
+    {
+      "name": "Meiriona Morforwyn",
+      "worldPersonId": "person--haus-morforwyn--meiriona-morforwyn",
+      "target": {
+        "familyId": "haus-blach",
+        "personId": "meiriona-morforwyn",
+        "previousSourceRevision": 3,
+        "sourceRevision": 4
+      },
+      "donors": [
+        {
+          "familyId": "haus-morforwyn-linie-marmue",
+          "personId": "meiriona-morforwyn",
+          "spouseWorldPersonIds": [
+            "person--haus-blach--meredydd-blach"
+          ]
+        }
+      ],
+      "portrait": "assets/images/portraits/haus-morforwyn/meiriona-morforwyn.png",
+      "sha256": "24e9271b21f0f711e67655c2669160049659b34527ca49bf39ad5a2e2c6a6aaf",
+      "savedSnapshotOnly": false
+    },
+    {
+      "name": "Anwen Aelmor",
+      "worldPersonId": "person--haus-aelmor--anwen-aelmor",
+      "target": {
+        "familyId": "haus-braglas",
+        "personId": "anwen-aelmor",
+        "previousSourceRevision": 5,
+        "sourceRevision": 6
+      },
+      "donors": [
+        {
+          "familyId": "haus-aelmor",
+          "personId": "anwen-aelmor",
+          "spouseWorldPersonIds": [
+            "person--haus-braglas--bryn-braglas"
+          ]
+        }
+      ],
+      "portrait": "assets/images/portraits/haus-aelmor/anwen-aelmor-v1.webp",
+      "sha256": "9b7dedb487b00a1d5014f3ac3f3f3435d15944d86adca9683033253cc1724e95",
+      "savedSnapshotOnly": false
+    },
+    {
+      "name": "Catrin Craigddu",
+      "worldPersonId": "person--craigddu--person-bc7dd4e8",
+      "target": {
+        "familyId": "haus-coeddu",
+        "personId": "catrin-craigddu",
+        "previousSourceRevision": 8,
+        "sourceRevision": 9
+      },
+      "donors": [
+        {
+          "familyId": "craigddu",
+          "personId": "person-bc7dd4e8",
+          "spouseWorldPersonIds": [
+            "person--craigddu--person-d189ca4a"
+          ]
+        }
+      ],
+      "portrait": "assets/images/portraits/haus-craigddu/person-bc7dd4e8-v1.webp",
+      "sha256": "5b2dadd88ead985ddae9e83e18fbf3178fc19aa8a3ab95f645909e0467b79edd",
+      "savedSnapshotOnly": false
+    },
+    {
+      "name": "Æthelbeth Hadley",
+      "worldPersonId": "person--haus-estmere--aethelbeth-estmere",
+      "target": {
+        "familyId": "haus-estmere",
+        "personId": "person-1334198a",
+        "previousSourceRevision": 5,
+        "sourceRevision": 6
+      },
+      "donors": [
+        {
+          "familyId": "haus-pysgod",
+          "personId": "aethelbeth-estmere",
+          "spouseWorldPersonIds": [
+            "person--haus-pysgod--eskill-pysgod"
+          ]
+        }
+      ],
+      "portrait": "assets/images/portraits/haus-pysgod/aethelbeth-estmere.jpg",
+      "sha256": "52810d984151759752bf9cb524584c13c32d7dd85b69145a621fa35eb862a935",
+      "savedSnapshotOnly": false
+    },
+    {
+      "name": "Nvjar Goldglanz",
+      "worldPersonId": "person--haus-goldglanz--nvjar-goldglanz",
+      "target": {
+        "familyId": "haus-feuerherz",
+        "personId": "nvjar-goldglanz",
+        "previousSourceRevision": 8,
+        "sourceRevision": 9
+      },
+      "donors": [
+        {
+          "familyId": "haus-goldglanz",
+          "personId": "nvjar-goldglanz",
+          "spouseWorldPersonIds": [
+            "person--haus-feuerherz--jodis-feuerherz"
+          ]
+        }
+      ],
+      "portrait": "assets/images/portraits/haus-goldglanz/nvjar-goldglanz.png",
+      "sha256": "4eb52609ba5bb1fd05d23b2149ec98b0f9da78ebf875e9df8281619d0d5166c5",
+      "savedSnapshotOnly": false
+    },
+    {
+      "name": "Ursula Skogg",
+      "worldPersonId": "person--haus-skogg--ursula-skogg",
+      "target": {
+        "familyId": "haus-morthwyll",
+        "personId": "ursula-skogg",
+        "previousSourceRevision": 5,
+        "sourceRevision": 6
+      },
+      "donors": [
+        {
+          "familyId": "haus-skogg",
+          "personId": "ursula-skogg",
+          "spouseWorldPersonIds": [
+            "person--haus-morthwyll--kynwrig-morthwyll"
+          ]
+        }
+      ],
+      "portrait": "assets/images/portraits/haus-skogg/ursula-skogg.png",
+      "sha256": "5a2d3d3eeef10483e6d7dba800c12b48b7ac1e7bfea2bccf3620fa2552b5529b",
+      "savedSnapshotOnly": false
+    },
+    {
+      "name": "Jowaneth Pyrth",
+      "worldPersonId": "person--haus-pyrth--iowaneth-pyrth",
+      "target": {
+        "familyId": "haus-neidr",
+        "personId": "iowaneth-pyrth",
+        "previousSourceRevision": 11,
+        "sourceRevision": 12
+      },
+      "donors": [
+        {
+          "familyId": "haus-pyrth",
+          "personId": "iowaneth-pyrth",
+          "spouseWorldPersonIds": [
+            "person--haus-neidr--prynhawn-neidr"
+          ]
+        }
+      ],
+      "portrait": "assets/images/portraits/haus-pyrth/iowaneth-pyrth.png",
+      "sha256": "7363368a1f4407c06f3edaac63288ae9c419607475a00d04abe2dccffdc9c81d",
+      "savedSnapshotOnly": false
+    },
+    {
+      "name": "Annegrit Vaeren",
+      "worldPersonId": "person--haus-vaeren--annegrit-vaeren",
+      "target": {
+        "familyId": "haus-pendrag",
+        "personId": "annegrit-vaeren",
+        "previousSourceRevision": 8,
+        "sourceRevision": 9
+      },
+      "donors": [
+        {
+          "familyId": "haus-vaeren",
+          "personId": "annegrit-vaeren",
+          "spouseWorldPersonIds": [
+            "person--haus-pendrag--rhodri-pendrag"
+          ]
+        }
+      ],
+      "portrait": "assets/images/portraits/haus-vaeren/annegrit-vaeren.png",
+      "sha256": "b0b3f1b2f9c01f7d67f8b7975235b4f6fc9cb2a973d9e94c3d6efedecb7eb078",
+      "savedSnapshotOnly": false
+    },
+    {
+      "name": "Caradog Draenmelyn",
+      "worldPersonId": "person--haus-draenmelyn--caradog-draenmelyn",
+      "target": {
+        "familyId": "haus-pendrwn",
+        "personId": "caradog-draenmelyn",
+        "previousSourceRevision": 6,
+        "sourceRevision": 7
+      },
+      "donors": [
+        {
+          "familyId": "haus-draenmelyn",
+          "personId": "caradog-draenmelyn",
+          "spouseWorldPersonIds": [
+            "person--haus-pendrwn--gwenith-pendrwn"
+          ]
+        }
+      ],
+      "portrait": "assets/images/portraits/haus-draenmelyn/caradog-draenmelyn-v1.webp",
+      "sha256": "b314e409da26091698d8ecb210da2b819802e316cfb0b4fc321797186b122598",
+      "savedSnapshotOnly": false
+    },
+    {
+      "name": "Eirwen Swyll",
+      "worldPersonId": "person--haus-swyll--eirwen-swyll",
+      "target": {
+        "familyId": "haus-pendrwn",
+        "personId": "eirwen-swyll",
+        "previousSourceRevision": 6,
+        "sourceRevision": 7
+      },
+      "donors": [
+        {
+          "familyId": "haus-swyll",
+          "personId": "eirwen-swyll",
+          "spouseWorldPersonIds": [
+            "person--haus-pendrwn--meilyr-pendrwn"
+          ]
+        }
+      ],
+      "portrait": "assets/images/portraits/haus-swyll/eirwen-swyll-v1.webp",
+      "sha256": "31d098b92289960c40d9bc1fee0001d0f8fe4fb2fd4fb8fa8855e1253d8a8d17",
+      "savedSnapshotOnly": false
+    },
+    {
+      "name": "Gwenith Pendrwn",
+      "worldPersonId": "person--haus-pendrwn--gwenith-pendrwn",
+      "target": {
+        "familyId": "haus-pendrwn",
+        "personId": "gwenith-pendrwn",
+        "previousSourceRevision": 6,
+        "sourceRevision": 7
+      },
+      "donors": [
+        {
+          "familyId": "haus-draenmelyn",
+          "personId": "gwenith-pendrwn",
+          "spouseWorldPersonIds": [
+            "person--haus-draenmelyn--caradog-draenmelyn"
+          ]
+        }
+      ],
+      "portrait": "assets/images/portraits/haus-pendrwn/gwenith-pendrwn.png",
+      "sha256": "0c95fa89245bba3d6c2d4131f728a01bcef266eed27f939e891131fe8e4ace69",
+      "savedSnapshotOnly": true
+    },
+    {
+      "name": "Meilyr Pendrwn",
+      "worldPersonId": "person--haus-pendrwn--meilyr-pendrwn",
+      "target": {
+        "familyId": "haus-pendrwn",
+        "personId": "meilyr-pendrwn",
+        "previousSourceRevision": 6,
+        "sourceRevision": 7
+      },
+      "donors": [
+        {
+          "familyId": "haus-swyll",
+          "personId": "meilyr-pendrwn",
+          "spouseWorldPersonIds": [
+            "person--haus-swyll--eirwen-swyll"
+          ]
+        }
+      ],
+      "portrait": "assets/images/portraits/haus-pendrwn/meilyr-pendrwn.png",
+      "sha256": "63798968955666ce88666ddf49235e7a9c33d46599a9104da96ed3c266c4ef40",
+      "savedSnapshotOnly": true
+    },
+    {
+      "name": "Freydis Freiwinter",
+      "worldPersonId": "person--haus-freiwinter--freydis-freiwinter",
+      "target": {
+        "familyId": "haus-skogg",
+        "personId": "freydis-freiwinter",
+        "previousSourceRevision": 5,
+        "sourceRevision": 6
+      },
+      "donors": [
+        {
+          "familyId": "haus-freiwinter",
+          "personId": "freydis-freiwinter",
+          "spouseWorldPersonIds": [
+            "person--haus-skogg--skule-skogg"
+          ]
+        }
+      ],
+      "portrait": "assets/images/portraits/haus-freiwinter/freydis-freiwinter.png",
+      "sha256": "ac54713465cfad9ecfb12477c91ea072c676425780a092f2ef4360e46ff69931",
+      "savedSnapshotOnly": false
+    },
+    {
+      "name": "Dáithín Mac Cumhail",
+      "worldPersonId": "person--haus-cumhail--daithin-cumhail",
+      "target": {
+        "familyId": "haus-ui-talamh",
+        "personId": "daithin-cumhail",
+        "previousSourceRevision": 2,
+        "sourceRevision": 3
+      },
+      "donors": [
+        {
+          "familyId": "haus-mac-ard-cumhaill",
+          "personId": "daithin-cumhail",
+          "spouseWorldPersonIds": [
+            "person--haus-talamh--mairin-talamh"
+          ]
+        }
+      ],
+      "portrait": "assets/images/portraits/haus-mac-ard-cumhaill/daithin-cumhail.jpg",
+      "sha256": "2c4f6d63ae8c9ba09a8d5bd99a81a271423c00df8745feee924ce1f63566bb21",
+      "savedSnapshotOnly": false
+    },
+    {
+      "name": "Siglíf Skogg",
+      "worldPersonId": "person--haus-skogg--siglif-skogg",
+      "target": {
+        "familyId": "haus-varangr",
+        "personId": "siglif-skogg",
+        "previousSourceRevision": 12,
+        "sourceRevision": 13
+      },
+      "donors": [
+        {
+          "familyId": "haus-skogg",
+          "personId": "siglif-skogg",
+          "spouseWorldPersonIds": [
+            "person--haus-varangr--inghtor-varangr"
+          ]
+        }
+      ],
+      "portrait": "assets/images/portraits/haus-skogg/siglif-skogg.png",
+      "sha256": "7e3591c3d3611d19b5cbc0fe6504d0d1d51b94b30d09a0604b7cd5b1555b80b8",
+      "savedSnapshotOnly": false
+    },
+    {
+      "name": "Tyreke Wylan",
+      "worldPersonId": "person--haus-wylan--tyreke-wylan",
+      "target": {
+        "familyId": "haus-wylan",
+        "personId": "tyreke-wylan",
+        "previousSourceRevision": 12,
+        "sourceRevision": 13
+      },
+      "donors": [
+        {
+          "familyId": "haus-tir-addawol",
+          "personId": "tyreke-wylan",
+          "spouseWorldPersonIds": [
+            "person--haus-tir-addawol--caraf-tir-addawol"
+          ]
+        }
+      ],
+      "portrait": "assets/images/portraits/haus-tir-addawol/tyreke-wylan.jpg",
+      "sha256": "2fd7d24ee6dee32a327270d6709ab847adf726e252be0c2f912588556344f275",
+      "savedSnapshotOnly": false
+    }
+  ]
+}

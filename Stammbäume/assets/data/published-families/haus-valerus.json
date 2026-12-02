@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "familyId": "haus-valerus",
-  "revision": 1,
-  "updatedAt": "2026-10-21T01:03:34.012Z",
+  "revision": 2,
+  "updatedAt": "2026-12-02T04:28:03.358Z",
   "family": {
     "schema": "aleria.family-tree",
     "schemaVersion": 1,
@@ -27,7 +27,6 @@
           "Cenyr",
           "Celtigerns Wacht",
           "Llamreis Ankunft",
-          "Bürgerliche",
           "Gwynthor"
         ],
         "regionEmblems": {
@@ -88,7 +87,7 @@
         "status": "dead",
         "birth": "1667",
         "death": "1736",
-        "portrait": "",
+        "portrait": "../AleriaAlmanach/assets/rote-klaue/portraits/decian-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-valerus",
         "familyRole": "core",
@@ -110,7 +109,13 @@
           "registryManagedExtensionFields": [
             "appearance",
             "twinGroupId"
-          ]
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
         }
       },
       {
@@ -357,7 +362,8 @@
         "name": "Haus Valerus",
         "motto": "Was bleibt, hat Wert.",
         "emblem": "assets/images/houses/Venalys/haus-valerus.png",
-        "status": "active"
+        "status": "active",
+        "extensions": {}
       }
     ],
     "cadetBranches": [],
@@ -445,9 +451,108 @@
       "blankFamily": false,
       "preparedTimeJump": true,
       "pendingDescendantReview": false,
-      "sourceRevision": 1,
+      "sourceRevision": 3,
       "chartLayoutPolicy": "strict-v1",
-      "sourceNote": "Ausarbeitung vom 21.10.2026. Unbekannte Gründer → Hausknoten → ein serieller Zeitsprung → Decian und Severina → die Zwillinge. Camilla ist unverheiratet; nur Lucan hat eine Gemahlin. Keine Kinder oder weiteren Geschwister angelegt. Decian starb an Lebensmittelvergiftung; daraus folgt keine bestätigte Mordgeschichte. Die Erbteilung bleibt ungeklärt, die gemeinsame Betriebsführung der Zwillinge besteht dennoch. Aerwen trägt vorerst nur ihren Vornamen; ihr Herkunftshaus in Aberon bleibt offen."
+      "registryManagedEntitySourceRevision": 1,
+      "registryManagedHouseProfileFields": [
+        "folderPath"
+      ],
+      "registryManagedHouseProfileFieldRevisions": {
+        "folderPath": 2
+      },
+      "registryManagedRecordFields": [
+        "folderPath"
+      ],
+      "sourceNote": "Ausarbeitung vom 21.10.2026. Unbekannte Gründer → Hausknoten → ein serieller Zeitsprung → Decian und Severina → die Zwillinge. Camilla ist unverheiratet; nur Lucan hat eine Gemahlin. Keine Kinder oder weiteren Geschwister angelegt. Decian starb an Lebensmittelvergiftung; daraus folgt keine bestätigte Mordgeschichte. Die Erbteilung bleibt ungeklärt, die gemeinsame Betriebsführung der Zwillinge besteht dennoch. Aerwen trägt vorerst nur ihren Vornamen; ihr Herkunftshaus in Aberon bleibt offen.",
+      "registryManagedDocumentFieldRevisions": {},
+      "registryManagedExtensionFieldRevisions": {},
+      "registryManagedViewFieldRevisions": {},
+      "registryManagedLineageFieldRevisions": {},
+      "houseBiographyModule": {
+        "schema": "aleria.house-module",
+        "schemaVersion": 1,
+        "pageTitle": "Haus Valerus",
+        "housePage": true,
+        "image": "../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Valerus/assets/hausfigur-2026-10-24.png",
+        "imageWidth": 38,
+        "imageSquare": false,
+        "imageTall": true,
+        "description": "Haus Valerus ist eine venalysisch geprägte Bürgerfamilie in Gwynthor. Ihre geschäftliche Grundlage ist die Rote Klaue, ein Geld- und Pfandverleih im Umfeld der Klingenden Münze. Die Zwillinge Lucan und Camilla führen das Geschäft gemeinsam.",
+        "quote": "Was bleibt, hat Wert.",
+        "quoteBy": "",
+        "commentSequence": [],
+        "stats": [
+          [
+            "Voller Name",
+            "Haus Valerus"
+          ],
+          [
+            "Rang",
+            "Bürgerlich"
+          ],
+          [
+            "Stammsitz",
+            "Gwynthor"
+          ],
+          [
+            "Grafschaft",
+            "Celtigerns Wacht"
+          ],
+          [
+            "Oberhaupt",
+            "Lucan und Camilla Valerus"
+          ]
+        ],
+        "house": {
+          "crestImage": "../Stammbäume/assets/images/houses/Venalys/haus-valerus.png",
+          "sideWidth": 100,
+          "connectionPortraitHeight": 80,
+          "connectionTextOffset": 0,
+          "biographyTitle": "Über das Haus",
+          "biographyText": "Haus Valerus ist eine venalysisch geprägte Bürgerfamilie in Gwynthor. Ihre geschäftliche Grundlage ist die Rote Klaue, ein Geld- und Pfandverleih im Umfeld der Klingenden Münze. Die Zwillinge Lucan und Camilla führen das Geschäft gemeinsam.",
+          "abilitiesTitle": "Einfluss und Aufgaben",
+          "abilities": [],
+          "historyTitle": "Geschichte des Hauses",
+          "historyText": "Decian Valerus diente lange bei der Roten Kompanie. Mit angespartem Sold und seiner Pension gründete er 1712 die Rote Klaue. Seine Gemahlin Severina starb 1729, Decian 1736 an einer Lebensmittelvergiftung. Einzelne Nachlassforderungen und die abschließende Teilung seines Vermögens bleiben ungeklärt.",
+          "worksTitle": "Prägende Ereignisse",
+          "works": [],
+          "extraSections": [
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Werte und Stellung",
+              "text": "Die Geschwister teilen Kasse und Entscheidungen. Der Betrieb ist Kooperationspartner der Klingenden Münze; Decians frühere Zugehörigkeit zur Roten Kompanie macht die heutige Familie nicht zu einem militärischen Verband."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Besitz und Lebensgrundlage",
+              "text": "Lucan betreut Darlehen und Kundenverträge, Camilla Bewertungen und Pfandfreigaben. Aerwen, Lucans Gemahlin aus Aberon in der Sonnenküste, empfängt ausgewählte Kundschaft. Ihre Ehe überträgt ihr keinen Anteil an Camillas Geschäftshälfte."
+            }
+          ],
+          "triviaTitle": "Besonderheiten",
+          "trivia": [],
+          "quotesTitle": "Hausmotto",
+          "quotes": [],
+          "connectionsTitle": "Verbündete und Kadettenhäuser",
+          "connections": [],
+          "documentsTitle": "Mehr über das Haus",
+          "documents": [
+            {
+              "icon": "../Stammbäume/assets/images/houses/Venalys/haus-valerus.png",
+              "title": "Haus Valerus · vollständige Hausseite",
+              "text": "Familiengeschichte, Lebensgrundlage und verlinkte Angehörige.",
+              "link": "../Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-valerus"
+            }
+          ],
+          "footer": ""
+        }
+      },
+      "registryTombstones": {},
+      "registryUpgrade": {
+        "fromRevision": 1,
+        "toRevision": 3
+      }
     }
   }
 }

@@ -4883,6 +4883,7 @@ export const SUBSTANCE_ITEM_CATALOG = Object.freeze([
       "module:6c37eddd73eea15b:c55d99ab26e3cfa1",
       "module:47dc8f522b82c38e:05897558b580e4ce",
       "module:33ee466eddb114ac:05897558b580e4ce",
+      "module:a8ef98e7487e8ceb:05897558b580e4ce",
       "module:cda6f697f4f9fb2f:c55d99ab26e3cfa1",
       "module:3e46fe141133ca66:c55d99ab26e3cfa1",
       "module:cd9d8d3689ad3fa0:c55d99ab26e3cfa1"
@@ -5110,6 +5111,7 @@ export const SUBSTANCE_ITEM_CATALOG = Object.freeze([
       "module:6c37eddd73eea15b:ab1b5d0718181e43",
       "module:47dc8f522b82c38e:fecbe8561ee6deae",
       "module:33ee466eddb114ac:fecbe8561ee6deae",
+      "module:a8ef98e7487e8ceb:fecbe8561ee6deae",
       "module:cda6f697f4f9fb2f:ab1b5d0718181e43",
       "module:3e46fe141133ca66:ab1b5d0718181e43",
       "module:cd9d8d3689ad3fa0:ab1b5d0718181e43"

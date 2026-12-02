@@ -56,7 +56,7 @@ export const HOUSE_BIOGRAPHY = {
     "abilitiesTitle": "Einfluss und Aufgaben",
     "abilities": [],
     "historyTitle": "Herkunft der Familie",
-    "historyText": "Auf das unbekannte Gründerpaar und das Hauswappen folgt eine Überlieferungslücke. Die namentlich bekannte Linie beginnt mit Gweryd Curiad (1640–1724).",
+    "historyText": "Auf das unbekannte Gründerpaar und das Hauswappen folgt eine Überlieferungslücke. Die namentlich bekannte Linie beginnt mit Gweryd Curiad (1640–1724).\n\nMarareds Bruder Kyrar fiel 1720 im Krieg. Marareds jüngerer Sohn Morcant ist im Jahr 1740 dreiundzwanzig Jahre alt und dient wie seine älteren Angehörigen den Draig.",
     "worksTitle": "Prägende Ereignisse",
     "works": [],
     "extraSections": [

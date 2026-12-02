@@ -5,7 +5,7 @@ import { createFamilyPerson, createMarriage, createParentages, createMarriedAway
 import { COEDDU_CRAIGDDU_MARRIAGE } from './coeddu-craigddu-marriage.js';
 import { LLYWELYN_COEDDU_BIOGRAPHY } from './person-biographies/llywelyn-coeddu.js';
 import { CRAIGDDU_PORTRAITS } from './house-craigddu-portraits.js';
-import { preserveSourceMetadataBoundaries, withSourceFamilyFieldUpgrade } from './source-family-field-upgrade.js';
+import { preserveSourceMetadataBoundaries, replaceSourceManagedFieldValues, withSourceFamilyFieldUpgrade } from './source-family-field-upgrade.js';
 
 const EMBLEM = 'assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Craigddu.png';
 const COEDDU_EMBLEM = 'assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Coeddu.png';
@@ -176,10 +176,29 @@ const CRAIGDDU_SOURCE_FAMILY = Object.freeze({
 });
 
 // A portrait revision must preserve earlier genealogy, metadata and edited images.
-export const HOUSE_CRAIGDDU_FAMILY = Object.freeze(withSourceFamilyFieldUpgrade(
-  preserveSourceMetadataBoundaries(withGwniwrCraigdduLink(CRAIGDDU_SOURCE_FAMILY)),
-  { revision: 6, collections: { persons: {
+const HOUSE_CRAIGDDU_FAMILY_BEFORE_TAILORING = Object.freeze(withSourceFamilyFieldUpgrade(
+  preserveSourceMetadataBoundaries(CRAIGDDU_SOURCE_FAMILY),
+  { revision: 5, collections: { persons: {
     'craigddu-gruender': { portrait: CRAIGDDU_PORTRAITS['craigddu-gruender'] }
   } } },
   { inventory: 'assets/images/portraits/haus-craigddu/portrait-sources.json', marker: 'fatherPortraitInventory' }
 ));
+
+const linkedFamily = withGwniwrCraigdduLink(HOUSE_CRAIGDDU_FAMILY_BEFORE_TAILORING);
+const PARENT_CARD_REVISION = 10;
+const parentCardCorrections = {
+  'person-28b0e0a3': { fields: { portrait: '' }, previousPortrait: 'https://i.imgur.com/8Y1N3SA.png' },
+  'person-0774c56b': { fields: { portrait: '', houseId: 'house-gwniwr' }, previousPortrait: 'https://i.imgur.com/dKnD2Ru.jpeg' }
+};
+
+export const HOUSE_CRAIGDDU_FAMILY = Object.freeze({
+  ...linkedFamily,
+  persons: linkedFamily.persons.map(person => {
+    const correction = parentCardCorrections[person.id];
+    if (!correction) return person;
+    return replaceSourceManagedFieldValues(person, correction.fields, PARENT_CARD_REVISION, {
+      portrait: [correction.previousPortrait]
+    });
+  }),
+  extensions: { ...linkedFamily.extensions, sourceRevision: PARENT_CARD_REVISION }
+});

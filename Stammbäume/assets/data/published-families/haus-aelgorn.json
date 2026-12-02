@@ -1,0 +1,2089 @@
+{
+  "schemaVersion": 1,
+  "familyId": "haus-aelgorn",
+  "revision": 1,
+  "updatedAt": "2026-12-02T04:28:03.358Z",
+  "family": {
+    "schema": "aleria.family-tree",
+    "schemaVersion": 1,
+    "document": {
+      "id": "haus-aelgorn",
+      "title": "Haus Aelgorn",
+      "motto": "",
+      "description": "Haus Aelgorn ist eine Kriegerfamilie aus Gwynthor-Stadt. Angharad ist Gwalrhans jüngstes Kind. Ihre Schwestern und Tanten haben eigene Wegheiraten. Ihre Brüder und der Zweig ihres Onkels Mordrien verbinden zwei Altersgruppen von Vettern und Cousinen.",
+      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Aelgorn/aelgorn-emblem.png",
+      "houseProfile": {
+        "rankId": "commoner",
+        "seat": "Gwynthor",
+        "barony": "Llamreis Ankunft",
+        "county": "Celtigerns Wacht",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "haus-draig",
+        "liegeHouseName": "Haus Draig",
+        "regionEmblems": {
+          "seat": "assets/images/regions/gwynthor.png",
+          "barony": "assets/images/regions/llamreis-ankunft.png",
+          "county": "assets/images/regions/celtigerns-wacht.png",
+          "kingdom": "assets/images/regions/koenigreich-cenyr.png"
+        }
+      }
+    },
+    "persons": [
+      {
+        "id": "haus-aelgorn-gruender",
+        "worldPersonId": "person--haus-aelgorn--haus-aelgorn-gruender",
+        "name": "Unbekannter Gründer",
+        "title": "Gründer des Hauses",
+        "sex": "male",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelgorn",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Gründerfamilie"
+        ],
+        "notes": "Historische Platzhalterfigur; Name und genaue Lebensdaten sind nicht überliefert.",
+        "extensions": {
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "???"
+            ]
+          },
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "name": 4
+          }
+        }
+      },
+      {
+        "id": "haus-aelgorn-gruenderin",
+        "worldPersonId": "person--haus-aelgorn--haus-aelgorn-gruenderin",
+        "name": "Unbekannte Gründerin",
+        "title": "Gründerin des Hauses",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelgorn",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [
+          "Gründerfamilie"
+        ],
+        "notes": "Historische Platzhalterfigur; Name und genaue Lebensdaten sind nicht überliefert.",
+        "extensions": {
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "???"
+            ]
+          },
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "name": 4
+          }
+        }
+      },
+      {
+        "id": "angharad-aelgorn",
+        "worldPersonId": "person--haus-aelgorn--angharad-aelgorn",
+        "name": "Angharad Aelgorn",
+        "title": "Leibgardist",
+        "sex": "female",
+        "status": "alive",
+        "birth": "",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelgorn/angharad-aelgorn.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelgorn",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "Alterserscheinung: etwa 25–35 Jahre; reine Schätzung nach dem aktuellen Portrait, keine gesicherten Lebensdaten.",
+        "extensions": {
+          "authoredSource": "draig-garde-20261112",
+          "sourceNote": "Name und Gardeamt nach der gelieferten beschrifteten Übersicht; Lebensdaten bleiben offen.",
+          "ageEstimate": "etwa 25–35 Jahre",
+          "registryManagedFieldPreviousValues": {
+            "tags": [
+              []
+            ]
+          },
+          "registryManagedFields": [
+            "tags"
+          ],
+          "registryManagedFieldRevisions": {
+            "tags": 4
+          },
+          "registryManagedSourceRevision": 4
+        }
+      },
+      {
+        "id": "aerveth-aelgorn",
+        "worldPersonId": "person--haus-aelgorn--aerveth-aelgorn",
+        "name": "Aerveth Aelgorn",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1638",
+        "death": "1721",
+        "portrait": "assets/images/portraits/haus-aelgorn/aerveth-aelgorn-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelgorn",
+        "familyRole": "core",
+        "lineageRole": "mainline",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "gwalrhan-aelgorn",
+        "worldPersonId": "person--haus-aelgorn--gwalrhan-aelgorn",
+        "name": "Gwalrhan Aelgorn",
+        "title": "Oberhaupt",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1667",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelgorn/gwalrhan-aelgorn-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelgorn",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "rhedwen-aelgorn",
+        "worldPersonId": "person--haus-aelgorn--rhedwen-aelgorn",
+        "name": "Rhedwen Aelgorn",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1670",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelgorn/rhedwen-aelgorn-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelgorn",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedFieldPreviousValues": {
+            "tags": [
+              []
+            ]
+          },
+          "registryManagedFields": [
+            "tags",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "tags": 4,
+            "portrait": 5
+          },
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "mordrien-aelgorn",
+        "worldPersonId": "person--haus-aelgorn--mordrien-aelgorn",
+        "name": "Mordrien Aelgorn",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1674",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelgorn/mordrien-aelgorn-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelgorn",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "fflaerwen-aelgorn",
+        "worldPersonId": "person--haus-aelgorn--fflaerwen-aelgorn",
+        "name": "Fflaerwen Aelgorn",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1678",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelgorn/fflaerwen-aelgorn-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelgorn",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedFieldPreviousValues": {
+            "tags": [
+              []
+            ]
+          },
+          "registryManagedFields": [
+            "tags",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "tags": 4,
+            "portrait": 5
+          },
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "lleithryn-aelgorn",
+        "worldPersonId": "person--haus-aelgorn--lleithryn-aelgorn",
+        "name": "Lleithryn Aelgorn",
+        "title": "Erbe",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1694",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelgorn/lleithryn-aelgorn-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelgorn",
+        "familyRole": "core",
+        "lineageRole": "mainline",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "caerfyl-aelgorn",
+        "worldPersonId": "person--haus-aelgorn--caerfyl-aelgorn",
+        "name": "Caerfyl Aelgorn",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1698",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelgorn/caerfyl-aelgorn-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelgorn",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedFieldPreviousValues": {
+            "tags": [
+              []
+            ]
+          },
+          "registryManagedFields": [
+            "tags",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "tags": 4,
+            "portrait": 5
+          },
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "gwydren-aelgorn",
+        "worldPersonId": "person--haus-aelgorn--gwydren-aelgorn",
+        "name": "Gwydren Aelgorn",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1702",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelgorn/gwydren-aelgorn-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelgorn",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "gwerina-aelgorn",
+        "worldPersonId": "person--haus-aelgorn--gwerina-aelgorn",
+        "name": "Gwerina Aelgorn",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1701",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelgorn/gwerina-aelgorn-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelgorn",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedFieldPreviousValues": {
+            "tags": [
+              []
+            ]
+          },
+          "registryManagedFields": [
+            "tags",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "tags": 4,
+            "portrait": 5
+          },
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "eifryn-aelgorn",
+        "worldPersonId": "person--haus-aelgorn--eifryn-aelgorn",
+        "name": "Eifryn Aelgorn",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1704",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelgorn/eifryn-aelgorn-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelgorn",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "heulrith-aelgorn",
+        "worldPersonId": "person--haus-aelgorn--heulrith-aelgorn",
+        "name": "Heulrith Aelgorn",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1711",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelgorn/heulrith-aelgorn-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelgorn",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedFieldPreviousValues": {
+            "tags": [
+              []
+            ]
+          },
+          "registryManagedFields": [
+            "tags",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "tags": 4,
+            "portrait": 5
+          },
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "elidweth-aelgorn",
+        "worldPersonId": "person--haus-aelgorn--elidweth-aelgorn",
+        "name": "Elidweth Aelgorn",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1719",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelgorn/elidweth-aelgorn-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelgorn",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "janwyn-aelgorn",
+        "worldPersonId": "person--haus-aelgorn--janwyn-aelgorn",
+        "name": "Janwyn Aelgorn",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1721",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelgorn/janwyn-aelgorn-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelgorn",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "delrith-aelgorn",
+        "worldPersonId": "person--haus-aelgorn--delrith-aelgorn",
+        "name": "Delrith Aelgorn",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1722",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelgorn/delrith-aelgorn-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelgorn",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "cenferth-aelgorn",
+        "worldPersonId": "person--haus-aelgorn--cenferth-aelgorn",
+        "name": "Cenferth Aelgorn",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1723",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelgorn/cenferth-aelgorn-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelgorn",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "gwenelder-aelgorn",
+        "worldPersonId": "person--haus-aelgorn--gwenelder-aelgorn",
+        "name": "Gwenelder Aelgorn",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1726",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelgorn/gwenelder-aelgorn-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelgorn",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "maredwyn-aelgorn",
+        "worldPersonId": "person--haus-aelgorn--maredwyn-aelgorn",
+        "name": "Maredwyn Aelgorn",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1729",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelgorn/maredwyn-aelgorn-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelgorn",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "gwethen-aelgorn",
+        "worldPersonId": "person--haus-aelgorn--gwethen-aelgorn",
+        "name": "Gwethen Aelgorn",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1729",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelgorn/gwethen-aelgorn-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelgorn",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "rhialwen-aelgorn",
+        "worldPersonId": "person--haus-aelgorn--rhialwen-aelgorn",
+        "name": "Rhialwen Aelgorn",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1732",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelgorn/rhialwen-aelgorn-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelgorn",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "fridhaearn-aelgorn",
+        "worldPersonId": "person--haus-aelgorn--fridhaearn-aelgorn",
+        "name": "Fridhaearn Aelgorn",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1732",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelgorn/fridhaearn-aelgorn-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelgorn",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "rhewald-aelgorn",
+        "worldPersonId": "person--haus-aelgorn--rhewald-aelgorn",
+        "name": "Rhewald Aelgorn",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1733",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelgorn/rhewald-aelgorn-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelgorn",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "partner-aerveth-aelgorn",
+        "worldPersonId": "person--haus-aelgorn--partner-aerveth-aelgorn",
+        "name": "Unbekannte Partnerin",
+        "title": "",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "portraitIntentionallyAbsent": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "partner-gwalrhan-aelgorn",
+        "worldPersonId": "person--haus-aelgorn--partner-gwalrhan-aelgorn",
+        "name": "Unbekannte Partnerin",
+        "title": "",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "portraitIntentionallyAbsent": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "partner-mordrien-aelgorn",
+        "worldPersonId": "person--haus-aelgorn--partner-mordrien-aelgorn",
+        "name": "Unbekannte Partnerin",
+        "title": "",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "portraitIntentionallyAbsent": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "partner-rhedwen-aelgorn",
+        "worldPersonId": "person--haus-aelgorn--partner-rhedwen-aelgorn",
+        "name": "Unbekannter Partner",
+        "title": "",
+        "sex": "male",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "portraitIntentionallyAbsent": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "partner-fflaerwen-aelgorn",
+        "worldPersonId": "person--haus-aelgorn--partner-fflaerwen-aelgorn",
+        "name": "Unbekannter Partner",
+        "title": "",
+        "sex": "male",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "portraitIntentionallyAbsent": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "partner-caerfyl-aelgorn",
+        "worldPersonId": "person--haus-aelgorn--partner-caerfyl-aelgorn",
+        "name": "Unbekannter Partner",
+        "title": "",
+        "sex": "male",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "portraitIntentionallyAbsent": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "partner-gwerina-aelgorn",
+        "worldPersonId": "person--haus-aelgorn--partner-gwerina-aelgorn",
+        "name": "Unbekannter Partner",
+        "title": "",
+        "sex": "male",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "portraitIntentionallyAbsent": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "partner-heulrith-aelgorn",
+        "worldPersonId": "person--haus-aelgorn--partner-heulrith-aelgorn",
+        "name": "Unbekannter Partner",
+        "title": "",
+        "sex": "male",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "portraitIntentionallyAbsent": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "partner-angharad-aelgorn",
+        "worldPersonId": "person--haus-aelgorn--partner-angharad-aelgorn",
+        "name": "Unbekannter Partner",
+        "title": "",
+        "sex": "male",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "portraitIntentionallyAbsent": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "partner-lleithryn-aelgorn",
+        "worldPersonId": "person--haus-aelgorn--partner-lleithryn-aelgorn",
+        "name": "Unbekannte Partnerin",
+        "title": "",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "portraitIntentionallyAbsent": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "partner-gwydren-aelgorn",
+        "worldPersonId": "person--haus-aelgorn--partner-gwydren-aelgorn",
+        "name": "Unbekannte Partnerin",
+        "title": "",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "portraitIntentionallyAbsent": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "partner-eifryn-aelgorn",
+        "worldPersonId": "person--haus-aelgorn--partner-eifryn-aelgorn",
+        "name": "Unbekannte Partnerin",
+        "title": "",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "portraitIntentionallyAbsent": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      }
+    ],
+    "partnerships": [
+      {
+        "id": "marriage-haus-aelgorn-founders",
+        "participantIds": [
+          "haus-aelgorn-gruender",
+          "haus-aelgorn-gruenderin"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Platzhalter des unbekannten Gründerpaares; keine Ehejahre oder Namen sind belegt.",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-aerveth-aelgorn",
+        "participantIds": [
+          "aerveth-aelgorn",
+          "partner-aerveth-aelgorn"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "1664",
+        "end": "1721",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "minimumAgeAtMarriage": 25,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-gwalrhan-aelgorn",
+        "participantIds": [
+          "gwalrhan-aelgorn",
+          "partner-gwalrhan-aelgorn"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1693",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "minimumAgeAtMarriage": 25,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-mordrien-aelgorn",
+        "participantIds": [
+          "mordrien-aelgorn",
+          "partner-mordrien-aelgorn"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1700",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "minimumAgeAtMarriage": 25,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-rhedwen-aelgorn",
+        "participantIds": [
+          "rhedwen-aelgorn",
+          "partner-rhedwen-aelgorn"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1698",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "minimumAgeAtMarriage": 25,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-fflaerwen-aelgorn",
+        "participantIds": [
+          "fflaerwen-aelgorn",
+          "partner-fflaerwen-aelgorn"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1704",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "minimumAgeAtMarriage": 25,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-caerfyl-aelgorn",
+        "participantIds": [
+          "caerfyl-aelgorn",
+          "partner-caerfyl-aelgorn"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1725",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "minimumAgeAtMarriage": 25,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-gwerina-aelgorn",
+        "participantIds": [
+          "gwerina-aelgorn",
+          "partner-gwerina-aelgorn"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1727",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "minimumAgeAtMarriage": 25,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-heulrith-aelgorn",
+        "participantIds": [
+          "heulrith-aelgorn",
+          "partner-heulrith-aelgorn"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1738",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "minimumAgeAtMarriage": 25,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-angharad-aelgorn",
+        "participantIds": [
+          "angharad-aelgorn",
+          "partner-angharad-aelgorn"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "minimumAgeAtMarriage": 25,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-lleithryn-aelgorn",
+        "participantIds": [
+          "lleithryn-aelgorn",
+          "partner-lleithryn-aelgorn"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1720",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "minimumAgeAtMarriage": 25,
+          "chartAlignChildGroupBelowParentPair": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-gwydren-aelgorn",
+        "participantIds": [
+          "gwydren-aelgorn",
+          "partner-gwydren-aelgorn"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1728",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "minimumAgeAtMarriage": 25,
+          "chartAlignChildGroupBelowParentPair": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-eifryn-aelgorn",
+        "participantIds": [
+          "eifryn-aelgorn",
+          "partner-eifryn-aelgorn"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1730",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "minimumAgeAtMarriage": 25,
+          "chartAlignChildGroupBelowParentPair": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      }
+    ],
+    "parentages": [
+      {
+        "id": "parentage-gwalrhan-aelgorn",
+        "childId": "gwalrhan-aelgorn",
+        "parentIds": [
+          "aerveth-aelgorn",
+          "partner-aerveth-aelgorn"
+        ],
+        "partnershipId": "marriage-aerveth-aelgorn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-rhedwen-aelgorn",
+        "childId": "rhedwen-aelgorn",
+        "parentIds": [
+          "aerveth-aelgorn",
+          "partner-aerveth-aelgorn"
+        ],
+        "partnershipId": "marriage-aerveth-aelgorn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-mordrien-aelgorn",
+        "childId": "mordrien-aelgorn",
+        "parentIds": [
+          "aerveth-aelgorn",
+          "partner-aerveth-aelgorn"
+        ],
+        "partnershipId": "marriage-aerveth-aelgorn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-fflaerwen-aelgorn",
+        "childId": "fflaerwen-aelgorn",
+        "parentIds": [
+          "aerveth-aelgorn",
+          "partner-aerveth-aelgorn"
+        ],
+        "partnershipId": "marriage-aerveth-aelgorn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-lleithryn-aelgorn",
+        "childId": "lleithryn-aelgorn",
+        "parentIds": [
+          "gwalrhan-aelgorn",
+          "partner-gwalrhan-aelgorn"
+        ],
+        "partnershipId": "marriage-gwalrhan-aelgorn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-caerfyl-aelgorn",
+        "childId": "caerfyl-aelgorn",
+        "parentIds": [
+          "gwalrhan-aelgorn",
+          "partner-gwalrhan-aelgorn"
+        ],
+        "partnershipId": "marriage-gwalrhan-aelgorn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-gwydren-aelgorn",
+        "childId": "gwydren-aelgorn",
+        "parentIds": [
+          "gwalrhan-aelgorn",
+          "partner-gwalrhan-aelgorn"
+        ],
+        "partnershipId": "marriage-gwalrhan-aelgorn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-angharad-aelgorn",
+        "childId": "angharad-aelgorn",
+        "parentIds": [
+          "gwalrhan-aelgorn",
+          "partner-gwalrhan-aelgorn"
+        ],
+        "partnershipId": "marriage-gwalrhan-aelgorn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-gwerina-aelgorn",
+        "childId": "gwerina-aelgorn",
+        "parentIds": [
+          "mordrien-aelgorn",
+          "partner-mordrien-aelgorn"
+        ],
+        "partnershipId": "marriage-mordrien-aelgorn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-eifryn-aelgorn",
+        "childId": "eifryn-aelgorn",
+        "parentIds": [
+          "mordrien-aelgorn",
+          "partner-mordrien-aelgorn"
+        ],
+        "partnershipId": "marriage-mordrien-aelgorn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-heulrith-aelgorn",
+        "childId": "heulrith-aelgorn",
+        "parentIds": [
+          "mordrien-aelgorn",
+          "partner-mordrien-aelgorn"
+        ],
+        "partnershipId": "marriage-mordrien-aelgorn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-elidweth-aelgorn",
+        "childId": "elidweth-aelgorn",
+        "parentIds": [
+          "mordrien-aelgorn",
+          "partner-mordrien-aelgorn"
+        ],
+        "partnershipId": "marriage-mordrien-aelgorn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-janwyn-aelgorn",
+        "childId": "janwyn-aelgorn",
+        "parentIds": [
+          "mordrien-aelgorn",
+          "partner-mordrien-aelgorn"
+        ],
+        "partnershipId": "marriage-mordrien-aelgorn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-delrith-aelgorn",
+        "childId": "delrith-aelgorn",
+        "parentIds": [
+          "lleithryn-aelgorn",
+          "partner-lleithryn-aelgorn"
+        ],
+        "partnershipId": "marriage-lleithryn-aelgorn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-cenferth-aelgorn",
+        "childId": "cenferth-aelgorn",
+        "parentIds": [
+          "lleithryn-aelgorn",
+          "partner-lleithryn-aelgorn"
+        ],
+        "partnershipId": "marriage-lleithryn-aelgorn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-gwenelder-aelgorn",
+        "childId": "gwenelder-aelgorn",
+        "parentIds": [
+          "lleithryn-aelgorn",
+          "partner-lleithryn-aelgorn"
+        ],
+        "partnershipId": "marriage-lleithryn-aelgorn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-maredwyn-aelgorn",
+        "childId": "maredwyn-aelgorn",
+        "parentIds": [
+          "lleithryn-aelgorn",
+          "partner-lleithryn-aelgorn"
+        ],
+        "partnershipId": "marriage-lleithryn-aelgorn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-gwethen-aelgorn",
+        "childId": "gwethen-aelgorn",
+        "parentIds": [
+          "gwydren-aelgorn",
+          "partner-gwydren-aelgorn"
+        ],
+        "partnershipId": "marriage-gwydren-aelgorn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-rhialwen-aelgorn",
+        "childId": "rhialwen-aelgorn",
+        "parentIds": [
+          "gwydren-aelgorn",
+          "partner-gwydren-aelgorn"
+        ],
+        "partnershipId": "marriage-gwydren-aelgorn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-fridhaearn-aelgorn",
+        "childId": "fridhaearn-aelgorn",
+        "parentIds": [
+          "eifryn-aelgorn",
+          "partner-eifryn-aelgorn"
+        ],
+        "partnershipId": "marriage-eifryn-aelgorn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-rhewald-aelgorn",
+        "childId": "rhewald-aelgorn",
+        "parentIds": [
+          "eifryn-aelgorn",
+          "partner-eifryn-aelgorn"
+        ],
+        "partnershipId": "marriage-eifryn-aelgorn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      }
+    ],
+    "houses": [
+      {
+        "id": "house-aelgorn",
+        "name": "Haus Aelgorn",
+        "motto": "",
+        "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Aelgorn/aelgorn-emblem.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      }
+    ],
+    "cadetBranches": [
+      {
+        "id": "wegverheiratet-rhedwen-aelgorn",
+        "name": "Unbekanntes Haus",
+        "subtitle": "Wegverheiratet",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-rhedwen-aelgorn",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "iron",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-unbekannt",
+        "notes": "",
+        "extensions": {
+          "chartAlignBelowPartnership": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "wegverheiratet-fflaerwen-aelgorn",
+        "name": "Unbekanntes Haus",
+        "subtitle": "Wegverheiratet",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-fflaerwen-aelgorn",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "iron",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-unbekannt",
+        "notes": "",
+        "extensions": {
+          "chartAlignBelowPartnership": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "wegverheiratet-caerfyl-aelgorn",
+        "name": "Unbekanntes Haus",
+        "subtitle": "Wegverheiratet",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-caerfyl-aelgorn",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "iron",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-unbekannt",
+        "notes": "",
+        "extensions": {
+          "chartAlignBelowPartnership": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "wegverheiratet-gwerina-aelgorn",
+        "name": "Unbekanntes Haus",
+        "subtitle": "Wegverheiratet",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-gwerina-aelgorn",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "iron",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-unbekannt",
+        "notes": "",
+        "extensions": {
+          "chartAlignBelowPartnership": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "wegverheiratet-heulrith-aelgorn",
+        "name": "Unbekanntes Haus",
+        "subtitle": "Wegverheiratet",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-heulrith-aelgorn",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "iron",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-unbekannt",
+        "notes": "",
+        "extensions": {
+          "chartAlignBelowPartnership": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "wegverheiratet-angharad-aelgorn",
+        "name": "Unbekanntes Haus",
+        "subtitle": "Wegverheiratet",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-angharad-aelgorn",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "iron",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-unbekannt",
+        "notes": "",
+        "extensions": {
+          "chartAlignBelowPartnership": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      }
+    ],
+    "timeJumps": [
+      {
+        "id": "gap-aelgorn-unrecorded-generations",
+        "parentPartnershipId": "marriage-haus-aelgorn-founders",
+        "sharedParentPartnershipIds": [],
+        "parentPersonId": "",
+        "childIds": [
+          "aerveth-aelgorn"
+        ],
+        "years": 0,
+        "fromYear": "",
+        "toYear": "1638",
+        "label": "Nicht einzeln überlieferte Generationen bis Aerveth",
+        "notes": "Reiner Darstellungsanker für die unvollständig überlieferte Hauslinie. Keine unmittelbare Elternschaft, Geschwisterschaft oder genaue Generationenzahl wird daraus abgeleitet.",
+        "extensions": {
+          "preparedPlaceholder": true,
+          "registryManagedFieldPreviousValues": {
+            "childIds": [
+              [
+                "angharad-aelgorn"
+              ]
+            ],
+            "toYear": [
+              ""
+            ],
+            "label": [
+              "Nicht einzeln überlieferte Generationen"
+            ]
+          },
+          "registryManagedFields": [
+            "childIds",
+            "toYear",
+            "label"
+          ],
+          "registryManagedFieldRevisions": {
+            "childIds": 4,
+            "toYear": 4,
+            "label": 4
+          },
+          "registryManagedSourceRevision": 4
+        }
+      }
+    ],
+    "lineage": {
+      "founderPartnershipId": "marriage-haus-aelgorn-founders",
+      "houseId": "house-aelgorn",
+      "crestSubtitle": "Bürgerliches Haus · Erhebung noch ausstehend",
+      "crestEmblemScale": 0.86,
+      "crestFrame": "iron",
+      "crestFrameScale": 1,
+      "timeGap": {
+        "enabled": false,
+        "years": 0,
+        "fromYear": "",
+        "toYear": "",
+        "label": ""
+      },
+      "originHouse": {
+        "enabled": false,
+        "id": "lineage-origin-house",
+        "houseId": "",
+        "name": "Ursprungshaus",
+        "subtitle": "",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "childIds": [],
+        "targetFamilyId": "",
+        "notes": "",
+        "timeGap": {
+          "enabled": false,
+          "years": 0,
+          "fromYear": "",
+          "toYear": "",
+          "label": ""
+        }
+      }
+    },
+    "presentation": {
+      "relationshipColors": {
+        "marriage": "#326c4a",
+        "engagement": "#b88b37",
+        "union": "#8e2724",
+        "affair": "#704485",
+        "concubinage": "#704485",
+        "political": "#9d7d48",
+        "forced": "#c7a974",
+        "biological": "#8e2724",
+        "adoptive": "#2f75a8",
+        "foster": "#2f75a8",
+        "step": "#7eb4d7",
+        "magical": "#704485",
+        "claimed": "#62615e"
+      }
+    },
+    "view": {
+      "focusPersonId": "aerveth-aelgorn",
+      "orientation": "vertical",
+      "ancestorDepth": 8,
+      "descendantDepth": 8,
+      "limitGenerations": false,
+      "showSiblings": true
+    },
+    "extensions": {
+      "blankFamily": false,
+      "preparedTimeJump": true,
+      "pendingDescendantReview": false,
+      "sourceRevision": 5,
+      "chartLayoutPolicy": "strict-v1",
+      "authoredOn": "2026-11-24",
+      "chartAlignLineageOriginOverPersonId": "aerveth-aelgorn",
+      "sourceNote": "Nutzerauftrag vom 24. November 2026. Neu entworfene Namen, Linien und Jahreszahlen bilden die redaktionelle Familienquelle. Vor dem ersten namentlich überlieferten Ahnen bleiben Gründerpaar und Generationenlücke offen. Besitz, Lehen und Gewerbe sind offen.",
+      "registryManagedViewFields": [
+        "focusPersonId"
+      ],
+      "registryManagedViewFieldRevisions": {
+        "focusPersonId": 4
+      },
+      "registryManagedExtensionFields": [
+        "chartAlignLineageOriginOverPersonId",
+        "authoredOn",
+        "sourceNote",
+        "aelgornPortraitInventory"
+      ],
+      "registryManagedExtensionFieldRevisions": {
+        "chartAlignLineageOriginOverPersonId": 4,
+        "authoredOn": 4,
+        "sourceNote": 4,
+        "aelgornPortraitInventory": 5
+      },
+      "registryManagedEntitySourceRevision": 4,
+      "aelgornPortraitInventory": "aelgorn-portraits-20261202",
+      "registryManagedDocumentFieldRevisions": {},
+      "registryManagedHouseProfileFieldRevisions": {},
+      "registryManagedLineageFieldRevisions": {},
+      "houseBiographyModule": {
+        "schema": "aleria.house-module",
+        "schemaVersion": 1,
+        "pageTitle": "Haus Aelgorn",
+        "housePage": true,
+        "image": "../Stammbäume/assets/images/portraits/haus-aelgorn/angharad-aelgorn.png",
+        "imageWidth": 38,
+        "imageSquare": false,
+        "imageTall": true,
+        "description": "Haus Aelgorn ist eine bürgerliche Kriegerfamilie aus Gwynthor-Stadt. Angharad Aelgorn dient in der Draig-Leibgarde. Das Haus wartet noch auf seine Erhebung. Einzelne Angehörige führen bereits persönliche Rittertitel.",
+        "quote": "",
+        "quoteBy": "",
+        "commentSequence": [],
+        "stats": [
+          [
+            "Voller Name",
+            "Haus Aelgorn"
+          ],
+          [
+            "Rang",
+            "Bürgerlich"
+          ],
+          [
+            "Stammsitz",
+            "Gwynthor"
+          ],
+          [
+            "Grafschaft",
+            "Celtigerns Wacht"
+          ],
+          [
+            "Oberhaupt",
+            "Gwalrhan Aelgorn"
+          ],
+          [
+            "Erbe",
+            "Lleithryn Aelgorn"
+          ],
+          [
+            "Lehnsherr",
+            "Haus Draig"
+          ],
+          [
+            "Ursprung",
+            "Gwynthor"
+          ]
+        ],
+        "house": {
+          "crestImage": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Aelgorn/aelgorn-emblem.png",
+          "sideWidth": 100,
+          "connectionPortraitHeight": 80,
+          "connectionTextOffset": 0,
+          "biographyTitle": "Über das Haus",
+          "biographyText": "Haus Aelgorn ist eine bürgerliche Kriegerfamilie aus Gwynthor-Stadt. Angharad Aelgorn dient in der Draig-Leibgarde. Das Haus wartet noch auf seine Erhebung. Einzelne Angehörige führen bereits persönliche Rittertitel.",
+          "abilitiesTitle": "Einfluss und Aufgaben",
+          "abilities": [],
+          "historyTitle": "Herkunft der Familie",
+          "historyText": "Auf das unbekannte Gründerpaar und das Hauswappen folgt eine Überlieferungslücke. Die namentlich bekannte Linie beginnt mit Aerveth Aelgorn (1638–1721).",
+          "worksTitle": "Prägende Ereignisse",
+          "works": [],
+          "extraSections": [
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Werte und Stellung",
+              "text": "Ein goldener Erlenzweig mit fünf Blättern und zwei dunkelroten Fruchtständen auf tiefgrünem Grund. Der geschlossene Eisenring trägt ein keltisches Knotenmuster. Die Symbolik ist ein neu gestaltetes Hauszeichen; aus ihr werden keine zusätzlichen Berufe, Besitzungen oder historischen Ereignisse abgeleitet."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Verbindungen",
+              "text": "Angharad Aelgorn gehört zur Leibgarde des Hauses Draig."
+            }
+          ],
+          "triviaTitle": "Besonderheiten",
+          "trivia": [],
+          "quotesTitle": "Hausmotto",
+          "quotes": [],
+          "connectionsTitle": "Verbündete und Kadettenhäuser",
+          "connections": [],
+          "documentsTitle": "Mehr über das Haus",
+          "documents": [
+            {
+              "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Aelgorn/aelgorn-emblem.png",
+              "title": "Haus Aelgorn · vollständige Hausseite",
+              "text": "Familiengeschichte, Lebensgrundlage und verlinkte Angehörige.",
+              "link": "../Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-aelgorn"
+            },
+            {
+              "title": "Draig Leibgarde",
+              "text": "Die belegten Gardeämter der Angehörigen.",
+              "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=draig-leibgarde",
+              "icon": "../AleriaAlmanach/public/assets/draig-leibgarde/drachengarde-wappen-elfenbein-v1.png"
+            }
+          ],
+          "footer": ""
+        }
+      }
+    }
+  }
+}

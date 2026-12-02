@@ -1,0 +1,1173 @@
+{
+  "schemaVersion": 1,
+  "familyId": "haus-ui-talamh",
+  "revision": 1,
+  "updatedAt": "2026-12-02T04:28:03.358Z",
+  "family": {
+    "schema": "aleria.family-tree",
+    "schemaVersion": 1,
+    "document": {
+      "id": "haus-ui-talamh",
+      "title": "Haus Ui Talamh",
+      "motto": "",
+      "description": "Das antike Fürstengeschlecht der Crannath-Alben, das einst über das Fürstentum von Oseneach herrschte, bevor die Avallornier unter Celtigern ankamen, sich mit den Ui Talamh gegen gemeinsame Feinde verbündeten und daraus das Königreich Cenyr hervorging. Celtigerns eigenes Geschlecht Draig ließ sich nieder, wo es landete, und Celtigerns Wacht wurde zur Grafschaft der Draigs. Die Ui Talamh selbst bestehen heute nicht mehr eigenständig; ihre letzten Töchter und Söhne sind in andere Häuser eingeheiratet.",
+      "emblem": "assets/images/houses/Antike Crannath Clans/haus-ui-talamh.png",
+      "houseProfile": {
+        "rankId": "ard-tiarna",
+        "seat": "Antikes Gwynthor",
+        "barony": "Antike Crannath Clans",
+        "county": "Celtigerns Wacht",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "",
+        "liegeHouseName": "",
+        "regionEmblems": {
+          "seat": "assets/images/regions/AntikeIcon.png",
+          "barony": "assets/images/regions/AntikeIcon.png",
+          "county": "assets/images/regions/celtigerns-wacht.png",
+          "kingdom": "assets/images/regions/koenigreich-cenyr.png"
+        }
+      }
+    },
+    "persons": [
+      {
+        "id": "ahnherr-talamh",
+        "worldPersonId": "person--haus-talamh--ahnherr-talamh",
+        "name": "Unbekannter Ahnherr",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-talamh",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "ahnfrau-talamh",
+        "worldPersonId": "person--family-tree--ahnfrau-talamh",
+        "name": "Unbekannte Ahnfrau",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "faolan-talamh",
+        "worldPersonId": "person--haus-talamh--faolan-talamh",
+        "name": "Faolan",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-talamh",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "bronach-gormard",
+        "worldPersonId": "person--family-tree--bronach-gormard",
+        "name": "Brónach Gormárd",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "fionnuala-talamh",
+        "worldPersonId": "person--haus-talamh--fionnuala-talamh",
+        "name": "Fionnuala",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-talamh",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Verheiratet an Haus Ard Conbhrón.",
+        "extensions": {}
+      },
+      {
+        "id": "donall-ard-conbhron",
+        "worldPersonId": "person--haus-ard-conbhron--donall-ard-conbhron",
+        "name": "Dónall Conbhrón",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-ard-conbhron",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "fiodhna-talamh",
+        "worldPersonId": "person--haus-talamh--fiodhna-talamh",
+        "name": "Fíodhna",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "assets/images/portraits/haus-gafyr/fiodhna-talamh.jpg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-talamh",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Verheiratet an Garym den Gehörnten, den Vater Kynwrig Gafyrs.",
+        "extensions": {}
+      },
+      {
+        "id": "garym-gafyr",
+        "worldPersonId": "person--haus-gafyr--garym-gafyr",
+        "name": "Garym der Gehörnte",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "assets/images/portraits/haus-gafyr/garym-gafyr.jpg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-gafyr",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "roibeard-talamh",
+        "worldPersonId": "person--haus-talamh--roibeard-talamh",
+        "name": "Roibeard",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-talamh",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "liadan-ard-conbhron",
+        "worldPersonId": "person--haus-ard-conbhron--liadan-ard-conbhron",
+        "name": "Líadan Conbhrón",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-ard-conbhron",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "maoladh-talamh",
+        "worldPersonId": "person--haus-talamh--maoladh-talamh",
+        "name": "Maoladh",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-talamh",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Nebenzweig ohne überlieferte Nachkommen.",
+        "extensions": {}
+      },
+      {
+        "id": "faolan-liaigh",
+        "worldPersonId": "person--family-tree--faolan-liaigh",
+        "name": "Faolán Liaigh",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "cathan-talamh",
+        "worldPersonId": "person--haus-talamh--cathan-talamh",
+        "name": "Cathán",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-talamh",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Nebenzweig ohne überlieferte Ehe oder Nachkommen.",
+        "extensions": {}
+      },
+      {
+        "id": "cormac-talamh",
+        "worldPersonId": "person--haus-talamh--cormac-talamh",
+        "name": "Cormac",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-talamh",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "meabh-searlait",
+        "worldPersonId": "person--haus-searlait--meabh-searlait",
+        "name": "Méabh Searlait",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-searlait",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "blathnaid-talamh",
+        "worldPersonId": "person--haus-talamh--blathnaid-talamh",
+        "name": "Blathnaid",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "assets/images/portraits/haus-draig/blathnaid-talamh.jpg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-talamh",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Verheiratet an Haus Draig, an Celtigerns Sohn Grugyn.",
+        "extensions": {}
+      },
+      {
+        "id": "grugyn-draig",
+        "worldPersonId": "person--haus-draig--grugyn-draig",
+        "name": "Grugyn",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "assets/images/portraits/haus-draig/grugyn-draig.jpg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-draig",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "murchadh-talamh",
+        "worldPersonId": "person--haus-talamh--murchadh-talamh",
+        "name": "Murchadh",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-talamh",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "ragnailt-ard-conbhron",
+        "worldPersonId": "person--haus-ard-conbhron--ragnailt-ard-conbhron",
+        "name": "Ragnailt Conbhrón",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-ard-conbhron",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "eibhlin-talamh",
+        "worldPersonId": "person--haus-talamh--eibhlin-talamh",
+        "name": "Eibhlín",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-talamh",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Verheiratet an Haus Diulb.",
+        "extensions": {}
+      },
+      {
+        "id": "searlas-diulb",
+        "worldPersonId": "person--haus-diulb--searlas-diulb",
+        "name": "Séarlas Diulb",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-diulb",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "fiona-talamh",
+        "worldPersonId": "person--haus-talamh--fiona-talamh",
+        "name": "Fíona",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-talamh",
+        "familyRole": "core",
+        "lineageRole": "mainline",
+        "tags": [],
+        "notes": "Verheiratet an Haus Searlait.",
+        "extensions": {}
+      },
+      {
+        "id": "ultan-searlait",
+        "worldPersonId": "person--haus-searlait--ultan-searlait",
+        "name": "Ultán Searlait",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-searlait",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "mairin-talamh",
+        "worldPersonId": "person--haus-talamh--mairin-talamh",
+        "name": "Máirín",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-talamh",
+        "familyRole": "core",
+        "lineageRole": "mainline",
+        "tags": [],
+        "notes": "Verheiratet an Haus Cumhail.",
+        "extensions": {}
+      },
+      {
+        "id": "daithin-cumhail",
+        "worldPersonId": "person--haus-cumhail--daithin-cumhail",
+        "name": "Dáithín Mac Cumhail",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "assets/images/portraits/haus-mac-ard-cumhaill/daithin-cumhail.jpg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-cumhail",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              "",
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          }
+        }
+      }
+    ],
+    "partnerships": [
+      {
+        "id": "marriage-ahnherr-ahnfrau-talamh",
+        "participantIds": [
+          "ahnherr-talamh",
+          "ahnfrau-talamh"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-faolan-bronach",
+        "participantIds": [
+          "faolan-talamh",
+          "bronach-gormard"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-fionnuala-donall",
+        "participantIds": [
+          "fionnuala-talamh",
+          "donall-ard-conbhron"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-fiodhna-garym",
+        "participantIds": [
+          "fiodhna-talamh",
+          "garym-gafyr"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-roibeard-liadan",
+        "participantIds": [
+          "roibeard-talamh",
+          "liadan-ard-conbhron"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-maoladh-faolanliaigh",
+        "participantIds": [
+          "maoladh-talamh",
+          "faolan-liaigh"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-cormac-meabh",
+        "participantIds": [
+          "cormac-talamh",
+          "meabh-searlait"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-blathnaid-grugyn",
+        "participantIds": [
+          "blathnaid-talamh",
+          "grugyn-draig"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-murchadh-ragnailt",
+        "participantIds": [
+          "murchadh-talamh",
+          "ragnailt-ard-conbhron"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-eibhlin-searlas",
+        "participantIds": [
+          "eibhlin-talamh",
+          "searlas-diulb"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-fiona-ultan",
+        "participantIds": [
+          "fiona-talamh",
+          "ultan-searlait"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-mairin-daithin",
+        "participantIds": [
+          "mairin-talamh",
+          "daithin-cumhail"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      }
+    ],
+    "parentages": [
+      {
+        "id": "parentage-faolan-talamh",
+        "childId": "faolan-talamh",
+        "parentIds": [
+          "ahnherr-talamh",
+          "ahnfrau-talamh"
+        ],
+        "partnershipId": "marriage-ahnherr-ahnfrau-talamh",
+        "type": "claimed",
+        "legitimacy": "unknown",
+        "certainty": "probable",
+        "visibility": "public",
+        "notes": "Mehrere Generationen vor Faolan sind nicht überliefert.",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-fionnuala-talamh",
+        "childId": "fionnuala-talamh",
+        "parentIds": [
+          "faolan-talamh",
+          "bronach-gormard"
+        ],
+        "partnershipId": "marriage-faolan-bronach",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-fiodhna-talamh",
+        "childId": "fiodhna-talamh",
+        "parentIds": [
+          "faolan-talamh",
+          "bronach-gormard"
+        ],
+        "partnershipId": "marriage-faolan-bronach",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-roibeard-talamh",
+        "childId": "roibeard-talamh",
+        "parentIds": [
+          "faolan-talamh",
+          "bronach-gormard"
+        ],
+        "partnershipId": "marriage-faolan-bronach",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-maoladh-talamh",
+        "childId": "maoladh-talamh",
+        "parentIds": [
+          "faolan-talamh",
+          "bronach-gormard"
+        ],
+        "partnershipId": "marriage-faolan-bronach",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-cathan-talamh",
+        "childId": "cathan-talamh",
+        "parentIds": [
+          "faolan-talamh",
+          "bronach-gormard"
+        ],
+        "partnershipId": "marriage-faolan-bronach",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-cormac-talamh",
+        "childId": "cormac-talamh",
+        "parentIds": [
+          "roibeard-talamh",
+          "liadan-ard-conbhron"
+        ],
+        "partnershipId": "marriage-roibeard-liadan",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-blathnaid-talamh",
+        "childId": "blathnaid-talamh",
+        "parentIds": [
+          "roibeard-talamh",
+          "liadan-ard-conbhron"
+        ],
+        "partnershipId": "marriage-roibeard-liadan",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-murchadh-talamh",
+        "childId": "murchadh-talamh",
+        "parentIds": [
+          "cormac-talamh",
+          "meabh-searlait"
+        ],
+        "partnershipId": "marriage-cormac-meabh",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-eibhlin-talamh",
+        "childId": "eibhlin-talamh",
+        "parentIds": [
+          "cormac-talamh",
+          "meabh-searlait"
+        ],
+        "partnershipId": "marriage-cormac-meabh",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-fiona-talamh",
+        "childId": "fiona-talamh",
+        "parentIds": [
+          "murchadh-talamh",
+          "ragnailt-ard-conbhron"
+        ],
+        "partnershipId": "marriage-murchadh-ragnailt",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-mairin-talamh",
+        "childId": "mairin-talamh",
+        "parentIds": [
+          "murchadh-talamh",
+          "ragnailt-ard-conbhron"
+        ],
+        "partnershipId": "marriage-murchadh-ragnailt",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      }
+    ],
+    "houses": [
+      {
+        "id": "house-talamh",
+        "name": "Haus Ui Talamh",
+        "motto": "",
+        "emblem": "assets/images/houses/Antike Crannath Clans/haus-ui-talamh.png",
+        "status": "active"
+      },
+      {
+        "id": "house-ard-conbhron",
+        "name": "Haus Ard Conbhrón",
+        "motto": "",
+        "emblem": "assets/images/houses/Antike Crannath Clans/haus-ard-conbhron.png",
+        "status": "active"
+      },
+      {
+        "id": "house-gafyr",
+        "name": "Haus Gafyr",
+        "motto": "",
+        "emblem": "assets/images/houses/Llamreis Ankunft/haus-gafyr.png",
+        "status": "active"
+      },
+      {
+        "id": "house-draig",
+        "name": "Haus Draig",
+        "motto": "",
+        "emblem": "assets/images/houses/Llamreis Ankunft/haus-draig.png",
+        "status": "active"
+      },
+      {
+        "id": "house-cumhail",
+        "name": "Haus Cumhail",
+        "motto": "",
+        "emblem": "",
+        "status": "active"
+      },
+      {
+        "id": "house-diulb",
+        "name": "Haus Diulb",
+        "motto": "",
+        "emblem": "",
+        "status": "active"
+      },
+      {
+        "id": "house-searlait",
+        "name": "Haus Searlait",
+        "motto": "",
+        "emblem": "",
+        "status": "active"
+      }
+    ],
+    "cadetBranches": [
+      {
+        "id": "married-away-ard-conbhron-fionnuala",
+        "name": "Haus Ard Conbhrón",
+        "subtitle": "Wegverheiratete Linie",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-fionnuala-donall",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-ard-conbhron",
+        "emblem": "assets/images/houses/Antike Crannath Clans/haus-ard-conbhron.png",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-ard-conbhron",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "married-away-gafyr-fiodhna",
+        "name": "Haus Gafyr",
+        "subtitle": "Wegverheiratete Linie",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-fiodhna-garym",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-gafyr",
+        "emblem": "assets/images/houses/Llamreis Ankunft/haus-gafyr.png",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-gafyr",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "married-away-draig-blathnaid",
+        "name": "Haus Draig",
+        "subtitle": "Wegverheiratete Linie",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-blathnaid-grugyn",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-draig",
+        "emblem": "assets/images/houses/Llamreis Ankunft/haus-draig.png",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-draig",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "married-away-diulb-eibhlin",
+        "name": "Haus Diulb",
+        "subtitle": "Wegverheiratete Linie",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-eibhlin-searlas",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-diulb",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-diulb",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "married-away-searlait-fiona",
+        "name": "Haus Searlait",
+        "subtitle": "Wegverheiratete Linie",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-fiona-ultan",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-searlait",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-searlait",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "married-away-cumhail-mairin",
+        "name": "Haus Cumhail",
+        "subtitle": "Wegverheiratete Linie",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-mairin-daithin",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-cumhail",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-cumhail",
+        "notes": "",
+        "extensions": {}
+      }
+    ],
+    "timeJumps": [],
+    "lineage": {
+      "founderPartnershipId": "marriage-ahnherr-ahnfrau-talamh",
+      "houseId": "house-talamh",
+      "crestSubtitle": "",
+      "crestEmblemScale": 0.86,
+      "crestFrame": "gold",
+      "crestFrameScale": 1,
+      "timeGap": {
+        "enabled": true,
+        "years": 0,
+        "fromYear": "????",
+        "toYear": "????",
+        "label": "Die Generationen vor Faolan sind nicht einzeln überliefert"
+      },
+      "originHouse": {
+        "enabled": false,
+        "id": "lineage-origin-house",
+        "houseId": "",
+        "name": "Ursprungshaus",
+        "subtitle": "",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "childIds": [],
+        "targetFamilyId": "",
+        "notes": "",
+        "timeGap": {
+          "enabled": false,
+          "years": 0,
+          "fromYear": "",
+          "toYear": "",
+          "label": ""
+        }
+      }
+    },
+    "presentation": {
+      "relationshipColors": {
+        "marriage": "#326c4a",
+        "engagement": "#b88b37",
+        "union": "#8e2724",
+        "affair": "#704485",
+        "concubinage": "#704485",
+        "political": "#9d7d48",
+        "forced": "#c7a974",
+        "biological": "#8e2724",
+        "adoptive": "#2f75a8",
+        "foster": "#2f75a8",
+        "step": "#7eb4d7",
+        "magical": "#704485",
+        "claimed": "#62615e"
+      }
+    },
+    "view": {
+      "focusPersonId": "ahnherr-talamh",
+      "orientation": "vertical",
+      "ancestorDepth": 5,
+      "descendantDepth": 5,
+      "limitGenerations": false,
+      "showSiblings": true
+    },
+    "extensions": {
+      "registryManagedDocumentFieldRevisions": {},
+      "registryManagedHouseProfileFieldRevisions": {},
+      "registryManagedExtensionFieldRevisions": {},
+      "registryManagedViewFieldRevisions": {},
+      "registryManagedLineageFieldRevisions": {},
+      "registryManagedEntitySourceRevision": 0,
+      "sourceRevision": 3,
+      "houseBiographyModule": {
+        "schema": "aleria.house-module",
+        "schemaVersion": 1,
+        "pageTitle": "Haus Ui Talamh",
+        "housePage": true,
+        "image": "../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Antike_Crannath_Clans/Haus_Ui_Talamh/assets/hausmotiv.png",
+        "imageWidth": 38,
+        "imageSquare": false,
+        "imageTall": true,
+        "description": "Die Ui Talamh waren ein antikes Fürstengeschlecht der Crannath-Alben im Gebiet des späteren Celtigerns Wacht. Das Haus besteht heute nicht mehr eigenständig.",
+        "quote": "",
+        "quoteBy": "",
+        "commentSequence": [],
+        "stats": [
+          [
+            "Voller Name",
+            "Haus Ui Talamh"
+          ],
+          [
+            "Rang",
+            "Ard Tiarna (Fürst)"
+          ],
+          [
+            "Grafschaft",
+            "Celtigerns Wacht"
+          ],
+          [
+            "Letztes Oberhaupt",
+            "Murchadh"
+          ],
+          [
+            "Status",
+            "Als eigenständiges Haus erloschen · Zeitpunkt offen"
+          ],
+          [
+            "Ursprung",
+            "Einheimische aus Celtigerns Wacht"
+          ]
+        ],
+        "house": {
+          "crestImage": "../Stammbäume/assets/images/houses/Antike Crannath Clans/haus-ui-talamh.png",
+          "sideWidth": 100,
+          "connectionPortraitHeight": 80,
+          "connectionTextOffset": 0,
+          "biographyTitle": "Über das Haus",
+          "biographyText": "Die Ui Talamh waren ein antikes Fürstengeschlecht der Crannath-Alben im Gebiet des späteren Celtigerns Wacht. Das Haus besteht heute nicht mehr eigenständig.",
+          "abilitiesTitle": "Einfluss und Aufgaben",
+          "abilities": [],
+          "historyTitle": "Geschichte",
+          "historyText": "Folgt …",
+          "worksTitle": "Prägende Ereignisse",
+          "works": [],
+          "extraSections": [
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Werte und Stellung",
+              "text": "Weitere Angaben folgen."
+            }
+          ],
+          "triviaTitle": "Besonderheiten",
+          "trivia": [],
+          "quotesTitle": "Hausmotto",
+          "quotes": [],
+          "connectionsTitle": "Verbündete und Kadettenhäuser",
+          "connections": [],
+          "documentsTitle": "Mehr über das Haus",
+          "documents": [
+            {
+              "icon": "../Stammbäume/assets/images/houses/Antike Crannath Clans/haus-ui-talamh.png",
+              "title": "Haus Ui Talamh · vollständige Hausseite",
+              "text": "Chronik, Besitz, Wappen und Hof mit verlinkten Portraits.",
+              "link": "../Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-ui-talamh"
+            }
+          ],
+          "footer": ""
+        }
+      },
+      "marriagePortraitInventory": "assets/data/source-inventories/marriage-portraits-20261201.json"
+    }
+  }
+}

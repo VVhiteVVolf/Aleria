@@ -1,0 +1,4131 @@
+{
+  "schemaVersion": 1,
+  "familyId": "haus-blach",
+  "revision": 1,
+  "updatedAt": "2026-12-02T04:28:03.358Z",
+  "family": {
+    "schema": "aleria.family-tree",
+    "schemaVersion": 1,
+    "document": {
+      "id": "haus-blach",
+      "title": "Haus Blach O'Aberon",
+      "motto": "",
+      "description": "Altes ritterfürstliches Seefahrer- und Musikerhaus aus Aberon. Aus der Verbindung von Tir an Muirghin und Nic Ríordáin hervorgegangen, sichert es als treuer Vasall der Illewod die südlichen Häfen der Sonnenküste.",
+      "emblem": "assets/images/houses/Sonnenküste/Gersteküste/haus-blach.png",
+      "houseProfile": {
+        "rankId": "knight-prince",
+        "seat": "Aberon",
+        "barony": "Gersteküste",
+        "county": "Sonnenküste",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "haus-illewod",
+        "liegeHouseName": "Haus Illewod O'Aberon",
+        "regionEmblems": {
+          "seat": "",
+          "barony": "assets/images/regions/Cenyr/Sonnenküste/Gersteküste.png",
+          "county": "assets/images/regions/sonnenkueste.png",
+          "kingdom": "assets/images/regions/koenigreich-cenyr.png"
+        }
+      }
+    },
+    "persons": [
+      {
+        "id": "lachlan-tir-an-muirghin",
+        "worldPersonId": "person--haus-blach--lachlan-tir-an-muirghin",
+        "name": "Lachlan Tir an Muirghin",
+        "title": "Gründer und erster Ritterfürst des Hauses Blach",
+        "sex": "male",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "assets/images/portraits/haus-blach/lachlan-tir-an-muirghin.jpg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blach",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "Vereinte Tir an Muirghin und Nic Ríordáin zum späteren Haus Blach.",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "uileann-riordain",
+        "worldPersonId": "person--haus-nic-riordain--uileann-riordain",
+        "name": "Uileann Ríordáin",
+        "title": "Mitgründerin des Hauses Blach",
+        "sex": "female",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "assets/images/portraits/haus-blach/uileann-riordain.jpg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-nic-riordain",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "dirmyg-blach",
+        "worldPersonId": "person--haus-blach--dirmyg-blach",
+        "name": "Dirmyg Blach",
+        "title": "Ritterfürst des Hauses Blach",
+        "sex": "male",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "assets/images/portraits/haus-blach/dirmyg-blach.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blach",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "siobhan-muirghin",
+        "worldPersonId": "person--haus-muirghin--siobhan-muirghin",
+        "name": "Siobhan Muirghin",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-muirghin",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "rhynnon-blach",
+        "worldPersonId": "person--haus-blach--rhynnon-blach",
+        "name": "Rhynnon Blach",
+        "title": "Ritterfürst des Hauses Blach",
+        "sex": "male",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "assets/images/portraits/haus-blach/rhynnon-blach.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blach",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "ceridwen-blach",
+        "worldPersonId": "person--haus-blach--ceridwen-blach",
+        "name": "Ceridwen Blach",
+        "title": "Wegverheiratet an Haus Illewod",
+        "sex": "female",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blach",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "marwe-ghaiscioch",
+        "worldPersonId": "person--haus-ghaiscioch--marwe-ghaiscioch",
+        "name": "Marwe Ghaiscíoch",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-ghaiscioch",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "maldwyn-illewod",
+        "worldPersonId": "person--haus-illewod--maldwyn-illewod",
+        "name": "Maldwyn Illewod",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "assets/images/portraits/haus-illewod/maldwyn-illewod.jpg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-illewod",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "aeron-blach",
+        "worldPersonId": "person--haus-blach--aeron-blach",
+        "name": "Aeron Blach",
+        "title": "Ritterfürst des Hauses Blach bis 1288",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1246",
+        "death": "1288",
+        "portrait": "assets/images/portraits/haus-wyrm/aeron-blach.jpg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blach",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "rheuwen-blach",
+        "worldPersonId": "person--haus-blach--rheuwen-blach",
+        "name": "Rheuwen Blach",
+        "title": "Wegverheiratet an Haus Llwynog",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1250",
+        "death": "1300",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blach",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "jeannae-wyrm",
+        "worldPersonId": "person--haus-wyrm--jeannae-wyrm",
+        "name": "Jeannae Wyrm",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1249",
+        "death": "1704",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-wyrm",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Die auffällige Lebensspanne ist in der Blach- und Wyrm-Quelle gleich überliefert und wird unverändert bewahrt.",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "penkawr-llwynog",
+        "worldPersonId": "person--haus-llwynog--penkawr-llwynog",
+        "name": "Penkawr Llwynog",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1247",
+        "death": "1288",
+        "portrait": "assets/images/portraits/haus-blach/penkawr-llwynog.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-llwynog",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "ehangwen-blach",
+        "worldPersonId": "person--haus-blach--ehangwen-blach",
+        "name": "Ehangwen Blach",
+        "title": "Ritterfürst des Hauses Blach bis 1638",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1598",
+        "death": "1638",
+        "portrait": "assets/images/portraits/haus-blach/ehangwen-blach.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blach",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "angharad-blach",
+        "worldPersonId": "person--haus-blach--angharad-blach",
+        "name": "Angharad Blach",
+        "title": "Wegverheiratet an Haus Créyr",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1607",
+        "death": "1676",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blach",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "fidelma-fiachrach",
+        "worldPersonId": "person--haus-fiachrach--fidelma-fiachrach",
+        "name": "Fidelma Fiachrach",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1600",
+        "death": "1655",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-fiachrach",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "cadwaladr-creyr",
+        "worldPersonId": "person--haus-creyr--cadwaladr-creyr",
+        "name": "Cadwaladr Créyr",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1607",
+        "death": "1687",
+        "portrait": "assets/images/portraits/haus-blach/cadwaladr-creyr.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-creyr",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "gawain-blach",
+        "worldPersonId": "person--haus-blach--gawain-blach",
+        "name": "Gawain Blach",
+        "title": "Ritterfürst des Hauses Blach von 1638 bis 1640",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1619",
+        "death": "1640",
+        "portrait": "assets/images/portraits/haus-illewod/gawain-blach.jpg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blach",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "cadogan-blach",
+        "worldPersonId": "person--haus-blach--cadogan-blach",
+        "name": "Cadogan Blach",
+        "title": "Ritterfürst des Hauses Blach von 1640 bis 1691",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1626",
+        "death": "1691",
+        "portrait": "assets/images/portraits/haus-blach/cadogan-blach.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blach",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "gwyneth-blach",
+        "worldPersonId": "person--haus-blach--gwyneth-blach",
+        "name": "Gwyneth Blach",
+        "title": "Wegverheiratet an Haus Illysywen",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1628",
+        "death": "1677",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blach",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "meredydd-blach",
+        "worldPersonId": "person--haus-blach--meredydd-blach",
+        "name": "Meredydd Blach",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1630",
+        "death": "1712",
+        "portrait": "assets/images/portraits/haus-blach/meredydd-blach.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blach",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "lowri-illewod",
+        "worldPersonId": "person--haus-illewod--lowri-illewod",
+        "name": "Lowri Illewod",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1623",
+        "death": "1668",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-illewod",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "wynndie-gwyvern",
+        "worldPersonId": "person--haus-gwyvern--wynndie-gwyvern",
+        "name": "Wynndie Gwyvern",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1629",
+        "death": "1659",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-gwyvern",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "gogyvwlch-illysywen",
+        "worldPersonId": "person--haus-illysywen--gogyvwlch-illysywen",
+        "name": "Gogyvwlch Illysywen",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1627",
+        "death": "1689",
+        "portrait": "assets/images/portraits/haus-illysywen/gogyvwlch-illysywen.jpg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-illysywen",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "meiriona-morforwyn",
+        "worldPersonId": "person--haus-morforwyn--meiriona-morforwyn",
+        "name": "Meiriona Morforwyn",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1630",
+        "death": "1726",
+        "portrait": "assets/images/portraits/haus-morforwyn/meiriona-morforwyn.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-morforwyn",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              "",
+              ""
+            ]
+          },
+          "registryManagedFieldRevisions": {
+            "portrait": 4
+          }
+        }
+      },
+      {
+        "id": "ifan-blach",
+        "worldPersonId": "person--haus-blach--ifan-blach",
+        "name": "Ifan Blach",
+        "title": "Ritterfürst des Hauses Blach von 1691 bis 1696",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1654",
+        "death": "1696",
+        "portrait": "assets/images/portraits/haus-wylan/ifan-blach.jpg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blach",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "gwenlian-blach",
+        "worldPersonId": "person--haus-blach--gwenlian-blach",
+        "name": "Gwenlian Blach",
+        "title": "Wegverheiratet an Haus Canwyll",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1654",
+        "death": "1729",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blach",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "berwyn-blach",
+        "worldPersonId": "person--haus-blach--berwyn-blach",
+        "name": "Berwyn Blach",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1652",
+        "death": "1720",
+        "portrait": "assets/images/portraits/haus-blach/berwyn-blach.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blach",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "millena-blach",
+        "worldPersonId": "person--haus-blach--millena-blach",
+        "name": "Millena Blach",
+        "title": "Wegverheiratet an Haus Tir Addawol",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1654",
+        "death": "1711",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blach",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "malvina-wylan",
+        "worldPersonId": "person--haus-wylan--malvina-wylan",
+        "name": "Malvina Wylan",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1657",
+        "death": "1700",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-wylan",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "eiddyl-canwyll",
+        "worldPersonId": "person--haus-canwyll--eiddyl-canwyll",
+        "name": "Eiddyl Canwyll",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1652",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-blach/eiddyl-canwyll.jpg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-canwyll",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "eilun-chiffyddlon",
+        "worldPersonId": "person--haus-chiffyddlon--eilun-chiffyddlon",
+        "name": "Eilun Chiffyddlon",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1653",
+        "death": "1700",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-chiffyddlon",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "roderick-tir-addawol",
+        "worldPersonId": "person--haus-tir-addawol--roderick-tir-addawol",
+        "name": "Roderick Tir Addawol",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1654",
+        "death": "1720",
+        "portrait": "assets/images/portraits/haus-blach/roderick-tir-addawol.jpg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-tir-addawol",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "dafydd-blach",
+        "worldPersonId": "person--haus-blach--dafydd-blach",
+        "name": "Dafydd Blach",
+        "title": "Ritterfürst · Oberhaupt des Hauses Blach seit 1696",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1671",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-illewod/dafydd-blach.jpg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blach",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "artura-blach",
+        "worldPersonId": "person--haus-blach--artura-blach",
+        "name": "Artura Blach",
+        "title": "Wegverheiratet an Haus Llwynog",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1677",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-blach/artura-blach.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blach",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "dylan-blach",
+        "worldPersonId": "person--haus-blach--dylan-blach",
+        "name": "Dylan Blach",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1673",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-dienyddiwr/dylan-blach.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blach",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "ossian-blach",
+        "worldPersonId": "person--haus-blach--ossian-blach",
+        "name": "Ossian Blach",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1671",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-blach/ossian-blach.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blach",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "tegin-blach",
+        "worldPersonId": "person--haus-blach--tegin-blach",
+        "name": "Tegin Blach",
+        "title": "Wegverheiratet an Haus Teyrngarch",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1674",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-teyrngarch/tegin-blach.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blach",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "alicyn-blach",
+        "worldPersonId": "person--haus-blach--alicyn-blach",
+        "name": "Alicyn Blach",
+        "title": "Wegverheiratet an Haus Illwath",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1678",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-blach/alicyn-blach.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blach",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "carwyn-illewod",
+        "worldPersonId": "person--haus-illewod--carwyn-illewod",
+        "name": "Carwyn Illewod",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1670",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-illewod/carwyn-illewod.jpg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-illewod",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "eurig-llwynog",
+        "worldPersonId": "person--haus-llwynog--eurig-llwynog",
+        "name": "Eurig Llwynog",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1676",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-blach/eurig-llwynog.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-llwynog",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "quendolin-dienyddiwr",
+        "worldPersonId": "person--haus-dienyddiwr--quendolin-dienyddiwr",
+        "name": "Quendolin Dienyddiwr",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1676",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-dienyddiwr/quendolin-dienyddiwr.jpg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-dienyddiwr",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "heatherlinn-hwyaden",
+        "worldPersonId": "person--haus-hwyaden--heatherlinn-hwyaden",
+        "name": "Heatherlinn Hwyaden",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1674",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-blach/heatherlinn-hwyaden.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-hwyaden",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "edlym-teyrngarch",
+        "worldPersonId": "person--haus-teyrngarch--edlym-teyrngarch",
+        "name": "Edlym Teyrngarch",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1675",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-teyrngarch/edlym-teyrngarch.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-teyrngarch",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "vorath-illwath",
+        "worldPersonId": "person--haus-illwath--vorath-illwath",
+        "name": "Vorath Illwath",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1676",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-blach/vorath-illwath.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-illwath",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "emyrs-blach",
+        "worldPersonId": "person--haus-blach--emyrs-blach",
+        "name": "Emyrs Blach",
+        "title": "Erster Erbe des Hauses Blach",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1692",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-blach/emyrs-blach.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blach",
+        "familyRole": "core",
+        "lineageRole": "mainline",
+        "tags": [],
+        "notes": "Die Hofliste schreibt den Namen einmal Emrys; die ausführliche Hierarchie verwendet Emyrs.",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "betws-blach",
+        "worldPersonId": "person--haus-blach--betws-blach",
+        "name": "Betws Blach",
+        "title": "Wegverheiratet an Haus Tiwna",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1699",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-blach/betws-blach.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blach",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "idwallon-blach",
+        "worldPersonId": "person--haus-blach--idwallon-blach",
+        "name": "Idwallon Blach",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1704",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-wyrm/idwallon-blach.jpg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blach",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Die Blach-Tabelle nennt 1703; die bereits kanonische Wyrm-Gegenakte führt dieselbe Weltperson mit 1704.",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "gwerful-blach",
+        "worldPersonId": "person--haus-blach--gwerful-blach",
+        "name": "Gwerful Blach",
+        "title": "Wegverheiratet an Haus Baedd",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1699",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-blach/gwerful-blach.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blach",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "meurig-blach",
+        "worldPersonId": "person--haus-blach--meurig-blach",
+        "name": "Meurig Blach",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1695",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-dyngwn/meurig-blach.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blach",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "tanwen-blach",
+        "worldPersonId": "person--haus-blach--tanwen-blach",
+        "name": "Tanwen Blach",
+        "title": "Wegverheiratet an Haus Marwolaeth",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1700",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-marwolaeth/tanwen-blach.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blach",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "caitriona-ceardaiocht",
+        "worldPersonId": "person--haus-dal-ceardaiocht--caitriona-ceardaiocht",
+        "name": "Caitriona Ceardaíocht",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1696",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-blach/caitriona-ceardaiocht.jpg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-dal-ceardaiocht",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "morien-tiwna",
+        "worldPersonId": "person--haus-tiwna--morien-tiwna",
+        "name": "Morien Tiwna",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1697",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-blach/morien-tiwna.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-tiwna",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "marve-wyrm",
+        "worldPersonId": "person--haus-wyrm--marve-wyrm",
+        "name": "Marve Wyrm",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1702",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-wyrm/marve-wyrm.jpg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-wyrm",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "arthwr-baedd",
+        "worldPersonId": "person--haus-baedd--arthwr-baedd",
+        "name": "Arthwr Baedd",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1693",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-blach/arthwr-baedd.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-baedd",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "dolena-dyngwn",
+        "worldPersonId": "person--haus-dyngwn--dolena-dyngwn",
+        "name": "Dolena Dyngwn",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1697",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-dyngwn/dolena-dyngwn.jpg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-dyngwn",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "penryn-marwolaeth",
+        "worldPersonId": "person--haus-marwolaeth--penryn-marwolaeth",
+        "name": "Penryn Marwolaeth",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1696",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-marwolaeth/penryn-marwolaeth.jpg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-marwolaeth",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Die Blach-Tabelle schreibt den Namen einmal Penrys; die Marwolaeth-Gegenakte belegt Penryn.",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "prys-blach",
+        "worldPersonId": "person--haus-blach--prys-blach",
+        "name": "Prys Blach",
+        "title": "Zweiter in der Erbfolge",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1721",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-blach/prys-blach.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blach",
+        "familyRole": "core",
+        "lineageRole": "mainline",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "gwyna-blach",
+        "worldPersonId": "person--haus-blach--gwyna-blach",
+        "name": "Gwyna Blach",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1722",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-blach/gwyna-blach.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blach",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "gawl-blach",
+        "worldPersonId": "person--haus-blach--gawl-blach",
+        "name": "Gawl Blach",
+        "title": "Dritter in der Erbfolge",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1727",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-blach/gawl-blach.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blach",
+        "familyRole": "core",
+        "lineageRole": "mainline",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "ailis-ghaiscioch",
+        "worldPersonId": "person--haus-ghaiscioch--ailis-ghaiscioch",
+        "name": "Ailis Ghaiscioch",
+        "title": "Aufgenommenes Mündel Emyrs Blachs",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1727",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-blach/ailis-ghaiscioch.jpg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-ghaiscioch",
+        "familyRole": "ward",
+        "lineageRole": "branch",
+        "tags": [
+          "Aufgenommenes Mündel"
+        ],
+        "notes": "Ailis ist Emyrs’ Mündel und kein leibliches Kind der Blach.",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "caw-blach",
+        "worldPersonId": "person--haus-blach--caw-blach",
+        "name": "Caw Blach",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1723",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-blach/caw-blach.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blach",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "jenita-blach",
+        "worldPersonId": "person--haus-blach--jenita-blach",
+        "name": "Jenita Blach",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1724",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-blach/jenita-blach.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blach",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "afal-blach",
+        "worldPersonId": "person--haus-blach--afal-blach",
+        "name": "Afal Blach",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1722",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-blach/afal-blach.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blach",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "rhian-blach",
+        "worldPersonId": "person--haus-blach--rhian-blach",
+        "name": "Rhian Blach",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1723",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-blach/rhian-blach.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blach",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ]
+        }
+      }
+    ],
+    "partnerships": [
+      {
+        "id": "marriage-lachlan-uileann-blach",
+        "participantIds": [
+          "lachlan-tir-an-muirghin",
+          "uileann-riordain"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-dirmyg-siobhan-blach",
+        "participantIds": [
+          "dirmyg-blach",
+          "siobhan-muirghin"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-rhynnon-marwe-blach",
+        "participantIds": [
+          "rhynnon-blach",
+          "marwe-ghaiscioch"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-maldwyn-ceridwen",
+        "participantIds": [
+          "maldwyn-illewod",
+          "ceridwen-blach"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-jeannae-aeron",
+        "participantIds": [
+          "jeannae-wyrm",
+          "aeron-blach"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-rheuwen-penkawr-blach",
+        "participantIds": [
+          "rheuwen-blach",
+          "penkawr-llwynog"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1288",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-ehangwen-fidelma-blach",
+        "participantIds": [
+          "ehangwen-blach",
+          "fidelma-fiachrach"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1638",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-angharad-cadwaladr-blach",
+        "participantIds": [
+          "angharad-blach",
+          "cadwaladr-creyr"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1676",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-lowri-gawain",
+        "participantIds": [
+          "lowri-illewod",
+          "gawain-blach"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-cadogan-wynndie-blach",
+        "participantIds": [
+          "cadogan-blach",
+          "wynndie-gwyvern"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1659",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-gogyvwlch-gwyneth",
+        "participantIds": [
+          "gogyvwlch-illysywen",
+          "gwyneth-blach"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-meredydd-meiriona-blach",
+        "participantIds": [
+          "meredydd-blach",
+          "meiriona-morforwyn"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1712",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-malvina-ifan",
+        "participantIds": [
+          "malvina-wylan",
+          "ifan-blach"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-gwenlian-eiddyl-blach",
+        "participantIds": [
+          "gwenlian-blach",
+          "eiddyl-canwyll"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1729",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-berwyn-eilun-blach",
+        "participantIds": [
+          "berwyn-blach",
+          "eilun-chiffyddlon"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1700",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-millena-roderick-blach",
+        "participantIds": [
+          "millena-blach",
+          "roderick-tir-addawol"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1711",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-carwyn-dafydd",
+        "participantIds": [
+          "carwyn-illewod",
+          "dafydd-blach"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-artura-eurig-blach",
+        "participantIds": [
+          "artura-blach",
+          "eurig-llwynog"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-quendolin-dylan-dienyddiwr",
+        "participantIds": [
+          "quendolin-dienyddiwr",
+          "dylan-blach"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-ossian-heatherlinn-blach",
+        "participantIds": [
+          "ossian-blach",
+          "heatherlinn-hwyaden"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-edlym-tegin-teyrngarch",
+        "participantIds": [
+          "edlym-teyrngarch",
+          "tegin-blach"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-alicyn-vorath-blach",
+        "participantIds": [
+          "alicyn-blach",
+          "vorath-illwath"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-emyrs-caitriona-blach",
+        "participantIds": [
+          "emyrs-blach",
+          "caitriona-ceardaiocht"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-betws-morien-blach",
+        "participantIds": [
+          "betws-blach",
+          "morien-tiwna"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-marve-idwallon",
+        "participantIds": [
+          "marve-wyrm",
+          "idwallon-blach"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-gwerful-arthwr-blach",
+        "participantIds": [
+          "gwerful-blach",
+          "arthwr-baedd"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-dolena-meurig-dyngwn",
+        "participantIds": [
+          "dolena-dyngwn",
+          "meurig-blach"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-penryn-tanwen-marwolaeth",
+        "participantIds": [
+          "penryn-marwolaeth",
+          "tanwen-blach"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      }
+    ],
+    "parentages": [
+      {
+        "id": "blach-parentage-dirmyg-blach",
+        "childId": "dirmyg-blach",
+        "parentIds": [
+          "lachlan-tir-an-muirghin",
+          "uileann-riordain"
+        ],
+        "partnershipId": "marriage-lachlan-uileann-blach",
+        "type": "claimed",
+        "legitimacy": "unknown",
+        "certainty": "probable",
+        "visibility": "public",
+        "notes": "Zwischen dem Gründerpaar und Dirmyg sind nicht einzeln überlieferte Generationen ausgelassen.",
+        "extensions": {
+          "timeJumpId": "gap-lachlan-to-dirmyg-blach"
+        }
+      },
+      {
+        "id": "blach-parentage-rhynnon-blach",
+        "childId": "rhynnon-blach",
+        "parentIds": [
+          "dirmyg-blach",
+          "siobhan-muirghin"
+        ],
+        "partnershipId": "marriage-dirmyg-siobhan-blach",
+        "type": "claimed",
+        "legitimacy": "unknown",
+        "certainty": "probable",
+        "visibility": "public",
+        "notes": "Rhynnon und Ceridwen beginnen nach einer nicht einzeln überlieferten Generationenfolge.",
+        "extensions": {
+          "timeJumpId": "gap-dirmyg-to-rhynnon-ceridwen-blach"
+        }
+      },
+      {
+        "id": "blach-parentage-ceridwen-blach",
+        "childId": "ceridwen-blach",
+        "parentIds": [
+          "dirmyg-blach",
+          "siobhan-muirghin"
+        ],
+        "partnershipId": "marriage-dirmyg-siobhan-blach",
+        "type": "claimed",
+        "legitimacy": "unknown",
+        "certainty": "probable",
+        "visibility": "public",
+        "notes": "Rhynnon und Ceridwen beginnen nach einer nicht einzeln überlieferten Generationenfolge.",
+        "extensions": {
+          "timeJumpId": "gap-dirmyg-to-rhynnon-ceridwen-blach"
+        }
+      },
+      {
+        "id": "blach-parentage-aeron-blach",
+        "childId": "aeron-blach",
+        "parentIds": [
+          "rhynnon-blach",
+          "marwe-ghaiscioch"
+        ],
+        "partnershipId": "marriage-rhynnon-marwe-blach",
+        "type": "claimed",
+        "legitimacy": "unknown",
+        "certainty": "probable",
+        "visibility": "public",
+        "notes": "Aeron setzt den Rhynnon-Zweig nach ausgelassenen Generationen fort.",
+        "extensions": {
+          "timeJumpId": "gap-rhynnon-ceridwen-to-aeron-rheuwen-blach"
+        }
+      },
+      {
+        "id": "blach-parentage-rheuwen-blach",
+        "childId": "rheuwen-blach",
+        "parentIds": [
+          "maldwyn-illewod",
+          "ceridwen-blach"
+        ],
+        "partnershipId": "marriage-maldwyn-ceridwen",
+        "type": "claimed",
+        "legitimacy": "unknown",
+        "certainty": "probable",
+        "visibility": "public",
+        "notes": "Rheuwen setzt den Ceridwen-Zweig nach ausgelassenen Generationen fort.",
+        "extensions": {
+          "timeJumpId": "gap-rhynnon-ceridwen-to-aeron-rheuwen-blach"
+        }
+      },
+      {
+        "id": "blach-parentage-ehangwen-blach",
+        "childId": "ehangwen-blach",
+        "parentIds": [
+          "jeannae-wyrm",
+          "aeron-blach"
+        ],
+        "partnershipId": "marriage-jeannae-aeron",
+        "type": "claimed",
+        "legitimacy": "unknown",
+        "certainty": "probable",
+        "visibility": "public",
+        "notes": "Ehangwen setzt den Aeron-Zweig nach mehreren Jahrhunderten fort.",
+        "extensions": {
+          "timeJumpId": "gap-aeron-rheuwen-to-ehangwen-angharad-blach"
+        }
+      },
+      {
+        "id": "blach-parentage-angharad-blach",
+        "childId": "angharad-blach",
+        "parentIds": [
+          "rheuwen-blach",
+          "penkawr-llwynog"
+        ],
+        "partnershipId": "marriage-rheuwen-penkawr-blach",
+        "type": "claimed",
+        "legitimacy": "unknown",
+        "certainty": "probable",
+        "visibility": "public",
+        "notes": "Angharad setzt den Rheuwen-Zweig nach mehreren Jahrhunderten fort.",
+        "extensions": {
+          "timeJumpId": "gap-aeron-rheuwen-to-ehangwen-angharad-blach"
+        }
+      },
+      {
+        "id": "blach-parentage-gawain-blach",
+        "childId": "gawain-blach",
+        "parentIds": [
+          "ehangwen-blach",
+          "fidelma-fiachrach"
+        ],
+        "partnershipId": "marriage-ehangwen-fidelma-blach",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "blach-parentage-cadogan-blach",
+        "childId": "cadogan-blach",
+        "parentIds": [
+          "ehangwen-blach",
+          "fidelma-fiachrach"
+        ],
+        "partnershipId": "marriage-ehangwen-fidelma-blach",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "blach-parentage-gwyneth-blach",
+        "childId": "gwyneth-blach",
+        "parentIds": [
+          "ehangwen-blach",
+          "fidelma-fiachrach"
+        ],
+        "partnershipId": "marriage-ehangwen-fidelma-blach",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "blach-parentage-meredydd-blach",
+        "childId": "meredydd-blach",
+        "parentIds": [
+          "ehangwen-blach",
+          "fidelma-fiachrach"
+        ],
+        "partnershipId": "marriage-ehangwen-fidelma-blach",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "blach-parentage-ifan-blach",
+        "childId": "ifan-blach",
+        "parentIds": [
+          "cadogan-blach",
+          "wynndie-gwyvern"
+        ],
+        "partnershipId": "marriage-cadogan-wynndie-blach",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "blach-parentage-gwenlian-blach",
+        "childId": "gwenlian-blach",
+        "parentIds": [
+          "cadogan-blach",
+          "wynndie-gwyvern"
+        ],
+        "partnershipId": "marriage-cadogan-wynndie-blach",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "blach-parentage-berwyn-blach",
+        "childId": "berwyn-blach",
+        "parentIds": [
+          "meredydd-blach",
+          "meiriona-morforwyn"
+        ],
+        "partnershipId": "marriage-meredydd-meiriona-blach",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "blach-parentage-millena-blach",
+        "childId": "millena-blach",
+        "parentIds": [
+          "meredydd-blach",
+          "meiriona-morforwyn"
+        ],
+        "partnershipId": "marriage-meredydd-meiriona-blach",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "blach-parentage-dafydd-blach",
+        "childId": "dafydd-blach",
+        "parentIds": [
+          "malvina-wylan",
+          "ifan-blach"
+        ],
+        "partnershipId": "marriage-malvina-ifan",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "blach-parentage-artura-blach",
+        "childId": "artura-blach",
+        "parentIds": [
+          "malvina-wylan",
+          "ifan-blach"
+        ],
+        "partnershipId": "marriage-malvina-ifan",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "blach-parentage-dylan-blach",
+        "childId": "dylan-blach",
+        "parentIds": [
+          "malvina-wylan",
+          "ifan-blach"
+        ],
+        "partnershipId": "marriage-malvina-ifan",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "blach-parentage-ossian-blach",
+        "childId": "ossian-blach",
+        "parentIds": [
+          "berwyn-blach",
+          "eilun-chiffyddlon"
+        ],
+        "partnershipId": "marriage-berwyn-eilun-blach",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "blach-parentage-tegin-blach",
+        "childId": "tegin-blach",
+        "parentIds": [
+          "berwyn-blach",
+          "eilun-chiffyddlon"
+        ],
+        "partnershipId": "marriage-berwyn-eilun-blach",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "blach-parentage-alicyn-blach",
+        "childId": "alicyn-blach",
+        "parentIds": [
+          "berwyn-blach",
+          "eilun-chiffyddlon"
+        ],
+        "partnershipId": "marriage-berwyn-eilun-blach",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "blach-parentage-emyrs-blach",
+        "childId": "emyrs-blach",
+        "parentIds": [
+          "carwyn-illewod",
+          "dafydd-blach"
+        ],
+        "partnershipId": "marriage-carwyn-dafydd",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "blach-parentage-betws-blach",
+        "childId": "betws-blach",
+        "parentIds": [
+          "carwyn-illewod",
+          "dafydd-blach"
+        ],
+        "partnershipId": "marriage-carwyn-dafydd",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "blach-parentage-idwallon-blach",
+        "childId": "idwallon-blach",
+        "parentIds": [
+          "carwyn-illewod",
+          "dafydd-blach"
+        ],
+        "partnershipId": "marriage-carwyn-dafydd",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "blach-parentage-gwerful-blach",
+        "childId": "gwerful-blach",
+        "parentIds": [
+          "quendolin-dienyddiwr",
+          "dylan-blach"
+        ],
+        "partnershipId": "marriage-quendolin-dylan-dienyddiwr",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "blach-parentage-meurig-blach",
+        "childId": "meurig-blach",
+        "parentIds": [
+          "ossian-blach",
+          "heatherlinn-hwyaden"
+        ],
+        "partnershipId": "marriage-ossian-heatherlinn-blach",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "blach-parentage-tanwen-blach",
+        "childId": "tanwen-blach",
+        "parentIds": [
+          "ossian-blach",
+          "heatherlinn-hwyaden"
+        ],
+        "partnershipId": "marriage-ossian-heatherlinn-blach",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "blach-parentage-prys-blach",
+        "childId": "prys-blach",
+        "parentIds": [
+          "emyrs-blach",
+          "caitriona-ceardaiocht"
+        ],
+        "partnershipId": "marriage-emyrs-caitriona-blach",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "blach-parentage-gwyna-blach",
+        "childId": "gwyna-blach",
+        "parentIds": [
+          "emyrs-blach",
+          "caitriona-ceardaiocht"
+        ],
+        "partnershipId": "marriage-emyrs-caitriona-blach",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "blach-parentage-gawl-blach",
+        "childId": "gawl-blach",
+        "parentIds": [
+          "emyrs-blach",
+          "caitriona-ceardaiocht"
+        ],
+        "partnershipId": "marriage-emyrs-caitriona-blach",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "blach-parentage-foster-ailis-ghaiscioch",
+        "childId": "ailis-ghaiscioch",
+        "parentIds": [
+          "emyrs-blach"
+        ],
+        "partnershipId": "",
+        "type": "foster",
+        "legitimacy": "unknown",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "Ailis Ghaiscioch ist Emyrs’ aufgenommenes Mündel und keine leibliche Blach-Tochter.",
+        "extensions": {}
+      },
+      {
+        "id": "blach-parentage-caw-blach",
+        "childId": "caw-blach",
+        "parentIds": [
+          "marve-wyrm",
+          "idwallon-blach"
+        ],
+        "partnershipId": "marriage-marve-idwallon",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "blach-parentage-jenita-blach",
+        "childId": "jenita-blach",
+        "parentIds": [
+          "marve-wyrm",
+          "idwallon-blach"
+        ],
+        "partnershipId": "marriage-marve-idwallon",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "blach-parentage-afal-blach",
+        "childId": "afal-blach",
+        "parentIds": [
+          "dolena-dyngwn",
+          "meurig-blach"
+        ],
+        "partnershipId": "marriage-dolena-meurig-dyngwn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "blach-parentage-rhian-blach",
+        "childId": "rhian-blach",
+        "parentIds": [
+          "dolena-dyngwn",
+          "meurig-blach"
+        ],
+        "partnershipId": "marriage-dolena-meurig-dyngwn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      }
+    ],
+    "houses": [
+      {
+        "id": "house-blach",
+        "name": "Haus Blach O'Aberon",
+        "motto": "",
+        "emblem": "assets/images/houses/Sonnenküste/Gersteküste/haus-blach.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ]
+        }
+      },
+      {
+        "id": "house-muirghin",
+        "name": "Tir an Muirghin",
+        "motto": "",
+        "emblem": "",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ]
+        }
+      },
+      {
+        "id": "house-nic-riordain",
+        "name": "Nic Ríordáin",
+        "motto": "",
+        "emblem": "assets/images/houses/Sonnenküste/Antike Häuser/haus-nic-riordain.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ]
+        }
+      },
+      {
+        "id": "house-ghaiscioch",
+        "name": "Haus Ghaiscíoch",
+        "motto": "",
+        "emblem": "",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ]
+        }
+      },
+      {
+        "id": "house-illewod",
+        "name": "Haus Illewod O'Aberon",
+        "motto": "",
+        "emblem": "assets/images/houses/Sonnenküste/haus-illewod.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ]
+        }
+      },
+      {
+        "id": "house-wyrm",
+        "name": "Haus Wyrm",
+        "motto": "",
+        "emblem": "assets/images/houses/Llamreis Ankunft/haus-wyrm.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ]
+        }
+      },
+      {
+        "id": "house-llwynog",
+        "name": "Haus Llwynog",
+        "motto": "",
+        "emblem": "assets/images/houses/Sonnenküste/Gersteküste/haus-llwynog.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ]
+        }
+      },
+      {
+        "id": "house-fiachrach",
+        "name": "Haus Fiachrach",
+        "motto": "",
+        "emblem": "",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ]
+        }
+      },
+      {
+        "id": "house-creyr",
+        "name": "Haus Créyr",
+        "motto": "",
+        "emblem": "assets/images/houses/Weidebucht/haus-creyr.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ]
+        }
+      },
+      {
+        "id": "house-gwyvern",
+        "name": "Haus Gwyvern",
+        "motto": "",
+        "emblem": "assets/images/houses/Gwendolyns Ufer/haus-gwyvern.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ]
+        }
+      },
+      {
+        "id": "house-illysywen",
+        "name": "Haus Illysywen",
+        "motto": "",
+        "emblem": "assets/images/houses/Rhonwens Tränen/haus-illysywen.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ]
+        }
+      },
+      {
+        "id": "house-morforwyn",
+        "name": "Haus Morforwyn",
+        "motto": "",
+        "emblem": "assets/images/houses/Sonnenküste/Jungferntal/haus-morforwyn.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ]
+        }
+      },
+      {
+        "id": "house-wylan",
+        "name": "Haus Wylan",
+        "motto": "",
+        "emblem": "assets/images/houses/Weidebucht/haus-wylan.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ]
+        }
+      },
+      {
+        "id": "house-canwyll",
+        "name": "Haus Canwyll",
+        "motto": "",
+        "emblem": "",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ]
+        }
+      },
+      {
+        "id": "house-chiffyddlon",
+        "name": "Haus Chiffyddlon",
+        "motto": "",
+        "emblem": "",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ]
+        }
+      },
+      {
+        "id": "house-tir-addawol",
+        "name": "Haus Tir Addawol",
+        "motto": "",
+        "emblem": "",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ]
+        }
+      },
+      {
+        "id": "house-dienyddiwr",
+        "name": "Haus Dienyddiwr",
+        "motto": "",
+        "emblem": "assets/images/houses/Vortigerns Ruh/Tanwens Flamme/haus-dienyddiwr.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ]
+        }
+      },
+      {
+        "id": "house-hwyaden",
+        "name": "Haus Hwyaden",
+        "motto": "",
+        "emblem": "",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ]
+        }
+      },
+      {
+        "id": "house-teyrngarch",
+        "name": "Haus Teyrngarch",
+        "motto": "",
+        "emblem": "assets/images/houses/Sonnenküste/Gersteküste/haus-teyrngarch.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ]
+        }
+      },
+      {
+        "id": "house-illwath",
+        "name": "Haus Illwath",
+        "motto": "",
+        "emblem": "assets/images/houses/Sonnenküste/Löwenberg/haus-illwath.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ]
+        }
+      },
+      {
+        "id": "house-dal-ceardaiocht",
+        "name": "Clan Dál’Ceardaíocht",
+        "motto": "",
+        "emblem": "",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ]
+        }
+      },
+      {
+        "id": "house-tiwna",
+        "name": "Haus Tiwna",
+        "motto": "",
+        "emblem": "",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ]
+        }
+      },
+      {
+        "id": "house-baedd",
+        "name": "Haus Baedd",
+        "motto": "",
+        "emblem": "",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ]
+        }
+      },
+      {
+        "id": "house-dyngwn",
+        "name": "Haus Dyngwn",
+        "motto": "",
+        "emblem": "assets/images/houses/Vortigerns Ruh/Tanwens Flamme/haus-dyngwn.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ]
+        }
+      },
+      {
+        "id": "house-marwolaeth",
+        "name": "Haus Marwolaeth",
+        "motto": "",
+        "emblem": "assets/images/houses/Vortigerns Ruh/Tanwens Flamme/haus-marwolaeth.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ]
+        }
+      }
+    ],
+    "cadetBranches": [
+      {
+        "id": "married-away-ceridwen-blach-illewod",
+        "name": "Haus Illewod",
+        "subtitle": "Wegverheiratet an Haus Illewod",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-maldwyn-ceridwen",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-illewod",
+        "emblem": "assets/images/houses/Sonnenküste/haus-illewod.png",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-illewod",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "married-away-rheuwen-blach-llwynog",
+        "name": "Haus Llwynog",
+        "subtitle": "Wegverheiratet an Haus Llwynog",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-rheuwen-penkawr-blach",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-llwynog",
+        "emblem": "assets/images/houses/Sonnenküste/Gersteküste/haus-llwynog.png",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-llwynog",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "married-away-angharad-blach-creyr",
+        "name": "Haus Créyr",
+        "subtitle": "Wegverheiratet an Haus Créyr",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-angharad-cadwaladr-blach",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-creyr",
+        "emblem": "assets/images/houses/Weidebucht/haus-creyr.png",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-creyr",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "married-away-gwyneth-blach-illysywen",
+        "name": "Haus Illysywen",
+        "subtitle": "Wegverheiratet an Haus Illysywen",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-gogyvwlch-gwyneth",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-illysywen",
+        "emblem": "assets/images/houses/Rhonwens Tränen/haus-illysywen.png",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-illysywen",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "married-away-gwenlian-blach-canwyll",
+        "name": "Haus Canwyll",
+        "subtitle": "Wegverheiratet an Haus Canwyll",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-gwenlian-eiddyl-blach",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-canwyll",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-canwyll",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "married-away-millena-blach-tir-addawol",
+        "name": "Haus Tir Addawol",
+        "subtitle": "Wegverheiratet an Haus Tir Addawol",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-millena-roderick-blach",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-tir-addawol",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-tir-addawol",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "married-away-artura-blach-llwynog",
+        "name": "Haus Llwynog",
+        "subtitle": "Wegverheiratet an Haus Llwynog",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-artura-eurig-blach",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-llwynog",
+        "emblem": "assets/images/houses/Sonnenküste/Gersteküste/haus-llwynog.png",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-llwynog",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "married-away-tegin-blach-teyrngarch",
+        "name": "Haus Teyrngarch",
+        "subtitle": "Wegverheiratet an Haus Teyrngarch",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-edlym-tegin-teyrngarch",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-teyrngarch",
+        "emblem": "assets/images/houses/Sonnenküste/Gersteküste/haus-teyrngarch.png",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-teyrngarch",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "married-away-alicyn-blach-illwath",
+        "name": "Haus Illwath",
+        "subtitle": "Wegverheiratet an Haus Illwath",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-alicyn-vorath-blach",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-illwath",
+        "emblem": "assets/images/houses/Sonnenküste/Löwenberg/haus-illwath.png",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-illwath",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "married-away-betws-blach-tiwna",
+        "name": "Haus Tiwna",
+        "subtitle": "Wegverheiratet an Haus Tiwna",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-betws-morien-blach",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-tiwna",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-tiwna",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "married-away-gwerful-blach-baedd",
+        "name": "Haus Baedd",
+        "subtitle": "Wegverheiratet an Haus Baedd",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-gwerful-arthwr-blach",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-baedd",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-baedd",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "married-away-tanwen-blach-marwolaeth",
+        "name": "Haus Marwolaeth",
+        "subtitle": "Wegverheiratet an Haus Marwolaeth",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-penryn-tanwen-marwolaeth",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-marwolaeth",
+        "emblem": "assets/images/houses/Vortigerns Ruh/Tanwens Flamme/haus-marwolaeth.png",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-marwolaeth",
+        "notes": "",
+        "extensions": {}
+      }
+    ],
+    "timeJumps": [
+      {
+        "id": "gap-lachlan-to-dirmyg-blach",
+        "parentPartnershipId": "marriage-lachlan-uileann-blach",
+        "sharedParentPartnershipIds": [],
+        "parentPersonId": "",
+        "childIds": [
+          "dirmyg-blach"
+        ],
+        "years": 0,
+        "fromYear": "????",
+        "toYear": "????",
+        "label": "Nicht einzeln überlieferte Generationen",
+        "notes": "Erster absoluter Generationentrenner ausschließlich unter dem Blach-Hauswappen.",
+        "extensions": {}
+      },
+      {
+        "id": "gap-dirmyg-to-rhynnon-ceridwen-blach",
+        "parentPartnershipId": "marriage-dirmyg-siobhan-blach",
+        "sharedParentPartnershipIds": [],
+        "parentPersonId": "",
+        "childIds": [
+          "rhynnon-blach",
+          "ceridwen-blach"
+        ],
+        "years": 0,
+        "fromYear": "????",
+        "toYear": "????",
+        "label": "Nicht einzeln überlieferte Generationen",
+        "notes": "Zweiter absoluter Generationentrenner unter Dirmyg und Siobhan; kein Personen- oder Hausknoten steht parallel.",
+        "extensions": {}
+      },
+      {
+        "id": "gap-rhynnon-ceridwen-to-aeron-rheuwen-blach",
+        "parentPartnershipId": "marriage-rhynnon-marwe-blach",
+        "sharedParentPartnershipIds": [
+          "marriage-maldwyn-ceridwen"
+        ],
+        "parentPersonId": "",
+        "childIds": [
+          "aeron-blach",
+          "rheuwen-blach"
+        ],
+        "years": 0,
+        "fromYear": "????",
+        "toYear": "1246",
+        "label": "Nicht einzeln überlieferte Generationen beider Zweige",
+        "notes": "Ein einziger globaler Trenner führt die Paarungen Rhynnon/Marwe und Ceridwen/Maldwyn seriell zur nächsten belegten Generation; die fachlichen Abstammungen bleiben getrennt.",
+        "extensions": {}
+      },
+      {
+        "id": "gap-aeron-rheuwen-to-ehangwen-angharad-blach",
+        "parentPartnershipId": "marriage-jeannae-aeron",
+        "sharedParentPartnershipIds": [
+          "marriage-rheuwen-penkawr-blach"
+        ],
+        "parentPersonId": "",
+        "childIds": [
+          "ehangwen-blach",
+          "angharad-blach"
+        ],
+        "years": 298,
+        "fromYear": "1300",
+        "toYear": "1598",
+        "label": "Nicht einzeln überlieferte Generationen beider Zweige",
+        "notes": "Ein einziger globaler Trenner verbindet beide alten Zweige mit der ab 1598 wieder belegten Generation; kein paralleler Zeitsprung wird erzeugt.",
+        "extensions": {}
+      }
+    ],
+    "lineage": {
+      "founderPartnershipId": "marriage-lachlan-uileann-blach",
+      "houseId": "house-blach",
+      "crestSubtitle": "Ritterfürstliches Seefahrer- und Musikerhaus aus Aberon",
+      "crestEmblemScale": 0.86,
+      "crestFrame": "gold",
+      "crestFrameScale": 1,
+      "timeGap": {
+        "enabled": false,
+        "years": 0,
+        "fromYear": "",
+        "toYear": "",
+        "label": ""
+      },
+      "originHouse": {
+        "enabled": false,
+        "id": "lineage-origin-house",
+        "houseId": "",
+        "name": "Ursprungshaus",
+        "subtitle": "",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "childIds": [],
+        "targetFamilyId": "",
+        "notes": "",
+        "timeGap": {
+          "enabled": false,
+          "years": 0,
+          "fromYear": "",
+          "toYear": "",
+          "label": ""
+        }
+      }
+    },
+    "presentation": {
+      "relationshipColors": {
+        "marriage": "#326c4a",
+        "engagement": "#b88b37",
+        "union": "#8e2724",
+        "affair": "#704485",
+        "concubinage": "#704485",
+        "political": "#9d7d48",
+        "forced": "#c7a974",
+        "biological": "#8e2724",
+        "adoptive": "#2f75a8",
+        "foster": "#2f75a8",
+        "step": "#7eb4d7",
+        "magical": "#704485",
+        "claimed": "#62615e"
+      }
+    },
+    "view": {
+      "focusPersonId": "lachlan-tir-an-muirghin",
+      "orientation": "vertical",
+      "ancestorDepth": 28,
+      "descendantDepth": 28,
+      "limitGenerations": false,
+      "showSiblings": true
+    },
+    "extensions": {
+      "blankFamily": false,
+      "sourceRevision": 4,
+      "sourceModule": "Haus Blach O'Aberon (bereitgestellte Altdaten)",
+      "sourceNote": "Personen, Lebensdaten, Ehen, Amtsfolge und Porträts folgen der bereitgestellten Blach-Tabelle. Die Vereinigung von Tir an Muirghin und Nic Ríordáin bildet das Gründerpaar vor dem Blach-Wappen. Vier Punktreihen werden als vier strikt serielle, niemals parallele Generationentrenner geführt. Bei den zwei alten Doppelzweigen speist jeweils ein einziger globaler Trenner beide Paarungen, während die fachlichen Abstammungen getrennt bleiben. Ceridwen, Rheuwen, Angharad, Gwyneth, Gwenlian, Millena, Artura, Tegin, Alicyn, Betws, Gwerful und Tanwen besitzen direkte Wegverheiratet-Knoten zu ihren Zielhäusern. Betws wird nach ihrem eindeutigen Quellporträt als Blach-Tochter geführt; ihre Ehe mit Morien beendet ihren Herkunftszweig am Zielknoten Haus Tiwna. Ailis Ghaiscioch ist als aufgenommenes Mündel Emyrs’ mit Mündelrahmen und ausschließlich einer Pflegebeziehung erfasst. Geteilte Weltpersonen, Partnerschaften und Porträts mit Illewod, Wyrm, Illysywen, Wylan, Dienyddiwr, Teyrngarch, Dyngwn und Marwolaeth verwenden dieselben technischen IDs. Caitrionas Herkunftshaus verwendet nun durchgängig die kanonische Kennung des Clans Dál’Ceardaíocht. Nachkommen werden nur auf der fortgeführten Seite dargestellt: Gwyneth/Gogyvwlch, Tegin/Edlym und Tanwen/Penryn ausschließlich in den Zielhäusern; Ifan/Malvina, Dafydd/Carwyn, Dylan/Quendolin, Idwallon/Marve und Meurig/Dolena ausschließlich hier. Die Varianten Jeanae/Jeannae, Penrys/Penryn und Emyrs/Emrys wurden zugunsten bestehender Gegenakten beziehungsweise der ausführlichen Hierarchie normalisiert. Idwallons bereits kanonisches Geburtsjahr 1704 aus der Wyrm-Akte bleibt trotz der Blach-Angabe 1703 stabil. Wiederholte schwarze Standardsilhouetten wurden nicht als individuelle Porträts importiert.",
+      "registryTombstones": {
+        "houses": [
+          "house-ceardaiocht"
+        ]
+      },
+      "registryManagedExtensionFields": [
+        "sourceNote"
+      ],
+      "registryManagedHouseProfileFields": [
+        "rankId",
+        "seat",
+        "barony",
+        "county",
+        "kingdom",
+        "liegeHouseId",
+        "liegeHouseName",
+        "regionEmblems"
+      ],
+      "registryManagedRecordFields": [
+        "folderPath"
+      ],
+      "chartViewport": {
+        "initialPosition": "focus",
+        "initialScale": 0.42
+      },
+      "registryManagedDocumentFieldRevisions": {},
+      "registryManagedHouseProfileFieldRevisions": {
+        "rankId": 2,
+        "seat": 2,
+        "barony": 2,
+        "county": 2,
+        "kingdom": 2,
+        "liegeHouseId": 2,
+        "liegeHouseName": 2,
+        "regionEmblems": 2
+      },
+      "registryManagedExtensionFieldRevisions": {
+        "sourceNote": 2
+      },
+      "registryManagedViewFieldRevisions": {},
+      "registryManagedLineageFieldRevisions": {},
+      "registryManagedEntitySourceRevision": 2,
+      "houseBiographyModule": {
+        "schema": "aleria.house-module",
+        "schemaVersion": 1,
+        "pageTitle": "Haus Blach O'Aberon",
+        "housePage": true,
+        "image": "../Familien Häuser und Clans/Estryll/Cenyr/Sonnenkueste/Gerstekueste/Haus_Blach/assets/hausdarstellung-original.png",
+        "imageWidth": 38,
+        "imageSquare": false,
+        "imageTall": true,
+        "description": "Haus Blach ist ein altes Ritterfürstenhaus von Aberon und ein wichtiger Vasall der Illewod. Die Familie ist eng mit den südlichen Küsten und Häfen der Sonnenküste verbunden. Seefahrt, Fischfang, Schiffbau und Musik prägen ihr Selbstverständnis. Dafydd Blach führt das Haus seit 1696; Emyrs, Prys und Gawl stehen in der überlieferten Erbfolge.",
+        "quote": "",
+        "quoteBy": "",
+        "commentSequence": [],
+        "stats": [
+          [
+            "Voller Name",
+            "Haus Blach O'Aberon"
+          ],
+          [
+            "Rang",
+            "Ritterfürst"
+          ],
+          [
+            "Stammsitz",
+            "Aberon"
+          ],
+          [
+            "Grafschaft",
+            "Sonnenküste"
+          ],
+          [
+            "Oberhaupt",
+            "Dafydd Blach"
+          ],
+          [
+            "Erbe",
+            "Emyrs Blach"
+          ],
+          [
+            "Lehnsherr",
+            "Haus Illewod O'Aberon"
+          ],
+          [
+            "Ursprung",
+            "Tir An Muirghin und Nic Ríordáin · Lachlan und Uileann"
+          ]
+        ],
+        "house": {
+          "crestImage": "../Stammbäume/assets/images/houses/Sonnenküste/Gersteküste/haus-blach.png",
+          "sideWidth": 100,
+          "connectionPortraitHeight": 80,
+          "connectionTextOffset": 0,
+          "biographyTitle": "Über das Haus",
+          "biographyText": "Haus Blach ist ein altes Ritterfürstenhaus von Aberon und ein wichtiger Vasall der Illewod. Die Familie ist eng mit den südlichen Küsten und Häfen der Sonnenküste verbunden. Seefahrt, Fischfang, Schiffbau und Musik prägen ihr Selbstverständnis. Dafydd Blach führt das Haus seit 1696; Emyrs, Prys und Gawl stehen in der überlieferten Erbfolge.",
+          "abilitiesTitle": "Einfluss und Aufgaben",
+          "abilities": [],
+          "historyTitle": "Herkunft und Geschichte",
+          "historyText": "Lachlan Tir an Muirghin und Uileann Ríordáin begründeten den Zweig, der die Herkunft aus zwei alten Crannath-Geschlechtern vereint. Nach der bestehenden Landesgeschichte gründeten die Blach Aberon. Sie unterstützten die Illewod nach der Befreiung der Sonnenküste von den Norrnaigh und halfen, deren gräfliche Herrschaft zu festigen.\n\nMit dem Ausbau der Stadt wuchsen ihre Aufgaben an den Häfen und Küsten. Die maritime Erfahrung der Tir An Muirghin verband sich mit dem musikalischen Erbe der Nic Ríordáin. Diese beiden Wurzeln bewahrte das Haus auch unter der späteren cenyrischen Ordnung.",
+          "worksTitle": "Prägende Ereignisse",
+          "works": [],
+          "extraSections": [
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Werte und Stellung",
+              "text": "Treue zum Grafenhaus, Bodenständigkeit und Gemeinschaft stehen im Mittelpunkt. Die Familie betrachtet den Schutz von Häfen, Küsten und Handelswegen als Pflicht. Tapferkeit und Geschick sollen auf See ebenso gelten wie an Land. Der praktische Dienst verbindet sich mit dem Wunsch, Kultur und Bräuche der Vorfahren weiterzugeben."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Traditionen und Hausleben",
+              "text": "Bardenlieder, Poesie und Geschichten von Seeleuten begleiten Feste und Gedenktage. Die ältere Überlieferung nennt Aviron als Bardenstadt, in die der Nachwuchs zur Ausbildung geschickt wird. Seemannskunde, Fischerei und Navigation gehören ebenso zum Hausleben. Schuppenpanzer und karierte Röcke erinnern an das maritime und Crannath-Erbe."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Besitz und Lebensgrundlage",
+              "text": "Südliche Küstengebiete, Häfen, Fischereisiedlungen und Werften bilden die wirtschaftliche Grundlage. Der Schiffbau und die Reparatur von Schiffen ergänzen die Ausfuhr von Fisch und den Handel über See. Die Zusammenarbeit mit der Schiffsbauergilde stärkt die handwerklichen Verbindungen."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Kultur und Glaube",
+              "text": "Die Blach gehören der Alerischen Kirche an. Besondere Hauspatrone sind nicht genannt. Musik und Seemannslieder bewahren Erinnerungen an Arbeit, Gefahr und Heimat; das Meer bleibt der Mittelpunkt des alltäglichen und kulturellen Lebens."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Verbindungen",
+              "text": "Die Illewod sind der unmittelbare Lehnsherr. Beide Häuser verbindet die Geschichte Aberons und der Neuordnung der Sonnenküste. Eine konkrete gegenwärtige Hausfehde ist in der übernommenen Überlieferung nicht benannt."
+            }
+          ],
+          "triviaTitle": "Besonderheiten",
+          "trivia": [],
+          "quotesTitle": "Hausmotto",
+          "quotes": [],
+          "connectionsTitle": "Verbündete und Kadettenhäuser",
+          "connections": [],
+          "documentsTitle": "Mehr über das Haus",
+          "documents": [
+            {
+              "icon": "../Stammbäume/assets/images/houses/Sonnenküste/Gersteküste/haus-blach.png",
+              "title": "Haus Blach O'Aberon · vollständige Hausseite",
+              "text": "Chronik, Besitz, Wappen und Hof mit verlinkten Portraits.",
+              "link": "../Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-blach"
+            }
+          ],
+          "footer": ""
+        }
+      },
+      "marriagePortraitInventory": "assets/data/source-inventories/marriage-portraits-20261201.json"
+    }
+  }
+}

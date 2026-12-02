@@ -1,0 +1,1124 @@
+{
+  "schemaVersion": 1,
+  "familyId": "haus-selfaen",
+  "revision": 1,
+  "updatedAt": "2026-12-02T04:28:03.358Z",
+  "family": {
+    "schema": "aleria.family-tree",
+    "schemaVersion": 1,
+    "document": {
+      "id": "haus-selfaen",
+      "title": "Familie Sêlfaen",
+      "motto": "",
+      "description": "Bürgerliche Metallhandwerkerfamilie in Gwynthor im Dienst der Eneiniog. Sie fertigt und repariert kirchliche Geräte und stellt Waffen und Harnische für Kleriker im Waffendienst her.",
+      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Selfaen.png",
+      "houseProfile": {
+        "rankId": "commoner",
+        "seat": "Gwynthor",
+        "barony": "Llamreis Ankunft",
+        "county": "Celtigerns Wacht",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "house-eneiniog",
+        "liegeHouseName": "Haus Eneiniog",
+        "regionEmblems": {
+          "seat": "",
+          "barony": "",
+          "county": "",
+          "kingdom": ""
+        }
+      }
+    },
+    "persons": [
+      {
+        "id": "haus-selfaen-gruender",
+        "worldPersonId": "person--haus-selfaen--haus-selfaen-gruender",
+        "name": "Unbekannter Gründer",
+        "title": "Gründer des Hauses",
+        "sex": "male",
+        "status": "dead",
+        "birth": "",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-selfaen",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Gründerfamilie"
+        ],
+        "notes": "Historische Gründerfigur vor dem Überlieferungssprung; Name und genaue Lebensdaten sind noch nicht belegt.",
+        "extensions": {
+          "portraitIntentionallyAbsent": true
+        }
+      },
+      {
+        "id": "haus-selfaen-gruenderin",
+        "worldPersonId": "person--haus-selfaen--haus-selfaen-gruenderin",
+        "name": "Unbekannte Gründerin",
+        "title": "Gründerin des Hauses",
+        "sex": "female",
+        "status": "dead",
+        "birth": "",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-selfaen",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [
+          "Gründerfamilie"
+        ],
+        "notes": "Historische Gründerfigur vor dem Überlieferungssprung; Name und genaue Lebensdaten sind noch nicht belegt.",
+        "extensions": {
+          "portraitIntentionallyAbsent": true
+        }
+      },
+      {
+        "id": "eurddan-selfaen",
+        "worldPersonId": "person--haus-selfaen--eurddan-selfaen",
+        "name": "Eurddan Sêlfaen",
+        "title": "Früher Siegelgießer",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1640",
+        "death": "1714",
+        "portrait": "assets/images/portraits/haus-selfaen/eurddan-selfaen-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-selfaen",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Die älteste namentlich überlieferte Generation beginnt mit Eurddan. Als Siegelgießer fertigte er schlichte Matrizen und Weihezeichen für die Eneiniog. Seine Söhne Gwyndren und Aelthun setzten die Werkstattarbeit fort.",
+        "extensions": {}
+      },
+      {
+        "id": "gwyndren-selfaen",
+        "worldPersonId": "person--haus-selfaen--gwyndren-selfaen",
+        "name": "Gwyndren Sêlfaen",
+        "title": "Sakralfeinschmied · verstorben",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1672",
+        "death": "1736",
+        "portrait": "assets/images/portraits/haus-selfaen/gwyndren-selfaen-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-selfaen",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Eurddans ältester Sohn fertigte Kelche und Reliquienfassungen. Er brachte seinen Kindern bei, alte Werkstücke zuerst auf Schäden zu prüfen und die brauchbaren Teile weiterzuverwenden.",
+        "extensions": {}
+      },
+      {
+        "id": "maredwen-selfaen",
+        "worldPersonId": "person--haus-selfaen--maredwen-selfaen",
+        "name": "Maredwen Sêlfaen",
+        "title": "Wegverheiratete Tochter Eurddans · verstorben",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1676",
+        "death": "1733",
+        "portrait": "assets/images/portraits/haus-selfaen/maredwen-selfaen-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-selfaen",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "Maredwen war die Schwester Gwyndrens und Aelthuns. Sie heiratete aus der Familie fort. Name und Herkunftshaus ihres Mannes sind offen.",
+        "extensions": {}
+      },
+      {
+        "id": "aelthun-selfaen",
+        "worldPersonId": "person--haus-selfaen--aelthun-selfaen",
+        "name": "Aelthun Sêlfaen",
+        "title": "Harnischmeister · verstorben",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1679",
+        "death": "1734",
+        "portrait": "assets/images/portraits/haus-selfaen/aelthun-selfaen-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-selfaen",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Eurddans jüngerer Sohn passte Waffen und Harnische für Kleriker im Waffendienst an. Seine Söhne Eirfyd und Morys übernahmen Aufgaben in der Werkstatt.",
+        "extensions": {}
+      },
+      {
+        "id": "maelion-selfaen",
+        "worldPersonId": "person--haus-selfaen--maelion-selfaen",
+        "name": "Maelion Sêlfaen",
+        "title": "Werkstattleitung · Reliquienfassungen",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1700",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-selfaen/maelion-selfaen-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-selfaen",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "Der älteste Sohn Gwyndrens führt die Werkstatt und spricht Aufträge mit den Eneiniog ab. Er nimmt Maß an alten Fassungen und entscheidet mit dem Auftraggeber, welche Teile erneuert werden müssen.",
+        "extensions": {}
+      },
+      {
+        "id": "ceridwen-selfaen",
+        "worldPersonId": "person--haus-selfaen--ceridwen-selfaen",
+        "name": "Ceridwen Sêlfaen",
+        "title": "Wegverheiratete Schwester Maelions",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1703",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-selfaen/ceridwen-selfaen-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-selfaen",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "Gwyndrens Tochter heiratete aus der Familie fort. Name und Herkunftshaus ihres Mannes sind offen.",
+        "extensions": {}
+      },
+      {
+        "id": "iorwerin-selfaen",
+        "worldPersonId": "person--haus-selfaen--iorwerin-selfaen",
+        "name": "Iorwerin Sêlfaen",
+        "title": "Werkstattmeister · Waffen und Harnische",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1706",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-selfaen/iorwerin-selfaen-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-selfaen",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Iorwerin bearbeitet Aufträge für Kleriker im Waffendienst. Anproben hält er knapp und gründlich. Seine Tochter Olwedd wächst im Familienhaushalt auf.",
+        "extensions": {}
+      },
+      {
+        "id": "eurig-selfaen",
+        "worldPersonId": "person--haus-selfaen--eurig-selfaen",
+        "name": "Eurig Sêlfaen",
+        "title": "Instandsetzung liturgischer Geräte",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1710",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-selfaen/eurig-selfaen-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-selfaen",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Der jüngste Sohn Gwyndrens arbeitet vor allem an beschädigten Leuchtern, Kelchen und anderen liturgischen Geräten. Er hält alte Verbindungen instand, wenn das Stück dadurch weiter im Gebrauch bleiben kann. Er ist unverheiratet.",
+        "extensions": {}
+      },
+      {
+        "id": "eirfyd-selfaen",
+        "worldPersonId": "person--haus-selfaen--eirfyd-selfaen",
+        "name": "Eirfyd Sêlfaen",
+        "title": "Lieferungen · Bücher und Abnahmen",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1709",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-selfaen/eirfyd-selfaen-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-selfaen",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Aelthuns ältester Sohn nimmt Aufträge, Materiallieferungen und zurückgebrachte Werkstücke entgegen. Er vermerkt die Abnahmen und hält Rückfragen für die Werkstatt fest.",
+        "extensions": {}
+      },
+      {
+        "id": "morys-selfaen",
+        "worldPersonId": "person--haus-selfaen--morys-selfaen",
+        "name": "Morys Sêlfaen",
+        "title": "Feinschmied · Siegel und Weihezeichen",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1713",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-selfaen/morys-selfaen-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-selfaen",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Der jüngere Sohn Aelthuns fertigt Siegel und Weihezeichen. Er prüft Abdrücke, bevor er ein Siegel zur Abnahme bringt. Er ist unverheiratet.",
+        "extensions": {}
+      },
+      {
+        "id": "rhunella-selfaen",
+        "worldPersonId": "person--haus-selfaen--rhunella-selfaen",
+        "name": "Rhunella Sêlfaen",
+        "title": "Älteste Tochter Maelions",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1728",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-selfaen/rhunella-selfaen-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-selfaen",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Rhunella hört aufmerksam zu, wenn ältere Verwandte die Herkunft eines Stücks besprechen. Sie wächst mit Gwenlir und Cynfor auf und hat keinen Werkstattposten.",
+        "extensions": {}
+      },
+      {
+        "id": "gwenlir-selfaen",
+        "worldPersonId": "person--haus-selfaen--gwenlir-selfaen",
+        "name": "Gwenlir Sêlfaen",
+        "title": "Jüngere Tochter Maelions",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1732",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-selfaen/gwenlir-selfaen-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-selfaen",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Gwenlir kennt die Wege zwischen Wohnraum und Werkstatttür. Sie wartet gern bei Rhunella, wenn nach Feierabend noch jemand eine Geschichte erzählt.",
+        "extensions": {}
+      },
+      {
+        "id": "cynfor-selfaen",
+        "worldPersonId": "person--haus-selfaen--cynfor-selfaen",
+        "name": "Cynfor Sêlfaen",
+        "title": "Jüngstes Kind Maelions",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1735",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-selfaen/cynfor-selfaen-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-selfaen",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Cynfor ist Maelions jüngstes Kind. In der Werkstatt bleibt er bei den Erwachsenen und hält sich von der Esse fern.",
+        "extensions": {}
+      },
+      {
+        "id": "olwedd-selfaen",
+        "worldPersonId": "person--haus-selfaen--olwedd-selfaen",
+        "name": "Olwedd Sêlfaen",
+        "title": "Tochter Iorwerins",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1734",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-selfaen/olwedd-selfaen-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-selfaen",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Olwedd ist Iorwerins einziges Kind. Sie spielt oft mit ihren Vettern und Cousinen und lebt im Haushalt ihrer Eltern.",
+        "extensions": {}
+      },
+      {
+        "id": "eurddan-selfaen-spouse",
+        "worldPersonId": "person--family-tree--eurddan-selfaen-spouse",
+        "name": "Unbekannte Ehefrau",
+        "title": "Eheperson · nicht namentlich überliefert",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Herkunft und Lebensdaten sind offen.",
+        "extensions": {
+          "portraitIntentionallyAbsent": true
+        }
+      },
+      {
+        "id": "gwyndren-selfaen-spouse",
+        "worldPersonId": "person--family-tree--gwyndren-selfaen-spouse",
+        "name": "Unbekannte Ehefrau",
+        "title": "Eheperson · nicht namentlich überliefert",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Herkunft und Lebensdaten sind offen.",
+        "extensions": {
+          "portraitIntentionallyAbsent": true
+        }
+      },
+      {
+        "id": "maredwen-selfaen-spouse",
+        "worldPersonId": "person--family-tree--maredwen-selfaen-spouse",
+        "name": "Unbekannter Ehemann",
+        "title": "Eheperson · nicht namentlich überliefert",
+        "sex": "male",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Herkunft und Lebensdaten sind offen.",
+        "extensions": {
+          "portraitIntentionallyAbsent": true
+        }
+      },
+      {
+        "id": "aelthun-selfaen-spouse",
+        "worldPersonId": "person--family-tree--aelthun-selfaen-spouse",
+        "name": "Unbekannte Ehefrau",
+        "title": "Eheperson · nicht namentlich überliefert",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Herkunft und Lebensdaten sind offen.",
+        "extensions": {
+          "portraitIntentionallyAbsent": true
+        }
+      },
+      {
+        "id": "maelion-selfaen-spouse",
+        "worldPersonId": "person--family-tree--maelion-selfaen-spouse",
+        "name": "Unbekannte Ehefrau",
+        "title": "Eheperson · nicht namentlich überliefert",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Herkunft und Lebensdaten sind offen.",
+        "extensions": {
+          "portraitIntentionallyAbsent": true
+        }
+      },
+      {
+        "id": "ceridwen-selfaen-spouse",
+        "worldPersonId": "person--family-tree--ceridwen-selfaen-spouse",
+        "name": "Unbekannter Ehemann",
+        "title": "Eheperson · nicht namentlich überliefert",
+        "sex": "male",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Herkunft und Lebensdaten sind offen.",
+        "extensions": {
+          "portraitIntentionallyAbsent": true
+        }
+      },
+      {
+        "id": "iorwerin-selfaen-spouse",
+        "worldPersonId": "person--family-tree--iorwerin-selfaen-spouse",
+        "name": "Unbekannte Ehefrau",
+        "title": "Eheperson · nicht namentlich überliefert",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Herkunft und Lebensdaten sind offen.",
+        "extensions": {
+          "portraitIntentionallyAbsent": true
+        }
+      },
+      {
+        "id": "eirfyd-selfaen-spouse",
+        "worldPersonId": "person--family-tree--eirfyd-selfaen-spouse",
+        "name": "Unbekannte Ehefrau",
+        "title": "Eheperson · nicht namentlich überliefert",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Herkunft und Lebensdaten sind offen.",
+        "extensions": {
+          "portraitIntentionallyAbsent": true
+        }
+      }
+    ],
+    "partnerships": [
+      {
+        "id": "marriage-haus-selfaen-founders",
+        "participantIds": [
+          "haus-selfaen-gruender",
+          "haus-selfaen-gruenderin"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Unbekanntes Gründerpaar ohne bekannte Lebens- und Ehejahre.",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-eurddan-selfaen",
+        "participantIds": [
+          "eurddan-selfaen",
+          "eurddan-selfaen-spouse"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "1669",
+        "end": "1714",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-gwyndren-selfaen",
+        "participantIds": [
+          "gwyndren-selfaen",
+          "gwyndren-selfaen-spouse"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "1699",
+        "end": "1736",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-maredwen-selfaen",
+        "participantIds": [
+          "maredwen-selfaen",
+          "maredwen-selfaen-spouse"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "1703",
+        "end": "1733",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-aelthun-selfaen",
+        "participantIds": [
+          "aelthun-selfaen",
+          "aelthun-selfaen-spouse"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "1707",
+        "end": "1734",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-maelion-selfaen",
+        "participantIds": [
+          "maelion-selfaen",
+          "maelion-selfaen-spouse"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1727",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-ceridwen-selfaen",
+        "participantIds": [
+          "ceridwen-selfaen",
+          "ceridwen-selfaen-spouse"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1730",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-iorwerin-selfaen",
+        "participantIds": [
+          "iorwerin-selfaen",
+          "iorwerin-selfaen-spouse"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1733",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "chartAlignParentPairOverChildPersonId": "olwedd-selfaen"
+        }
+      },
+      {
+        "id": "marriage-eirfyd-selfaen",
+        "participantIds": [
+          "eirfyd-selfaen",
+          "eirfyd-selfaen-spouse"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1736",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      }
+    ],
+    "parentages": [
+      {
+        "id": "parentage-eurddan-selfaen",
+        "childId": "eurddan-selfaen",
+        "parentIds": [
+          "haus-selfaen-gruender",
+          "haus-selfaen-gruenderin"
+        ],
+        "partnershipId": "marriage-haus-selfaen-founders",
+        "type": "claimed",
+        "legitimacy": "unknown",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Kontinuität der Linie über nicht überlieferte Generationen.",
+        "extensions": {
+          "timeJumpId": "gap-selfaen-to-1640"
+        }
+      },
+      {
+        "id": "parentage-gwyndren-selfaen",
+        "childId": "gwyndren-selfaen",
+        "parentIds": [
+          "eurddan-selfaen",
+          "eurddan-selfaen-spouse"
+        ],
+        "partnershipId": "marriage-eurddan-selfaen",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-maredwen-selfaen",
+        "childId": "maredwen-selfaen",
+        "parentIds": [
+          "eurddan-selfaen",
+          "eurddan-selfaen-spouse"
+        ],
+        "partnershipId": "marriage-eurddan-selfaen",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-aelthun-selfaen",
+        "childId": "aelthun-selfaen",
+        "parentIds": [
+          "eurddan-selfaen",
+          "eurddan-selfaen-spouse"
+        ],
+        "partnershipId": "marriage-eurddan-selfaen",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-maelion-selfaen",
+        "childId": "maelion-selfaen",
+        "parentIds": [
+          "gwyndren-selfaen",
+          "gwyndren-selfaen-spouse"
+        ],
+        "partnershipId": "marriage-gwyndren-selfaen",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-ceridwen-selfaen",
+        "childId": "ceridwen-selfaen",
+        "parentIds": [
+          "gwyndren-selfaen",
+          "gwyndren-selfaen-spouse"
+        ],
+        "partnershipId": "marriage-gwyndren-selfaen",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-iorwerin-selfaen",
+        "childId": "iorwerin-selfaen",
+        "parentIds": [
+          "gwyndren-selfaen",
+          "gwyndren-selfaen-spouse"
+        ],
+        "partnershipId": "marriage-gwyndren-selfaen",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-eurig-selfaen",
+        "childId": "eurig-selfaen",
+        "parentIds": [
+          "gwyndren-selfaen",
+          "gwyndren-selfaen-spouse"
+        ],
+        "partnershipId": "marriage-gwyndren-selfaen",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-eirfyd-selfaen",
+        "childId": "eirfyd-selfaen",
+        "parentIds": [
+          "aelthun-selfaen",
+          "aelthun-selfaen-spouse"
+        ],
+        "partnershipId": "marriage-aelthun-selfaen",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-morys-selfaen",
+        "childId": "morys-selfaen",
+        "parentIds": [
+          "aelthun-selfaen",
+          "aelthun-selfaen-spouse"
+        ],
+        "partnershipId": "marriage-aelthun-selfaen",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-rhunella-selfaen",
+        "childId": "rhunella-selfaen",
+        "parentIds": [
+          "maelion-selfaen",
+          "maelion-selfaen-spouse"
+        ],
+        "partnershipId": "marriage-maelion-selfaen",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-gwenlir-selfaen",
+        "childId": "gwenlir-selfaen",
+        "parentIds": [
+          "maelion-selfaen",
+          "maelion-selfaen-spouse"
+        ],
+        "partnershipId": "marriage-maelion-selfaen",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-cynfor-selfaen",
+        "childId": "cynfor-selfaen",
+        "parentIds": [
+          "maelion-selfaen",
+          "maelion-selfaen-spouse"
+        ],
+        "partnershipId": "marriage-maelion-selfaen",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-olwedd-selfaen",
+        "childId": "olwedd-selfaen",
+        "parentIds": [
+          "iorwerin-selfaen",
+          "iorwerin-selfaen-spouse"
+        ],
+        "partnershipId": "marriage-iorwerin-selfaen",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      }
+    ],
+    "houses": [
+      {
+        "id": "house-selfaen",
+        "name": "Familie Sêlfaen",
+        "motto": "",
+        "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Selfaen.png",
+        "status": "active"
+      }
+    ],
+    "cadetBranches": [
+      {
+        "id": "married-away-maredwen-selfaen",
+        "name": "Unbekanntes Haus",
+        "subtitle": "Wegverheiratete Linie",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-maredwen-selfaen",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-unbekannt",
+        "notes": "Die wegverheiratete Linie endet im Sêlfaen-Stammbaum.",
+        "extensions": {
+          "chartAlignBelowPartnership": true
+        }
+      },
+      {
+        "id": "married-away-ceridwen-selfaen",
+        "name": "Unbekanntes Haus",
+        "subtitle": "Wegverheiratete Linie",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-ceridwen-selfaen",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-unbekannt",
+        "notes": "Die wegverheiratete Linie endet im Sêlfaen-Stammbaum.",
+        "extensions": {
+          "chartAlignBelowPartnership": true
+        }
+      }
+    ],
+    "timeJumps": [
+      {
+        "id": "gap-selfaen-to-1640",
+        "parentPartnershipId": "marriage-haus-selfaen-founders",
+        "sharedParentPartnershipIds": [],
+        "parentPersonId": "",
+        "childIds": [
+          "eurddan-selfaen"
+        ],
+        "years": 0,
+        "fromYear": "????",
+        "toYear": "1640",
+        "label": "Nicht einzeln überlieferte Generationen bis Eurddan Sêlfaen",
+        "notes": "Die genealogische Überlieferung setzt mit Eurddan ein. Die dazwischenliegenden Generationen sind unbekannt.",
+        "extensions": {
+          "preparedPlaceholder": false
+        }
+      }
+    ],
+    "lineage": {
+      "founderPartnershipId": "marriage-haus-selfaen-founders",
+      "houseId": "house-selfaen",
+      "crestSubtitle": "Sakralmetallhandwerk · im Dienst der Eneiniog",
+      "crestEmblemScale": 0.86,
+      "crestFrame": "iron",
+      "crestFrameScale": 1,
+      "timeGap": {
+        "enabled": false,
+        "years": 0,
+        "fromYear": "",
+        "toYear": "",
+        "label": ""
+      },
+      "originHouse": {
+        "enabled": false,
+        "id": "lineage-origin-house",
+        "houseId": "",
+        "name": "Ursprungshaus",
+        "subtitle": "",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "childIds": [],
+        "targetFamilyId": "",
+        "notes": "",
+        "timeGap": {
+          "enabled": false,
+          "years": 0,
+          "fromYear": "",
+          "toYear": "",
+          "label": ""
+        }
+      }
+    },
+    "presentation": {
+      "relationshipColors": {
+        "marriage": "#326c4a",
+        "engagement": "#b88b37",
+        "union": "#8e2724",
+        "affair": "#704485",
+        "concubinage": "#704485",
+        "political": "#9d7d48",
+        "forced": "#c7a974",
+        "biological": "#8e2724",
+        "adoptive": "#2f75a8",
+        "foster": "#2f75a8",
+        "step": "#7eb4d7",
+        "magical": "#704485",
+        "claimed": "#62615e"
+      }
+    },
+    "view": {
+      "focusPersonId": "maelion-selfaen",
+      "orientation": "vertical",
+      "ancestorDepth": 8,
+      "descendantDepth": 8,
+      "limitGenerations": false,
+      "showSiblings": true
+    },
+    "extensions": {
+      "blankFamily": false,
+      "preparedTimeJump": false,
+      "pendingDescendantReview": false,
+      "sourceRevision": 1,
+      "chartLayoutPolicy": "strict-v1",
+      "authoredOn": "2026-12-02",
+      "chartAlignLineageOriginOverPersonId": "eurddan-selfaen",
+      "sourceNote": "Nutzerergänzung vom 2. Dezember 2026: Sêlfaen als bürgerliche Gwynthorer Handwerkerfamilie im Dienst der Eneiniog. Kirchliche Metallarbeiten und Ausrüstung für Kleriker im Waffendienst waren vor der Stammbaum-Ausarbeitung festgelegt. Namen, Lebensjahre, Werkstattverantwortung und vier bekannte Generationen sind die neue redaktionelle Ausgestaltung. Gründer, eingeheiratete Personen und die Zielhäuser der Wegverheiratungen sind nicht namentlich überliefert.",
+      "registryManagedDocumentFieldRevisions": {},
+      "registryManagedHouseProfileFieldRevisions": {},
+      "registryManagedExtensionFieldRevisions": {},
+      "registryManagedViewFieldRevisions": {},
+      "registryManagedLineageFieldRevisions": {},
+      "registryManagedEntitySourceRevision": 1,
+      "houseBiographyModule": {
+        "schema": "aleria.house-module",
+        "schemaVersion": 1,
+        "pageTitle": "Familie Sêlfaen",
+        "housePage": true,
+        "image": "../Stammbäume/assets/images/portraits/haus-selfaen/maelion-selfaen-v1.webp",
+        "imageWidth": 38,
+        "imageSquare": false,
+        "imageTall": true,
+        "description": "Die Sêlfaen sind eine bürgerliche Gwynthorer Handwerkerfamilie im Dienst der Eneiniog. Sie fertigen und reparieren Metallarbeiten für die Kirchen. Kleriker im Waffendienst bestellen bei ihnen auch Waffen und Harnische.",
+        "quote": "",
+        "quoteBy": "",
+        "commentSequence": [],
+        "stats": [
+          [
+            "Voller Name",
+            "Familie Sêlfaen"
+          ],
+          [
+            "Rang",
+            "Bürgerlich"
+          ],
+          [
+            "Stammsitz",
+            "Gwynthor"
+          ],
+          [
+            "Grafschaft",
+            "Celtigerns Wacht"
+          ],
+          [
+            "Oberhaupt",
+            "Maelion Sêlfaen · Werkstattleitung"
+          ],
+          [
+            "Erbe",
+            "Offen"
+          ],
+          [
+            "Lehnsherr",
+            "Haus Eneiniog"
+          ],
+          [
+            "Ursprung",
+            "Gwynthor"
+          ]
+        ],
+        "house": {
+          "crestImage": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Selfaen.png",
+          "sideWidth": 100,
+          "connectionPortraitHeight": 80,
+          "connectionTextOffset": 0,
+          "biographyTitle": "Werkstatt im Dienst der Eneiniog",
+          "biographyText": "Die Sêlfaen sind eine bürgerliche Gwynthorer Handwerkerfamilie im Dienst der Eneiniog. Sie fertigen und reparieren Metallarbeiten für die Kirchen. Kleriker im Waffendienst bestellen bei ihnen auch Waffen und Harnische.",
+          "abilitiesTitle": "Einfluss und Aufgaben",
+          "abilities": [],
+          "historyTitle": "Von der Siegelbank zur Familienwerkstatt",
+          "historyText": "Die älteste namentlich überlieferte Generation beginnt mit dem Siegelgießer Eurddan. Unter seinen Söhnen entstanden zwei Schwerpunkte. Gwyndren arbeitete an Kelchen und Reliquienfassungen, Aelthun passte Harnische für Kleriker an. Ihre Nachkommen führen beide Arbeiten in derselben Werkstatt fort.",
+          "worksTitle": "Prägende Ereignisse",
+          "works": [],
+          "extraSections": [
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Werte und Stellung",
+              "text": "Maelion spricht die Aufträge ab und verantwortet die Fassungen. Sein Bruder Iorwerin betreut Waffen und Harnische, Eurig bessert liturgische Geräte aus. Ihr Vetter Eirfyd führt die Auftragsbücher und organisiert die Abnahmen. Morys fertigt Siegel und Weihezeichen."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Traditionen und Hausleben",
+              "text": "Bei alten Stücken halten die Sêlfaen vor der Arbeit fest, was erhalten werden soll. Ist eine Fassung nur an einer Stelle beschädigt, ersetzen sie möglichst nur das beschädigte Teil. Bei Harnischen gehören Maßnehmen und Anprobe zum Auftrag."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Besitz und Lebensgrundlage",
+              "text": "Die Werkstatt in Gwynthor fertigt Reliquienfassungen, Kelche, Leuchter, Siegel und Weihezeichen. Die Sêlfaen nehmen alte Stücke zur Instandsetzung an. Waffen und Harnische fertigen sie für Kleriker im Waffendienst."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Kultur und Glaube",
+              "text": "Die kirchlichen Arbeiten folgen dem schlichten, haltbaren Stil der Eneiniog. Das Handwerk gehört zum bürgerlichen Familienbetrieb. Die Aufgaben an den Werkbänken sind keine geistlichen Ämter."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Verbindungen",
+              "text": "Der Dienst gilt Haus Eneiniog. Die Sêlfaen führen ihre Werkstatt selbst, während die Eneiniog den Stil und den Zweck ihrer kirchlichen Bestellungen vorgeben."
+            }
+          ],
+          "triviaTitle": "Besonderheiten",
+          "trivia": [],
+          "quotesTitle": "Hausmotto",
+          "quotes": [],
+          "connectionsTitle": "Verbündete und Kadettenhäuser",
+          "connections": [
+            {
+              "name": "Haus Eneiniog",
+              "detail": "Dienstherr und Auftraggeber",
+              "image": "../Stammbäume/assets/images/houses/Llamreis Ankunft/haus-eneiniog.png",
+              "imageFormat": "square"
+            }
+          ],
+          "documentsTitle": "Mehr über das Haus",
+          "documents": [
+            {
+              "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Selfaen.png",
+              "title": "Familie Sêlfaen · vollständige Hausseite",
+              "text": "Familiengeschichte, Lebensgrundlage und verlinkte Angehörige.",
+              "link": "../Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-selfaen"
+            },
+            {
+              "title": "Haus Eneiniog",
+              "text": "Der Dienstherr der Sêlfaen in Gwynthor.",
+              "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/haus-eneiniog.png",
+              "link": "../Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-eneiniog"
+            },
+            {
+              "title": "Kirchenschmiede Sêlfaen",
+              "text": "Kirchliches Metallhandwerk und Ausrüstung für Kleriker im Waffendienst.",
+              "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=selfaen-schmiede",
+              "icon": ""
+            }
+          ],
+          "footer": ""
+        }
+      }
+    }
+  }
+}

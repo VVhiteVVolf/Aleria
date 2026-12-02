@@ -1,3 +1,7 @@
+import { PORTRAIT_PLACEHOLDERS } from '../../config/portrait-placeholders.js';
+
+const CATRIN_CRAIGDDU_PORTRAIT = 'assets/images/portraits/haus-craigddu/person-bc7dd4e8-v1.webp';
+
 // The source paths for portraits added with these family branches.
 export const recoveredCenyrPortraits = {
   'haus-ysgrif': {
@@ -19,9 +23,17 @@ export const recoveredCenyrPortraits = {
 
 export const previousCenyrPortraitPaths = {
   'cadell-ysgrif': 'https://i.imgur.com/SaDQCjc.png',
+  'catrin-craigddu': PORTRAIT_PLACEHOLDERS.female,
   'rhodri-aelmor': 'https://i.imgur.com/RE5WMSF.png',
   'afan-draenmelyn': 'https://i.imgur.com/yu4DXTn.png',
   'gethin-draenmelyn': 'https://i.imgur.com/IEHF8TV.png',
+  'person-36234a87': 'assets/images/portraits/haus-craigddu/person-36234a87-v1.webp',
+  'person-650808a6': 'assets/images/portraits/haus-craigddu/person-650808a6-v1.webp',
+  'person-70f41f8d': 'assets/images/portraits/haus-craigddu/person-70f41f8d-v1.webp',
+  'person-9be71788': 'assets/images/portraits/haus-craigddu/person-9be71788-v1.webp',
+  'person-abdbd916': 'assets/images/portraits/haus-craigddu/person-abdbd916-v1.webp',
+  'person-c5e97e4f': 'assets/images/portraits/haus-craigddu/person-c5e97e4f-v1.webp',
+  'person-f54eea82': 'assets/images/portraits/haus-craigddu/person-f54eea82-v1.webp',
 };
 
 export const cenyrBranchPortraits = {
@@ -208,14 +220,14 @@ export const cenyrBranchPortraits = {
     "maelor-craigddu": "assets/images/portraits/haus-craigddu/maelor-craigddu-v1.webp",
     "neddian-craigddu": "assets/images/portraits/haus-craigddu/neddian-craigddu-v1.webp",
     "perian-craigddu": "assets/images/portraits/haus-craigddu/perian-craigddu-v1.webp",
-    "person-36234a87": "assets/images/portraits/haus-craigddu/person-36234a87-v1.webp",
-    "person-650808a6": "assets/images/portraits/haus-craigddu/person-650808a6-v1.webp",
-    "person-70f41f8d": "assets/images/portraits/haus-craigddu/person-70f41f8d-v1.webp",
-    "person-9be71788": "assets/images/portraits/haus-craigddu/person-9be71788-v1.webp",
-    "person-abdbd916": "assets/images/portraits/haus-craigddu/person-abdbd916-v1.webp",
-    "person-bc7dd4e8": "assets/images/portraits/haus-craigddu/person-bc7dd4e8-v1.webp",
-    "person-c5e97e4f": "assets/images/portraits/haus-craigddu/person-c5e97e4f-v1.webp",
-    "person-f54eea82": "assets/images/portraits/haus-craigddu/person-f54eea82-v1.webp",
+    "person-36234a87": "assets/images/portraits/haus-craigddu/person-36234a87-v2.webp",
+    "person-650808a6": "assets/images/portraits/haus-craigddu/person-650808a6-v2.webp",
+    "person-70f41f8d": "assets/images/portraits/haus-craigddu/person-70f41f8d-v2.webp",
+    "person-9be71788": "assets/images/portraits/haus-craigddu/person-9be71788-v2.webp",
+    "person-abdbd916": "assets/images/portraits/haus-craigddu/person-abdbd916-v2.webp",
+    "person-bc7dd4e8": CATRIN_CRAIGDDU_PORTRAIT,
+    "person-c5e97e4f": "assets/images/portraits/haus-craigddu/person-c5e97e4f-v2.webp",
+    "person-f54eea82": "assets/images/portraits/haus-craigddu/person-f54eea82-v2.webp",
     "rhydric-craigddu": "assets/images/portraits/haus-craigddu/rhydric-craigddu-v1.webp",
     "sairwen-craigddu": "assets/images/portraits/haus-craigddu/sairwen-craigddu-v1.webp",
     "thala-craigddu": "assets/images/portraits/haus-craigddu/thala-craigddu-v1.webp",
@@ -298,6 +310,7 @@ export const cenyrBranchPortraits = {
     "oenwen-maerllys": "assets/images/portraits/haus-maerllys/oenwen-maerllys-v1.webp"
   },
   "haus-coeddu": {
+    "catrin-craigddu": CATRIN_CRAIGDDU_PORTRAIT,
     "cyrban-coeddu": "assets/images/portraits/haus-coeddu/cyrban-coeddu-v1.webp",
     "dynwen-coeddu": "assets/images/portraits/haus-coeddu/dynwen-coeddu-v1.webp",
     "dyrban-coeddu": "assets/images/portraits/haus-coeddu/dyrban-coeddu-v1.webp",

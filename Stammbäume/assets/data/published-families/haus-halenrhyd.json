@@ -1,0 +1,1669 @@
+{
+  "schemaVersion": 1,
+  "familyId": "haus-halenrhyd",
+  "revision": 1,
+  "updatedAt": "2026-12-02T04:28:03.358Z",
+  "family": {
+    "schema": "aleria.family-tree",
+    "schemaVersion": 1,
+    "document": {
+      "id": "haus-halenrhyd",
+      "title": "Familie Halenrhyd",
+      "motto": "",
+      "description": "Große bürgerliche Familie im Dienst der Wyrm. Drei Brüder führen Stadtgestüt, Landgestüt und eigenen Futterhof; ein Sitz im Achterrat der Klingenden Münze.",
+      "emblem": "../AleriaAlmanach/assets/gwynthor-horse-studs/wappen/halenrhyd-wappen-v2.png",
+      "houseProfile": {
+        "rankId": "commoner",
+        "seat": "Gwynthor",
+        "barony": "Llamreis Ankunft",
+        "county": "Celtigerns Wacht",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "house-wyrm",
+        "liegeHouseName": "Haus Wyrm",
+        "regionEmblems": {
+          "seat": "",
+          "barony": "",
+          "county": "",
+          "kingdom": ""
+        }
+      }
+    },
+    "persons": [
+      {
+        "id": "haus-halenrhyd-gruender",
+        "worldPersonId": "person--haus-halenrhyd--haus-halenrhyd-gruender",
+        "name": "???",
+        "title": "Gründer des Hauses",
+        "sex": "male",
+        "status": "dead",
+        "birth": "",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-halenrhyd",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Gründerfamilie"
+        ],
+        "notes": "Historische Gründerfigur vor dem Überlieferungssprung; Name und genaue Lebensdaten sind noch nicht belegt.",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "haus-halenrhyd-gruenderin",
+        "worldPersonId": "person--haus-halenrhyd--haus-halenrhyd-gruenderin",
+        "name": "???",
+        "title": "Gründerin des Hauses",
+        "sex": "female",
+        "status": "dead",
+        "birth": "",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-halenrhyd",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [
+          "Gründerfamilie"
+        ],
+        "notes": "Historische Gründerfigur vor dem Überlieferungssprung; Name und genaue Lebensdaten sind noch nicht belegt.",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "idren-halenrhyd",
+        "worldPersonId": "person--haus-halenrhyd--idren-halenrhyd",
+        "name": "Idren Halenrhyd",
+        "title": "Früherer Familienvorsteher",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1664",
+        "death": "1733",
+        "portrait": "assets/images/portraits/haus-halenrhyd/idren-halenrhyd-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-halenrhyd",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Vater Gorweths, Odrigs und Bryndors. Festigte die Verbindung zwischen Pferdeverkauf, Rosszucht und Futterhof.",
+        "extensions": {
+          "authoredSource": "gwynthor-horse-studs-20261113",
+          "portraitIntentionallyAbsent": false,
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 2
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 2
+          },
+          "registryManagedExtensionFields": [
+            "portraitIntentionallyAbsent"
+          ],
+          "registryManagedExtensionFieldRevisions": {
+            "portraitIntentionallyAbsent": 2
+          }
+        }
+      },
+      {
+        "id": "branessa-halenrhyd",
+        "worldPersonId": "person--haus-halenrhyd--branessa-halenrhyd",
+        "name": "Branessa",
+        "title": "Frühere Hofverwalterin",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1667",
+        "death": "1737",
+        "portrait": "assets/images/portraits/haus-halenrhyd/branessa-halenrhyd-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Gemahlin Idrens und Mutter der drei Brüder. Hielt die Rechnungen der Familienbetriebe zusammen.",
+        "extensions": {
+          "authoredSource": "gwynthor-horse-studs-20261113",
+          "portraitIntentionallyAbsent": false,
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 2
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 2
+          },
+          "registryManagedExtensionFields": [
+            "portraitIntentionallyAbsent"
+          ],
+          "registryManagedExtensionFieldRevisions": {
+            "portraitIntentionallyAbsent": 2
+          }
+        }
+      },
+      {
+        "id": "gorweth-halenrhyd",
+        "worldPersonId": "person--haus-halenrhyd--gorweth-halenrhyd",
+        "name": "Gorweth Halenrhyd",
+        "title": "Inhaber · Familienoberhaupt",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1691",
+        "death": "",
+        "portrait": "../AleriaAlmanach/assets/gwynthor-horse-studs/portraits/gorweth-halenrhyd-v1.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-halenrhyd",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "49 Jahre. Leitet das Gestüt Zum Silberhalm und den städtischen Pferdeankauf und -verkauf. Vertritt die Halenrhyd im Achterrat der Klingenden Münze und wahrt die Dienstbindung an Haus Wyrm. Prüft Herkunft und Eignung eines Pferdes geduldig; seine ruhige Stimme wird bei unklaren Besitzpapieren sehr bestimmt.",
+        "extensions": {
+          "authoredSource": "gwynthor-horse-studs-20261113",
+          "portraitIntentionallyAbsent": false,
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "eirfena-halenrhyd",
+        "worldPersonId": "person--haus-halenrhyd--eirfena-halenrhyd",
+        "name": "Eirfena",
+        "title": "Stadtverwaltung · Hofhaushalt",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1693",
+        "death": "",
+        "portrait": "../AleriaAlmanach/assets/gwynthor-horse-studs/portraits/eirfena-halenrhyd-v1.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "47 Jahre. Gorweths Gemahlin. Verantwortet mit ihm Rechnungen, Termine und den gemeinsamen Stadthaushalt. Kennt die Lieferwege ihrer Verwandten und besteht auf nachvollziehbaren Übergaben.",
+        "extensions": {
+          "authoredSource": "gwynthor-horse-studs-20261113",
+          "portraitIntentionallyAbsent": false,
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "odrig-halenrhyd",
+        "worldPersonId": "person--haus-halenrhyd--odrig-halenrhyd",
+        "name": "Odrig Halenrhyd",
+        "title": "Leitung des Futterhofs",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1694",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-halenrhyd/odrig-halenrhyd-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-halenrhyd",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "46 Jahre. Gorweths jüngerer Bruder. Führt den eigenen Familienhof mit Futteranbau, Getreide, Gemüse und Viehhaltung. Plant Ernte und Vorräte für den Familienverbund.",
+        "extensions": {
+          "authoredSource": "gwynthor-horse-studs-20261113",
+          "portraitIntentionallyAbsent": false,
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 2
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 2
+          },
+          "registryManagedExtensionFields": [
+            "portraitIntentionallyAbsent"
+          ],
+          "registryManagedExtensionFieldRevisions": {
+            "portraitIntentionallyAbsent": 2
+          }
+        }
+      },
+      {
+        "id": "rhaenna-halenrhyd",
+        "worldPersonId": "person--haus-halenrhyd--rhaenna-halenrhyd",
+        "name": "Rhaenna",
+        "title": "Vorräte und Landwirtschaftsverwaltung",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1696",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-halenrhyd/rhaenna-halenrhyd-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "44 Jahre. Odrigs Gemahlin. Betreut Saatgut, Vorräte und die Abrechnung landwirtschaftlicher Lieferungen.",
+        "extensions": {
+          "authoredSource": "gwynthor-horse-studs-20261113",
+          "portraitIntentionallyAbsent": false,
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 2
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 2
+          },
+          "registryManagedExtensionFields": [
+            "portraitIntentionallyAbsent"
+          ],
+          "registryManagedExtensionFieldRevisions": {
+            "portraitIntentionallyAbsent": 2
+          }
+        }
+      },
+      {
+        "id": "bryndor-halenrhyd",
+        "worldPersonId": "person--haus-halenrhyd--bryndor-halenrhyd",
+        "name": "Bryndor Halenrhyd",
+        "title": "Leitung des Landgestüts",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1695",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-halenrhyd/bryndor-halenrhyd-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-halenrhyd",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "45 Jahre. Jüngster der drei Brüder. Verantwortet die Rosszucht im östlichen Bannkreis und die Abstimmung zwischen Aufzucht, Bereitung und städtischem Verkauf.",
+        "extensions": {
+          "authoredSource": "gwynthor-horse-studs-20261113",
+          "portraitIntentionallyAbsent": false,
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 2
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 2
+          },
+          "registryManagedExtensionFields": [
+            "portraitIntentionallyAbsent"
+          ],
+          "registryManagedExtensionFieldRevisions": {
+            "portraitIntentionallyAbsent": 2
+          }
+        }
+      },
+      {
+        "id": "melyssa-halenrhyd",
+        "worldPersonId": "person--haus-halenrhyd--melyssa-halenrhyd",
+        "name": "Melyssa",
+        "title": "Stutenpflege und Zuchtaufzeichnungen",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1698",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-halenrhyd/melyssa-halenrhyd-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "42 Jahre. Bryndors Gemahlin. Führt Abstammungsaufzeichnungen und achtet auf feste Routinen bei Stuten und Fohlen.",
+        "extensions": {
+          "authoredSource": "gwynthor-horse-studs-20261113",
+          "portraitIntentionallyAbsent": false,
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 2
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 2
+          },
+          "registryManagedExtensionFields": [
+            "portraitIntentionallyAbsent"
+          ],
+          "registryManagedExtensionFieldRevisions": {
+            "portraitIntentionallyAbsent": 2
+          }
+        }
+      },
+      {
+        "id": "rhydor-halenrhyd",
+        "worldPersonId": "person--haus-halenrhyd--rhydor-halenrhyd",
+        "name": "Rhydor Halenrhyd",
+        "title": "Ankauf und Pferdevorstellung",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1714",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-halenrhyd/rhydor-halenrhyd-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-halenrhyd",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "26 Jahre. Ältester Sohn Gorweths und Eirfenas. Stellt Tiere vor, prüft ihre Vorgeschichte und begleitet verabredete Ankäufe.",
+        "extensions": {
+          "authoredSource": "gwynthor-horse-studs-20261113",
+          "portraitIntentionallyAbsent": false,
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 2
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 2
+          },
+          "registryManagedExtensionFields": [
+            "portraitIntentionallyAbsent"
+          ],
+          "registryManagedExtensionFieldRevisions": {
+            "portraitIntentionallyAbsent": 2
+          }
+        }
+      },
+      {
+        "id": "gwenessa-halenrhyd",
+        "worldPersonId": "person--haus-halenrhyd--gwenessa-halenrhyd",
+        "name": "Gwenessa",
+        "title": "Verkaufsbücher und Hauswirtschaft",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1715",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-halenrhyd/gwenessa-halenrhyd-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "25 Jahre. Rhydors Gemahlin und Mutter Iffryns und Enoras. Unterstützt Verkaufsbücher und Haushalt.",
+        "extensions": {
+          "authoredSource": "gwynthor-horse-studs-20261113",
+          "portraitIntentionallyAbsent": false,
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 2
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 2
+          },
+          "registryManagedExtensionFields": [
+            "portraitIntentionallyAbsent"
+          ],
+          "registryManagedExtensionFieldRevisions": {
+            "portraitIntentionallyAbsent": 2
+          }
+        }
+      },
+      {
+        "id": "cerydd-halenrhyd",
+        "worldPersonId": "person--haus-halenrhyd--cerydd-halenrhyd",
+        "name": "Cerydd Halenrhyd",
+        "title": "Pferdeberatung",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1717",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-halenrhyd/cerydd-halenrhyd-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-halenrhyd",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "23 Jahre. Tochter Gorweths und Eirfenas. Berät zu Haltung, Reitkenntnissen und der Eignung angebotener Pferde.",
+        "extensions": {
+          "authoredSource": "gwynthor-horse-studs-20261113",
+          "portraitIntentionallyAbsent": false,
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 2
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 2
+          },
+          "registryManagedExtensionFields": [
+            "portraitIntentionallyAbsent"
+          ],
+          "registryManagedExtensionFieldRevisions": {
+            "portraitIntentionallyAbsent": 2
+          }
+        }
+      },
+      {
+        "id": "talwern-halenrhyd",
+        "worldPersonId": "person--haus-halenrhyd--talwern-halenrhyd",
+        "name": "Talwern Halenrhyd",
+        "title": "Sattlerlehrling",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1720",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-halenrhyd/talwern-halenrhyd-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-halenrhyd",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "20 Jahre. Lernt unter Aufsicht Zuschnitt, Nähen und die Prüfung von Riemen und Sätteln.",
+        "extensions": {
+          "authoredSource": "gwynthor-horse-studs-20261113",
+          "portraitIntentionallyAbsent": false,
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 2
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 2
+          },
+          "registryManagedExtensionFields": [
+            "portraitIntentionallyAbsent"
+          ],
+          "registryManagedExtensionFieldRevisions": {
+            "portraitIntentionallyAbsent": 2
+          }
+        }
+      },
+      {
+        "id": "eilrann-halenrhyd",
+        "worldPersonId": "person--haus-halenrhyd--eilrann-halenrhyd",
+        "name": "Eilrann Halenrhyd",
+        "title": "Im Familienhaushalt",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1725",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-halenrhyd/eilrann-halenrhyd-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-halenrhyd",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "15 Jahre. Lernt Lesen, Rechnen und einfache betreute Handgriffe. Keine selbständige Verantwortung für Handel oder schwierige Pferde.",
+        "extensions": {
+          "authoredSource": "gwynthor-horse-studs-20261113",
+          "portraitIntentionallyAbsent": false,
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 2
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 2
+          },
+          "registryManagedExtensionFields": [
+            "portraitIntentionallyAbsent"
+          ],
+          "registryManagedExtensionFieldRevisions": {
+            "portraitIntentionallyAbsent": 2
+          }
+        }
+      },
+      {
+        "id": "iffryn-halenrhyd",
+        "worldPersonId": "person--haus-halenrhyd--iffryn-halenrhyd",
+        "name": "Iffryn Halenrhyd",
+        "title": "Kind im Familienhaushalt",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1735",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-halenrhyd/iffryn-halenrhyd-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-halenrhyd",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "5 Jahre. Sohn Rhydors und Gwenessas; ohne Arbeitspflichten.",
+        "extensions": {
+          "authoredSource": "gwynthor-horse-studs-20261113",
+          "portraitIntentionallyAbsent": false,
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 2
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 2
+          },
+          "registryManagedExtensionFields": [
+            "portraitIntentionallyAbsent"
+          ],
+          "registryManagedExtensionFieldRevisions": {
+            "portraitIntentionallyAbsent": 2
+          }
+        }
+      },
+      {
+        "id": "enora-halenrhyd",
+        "worldPersonId": "person--haus-halenrhyd--enora-halenrhyd",
+        "name": "Enora Halenrhyd",
+        "title": "Kind im Familienhaushalt",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1738",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-halenrhyd/enora-halenrhyd-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-halenrhyd",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "2 Jahre. Tochter Rhydors und Gwenessas; ohne Arbeitspflichten.",
+        "extensions": {
+          "authoredSource": "gwynthor-horse-studs-20261113",
+          "portraitIntentionallyAbsent": false,
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 2
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 2
+          },
+          "registryManagedExtensionFields": [
+            "portraitIntentionallyAbsent"
+          ],
+          "registryManagedExtensionFieldRevisions": {
+            "portraitIntentionallyAbsent": 2
+          }
+        }
+      },
+      {
+        "id": "brialeth-halenrhyd",
+        "worldPersonId": "person--haus-halenrhyd--brialeth-halenrhyd",
+        "name": "Brialeth Halenrhyd",
+        "title": "Stuten- und Jungpferdepflege",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1717",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-halenrhyd/brialeth-halenrhyd-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-halenrhyd",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "23 Jahre. Tochter Bryndors und Melyssas. Unterstützt Fohlenaufzucht und tägliche Pflege.",
+        "extensions": {
+          "authoredSource": "gwynthor-horse-studs-20261113",
+          "portraitIntentionallyAbsent": false,
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 2
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 2
+          },
+          "registryManagedExtensionFields": [
+            "portraitIntentionallyAbsent"
+          ],
+          "registryManagedExtensionFieldRevisions": {
+            "portraitIntentionallyAbsent": 2
+          }
+        }
+      },
+      {
+        "id": "odrann-halenrhyd",
+        "worldPersonId": "person--haus-halenrhyd--odrann-halenrhyd",
+        "name": "Odrann Halenrhyd",
+        "title": "Pferdeausbildung",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1720",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-halenrhyd/odrann-halenrhyd-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-halenrhyd",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "20 Jahre. Sohn Bryndors und Melyssas. Arbeitet unter fachlicher Leitung an Bodenarbeit und dem behutsamen Anreiten.",
+        "extensions": {
+          "authoredSource": "gwynthor-horse-studs-20261113",
+          "portraitIntentionallyAbsent": false,
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 2
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 2
+          },
+          "registryManagedExtensionFields": [
+            "portraitIntentionallyAbsent"
+          ],
+          "registryManagedExtensionFieldRevisions": {
+            "portraitIntentionallyAbsent": 2
+          }
+        }
+      },
+      {
+        "id": "gwelric-halenrhyd",
+        "worldPersonId": "person--haus-halenrhyd--gwelric-halenrhyd",
+        "name": "Gwelric Halenrhyd",
+        "title": "Ausbildung in Pferdepflege",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1723",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-halenrhyd/gwelric-halenrhyd-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-halenrhyd",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "17 Jahre. Lernt Fütterung, Stallpflege und sichere Handgriffe unter Aufsicht.",
+        "extensions": {
+          "authoredSource": "gwynthor-horse-studs-20261113",
+          "portraitIntentionallyAbsent": false,
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 2
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 2
+          },
+          "registryManagedExtensionFields": [
+            "portraitIntentionallyAbsent"
+          ],
+          "registryManagedExtensionFieldRevisions": {
+            "portraitIntentionallyAbsent": 2
+          }
+        }
+      },
+      {
+        "id": "neryssa-halenrhyd",
+        "worldPersonId": "person--haus-halenrhyd--neryssa-halenrhyd",
+        "name": "Neryssa Halenrhyd",
+        "title": "Im Familienhaushalt",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1727",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-halenrhyd/neryssa-halenrhyd-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-halenrhyd",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "13 Jahre. Lebt am Landgestüt und lernt altersgemäß unter Aufsicht.",
+        "extensions": {
+          "authoredSource": "gwynthor-horse-studs-20261113",
+          "portraitIntentionallyAbsent": false,
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 2
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 2
+          },
+          "registryManagedExtensionFields": [
+            "portraitIntentionallyAbsent"
+          ],
+          "registryManagedExtensionFieldRevisions": {
+            "portraitIntentionallyAbsent": 2
+          }
+        }
+      },
+      {
+        "id": "cynradd-halenrhyd",
+        "worldPersonId": "person--haus-halenrhyd--cynradd-halenrhyd",
+        "name": "Cynradd Halenrhyd",
+        "title": "Feldbau und Futterwirtschaft",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1715",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-halenrhyd/cynradd-halenrhyd-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-halenrhyd",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "25 Jahre. Ältester Sohn Odrigs und Rhaennas. Arbeitet an Futteräckern, Getreide und Heuernte.",
+        "extensions": {
+          "authoredSource": "gwynthor-horse-studs-20261113",
+          "portraitIntentionallyAbsent": false,
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 2
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 2
+          },
+          "registryManagedExtensionFields": [
+            "portraitIntentionallyAbsent"
+          ],
+          "registryManagedExtensionFieldRevisions": {
+            "portraitIntentionallyAbsent": 2
+          }
+        }
+      },
+      {
+        "id": "ffionna-halenrhyd",
+        "worldPersonId": "person--haus-halenrhyd--ffionna-halenrhyd",
+        "name": "Ffionna",
+        "title": "Gemüse und Hofhaushalt",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1716",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-halenrhyd/ffionna-halenrhyd-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "24 Jahre. Cynradds Gemahlin und Mutter Eirwennas. Betreut Küchengarten und Vorratsverarbeitung.",
+        "extensions": {
+          "authoredSource": "gwynthor-horse-studs-20261113",
+          "portraitIntentionallyAbsent": false,
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 2
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 2
+          },
+          "registryManagedExtensionFields": [
+            "portraitIntentionallyAbsent"
+          ],
+          "registryManagedExtensionFieldRevisions": {
+            "portraitIntentionallyAbsent": 2
+          }
+        }
+      },
+      {
+        "id": "mairfena-halenrhyd",
+        "worldPersonId": "person--haus-halenrhyd--mairfena-halenrhyd",
+        "name": "Mairfena Halenrhyd",
+        "title": "Saatgut und Erntevorräte",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1718",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-halenrhyd/mairfena-halenrhyd-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-halenrhyd",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "22 Jahre. Tochter Odrigs und Rhaennas. Unterstützt Feldbau und die getrennte Lagerung der Ernte.",
+        "extensions": {
+          "authoredSource": "gwynthor-horse-studs-20261113",
+          "portraitIntentionallyAbsent": false,
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 2
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 2
+          },
+          "registryManagedExtensionFields": [
+            "portraitIntentionallyAbsent"
+          ],
+          "registryManagedExtensionFieldRevisions": {
+            "portraitIntentionallyAbsent": 2
+          }
+        }
+      },
+      {
+        "id": "dewrann-halenrhyd",
+        "worldPersonId": "person--haus-halenrhyd--dewrann-halenrhyd",
+        "name": "Dewrann Halenrhyd",
+        "title": "Viehpflege",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1721",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-halenrhyd/dewrann-halenrhyd-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-halenrhyd",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "19 Jahre. Sohn Odrigs und Rhaennas. Betreut Rinder, Schafe und die alltäglichen Stallarbeiten.",
+        "extensions": {
+          "authoredSource": "gwynthor-horse-studs-20261113",
+          "portraitIntentionallyAbsent": false,
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 2
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 2
+          },
+          "registryManagedExtensionFields": [
+            "portraitIntentionallyAbsent"
+          ],
+          "registryManagedExtensionFieldRevisions": {
+            "portraitIntentionallyAbsent": 2
+          }
+        }
+      },
+      {
+        "id": "gwenrith-halenrhyd",
+        "worldPersonId": "person--haus-halenrhyd--gwenrith-halenrhyd",
+        "name": "Gwenrith Halenrhyd",
+        "title": "Ausbildung im Hofhaushalt",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1724",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-halenrhyd/gwenrith-halenrhyd-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-halenrhyd",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "16 Jahre. Hilft bei überschaubaren Aufgaben und lernt Vorratshaltung unter Aufsicht.",
+        "extensions": {
+          "authoredSource": "gwynthor-horse-studs-20261113",
+          "portraitIntentionallyAbsent": false,
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 2
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 2
+          },
+          "registryManagedExtensionFields": [
+            "portraitIntentionallyAbsent"
+          ],
+          "registryManagedExtensionFieldRevisions": {
+            "portraitIntentionallyAbsent": 2
+          }
+        }
+      },
+      {
+        "id": "eirwenna-halenrhyd",
+        "worldPersonId": "person--haus-halenrhyd--eirwenna-halenrhyd",
+        "name": "Eirwenna Halenrhyd",
+        "title": "Kind im Familienhaushalt",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1737",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-halenrhyd/eirwenna-halenrhyd-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-halenrhyd",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "3 Jahre. Tochter Cynradds und Ffionnas; ohne Arbeitspflichten.",
+        "extensions": {
+          "authoredSource": "gwynthor-horse-studs-20261113",
+          "portraitIntentionallyAbsent": false,
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 2
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 2
+          },
+          "registryManagedExtensionFields": [
+            "portraitIntentionallyAbsent"
+          ],
+          "registryManagedExtensionFieldRevisions": {
+            "portraitIntentionallyAbsent": 2
+          }
+        }
+      }
+    ],
+    "partnerships": [
+      {
+        "id": "marriage-haus-halenrhyd-founders",
+        "participantIds": [
+          "haus-halenrhyd-gruender",
+          "haus-halenrhyd-gruenderin"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Gründerehe des Hauses.",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-halenrhyd-eltern",
+        "participantIds": [
+          "idren-halenrhyd",
+          "branessa-halenrhyd"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1733",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "chartAlignChildGroupBelowParentPair": true,
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-halenrhyd-stadt",
+        "participantIds": [
+          "gorweth-halenrhyd",
+          "eirfena-halenrhyd"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "chartAlignChildGroupBelowParentPair": true,
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-halenrhyd-land",
+        "participantIds": [
+          "bryndor-halenrhyd",
+          "melyssa-halenrhyd"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "chartAlignChildGroupBelowParentPair": true,
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-halenrhyd-hof",
+        "participantIds": [
+          "odrig-halenrhyd",
+          "rhaenna-halenrhyd"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "chartAlignChildGroupBelowParentPair": true,
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-halenrhyd-rhydor",
+        "participantIds": [
+          "rhydor-halenrhyd",
+          "gwenessa-halenrhyd"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "chartAlignChildGroupBelowParentPair": true,
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-halenrhyd-cynradd",
+        "participantIds": [
+          "cynradd-halenrhyd",
+          "ffionna-halenrhyd"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "chartAlignParentPairOverChildPersonId": "eirwenna-halenrhyd",
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      }
+    ],
+    "parentages": [
+      {
+        "id": "parentage-idren-halenrhyd",
+        "childId": "idren-halenrhyd",
+        "parentIds": [
+          "haus-halenrhyd-gruender",
+          "haus-halenrhyd-gruenderin"
+        ],
+        "partnershipId": "marriage-haus-halenrhyd-founders",
+        "type": "claimed",
+        "legitimacy": "unknown",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "timeJumpId": "gap-halenrhyd-to-1664",
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-gorweth-halenrhyd",
+        "childId": "gorweth-halenrhyd",
+        "parentIds": [
+          "idren-halenrhyd",
+          "branessa-halenrhyd"
+        ],
+        "partnershipId": "marriage-halenrhyd-eltern",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-odrig-halenrhyd",
+        "childId": "odrig-halenrhyd",
+        "parentIds": [
+          "idren-halenrhyd",
+          "branessa-halenrhyd"
+        ],
+        "partnershipId": "marriage-halenrhyd-eltern",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-bryndor-halenrhyd",
+        "childId": "bryndor-halenrhyd",
+        "parentIds": [
+          "idren-halenrhyd",
+          "branessa-halenrhyd"
+        ],
+        "partnershipId": "marriage-halenrhyd-eltern",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-rhydor-halenrhyd",
+        "childId": "rhydor-halenrhyd",
+        "parentIds": [
+          "gorweth-halenrhyd",
+          "eirfena-halenrhyd"
+        ],
+        "partnershipId": "marriage-halenrhyd-stadt",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-cerydd-halenrhyd",
+        "childId": "cerydd-halenrhyd",
+        "parentIds": [
+          "gorweth-halenrhyd",
+          "eirfena-halenrhyd"
+        ],
+        "partnershipId": "marriage-halenrhyd-stadt",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-talwern-halenrhyd",
+        "childId": "talwern-halenrhyd",
+        "parentIds": [
+          "gorweth-halenrhyd",
+          "eirfena-halenrhyd"
+        ],
+        "partnershipId": "marriage-halenrhyd-stadt",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-eilrann-halenrhyd",
+        "childId": "eilrann-halenrhyd",
+        "parentIds": [
+          "gorweth-halenrhyd",
+          "eirfena-halenrhyd"
+        ],
+        "partnershipId": "marriage-halenrhyd-stadt",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-brialeth-halenrhyd",
+        "childId": "brialeth-halenrhyd",
+        "parentIds": [
+          "bryndor-halenrhyd",
+          "melyssa-halenrhyd"
+        ],
+        "partnershipId": "marriage-halenrhyd-land",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-odrann-halenrhyd",
+        "childId": "odrann-halenrhyd",
+        "parentIds": [
+          "bryndor-halenrhyd",
+          "melyssa-halenrhyd"
+        ],
+        "partnershipId": "marriage-halenrhyd-land",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-gwelric-halenrhyd",
+        "childId": "gwelric-halenrhyd",
+        "parentIds": [
+          "bryndor-halenrhyd",
+          "melyssa-halenrhyd"
+        ],
+        "partnershipId": "marriage-halenrhyd-land",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-neryssa-halenrhyd",
+        "childId": "neryssa-halenrhyd",
+        "parentIds": [
+          "bryndor-halenrhyd",
+          "melyssa-halenrhyd"
+        ],
+        "partnershipId": "marriage-halenrhyd-land",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-cynradd-halenrhyd",
+        "childId": "cynradd-halenrhyd",
+        "parentIds": [
+          "odrig-halenrhyd",
+          "rhaenna-halenrhyd"
+        ],
+        "partnershipId": "marriage-halenrhyd-hof",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-mairfena-halenrhyd",
+        "childId": "mairfena-halenrhyd",
+        "parentIds": [
+          "odrig-halenrhyd",
+          "rhaenna-halenrhyd"
+        ],
+        "partnershipId": "marriage-halenrhyd-hof",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-dewrann-halenrhyd",
+        "childId": "dewrann-halenrhyd",
+        "parentIds": [
+          "odrig-halenrhyd",
+          "rhaenna-halenrhyd"
+        ],
+        "partnershipId": "marriage-halenrhyd-hof",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-gwenrith-halenrhyd",
+        "childId": "gwenrith-halenrhyd",
+        "parentIds": [
+          "odrig-halenrhyd",
+          "rhaenna-halenrhyd"
+        ],
+        "partnershipId": "marriage-halenrhyd-hof",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-iffryn-halenrhyd",
+        "childId": "iffryn-halenrhyd",
+        "parentIds": [
+          "rhydor-halenrhyd",
+          "gwenessa-halenrhyd"
+        ],
+        "partnershipId": "marriage-halenrhyd-rhydor",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-enora-halenrhyd",
+        "childId": "enora-halenrhyd",
+        "parentIds": [
+          "rhydor-halenrhyd",
+          "gwenessa-halenrhyd"
+        ],
+        "partnershipId": "marriage-halenrhyd-rhydor",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-eirwenna-halenrhyd",
+        "childId": "eirwenna-halenrhyd",
+        "parentIds": [
+          "cynradd-halenrhyd",
+          "ffionna-halenrhyd"
+        ],
+        "partnershipId": "marriage-halenrhyd-cynradd",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      }
+    ],
+    "houses": [
+      {
+        "id": "house-halenrhyd",
+        "name": "Familie Halenrhyd",
+        "motto": "",
+        "emblem": "../AleriaAlmanach/assets/gwynthor-horse-studs/wappen/halenrhyd-wappen-v2.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      }
+    ],
+    "cadetBranches": [],
+    "timeJumps": [
+      {
+        "id": "gap-halenrhyd-to-1664",
+        "parentPartnershipId": "marriage-haus-halenrhyd-founders",
+        "sharedParentPartnershipIds": [],
+        "parentPersonId": "",
+        "childIds": [
+          "idren-halenrhyd"
+        ],
+        "years": 0,
+        "fromYear": "????",
+        "toYear": "1664",
+        "label": "Nicht einzeln überlieferte Generationen bis Idren Halenrhyd",
+        "notes": "Der Zeitsprung ist der alleinige absolute Generationentrenner unter dem Hauswappen. Bekannte Nachkommen werden später ausschließlich hinter diesem Knoten ergänzt.",
+        "extensions": {
+          "preparedPlaceholder": true,
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      }
+    ],
+    "lineage": {
+      "founderPartnershipId": "marriage-haus-halenrhyd-founders",
+      "houseId": "house-halenrhyd",
+      "crestSubtitle": "",
+      "crestEmblemScale": 0.86,
+      "crestFrame": "iron",
+      "crestFrameScale": 1,
+      "timeGap": {
+        "enabled": false,
+        "years": 0,
+        "fromYear": "",
+        "toYear": "",
+        "label": ""
+      },
+      "originHouse": {
+        "enabled": false,
+        "id": "lineage-origin-house",
+        "houseId": "",
+        "name": "Ursprungshaus",
+        "subtitle": "",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "childIds": [],
+        "targetFamilyId": "",
+        "notes": "",
+        "timeGap": {
+          "enabled": false,
+          "years": 0,
+          "fromYear": "",
+          "toYear": "",
+          "label": ""
+        }
+      }
+    },
+    "presentation": {
+      "relationshipColors": {
+        "marriage": "#326c4a",
+        "engagement": "#b88b37",
+        "union": "#8e2724",
+        "affair": "#704485",
+        "concubinage": "#704485",
+        "political": "#9d7d48",
+        "forced": "#c7a974",
+        "biological": "#8e2724",
+        "adoptive": "#2f75a8",
+        "foster": "#2f75a8",
+        "step": "#7eb4d7",
+        "magical": "#704485",
+        "claimed": "#62615e"
+      }
+    },
+    "view": {
+      "focusPersonId": "haus-halenrhyd-gruender",
+      "orientation": "vertical",
+      "ancestorDepth": 8,
+      "descendantDepth": 8,
+      "limitGenerations": false,
+      "showSiblings": true
+    },
+    "extensions": {
+      "blankFamily": false,
+      "preparedTimeJump": true,
+      "pendingDescendantReview": false,
+      "sourceRevision": 2,
+      "chartLayoutPolicy": "strict-v1",
+      "sourceNote": "Familienakte nach Nutzerauftrag vom 13. November 2026 mit drei Betriebszweigen. Gorweth und Eirfena erhielten die ersten Porträts. Seit dem 2. Dezember 2026 sind die übrigen benannten Angehörigen auf der Hausseite und im Stammbaum bebildert.",
+      "registryManagedEntitySourceRevision": 1,
+      "halenrhydPortraitInventory": "halenrhyd-portraits-20261202",
+      "registryManagedExtensionFields": [
+        "halenrhydPortraitInventory",
+        "sourceNote"
+      ],
+      "registryManagedExtensionFieldRevisions": {
+        "halenrhydPortraitInventory": 2,
+        "sourceNote": 2
+      },
+      "registryManagedDocumentFieldRevisions": {},
+      "registryManagedHouseProfileFieldRevisions": {},
+      "registryManagedViewFieldRevisions": {},
+      "registryManagedLineageFieldRevisions": {},
+      "houseBiographyModule": {
+        "schema": "aleria.house-module",
+        "schemaVersion": 1,
+        "pageTitle": "Familie Halenrhyd",
+        "housePage": true,
+        "image": "../Stammbäume/../AleriaAlmanach/assets/gwynthor-horse-studs/portraits/gorweth-halenrhyd-v1.png",
+        "imageWidth": 38,
+        "imageSquare": false,
+        "imageTall": true,
+        "description": "Die große bürgerliche Familie dient Haus Wyrm und besitzt einen Sitz im Achterrat der Klingenden Münze. Gorweth führt das Stadtgestüt mit seiner Frau Eirfena. Sein Bruder Bryndor betreut die Rosszucht im östlichen Bannkreis, Odrig den eigenen Hof für Futter, Getreide, Gemüse und Vieh. Die drei Haushalte bleiben ein Familienverbund mit getrennt nachvollziehbaren Lieferungen und Aufgaben. Der bestehende Hufschmied und die Fleischbetriebe gehören zur wirtschaftlichen Grundlage der Familie; dieses Modul beschreibt Pferdehandel und Pferdezubehör.",
+        "quote": "",
+        "quoteBy": "",
+        "commentSequence": [],
+        "stats": [
+          [
+            "Voller Name",
+            "Familie Halenrhyd"
+          ],
+          [
+            "Rang",
+            "Bürgerlich"
+          ],
+          [
+            "Stammsitz",
+            "Gwynthor"
+          ],
+          [
+            "Grafschaft",
+            "Celtigerns Wacht"
+          ],
+          [
+            "Oberhaupt",
+            "Gorweth Halenrhyd"
+          ],
+          [
+            "Lehnsherr",
+            "Haus Wyrm"
+          ],
+          [
+            "Ursprung",
+            "Bannkreis Gwynthor"
+          ]
+        ],
+        "house": {
+          "crestImage": "../Stammbäume/../AleriaAlmanach/assets/gwynthor-horse-studs/wappen/halenrhyd-wappen-v2.png",
+          "sideWidth": 100,
+          "connectionPortraitHeight": 80,
+          "connectionTextOffset": 0,
+          "biographyTitle": "Über die Familie",
+          "biographyText": "Die große bürgerliche Familie dient Haus Wyrm und besitzt einen Sitz im Achterrat der Klingenden Münze. Gorweth führt das Stadtgestüt mit seiner Frau Eirfena. Sein Bruder Bryndor betreut die Rosszucht im östlichen Bannkreis, Odrig den eigenen Hof für Futter, Getreide, Gemüse und Vieh. Die drei Haushalte bleiben ein Familienverbund mit getrennt nachvollziehbaren Lieferungen und Aufgaben. Der bestehende Hufschmied und die Fleischbetriebe gehören zur wirtschaftlichen Grundlage der Familie; dieses Modul beschreibt Pferdehandel und Pferdezubehör.",
+          "abilitiesTitle": "Einfluss und Aufgaben",
+          "abilities": [],
+          "historyTitle": "Herkunft und Lebensweg",
+          "historyText": "Nach den unbekannten historischen Gründern und einer Überlieferungslücke beginnt die namentlich ausgearbeitete Familie mit Idren und Branessa. Ihre drei Söhne Gorweth, Odrig und Bryndor führen heute die städtischen, landwirtschaftlichen und züchterischen Aufgaben fort. Mehrere Kinder und Enkel gehören zu den drei Haushalten.",
+          "worksTitle": "Prägende Ereignisse",
+          "works": [],
+          "extraSections": [
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Werte und Stellung",
+              "text": "Verlässliche Pferdekenntnis und nachvollziehbare Geschäftsführung."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Besitz und Lebensgrundlage",
+              "text": "Zum Familienbesitz gehören das Stadtgestüt Zum Silberhalm mit Pferdeankauf, Verkauf und Sattlerei, die eigene Rosszucht im östlichen Bannkreis sowie ein Bauernhof für Futter, Getreide und Vieh. Hufschmied, Schlachterei und Metzgerei bleiben weitere bestehende Familienbetriebe. Die Bindung an Haus Wyrm und ein Sitz im Achterrat der Klingenden Münze sind erhalten."
+            }
+          ],
+          "triviaTitle": "Besonderheiten",
+          "trivia": [],
+          "quotesTitle": "Hausmotto",
+          "quotes": [],
+          "connectionsTitle": "Verbündete und Kadettenhäuser",
+          "connections": [],
+          "documentsTitle": "Mehr über das Haus",
+          "documents": [
+            {
+              "icon": "../Stammbäume/../AleriaAlmanach/assets/gwynthor-horse-studs/wappen/halenrhyd-wappen-v2.png",
+              "title": "Familie Halenrhyd · vollständige Hausseite",
+              "text": "Familiengeschichte, Lebensgrundlage und verlinkte Angehörige.",
+              "link": "../Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-halenrhyd"
+            },
+            {
+              "title": "Zum Silberhalm",
+              "text": "Halenrhyd · Pferdeankauf, Verkauf und Sattlerei",
+              "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=zum-silberhalm-halenrhyd",
+              "icon": "../AleriaAlmanach/assets/gwynthor-horse-studs/signs/halenrhyd-schild-v1.png"
+            }
+          ],
+          "footer": ""
+        }
+      }
+    }
+  }
+}

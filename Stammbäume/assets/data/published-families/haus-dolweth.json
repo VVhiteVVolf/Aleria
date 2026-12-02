@@ -1,0 +1,724 @@
+{
+  "schemaVersion": 1,
+  "familyId": "haus-dolweth",
+  "revision": 1,
+  "updatedAt": "2026-12-02T04:28:03.358Z",
+  "family": {
+    "schema": "aleria.family-tree",
+    "schemaVersion": 1,
+    "document": {
+      "id": "haus-dolweth",
+      "title": "Familie Dolweth",
+      "motto": "",
+      "description": "Kleine Rheunwaith-Familie auf der Dolweth-Kate mit bescheidenem Viehbestand. Sie trauert um ihre achtzehnjährige Tochter Lleian, die vor wenigen Tagen ermordet wurde.",
+      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-dolweth.png",
+      "houseProfile": {
+        "rankId": "commoner",
+        "seat": "Dolweth-Kate",
+        "barony": "Llamreis Ankunft",
+        "county": "Celtigerns Wacht",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "",
+        "liegeHouseName": "",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "regionEmblems": {
+          "seat": "",
+          "barony": "",
+          "county": "",
+          "kingdom": ""
+        }
+      }
+    },
+    "persons": [
+      {
+        "id": "haus-dolweth-gruender",
+        "worldPersonId": "person--haus-dolweth--haus-dolweth-gruender",
+        "name": "Unbekannter Gründer",
+        "title": "Gründer des Hauses",
+        "sex": "male",
+        "status": "dead",
+        "birth": "",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-dolweth",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Gründerfamilie"
+        ],
+        "notes": "Historische Gründerfigur vor dem Überlieferungssprung; Name und genaue Lebensdaten sind noch nicht belegt.",
+        "extensions": {}
+      },
+      {
+        "id": "haus-dolweth-gruenderin",
+        "worldPersonId": "person--haus-dolweth--haus-dolweth-gruenderin",
+        "name": "Unbekannte Gründerin",
+        "title": "Gründerin des Hauses",
+        "sex": "female",
+        "status": "dead",
+        "birth": "",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-dolweth",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [
+          "Gründerfamilie"
+        ],
+        "notes": "Historische Gründerfigur vor dem Überlieferungssprung; Name und genaue Lebensdaten sind noch nicht belegt.",
+        "extensions": {}
+      },
+      {
+        "id": "aled-dolweth",
+        "worldPersonId": "person--haus-dolweth--aled-dolweth",
+        "name": "Aled Dolweth",
+        "title": "Kleinbauer",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1699",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-dolweth/aled-dolweth-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-dolweth",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "41 Jahre. Bewirtschaftet mit seiner Frau eine kleine Kate mit wenigen Tieren. Trauert um Lleian.",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "sioned-spouse-dolweth",
+        "worldPersonId": "person--family-tree--sioned-spouse-dolweth",
+        "name": "Sioned",
+        "title": "Kleinbäuerin",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1701",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-dolweth/sioned-spouse-dolweth-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "39 Jahre. Mutter Lleians und Peredurs. Der Verlust der Tochter ist noch frisch; Herkunftsfamilie nicht festgelegt.",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "lleian-dolweth",
+        "worldPersonId": "person--haus-dolweth--lleian-dolweth",
+        "name": "Lleian Dolweth",
+        "title": "Verstorbene Tochter",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1722",
+        "death": "1740",
+        "portrait": "../Anzeigetafeln/assets/images/notices/castell-ysgellfor/gedenken/lleian-dolweth-v2.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-dolweth",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "18 Jahre. Wurde vor wenigen Tagen Opfer des Fleischsammlers. Fundbefunde stehen im Ermittlungsbuch Meredydd Gwyllachs. Genauer Tattag und eigene Täterbeobachtungen sind nicht gesichert.",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "peredur-dolweth",
+        "worldPersonId": "person--haus-dolweth--peredur-dolweth",
+        "name": "Peredur Dolweth",
+        "title": "Kind auf der Kate",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1729",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-dolweth/peredur-dolweth-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-dolweth",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "11 Jahre. Lleians jüngerer Bruder; lebt im trauernden Haushalt.",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "arwel-dolweth",
+        "worldPersonId": "person--haus-dolweth--arwel-dolweth",
+        "name": "Arwel Dolweth",
+        "title": "Kleinbauer und Bruder Aleds",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1702",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-dolweth/arwel-dolweth-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-dolweth",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "38 Jahre. Gehört zum gemeinsamen Landhaushalt und trägt dort die altersgemäßen Aufgaben mit.",
+        "extensions": {
+          "authoredSource": "fleischsammler-familien-20261114",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "meirwen-spouse-dolweth",
+        "worldPersonId": "person--family-tree--meirwen-spouse-dolweth",
+        "name": "Meirwen",
+        "title": "Bäuerin für Garten und Kleinvieh",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1704",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-dolweth/meirwen-spouse-dolweth-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "36 Jahre. Gehört zum gemeinsamen Landhaushalt und trägt dort die altersgemäßen Aufgaben mit. Die Herkunftsfamilie ist nicht benannt.",
+        "extensions": {
+          "authoredSource": "fleischsammler-familien-20261114",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "cynan-dolweth",
+        "worldPersonId": "person--haus-dolweth--cynan-dolweth",
+        "name": "Cynan Dolweth",
+        "title": "Acker- und Fuhrhelfer",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1723",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-dolweth/cynan-dolweth-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-dolweth",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "17 Jahre. Gehört zum gemeinsamen Landhaushalt und trägt dort die altersgemäßen Aufgaben mit.",
+        "extensions": {
+          "authoredSource": "fleischsammler-familien-20261114",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "lowri-dolweth",
+        "worldPersonId": "person--haus-dolweth--lowri-dolweth",
+        "name": "Lowri Dolweth",
+        "title": "Junge Gartenhelferin",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1725",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-dolweth/lowri-dolweth-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-dolweth",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "15 Jahre. Gehört zum gemeinsamen Landhaushalt und trägt dort die altersgemäßen Aufgaben mit.",
+        "extensions": {
+          "authoredSource": "fleischsammler-familien-20261114",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "gwion-dolweth",
+        "worldPersonId": "person--haus-dolweth--gwion-dolweth",
+        "name": "Gwion Dolweth",
+        "title": "Hofkind",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1729",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-dolweth/gwion-dolweth-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-dolweth",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "11 Jahre. Gehört zum gemeinsamen Landhaushalt und trägt dort die altersgemäßen Aufgaben mit.",
+        "extensions": {
+          "authoredSource": "fleischsammler-familien-20261114",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "elin-dolweth",
+        "worldPersonId": "person--haus-dolweth--elin-dolweth",
+        "name": "Elin Dolweth",
+        "title": "Hofkind",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1733",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-dolweth/elin-dolweth-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-dolweth",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "7 Jahre. Gehört zum gemeinsamen Landhaushalt und trägt dort die altersgemäßen Aufgaben mit.",
+        "extensions": {
+          "authoredSource": "fleischsammler-familien-20261114",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      }
+    ],
+    "partnerships": [
+      {
+        "id": "marriage-haus-dolweth-founders",
+        "participantIds": [
+          "haus-dolweth-gruender",
+          "haus-dolweth-gruenderin"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Gründerehe des Hauses.",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-aled-sioned-dolweth",
+        "participantIds": [
+          "aled-dolweth",
+          "sioned-spouse-dolweth"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "chartAlignChildGroupBelowParentPair": true
+        }
+      },
+      {
+        "id": "marriage-arwel-dolweth-meirwen-spouse-dolweth",
+        "participantIds": [
+          "arwel-dolweth",
+          "meirwen-spouse-dolweth"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "chartAlignChildGroupBelowParentPair": true
+        }
+      }
+    ],
+    "parentages": [
+      {
+        "id": "parentage-aled-dolweth",
+        "childId": "aled-dolweth",
+        "parentIds": [
+          "haus-dolweth-gruender",
+          "haus-dolweth-gruenderin"
+        ],
+        "partnershipId": "marriage-haus-dolweth-founders",
+        "type": "claimed",
+        "legitimacy": "unknown",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Unbekannte Generationen; keine unmittelbare biologische Elternschaft.",
+        "extensions": {
+          "timeJumpId": "gap-dolweth-to-1699"
+        }
+      },
+      {
+        "id": "parentage-arwel-dolweth",
+        "childId": "arwel-dolweth",
+        "parentIds": [
+          "haus-dolweth-gruender",
+          "haus-dolweth-gruenderin"
+        ],
+        "partnershipId": "marriage-haus-dolweth-founders",
+        "type": "claimed",
+        "legitimacy": "unknown",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Unbekannte Generationen; keine unmittelbare biologische Elternschaft.",
+        "extensions": {
+          "timeJumpId": "gap-dolweth-to-1699"
+        }
+      },
+      {
+        "id": "parentage-lleian-dolweth",
+        "childId": "lleian-dolweth",
+        "parentIds": [
+          "aled-dolweth",
+          "sioned-spouse-dolweth"
+        ],
+        "partnershipId": "marriage-aled-sioned-dolweth",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-peredur-dolweth",
+        "childId": "peredur-dolweth",
+        "parentIds": [
+          "aled-dolweth",
+          "sioned-spouse-dolweth"
+        ],
+        "partnershipId": "marriage-aled-sioned-dolweth",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-cynan-dolweth",
+        "childId": "cynan-dolweth",
+        "parentIds": [
+          "arwel-dolweth",
+          "meirwen-spouse-dolweth"
+        ],
+        "partnershipId": "marriage-arwel-dolweth-meirwen-spouse-dolweth",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-lowri-dolweth",
+        "childId": "lowri-dolweth",
+        "parentIds": [
+          "arwel-dolweth",
+          "meirwen-spouse-dolweth"
+        ],
+        "partnershipId": "marriage-arwel-dolweth-meirwen-spouse-dolweth",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-gwion-dolweth",
+        "childId": "gwion-dolweth",
+        "parentIds": [
+          "arwel-dolweth",
+          "meirwen-spouse-dolweth"
+        ],
+        "partnershipId": "marriage-arwel-dolweth-meirwen-spouse-dolweth",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-elin-dolweth",
+        "childId": "elin-dolweth",
+        "parentIds": [
+          "arwel-dolweth",
+          "meirwen-spouse-dolweth"
+        ],
+        "partnershipId": "marriage-arwel-dolweth-meirwen-spouse-dolweth",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      }
+    ],
+    "houses": [
+      {
+        "id": "house-dolweth",
+        "name": "Familie Dolweth",
+        "motto": "",
+        "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-dolweth.png",
+        "status": "active"
+      }
+    ],
+    "cadetBranches": [],
+    "timeJumps": [
+      {
+        "id": "gap-dolweth-to-1699",
+        "parentPartnershipId": "marriage-haus-dolweth-founders",
+        "sharedParentPartnershipIds": [],
+        "parentPersonId": "",
+        "childIds": [
+          "aled-dolweth",
+          "arwel-dolweth"
+        ],
+        "years": 0,
+        "fromYear": "????",
+        "toYear": "1699",
+        "label": "Nicht einzeln überlieferte Generationen bis zur heutigen Familie",
+        "notes": "Der Zeitsprung ist der alleinige absolute Generationentrenner unter dem Hauswappen. Bekannte Nachkommen werden später ausschließlich hinter diesem Knoten ergänzt.",
+        "extensions": {
+          "preparedPlaceholder": false
+        }
+      }
+    ],
+    "lineage": {
+      "founderPartnershipId": "marriage-haus-dolweth-founders",
+      "houseId": "house-dolweth",
+      "crestSubtitle": "Haushalt im Jahr 1740",
+      "crestEmblemScale": 0.86,
+      "crestFrame": "iron",
+      "crestFrameScale": 1,
+      "timeGap": {
+        "enabled": false,
+        "years": 0,
+        "fromYear": "",
+        "toYear": "",
+        "label": ""
+      },
+      "originHouse": {
+        "enabled": false,
+        "id": "lineage-origin-house",
+        "houseId": "",
+        "name": "Ursprungshaus",
+        "subtitle": "",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "childIds": [],
+        "targetFamilyId": "",
+        "notes": "",
+        "timeGap": {
+          "enabled": false,
+          "years": 0,
+          "fromYear": "",
+          "toYear": "",
+          "label": ""
+        }
+      }
+    },
+    "presentation": {
+      "relationshipColors": {
+        "marriage": "#326c4a",
+        "engagement": "#b88b37",
+        "union": "#8e2724",
+        "affair": "#704485",
+        "concubinage": "#704485",
+        "political": "#9d7d48",
+        "forced": "#c7a974",
+        "biological": "#8e2724",
+        "adoptive": "#2f75a8",
+        "foster": "#2f75a8",
+        "step": "#7eb4d7",
+        "magical": "#704485",
+        "claimed": "#62615e"
+      }
+    },
+    "view": {
+      "focusPersonId": "aled-dolweth",
+      "orientation": "vertical",
+      "ancestorDepth": 8,
+      "descendantDepth": 8,
+      "limitGenerations": false,
+      "showSiblings": true
+    },
+    "extensions": {
+      "blankFamily": false,
+      "sourceRevision": 3,
+      "preparedTimeJump": false,
+      "chartLayoutPolicy": "strict-v1",
+      "registryManagedLineageFields": [
+        "founderPartnershipId"
+      ],
+      "registryManagedLineageFieldRevisions": {
+        "founderPartnershipId": 2
+      },
+      "registryManagedExtensionFields": [
+        "blankFamily",
+        "preparedTimeJump",
+        "chartLayoutPolicy",
+        "gwynthorHouseholdPortraitInventory"
+      ],
+      "registryManagedExtensionFieldRevisions": {
+        "blankFamily": 2,
+        "preparedTimeJump": 2,
+        "chartLayoutPolicy": 2,
+        "gwynthorHouseholdPortraitInventory": 3
+      },
+      "sourceNote": "Nutzerauftrag vom 14. November 2026: bestehender Haushalt mit weiteren Arbeits- und Familienzweigen ergänzt. Unbekannte Gründer, Wappen und serieller Zeitsprung; bestehende Identitäten erhalten. Keine neuen Porträts. Lleians Alter und der wenige Tage zurückliegende Tod sind Nutzerfestlegungen; Name und übriger Haushalt wurden neu ausgearbeitet.",
+      "houseBiographyModule": {
+        "schema": "aleria.house-module",
+        "schemaVersion": 1,
+        "housePage": true,
+        "pageTitle": "Familie Dolweth",
+        "description": "Kleine Rheunwaith-Familie auf der Dolweth-Kate mit bescheidenem Viehbestand. Sie trauert um ihre achtzehnjährige Tochter Lleian, die vor wenigen Tagen ermordet wurde.",
+        "quote": "",
+        "quoteBy": "",
+        "image": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-dolweth.png",
+        "stats": [
+          [
+            "Familie",
+            "Dolweth"
+          ],
+          [
+            "Stand",
+            "Bürgerliche Rheunwaith-Familie"
+          ],
+          [
+            "Stammsitz",
+            "Dolweth-Kate · Gwynthor"
+          ]
+        ],
+        "house": {
+          "crestImage": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-dolweth.png",
+          "sideWidth": 100,
+          "biographyTitle": "Dolweth-Kate",
+          "biographyText": "<p>Die Dolweth-Kate liegt südlich des größeren Versorgerhofes. Die Familie hält nur wenige Tiere und ist nicht groß genug, um als eigener Viehhof zu gelten. Mit ihren bescheidenen Überschüssen leistet sie dennoch ihren Beitrag.</p>",
+          "historyTitle": "Die heutige Familie",
+          "historyText": "<p>Aled und Sioned leben mit ihrem Sohn Peredur in tiefer Trauer. Ihre Tochter Lleian wurde achtzehn Jahre alt. Vor wenigen Tagen wurde sie Opfer des Fleischsammlers. Die Familie hat den Verlust noch nicht verarbeitet.</p>",
+          "worksTitle": "Arbeit und Versorgung",
+          "works": [
+            "Versorgung weniger eigener Tiere.",
+            "Kleine Überschüsse für die Umgebung.",
+            "Weiterführen des Haushalts trotz des frischen Verlusts."
+          ],
+          "connectionsTitle": "Verbindungen",
+          "connections": [],
+          "documentsTitle": "Orte und Verweise",
+          "documents": [
+            {
+              "title": "Dolweth-Kate",
+              "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-dolweth.png",
+              "text": "Kleine ländliche Kate mit wenigen eigenen Viehbeständen; der bescheidene Haushalt trägt zur örtlichen Versorgung bei.",
+              "link": "../Karten/karte.html?map=cenyr-celtigerns-wacht-llamrais-ankunft-gwynthor-bannkreis&pin=gwynthor-marking-118"
+            }
+          ]
+        }
+      },
+      "registryManagedDocumentFieldRevisions": {},
+      "registryManagedHouseProfileFieldRevisions": {},
+      "registryManagedViewFieldRevisions": {},
+      "registryManagedEntitySourceRevision": 2,
+      "gwynthorHouseholdPortraitInventory": "llythfor-dolweth-brynial-portraits-20261202"
+    }
+  }
+}

@@ -93,7 +93,7 @@ export const CELTIGERNS_WACHT_FAMILY_SOURCES = Object.freeze([
     sourceNote: 'Der Nutzer bestätigt Merfyn als Vater von Einion und Bledri sowie Bledri als Vater von Mererid. Patricks Fließtext nennt Einion als 99-jährigen Vogt. Die Bildbeschriftung nennt Merfyn (99, Vogt) und Einion (in seinen Siebzigern). Die Datierung im Arbeitsstammbaum orientiert sich an der bestätigten Generationenfolge und der Beschriftung. Die widersprüchliche Amtsangabe bleibt dokumentiert.',
   }),
   family({
-    slug: 'macrell', name: 'Macrell', patron: 'Saethwyr', rank: 'knight-simple', portraits: MACRELL_PORTRAITS,
+    slug: 'macrell', name: 'Macrell', patron: 'Saethwyr', rank: 'knight', portraits: MACRELL_PORTRAITS,
     figureLabel: 'Seekrieger des Hauses Macrell',
     summary: 'Junges Ritterhaus aus der Seefahrt im Umfeld des Hauses Saethwyr. Ein bürgerlicher Schiffskapitän begründete die Linie nach seinem Ritterschlag.',
     founderTitle: 'Schiffskapitän · Name offen',

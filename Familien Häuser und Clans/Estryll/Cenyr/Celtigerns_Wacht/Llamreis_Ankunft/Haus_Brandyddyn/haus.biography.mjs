@@ -56,7 +56,7 @@ export const HOUSE_BIOGRAPHY = {
     "abilitiesTitle": "Einfluss und Aufgaben",
     "abilities": [],
     "historyTitle": "Herkunft der Familie",
-    "historyText": "Auf das unbekannte Gründerpaar und das Hauswappen folgt eine Überlieferungslücke. Die namentlich bekannte Linie beginnt mit Rhychwyn Brândyddyn (1637–1725).",
+    "historyText": "Auf das unbekannte Gründerpaar und das Hauswappen folgt eine Überlieferungslücke. Die namentlich bekannte Linie beginnt mit Rhychwyn Brândyddyn (1637–1725).\n\nTreforid steht im regulären Waffendienst der Draig. Eilwarths Zweig ist auch in ihrer Kanzlei vertreten. Treforids und Brithwals Haushalte führen die jüngeren Linien weiter.",
     "worksTitle": "Prägende Ereignisse",
     "works": [],
     "extraSections": [

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "familyId": "haus-falchdyn",
-  "revision": 2,
-  "updatedAt": "2026-11-08T17:36:05.524Z",
+  "revision": 3,
+  "updatedAt": "2026-12-02T04:28:03.358Z",
   "family": {
     "schema": "aleria.family-tree",
     "schemaVersion": 1,
@@ -124,7 +124,7 @@
         "status": "dead",
         "birth": "1664",
         "death": "1736",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-falchdyn/eirlys-spouse-falchdyn-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "",
         "familyRole": "married",
@@ -133,7 +133,13 @@
         "notes": "",
         "extensions": {
           "registryManagedSourceRevision": 3,
-          "registryManagedFieldRevisions": {}
+          "registryManagedFieldRevisions": {},
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 6
+          }
         }
       },
       {
@@ -185,7 +191,7 @@
         "status": "dead",
         "birth": "1667",
         "death": "1738",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-falchdyn/mabli-spouse-falchdyn-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "",
         "familyRole": "married",
@@ -194,7 +200,13 @@
         "notes": "",
         "extensions": {
           "registryManagedSourceRevision": 3,
-          "registryManagedFieldRevisions": {}
+          "registryManagedFieldRevisions": {},
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 6
+          }
         }
       },
       {
@@ -206,7 +218,7 @@
         "status": "dead",
         "birth": "1666",
         "death": "1737",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-falchdyn/madoc-falchdyn-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-falchdyn",
         "familyRole": "core",
@@ -215,7 +227,13 @@
         "notes": "",
         "extensions": {
           "registryManagedSourceRevision": 3,
-          "registryManagedFieldRevisions": {}
+          "registryManagedFieldRevisions": {},
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 6
+          }
         }
       },
       {
@@ -227,7 +245,7 @@
         "status": "alive",
         "birth": "1669",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-falchdyn/seren-spouse-falchdyn-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "",
         "familyRole": "married",
@@ -236,7 +254,13 @@
         "notes": "",
         "extensions": {
           "registryManagedSourceRevision": 3,
-          "registryManagedFieldRevisions": {}
+          "registryManagedFieldRevisions": {},
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 6
+          }
         }
       },
       {
@@ -587,7 +611,7 @@
         "status": "alive",
         "birth": "1695",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-falchdyn/angharad-falchdyn-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-falchdyn",
         "familyRole": "core",
@@ -596,7 +620,13 @@
         "notes": "Heiratete in ein nicht näher überliefertes Bürgerhaus; ihre Nachkommen werden nicht in der Falchdyn-Linie fortgeführt.",
         "extensions": {
           "registryManagedSourceRevision": 3,
-          "registryManagedFieldRevisions": {}
+          "registryManagedFieldRevisions": {},
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 6
+          }
         }
       },
       {
@@ -629,7 +659,7 @@
         "status": "alive",
         "birth": "1698",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-falchdyn/efa-falchdyn-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-falchdyn",
         "familyRole": "core",
@@ -638,7 +668,13 @@
         "notes": "Heiratete in ein nicht näher überliefertes Bürgerhaus; ihre Nachkommen werden nicht in der Falchdyn-Linie fortgeführt.",
         "extensions": {
           "registryManagedSourceRevision": 3,
-          "registryManagedFieldRevisions": {}
+          "registryManagedFieldRevisions": {},
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 6
+          }
         }
       },
       {
@@ -671,7 +707,7 @@
         "status": "alive",
         "birth": "1701",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-falchdyn/nest-falchdyn-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-falchdyn",
         "familyRole": "core",
@@ -680,7 +716,13 @@
         "notes": "Heiratete in ein nicht näher überliefertes Bürgerhaus; ihre Nachkommen werden nicht in der Falchdyn-Linie fortgeführt.",
         "extensions": {
           "registryManagedSourceRevision": 3,
-          "registryManagedFieldRevisions": {}
+          "registryManagedFieldRevisions": {},
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 6
+          }
         }
       },
       {
@@ -819,7 +861,7 @@
         "status": "alive",
         "birth": "1716",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-falchdyn/tegid-falchdyn-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-falchdyn",
         "familyRole": "core",
@@ -837,6 +879,9 @@
             "title": 3,
             "tags": 3,
             "notes": 3
+          },
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 6
           }
         }
       },
@@ -849,7 +894,7 @@
         "status": "alive",
         "birth": "1720",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-falchdyn/eluned-falchdyn-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-falchdyn",
         "familyRole": "core",
@@ -867,6 +912,9 @@
             "title": 3,
             "tags": 3,
             "notes": 3
+          },
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 6
           }
         }
       },
@@ -915,7 +963,7 @@
         "status": "alive",
         "birth": "1718",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-falchdyn/seren-falchdyn-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-falchdyn",
         "familyRole": "core",
@@ -933,6 +981,9 @@
             "title": 3,
             "tags": 3,
             "notes": 3
+          },
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 6
           }
         }
       },
@@ -945,7 +996,7 @@
         "status": "alive",
         "birth": "1723",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-falchdyn/aled-falchdyn-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-falchdyn",
         "familyRole": "core",
@@ -963,6 +1014,9 @@
             "title": 3,
             "tags": 3,
             "notes": 3
+          },
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 6
           }
         }
       },
@@ -975,7 +1029,7 @@
         "status": "alive",
         "birth": "1717",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-falchdyn/maredudd-falchdyn-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-falchdyn",
         "familyRole": "core",
@@ -993,6 +1047,9 @@
             "title": 3,
             "tags": 3,
             "notes": 3
+          },
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 6
           }
         }
       },
@@ -1005,7 +1062,7 @@
         "status": "alive",
         "birth": "1721",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-falchdyn/ffion-falchdyn-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-falchdyn",
         "familyRole": "core",
@@ -1023,6 +1080,9 @@
             "title": 3,
             "tags": 3,
             "notes": 3
+          },
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 6
           }
         }
       },
@@ -1035,7 +1095,7 @@
         "status": "alive",
         "birth": "1725",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-falchdyn/idris-falchdyn-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-falchdyn",
         "familyRole": "core",
@@ -1053,6 +1113,9 @@
             "title": 3,
             "tags": 3,
             "notes": 3
+          },
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 6
           }
         }
       }
@@ -1965,7 +2028,7 @@
       "blankFamily": false,
       "preparedTimeJump": true,
       "pendingDescendantReview": false,
-      "sourceRevision": 5,
+      "sourceRevision": 6,
       "sourceModule": "Haus Falchdyn und Celtigerns Echo (Ausarbeitung 1740)",
       "sourceNote": "Haus Falchdyn folgt der vorgegebenen Struktur: ein unbekanntes Gründerpaar, genau ein serieller Überlieferungssprung und danach drei Brüder als Großvätergeneration. Dafydd und Iorwerth leben 1740 und führen die Linie über jeweils zwei Söhne bis zu elf unverheirateten Sprösslingen fort. Madoc besitzt ausschließlich vier wegverheiratete Töchter. Nur Llio wird mit dem bereits bestehenden Geraint Maerllys verbunden; dieselbe Weltperson und dieselbe Ehe erscheinen beidseitig, ohne fremde Nachkommen im Falchdyn-Baum zu doppeln. Die übrigen drei Zielhäuser bleiben mangels Vorgabe unbekannt. Dreizehn bereitgestellte Personenportraits und Gethins neu erzeugtes Porträt, Wappen, Hausbild und Emblem von Celtigerns Echo wurden lokal gesichert und quellenbelegt. Die Berufsprofile der jungen Generation bleiben bis auf Ceredig, Branwen, Taliesin und den gerichtlich ausgebildeten Fürsprecher Gethin bewusst offen. Das eingebettete Häuser-Modul dokumentiert Zeitung, Schreiberschule, Redaktionsnetz und den volksnahen Familienkern.",
       "houseBiographyModule": {
@@ -2174,7 +2237,8 @@
         "regionEmblems": 3
       },
       "registryManagedExtensionFieldRevisions": {
-        "tailoringContentInventory": 5
+        "tailoringContentInventory": 5,
+        "falchdynPortraitInventory": 6
       },
       "registryManagedViewFieldRevisions": {
         "focusPersonId": 3,
@@ -2184,12 +2248,14 @@
       "registryManagedEntitySourceRevision": 3,
       "tailoringContentInventory": "gwniwr-maerllys-20261108",
       "registryManagedExtensionFields": [
-        "tailoringContentInventory"
+        "tailoringContentInventory",
+        "falchdynPortraitInventory"
       ],
+      "falchdynPortraitInventory": "falchdyn-family-portraits-20261202",
       "registryTombstones": {},
       "registryUpgrade": {
-        "fromRevision": 4,
-        "toRevision": 5
+        "fromRevision": 5,
+        "toRevision": 6
       }
     }
   }

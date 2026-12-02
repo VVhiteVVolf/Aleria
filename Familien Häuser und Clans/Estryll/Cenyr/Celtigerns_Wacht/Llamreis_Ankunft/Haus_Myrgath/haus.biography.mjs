@@ -4,7 +4,7 @@ export const HOUSE_BIOGRAPHY = {
   "schemaVersion": 1,
   "pageTitle": "Haus Myrgath",
   "housePage": true,
-  "image": "../Stammbäume/assets/images/portraits/haus-myrgath/lleucu-myrgath.png",
+  "image": "../Stammbäume/assets/images/portraits/haus-myrgath/lleucu-myrgath-v2.webp",
   "imageWidth": 38,
   "imageSquare": false,
   "imageTall": true,
@@ -56,7 +56,7 @@ export const HOUSE_BIOGRAPHY = {
     "abilitiesTitle": "Einfluss und Aufgaben",
     "abilities": [],
     "historyTitle": "Herkunft der Familie",
-    "historyText": "Auf das unbekannte Gründerpaar und das Hauswappen folgt eine Überlieferungslücke. Die namentlich bekannte Linie beginnt mit Gwelfawr Myrgath (1638–1717).",
+    "historyText": "Auf das unbekannte Gründerpaar und das Hauswappen folgt eine Überlieferungslücke. Die namentlich bekannte Linie beginnt mit Gwelfawr Myrgath (1638–1717).\n\nMaelban fiel im Großen Krieg 1720. Erydwyns und Gwyrhaels Nachkommen führen den Wachdienst weiter. Angehörige der Familie dienen vorwiegend als Waffenknechte und Soldaten.",
     "worksTitle": "Prägende Ereignisse",
     "works": [],
     "extraSections": [

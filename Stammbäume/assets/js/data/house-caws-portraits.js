@@ -1,9 +1,37 @@
-// Unveränderte Porträts aus der gelieferten Familienübersicht.
+// Porträts der gelieferten Personen und der benannten Blutsverwandten.
 const root = 'assets/images/portraits/haus-caws';
 
 export const CAWS_PORTRAITS = Object.freeze({
   'goronvy-caws': `${root}/goronvy-caws.jpeg`,
   'bedwyr-caws': `${root}/bedwyr-caws.jpeg`,
   'morys-caws': `${root}/morys-caws.jpeg`,
-  'eirwyn-caws': `${root}/eirwyn-caws.jpeg`
+  'eirwyn-caws': `${root}/eirwyn-caws.jpeg`,
+
+  'planung-caws-alte-baeuerin': `${root}/thala-caws-v1.webp`,
+  'planung-caws-alter-hofhalter': `${root}/oenor-caws-v1.webp`,
+  'planung-caws-goronvys-vater': `${root}/brenian-caws-v1.webp`,
+  'planung-caws-goronvys-onkel': `${root}/firic-caws-v1.webp`,
+  'planung-caws-aeltere-tante': `${root}/nerae-caws-v1.webp`,
+  'planung-caws-juengere-tante': `${root}/brenwen-caws-v1.webp`,
+  'planung-caws-goronvys-schwester': `${root}/ella-caws-v1.webp`,
+  'planung-caws-juengere-schwester': `${root}/dyna-caws-v1.webp`,
+  'planung-caws-goronvys-bruder': `${root}/iwran-caws-v1.webp`,
+  'planung-caws-aeltere-base': `${root}/rhewia-caws-v1.webp`,
+  'planung-caws-vetter-des-kaesemeisters': `${root}/lleuan-caws-v1.webp`,
+  'planung-caws-juengere-base': `${root}/cyrys-caws-v1.webp`,
+  'planung-caws-bedwyrs-schwester': `${root}/gwenys-caws-v1.webp`,
+  'planung-caws-bedwyrs-juengerer-bruder': `${root}/neddian-caws-v1.webp`,
+  'planung-caws-zweite-tochter-auf-dem-hof': `${root}/saira-caws-v1.webp`,
+  'planung-caws-dritte-tochter-auf-dem-hof': `${root}/jannin-caws-v1.webp`,
+  'planung-caws-kind-von-morys': `${root}/helan-caws-v1.webp`,
+  'planung-caws-vetter-von-bedwyr': `${root}/peric-caws-v1.webp`,
+  'planung-caws-base-von-bedwyr': `${root}/avelae-caws-v1.webp`,
+  'planung-caws-juengster-vetter': `${root}/maelen-caws-v1.webp`,
+  'planung-caws-aeltere-tochter-des-vetters': `${root}/iwrena-caws-v2.webp`,
+  'planung-caws-juengere-tochter-des-vetters': `${root}/perdia-caws-v1.webp`,
+  'planung-caws-kind-des-hofvetters': `${root}/firia-caws-v1.webp`,
+  'planung-caws-bedwyrs-aelteste-tochter': `${root}/gwenwen-caws-v1.webp`,
+  'planung-caws-bedwyrs-sohn': `${root}/janan-caws-v1.webp`,
+  'planung-caws-morys-aelteste-tochter': `${root}/cyreth-caws-v1.webp`,
+  'planung-caws-morys-aelterer-sohn': `${root}/perban-caws-v1.webp`,
 });

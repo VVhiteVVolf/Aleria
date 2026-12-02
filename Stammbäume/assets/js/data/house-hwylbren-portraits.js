@@ -1,8 +1,37 @@
-// Unveränderte Porträts aus der gelieferten Familienübersicht.
+// Porträts der gelieferten Personen und der benannten Blutsverwandten.
 const root = 'assets/images/portraits/haus-hwylbren';
 
 export const HWYLBREN_PORTRAITS = Object.freeze({
   'morfudd-hwylbren': `${root}/morfudd-hwylbren.jpeg`,
   'gwrgan-hwylbren': `${root}/gwrgan-hwylbren.jpeg`,
-  'heulwen-hwylbren': `${root}/heulwen-hwylbren.jpeg`
+  'heulwen-hwylbren': `${root}/heulwen-hwylbren.jpeg`,
+
+  'planung-hwylbren-erste-alte-schwester': `${root}/oenella-hwylbren-v1.webp`,
+  'planung-hwylbren-alter-segelmacher': `${root}/maelar-hwylbren-v1.webp`,
+  'planung-hwylbren-zweite-alte-schwester': `${root}/brena-hwylbren-v1.webp`,
+  'planung-hwylbren-alter-bruder': `${root}/uwchen-hwylbren-v1.webp`,
+  'planung-hwylbren-morfudds-vater': `${root}/lleuwyn-hwylbren-v1.webp`,
+  'planung-hwylbren-morfudds-onkel': `${root}/abaelian-hwylbren-v1.webp`,
+  'planung-hwylbren-aeltere-tochter-des-alten-bruders': `${root}/fira-hwylbren-v1.webp`,
+  'planung-hwylbren-juengere-tochter-des-alten-bruders': `${root}/lleiryn-hwylbren-v1.webp`,
+  'planung-hwylbren-morfudds-bruder': `${root}/neddeth-hwylbren-v1.webp`,
+  'planung-hwylbren-morfudds-schwester': `${root}/thalella-hwylbren-v1.webp`,
+  'planung-hwylbren-morfudds-vetter': `${root}/perar-hwylbren-v1.webp`,
+  'planung-hwylbren-gwrgans-aeltere-schwester': `${root}/iwrwen-hwylbren-v1.webp`,
+  'planung-hwylbren-gwrgans-juengere-schwester': `${root}/nerena-hwylbren-v1.webp`,
+  'planung-hwylbren-erste-base-aus-der-werkstatt': `${root}/helygia-hwylbren-v1.webp`,
+  'planung-hwylbren-aelterer-vetter-aus-der-werkstatt': `${root}/gwaedwyn-hwylbren-v1.webp`,
+  'planung-hwylbren-zweite-base-aus-der-werkstatt': `${root}/dynella-hwylbren-v1.webp`,
+  'planung-hwylbren-dritte-base-aus-der-werkstatt': `${root}/ellia-hwylbren-v1.webp`,
+  'planung-hwylbren-juengerer-vetter-aus-der-werkstatt': `${root}/rhydyr-hwylbren-v1.webp`,
+  'planung-hwylbren-aelterer-vetter-der-nebenlinie': `${root}/helor-hwylbren-v1.webp`,
+  'planung-hwylbren-base-der-nebenlinie': `${root}/rhewin-hwylbren-v1.webp`,
+  'planung-hwylbren-juengerer-vetter-der-nebenlinie': `${root}/kyric-hwylbren-v1.webp`,
+  'planung-hwylbren-kind-des-aelteren-werkstattvetters': `${root}/jannena-hwylbren-v1.webp`,
+  'planung-hwylbren-erstes-kind-des-juengeren-werkstattvetters': `${root}/oenar-hwylbren-v1.webp`,
+  'planung-hwylbren-zweites-kind-des-juengeren-werkstattvetters': `${root}/uffyrella-hwylbren-v1.webp`,
+  'planung-hwylbren-heulwens-erster-bruder': `${root}/rhydban-hwylbren-v1.webp`,
+  'planung-hwylbren-heulwens-zweiter-bruder': `${root}/lleuor-hwylbren-v2.webp`,
+  'planung-hwylbren-erste-aeltere-tochter-des-werkstattvetters': `${root}/oenae-hwylbren-v1.webp`,
+  'planung-hwylbren-zweite-aeltere-tochter-des-werkstattvetters': `${root}/uffyrin-hwylbren-v1.webp`,
 });

@@ -1,0 +1,850 @@
+{
+  "schemaVersion": 1,
+  "familyId": "haus-eiddfer",
+  "revision": 1,
+  "updatedAt": "2026-12-02T04:28:03.358Z",
+  "family": {
+    "schema": "aleria.family-tree",
+    "schemaVersion": 1,
+    "document": {
+      "id": "haus-eiddfer",
+      "title": "Familie Eiddfer",
+      "motto": "",
+      "description": "Rheunwaith-Brauerfamilie, die gemeinsam mit den verschwägerten Bragwen den Brauerhof bei Gwynthor betreibt. Partner der Teyrngarch Brauerzunft.",
+      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-eiddfer.png",
+      "houseProfile": {
+        "rankId": "commoner",
+        "seat": "Brauerhof Bragwen & Eiddfer",
+        "barony": "Llamreis Ankunft",
+        "county": "Celtigerns Wacht",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "",
+        "liegeHouseName": "",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "regionEmblems": {
+          "seat": "",
+          "barony": "",
+          "county": "",
+          "kingdom": ""
+        }
+      }
+    },
+    "persons": [
+      {
+        "id": "haus-eiddfer-gruender",
+        "worldPersonId": "person--haus-eiddfer--haus-eiddfer-gruender",
+        "name": "Unbekannter Gründer",
+        "title": "Gründer des Hauses",
+        "sex": "male",
+        "status": "dead",
+        "birth": "",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-eiddfer",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Gründerfamilie"
+        ],
+        "notes": "Historische Gründerfigur vor dem Überlieferungssprung; Name und genaue Lebensdaten sind noch nicht belegt.",
+        "extensions": {}
+      },
+      {
+        "id": "haus-eiddfer-gruenderin",
+        "worldPersonId": "person--haus-eiddfer--haus-eiddfer-gruenderin",
+        "name": "Unbekannte Gründerin",
+        "title": "Gründerin des Hauses",
+        "sex": "female",
+        "status": "dead",
+        "birth": "",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-eiddfer",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [
+          "Gründerfamilie"
+        ],
+        "notes": "Historische Gründerfigur vor dem Überlieferungssprung; Name und genaue Lebensdaten sind noch nicht belegt.",
+        "extensions": {}
+      },
+      {
+        "id": "cadell-eiddfer",
+        "worldPersonId": "person--haus-eiddfer--cadell-eiddfer",
+        "name": "Cadell Eiddfer",
+        "title": "Brauer und Mitbetreiber",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1691",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-eiddfer/cadell-eiddfer-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-eiddfer",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "49 Jahre. Führt den Hof mit Owain Bragwen; Vater Rhiains und Tegids.",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "ffion-spouse-eiddfer",
+        "worldPersonId": "person--family-tree--ffion-spouse-eiddfer",
+        "name": "Ffion",
+        "title": "Brauerin und Verantwortliche für Hoflieferungen",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1694",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-eiddfer/ffion-spouse-eiddfer-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "46 Jahre. Arbeitet in der gemeinsamen Hofwirtschaft; Herkunftsfamilie nicht festgelegt.",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "rhiain-eiddfer",
+        "worldPersonId": "person--haus-eiddfer--rhiain-eiddfer",
+        "name": "Rhiain Eiddfer",
+        "title": "Brauerin",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1717",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-eiddfer/rhiain-eiddfer-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-eiddfer",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "23 Jahre. Tochter Cadells und Ffions; mit Iestyn Bragwen verheiratet. Ihre Ehe verbindet die beiden Betreiberfamilien.",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "iestyn-bragwen",
+        "worldPersonId": "person--haus-bragwen--iestyn-bragwen",
+        "name": "Iestyn Bragwen",
+        "title": "Brauer",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1714",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-bragwen/iestyn-bragwen-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-bragwen",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "26 Jahre. Sohn Owains und Eleris; mit Rhiain Eiddfer verheiratet. Arbeitet am gemeinsamen Brauerhof.",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "tegid-eiddfer",
+        "worldPersonId": "person--haus-eiddfer--tegid-eiddfer",
+        "name": "Tegid Eiddfer",
+        "title": "Brauer und Fuhrhelfer",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1719",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-eiddfer/tegid-eiddfer-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-eiddfer",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "21 Jahre. Arbeitet in der Produktion und beim Bereitstellen der Lieferungen. Keine besondere Kenntnis über den Mörder festgelegt.",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "gwyndor-eiddfer",
+        "worldPersonId": "person--haus-eiddfer--gwyndor-eiddfer",
+        "name": "Gwyndor Eiddfer",
+        "title": "Brauer und jüngerer Bruder Cadells",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1695",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-eiddfer/gwyndor-eiddfer-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-eiddfer",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "45 Jahre. Gehört zum gemeinsamen Brauerhof und trägt dort die altersgemäßen Aufgaben mit.",
+        "extensions": {
+          "authoredSource": "fleischsammler-familien-20261114",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "elenna-spouse-eiddfer",
+        "worldPersonId": "person--family-tree--elenna-spouse-eiddfer",
+        "name": "Elenna",
+        "title": "Brauerin für Vorräte und Haushaltsführung",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1698",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-eiddfer/elenna-spouse-eiddfer-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "42 Jahre. Gehört zum gemeinsamen Brauerhof und trägt dort die altersgemäßen Aufgaben mit. Die Herkunftsfamilie ist nicht benannt.",
+        "extensions": {
+          "authoredSource": "fleischsammler-familien-20261114",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "mabon-eiddfer",
+        "worldPersonId": "person--haus-eiddfer--mabon-eiddfer",
+        "name": "Mabon Eiddfer",
+        "title": "Brauer und Mälzer",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1718",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-eiddfer/mabon-eiddfer-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-eiddfer",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "22 Jahre. Gehört zum gemeinsamen Brauerhof und trägt dort die altersgemäßen Aufgaben mit.",
+        "extensions": {
+          "authoredSource": "fleischsammler-familien-20261114",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "gwennor-eiddfer",
+        "worldPersonId": "person--haus-eiddfer--gwennor-eiddfer",
+        "name": "Gwennor Eiddfer",
+        "title": "Brauerin und Lieferungshelferin",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1721",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-eiddfer/gwennor-eiddfer-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-eiddfer",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "19 Jahre. Gehört zum gemeinsamen Brauerhof und trägt dort die altersgemäßen Aufgaben mit.",
+        "extensions": {
+          "authoredSource": "fleischsammler-familien-20261114",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "cadwyn-eiddfer",
+        "worldPersonId": "person--haus-eiddfer--cadwyn-eiddfer",
+        "name": "Cadwyn Eiddfer",
+        "title": "Lehrling für Lager und Fuhrarbeit",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1725",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-eiddfer/cadwyn-eiddfer-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-eiddfer",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "15 Jahre. Gehört zum gemeinsamen Brauerhof und trägt dort die altersgemäßen Aufgaben mit.",
+        "extensions": {
+          "authoredSource": "fleischsammler-familien-20261114",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "luned-eiddfer",
+        "worldPersonId": "person--haus-eiddfer--luned-eiddfer",
+        "name": "Luned Eiddfer",
+        "title": "Hofkind",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1730",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-eiddfer/luned-eiddfer-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-eiddfer",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "10 Jahre. Gehört zum gemeinsamen Brauerhof und trägt dort die altersgemäßen Aufgaben mit.",
+        "extensions": {
+          "authoredSource": "fleischsammler-familien-20261114",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "morwen-eiddfer",
+        "worldPersonId": "person--haus-eiddfer--morwen-eiddfer",
+        "name": "Morwen Eiddfer",
+        "title": "Verstorbene Brauerin",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1717",
+        "death": "1740",
+        "portrait": "../Anzeigetafeln/assets/images/notices/castell-ysgellfor/gedenken/morwen-eiddfer-v2.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-eiddfer",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "23 Jahre. Tochter Cadells und Ffions, Schwester Rhiains und Tegids. Half bei Brauarbeit und Lieferungen. Ihr Tod durch den Fleischsammler trifft den Eiddfer-Haushalt als eigener Verlust.",
+        "extensions": {
+          "authoredSource": "fleischsammler-familien-20261114",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      }
+    ],
+    "partnerships": [
+      {
+        "id": "marriage-haus-eiddfer-founders",
+        "participantIds": [
+          "haus-eiddfer-gruender",
+          "haus-eiddfer-gruenderin"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Gründerehe des Hauses.",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-cadell-ffion-eiddfer",
+        "participantIds": [
+          "cadell-eiddfer",
+          "ffion-spouse-eiddfer"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "chartAlignChildGroupBelowParentPair": true
+        }
+      },
+      {
+        "id": "marriage-iestyn-bragwen-rhiain-eiddfer",
+        "participantIds": [
+          "iestyn-bragwen",
+          "rhiain-eiddfer"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1737",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "Gemeinsame Ehe in beiden Familienakten; Kinder werden ausschließlich bei Bragwen fortgeführt.",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-gwyndor-eiddfer-elenna-spouse-eiddfer",
+        "participantIds": [
+          "gwyndor-eiddfer",
+          "elenna-spouse-eiddfer"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "chartAlignChildGroupBelowParentPair": true
+        }
+      }
+    ],
+    "parentages": [
+      {
+        "id": "parentage-cadell-eiddfer",
+        "childId": "cadell-eiddfer",
+        "parentIds": [
+          "haus-eiddfer-gruender",
+          "haus-eiddfer-gruenderin"
+        ],
+        "partnershipId": "marriage-haus-eiddfer-founders",
+        "type": "claimed",
+        "legitimacy": "unknown",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Unbekannte Generationen; keine unmittelbare biologische Elternschaft.",
+        "extensions": {
+          "timeJumpId": "gap-eiddfer-to-1691"
+        }
+      },
+      {
+        "id": "parentage-gwyndor-eiddfer",
+        "childId": "gwyndor-eiddfer",
+        "parentIds": [
+          "haus-eiddfer-gruender",
+          "haus-eiddfer-gruenderin"
+        ],
+        "partnershipId": "marriage-haus-eiddfer-founders",
+        "type": "claimed",
+        "legitimacy": "unknown",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Unbekannte Generationen; keine unmittelbare biologische Elternschaft.",
+        "extensions": {
+          "timeJumpId": "gap-eiddfer-to-1691"
+        }
+      },
+      {
+        "id": "parentage-rhiain-eiddfer",
+        "childId": "rhiain-eiddfer",
+        "parentIds": [
+          "cadell-eiddfer",
+          "ffion-spouse-eiddfer"
+        ],
+        "partnershipId": "marriage-cadell-ffion-eiddfer",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-tegid-eiddfer",
+        "childId": "tegid-eiddfer",
+        "parentIds": [
+          "cadell-eiddfer",
+          "ffion-spouse-eiddfer"
+        ],
+        "partnershipId": "marriage-cadell-ffion-eiddfer",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-mabon-eiddfer",
+        "childId": "mabon-eiddfer",
+        "parentIds": [
+          "gwyndor-eiddfer",
+          "elenna-spouse-eiddfer"
+        ],
+        "partnershipId": "marriage-gwyndor-eiddfer-elenna-spouse-eiddfer",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-gwennor-eiddfer",
+        "childId": "gwennor-eiddfer",
+        "parentIds": [
+          "gwyndor-eiddfer",
+          "elenna-spouse-eiddfer"
+        ],
+        "partnershipId": "marriage-gwyndor-eiddfer-elenna-spouse-eiddfer",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-cadwyn-eiddfer",
+        "childId": "cadwyn-eiddfer",
+        "parentIds": [
+          "gwyndor-eiddfer",
+          "elenna-spouse-eiddfer"
+        ],
+        "partnershipId": "marriage-gwyndor-eiddfer-elenna-spouse-eiddfer",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-luned-eiddfer",
+        "childId": "luned-eiddfer",
+        "parentIds": [
+          "gwyndor-eiddfer",
+          "elenna-spouse-eiddfer"
+        ],
+        "partnershipId": "marriage-gwyndor-eiddfer-elenna-spouse-eiddfer",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-morwen-eiddfer",
+        "childId": "morwen-eiddfer",
+        "parentIds": [
+          "cadell-eiddfer",
+          "ffion-spouse-eiddfer"
+        ],
+        "partnershipId": "marriage-cadell-ffion-eiddfer",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      }
+    ],
+    "houses": [
+      {
+        "id": "house-eiddfer",
+        "name": "Familie Eiddfer",
+        "motto": "",
+        "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-eiddfer.png",
+        "status": "active"
+      },
+      {
+        "id": "house-bragwen",
+        "name": "Familie Bragwen",
+        "motto": "",
+        "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-bragwen.png",
+        "status": "active"
+      }
+    ],
+    "cadetBranches": [
+      {
+        "id": "married-rhiain-eiddfer-bragwen",
+        "name": "Rhiain · Familie Bragwen",
+        "subtitle": "Wegverheiratete Linie",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-iestyn-bragwen-rhiain-eiddfer",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-bragwen",
+        "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-bragwen.png",
+        "emblemScale": 0.86,
+        "crestFrame": "iron",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-bragwen",
+        "notes": "Dieselbe Ehe und dieselben Personen wie bei Bragwen. Nerys und weitere Nachkommen werden ausschließlich dort fortgeführt.",
+        "extensions": {
+          "chartAlignBelowPartnership": true
+        }
+      }
+    ],
+    "timeJumps": [
+      {
+        "id": "gap-eiddfer-to-1691",
+        "parentPartnershipId": "marriage-haus-eiddfer-founders",
+        "sharedParentPartnershipIds": [],
+        "parentPersonId": "",
+        "childIds": [
+          "cadell-eiddfer",
+          "gwyndor-eiddfer"
+        ],
+        "years": 0,
+        "fromYear": "????",
+        "toYear": "1691",
+        "label": "Nicht einzeln überlieferte Generationen bis zur heutigen Familie",
+        "notes": "Der Zeitsprung ist der alleinige absolute Generationentrenner unter dem Hauswappen. Bekannte Nachkommen werden später ausschließlich hinter diesem Knoten ergänzt.",
+        "extensions": {
+          "preparedPlaceholder": false
+        }
+      }
+    ],
+    "lineage": {
+      "founderPartnershipId": "marriage-haus-eiddfer-founders",
+      "houseId": "house-eiddfer",
+      "crestSubtitle": "Haushalt im Jahr 1740",
+      "crestEmblemScale": 0.86,
+      "crestFrame": "iron",
+      "crestFrameScale": 1,
+      "timeGap": {
+        "enabled": false,
+        "years": 0,
+        "fromYear": "",
+        "toYear": "",
+        "label": ""
+      },
+      "originHouse": {
+        "enabled": false,
+        "id": "lineage-origin-house",
+        "houseId": "",
+        "name": "Ursprungshaus",
+        "subtitle": "",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "childIds": [],
+        "targetFamilyId": "",
+        "notes": "",
+        "timeGap": {
+          "enabled": false,
+          "years": 0,
+          "fromYear": "",
+          "toYear": "",
+          "label": ""
+        }
+      }
+    },
+    "presentation": {
+      "relationshipColors": {
+        "marriage": "#326c4a",
+        "engagement": "#b88b37",
+        "union": "#8e2724",
+        "affair": "#704485",
+        "concubinage": "#704485",
+        "political": "#9d7d48",
+        "forced": "#c7a974",
+        "biological": "#8e2724",
+        "adoptive": "#2f75a8",
+        "foster": "#2f75a8",
+        "step": "#7eb4d7",
+        "magical": "#704485",
+        "claimed": "#62615e"
+      }
+    },
+    "view": {
+      "focusPersonId": "cadell-eiddfer",
+      "orientation": "vertical",
+      "ancestorDepth": 8,
+      "descendantDepth": 8,
+      "limitGenerations": false,
+      "showSiblings": true
+    },
+    "extensions": {
+      "blankFamily": false,
+      "sourceRevision": 3,
+      "preparedTimeJump": false,
+      "chartLayoutPolicy": "strict-v1",
+      "registryManagedLineageFields": [
+        "founderPartnershipId"
+      ],
+      "registryManagedLineageFieldRevisions": {
+        "founderPartnershipId": 2
+      },
+      "registryManagedExtensionFields": [
+        "blankFamily",
+        "preparedTimeJump",
+        "chartLayoutPolicy",
+        "gwynthorHouseholdPortraitInventory"
+      ],
+      "registryManagedExtensionFieldRevisions": {
+        "blankFamily": 2,
+        "preparedTimeJump": 2,
+        "chartLayoutPolicy": 2,
+        "gwynthorHouseholdPortraitInventory": 3
+      },
+      "sourceNote": "Nutzerauftrag vom 14. November 2026: bestehender Haushalt mit weiteren Arbeits- und Familienzweigen ergänzt. Unbekannte Gründer, Wappen und serieller Zeitsprung; bestehende Identitäten erhalten. Keine neuen Porträts. ",
+      "houseBiographyModule": {
+        "schema": "aleria.house-module",
+        "schemaVersion": 1,
+        "housePage": true,
+        "pageTitle": "Familie Eiddfer",
+        "description": "Rheunwaith-Brauerfamilie, die gemeinsam mit den verschwägerten Bragwen den Brauerhof bei Gwynthor betreibt. Partner der Teyrngarch Brauerzunft.",
+        "quote": "",
+        "quoteBy": "",
+        "image": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-eiddfer.png",
+        "stats": [
+          [
+            "Familie",
+            "Eiddfer"
+          ],
+          [
+            "Stand",
+            "Bürgerliche Rheunwaith-Familie"
+          ],
+          [
+            "Stammsitz",
+            "Brauerhof Bragwen & Eiddfer · Gwynthor"
+          ]
+        ],
+        "house": {
+          "crestImage": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-eiddfer.png",
+          "sideWidth": 100,
+          "biographyTitle": "Brauerhof Bragwen & Eiddfer",
+          "biographyText": "<p>Die Eiddfer betreiben den Brauerhof gemeinsam mit Familie Bragwen. Beide Familien teilen Arbeit und Lieferungen und sind durch Rhiains Ehe mit Iestyn Bragwen verschwägert. Ihre Kooperation mit der Teyrngarch Brauerzunft dient der Versorgung Gwynthors mit Bier.</p>",
+          "historyTitle": "Die heutige Familie",
+          "historyText": "<p>Cadell und Ffion haben ihre dreiundzwanzigjährige Tochter Morwen an den Fleischsammler verloren. Ihr Sohn Tegid und der Arbeitszweig um Cadells Bruder Gwyndor helfen, die Brauarbeit weiterzuführen. Rhiain ist mit Iestyn Bragwen verheiratet. Damit trifft auch Catrin Bragwens Tod den verschwägerten Haushalt; Morwen und Catrin bleiben zwei verschiedene Opfer.</p>",
+          "worksTitle": "Arbeit und Versorgung",
+          "works": [
+            "Gemeinsame Produktion und Hofarbeit mit Familie Bragwen.",
+            "Vorbereitung und Weiterleitung der Lieferungen nach Gwynthor.",
+            "Kooperation mit der Teyrngarch Brauerzunft."
+          ],
+          "connectionsTitle": "Verbindungen",
+          "connections": [
+            {
+              "name": "Familie Bragwen",
+              "detail": "Verschwägerte Mitbetreiber desselben Brauerhofes."
+            },
+            {
+              "name": "Teyrngarch Brauerzunft",
+              "detail": "Kooperationspartner des Brauerhofes."
+            }
+          ],
+          "documentsTitle": "Orte und Verweise",
+          "documents": [
+            {
+              "title": "Brauerhof Bragwen & Eiddfer",
+              "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-eiddfer.png",
+              "text": "Gemeinsamer Brauerhof zweier verschwägerter Familien, die mit der Teyrngarch Brauerzunft zusammenarbeiten und Gwynthor mit deren Bier versorgen.",
+              "link": "../Karten/karte.html?map=cenyr-celtigerns-wacht-llamrais-ankunft-gwynthor-bannkreis&pin=gwynthor-marking-074"
+            }
+          ]
+        }
+      },
+      "registryManagedDocumentFieldRevisions": {},
+      "registryManagedHouseProfileFieldRevisions": {},
+      "registryManagedViewFieldRevisions": {},
+      "registryManagedEntitySourceRevision": 2,
+      "gwynthorHouseholdPortraitInventory": "bragwen-eiddfer-portraits-20261202"
+    }
+  }
+}

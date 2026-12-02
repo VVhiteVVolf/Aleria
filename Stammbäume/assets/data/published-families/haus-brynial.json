@@ -1,0 +1,724 @@
+{
+  "schemaVersion": 1,
+  "familyId": "haus-brynial",
+  "revision": 1,
+  "updatedAt": "2026-12-02T04:28:03.358Z",
+  "family": {
+    "schema": "aleria.family-tree",
+    "schemaVersion": 1,
+    "document": {
+      "id": "haus-brynial",
+      "title": "Familie Brynial",
+      "motto": "",
+      "description": "Unscheinbare Rheunwaith-Landfamilie auf der Brynial-Kate. Der kleine Haushalt betreibt etwas Ackerbau und Viehhaltung; Gwenith, die Ehefrau, gehört zu den Mordopfern.",
+      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-brynial.png",
+      "houseProfile": {
+        "rankId": "commoner",
+        "seat": "Brynial-Kate",
+        "barony": "Llamreis Ankunft",
+        "county": "Celtigerns Wacht",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "",
+        "liegeHouseName": "",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "regionEmblems": {
+          "seat": "",
+          "barony": "",
+          "county": "",
+          "kingdom": ""
+        }
+      }
+    },
+    "persons": [
+      {
+        "id": "haus-brynial-gruender",
+        "worldPersonId": "person--haus-brynial--haus-brynial-gruender",
+        "name": "Unbekannter Gründer",
+        "title": "Gründer des Hauses",
+        "sex": "male",
+        "status": "dead",
+        "birth": "",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-brynial",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Gründerfamilie"
+        ],
+        "notes": "Historische Gründerfigur vor dem Überlieferungssprung; Name und genaue Lebensdaten sind noch nicht belegt.",
+        "extensions": {}
+      },
+      {
+        "id": "haus-brynial-gruenderin",
+        "worldPersonId": "person--haus-brynial--haus-brynial-gruenderin",
+        "name": "Unbekannte Gründerin",
+        "title": "Gründerin des Hauses",
+        "sex": "female",
+        "status": "dead",
+        "birth": "",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-brynial",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [
+          "Gründerfamilie"
+        ],
+        "notes": "Historische Gründerfigur vor dem Überlieferungssprung; Name und genaue Lebensdaten sind noch nicht belegt.",
+        "extensions": {}
+      },
+      {
+        "id": "rhydderch-brynial",
+        "worldPersonId": "person--haus-brynial--rhydderch-brynial",
+        "name": "Rhydderch Brynial",
+        "title": "Kleinbauer und Witwer",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1703",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-brynial/rhydderch-brynial-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-brynial",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "37 Jahre. Führt nach Gweniths Tod den kleinen Landhaushalt mit zwei Kindern weiter.",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "gwenith-spouse-brynial",
+        "worldPersonId": "person--family-tree--gwenith-spouse-brynial",
+        "name": "Gwenith",
+        "title": "Verstorbene Kleinbäuerin",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1708",
+        "death": "1740",
+        "portrait": "../Anzeigetafeln/assets/images/notices/castell-ysgellfor/gedenken/gwenith-v2.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "32 Jahre. Rhydderchs Ehefrau und Mutter der beiden Kinder; Opfer des Fleischsammlers. Fundbefunde stehen im Ermittlungsbuch Meredydd Gwyllachs. Genauer Tattag und Täterbeobachtung nicht gesichert. Herkunftsfamilie offen.",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "ianto-brynial",
+        "worldPersonId": "person--haus-brynial--ianto-brynial",
+        "name": "Ianto Brynial",
+        "title": "Kind auf der Kate",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1732",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-brynial/ianto-brynial-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-brynial",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "8 Jahre. Sohn Rhydderchs und Gweniths.",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "anwen-brynial",
+        "worldPersonId": "person--haus-brynial--anwen-brynial",
+        "name": "Anwen Brynial",
+        "title": "Kind auf der Kate",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1735",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-brynial/anwen-brynial-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-brynial",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "5 Jahre. Tochter Rhydderchs und Gweniths.",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "blethyn-brynial",
+        "worldPersonId": "person--haus-brynial--blethyn-brynial",
+        "name": "Blethyn Brynial",
+        "title": "Kleinbauer und älterer Bruder Rhydderchs",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1700",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-brynial/blethyn-brynial-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-brynial",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "40 Jahre. Gehört zum gemeinsamen Landhaushalt und trägt dort die altersgemäßen Aufgaben mit.",
+        "extensions": {
+          "authoredSource": "fleischsammler-familien-20261114",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "gwenora-spouse-brynial",
+        "worldPersonId": "person--family-tree--gwenora-spouse-brynial",
+        "name": "Gwenora",
+        "title": "Bäuerin und Haushaltshelferin",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1702",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-brynial/gwenora-spouse-brynial-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "38 Jahre. Gehört zum gemeinsamen Landhaushalt und trägt dort die altersgemäßen Aufgaben mit. Die Herkunftsfamilie ist nicht benannt.",
+        "extensions": {
+          "authoredSource": "fleischsammler-familien-20261114",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "emrys-brynial",
+        "worldPersonId": "person--haus-brynial--emrys-brynial",
+        "name": "Emrys Brynial",
+        "title": "Ackerbauer und Viehhelfer",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1721",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-brynial/emrys-brynial-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-brynial",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "19 Jahre. Gehört zum gemeinsamen Landhaushalt und trägt dort die altersgemäßen Aufgaben mit.",
+        "extensions": {
+          "authoredSource": "fleischsammler-familien-20261114",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "sian-brynial",
+        "worldPersonId": "person--haus-brynial--sian-brynial",
+        "name": "Sian Brynial",
+        "title": "Junge Garten- und Vorratshelferin",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1724",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-brynial/sian-brynial-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-brynial",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "16 Jahre. Gehört zum gemeinsamen Landhaushalt und trägt dort die altersgemäßen Aufgaben mit.",
+        "extensions": {
+          "authoredSource": "fleischsammler-familien-20261114",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "talwyn-brynial",
+        "worldPersonId": "person--haus-brynial--talwyn-brynial",
+        "name": "Talwyn Brynial",
+        "title": "Hofkind",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1728",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-brynial/talwyn-brynial-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-brynial",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "12 Jahre. Gehört zum gemeinsamen Landhaushalt und trägt dort die altersgemäßen Aufgaben mit.",
+        "extensions": {
+          "authoredSource": "fleischsammler-familien-20261114",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "nesta-brynial",
+        "worldPersonId": "person--haus-brynial--nesta-brynial",
+        "name": "Nesta Brynial",
+        "title": "Hofkind",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1732",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-brynial/nesta-brynial-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-brynial",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "8 Jahre. Gehört zum gemeinsamen Landhaushalt und trägt dort die altersgemäßen Aufgaben mit.",
+        "extensions": {
+          "authoredSource": "fleischsammler-familien-20261114",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      }
+    ],
+    "partnerships": [
+      {
+        "id": "marriage-haus-brynial-founders",
+        "participantIds": [
+          "haus-brynial-gruender",
+          "haus-brynial-gruenderin"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Gründerehe des Hauses.",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-rhydderch-gwenith-brynial",
+        "participantIds": [
+          "rhydderch-brynial",
+          "gwenith-spouse-brynial"
+        ],
+        "type": "marriage",
+        "status": "widowed",
+        "start": "",
+        "end": "1740",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "chartAlignChildGroupBelowParentPair": true
+        }
+      },
+      {
+        "id": "marriage-blethyn-brynial-gwenora-spouse-brynial",
+        "participantIds": [
+          "blethyn-brynial",
+          "gwenora-spouse-brynial"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "chartAlignChildGroupBelowParentPair": true
+        }
+      }
+    ],
+    "parentages": [
+      {
+        "id": "parentage-rhydderch-brynial",
+        "childId": "rhydderch-brynial",
+        "parentIds": [
+          "haus-brynial-gruender",
+          "haus-brynial-gruenderin"
+        ],
+        "partnershipId": "marriage-haus-brynial-founders",
+        "type": "claimed",
+        "legitimacy": "unknown",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Unbekannte Generationen; keine unmittelbare biologische Elternschaft.",
+        "extensions": {
+          "timeJumpId": "gap-brynial-to-1700"
+        }
+      },
+      {
+        "id": "parentage-blethyn-brynial",
+        "childId": "blethyn-brynial",
+        "parentIds": [
+          "haus-brynial-gruender",
+          "haus-brynial-gruenderin"
+        ],
+        "partnershipId": "marriage-haus-brynial-founders",
+        "type": "claimed",
+        "legitimacy": "unknown",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Unbekannte Generationen; keine unmittelbare biologische Elternschaft.",
+        "extensions": {
+          "timeJumpId": "gap-brynial-to-1700"
+        }
+      },
+      {
+        "id": "parentage-ianto-brynial",
+        "childId": "ianto-brynial",
+        "parentIds": [
+          "rhydderch-brynial",
+          "gwenith-spouse-brynial"
+        ],
+        "partnershipId": "marriage-rhydderch-gwenith-brynial",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-anwen-brynial",
+        "childId": "anwen-brynial",
+        "parentIds": [
+          "rhydderch-brynial",
+          "gwenith-spouse-brynial"
+        ],
+        "partnershipId": "marriage-rhydderch-gwenith-brynial",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-emrys-brynial",
+        "childId": "emrys-brynial",
+        "parentIds": [
+          "blethyn-brynial",
+          "gwenora-spouse-brynial"
+        ],
+        "partnershipId": "marriage-blethyn-brynial-gwenora-spouse-brynial",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-sian-brynial",
+        "childId": "sian-brynial",
+        "parentIds": [
+          "blethyn-brynial",
+          "gwenora-spouse-brynial"
+        ],
+        "partnershipId": "marriage-blethyn-brynial-gwenora-spouse-brynial",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-talwyn-brynial",
+        "childId": "talwyn-brynial",
+        "parentIds": [
+          "blethyn-brynial",
+          "gwenora-spouse-brynial"
+        ],
+        "partnershipId": "marriage-blethyn-brynial-gwenora-spouse-brynial",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-nesta-brynial",
+        "childId": "nesta-brynial",
+        "parentIds": [
+          "blethyn-brynial",
+          "gwenora-spouse-brynial"
+        ],
+        "partnershipId": "marriage-blethyn-brynial-gwenora-spouse-brynial",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      }
+    ],
+    "houses": [
+      {
+        "id": "house-brynial",
+        "name": "Familie Brynial",
+        "motto": "",
+        "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-brynial.png",
+        "status": "active"
+      }
+    ],
+    "cadetBranches": [],
+    "timeJumps": [
+      {
+        "id": "gap-brynial-to-1700",
+        "parentPartnershipId": "marriage-haus-brynial-founders",
+        "sharedParentPartnershipIds": [],
+        "parentPersonId": "",
+        "childIds": [
+          "rhydderch-brynial",
+          "blethyn-brynial"
+        ],
+        "years": 0,
+        "fromYear": "????",
+        "toYear": "1700",
+        "label": "Nicht einzeln überlieferte Generationen bis zur heutigen Familie",
+        "notes": "Der Zeitsprung ist der alleinige absolute Generationentrenner unter dem Hauswappen. Bekannte Nachkommen werden später ausschließlich hinter diesem Knoten ergänzt.",
+        "extensions": {
+          "preparedPlaceholder": false
+        }
+      }
+    ],
+    "lineage": {
+      "founderPartnershipId": "marriage-haus-brynial-founders",
+      "houseId": "house-brynial",
+      "crestSubtitle": "Haushalt im Jahr 1740",
+      "crestEmblemScale": 0.86,
+      "crestFrame": "iron",
+      "crestFrameScale": 1,
+      "timeGap": {
+        "enabled": false,
+        "years": 0,
+        "fromYear": "",
+        "toYear": "",
+        "label": ""
+      },
+      "originHouse": {
+        "enabled": false,
+        "id": "lineage-origin-house",
+        "houseId": "",
+        "name": "Ursprungshaus",
+        "subtitle": "",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "childIds": [],
+        "targetFamilyId": "",
+        "notes": "",
+        "timeGap": {
+          "enabled": false,
+          "years": 0,
+          "fromYear": "",
+          "toYear": "",
+          "label": ""
+        }
+      }
+    },
+    "presentation": {
+      "relationshipColors": {
+        "marriage": "#326c4a",
+        "engagement": "#b88b37",
+        "union": "#8e2724",
+        "affair": "#704485",
+        "concubinage": "#704485",
+        "political": "#9d7d48",
+        "forced": "#c7a974",
+        "biological": "#8e2724",
+        "adoptive": "#2f75a8",
+        "foster": "#2f75a8",
+        "step": "#7eb4d7",
+        "magical": "#704485",
+        "claimed": "#62615e"
+      }
+    },
+    "view": {
+      "focusPersonId": "rhydderch-brynial",
+      "orientation": "vertical",
+      "ancestorDepth": 8,
+      "descendantDepth": 8,
+      "limitGenerations": false,
+      "showSiblings": true
+    },
+    "extensions": {
+      "blankFamily": false,
+      "sourceRevision": 3,
+      "preparedTimeJump": false,
+      "chartLayoutPolicy": "strict-v1",
+      "registryManagedLineageFields": [
+        "founderPartnershipId"
+      ],
+      "registryManagedLineageFieldRevisions": {
+        "founderPartnershipId": 2
+      },
+      "registryManagedExtensionFields": [
+        "blankFamily",
+        "preparedTimeJump",
+        "chartLayoutPolicy",
+        "gwynthorHouseholdPortraitInventory"
+      ],
+      "registryManagedExtensionFieldRevisions": {
+        "blankFamily": 2,
+        "preparedTimeJump": 2,
+        "chartLayoutPolicy": 2,
+        "gwynthorHouseholdPortraitInventory": 3
+      },
+      "sourceNote": "Nutzerauftrag vom 14. November 2026: bestehender Haushalt mit weiteren Arbeits- und Familienzweigen ergänzt. Unbekannte Gründer, Wappen und serieller Zeitsprung; bestehende Identitäten erhalten. Keine neuen Porträts. Der Tod der Ehefrau ist Nutzerfestlegung; Namen, ihr Alter 32 und der kleine Haushalt sind heutige Ausarbeitung.",
+      "houseBiographyModule": {
+        "schema": "aleria.house-module",
+        "schemaVersion": 1,
+        "housePage": true,
+        "pageTitle": "Familie Brynial",
+        "description": "Unscheinbare Rheunwaith-Landfamilie auf der Brynial-Kate. Der kleine Haushalt betreibt etwas Ackerbau und Viehhaltung; Gwenith, die Ehefrau, gehört zu den Mordopfern.",
+        "quote": "",
+        "quoteBy": "",
+        "image": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-brynial.png",
+        "stats": [
+          [
+            "Familie",
+            "Brynial"
+          ],
+          [
+            "Stand",
+            "Bürgerliche Rheunwaith-Familie"
+          ],
+          [
+            "Stammsitz",
+            "Brynial-Kate · Gwynthor"
+          ]
+        ],
+        "house": {
+          "crestImage": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-brynial.png",
+          "sideWidth": 100,
+          "biographyTitle": "Brynial-Kate",
+          "biographyText": "<p>Die Brynial-Kate ist ein unscheinbarer Haushalt im nördlichen Umland Gwynthors. Etwas Ackerbau und wenige Tiere genügen für ein bescheidenes Landleben.</p>",
+          "historyTitle": "Die heutige Familie",
+          "historyText": "<p>Rhydderch Brynial hat seine Frau Gwenith verloren. Die zweiunddreißigjährige Mutter von Ianto und Anwen gehört zu den Opfern des Fleischsammlers. Die Kinder und ihr Vater müssen mit ihrem Verlust leben und die alltägliche Arbeit weiterführen.</p>",
+          "worksTitle": "Arbeit und Versorgung",
+          "works": [
+            "Bescheidener Ackerbau für den Haushalt.",
+            "Haltung weniger Tiere.",
+            "Versorgung der beiden Kinder und Weiterführen der Kate."
+          ],
+          "connectionsTitle": "Verbindungen",
+          "connections": [],
+          "documentsTitle": "Orte und Verweise",
+          "documents": [
+            {
+              "title": "Brynial-Kate",
+              "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-brynial.png",
+              "text": "Unscheinbarer Landhaushalt mit etwas Ackerbau und wenigen Tieren im östlichen Umland Gwynthors.",
+              "link": "../Karten/karte.html?map=cenyr-celtigerns-wacht-llamrais-ankunft-gwynthor-bannkreis&pin=gwynthor-marking-086"
+            }
+          ]
+        }
+      },
+      "registryManagedDocumentFieldRevisions": {},
+      "registryManagedHouseProfileFieldRevisions": {},
+      "registryManagedViewFieldRevisions": {},
+      "registryManagedEntitySourceRevision": 2,
+      "gwynthorHouseholdPortraitInventory": "llythfor-dolweth-brynial-portraits-20261202"
+    }
+  }
+}

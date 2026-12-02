@@ -94,7 +94,7 @@ window.HAEUSER_DATA = {
   "showMotto": false,
   "sections": {
     "overview": "Haus Myrgath ist eine bürgerliche Kriegerfamilie aus Gwynthor-Stadt. Lleucu Myrgath dient in der Draig-Leibgarde. Das Haus wartet noch auf seine Erhebung. Einzelne Angehörige führen bereits persönliche Rittertitel.",
-    "history": "Auf das unbekannte Gründerpaar und das Hauswappen folgt eine Überlieferungslücke. Die namentlich bekannte Linie beginnt mit Gwelfawr Myrgath (1638–1717).",
+    "history": "Auf das unbekannte Gründerpaar und das Hauswappen folgt eine Überlieferungslücke. Die namentlich bekannte Linie beginnt mit Gwelfawr Myrgath (1638–1717).\n\nMaelban fiel im Großen Krieg 1720. Erydwyns und Gwyrhaels Nachkommen führen den Wachdienst weiter. Angehörige der Familie dienen vorwiegend als Waffenknechte und Soldaten.",
     "traditions": "Eigene Hausbräuche sind noch nicht überliefert.",
     "knighthood": "Das Haus wartet noch auf seine Erhebung. Einzelne Angehörige führen bereits persönliche Rittertitel.",
     "holdings": "Eine genaue Wohnstätte, weitere Besitzungen und Einnahmequellen sind nicht belegt.",
@@ -103,7 +103,7 @@ window.HAEUSER_DATA = {
     "values": "Ein silberner Luchskopf unter einem achtzackigen Stern auf nachtblauem Grund. Der geschlossene Eisenring trägt ein keltisches Knotenmuster. Die Symbolik ist ein neu gestaltetes Hauszeichen; aus ihr werden keine zusätzlichen Berufe, Besitzungen oder historischen Ereignisse abgeleitet.",
     "succession": "Tudhelyn Myrgath ist das Oberhaupt. Gwyrhael Myrgath ist der Erbe.",
     "court": "Lleucu Myrgath · Leibgardist",
-    "familyTree": "Haus Myrgath ist eine Kriegerfamilie aus Gwynthor-Stadt. Tudhelyn führt die Familie seit dem Tod seines älteren Bruders Gwaedar. Lleucu gehört zu Tudhelyns fünf Kindern. Die Zweige ihres Bruders Gwyrhael und ihrer Vettern Erydwyn und Cadrinel reichen bis zu deren Kindern.",
+    "familyTree": "Gwynthorer Kriegerfamilie im Dienst der Draig. Die meisten Myrgath dienen als Waffenknechte und Soldaten. Einzelne ältere Angehörige sind Ritter.",
     "historicalFigures": "Die Karten führen zu den jeweiligen Personen im Stammbaum."
   },
   "sectionTitles": {
@@ -118,7 +118,7 @@ window.HAEUSER_DATA = {
       "format": "square"
     },
     "haus-hauptbild": {
-      "src": "../Stammbäume/assets/images/portraits/haus-myrgath/lleucu-myrgath.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-myrgath/lleucu-myrgath-v2.webp",
       "alt": "Lleucu Myrgath · Leibgardist",
       "format": "portrait",
       "maxHeight": 580
@@ -130,19 +130,19 @@ window.HAEUSER_DATA = {
       "format": "square"
     },
     "hof-heads-1": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-myrgath/tudhelyn-myrgath-v2.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-myrgath&mode=view&person=tudhelyn-myrgath",
       "alt": "Tudhelyn Myrgath",
       "format": "portrait"
     },
     "hof-heirs-1": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-myrgath/gwyrhael-myrgath-v2.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-myrgath&mode=view&person=gwyrhael-myrgath",
       "alt": "Gwyrhael Myrgath",
       "format": "portrait"
     },
     "hof-offices-1": {
-      "src": "../Stammbäume/assets/images/portraits/haus-myrgath/lleucu-myrgath.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-myrgath/lleucu-myrgath-v2.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-myrgath&mode=view&person=lleucu-myrgath",
       "alt": "Lleucu Myrgath",
       "format": "portrait"
@@ -160,21 +160,159 @@ window.HAEUSER_DATA = {
       "format": "portrait"
     },
     "haus-figur-3": {
-      "src": "../Stammbäume/assets/images/portraits/haus-myrgath/lleucu-myrgath.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-myrgath/lleucu-myrgath-v2.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-myrgath&mode=view&person=lleucu-myrgath",
       "alt": "Lleucu Myrgath",
       "format": "portrait"
     },
     "haus-figur-4": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-myrgath/gwelfawr-myrgath-v2.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-myrgath&mode=view&person=gwelfawr-myrgath",
+      "alt": "Gwelfawr Myrgath",
+      "format": "portrait"
+    },
+    "haus-figur-5": {
+      "src": "../Stammbäume/assets/images/portraits/haus-myrgath/gwaedar-myrgath-v2.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-myrgath&mode=view&person=gwaedar-myrgath",
+      "alt": "Gwaedar Myrgath",
+      "format": "portrait"
+    },
+    "haus-figur-6": {
+      "src": "../Stammbäume/assets/images/portraits/haus-myrgath/tudhelyn-myrgath-v2.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-myrgath&mode=view&person=tudhelyn-myrgath",
       "alt": "Tudhelyn Myrgath",
       "format": "portrait"
     },
-    "haus-figur-5": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+    "haus-figur-7": {
+      "src": "../Stammbäume/assets/images/portraits/haus-myrgath/awrwen-myrgath-v2.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-myrgath&mode=view&person=awrwen-myrgath",
+      "alt": "Awrwen Myrgath",
+      "format": "portrait"
+    },
+    "haus-figur-8": {
+      "src": "../Stammbäume/assets/images/portraits/haus-myrgath/erydwyn-myrgath-v2.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-myrgath&mode=view&person=erydwyn-myrgath",
+      "alt": "Erydwyn Myrgath",
+      "format": "portrait"
+    },
+    "haus-figur-9": {
+      "src": "../Stammbäume/assets/images/portraits/haus-myrgath/meirwynn-myrgath-v2.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-myrgath&mode=view&person=meirwynn-myrgath",
+      "alt": "Meirwynn Myrgath",
+      "format": "portrait"
+    },
+    "haus-figur-10": {
+      "src": "../Stammbäume/assets/images/portraits/haus-myrgath/cadrinel-myrgath-v2.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-myrgath&mode=view&person=cadrinel-myrgath",
+      "alt": "Cadrinel Myrgath",
+      "format": "portrait"
+    },
+    "haus-figur-11": {
+      "src": "../Stammbäume/assets/images/portraits/haus-myrgath/gwyrhael-myrgath-v2.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-myrgath&mode=view&person=gwyrhael-myrgath",
       "alt": "Gwyrhael Myrgath",
+      "format": "portrait"
+    },
+    "haus-figur-12": {
+      "src": "../Stammbäume/assets/images/portraits/haus-myrgath/cethwra-myrgath-v2.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-myrgath&mode=view&person=cethwra-myrgath",
+      "alt": "Cethwra Myrgath",
+      "format": "portrait"
+    },
+    "haus-figur-13": {
+      "src": "../Stammbäume/assets/images/portraits/haus-myrgath/braneth-myrgath-v2.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-myrgath&mode=view&person=braneth-myrgath",
+      "alt": "Braneth Myrgath",
+      "format": "portrait"
+    },
+    "haus-figur-14": {
+      "src": "../Stammbäume/assets/images/portraits/haus-myrgath/owreid-myrgath-v2.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-myrgath&mode=view&person=owreid-myrgath",
+      "alt": "Owreid Myrgath",
+      "format": "portrait"
+    },
+    "haus-figur-15": {
+      "src": "../Stammbäume/assets/images/portraits/haus-myrgath/hafrenna-myrgath-v2.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-myrgath&mode=view&person=hafrenna-myrgath",
+      "alt": "Hafrenna Myrgath",
+      "format": "portrait"
+    },
+    "haus-figur-16": {
+      "src": "../Stammbäume/assets/images/portraits/haus-myrgath/selydr-myrgath-v2.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-myrgath&mode=view&person=selydr-myrgath",
+      "alt": "Selydr Myrgath",
+      "format": "portrait"
+    },
+    "haus-figur-17": {
+      "src": "../Stammbäume/assets/images/portraits/haus-myrgath/gwenhaearn-myrgath-v2.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-myrgath&mode=view&person=gwenhaearn-myrgath",
+      "alt": "Gwenhaearn Myrgath",
+      "format": "portrait"
+    },
+    "haus-figur-18": {
+      "src": "../Stammbäume/assets/images/portraits/haus-myrgath/maelgwy-myrgath-v2.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-myrgath&mode=view&person=maelgwy-myrgath",
+      "alt": "Maelgwy Myrgath",
+      "format": "portrait"
+    },
+    "haus-figur-19": {
+      "src": "../Stammbäume/assets/images/portraits/haus-myrgath/delwra-myrgath-v2.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-myrgath&mode=view&person=delwra-myrgath",
+      "alt": "Delwra Myrgath",
+      "format": "portrait"
+    },
+    "haus-figur-20": {
+      "src": "../Stammbäume/assets/images/portraits/haus-myrgath/iarweth-myrgath-v2.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-myrgath&mode=view&person=iarweth-myrgath",
+      "alt": "Iarweth Myrgath",
+      "format": "portrait"
+    },
+    "haus-figur-21": {
+      "src": "../Stammbäume/assets/images/portraits/haus-myrgath/cyflwyn-myrgath-v2.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-myrgath&mode=view&person=cyflwyn-myrgath",
+      "alt": "Cyflwyn Myrgath",
+      "format": "portrait"
+    },
+    "haus-figur-22": {
+      "src": "../Stammbäume/assets/images/portraits/haus-myrgath/gwelwen-myrgath-v2.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-myrgath&mode=view&person=gwelwen-myrgath",
+      "alt": "Gwelwen Myrgath",
+      "format": "portrait"
+    },
+    "haus-figur-23": {
+      "src": "../Stammbäume/assets/images/portraits/haus-myrgath/hirweth-myrgath-v2.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-myrgath&mode=view&person=hirweth-myrgath",
+      "alt": "Hirweth Myrgath",
+      "format": "portrait"
+    },
+    "haus-figur-24": {
+      "src": "../Stammbäume/assets/images/portraits/haus-myrgath/lleifras-myrgath-v2.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-myrgath&mode=view&person=lleifras-myrgath",
+      "alt": "Lleifras Myrgath",
+      "format": "portrait"
+    },
+    "haus-figur-25": {
+      "src": "../Stammbäume/assets/images/portraits/haus-myrgath/gweneddra-myrgath-v2.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-myrgath&mode=view&person=gweneddra-myrgath",
+      "alt": "Gweneddra Myrgath",
+      "format": "portrait"
+    },
+    "haus-figur-26": {
+      "src": "../Stammbäume/assets/images/portraits/haus-myrgath/maelban-myrgath-v2.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-myrgath&mode=view&person=maelban-myrgath",
+      "alt": "Maelban Myrgath",
+      "format": "portrait"
+    },
+    "haus-figur-27": {
+      "src": "../Stammbäume/assets/images/portraits/haus-myrgath/helor-myrgath-v2.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-myrgath&mode=view&person=helor-myrgath",
+      "alt": "Helor Myrgath",
+      "format": "portrait"
+    },
+    "haus-figur-28": {
+      "src": "../Stammbäume/assets/images/portraits/haus-myrgath/dyror-myrgath-v2.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-myrgath&mode=view&person=dyror-myrgath",
+      "alt": "Dyror Myrgath",
       "format": "portrait"
     }
   },
@@ -187,7 +325,7 @@ window.HAEUSER_DATA = {
         "entries": [
           {
             "name": "Tudhelyn Myrgath",
-            "role": "Oberhaupt",
+            "role": "Oberhaupt · ehemaliger Ritter der Draig",
             "detail": "",
             "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-myrgath&mode=view&person=tudhelyn-myrgath",
             "imageKey": "hof-heads-1"
@@ -200,7 +338,7 @@ window.HAEUSER_DATA = {
         "entries": [
           {
             "name": "Gwyrhael Myrgath",
-            "role": "Erbe",
+            "role": "Erbe · Feldwebel der Haussoldaten der Draig",
             "detail": "",
             "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-myrgath&mode=view&person=gwyrhael-myrgath",
             "imageKey": "hof-heirs-1"
@@ -250,17 +388,178 @@ window.HAEUSER_DATA = {
       },
       {
         "group": "Namentlich bekannte Angehörige",
-        "role": "Oberhaupt",
-        "name": "Tudhelyn Myrgath",
+        "role": "",
+        "name": "Gwelfawr Myrgath",
         "description": "",
         "imageKey": "haus-figur-4"
       },
       {
         "group": "Namentlich bekannte Angehörige",
-        "role": "Erbe",
-        "name": "Gwyrhael Myrgath",
+        "role": "",
+        "name": "Gwaedar Myrgath",
         "description": "",
         "imageKey": "haus-figur-5"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "Oberhaupt · ehemaliger Ritter der Draig",
+        "name": "Tudhelyn Myrgath",
+        "description": "",
+        "imageKey": "haus-figur-6"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Awrwen Myrgath",
+        "description": "",
+        "imageKey": "haus-figur-7"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "Waffenknecht der Draig",
+        "name": "Erydwyn Myrgath",
+        "description": "",
+        "imageKey": "haus-figur-8"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Meirwynn Myrgath",
+        "description": "",
+        "imageKey": "haus-figur-9"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "Waffenknecht der Draig",
+        "name": "Cadrinel Myrgath",
+        "description": "",
+        "imageKey": "haus-figur-10"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "Erbe · Feldwebel der Haussoldaten der Draig",
+        "name": "Gwyrhael Myrgath",
+        "description": "",
+        "imageKey": "haus-figur-11"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Cethwra Myrgath",
+        "description": "",
+        "imageKey": "haus-figur-12"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Braneth Myrgath",
+        "description": "",
+        "imageKey": "haus-figur-13"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "Junger Haussoldat der Draig",
+        "name": "Owreid Myrgath",
+        "description": "",
+        "imageKey": "haus-figur-14"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Hafrenna Myrgath",
+        "description": "",
+        "imageKey": "haus-figur-15"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "Junger Waffenknecht der Draig",
+        "name": "Selydr Myrgath",
+        "description": "",
+        "imageKey": "haus-figur-16"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "Lernt in der Zeughofverwaltung",
+        "name": "Gwenhaearn Myrgath",
+        "description": "",
+        "imageKey": "haus-figur-17"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Maelgwy Myrgath",
+        "description": "",
+        "imageKey": "haus-figur-18"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Delwra Myrgath",
+        "description": "",
+        "imageKey": "haus-figur-19"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Iarweth Myrgath",
+        "description": "",
+        "imageKey": "haus-figur-20"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Cyflwyn Myrgath",
+        "description": "",
+        "imageKey": "haus-figur-21"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Gwelwen Myrgath",
+        "description": "",
+        "imageKey": "haus-figur-22"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Hirweth Myrgath",
+        "description": "",
+        "imageKey": "haus-figur-23"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Lleifras Myrgath",
+        "description": "",
+        "imageKey": "haus-figur-24"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Gweneddra Myrgath",
+        "description": "",
+        "imageKey": "haus-figur-25"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "Waffenknecht der Draig · 1720 gefallen",
+        "name": "Maelban Myrgath",
+        "description": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "imageKey": "haus-figur-26"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "Junger Soldat der Draig",
+        "name": "Helor Myrgath",
+        "description": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "imageKey": "haus-figur-27"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "Lernt im Reit- und Wachtdienst",
+        "name": "Dyror Myrgath",
+        "description": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "imageKey": "haus-figur-28"
       }
     ],
     "mobileLayout": "stacked"

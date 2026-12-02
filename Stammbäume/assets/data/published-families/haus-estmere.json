@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "familyId": "haus-estmere",
-  "revision": 2,
-  "updatedAt": "2026-08-12T13:01:39.837Z",
+  "revision": 3,
+  "updatedAt": "2026-12-02T04:28:03.358Z",
   "family": {
     "schema": "aleria.family-tree",
     "schemaVersion": 1,
@@ -14,18 +14,28 @@
       "emblem": "assets/images/houses/Aeldrunmar/haus-estmere.png",
       "houseProfile": {
         "rankId": "county",
-        "seat": "",
-        "barony": "",
-        "county": "Jarltum der Estmere",
+        "seat": "Eldramar",
+        "barony": "Thaintum Eldramere",
+        "county": "Earltum Estmere",
         "kingdom": "Aeldrunmar",
         "secondarySeats": [],
-        "liegeHouseId": "",
-        "liegeHouseName": "",
+        "liegeHouseId": "house-kendryck",
+        "liegeHouseName": "Haus Kendryck",
+        "folderPath": [
+          "Aeldrunmar",
+          "Earltum Estmere",
+          "Eldramar"
+        ],
+        "folderIcons": [
+          "assets/images/houses/accepted-realms/aeldrunmar/aeldrunmar.webp",
+          "assets/images/regions/aeldrunmar/earldom-estmere.webp",
+          "assets/images/regions/aeldrunmar/eldramar.webp"
+        ],
         "regionEmblems": {
-          "seat": "",
-          "barony": "",
-          "county": "",
-          "kingdom": "assets/images/regions/aeldrunmar.png"
+          "seat": "assets/images/houses/accepted-realms/aeldrunmar/estmere.webp",
+          "barony": "assets/images/regions/aeldrunmar/eldramar.webp",
+          "county": "assets/images/regions/aeldrunmar/earldom-estmere.webp",
+          "kingdom": "assets/images/houses/accepted-realms/aeldrunmar/aeldrunmar.webp"
         }
       }
     },
@@ -485,7 +495,7 @@
         "status": "alive",
         "birth": "1688",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-pysgod/aethelbeth-estmere.jpg",
         "portraitPlaceholder": "female",
         "houseId": "house-estmere",
         "familyRole": "core",
@@ -507,7 +517,16 @@
             "familyRole",
             "legitimacy",
             "worldPersonId"
-          ]
+          ],
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              "",
+              ""
+            ]
+          },
+          "registryManagedFieldRevisions": {
+            "portrait": 6
+          }
         }
       },
       {
@@ -3118,6 +3137,7 @@
         "linkType": "married-away",
         "parentPartnershipId": "marriage-aethelbeth-eskill-estmere-pysgod",
         "parentPersonId": "",
+        "childIds": [],
         "houseId": "",
         "emblem": "assets/images/houses/Graue Weite/haus-pysgod.png",
         "emblemScale": 0.86,
@@ -3148,6 +3168,7 @@
         "linkType": "married-away",
         "parentPartnershipId": "partnership-6896e447",
         "parentPersonId": "",
+        "childIds": [],
         "houseId": "",
         "emblem": "https://i.imgur.com/qsWVYlf.png",
         "emblemScale": 0.86,
@@ -3178,6 +3199,7 @@
         "linkType": "married-away",
         "parentPartnershipId": "marriage-aethelstan-birna-frye-estmere",
         "parentPersonId": "",
+        "childIds": [],
         "houseId": "",
         "emblem": "assets/images/houses/Aeldrunmar/haus-frye.png",
         "emblemScale": 0.86,
@@ -3208,6 +3230,7 @@
         "linkType": "married-away",
         "parentPartnershipId": "marriage-ymma-finnegan-estmere-earncynne",
         "parentPersonId": "",
+        "childIds": [],
         "houseId": "",
         "emblem": "assets/images/houses/Aeldrunmar/haus-earncynne.png",
         "emblemScale": 0.86,
@@ -3340,7 +3363,7 @@
         "houseColors": "",
         "specialTraits": ""
       },
-      "sourceRevision": 1,
+      "sourceRevision": 6,
       "sourceNote": "Aus dem manuellen Export estmere.json übernommen und für das Aeldrunmar-Register bereinigt.",
       "sourceFamilyId": "haus-estmere",
       "registryManagedViewFields": [
@@ -3350,11 +3373,162 @@
         "limitGenerations",
         "showSiblings"
       ],
-      "registryTombstones": {
-        "persons": [],
-        "partnerships": [],
-        "parentages": [],
-        "cadetBranches": []
+      "registryTombstones": {},
+      "registryManagedDocumentFieldRevisions": {},
+      "registryManagedHouseProfileFieldRevisions": {
+        "rankId": 5,
+        "seat": 5,
+        "kingdom": 5,
+        "county": 5,
+        "barony": 5,
+        "folderPath": 5,
+        "folderIcons": 5,
+        "liegeHouseId": 5,
+        "liegeHouseName": 5,
+        "regionEmblems": 5
+      },
+      "registryManagedExtensionFieldRevisions": {},
+      "registryManagedViewFieldRevisions": {
+        "focusPersonId": 1,
+        "ancestorDepth": 1,
+        "descendantDepth": 1,
+        "limitGenerations": 1,
+        "showSiblings": 1
+      },
+      "registryManagedLineageFieldRevisions": {},
+      "registryManagedEntitySourceRevision": 1,
+      "houseBiographyModule": {
+        "schema": "aleria.house-module",
+        "schemaVersion": 1,
+        "pageTitle": "Haus Estmere",
+        "housePage": true,
+        "image": "../Stammbäume/assets/images/references/accepted-realms/aeldrunmar/estmere/krieger.webp",
+        "imageWidth": 38,
+        "imageSquare": false,
+        "imageTall": true,
+        "description": "Haus Estmere hat seinen Sitz in Eldramar. Sein Rang ist Earl (Graf).\n\nVollständiger Registerstammbaum des Haus Estmere in Aeldrunmar.\n\nUnmittelbarer Lehnsherr ist Haus Kendryck.",
+        "quote": "",
+        "quoteBy": "",
+        "commentSequence": [],
+        "stats": [
+          [
+            "Voller Name",
+            "Haus Estmere"
+          ],
+          [
+            "Rang",
+            "Earl (Graf)"
+          ],
+          [
+            "Stammsitz",
+            "Eldramar"
+          ],
+          [
+            "Region",
+            "Earltum Estmere"
+          ],
+          [
+            "Oberhaupt",
+            "Æthelsted  Hrothgar"
+          ],
+          [
+            "Erbe",
+            "Noch nicht benannt"
+          ],
+          [
+            "Lehnsherr",
+            "Haus Kendryck"
+          ],
+          [
+            "Ursprung",
+            "Aeldrunmar"
+          ],
+          [
+            "Schutzpatronin",
+            "Noch nicht überliefert"
+          ]
+        ],
+        "house": {
+          "crestImage": "../Stammbäume/assets/images/houses/accepted-realms/aeldrunmar/estmere.webp",
+          "sideWidth": 100,
+          "connectionPortraitHeight": 80,
+          "connectionTextOffset": 0,
+          "biographyTitle": "Haus Estmere · Stellung und Sitz",
+          "biographyText": "Haus Estmere hat seinen Sitz in Eldramar. Sein Rang ist Earl (Graf).\n\nVollständiger Registerstammbaum des Haus Estmere in Aeldrunmar.\n\nUnmittelbarer Lehnsherr ist Haus Kendryck.",
+          "abilitiesTitle": "Einfluss und Aufgaben",
+          "abilities": [
+            "Earl (Graf)",
+            "Sitz: Eldramar",
+            "Lehnsbindung: Haus Kendryck"
+          ],
+          "historyTitle": "Hausgeschichte und Überlieferung",
+          "historyText": "Die vorhandene Familienakte bleibt mit ihren Personen, Lebensdaten, Porträts und Beziehungen erhalten.",
+          "worksTitle": "Prägende Ereignisse",
+          "works": [],
+          "extraSections": [
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Werte und Stellung",
+              "text": "Das Wappen zeigt: Ein heller Delfin und eine geschwungene Welle auf türkisfarbenem Holz mit hellem geflochtenem Ring.\n\nDie Farbgebung verwendet Türkis, Elfenbein, Silber."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Besitz und Lebensgrundlage",
+              "text": "Eldramar bildet den örtlichen Bezug des Hauses. Der Hauptort der Estmere liegt an der östlichen Küste, zwischen kultiviertem Land, Waldrändern und dem Meer.\n\nDie zugehörige Herrschaftsakte ist Thaintum Eldramere. Einzelne Höfe, Zölle und Einkünfte sind noch nicht benannt."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Kultur und Glaube",
+              "text": "Das Haus gehört zur aeldrunmarischen Kultur, die aus dem friedlichen Zusammenleben und den Heiraten mit den einheimischen Alben hervorging. Reitkunst, Landwirtschaft, Viehzucht, Seefahrt und Handel prägen das Land."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Verbindungen",
+              "text": "Haus Estmere ist Haus Kendryck unmittelbar zugeordnet.\n\nJustiz, Abgaben, Aufgebot und Gesandtschaften verbinden das örtliche Haus mit den jeweiligen übergeordneten Ämtern."
+            }
+          ],
+          "triviaTitle": "Besonderheiten",
+          "trivia": [],
+          "quotesTitle": "Hausmotto",
+          "quotes": [],
+          "connectionsTitle": "Verbündete und Kadettenhäuser",
+          "connections": [],
+          "documentsTitle": "Mehr über das Haus",
+          "documents": [
+            {
+              "icon": "../Stammbäume/assets/images/houses/accepted-realms/aeldrunmar/estmere.webp",
+              "title": "Haus Estmere · vollständige Hausseite",
+              "text": "Wappen und bisher bekannte Angaben. Weitere Inhalte folgen.",
+              "link": "../Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-estmere"
+            }
+          ],
+          "footer": ""
+        }
+      },
+      "registryManagedHouseProfileFields": [
+        "rankId",
+        "seat",
+        "kingdom",
+        "county",
+        "barony",
+        "folderPath",
+        "folderIcons",
+        "liegeHouseId",
+        "liegeHouseName",
+        "regionEmblems"
+      ],
+      "registryManagedRecordFields": [
+        "folderPath"
+      ],
+      "acceptedRealmPlacement": 2,
+      "marriagePortraitInventory": "assets/data/source-inventories/marriage-portraits-20261201.json",
+      "registryUpgrade": {
+        "fromRevision": 1,
+        "toRevision": 6
       }
     }
   }

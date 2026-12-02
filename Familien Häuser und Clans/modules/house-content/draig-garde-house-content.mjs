@@ -2,14 +2,44 @@
 // The named people and all genealogy remain owned by the family data source.
 import { DRAIG_GARDE_COMMONER_HOUSE_DEFINITIONS, DRAIG_GARDE_COMMONER_HOUSE_FAMILIES } from '../../../Stammbäume/assets/js/data/draig-garde-house-families.js';
 import { DRAIG_GARDE_BRANDYDDYN_RELATIONS, DRAIG_GARDE_PEOPLE_BY_ID } from '../../../Stammbäume/assets/js/data/draig-garde-people.js';
+import { withCenyrFamilyBranches } from '../../../Stammbäume/assets/js/data/cenyr-family-branches/expansion.js';
+import { houseBiographyDefaultFingerprint } from '../../../Stammbäume/assets/js/modules/house-biography/house-biography-fingerprint.js';
+import { createHouseBiography } from './house-content-outputs.mjs';
+
+const familyHistory = {
+  myrgath: 'Maelban fiel im Großen Krieg 1720. Erydwyns und Gwyrhaels Nachkommen führen den Wachdienst weiter. Angehörige der Familie dienen vorwiegend als Waffenknechte und Soldaten.',
+  curiad: 'Marareds Bruder Kyrar fiel 1720 im Krieg. Marareds jüngerer Sohn Morcant ist im Jahr 1740 dreiundzwanzig Jahre alt und dient wie seine älteren Angehörigen den Draig.',
+  brandyddyn: 'Treforid steht im regulären Waffendienst der Draig. Eilwarths Zweig ist auch in ihrer Kanzlei vertreten. Treforids und Brithwals Haushalte führen die jüngeren Linien weiter.',
+};
+const myrgathPreviousPortraitDefault = '2988:311ea7df:9af8420d';
 
 export function createDraigGardeHouseContent(slug) {
   const definition = DRAIG_GARDE_COMMONER_HOUSE_DEFINITIONS.find(record => record.slug === slug);
-  const family = DRAIG_GARDE_COMMONER_HOUSE_FAMILIES.find(record => record.document.id === `haus-${slug}`);
-  if (!definition || !family) throw new Error(`Unbekanntes Haus der Draig-Garde: ${slug}`);
+  const base = DRAIG_GARDE_COMMONER_HOUSE_FAMILIES.find(record => record.document.id === `haus-${slug}`);
+  if (!definition || !base) throw new Error(`Unbekanntes Haus der Draig-Garde: ${slug}`);
+  const family = withCenyrFamilyBranches(base);
+  const content = projectHouseContent(definition, family);
+  if (family === base) return content;
+  const previous = projectHouseContent(definition, base);
+  const history = content.sections.history + '\n\n' + familyHistory[slug];
+  return {
+    ...content,
+    contentVersion: slug === 'myrgath' ? '20261128-myrgath-portraets-v2' : '20261128-familienzweige',
+    biographyPreviousDefaultFingerprints: [
+      ...(previous.biographyPreviousDefaultFingerprints || []),
+      houseBiographyDefaultFingerprint(createHouseBiography(previous)),
+      ...(slug === 'myrgath' ? [myrgathPreviousPortraitDefault] : [])
+    ],
+    biographySummary: { ...content.biographySummary, history },
+    sections: { ...content.sections, history }
+  };
+}
+
+function projectHouseContent(definition, family) {
+  const { slug } = definition;
   const guard = family.persons.filter(person => definition.members.includes(person.id));
   const head = family.persons.find(person => person.lineageRole === 'head');
-  const heir = family.persons.find(person => person.title === 'Erbe');
+  const heir = family.persons.find(person => person.title === 'Erbe' || person.title?.startsWith('Erbe · '));
   const people = family.persons.filter(person => person.portrait || person.title);
   const card = person => ({
     id: person.id, familyId: family.document.id, name: person.name, role: person.title,

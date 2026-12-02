@@ -1,0 +1,2146 @@
+{
+  "schemaVersion": 1,
+  "familyId": "haus-caelrith",
+  "revision": 1,
+  "updatedAt": "2026-12-02T04:28:03.358Z",
+  "family": {
+    "schema": "aleria.family-tree",
+    "schemaVersion": 1,
+    "document": {
+      "id": "haus-caelrith",
+      "title": "Haus Caelrith",
+      "motto": "",
+      "description": "Haus Caelrith ist eine Kriegerfamilie aus Gwynthor-Stadt. Urien gehört zu Rhydwalds sechs Kindern und hat eine Tochter. Sein Bruder Gwerddren ist Erbe. Die Familien von Mellgair und Aelhelyg führen den älteren Zweig weiter. Gwaenarrs Zweig reicht über Gwyndral bis zu dessen Kindern.",
+      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Caelrith/caelrith-emblem.png",
+      "houseProfile": {
+        "rankId": "commoner",
+        "seat": "Gwynthor",
+        "barony": "Llamreis Ankunft",
+        "county": "Celtigerns Wacht",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "haus-draig",
+        "liegeHouseName": "Haus Draig",
+        "regionEmblems": {
+          "seat": "assets/images/regions/gwynthor.png",
+          "barony": "assets/images/regions/llamreis-ankunft.png",
+          "county": "assets/images/regions/celtigerns-wacht.png",
+          "kingdom": "assets/images/regions/koenigreich-cenyr.png"
+        }
+      }
+    },
+    "persons": [
+      {
+        "id": "haus-caelrith-gruender",
+        "worldPersonId": "person--haus-caelrith--haus-caelrith-gruender",
+        "name": "Unbekannter Gründer",
+        "title": "Gründer des Hauses",
+        "sex": "male",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-caelrith",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Gründerfamilie"
+        ],
+        "notes": "Historische Platzhalterfigur; Name und genaue Lebensdaten sind nicht überliefert.",
+        "extensions": {
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "???"
+            ]
+          },
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "name": 4
+          }
+        }
+      },
+      {
+        "id": "haus-caelrith-gruenderin",
+        "worldPersonId": "person--haus-caelrith--haus-caelrith-gruenderin",
+        "name": "Unbekannte Gründerin",
+        "title": "Gründerin des Hauses",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-caelrith",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [
+          "Gründerfamilie"
+        ],
+        "notes": "Historische Platzhalterfigur; Name und genaue Lebensdaten sind nicht überliefert.",
+        "extensions": {
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "???"
+            ]
+          },
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "name": 4
+          }
+        }
+      },
+      {
+        "id": "urien-caelrith",
+        "worldPersonId": "person--haus-caelrith--urien-caelrith",
+        "name": "Urien Caelrith",
+        "title": "Ritter der Leibgarde",
+        "sex": "male",
+        "status": "alive",
+        "birth": "",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-caelrith/urien-caelrith.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-caelrith",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Alterserscheinung: etwa 30–40 Jahre; reine Schätzung nach dem aktuellen Portrait, keine gesicherten Lebensdaten.",
+        "extensions": {
+          "authoredSource": "draig-garde-20261112",
+          "sourceNote": "Name und Gardeamt nach der gelieferten beschrifteten Übersicht; Lebensdaten bleiben offen.",
+          "ageEstimate": "etwa 30–40 Jahre",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "tegwern-caelrith",
+        "worldPersonId": "person--haus-caelrith--tegwern-caelrith",
+        "name": "Tegwern Caelrith",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1637",
+        "death": "1720",
+        "portrait": "assets/images/portraits/haus-caelrith/tegwern-caelrith-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-caelrith",
+        "familyRole": "core",
+        "lineageRole": "mainline",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "rhydwald-caelrith",
+        "worldPersonId": "person--haus-caelrith--rhydwald-caelrith",
+        "name": "Rhydwald Caelrith",
+        "title": "Oberhaupt",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1669",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-caelrith/rhydwald-caelrith-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-caelrith",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "gwaenarr-caelrith",
+        "worldPersonId": "person--haus-caelrith--gwaenarr-caelrith",
+        "name": "Gwaenarr Caelrith",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1675",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-caelrith/gwaenarr-caelrith-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-caelrith",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "meinwyra-caelrith",
+        "worldPersonId": "person--haus-caelrith--meinwyra-caelrith",
+        "name": "Meinwyra Caelrith",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1679",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-caelrith/meinwyra-caelrith-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-caelrith",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedFieldPreviousValues": {
+            "tags": [
+              []
+            ]
+          },
+          "registryManagedFields": [
+            "tags",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "tags": 4,
+            "portrait": 5
+          },
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "dyfranwen-caelrith",
+        "worldPersonId": "person--haus-caelrith--dyfranwen-caelrith",
+        "name": "Dyfranwen Caelrith",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1697",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-caelrith/dyfranwen-caelrith-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-caelrith",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedFieldPreviousValues": {
+            "tags": [
+              []
+            ]
+          },
+          "registryManagedFields": [
+            "tags",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "tags": 4,
+            "portrait": 5
+          },
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "gwerddren-caelrith",
+        "worldPersonId": "person--haus-caelrith--gwerddren-caelrith",
+        "name": "Gwerddren Caelrith",
+        "title": "Erbe",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1700",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-caelrith/gwerddren-caelrith-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-caelrith",
+        "familyRole": "core",
+        "lineageRole": "mainline",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "mellgair-caelrith",
+        "worldPersonId": "person--haus-caelrith--mellgair-caelrith",
+        "name": "Mellgair Caelrith",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1707",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-caelrith/mellgair-caelrith-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-caelrith",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "aelhelyg-caelrith",
+        "worldPersonId": "person--haus-caelrith--aelhelyg-caelrith",
+        "name": "Aelhelyg Caelrith",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1708",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-caelrith/aelhelyg-caelrith-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-caelrith",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "telyna-caelrith",
+        "worldPersonId": "person--haus-caelrith--telyna-caelrith",
+        "name": "Telyna Caelrith",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1711",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-caelrith/telyna-caelrith-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-caelrith",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedFieldPreviousValues": {
+            "tags": [
+              []
+            ]
+          },
+          "registryManagedFields": [
+            "tags",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "tags": 4,
+            "portrait": 5
+          },
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "gwyndral-caelrith",
+        "worldPersonId": "person--haus-caelrith--gwyndral-caelrith",
+        "name": "Gwyndral Caelrith",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1703",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-caelrith/gwyndral-caelrith-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-caelrith",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "ffioneth-caelrith",
+        "worldPersonId": "person--haus-caelrith--ffioneth-caelrith",
+        "name": "Ffioneth Caelrith",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1707",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-caelrith/ffioneth-caelrith-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-caelrith",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedFieldPreviousValues": {
+            "tags": [
+              []
+            ]
+          },
+          "registryManagedFields": [
+            "tags",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "tags": 4,
+            "portrait": 5
+          },
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "caegryn-caelrith",
+        "worldPersonId": "person--haus-caelrith--caegryn-caelrith",
+        "name": "Caegryn Caelrith",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1709",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-caelrith/caegryn-caelrith-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-caelrith",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedFieldPreviousValues": {
+            "tags": [
+              []
+            ]
+          },
+          "registryManagedFields": [
+            "tags",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "tags": 4,
+            "portrait": 5
+          },
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "maelorin-caelrith",
+        "worldPersonId": "person--haus-caelrith--maelorin-caelrith",
+        "name": "Maelorin Caelrith",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1716",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-caelrith/maelorin-caelrith-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-caelrith",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "cyror-caelrith",
+        "worldPersonId": "person--haus-caelrith--cyror-caelrith",
+        "name": "Cyror Caelrith",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1726",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-caelrith/cyror-caelrith-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-caelrith",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "hefynog-caelrith",
+        "worldPersonId": "person--haus-caelrith--hefynog-caelrith",
+        "name": "Hefynog Caelrith",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1729",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-caelrith/hefynog-caelrith-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-caelrith",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "oenys-caelrith",
+        "worldPersonId": "person--haus-caelrith--oenys-caelrith",
+        "name": "Oenys Caelrith",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1732",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-caelrith/oenys-caelrith-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-caelrith",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "celywen-caelrith",
+        "worldPersonId": "person--haus-caelrith--celywen-caelrith",
+        "name": "Celywen Caelrith",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1733",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-caelrith/celywen-caelrith-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-caelrith",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "iardd-caelrith",
+        "worldPersonId": "person--haus-caelrith--iardd-caelrith",
+        "name": "Iardd Caelrith",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1730",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-caelrith/iardd-caelrith-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-caelrith",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "heleddren-caelrith",
+        "worldPersonId": "person--haus-caelrith--heleddren-caelrith",
+        "name": "Heleddren Caelrith",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1731",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-caelrith/heleddren-caelrith-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-caelrith",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "maelhefin-caelrith",
+        "worldPersonId": "person--haus-caelrith--maelhefin-caelrith",
+        "name": "Maelhefin Caelrith",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1732",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-caelrith/maelhefin-caelrith-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-caelrith",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "lleirdis-caelrith",
+        "worldPersonId": "person--haus-caelrith--lleirdis-caelrith",
+        "name": "Lleirdis Caelrith",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1733",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-caelrith/lleirdis-caelrith-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-caelrith",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "durnhal-caelrith",
+        "worldPersonId": "person--haus-caelrith--durnhal-caelrith",
+        "name": "Durnhal Caelrith",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1733",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-caelrith/durnhal-caelrith-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-caelrith",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "authoredSource": "gwynthor-warrior-families-20261124",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "partner-tegwern-caelrith",
+        "worldPersonId": "person--haus-caelrith--partner-tegwern-caelrith",
+        "name": "Unbekannte Partnerin",
+        "title": "",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "portraitIntentionallyAbsent": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "partner-rhydwald-caelrith",
+        "worldPersonId": "person--haus-caelrith--partner-rhydwald-caelrith",
+        "name": "Unbekannte Partnerin",
+        "title": "",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "portraitIntentionallyAbsent": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "partner-gwaenarr-caelrith",
+        "worldPersonId": "person--haus-caelrith--partner-gwaenarr-caelrith",
+        "name": "Unbekannte Partnerin",
+        "title": "",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "portraitIntentionallyAbsent": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "partner-meinwyra-caelrith",
+        "worldPersonId": "person--haus-caelrith--partner-meinwyra-caelrith",
+        "name": "Unbekannter Partner",
+        "title": "",
+        "sex": "male",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "portraitIntentionallyAbsent": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "partner-dyfranwen-caelrith",
+        "worldPersonId": "person--haus-caelrith--partner-dyfranwen-caelrith",
+        "name": "Unbekannter Partner",
+        "title": "",
+        "sex": "male",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "portraitIntentionallyAbsent": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "partner-telyna-caelrith",
+        "worldPersonId": "person--haus-caelrith--partner-telyna-caelrith",
+        "name": "Unbekannter Partner",
+        "title": "",
+        "sex": "male",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "portraitIntentionallyAbsent": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "partner-ffioneth-caelrith",
+        "worldPersonId": "person--haus-caelrith--partner-ffioneth-caelrith",
+        "name": "Unbekannter Partner",
+        "title": "",
+        "sex": "male",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "portraitIntentionallyAbsent": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "partner-caegryn-caelrith",
+        "worldPersonId": "person--haus-caelrith--partner-caegryn-caelrith",
+        "name": "Unbekannter Partner",
+        "title": "",
+        "sex": "male",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "portraitIntentionallyAbsent": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "partner-gwerddren-caelrith",
+        "worldPersonId": "person--haus-caelrith--partner-gwerddren-caelrith",
+        "name": "Unbekannte Partnerin",
+        "title": "",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "portraitIntentionallyAbsent": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "partner-urien-caelrith",
+        "worldPersonId": "person--haus-caelrith--partner-urien-caelrith",
+        "name": "Unbekannte Partnerin",
+        "title": "",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "portraitIntentionallyAbsent": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "partner-gwyndral-caelrith",
+        "worldPersonId": "person--haus-caelrith--partner-gwyndral-caelrith",
+        "name": "Unbekannte Partnerin",
+        "title": "",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "portraitIntentionallyAbsent": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "partner-mellgair-caelrith",
+        "worldPersonId": "person--haus-caelrith--partner-mellgair-caelrith",
+        "name": "Unbekannte Partnerin",
+        "title": "",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "portraitIntentionallyAbsent": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "partner-aelhelyg-caelrith",
+        "worldPersonId": "person--haus-caelrith--partner-aelhelyg-caelrith",
+        "name": "Unbekannte Partnerin",
+        "title": "",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "portraitIntentionallyAbsent": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      }
+    ],
+    "partnerships": [
+      {
+        "id": "marriage-haus-caelrith-founders",
+        "participantIds": [
+          "haus-caelrith-gruender",
+          "haus-caelrith-gruenderin"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Platzhalter des unbekannten Gründerpaares; keine Ehejahre oder Namen sind belegt.",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-tegwern-caelrith",
+        "participantIds": [
+          "tegwern-caelrith",
+          "partner-tegwern-caelrith"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "1665",
+        "end": "1720",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "minimumAgeAtMarriage": 25,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-rhydwald-caelrith",
+        "participantIds": [
+          "rhydwald-caelrith",
+          "partner-rhydwald-caelrith"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1695",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "minimumAgeAtMarriage": 25,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-gwaenarr-caelrith",
+        "participantIds": [
+          "gwaenarr-caelrith",
+          "partner-gwaenarr-caelrith"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1700",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "minimumAgeAtMarriage": 25,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-meinwyra-caelrith",
+        "participantIds": [
+          "meinwyra-caelrith",
+          "partner-meinwyra-caelrith"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1706",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "minimumAgeAtMarriage": 25,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-dyfranwen-caelrith",
+        "participantIds": [
+          "dyfranwen-caelrith",
+          "partner-dyfranwen-caelrith"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1725",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "minimumAgeAtMarriage": 25,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-telyna-caelrith",
+        "participantIds": [
+          "telyna-caelrith",
+          "partner-telyna-caelrith"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1739",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "minimumAgeAtMarriage": 25,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-ffioneth-caelrith",
+        "participantIds": [
+          "ffioneth-caelrith",
+          "partner-ffioneth-caelrith"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1733",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "minimumAgeAtMarriage": 25,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-caegryn-caelrith",
+        "participantIds": [
+          "caegryn-caelrith",
+          "partner-caegryn-caelrith"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1736",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "minimumAgeAtMarriage": 25,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-gwerddren-caelrith",
+        "participantIds": [
+          "gwerddren-caelrith",
+          "partner-gwerddren-caelrith"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1725",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "minimumAgeAtMarriage": 25,
+          "chartAlignChildGroupBelowParentPair": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-urien-caelrith",
+        "participantIds": [
+          "urien-caelrith",
+          "partner-urien-caelrith"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "minimumAgeAtMarriage": 25,
+          "chartAlignParentPairOverChildPersonId": "celywen-caelrith",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-gwyndral-caelrith",
+        "participantIds": [
+          "gwyndral-caelrith",
+          "partner-gwyndral-caelrith"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1729",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "minimumAgeAtMarriage": 25,
+          "chartAlignChildGroupBelowParentPair": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-mellgair-caelrith",
+        "participantIds": [
+          "mellgair-caelrith",
+          "partner-mellgair-caelrith"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1732",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "minimumAgeAtMarriage": 25,
+          "chartAlignChildGroupBelowParentPair": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-aelhelyg-caelrith",
+        "participantIds": [
+          "aelhelyg-caelrith",
+          "partner-aelhelyg-caelrith"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1733",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "minimumAgeAtMarriage": 25,
+          "chartAlignParentPairOverChildPersonId": "durnhal-caelrith",
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      }
+    ],
+    "parentages": [
+      {
+        "id": "parentage-rhydwald-caelrith",
+        "childId": "rhydwald-caelrith",
+        "parentIds": [
+          "tegwern-caelrith",
+          "partner-tegwern-caelrith"
+        ],
+        "partnershipId": "marriage-tegwern-caelrith",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-gwaenarr-caelrith",
+        "childId": "gwaenarr-caelrith",
+        "parentIds": [
+          "tegwern-caelrith",
+          "partner-tegwern-caelrith"
+        ],
+        "partnershipId": "marriage-tegwern-caelrith",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-meinwyra-caelrith",
+        "childId": "meinwyra-caelrith",
+        "parentIds": [
+          "tegwern-caelrith",
+          "partner-tegwern-caelrith"
+        ],
+        "partnershipId": "marriage-tegwern-caelrith",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-dyfranwen-caelrith",
+        "childId": "dyfranwen-caelrith",
+        "parentIds": [
+          "rhydwald-caelrith",
+          "partner-rhydwald-caelrith"
+        ],
+        "partnershipId": "marriage-rhydwald-caelrith",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-gwerddren-caelrith",
+        "childId": "gwerddren-caelrith",
+        "parentIds": [
+          "rhydwald-caelrith",
+          "partner-rhydwald-caelrith"
+        ],
+        "partnershipId": "marriage-rhydwald-caelrith",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-urien-caelrith",
+        "childId": "urien-caelrith",
+        "parentIds": [
+          "rhydwald-caelrith",
+          "partner-rhydwald-caelrith"
+        ],
+        "partnershipId": "marriage-rhydwald-caelrith",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-mellgair-caelrith",
+        "childId": "mellgair-caelrith",
+        "parentIds": [
+          "rhydwald-caelrith",
+          "partner-rhydwald-caelrith"
+        ],
+        "partnershipId": "marriage-rhydwald-caelrith",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-aelhelyg-caelrith",
+        "childId": "aelhelyg-caelrith",
+        "parentIds": [
+          "rhydwald-caelrith",
+          "partner-rhydwald-caelrith"
+        ],
+        "partnershipId": "marriage-rhydwald-caelrith",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-telyna-caelrith",
+        "childId": "telyna-caelrith",
+        "parentIds": [
+          "rhydwald-caelrith",
+          "partner-rhydwald-caelrith"
+        ],
+        "partnershipId": "marriage-rhydwald-caelrith",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-gwyndral-caelrith",
+        "childId": "gwyndral-caelrith",
+        "parentIds": [
+          "gwaenarr-caelrith",
+          "partner-gwaenarr-caelrith"
+        ],
+        "partnershipId": "marriage-gwaenarr-caelrith",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-ffioneth-caelrith",
+        "childId": "ffioneth-caelrith",
+        "parentIds": [
+          "gwaenarr-caelrith",
+          "partner-gwaenarr-caelrith"
+        ],
+        "partnershipId": "marriage-gwaenarr-caelrith",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-caegryn-caelrith",
+        "childId": "caegryn-caelrith",
+        "parentIds": [
+          "gwaenarr-caelrith",
+          "partner-gwaenarr-caelrith"
+        ],
+        "partnershipId": "marriage-gwaenarr-caelrith",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-maelorin-caelrith",
+        "childId": "maelorin-caelrith",
+        "parentIds": [
+          "gwaenarr-caelrith",
+          "partner-gwaenarr-caelrith"
+        ],
+        "partnershipId": "marriage-gwaenarr-caelrith",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-cyror-caelrith",
+        "childId": "cyror-caelrith",
+        "parentIds": [
+          "gwerddren-caelrith",
+          "partner-gwerddren-caelrith"
+        ],
+        "partnershipId": "marriage-gwerddren-caelrith",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-hefynog-caelrith",
+        "childId": "hefynog-caelrith",
+        "parentIds": [
+          "gwerddren-caelrith",
+          "partner-gwerddren-caelrith"
+        ],
+        "partnershipId": "marriage-gwerddren-caelrith",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-oenys-caelrith",
+        "childId": "oenys-caelrith",
+        "parentIds": [
+          "gwerddren-caelrith",
+          "partner-gwerddren-caelrith"
+        ],
+        "partnershipId": "marriage-gwerddren-caelrith",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-celywen-caelrith",
+        "childId": "celywen-caelrith",
+        "parentIds": [
+          "urien-caelrith",
+          "partner-urien-caelrith"
+        ],
+        "partnershipId": "marriage-urien-caelrith",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-iardd-caelrith",
+        "childId": "iardd-caelrith",
+        "parentIds": [
+          "gwyndral-caelrith",
+          "partner-gwyndral-caelrith"
+        ],
+        "partnershipId": "marriage-gwyndral-caelrith",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-heleddren-caelrith",
+        "childId": "heleddren-caelrith",
+        "parentIds": [
+          "gwyndral-caelrith",
+          "partner-gwyndral-caelrith"
+        ],
+        "partnershipId": "marriage-gwyndral-caelrith",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-maelhefin-caelrith",
+        "childId": "maelhefin-caelrith",
+        "parentIds": [
+          "mellgair-caelrith",
+          "partner-mellgair-caelrith"
+        ],
+        "partnershipId": "marriage-mellgair-caelrith",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-lleirdis-caelrith",
+        "childId": "lleirdis-caelrith",
+        "parentIds": [
+          "mellgair-caelrith",
+          "partner-mellgair-caelrith"
+        ],
+        "partnershipId": "marriage-mellgair-caelrith",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-durnhal-caelrith",
+        "childId": "durnhal-caelrith",
+        "parentIds": [
+          "aelhelyg-caelrith",
+          "partner-aelhelyg-caelrith"
+        ],
+        "partnershipId": "marriage-aelhelyg-caelrith",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      }
+    ],
+    "houses": [
+      {
+        "id": "house-caelrith",
+        "name": "Haus Caelrith",
+        "motto": "",
+        "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Caelrith/caelrith-emblem.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      }
+    ],
+    "cadetBranches": [
+      {
+        "id": "wegverheiratet-meinwyra-caelrith",
+        "name": "Unbekanntes Haus",
+        "subtitle": "Wegverheiratet",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-meinwyra-caelrith",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "iron",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-unbekannt",
+        "notes": "",
+        "extensions": {
+          "chartAlignBelowPartnership": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "wegverheiratet-dyfranwen-caelrith",
+        "name": "Unbekanntes Haus",
+        "subtitle": "Wegverheiratet",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-dyfranwen-caelrith",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "iron",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-unbekannt",
+        "notes": "",
+        "extensions": {
+          "chartAlignBelowPartnership": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "wegverheiratet-telyna-caelrith",
+        "name": "Unbekanntes Haus",
+        "subtitle": "Wegverheiratet",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-telyna-caelrith",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "iron",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-unbekannt",
+        "notes": "",
+        "extensions": {
+          "chartAlignBelowPartnership": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "wegverheiratet-ffioneth-caelrith",
+        "name": "Unbekanntes Haus",
+        "subtitle": "Wegverheiratet",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-ffioneth-caelrith",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "iron",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-unbekannt",
+        "notes": "",
+        "extensions": {
+          "chartAlignBelowPartnership": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "wegverheiratet-caegryn-caelrith",
+        "name": "Unbekanntes Haus",
+        "subtitle": "Wegverheiratet",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-caegryn-caelrith",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "iron",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-unbekannt",
+        "notes": "",
+        "extensions": {
+          "chartAlignBelowPartnership": true,
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {}
+        }
+      }
+    ],
+    "timeJumps": [
+      {
+        "id": "gap-caelrith-unrecorded-generations",
+        "parentPartnershipId": "marriage-haus-caelrith-founders",
+        "sharedParentPartnershipIds": [],
+        "parentPersonId": "",
+        "childIds": [
+          "tegwern-caelrith"
+        ],
+        "years": 0,
+        "fromYear": "",
+        "toYear": "1637",
+        "label": "Nicht einzeln überlieferte Generationen bis Tegwern",
+        "notes": "Reiner Darstellungsanker für die unvollständig überlieferte Hauslinie. Keine unmittelbare Elternschaft, Geschwisterschaft oder genaue Generationenzahl wird daraus abgeleitet.",
+        "extensions": {
+          "preparedPlaceholder": true,
+          "registryManagedFieldPreviousValues": {
+            "childIds": [
+              [
+                "urien-caelrith"
+              ]
+            ],
+            "toYear": [
+              ""
+            ],
+            "label": [
+              "Nicht einzeln überlieferte Generationen"
+            ]
+          },
+          "registryManagedFields": [
+            "childIds",
+            "toYear",
+            "label"
+          ],
+          "registryManagedFieldRevisions": {
+            "childIds": 4,
+            "toYear": 4,
+            "label": 4
+          },
+          "registryManagedSourceRevision": 4
+        }
+      }
+    ],
+    "lineage": {
+      "founderPartnershipId": "marriage-haus-caelrith-founders",
+      "houseId": "house-caelrith",
+      "crestSubtitle": "Bürgerliches Haus · Erhebung noch ausstehend",
+      "crestEmblemScale": 0.86,
+      "crestFrame": "iron",
+      "crestFrameScale": 1,
+      "timeGap": {
+        "enabled": false,
+        "years": 0,
+        "fromYear": "",
+        "toYear": "",
+        "label": ""
+      },
+      "originHouse": {
+        "enabled": false,
+        "id": "lineage-origin-house",
+        "houseId": "",
+        "name": "Ursprungshaus",
+        "subtitle": "",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "childIds": [],
+        "targetFamilyId": "",
+        "notes": "",
+        "timeGap": {
+          "enabled": false,
+          "years": 0,
+          "fromYear": "",
+          "toYear": "",
+          "label": ""
+        }
+      }
+    },
+    "presentation": {
+      "relationshipColors": {
+        "marriage": "#326c4a",
+        "engagement": "#b88b37",
+        "union": "#8e2724",
+        "affair": "#704485",
+        "concubinage": "#704485",
+        "political": "#9d7d48",
+        "forced": "#c7a974",
+        "biological": "#8e2724",
+        "adoptive": "#2f75a8",
+        "foster": "#2f75a8",
+        "step": "#7eb4d7",
+        "magical": "#704485",
+        "claimed": "#62615e"
+      }
+    },
+    "view": {
+      "focusPersonId": "tegwern-caelrith",
+      "orientation": "vertical",
+      "ancestorDepth": 8,
+      "descendantDepth": 8,
+      "limitGenerations": false,
+      "showSiblings": true
+    },
+    "extensions": {
+      "blankFamily": false,
+      "preparedTimeJump": true,
+      "pendingDescendantReview": false,
+      "sourceRevision": 5,
+      "chartLayoutPolicy": "strict-v1",
+      "authoredOn": "2026-11-24",
+      "chartAlignLineageOriginOverPersonId": "tegwern-caelrith",
+      "sourceNote": "Nutzerauftrag vom 24. November 2026. Neu entworfene Namen, Linien und Jahreszahlen bilden die redaktionelle Familienquelle. Vor dem ersten namentlich überlieferten Ahnen bleiben Gründerpaar und Generationenlücke offen. Besitz, Lehen und Gewerbe sind offen.",
+      "registryManagedViewFields": [
+        "focusPersonId"
+      ],
+      "registryManagedViewFieldRevisions": {
+        "focusPersonId": 4
+      },
+      "registryManagedExtensionFields": [
+        "chartAlignLineageOriginOverPersonId",
+        "authoredOn",
+        "sourceNote",
+        "caelrithPortraitInventory"
+      ],
+      "registryManagedExtensionFieldRevisions": {
+        "chartAlignLineageOriginOverPersonId": 4,
+        "authoredOn": 4,
+        "sourceNote": 4,
+        "caelrithPortraitInventory": 5
+      },
+      "registryManagedEntitySourceRevision": 4,
+      "caelrithPortraitInventory": "caelrith-portraits-20261202",
+      "registryManagedDocumentFieldRevisions": {},
+      "registryManagedHouseProfileFieldRevisions": {},
+      "registryManagedLineageFieldRevisions": {},
+      "houseBiographyModule": {
+        "schema": "aleria.house-module",
+        "schemaVersion": 1,
+        "pageTitle": "Haus Caelrith",
+        "housePage": true,
+        "image": "../Stammbäume/assets/images/portraits/haus-caelrith/urien-caelrith.png",
+        "imageWidth": 38,
+        "imageSquare": false,
+        "imageTall": true,
+        "description": "Haus Caelrith ist eine bürgerliche Kriegerfamilie aus Gwynthor-Stadt. Urien Caelrith dient in der Draig-Leibgarde. Das Haus wartet noch auf seine Erhebung. Einzelne Angehörige führen bereits persönliche Rittertitel.",
+        "quote": "",
+        "quoteBy": "",
+        "commentSequence": [],
+        "stats": [
+          [
+            "Voller Name",
+            "Haus Caelrith"
+          ],
+          [
+            "Rang",
+            "Bürgerlich"
+          ],
+          [
+            "Stammsitz",
+            "Gwynthor"
+          ],
+          [
+            "Grafschaft",
+            "Celtigerns Wacht"
+          ],
+          [
+            "Oberhaupt",
+            "Rhydwald Caelrith"
+          ],
+          [
+            "Erbe",
+            "Gwerddren Caelrith"
+          ],
+          [
+            "Lehnsherr",
+            "Haus Draig"
+          ],
+          [
+            "Ursprung",
+            "Gwynthor"
+          ]
+        ],
+        "house": {
+          "crestImage": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Caelrith/caelrith-emblem.png",
+          "sideWidth": 100,
+          "connectionPortraitHeight": 80,
+          "connectionTextOffset": 0,
+          "biographyTitle": "Über das Haus",
+          "biographyText": "Haus Caelrith ist eine bürgerliche Kriegerfamilie aus Gwynthor-Stadt. Urien Caelrith dient in der Draig-Leibgarde. Das Haus wartet noch auf seine Erhebung. Einzelne Angehörige führen bereits persönliche Rittertitel.",
+          "abilitiesTitle": "Einfluss und Aufgaben",
+          "abilities": [],
+          "historyTitle": "Herkunft der Familie",
+          "historyText": "Auf das unbekannte Gründerpaar und das Hauswappen folgt eine Überlieferungslücke. Die namentlich bekannte Linie beginnt mit Tegwern Caelrith (1637–1720).",
+          "worksTitle": "Prägende Ereignisse",
+          "works": [],
+          "extraSections": [
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Werte und Stellung",
+              "text": "Ein silberner Reiher über drei silbernen Wellenlinien auf dunkelgrünem Grund. Der geschlossene Eisenring trägt ein keltisches Knotenmuster. Die Symbolik ist ein neu gestaltetes Hauszeichen; aus ihr werden keine zusätzlichen Berufe, Besitzungen oder historischen Ereignisse abgeleitet."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Verbindungen",
+              "text": "Urien Caelrith gehört zur Leibgarde des Hauses Draig."
+            }
+          ],
+          "triviaTitle": "Besonderheiten",
+          "trivia": [],
+          "quotesTitle": "Hausmotto",
+          "quotes": [],
+          "connectionsTitle": "Verbündete und Kadettenhäuser",
+          "connections": [],
+          "documentsTitle": "Mehr über das Haus",
+          "documents": [
+            {
+              "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Caelrith/caelrith-emblem.png",
+              "title": "Haus Caelrith · vollständige Hausseite",
+              "text": "Familiengeschichte, Lebensgrundlage und verlinkte Angehörige.",
+              "link": "../Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-caelrith"
+            },
+            {
+              "title": "Draig Leibgarde",
+              "text": "Die belegten Gardeämter der Angehörigen.",
+              "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=draig-leibgarde",
+              "icon": "../AleriaAlmanach/public/assets/draig-leibgarde/drachengarde-wappen-elfenbein-v1.png"
+            }
+          ],
+          "footer": ""
+        }
+      }
+    }
+  }
+}

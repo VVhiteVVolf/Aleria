@@ -1,0 +1,920 @@
+{
+  "schemaVersion": 1,
+  "familyId": "haus-bragwen",
+  "revision": 1,
+  "updatedAt": "2026-12-02T04:28:03.358Z",
+  "family": {
+    "schema": "aleria.family-tree",
+    "schemaVersion": 1,
+    "document": {
+      "id": "haus-bragwen",
+      "title": "Familie Bragwen",
+      "motto": "",
+      "description": "Rheunwaith-Brauerfamilie am gemeinsam mit den Eiddfer geführten Brauerhof. Die verschwägerten Betreiber arbeiten mit der Teyrngarch Brauerzunft zusammen und beliefern Gwynthor.",
+      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-bragwen.png",
+      "houseProfile": {
+        "rankId": "commoner",
+        "seat": "Brauerhof Bragwen & Eiddfer",
+        "barony": "Llamreis Ankunft",
+        "county": "Celtigerns Wacht",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "",
+        "liegeHouseName": "",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "regionEmblems": {
+          "seat": "",
+          "barony": "",
+          "county": "",
+          "kingdom": ""
+        }
+      }
+    },
+    "persons": [
+      {
+        "id": "haus-bragwen-gruender",
+        "worldPersonId": "person--haus-bragwen--haus-bragwen-gruender",
+        "name": "Unbekannter Gründer",
+        "title": "Gründer des Hauses",
+        "sex": "male",
+        "status": "dead",
+        "birth": "",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-bragwen",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Gründerfamilie"
+        ],
+        "notes": "Historische Gründerfigur vor dem Überlieferungssprung; Name und genaue Lebensdaten sind noch nicht belegt.",
+        "extensions": {}
+      },
+      {
+        "id": "haus-bragwen-gruenderin",
+        "worldPersonId": "person--haus-bragwen--haus-bragwen-gruenderin",
+        "name": "Unbekannte Gründerin",
+        "title": "Gründerin des Hauses",
+        "sex": "female",
+        "status": "dead",
+        "birth": "",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-bragwen",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [
+          "Gründerfamilie"
+        ],
+        "notes": "Historische Gründerfigur vor dem Überlieferungssprung; Name und genaue Lebensdaten sind noch nicht belegt.",
+        "extensions": {}
+      },
+      {
+        "id": "owain-bragwen",
+        "worldPersonId": "person--haus-bragwen--owain-bragwen",
+        "name": "Owain Bragwen",
+        "title": "Brauer und Mitbetreiber",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1690",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-bragwen/owain-bragwen-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-bragwen",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "50 Jahre. Führt den Hof gemeinsam mit Familie Eiddfer und trauert um Catrin.",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "eleri-spouse-bragwen",
+        "worldPersonId": "person--family-tree--eleri-spouse-bragwen",
+        "name": "Eleri",
+        "title": "Brauerin und Vorratsverwalterin",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1693",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-bragwen/eleri-spouse-bragwen-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "47 Jahre. Mutter Iestyns und Catrins; Herkunftsfamilie noch nicht festgelegt.",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "iestyn-bragwen",
+        "worldPersonId": "person--haus-bragwen--iestyn-bragwen",
+        "name": "Iestyn Bragwen",
+        "title": "Brauer",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1714",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-bragwen/iestyn-bragwen-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-bragwen",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "26 Jahre. Sohn Owains und Eleris; mit Rhiain Eiddfer verheiratet. Arbeitet am gemeinsamen Brauerhof.",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "rhiain-eiddfer",
+        "worldPersonId": "person--haus-eiddfer--rhiain-eiddfer",
+        "name": "Rhiain Eiddfer",
+        "title": "Brauerin",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1717",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-eiddfer/rhiain-eiddfer-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-eiddfer",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "23 Jahre. Tochter Cadells und Ffions; mit Iestyn Bragwen verheiratet. Ihre Ehe verbindet die beiden Betreiberfamilien.",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "catrin-bragwen",
+        "worldPersonId": "person--haus-bragwen--catrin-bragwen",
+        "name": "Catrin Bragwen",
+        "title": "Verstorbene Tochter",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1720",
+        "death": "1740",
+        "portrait": "../Anzeigetafeln/assets/images/notices/castell-ysgellfor/gedenken/catrin-bragwen-v2.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-bragwen",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "20 Jahre. Kam eines Tages nicht nach Hause und gehört zu den Opfern des Fleischsammlers. Fundbefunde stehen im Ermittlungsbuch Meredydd Gwyllachs. Keine eigene Täterbeobachtung ist gesichert.",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "nerys-bragwen",
+        "worldPersonId": "person--haus-bragwen--nerys-bragwen",
+        "name": "Nerys Bragwen",
+        "title": "Kind auf dem Brauerhof",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1738",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-bragwen/nerys-bragwen-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-bragwen",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "2 Jahre. Tochter Iestyns und Rhiains; nur in der Bragwen-Akte fortgeführt.",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "hywel-bragwen",
+        "worldPersonId": "person--haus-bragwen--hywel-bragwen",
+        "name": "Hywel Bragwen",
+        "title": "Brauer und jüngerer Bruder Owains",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1694",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-bragwen/hywel-bragwen-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-bragwen",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "46 Jahre. Gehört zum gemeinsamen Brauerhof und trägt dort die altersgemäßen Aufgaben mit.",
+        "extensions": {
+          "authoredSource": "fleischsammler-familien-20261114",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "gwenfara-spouse-bragwen",
+        "worldPersonId": "person--family-tree--gwenfara-spouse-bragwen",
+        "name": "Gwenfara",
+        "title": "Brauerin für Gärung und Lagerung",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1697",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-bragwen/gwenfara-spouse-bragwen-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "43 Jahre. Gehört zum gemeinsamen Brauerhof und trägt dort die altersgemäßen Aufgaben mit. Die Herkunftsfamilie ist nicht benannt.",
+        "extensions": {
+          "authoredSource": "fleischsammler-familien-20261114",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "aneurin-bragwen",
+        "worldPersonId": "person--haus-bragwen--aneurin-bragwen",
+        "name": "Aneurin Bragwen",
+        "title": "Brauer und Mälzer",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1717",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-bragwen/aneurin-bragwen-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-bragwen",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "23 Jahre. Gehört zum gemeinsamen Brauerhof und trägt dort die altersgemäßen Aufgaben mit.",
+        "extensions": {
+          "authoredSource": "fleischsammler-familien-20261114",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "ceryn-bragwen",
+        "worldPersonId": "person--haus-bragwen--ceryn-bragwen",
+        "name": "Ceryn Bragwen",
+        "title": "Brauerin und Vorratsverwalterin",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1720",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-bragwen/ceryn-bragwen-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-bragwen",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "20 Jahre. Gehört zum gemeinsamen Brauerhof und trägt dort die altersgemäßen Aufgaben mit.",
+        "extensions": {
+          "authoredSource": "fleischsammler-familien-20261114",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "meurig-bragwen",
+        "worldPersonId": "person--haus-bragwen--meurig-bragwen",
+        "name": "Meurig Bragwen",
+        "title": "Fass- und Fuhrhelfer",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1722",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-bragwen/meurig-bragwen-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-bragwen",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "18 Jahre. Gehört zum gemeinsamen Brauerhof und trägt dort die altersgemäßen Aufgaben mit.",
+        "extensions": {
+          "authoredSource": "fleischsammler-familien-20261114",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "edwen-bragwen",
+        "worldPersonId": "person--haus-bragwen--edwen-bragwen",
+        "name": "Edwen Bragwen",
+        "title": "Lehrling der Brauwirtschaft",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1725",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-bragwen/edwen-bragwen-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-bragwen",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "15 Jahre. Gehört zum gemeinsamen Brauerhof und trägt dort die altersgemäßen Aufgaben mit.",
+        "extensions": {
+          "authoredSource": "fleischsammler-familien-20261114",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "rhunor-bragwen",
+        "worldPersonId": "person--haus-bragwen--rhunor-bragwen",
+        "name": "Rhunor Bragwen",
+        "title": "Hofkind",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1729",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-bragwen/rhunor-bragwen-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-bragwen",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "11 Jahre. Gehört zum gemeinsamen Brauerhof und trägt dort die altersgemäßen Aufgaben mit.",
+        "extensions": {
+          "authoredSource": "fleischsammler-familien-20261114",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "eilwen-bragwen",
+        "worldPersonId": "person--haus-bragwen--eilwen-bragwen",
+        "name": "Eilwen Bragwen",
+        "title": "Hofkind",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1733",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-bragwen/eilwen-bragwen-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-bragwen",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "7 Jahre. Gehört zum gemeinsamen Brauerhof und trägt dort die altersgemäßen Aufgaben mit.",
+        "extensions": {
+          "authoredSource": "fleischsammler-familien-20261114",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
+        }
+      }
+    ],
+    "partnerships": [
+      {
+        "id": "marriage-haus-bragwen-founders",
+        "participantIds": [
+          "haus-bragwen-gruender",
+          "haus-bragwen-gruenderin"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Gründerehe des Hauses.",
+        "extensions": {}
+      },
+      {
+        "id": "marriage-owain-eleri-bragwen",
+        "participantIds": [
+          "owain-bragwen",
+          "eleri-spouse-bragwen"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "chartAlignChildGroupBelowParentPair": true
+        }
+      },
+      {
+        "id": "marriage-iestyn-bragwen-rhiain-eiddfer",
+        "participantIds": [
+          "iestyn-bragwen",
+          "rhiain-eiddfer"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1737",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "Gemeinsame Ehe in beiden Familienakten; Kinder werden ausschließlich bei Bragwen fortgeführt.",
+        "extensions": {
+          "chartAlignParentPairOverChildPersonId": "nerys-bragwen"
+        }
+      },
+      {
+        "id": "marriage-hywel-bragwen-gwenfara-spouse-bragwen",
+        "participantIds": [
+          "hywel-bragwen",
+          "gwenfara-spouse-bragwen"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "chartAlignChildGroupBelowParentPair": true
+        }
+      }
+    ],
+    "parentages": [
+      {
+        "id": "parentage-owain-bragwen",
+        "childId": "owain-bragwen",
+        "parentIds": [
+          "haus-bragwen-gruender",
+          "haus-bragwen-gruenderin"
+        ],
+        "partnershipId": "marriage-haus-bragwen-founders",
+        "type": "claimed",
+        "legitimacy": "unknown",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Unbekannte Generationen; keine unmittelbare biologische Elternschaft.",
+        "extensions": {
+          "timeJumpId": "gap-bragwen-to-1690"
+        }
+      },
+      {
+        "id": "parentage-hywel-bragwen",
+        "childId": "hywel-bragwen",
+        "parentIds": [
+          "haus-bragwen-gruender",
+          "haus-bragwen-gruenderin"
+        ],
+        "partnershipId": "marriage-haus-bragwen-founders",
+        "type": "claimed",
+        "legitimacy": "unknown",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Unbekannte Generationen; keine unmittelbare biologische Elternschaft.",
+        "extensions": {
+          "timeJumpId": "gap-bragwen-to-1690"
+        }
+      },
+      {
+        "id": "parentage-iestyn-bragwen",
+        "childId": "iestyn-bragwen",
+        "parentIds": [
+          "owain-bragwen",
+          "eleri-spouse-bragwen"
+        ],
+        "partnershipId": "marriage-owain-eleri-bragwen",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-catrin-bragwen",
+        "childId": "catrin-bragwen",
+        "parentIds": [
+          "owain-bragwen",
+          "eleri-spouse-bragwen"
+        ],
+        "partnershipId": "marriage-owain-eleri-bragwen",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-nerys-bragwen",
+        "childId": "nerys-bragwen",
+        "parentIds": [
+          "iestyn-bragwen",
+          "rhiain-eiddfer"
+        ],
+        "partnershipId": "marriage-iestyn-bragwen-rhiain-eiddfer",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-aneurin-bragwen",
+        "childId": "aneurin-bragwen",
+        "parentIds": [
+          "hywel-bragwen",
+          "gwenfara-spouse-bragwen"
+        ],
+        "partnershipId": "marriage-hywel-bragwen-gwenfara-spouse-bragwen",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-ceryn-bragwen",
+        "childId": "ceryn-bragwen",
+        "parentIds": [
+          "hywel-bragwen",
+          "gwenfara-spouse-bragwen"
+        ],
+        "partnershipId": "marriage-hywel-bragwen-gwenfara-spouse-bragwen",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-meurig-bragwen",
+        "childId": "meurig-bragwen",
+        "parentIds": [
+          "hywel-bragwen",
+          "gwenfara-spouse-bragwen"
+        ],
+        "partnershipId": "marriage-hywel-bragwen-gwenfara-spouse-bragwen",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-edwen-bragwen",
+        "childId": "edwen-bragwen",
+        "parentIds": [
+          "hywel-bragwen",
+          "gwenfara-spouse-bragwen"
+        ],
+        "partnershipId": "marriage-hywel-bragwen-gwenfara-spouse-bragwen",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-rhunor-bragwen",
+        "childId": "rhunor-bragwen",
+        "parentIds": [
+          "hywel-bragwen",
+          "gwenfara-spouse-bragwen"
+        ],
+        "partnershipId": "marriage-hywel-bragwen-gwenfara-spouse-bragwen",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-eilwen-bragwen",
+        "childId": "eilwen-bragwen",
+        "parentIds": [
+          "hywel-bragwen",
+          "gwenfara-spouse-bragwen"
+        ],
+        "partnershipId": "marriage-hywel-bragwen-gwenfara-spouse-bragwen",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      }
+    ],
+    "houses": [
+      {
+        "id": "house-bragwen",
+        "name": "Familie Bragwen",
+        "motto": "",
+        "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-bragwen.png",
+        "status": "active"
+      },
+      {
+        "id": "house-eiddfer",
+        "name": "Familie Eiddfer",
+        "motto": "",
+        "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-eiddfer.png",
+        "status": "active"
+      }
+    ],
+    "cadetBranches": [],
+    "timeJumps": [
+      {
+        "id": "gap-bragwen-to-1690",
+        "parentPartnershipId": "marriage-haus-bragwen-founders",
+        "sharedParentPartnershipIds": [],
+        "parentPersonId": "",
+        "childIds": [
+          "owain-bragwen",
+          "hywel-bragwen"
+        ],
+        "years": 0,
+        "fromYear": "????",
+        "toYear": "1690",
+        "label": "Nicht einzeln überlieferte Generationen bis zur heutigen Familie",
+        "notes": "Der Zeitsprung ist der alleinige absolute Generationentrenner unter dem Hauswappen. Bekannte Nachkommen werden später ausschließlich hinter diesem Knoten ergänzt.",
+        "extensions": {
+          "preparedPlaceholder": false
+        }
+      }
+    ],
+    "lineage": {
+      "founderPartnershipId": "marriage-haus-bragwen-founders",
+      "houseId": "house-bragwen",
+      "crestSubtitle": "Haushalt im Jahr 1740",
+      "crestEmblemScale": 0.86,
+      "crestFrame": "iron",
+      "crestFrameScale": 1,
+      "timeGap": {
+        "enabled": false,
+        "years": 0,
+        "fromYear": "",
+        "toYear": "",
+        "label": ""
+      },
+      "originHouse": {
+        "enabled": false,
+        "id": "lineage-origin-house",
+        "houseId": "",
+        "name": "Ursprungshaus",
+        "subtitle": "",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "childIds": [],
+        "targetFamilyId": "",
+        "notes": "",
+        "timeGap": {
+          "enabled": false,
+          "years": 0,
+          "fromYear": "",
+          "toYear": "",
+          "label": ""
+        }
+      }
+    },
+    "presentation": {
+      "relationshipColors": {
+        "marriage": "#326c4a",
+        "engagement": "#b88b37",
+        "union": "#8e2724",
+        "affair": "#704485",
+        "concubinage": "#704485",
+        "political": "#9d7d48",
+        "forced": "#c7a974",
+        "biological": "#8e2724",
+        "adoptive": "#2f75a8",
+        "foster": "#2f75a8",
+        "step": "#7eb4d7",
+        "magical": "#704485",
+        "claimed": "#62615e"
+      }
+    },
+    "view": {
+      "focusPersonId": "owain-bragwen",
+      "orientation": "vertical",
+      "ancestorDepth": 8,
+      "descendantDepth": 8,
+      "limitGenerations": false,
+      "showSiblings": true
+    },
+    "extensions": {
+      "blankFamily": false,
+      "sourceRevision": 3,
+      "preparedTimeJump": false,
+      "chartLayoutPolicy": "strict-v1",
+      "registryManagedLineageFields": [
+        "founderPartnershipId"
+      ],
+      "registryManagedLineageFieldRevisions": {
+        "founderPartnershipId": 2
+      },
+      "registryManagedExtensionFields": [
+        "blankFamily",
+        "preparedTimeJump",
+        "chartLayoutPolicy",
+        "gwynthorHouseholdPortraitInventory"
+      ],
+      "registryManagedExtensionFieldRevisions": {
+        "blankFamily": 2,
+        "preparedTimeJump": 2,
+        "chartLayoutPolicy": 2,
+        "gwynthorHouseholdPortraitInventory": 3
+      },
+      "sourceNote": "Nutzerauftrag vom 14. November 2026: bestehender Haushalt mit weiteren Arbeits- und Familienzweigen ergänzt. Unbekannte Gründer, Wappen und serieller Zeitsprung; bestehende Identitäten erhalten. Keine neuen Porträts. Die beiden Betreiberfamilien und der Tod einer Tochter sind Nutzerfestlegungen. Catrins Name und Alter 20 sowie die konkrete verbindende Ehe wurden neu ausgearbeitet.",
+      "houseBiographyModule": {
+        "schema": "aleria.house-module",
+        "schemaVersion": 1,
+        "housePage": true,
+        "pageTitle": "Familie Bragwen",
+        "description": "Rheunwaith-Brauerfamilie am gemeinsam mit den Eiddfer geführten Brauerhof. Die verschwägerten Betreiber arbeiten mit der Teyrngarch Brauerzunft zusammen und beliefern Gwynthor.",
+        "quote": "",
+        "quoteBy": "",
+        "image": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-bragwen.png",
+        "stats": [
+          [
+            "Familie",
+            "Bragwen"
+          ],
+          [
+            "Stand",
+            "Bürgerliche Rheunwaith-Familie"
+          ],
+          [
+            "Stammsitz",
+            "Brauerhof Bragwen & Eiddfer · Gwynthor"
+          ]
+        ],
+        "house": {
+          "crestImage": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-bragwen.png",
+          "sideWidth": 100,
+          "biographyTitle": "Brauerhof Bragwen & Eiddfer",
+          "biographyText": "<p>Der Brauerhof Bragwen &amp; Eiddfer wird von zwei Familien gemeinsam betrieben. Die Ehe Iestyn Bragwens mit Rhiain Eiddfer hat ihre Haushalte auch verwandtschaftlich verbunden. Der Hof arbeitet mit der Teyrngarch Brauerzunft zusammen und versorgt Gwynthor mit Bier aus deren Produktion.</p>",
+          "historyTitle": "Die heutige Familie",
+          "historyText": "<p>Owain und Eleri Bragwen arbeiten mit Iestyn und seiner Frau Rhiain. Deren kleine Tochter Nerys wächst auf dem gemeinsamen Hof auf. Catrin, Owains und Eleris zwanzigjährige Tochter, kam eines Tages nicht nach Hause. Sie gehört zu den Mordopfern. Ihr Tod trifft beide verschwägerten Haushalte.</p>",
+          "worksTitle": "Arbeit und Versorgung",
+          "works": [
+            "Gemeinsame Brauarbeit und Hofwirtschaft mit Familie Eiddfer.",
+            "Zusammenarbeit mit der Teyrngarch Brauerzunft.",
+            "Versorgung Gwynthors mit Teyrngarch-Bier und zugehöriger Produktion."
+          ],
+          "connectionsTitle": "Verbindungen",
+          "connections": [
+            {
+              "name": "Familie Eiddfer",
+              "detail": "Verschwägerte Mitbetreiber desselben Brauerhofes."
+            },
+            {
+              "name": "Teyrngarch Brauerzunft",
+              "detail": "Kooperationspartner für die Bierproduktion und Versorgung Gwynthors."
+            }
+          ],
+          "documentsTitle": "Orte und Verweise",
+          "documents": [
+            {
+              "title": "Brauerhof Bragwen & Eiddfer",
+              "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-bragwen.png",
+              "text": "Gemeinsamer Brauerhof zweier verschwägerter Familien, die mit der Teyrngarch Brauerzunft zusammenarbeiten und Gwynthor mit deren Bier versorgen.",
+              "link": "../Karten/karte.html?map=cenyr-celtigerns-wacht-llamrais-ankunft-gwynthor-bannkreis&pin=gwynthor-marking-074"
+            }
+          ]
+        }
+      },
+      "registryManagedDocumentFieldRevisions": {},
+      "registryManagedHouseProfileFieldRevisions": {},
+      "registryManagedViewFieldRevisions": {},
+      "registryManagedEntitySourceRevision": 2,
+      "gwynthorHouseholdPortraitInventory": "bragwen-eiddfer-portraits-20261202"
+    }
+  }
+}

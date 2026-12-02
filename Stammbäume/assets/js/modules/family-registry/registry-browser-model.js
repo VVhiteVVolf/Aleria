@@ -29,13 +29,20 @@ export function createRegistryBrowserIndex(records, folderDefinitions = []) {
     return node;
   }
   const root = visit(buildRegistryFolderTree(uniqueRecords, folderDefinitions), []);
-  return { root, nodes, families };
+  const formerLocations = new Map(folderDefinitions.flatMap(({ path, formerPaths = [] }) =>
+    formerPaths.map(formerPath => [registryPathKey(formerPath), nodes.get(registryPathKey(path))])));
+  return { root, nodes, families, formerLocations };
 }
 
 export function resolveRegistryLocation(index, path) {
   const remaining = [...path];
-  while (!index.nodes.has(registryPathKey(remaining)) && remaining.length) remaining.pop();
-  return index.nodes.get(registryPathKey(remaining)) || index.root;
+  while (remaining.length) {
+    const key = registryPathKey(remaining);
+    const location = index.nodes.get(key) || index.formerLocations.get(key);
+    if (location) return location;
+    remaining.pop();
+  }
+  return index.root;
 }
 
 export function searchRegistry(index, query) {

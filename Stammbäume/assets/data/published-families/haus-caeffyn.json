@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 1,
+  "familyId": "haus-caeffyn",
+  "revision": 1,
+  "updatedAt": "2026-12-02T04:28:03.358Z",
+  "family": {
+    "schema": "aleria.family-tree",
+    "schemaVersion": 1,
+    "document": {
+      "id": "haus-caeffyn",
+      "title": "Familie Caeffyn",
+      "motto": "",
+      "description": "Maelrig Caeffyn aus dem Ährental und seine Frau Kyria Aurdden. Standortleitung und Finanzverwaltung von Rhosmeres Rösser in Gwynthor; keine Kinder.",
+      "emblem": "../AleriaAlmanach/assets/gwynthor-horse-studs/wappen/caeffyn-wappen-v2.png",
+      "houseProfile": {
+        "rankId": "commoner",
+        "seat": "Gwynthor",
+        "barony": "Llamreis Ankunft",
+        "county": "Celtigerns Wacht",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "",
+        "liegeHouseName": "",
+        "regionEmblems": {
+          "seat": "",
+          "barony": "",
+          "county": "",
+          "kingdom": ""
+        }
+      }
+    },
+    "persons": [
+      {
+        "id": "maelrig-caeffyn",
+        "worldPersonId": "person--haus-caeffyn--maelrig-caeffyn",
+        "name": "Maelrig Caeffyn",
+        "title": "Standortleiter · Rhosmeres Rösser – Gwynthor",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1678",
+        "death": "",
+        "portrait": "../AleriaAlmanach/assets/gwynthor-horse-studs/portraits/maelrig-caeffyn-v3.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-caeffyn",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "62 Jahre. Kräftig gebauter älterer Pferdezüchter und Pferdekenner mit grauem Haar und grauem Bart aus dem Ährental. Bei Rhosmeres Rösser ausgebildet, betreute er über viele Jahre kleinere Niederlassungen, bevor er den großen Standort in Gwynthor übernahm. Er verbindet genaue Abstammungsprüfung mit ruhiger Ausbildung und handelt Partnerschaften mit Zuchtbetrieben und deren Lehnsherren aus. Kyria Aurdden ist seine Frau; sie verantwortet die Finanzen des Standorts. Das Paar hat noch keine Kinder.",
+        "extensions": {
+          "authoredSource": "gwynthor-horse-studs-20261113",
+          "registryManagedFields": [
+            "name",
+            "title",
+            "portrait",
+            "notes"
+          ]
+        }
+      },
+      {
+        "id": "kyria-aurdden",
+        "worldPersonId": "person--haus-aurdden--kyria-aurdden",
+        "name": "Kyria Aurdden",
+        "title": "Hofverwalterin · Finanzen von Rhosmeres Rösser – Gwynthor",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1721",
+        "death": "",
+        "portrait": "../AleriaAlmanach/assets/gwynthor-horse-studs/portraits/kyria-aurdden-v1.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aurdden",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "19 Jahre. Tochter Pereth Aurddens und Uffyrias. Die im Bankzweig gelernte geschäftliche Korrespondenz bildet die Grundlage ihrer neuen Aufgabe. Sie ist mit Maelrig Caeffyn verheiratet und führt als Hofverwalterin die Finanzen der Gwynthorer Niederlassung von Rhosmeres Rösser. Sie prüft Rechnungen, Verträge, vereinbarte Beteiligungen und die getrennten Eigentumsnachweise der Pferde. Ihre frühere Korrespondenzstelle im Aurdden-Bankzweig ist frei; das Paar hat noch keine Kinder.",
+        "extensions": {
+          "authoredSource": "aurdden-20261109"
+        }
+      }
+    ],
+    "partnerships": [
+      {
+        "id": "marriage-maelrig-caeffyn-kyria-aurdden",
+        "participantIds": [
+          "maelrig-caeffyn",
+          "kyria-aurdden"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1740",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "Maelrig Caeffyn und Kyria Aurdden sind verheiratet und leben in Gwynthor. Noch keine Kinder. Kyria ist an Familie Caeffyn wegverheiratet; ihre Aurdden-Abstammung und Weltidentität bleiben erhalten.",
+        "extensions": {
+          "crossFamilyRelationship": {
+            "linkId": "marriage-maelrig-caeffyn-kyria-aurdden",
+            "counterpartFamilyId": "haus-aurdden"
+          }
+        }
+      }
+    ],
+    "parentages": [],
+    "houses": [
+      {
+        "id": "house-caeffyn",
+        "name": "Familie Caeffyn",
+        "motto": "",
+        "emblem": "../AleriaAlmanach/assets/gwynthor-horse-studs/wappen/caeffyn-wappen-v2.png",
+        "status": "active"
+      },
+      {
+        "id": "house-aurdden",
+        "name": "Familie Aurdden",
+        "motto": "",
+        "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Aurdden/aurdden-emblem.png",
+        "status": "active"
+      }
+    ],
+    "cadetBranches": [],
+    "timeJumps": [],
+    "lineage": {
+      "founderPartnershipId": "marriage-maelrig-caeffyn-kyria-aurdden",
+      "houseId": "",
+      "crestSubtitle": "Ährental · Gwynthor",
+      "crestEmblemScale": 0.86,
+      "crestFrame": "gold",
+      "crestFrameScale": 1,
+      "timeGap": {
+        "enabled": false,
+        "years": 0,
+        "fromYear": "",
+        "toYear": "",
+        "label": ""
+      },
+      "originHouse": {
+        "enabled": false,
+        "id": "lineage-origin-house",
+        "houseId": "",
+        "name": "Ursprungshaus",
+        "subtitle": "",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "childIds": [],
+        "targetFamilyId": "",
+        "notes": "",
+        "timeGap": {
+          "enabled": false,
+          "years": 0,
+          "fromYear": "",
+          "toYear": "",
+          "label": ""
+        }
+      }
+    },
+    "presentation": {
+      "relationshipColors": {
+        "marriage": "#326c4a",
+        "engagement": "#b88b37",
+        "union": "#8e2724",
+        "affair": "#704485",
+        "concubinage": "#704485",
+        "political": "#9d7d48",
+        "forced": "#c7a974",
+        "biological": "#8e2724",
+        "adoptive": "#2f75a8",
+        "foster": "#2f75a8",
+        "step": "#7eb4d7",
+        "magical": "#704485",
+        "claimed": "#62615e"
+      }
+    },
+    "view": {
+      "focusPersonId": "maelrig-caeffyn",
+      "orientation": "vertical",
+      "ancestorDepth": 1,
+      "descendantDepth": 1,
+      "limitGenerations": false,
+      "showSiblings": true
+    },
+    "extensions": {
+      "sourceRevision": 1,
+      "chartLayoutPolicy": "strict-v1",
+      "sourceNote": "Weitere Caeffyn-Verwandte werden auf Nutzerwunsch zunächst übersprungen. Keine unbekannten Eltern als wirkliche Figuren ergänzt.",
+      "registryManagedDocumentFieldRevisions": {},
+      "registryManagedHouseProfileFieldRevisions": {},
+      "registryManagedExtensionFieldRevisions": {},
+      "registryManagedViewFieldRevisions": {},
+      "registryManagedLineageFieldRevisions": {},
+      "registryManagedEntitySourceRevision": 1,
+      "houseBiographyModule": {
+        "schema": "aleria.house-module",
+        "schemaVersion": 1,
+        "pageTitle": "Familie Caeffyn",
+        "housePage": true,
+        "image": "../Stammbäume/../AleriaAlmanach/assets/gwynthor-horse-studs/portraits/maelrig-caeffyn-v3.png",
+        "imageWidth": 38,
+        "imageSquare": false,
+        "imageTall": true,
+        "description": "Maelrig Caeffyn stammt aus dem Ährental und lebt mit seiner Frau Kyria Aurdden in Gwynthor. Er leitet die Niederlassung von Rhosmeres Rösser; sie führt als Hofverwalterin deren Finanzen. Die Niederlassung ist ein Gildenbetrieb und kein durch die Ehe erworbenes Privatgestüt.",
+        "quote": "",
+        "quoteBy": "",
+        "commentSequence": [],
+        "stats": [
+          [
+            "Voller Name",
+            "Familie Caeffyn"
+          ],
+          [
+            "Rang",
+            "Bürgerlich"
+          ],
+          [
+            "Stammsitz",
+            "Gwynthor"
+          ],
+          [
+            "Grafschaft",
+            "Celtigerns Wacht"
+          ],
+          [
+            "Oberhaupt",
+            "Maelrig Caeffyn"
+          ],
+          [
+            "Ursprung",
+            "Ährental"
+          ]
+        ],
+        "house": {
+          "crestImage": "../Stammbäume/../AleriaAlmanach/assets/gwynthor-horse-studs/wappen/caeffyn-wappen-v2.png",
+          "sideWidth": 100,
+          "connectionPortraitHeight": 80,
+          "connectionTextOffset": 0,
+          "biographyTitle": "Über die Familie",
+          "biographyText": "Maelrig Caeffyn stammt aus dem Ährental und lebt mit seiner Frau Kyria Aurdden in Gwynthor. Er leitet die Niederlassung von Rhosmeres Rösser; sie führt als Hofverwalterin deren Finanzen. Die Niederlassung ist ein Gildenbetrieb und kein durch die Ehe erworbenes Privatgestüt.",
+          "abilitiesTitle": "Einfluss und Aufgaben",
+          "abilities": [],
+          "historyTitle": "Herkunft und Lebensweg",
+          "historyText": "62 Jahre. Kräftig gebauter älterer Pferdezüchter und Pferdekenner mit grauem Haar und grauem Bart aus dem Ährental. Bei Rhosmeres Rösser ausgebildet, betreute er über viele Jahre kleinere Niederlassungen, bevor er den großen Standort in Gwynthor übernahm. Er verbindet genaue Abstammungsprüfung mit ruhiger Ausbildung und handelt Partnerschaften mit Zuchtbetrieben und deren Lehnsherren aus. Kyria Aurdden ist seine Frau; sie verantwortet die Finanzen des Standorts. Das Paar hat noch keine Kinder. 19 Jahre. Tochter Pereth Aurddens und Uffyrias. Die im Bankzweig gelernte geschäftliche Korrespondenz bildet die Grundlage ihrer neuen Aufgabe. Sie ist mit Maelrig Caeffyn verheiratet und führt als Hofverwalterin die Finanzen der Gwynthorer Niederlassung von Rhosmeres Rösser. Sie prüft Rechnungen, Verträge, vereinbarte Beteiligungen und die getrennten Eigentumsnachweise der Pferde. Ihre frühere Korrespondenzstelle im Aurdden-Bankzweig ist frei; das Paar hat noch keine Kinder.",
+          "worksTitle": "Prägende Ereignisse",
+          "works": [],
+          "extraSections": [
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Werte und Stellung",
+              "text": "Verlässliche Pferdekenntnis und nachvollziehbare Geschäftsführung."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Besitz und Lebensgrundlage",
+              "text": "Maelrig und Kyria führen den Gwynthorer Gildenstandort. Ihre Aufgaben und die Nutzung der Betriebsräume begründen kein persönliches Eigentum an allen Pferden oder Partnerhöfen. Weiterer Privatbesitz der Familie ist nicht festgelegt."
+            }
+          ],
+          "triviaTitle": "Besonderheiten",
+          "trivia": [],
+          "quotesTitle": "Hausmotto",
+          "quotes": [],
+          "connectionsTitle": "Verbündete und Kadettenhäuser",
+          "connections": [],
+          "documentsTitle": "Mehr über das Haus",
+          "documents": [
+            {
+              "icon": "../Stammbäume/../AleriaAlmanach/assets/gwynthor-horse-studs/wappen/caeffyn-wappen-v2.png",
+              "title": "Familie Caeffyn · vollständige Hausseite",
+              "text": "Familiengeschichte, Lebensgrundlage und verlinkte Angehörige.",
+              "link": "../Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-caeffyn"
+            },
+            {
+              "title": "Rhosmeres Rösser – Gwynthor",
+              "text": "Gildenstandort · ausgewählte Pferde, Partnerschaften und Sattlerei",
+              "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=rhosmeres-roesser-gwynthor",
+              "icon": "../AleriaAlmanach/assets/gwynthor-horse-studs/signs/rhosmere-schild-v1.png"
+            }
+          ],
+          "footer": ""
+        }
+      }
+    }
+  }
+}

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "familyId": "haus-aurdden",
-  "revision": 2,
-  "updatedAt": "2026-11-12T18:28:42.482Z",
+  "revision": 3,
+  "updatedAt": "2026-12-02T04:28:03.358Z",
   "family": {
     "schema": "aleria.family-tree",
     "schemaVersion": 1,
@@ -613,7 +613,7 @@
         "status": "dead",
         "birth": "1665",
         "death": "1738",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-aurdden/oeneth-aurdden-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-aurdden",
         "familyRole": "core",
@@ -622,8 +622,24 @@
         "notes": "Jüngerer Sohn Heledrics und Lleirwens und Bruder Iwrwyns. Führte mit Rhewae den Bankzweig der Familie. Vater Pereths; keine Leitung der Roten Bank und kein Münzprägerecht.",
         "extensions": {
           "authoredSource": "aurdden-20261109",
-          "portraitIntentionallyAbsent": true,
-          "aurddenBranch": "bank"
+          "portraitIntentionallyAbsent": false,
+          "aurddenBranch": "bank",
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          },
+          "registryManagedExtensionFields": [
+            "portraitIntentionallyAbsent"
+          ],
+          "registryManagedExtensionFieldRevisions": {
+            "portraitIntentionallyAbsent": 3
+          }
         }
       },
       {
@@ -657,7 +673,7 @@
         "status": "alive",
         "birth": "1688",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-aurdden/pereth-aurdden-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-aurdden",
         "familyRole": "core",
@@ -666,8 +682,24 @@
         "notes": "52 Jahre. Sohn Oeneths und Rhewaes, erster Vetter Kyrwyns, Thalans und Saithens. Führt das eigene Bankgeschäft des Aurdden-Zweigs mit seiner Ehefrau Uffyria. Kein Schmuckverkauf, keine Leitung der Roten Bank und kein eigenes Münzprägerecht.",
         "extensions": {
           "authoredSource": "aurdden-20261109",
-          "portraitIntentionallyAbsent": true,
-          "aurddenBranch": "bank"
+          "portraitIntentionallyAbsent": false,
+          "aurddenBranch": "bank",
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          },
+          "registryManagedExtensionFields": [
+            "portraitIntentionallyAbsent"
+          ],
+          "registryManagedExtensionFieldRevisions": {
+            "portraitIntentionallyAbsent": 3
+          }
         }
       },
       {
@@ -701,7 +733,7 @@
         "status": "alive",
         "birth": "1716",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-aurdden/ellric-aurdden-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-aurdden",
         "familyRole": "core",
@@ -710,29 +742,66 @@
         "notes": "24 Jahre. Ältestes Kind Pereths und Uffyrias. Unterstützt Kontor und Abrechnung des Bankzweigs. Kein Juwelierposten; unverheiratet und ohne Verlobung.",
         "extensions": {
           "authoredSource": "aurdden-20261109",
-          "portraitIntentionallyAbsent": true,
-          "aurddenBranch": "bank"
+          "portraitIntentionallyAbsent": false,
+          "aurddenBranch": "bank",
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          },
+          "registryManagedExtensionFields": [
+            "portraitIntentionallyAbsent"
+          ],
+          "registryManagedExtensionFieldRevisions": {
+            "portraitIntentionallyAbsent": 3
+          }
         }
       },
       {
         "id": "kyria-aurdden",
         "worldPersonId": "person--haus-aurdden--kyria-aurdden",
         "name": "Kyria Aurdden",
-        "title": "Bankzweig · Schriftverkehr",
+        "title": "Hofverwalterin · Finanzen von Rhosmeres Rösser – Gwynthor",
         "sex": "female",
         "status": "alive",
         "birth": "1721",
         "death": "",
-        "portrait": "",
+        "portrait": "../AleriaAlmanach/assets/gwynthor-horse-studs/portraits/kyria-aurdden-v1.png",
         "portraitPlaceholder": "auto",
         "houseId": "house-aurdden",
         "familyRole": "core",
         "lineageRole": "branch",
-        "tags": [],
-        "notes": "19 Jahre. Tochter Pereths und Uffyrias. Lernt die geschäftliche Korrespondenz des Bankzweigs. Keine Beschäftigung im Schmuckladen; unverheiratet und ohne Verlobung.",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "19 Jahre. Tochter Pereth Aurddens und Uffyrias. Die im Bankzweig gelernte geschäftliche Korrespondenz bildet die Grundlage ihrer neuen Aufgabe. Sie ist mit Maelrig Caeffyn verheiratet und führt als Hofverwalterin die Finanzen der Gwynthorer Niederlassung von Rhosmeres Rösser. Sie prüft Rechnungen, Verträge, vereinbarte Beteiligungen und die getrennten Eigentumsnachweise der Pferde. Ihre frühere Korrespondenzstelle im Aurdden-Bankzweig ist frei; das Paar hat noch keine Kinder.",
         "extensions": {
           "authoredSource": "aurdden-20261109",
-          "portraitIntentionallyAbsent": true,
+          "registryManagedSourceRevision": 2,
+          "registryManagedFields": [
+            "title",
+            "notes",
+            "portrait",
+            "tags"
+          ],
+          "registryManagedFieldRevisions": {
+            "title": 2,
+            "notes": 2,
+            "portrait": 2,
+            "tags": 2
+          },
+          "registryManagedExtensionFields": [
+            "portraitIntentionallyAbsent"
+          ],
+          "registryManagedExtensionFieldRevisions": {
+            "portraitIntentionallyAbsent": 2
+          },
+          "portraitIntentionallyAbsent": false,
           "aurddenBranch": "bank"
         }
       },
@@ -745,7 +814,7 @@
         "status": "alive",
         "birth": "1728",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-aurdden/neddan-aurdden-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-aurdden",
         "familyRole": "core",
@@ -754,8 +823,24 @@
         "notes": "12 Jahre. Jüngster Sohn Pereths und Uffyrias. Lebt im Haushalt des Bankzweigs und besitzt weder Bankamt noch Juwelierposten. Unverheiratet und ohne Verlobung.",
         "extensions": {
           "authoredSource": "aurdden-20261109",
-          "portraitIntentionallyAbsent": true,
-          "aurddenBranch": "bank"
+          "portraitIntentionallyAbsent": false,
+          "aurddenBranch": "bank",
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          },
+          "registryManagedExtensionFields": [
+            "portraitIntentionallyAbsent"
+          ],
+          "registryManagedExtensionFieldRevisions": {
+            "portraitIntentionallyAbsent": 3
+          }
         }
       },
       {
@@ -838,6 +923,26 @@
         "tags": [],
         "notes": "",
         "extensions": {}
+      },
+      {
+        "id": "maelrig-caeffyn",
+        "worldPersonId": "person--haus-caeffyn--maelrig-caeffyn",
+        "name": "Maelrig Caeffyn",
+        "title": "Standortleiter · Rhosmeres Rösser – Gwynthor",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1678",
+        "death": "",
+        "portrait": "../AleriaAlmanach/assets/gwynthor-horse-studs/portraits/maelrig-caeffyn-v3.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-caeffyn",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "62 Jahre. Kräftig gebauter älterer Pferdezüchter und Pferdekenner mit grauem Haar und grauem Bart aus dem Ährental. Bei Rhosmeres Rösser ausgebildet, betreute er über viele Jahre kleinere Niederlassungen, bevor er den großen Standort in Gwynthor übernahm. Er verbindet genaue Abstammungsprüfung mit ruhiger Ausbildung und handelt Partnerschaften mit Zuchtbetrieben und deren Lehnsherren aus. Kyria Aurdden ist seine Frau; sie verantwortet die Finanzen des Standorts. Das Paar hat noch keine Kinder.",
+        "extensions": {
+          "registryManagedSourceRevision": 2
+        }
       }
     ],
     "partnerships": [
@@ -1038,6 +1143,26 @@
           "crossFamilyRelationship": {
             "linkId": "engagement-aeron-loer-avelin-aurdden",
             "counterpartFamilyId": "haus-loer"
+          }
+        }
+      },
+      {
+        "id": "marriage-maelrig-caeffyn-kyria-aurdden",
+        "participantIds": [
+          "maelrig-caeffyn",
+          "kyria-aurdden"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1740",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "Maelrig Caeffyn und Kyria Aurdden sind verheiratet und leben in Gwynthor. Noch keine Kinder. Kyria ist an Familie Caeffyn wegverheiratet; ihre Aurdden-Abstammung und Weltidentität bleiben erhalten.",
+        "extensions": {
+          "crossFamilyRelationship": {
+            "linkId": "marriage-maelrig-caeffyn-kyria-aurdden",
+            "counterpartFamilyId": "haus-caeffyn"
           }
         }
       }
@@ -1442,28 +1567,42 @@
         "name": "Familie Aurdden",
         "motto": "",
         "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Aurdden/aurdden-emblem.png",
-        "status": "active"
+        "status": "active",
+        "extensions": {}
       },
       {
         "id": "house-loer",
         "name": "Haus Loer",
         "motto": "",
         "emblem": "assets/images/houses/Llamreis Ankunft/haus-loer.png",
-        "status": "active"
+        "status": "active",
+        "extensions": {}
       },
       {
         "id": "house-unknown-cyrwen-aurdden",
         "name": "Unbekanntes Haus",
         "motto": "",
         "emblem": "",
-        "status": "active"
+        "status": "active",
+        "extensions": {}
       },
       {
         "id": "house-unknown-lleirena-aurdden",
         "name": "Unbekanntes Haus",
         "motto": "",
         "emblem": "",
-        "status": "active"
+        "status": "active",
+        "extensions": {}
+      },
+      {
+        "id": "house-caeffyn",
+        "name": "Familie Caeffyn",
+        "motto": "",
+        "emblem": "../AleriaAlmanach/assets/gwynthor-horse-studs/wappen/caeffyn-wappen-v2.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedSourceRevision": 2
+        }
       }
     ],
     "cadetBranches": [
@@ -1503,6 +1642,26 @@
         "founded": "",
         "targetFamilyId": "haus-unbekannt",
         "notes": "Lleirena ist wegverheiratet und besitzt keine Ladenaufgabe.",
+        "extensions": {
+          "chartAlignBelowPartnership": true
+        }
+      },
+      {
+        "id": "married-away-kyria-caeffyn",
+        "name": "Familie Caeffyn",
+        "subtitle": "Wegverheiratete Linie",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-maelrig-caeffyn-kyria-aurdden",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-caeffyn",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-caeffyn",
+        "notes": "Kyria ist mit Maelrig Caeffyn verheiratet und verwaltet die Finanzen von Rhosmeres Rösser – Gwynthor.",
         "extensions": {
           "chartAlignBelowPartnership": true
         }
@@ -1592,17 +1751,23 @@
       "blankFamily": false,
       "preparedTimeJump": false,
       "pendingDescendantReview": false,
-      "sourceRevision": 1,
+      "sourceRevision": 3,
       "chartLayoutPolicy": "strict-v1",
       "chartAlignLineageOriginOverPersonId": "heledric-aurdden",
       "authoredOn": "2026-11-09",
       "sourceNote": "Ausarbeitung der bereits veröffentlichten Aurdden auf ausdrücklichen Nutzerauftrag vom 9. November 2026. Dienst, Gewinnbeteiligung, Loer-Rohstoffe und häufige historische Ehen stammen aus dem bestehenden Modul der Klingenden Münze; die Aurdden besitzen kein Münzprägerecht und leiten nicht die Rote Bank. Namen, Lebensdaten und aktuelle Familienglieder sind autorisierte neue Ausgestaltung. Unbekannte Gründer, Hausknoten und serieller Zeitsprung vor Heledric; vier konkrete Generationen. Drei Brüder im Alter 55/51/46 mit insgesamt dreizehn ehelichen Kindern und Saithens unehelichem Sohn Cyrion. Zwei Schwestern sind an unbekannte Männer wegverheiratet. Nur Avelin ist mit dem bestehenden, zuvor unverheirateten und unverlobten Aeron Loer verlobt, beidseitig unter derselben Welt- und Verbindungskennung. Keine weiteren Loer-Ehen erzwungen. Der Bankzweig führt über Iwrwyns Bruder Oeneth zu dem echten ersten Vetter Pereth und dessen drei ungebundenen Kindern; für diese sieben Bankangehörigen keine Porträts erstellt. Keine Adelserhebung, keine erfundenen historischen Zwischenahnen und keine unbekannten Angehörigen benannt.",
       "registryManagedDocumentFieldRevisions": {},
       "registryManagedHouseProfileFieldRevisions": {},
-      "registryManagedExtensionFieldRevisions": {},
+      "registryManagedExtensionFieldRevisions": {
+        "aurddenBankPortraitInventory": 3
+      },
       "registryManagedViewFieldRevisions": {},
       "registryManagedLineageFieldRevisions": {},
       "registryManagedEntitySourceRevision": 1,
+      "aurddenBankPortraitInventory": "../AleriaAlmanach/docs/art/gwynthor-bank-family-portraits-20261202/generation.json",
+      "registryManagedExtensionFields": [
+        "aurddenBankPortraitInventory"
+      ],
       "houseBiographyModule": {
         "schema": "aleria.house-module",
         "schemaVersion": 1,
@@ -1716,6 +1881,11 @@
           ],
           "footer": ""
         }
+      },
+      "registryTombstones": {},
+      "registryUpgrade": {
+        "fromRevision": 1,
+        "toRevision": 3
       }
     }
   }

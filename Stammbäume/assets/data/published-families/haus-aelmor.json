@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "familyId": "haus-aelmor",
-  "revision": 4,
-  "updatedAt": "2026-10-18T17:21:14.465Z",
+  "revision": 5,
+  "updatedAt": "2026-12-02T04:28:03.358Z",
   "family": {
     "schema": "aleria.family-tree",
     "schemaVersion": 1,
@@ -10,7 +10,7 @@
       "id": "haus-aelmor",
       "title": "Haus Aelmor",
       "motto": "",
-      "description": "Ein kleines bürgerliches Haus aus Gwynthor mit höchstens drei Linien unter der Großelterngeneration.",
+      "description": "Wohlhabendes und angesehenes Gwynthorer Handelshaus im Dienst der Saethwyr. Die Aelmor bauen Handelsschiffe und führen Kontore für Bauaufträge, Handelsfracht und Schiffszubehör.",
       "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Aelmor.png",
       "houseProfile": {
         "rankId": "commoner",
@@ -48,7 +48,10 @@
           "Gründerfamilie"
         ],
         "notes": "Historische Gründerfigur vor dem Überlieferungssprung; Name und genaue Lebensdaten sind noch nicht belegt.",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "haus-aelmor-gruenderin",
@@ -68,7 +71,10 @@
           "Gründerfamilie"
         ],
         "notes": "Historische Gründerfigur vor dem Überlieferungssprung; Name und genaue Lebensdaten sind noch nicht belegt.",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "bledri-aelmor",
@@ -79,14 +85,27 @@
         "status": "alive",
         "birth": "1663",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-aelmor/bledri-aelmor-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-aelmor",
         "familyRole": "core",
         "lineageRole": "head",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ]
+        }
       },
       {
         "id": "nest-spouse-aelmor",
@@ -104,7 +123,10 @@
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "eirlys-aelmor",
@@ -115,14 +137,27 @@
         "status": "alive",
         "birth": "1666",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-aelmor/eirlys-aelmor-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-aelmor",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
         "notes": "Schwester Bledri Aelmors; wurde an ein nicht überliefertes Haus verheiratet.",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ]
+        }
       },
       {
         "id": "unknown-spouse-eirlys-aelmor",
@@ -140,7 +175,10 @@
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "goronwy-aelmor",
@@ -151,14 +189,27 @@
         "status": "alive",
         "birth": "1689",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-aelmor/goronwy-aelmor-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-aelmor",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ]
+        }
       },
       {
         "id": "catrin-spouse-aelmor",
@@ -176,7 +227,10 @@
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "madoc-aelmor",
@@ -187,14 +241,27 @@
         "status": "alive",
         "birth": "1693",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-aelmor/madoc-aelmor-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-aelmor",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
         "notes": "Blieb unverheiratet und ohne Kinder.",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ]
+        }
       },
       {
         "id": "anwen-aelmor",
@@ -205,14 +272,27 @@
         "status": "alive",
         "birth": "1696",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-aelmor/anwen-aelmor-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-aelmor",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
         "notes": "Schwester Goronwy Aelmors; heiratete Bryn Braglas.",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ]
+        }
       },
       {
         "id": "bryn-braglas",
@@ -223,14 +303,28 @@
         "status": "alive",
         "birth": "1692",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-braglas/bryn-braglas-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-braglas",
         "familyRole": "married",
         "lineageRole": "branch",
         "tags": [],
         "notes": "Heiratete Anwen Aelmor; mit ihr hat er die Söhne Madoc und Iestyn.",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 6
+          },
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              "",
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ]
+        }
       },
       {
         "id": "owain-aelmor",
@@ -241,7 +335,7 @@
         "status": "alive",
         "birth": "1714",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-aelmor/owain-aelmor-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-aelmor",
         "familyRole": "core",
@@ -250,7 +344,20 @@
           "26 Jahre"
         ],
         "notes": "Unverheiratet und ohne Verlobung; führt die nächste Aelmor-Generation an.",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ]
+        }
       },
       {
         "id": "rhodri-aelmor",
@@ -261,7 +368,7 @@
         "status": "alive",
         "birth": "1720",
         "death": "",
-        "portrait": "https://i.imgur.com/RE5WMSF.png",
+        "portrait": "assets/images/portraits/haus-aelmor/rhodri-aelmor.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-aelmor",
         "familyRole": "core",
@@ -271,6 +378,19 @@
         ],
         "notes": "Unverheiratet und ohne Verlobung.",
         "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              "",
+              "https://i.imgur.com/RE5WMSF.png"
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
           "biographyModule": {
             "schema": "aleria.biography-module",
             "schemaVersion": 1,
@@ -437,7 +557,7 @@
         "status": "alive",
         "birth": "1732",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-aelmor/tegan-aelmor-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-aelmor",
         "familyRole": "core",
@@ -446,7 +566,808 @@
           "8 Jahre"
         ],
         "notes": "Unverheiratet; ihre weitere Lebenslinie bleibt altersbedingt offen.",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ]
+        }
+      },
+      {
+        "id": "oenric-aelmor",
+        "worldPersonId": "person--haus-aelmor--oenric-aelmor",
+        "name": "Oenric Aelmor",
+        "title": "Kaufmann und Schiffbauer",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1666",
+        "death": "1719",
+        "portrait": "assets/images/portraits/haus-aelmor/oenric-aelmor-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelmor",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "saithian-aelmor",
+        "worldPersonId": "person--haus-aelmor--saithian-aelmor",
+        "name": "Saithian Aelmor",
+        "title": "Handelsfaktor",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1670",
+        "death": "1732",
+        "portrait": "assets/images/portraits/haus-aelmor/saithian-aelmor-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelmor",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "abaeleth-aelmor",
+        "worldPersonId": "person--haus-aelmor--abaeleth-aelmor",
+        "name": "Abaeleth Aelmor",
+        "title": "Kaufmann und Leiter von Handelsschiffbauten",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1692",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelmor/abaeleth-aelmor-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelmor",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "thalen-aelmor",
+        "worldPersonId": "person--haus-aelmor--thalen-aelmor",
+        "name": "Thalen Aelmor",
+        "title": "Schiffsbaumeister und Handelsherr",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1696",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelmor/thalen-aelmor-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelmor",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "helygia-aelmor",
+        "worldPersonId": "person--haus-aelmor--helygia-aelmor",
+        "name": "Helygia Aelmor",
+        "title": "Vertragskundige Händlerin",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1699",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelmor/helygia-aelmor-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelmor",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "pereth-aelmor",
+        "worldPersonId": "person--haus-aelmor--pereth-aelmor",
+        "name": "Pereth Aelmor",
+        "title": "Leitet Handelsschiffsfrachten",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1696",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelmor/pereth-aelmor-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelmor",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "cyror-aelmor",
+        "worldPersonId": "person--haus-aelmor--cyror-aelmor",
+        "name": "Cyror Aelmor",
+        "title": "Kaufmann für Bauholz und Ausstattung",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1700",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelmor/cyror-aelmor-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelmor",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "lleirena-aelmor",
+        "worldPersonId": "person--haus-aelmor--lleirena-aelmor",
+        "name": "Lleirena Aelmor",
+        "title": "Kaufmännische Buchhalterin",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1702",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelmor/lleirena-aelmor-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelmor",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "gwenia-aelmor",
+        "worldPersonId": "person--haus-aelmor--gwenia-aelmor",
+        "name": "Gwenia Aelmor",
+        "title": "Schreibt Werftaufträge",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1719",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelmor/gwenia-aelmor-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelmor",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "lleuric-aelmor",
+        "worldPersonId": "person--haus-aelmor--lleuric-aelmor",
+        "name": "Lleuric Aelmor",
+        "title": "Lernt Schiffsvermessung",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1727",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelmor/lleuric-aelmor-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelmor",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "sairin-aelmor",
+        "worldPersonId": "person--haus-aelmor--sairin-aelmor",
+        "name": "Sairin Aelmor",
+        "title": "Kind des Hauses",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1733",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelmor/sairin-aelmor-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelmor",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "gwaedor-aelmor",
+        "worldPersonId": "person--haus-aelmor--gwaedor-aelmor",
+        "name": "Gwaedor Aelmor",
+        "title": "Gehilfe am Bauplatz",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1723",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelmor/gwaedor-aelmor-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelmor",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "maelwyn-aelmor",
+        "worldPersonId": "person--haus-aelmor--maelwyn-aelmor",
+        "name": "Maelwyn Aelmor",
+        "title": "Lernt Zeichnen und Schiffbau",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1728",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelmor/maelwyn-aelmor-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelmor",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "dyna-aelmor",
+        "worldPersonId": "person--haus-aelmor--dyna-aelmor",
+        "name": "Dyna Aelmor",
+        "title": "Kind des Hauses",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1732",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelmor/dyna-aelmor-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelmor",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "jannia-aelmor",
+        "worldPersonId": "person--haus-aelmor--jannia-aelmor",
+        "name": "Jannia Aelmor",
+        "title": "Führt das Frachtregister mit",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1722",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelmor/jannia-aelmor-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelmor",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "peror-aelmor",
+        "worldPersonId": "person--haus-aelmor--peror-aelmor",
+        "name": "Peror Aelmor",
+        "title": "Lernt den Handelsbetrieb",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1725",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelmor/peror-aelmor-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelmor",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "oenena-aelmor",
+        "worldPersonId": "person--haus-aelmor--oenena-aelmor",
+        "name": "Oenena Aelmor",
+        "title": "Lernt Kaufmannsschrift",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1728",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelmor/oenena-aelmor-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelmor",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "ellena-aelmor",
+        "worldPersonId": "person--haus-aelmor--ellena-aelmor",
+        "name": "Ellena Aelmor",
+        "title": "Kind des Hauses",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1734",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelmor/ellena-aelmor-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelmor",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "janban-aelmor",
+        "worldPersonId": "person--haus-aelmor--janban-aelmor",
+        "name": "Janban Aelmor",
+        "title": "Lernt Wareneinkauf",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1726",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelmor/janban-aelmor-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelmor",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "lleirin-aelmor",
+        "worldPersonId": "person--haus-aelmor--lleirin-aelmor",
+        "name": "Lleirin Aelmor",
+        "title": "Kind des Hauses",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1731",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelmor/lleirin-aelmor-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelmor",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "partner-oenric-aelmor",
+        "worldPersonId": "person--haus-aelmor--partner-oenric-aelmor",
+        "name": "Unbekannte Partnerin",
+        "title": "",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Herkunft und genaue Lebensdaten sind offen.",
+        "extensions": {
+          "preparedPlaceholder": true,
+          "portraitIntentionallyAbsent": true
+        }
+      },
+      {
+        "id": "partner-saithian-aelmor",
+        "worldPersonId": "person--haus-aelmor--partner-saithian-aelmor",
+        "name": "Unbekannte Partnerin",
+        "title": "",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Herkunft und genaue Lebensdaten sind offen.",
+        "extensions": {
+          "preparedPlaceholder": true,
+          "portraitIntentionallyAbsent": true
+        }
+      },
+      {
+        "id": "partner-abaeleth-aelmor",
+        "worldPersonId": "person--haus-aelmor--partner-abaeleth-aelmor",
+        "name": "Unbekannte Partnerin",
+        "title": "",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Herkunft und genaue Lebensdaten sind offen.",
+        "extensions": {
+          "preparedPlaceholder": true,
+          "portraitIntentionallyAbsent": true
+        }
+      },
+      {
+        "id": "partner-thalen-aelmor",
+        "worldPersonId": "person--haus-aelmor--partner-thalen-aelmor",
+        "name": "Unbekannte Partnerin",
+        "title": "",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Herkunft und genaue Lebensdaten sind offen.",
+        "extensions": {
+          "preparedPlaceholder": true,
+          "portraitIntentionallyAbsent": true
+        }
+      },
+      {
+        "id": "partner-pereth-aelmor",
+        "worldPersonId": "person--haus-aelmor--partner-pereth-aelmor",
+        "name": "Unbekannte Partnerin",
+        "title": "",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Herkunft und genaue Lebensdaten sind offen.",
+        "extensions": {
+          "preparedPlaceholder": true,
+          "portraitIntentionallyAbsent": true
+        }
+      },
+      {
+        "id": "partner-cyror-aelmor",
+        "worldPersonId": "person--haus-aelmor--partner-cyror-aelmor",
+        "name": "Unbekannte Partnerin",
+        "title": "",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Herkunft und genaue Lebensdaten sind offen.",
+        "extensions": {
+          "preparedPlaceholder": true,
+          "portraitIntentionallyAbsent": true
+        }
+      },
+      {
+        "id": "partner-helygia-aelmor",
+        "worldPersonId": "person--haus-aelmor--partner-helygia-aelmor",
+        "name": "Unbekannter Partner",
+        "title": "",
+        "sex": "male",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Herkunft und genaue Lebensdaten sind offen.",
+        "extensions": {
+          "preparedPlaceholder": true,
+          "portraitIntentionallyAbsent": true
+        }
+      },
+      {
+        "id": "partner-lleirena-aelmor",
+        "worldPersonId": "person--haus-aelmor--partner-lleirena-aelmor",
+        "name": "Unbekannter Partner",
+        "title": "",
+        "sex": "male",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Herkunft und genaue Lebensdaten sind offen.",
+        "extensions": {
+          "preparedPlaceholder": true,
+          "portraitIntentionallyAbsent": true
+        }
       }
     ],
     "partnerships": [
@@ -463,7 +1384,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "Gründerehe des Hauses.",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "marriage-bledri-nest-aelmor",
@@ -478,7 +1402,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "marriage-eirlys-unknown-aelmor",
@@ -493,7 +1420,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "marriage-goronwy-catrin-aelmor",
@@ -508,7 +1438,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "marriage-bryn-braglas-anwen-aelmor",
@@ -523,7 +1456,150 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-oenric-aelmor",
+        "participantIds": [
+          "oenric-aelmor",
+          "partner-oenric-aelmor"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "1692",
+        "end": "1719",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Verbindung im redaktionellen Arbeitsstammbaum.",
+        "extensions": {
+          "minimumAgeAtMarriage": 26
+        }
+      },
+      {
+        "id": "marriage-saithian-aelmor",
+        "participantIds": [
+          "saithian-aelmor",
+          "partner-saithian-aelmor"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "1696",
+        "end": "1732",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Verbindung im redaktionellen Arbeitsstammbaum.",
+        "extensions": {
+          "minimumAgeAtMarriage": 26
+        }
+      },
+      {
+        "id": "marriage-abaeleth-aelmor",
+        "participantIds": [
+          "abaeleth-aelmor",
+          "partner-abaeleth-aelmor"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1718",
+        "end": "",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Verbindung im redaktionellen Arbeitsstammbaum.",
+        "extensions": {
+          "minimumAgeAtMarriage": 26,
+          "chartAlignChildGroupBelowParentPair": true
+        }
+      },
+      {
+        "id": "marriage-thalen-aelmor",
+        "participantIds": [
+          "thalen-aelmor",
+          "partner-thalen-aelmor"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1722",
+        "end": "",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Verbindung im redaktionellen Arbeitsstammbaum.",
+        "extensions": {
+          "minimumAgeAtMarriage": 26,
+          "chartAlignChildGroupBelowParentPair": true
+        }
+      },
+      {
+        "id": "marriage-pereth-aelmor",
+        "participantIds": [
+          "pereth-aelmor",
+          "partner-pereth-aelmor"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1722",
+        "end": "",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Verbindung im redaktionellen Arbeitsstammbaum.",
+        "extensions": {
+          "minimumAgeAtMarriage": 26,
+          "chartAlignChildGroupBelowParentPair": true
+        }
+      },
+      {
+        "id": "marriage-cyror-aelmor",
+        "participantIds": [
+          "cyror-aelmor",
+          "partner-cyror-aelmor"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1726",
+        "end": "",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Verbindung im redaktionellen Arbeitsstammbaum.",
+        "extensions": {
+          "minimumAgeAtMarriage": 26,
+          "chartAlignChildGroupBelowParentPair": true
+        }
+      },
+      {
+        "id": "marriage-helygia-aelmor",
+        "participantIds": [
+          "helygia-aelmor",
+          "partner-helygia-aelmor"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1727",
+        "end": "",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Verbindung im redaktionellen Arbeitsstammbaum.",
+        "extensions": {
+          "minimumAgeAtMarriage": 26
+        }
+      },
+      {
+        "id": "marriage-lleirena-aelmor",
+        "participantIds": [
+          "lleirena-aelmor",
+          "partner-lleirena-aelmor"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1730",
+        "end": "",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Verbindung im redaktionellen Arbeitsstammbaum.",
+        "extensions": {
+          "minimumAgeAtMarriage": 26
+        }
       }
     ],
     "parentages": [
@@ -541,7 +1617,9 @@
         "visibility": "public",
         "notes": "Nicht einzeln überlieferte Generationen verbinden das Gründerpaar mit Bledri und Eirlys.",
         "extensions": {
-          "timeJumpId": "gap-aelmor-to-1663"
+          "timeJumpId": "gap-aelmor-to-1663",
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
         }
       },
       {
@@ -558,7 +1636,9 @@
         "visibility": "public",
         "notes": "Nicht einzeln überlieferte Generationen verbinden das Gründerpaar mit Bledri und Eirlys.",
         "extensions": {
-          "timeJumpId": "gap-aelmor-to-1663"
+          "timeJumpId": "gap-aelmor-to-1663",
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
         }
       },
       {
@@ -574,7 +1654,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "parentage-madoc-aelmor",
@@ -589,7 +1672,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "parentage-anwen-aelmor",
@@ -604,7 +1690,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "parentage-owain-aelmor",
@@ -619,7 +1708,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "parentage-rhodri-aelmor",
@@ -634,7 +1726,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "parentage-tegan-aelmor",
@@ -649,6 +1744,313 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-oenric-aelmor",
+        "childId": "oenric-aelmor",
+        "parentIds": [
+          "haus-aelmor-gruender",
+          "haus-aelmor-gruenderin"
+        ],
+        "partnershipId": "marriage-haus-aelmor-founders",
+        "type": "claimed",
+        "legitimacy": "unknown",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Herkunft über den Zeitsprung.",
+        "extensions": {
+          "timeJumpId": "gap-aelmor-to-1663"
+        }
+      },
+      {
+        "id": "parentage-saithian-aelmor",
+        "childId": "saithian-aelmor",
+        "parentIds": [
+          "haus-aelmor-gruender",
+          "haus-aelmor-gruenderin"
+        ],
+        "partnershipId": "marriage-haus-aelmor-founders",
+        "type": "claimed",
+        "legitimacy": "unknown",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Herkunft über den Zeitsprung.",
+        "extensions": {
+          "timeJumpId": "gap-aelmor-to-1663"
+        }
+      },
+      {
+        "id": "parentage-abaeleth-aelmor",
+        "childId": "abaeleth-aelmor",
+        "parentIds": [
+          "oenric-aelmor",
+          "partner-oenric-aelmor"
+        ],
+        "partnershipId": "marriage-oenric-aelmor",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-thalen-aelmor",
+        "childId": "thalen-aelmor",
+        "parentIds": [
+          "oenric-aelmor",
+          "partner-oenric-aelmor"
+        ],
+        "partnershipId": "marriage-oenric-aelmor",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-helygia-aelmor",
+        "childId": "helygia-aelmor",
+        "parentIds": [
+          "oenric-aelmor",
+          "partner-oenric-aelmor"
+        ],
+        "partnershipId": "marriage-oenric-aelmor",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-pereth-aelmor",
+        "childId": "pereth-aelmor",
+        "parentIds": [
+          "saithian-aelmor",
+          "partner-saithian-aelmor"
+        ],
+        "partnershipId": "marriage-saithian-aelmor",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-cyror-aelmor",
+        "childId": "cyror-aelmor",
+        "parentIds": [
+          "saithian-aelmor",
+          "partner-saithian-aelmor"
+        ],
+        "partnershipId": "marriage-saithian-aelmor",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-lleirena-aelmor",
+        "childId": "lleirena-aelmor",
+        "parentIds": [
+          "saithian-aelmor",
+          "partner-saithian-aelmor"
+        ],
+        "partnershipId": "marriage-saithian-aelmor",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-gwenia-aelmor",
+        "childId": "gwenia-aelmor",
+        "parentIds": [
+          "abaeleth-aelmor",
+          "partner-abaeleth-aelmor"
+        ],
+        "partnershipId": "marriage-abaeleth-aelmor",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-lleuric-aelmor",
+        "childId": "lleuric-aelmor",
+        "parentIds": [
+          "abaeleth-aelmor",
+          "partner-abaeleth-aelmor"
+        ],
+        "partnershipId": "marriage-abaeleth-aelmor",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-sairin-aelmor",
+        "childId": "sairin-aelmor",
+        "parentIds": [
+          "abaeleth-aelmor",
+          "partner-abaeleth-aelmor"
+        ],
+        "partnershipId": "marriage-abaeleth-aelmor",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-gwaedor-aelmor",
+        "childId": "gwaedor-aelmor",
+        "parentIds": [
+          "thalen-aelmor",
+          "partner-thalen-aelmor"
+        ],
+        "partnershipId": "marriage-thalen-aelmor",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-maelwyn-aelmor",
+        "childId": "maelwyn-aelmor",
+        "parentIds": [
+          "thalen-aelmor",
+          "partner-thalen-aelmor"
+        ],
+        "partnershipId": "marriage-thalen-aelmor",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-dyna-aelmor",
+        "childId": "dyna-aelmor",
+        "parentIds": [
+          "thalen-aelmor",
+          "partner-thalen-aelmor"
+        ],
+        "partnershipId": "marriage-thalen-aelmor",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-jannia-aelmor",
+        "childId": "jannia-aelmor",
+        "parentIds": [
+          "pereth-aelmor",
+          "partner-pereth-aelmor"
+        ],
+        "partnershipId": "marriage-pereth-aelmor",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-peror-aelmor",
+        "childId": "peror-aelmor",
+        "parentIds": [
+          "pereth-aelmor",
+          "partner-pereth-aelmor"
+        ],
+        "partnershipId": "marriage-pereth-aelmor",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-oenena-aelmor",
+        "childId": "oenena-aelmor",
+        "parentIds": [
+          "pereth-aelmor",
+          "partner-pereth-aelmor"
+        ],
+        "partnershipId": "marriage-pereth-aelmor",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-ellena-aelmor",
+        "childId": "ellena-aelmor",
+        "parentIds": [
+          "pereth-aelmor",
+          "partner-pereth-aelmor"
+        ],
+        "partnershipId": "marriage-pereth-aelmor",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-janban-aelmor",
+        "childId": "janban-aelmor",
+        "parentIds": [
+          "cyror-aelmor",
+          "partner-cyror-aelmor"
+        ],
+        "partnershipId": "marriage-cyror-aelmor",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-lleirin-aelmor",
+        "childId": "lleirin-aelmor",
+        "parentIds": [
+          "cyror-aelmor",
+          "partner-cyror-aelmor"
+        ],
+        "partnershipId": "marriage-cyror-aelmor",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
         "extensions": {}
       }
     ],
@@ -658,21 +2060,33 @@
         "name": "Haus Aelmor",
         "motto": "",
         "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Aelmor.png",
-        "status": "active"
+        "status": "active",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "house-braglas",
         "name": "Haus Braglas",
         "motto": "",
         "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Braglas.png",
-        "status": "active"
+        "status": "active",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "house-unbekannt-eirlys-aelmor",
         "name": "Unbekanntes Haus",
         "motto": "",
         "emblem": "",
-        "status": "active"
+        "status": "active",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
       }
     ],
     "cadetBranches": [
@@ -683,6 +2097,7 @@
         "linkType": "married-away",
         "parentPartnershipId": "marriage-eirlys-unknown-aelmor",
         "parentPersonId": "",
+        "childIds": [],
         "houseId": "house-unbekannt-eirlys-aelmor",
         "emblem": "",
         "emblemScale": 0.86,
@@ -691,7 +2106,10 @@
         "founded": "",
         "targetFamilyId": "haus-unbekannt",
         "notes": "Eirlys Aelmor wurde an ein nicht überliefertes Haus verheiratet.",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "married-away-braglas-anwen-aelmor",
@@ -700,6 +2118,7 @@
         "linkType": "married-away",
         "parentPartnershipId": "marriage-bryn-braglas-anwen-aelmor",
         "parentPersonId": "",
+        "childIds": [],
         "houseId": "house-braglas",
         "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Braglas.png",
         "emblemScale": 0.86,
@@ -708,7 +2127,50 @@
         "founded": "",
         "targetFamilyId": "haus-braglas",
         "notes": "Anwen Aelmor wurde an Bryn Braglas verheiratet; dieselbe Ehe wird in der Braglas-Gegenakte geführt.",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "wegverheiratet-helygia-aelmor",
+        "name": "Unbekanntes Haus",
+        "subtitle": "Wegverheiratet",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-helygia-aelmor",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "iron",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-unbekannt",
+        "notes": "",
+        "extensions": {
+          "chartAlignBelowPartnership": true
+        }
+      },
+      {
+        "id": "wegverheiratet-lleirena-aelmor",
+        "name": "Unbekanntes Haus",
+        "subtitle": "Wegverheiratet",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-lleirena-aelmor",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "iron",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-unbekannt",
+        "notes": "",
+        "extensions": {
+          "chartAlignBelowPartnership": true
+        }
       }
     ],
     "timeJumps": [
@@ -719,12 +2181,14 @@
         "parentPersonId": "",
         "childIds": [
           "bledri-aelmor",
-          "eirlys-aelmor"
+          "eirlys-aelmor",
+          "oenric-aelmor",
+          "saithian-aelmor"
         ],
         "years": 0,
         "fromYear": "????",
         "toYear": "1663",
-        "label": "Die belegte Aelmor-Linie setzt mit Bledri und Eirlys um 1663 wieder ein",
+        "label": "Nicht einzeln überlieferte Generationen",
         "notes": "Der Zeitsprung bleibt der alleinige absolute Generationentrenner unter dem Aelmor-Wappen; Bledri und seine Schwester Eirlys folgen erst geschlossen dahinter.",
         "extensions": {
           "preparedPlaceholder": true,
@@ -736,7 +2200,31 @@
             "toYear",
             "label",
             "notes"
-          ]
+          ],
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "parentPartnershipId": 1,
+            "parentPersonId": 1,
+            "childIds": 4,
+            "fromYear": 1,
+            "toYear": 4,
+            "label": 4,
+            "notes": 1
+          },
+          "registryManagedFieldPreviousValues": {
+            "childIds": [
+              [
+                "bledri-aelmor",
+                "eirlys-aelmor"
+              ]
+            ],
+            "toYear": [
+              "1663"
+            ],
+            "label": [
+              "Die belegte Aelmor-Linie setzt mit Bledri und Eirlys um 1663 wieder ein"
+            ]
+          }
         }
       }
     ],
@@ -766,7 +2254,14 @@
         "frameScale": 1,
         "childIds": [],
         "targetFamilyId": "",
-        "notes": ""
+        "notes": "",
+        "timeGap": {
+          "enabled": false,
+          "years": 0,
+          "fromYear": "",
+          "toYear": "",
+          "label": ""
+        }
       }
     },
     "presentation": {
@@ -798,12 +2293,141 @@
       "blankFamily": false,
       "preparedTimeJump": true,
       "pendingDescendantReview": false,
-      "sourceRevision": 1,
+      "sourceRevision": 6,
       "registryManagedViewFields": [
         "focusPersonId",
         "limitGenerations"
       ],
-      "sourceNote": "Haus Aelmor bleibt mit 14 Personen und genau drei Linien unter der Großelterngeneration kompakt. Goronwy führt die Hauptlinie über die unverheirateten Sprösslinge Owain, Rhodri und Tegan fort; alle sind im Jahr 1740 zwischen acht und sechsundzwanzig Jahre alt. Madoc ist ein lediger, kinderloser Seitenzweig. Eirlys führt als wegverheiratete Großtante zu einem unbekannten Haus; Anwen ist an Bryn Braglas verheiratet und ihre Ehe wird beidseitig registriert."
+      "sourceNote": "Die zwei zusätzlichen Zweige gehen auf Bledris jüngere Verwandte Oenric und Saithian zurück. Goronwy führt die Hauptlinie über die unverheirateten Sprösslinge Owain, Rhodri und Tegan fort; alle sind im Jahr 1740 zwischen acht und sechsundzwanzig Jahre alt. Madoc ist ein lediger, kinderloser Seitenzweig. Eirlys führt als wegverheiratete Großtante zu einem unbekannten Haus; Anwen ist an Bryn Braglas verheiratet und ihre Ehe wird beidseitig registriert. Oenrics Nachkommen konzentrieren sich auf den Bau von Handelsschiffen. Saithians Linie führt das Frachtkontor und beschafft Werftbedarf. Wohlstand prägt Haus und Auftreten.",
+      "registryManagedDocumentFieldRevisions": {
+        "description": 4
+      },
+      "registryManagedHouseProfileFieldRevisions": {},
+      "registryManagedExtensionFieldRevisions": {
+        "sourceNote": 4
+      },
+      "registryManagedViewFieldRevisions": {
+        "focusPersonId": 1,
+        "limitGenerations": 1
+      },
+      "registryManagedLineageFieldRevisions": {},
+      "registryManagedEntitySourceRevision": 1,
+      "houseBiographyModule": {
+        "schema": "aleria.house-module",
+        "schemaVersion": 1,
+        "pageTitle": "Haus Aelmor",
+        "housePage": true,
+        "image": "../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Aelmor/assets/hausfigur-2026-10-24.png",
+        "imageWidth": 38,
+        "imageSquare": false,
+        "imageTall": true,
+        "description": "Wohlhabendes und angesehenes Gwynthorer Handelshaus im Dienst der Saethwyr. Die Aelmor bauen Handelsschiffe und führen Kontore für Bauaufträge, Handelsfracht und Schiffszubehör.",
+        "quote": "",
+        "quoteBy": "",
+        "commentSequence": [],
+        "stats": [
+          [
+            "Voller Name",
+            "Haus Aelmor"
+          ],
+          [
+            "Rang",
+            "Bürgerlich"
+          ],
+          [
+            "Stammsitz",
+            "Gwynthor"
+          ],
+          [
+            "Grafschaft",
+            "Celtigerns Wacht"
+          ],
+          [
+            "Oberhaupt",
+            "Bledri Aelmor"
+          ],
+          [
+            "Lehnsherr",
+            "Haus Draig"
+          ]
+        ],
+        "house": {
+          "crestImage": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Aelmor.png",
+          "sideWidth": 100,
+          "connectionPortraitHeight": 80,
+          "connectionTextOffset": 0,
+          "biographyTitle": "Über das Haus",
+          "biographyText": "Wohlhabendes und angesehenes Gwynthorer Handelshaus im Dienst der Saethwyr. Die Aelmor bauen Handelsschiffe und führen Kontore für Bauaufträge, Handelsfracht und Schiffszubehör.",
+          "abilitiesTitle": "Einfluss und Aufgaben",
+          "abilities": [],
+          "historyTitle": "Geschichte",
+          "historyText": "Bledris älteste Linie führt über Goronwy. Anwen Aelmor und Bryn Braglas verbinden die Häuser. Oenrics Linie leitet den Bau von Handelsschiffen. Saithians Nachkommen führen das Frachtkontor und beschaffen Bauholz und Schiffszubehör.",
+          "worksTitle": "Prägende Ereignisse",
+          "works": [],
+          "extraSections": [
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Werte und Stellung",
+              "text": "Wohlhabendes und angesehenes Gwynthorer Handelshaus im Dienst der Saethwyr. Die Aelmor bauen Handelsschiffe und führen Kontore für Bauaufträge, Handelsfracht und Schiffszubehör."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Besitz und Lebensgrundlage",
+              "text": "Wohlhabendes und angesehenes Gwynthorer Handelshaus im Dienst der Saethwyr. Die Aelmor bauen Handelsschiffe und führen Kontore für Bauaufträge, Handelsfracht und Schiffszubehör."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Verbindungen",
+              "text": "Die Aelmor dienen den Saethwyr und sind durch die Ehe von Anwen und Bryn mit den Braglas verbunden."
+            }
+          ],
+          "triviaTitle": "Besonderheiten",
+          "trivia": [],
+          "quotesTitle": "Hausmotto",
+          "quotes": [],
+          "connectionsTitle": "Verbündete und Kadettenhäuser",
+          "connections": [
+            {
+              "name": "Haus Draig",
+              "detail": "Lehnsherr in Gwynthor",
+              "image": "../Stammbäume/assets/images/houses/Llamreis Ankunft/haus-draig.png",
+              "imageFormat": "square"
+            },
+            {
+              "name": "Haus Saethwyr",
+              "detail": "Dienstherr",
+              "image": "../Stammbäume/assets/images/houses/Llamreis Ankunft/haus-saethwyr.png",
+              "imageFormat": "square"
+            }
+          ],
+          "documentsTitle": "Mehr über das Haus",
+          "documents": [
+            {
+              "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Aelmor.png",
+              "title": "Haus Aelmor · vollständige Hausseite",
+              "text": "Familiengeschichte, Lebensgrundlage und verlinkte Angehörige.",
+              "link": "../Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-aelmor"
+            }
+          ],
+          "footer": ""
+        }
+      },
+      "authoredOn": "2026-11-28",
+      "registryManagedExtensionFields": [
+        "sourceNote"
+      ],
+      "registryManagedDocumentFields": [
+        "description"
+      ],
+      "marriagePortraitInventory": "assets/data/source-inventories/marriage-portraits-20261201.json",
+      "registryTombstones": {},
+      "registryUpgrade": {
+        "fromRevision": 1,
+        "toRevision": 6
+      }
     }
   }
 }

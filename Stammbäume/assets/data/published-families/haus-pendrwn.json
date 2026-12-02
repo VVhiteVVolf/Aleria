@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "familyId": "haus-pendrwn",
-  "revision": 1,
-  "updatedAt": "2026-10-17T00:23:36.950Z",
+  "revision": 2,
+  "updatedAt": "2026-12-02T04:28:03.358Z",
   "family": {
     "schema": "aleria.family-tree",
     "schemaVersion": 1,
@@ -10,7 +10,7 @@
       "id": "haus-pendrwn",
       "title": "Haus Pendrwn",
       "motto": "",
-      "description": "Ein kleines bürgerliches Haus aus Gwynthor, dessen konkrete Linie nur bis zu Emyr Pendrwns Großvater zurückreicht.",
+      "description": "Gwynthorer Händlerfamilie. Idwals Linie führt den Vollen Korb. Sein jüngerer Bruder Lleueth und dessen Kinder bauen Einkauf, Fracht und Bestellgeschäfte aus.",
       "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Pendrwn.png",
       "houseProfile": {
         "rankId": "commoner",
@@ -48,7 +48,10 @@
           "Gründerfamilie"
         ],
         "notes": "Historische Gründerfigur vor dem Überlieferungssprung; Name und genaue Lebensdaten sind noch nicht belegt.",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "haus-pendrwn-gruenderin",
@@ -68,7 +71,10 @@
           "Gründerfamilie"
         ],
         "notes": "Historische Gründerfigur vor dem Überlieferungssprung; Name und genaue Lebensdaten sind noch nicht belegt.",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "idwal-pendrwn",
@@ -86,7 +92,19 @@
         "lineageRole": "head",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFields": [
+            "portrait",
+            "title",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "portrait": 3,
+            "title": 3,
+            "notes": 3
+          }
+        }
       },
       {
         "id": "bronwen-spouse-pendrwn",
@@ -104,7 +122,107 @@
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "cadwgan-pendrwn",
+        "worldPersonId": "person--haus-pendrwn--cadwgan-pendrwn",
+        "name": "Cadwgan Pendrwn",
+        "title": "Inhaber · Einkauf und Verkauf",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1684",
+        "death": "",
+        "portrait": "../AleriaAlmanach/assets/pendrwn-general-store/portraits/cadwgan.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-pendrwn",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "56 Jahre"
+        ],
+        "notes": "56 Jahre. Idwals ältester Sohn und älterer Bruder Meilyrs und Gweniths führt den Vollen Korb gemeinsam mit seinem Vater. Geduldig im Gespräch, gründlich bei Mengen und unbeirrbar bei offenen Rechnungen.",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "mabli-spouse-pendrwn",
+        "worldPersonId": "person--haus-pendrwn--mabli-spouse-pendrwn",
+        "name": "Mabli",
+        "title": "Kasse · Haushaltsbedarf",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1687",
+        "death": "",
+        "portrait": "../AleriaAlmanach/assets/pendrwn-general-store/portraits/mabli.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [
+          "53 Jahre"
+        ],
+        "notes": "53 Jahre. Cadwgans Gemahlin führt die Tageskasse und prüft die kleinen Hauswaren. Warmherzig, sparsam und schwer durch schöne Verpackung zu beeindrucken. Ihr Herkunftshaus bleibt vorerst offen.",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "rhun-pendrwn",
+        "worldPersonId": "person--haus-pendrwn--rhun-pendrwn",
+        "name": "Rhun Pendrwn",
+        "title": "Wareneingang · Auslieferung",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1710",
+        "death": "",
+        "portrait": "../AleriaAlmanach/assets/pendrwn-general-store/portraits/rhun.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-pendrwn",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "30 Jahre"
+        ],
+        "notes": "30 Jahre, unverheiratet. Cadwgans und Mablis Sohn nimmt Lieferungen an, vergleicht Fracht mit Bestellung und bringt kleinere Einkäufe zu Stammkunden. Wortkarg, kräftig und zuverlässig.",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "tesni-pendrwn",
+        "worldPersonId": "person--haus-pendrwn--tesni-pendrwn",
+        "name": "Tesni Pendrwn",
+        "title": "Verkauf · Bestellungen",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1715",
+        "death": "",
+        "portrait": "../AleriaAlmanach/assets/pendrwn-general-store/portraits/tesni.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-pendrwn",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "25 Jahre"
+        ],
+        "notes": "25 Jahre, unverheiratet. Cadwgans und Mablis Tochter berät am Tresen und merkt sich ungewöhnliche Kundenwünsche. Wach, neugierig und offen im Umgang, ohne jedes Geschäft schönzureden.",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "meilyr-pendrwn",
@@ -115,14 +233,28 @@
         "status": "alive",
         "birth": "1687",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-pendrwn/meilyr-pendrwn.png",
         "portraitPlaceholder": "auto",
         "houseId": "house-pendrwn",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
         "notes": "Ehemann Eirwen Swylls und Vater der jüngsten Pendrwn-Geschwister.",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "portrait": 7
+          },
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              "assets/images/portraits/haus-pendrwn/meilyr-pendrwn.png",
+              ""
+            ]
+          }
+        }
       },
       {
         "id": "eirwen-swyll",
@@ -133,14 +265,28 @@
         "status": "alive",
         "birth": "1688",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-swyll/eirwen-swyll-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-swyll",
         "familyRole": "married",
         "lineageRole": "branch",
         "tags": [],
         "notes": "Schwester Iestyn Swylls; heiratete Meilyr Pendrwn.",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "portrait": 7
+          },
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              "",
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ]
+        }
       },
       {
         "id": "gwenith-pendrwn",
@@ -151,14 +297,28 @@
         "status": "alive",
         "birth": "1693",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-pendrwn/gwenith-pendrwn.png",
         "portraitPlaceholder": "auto",
         "houseId": "house-pendrwn",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
         "notes": "Schwester Meilyr Pendrwns; heiratete Caradog Draenmelyn.",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "portrait": 7
+          },
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              "assets/images/portraits/haus-pendrwn/gwenith-pendrwn.png",
+              ""
+            ]
+          }
+        }
       },
       {
         "id": "caradog-draenmelyn",
@@ -169,14 +329,28 @@
         "status": "alive",
         "birth": "1700",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-draenmelyn/caradog-draenmelyn-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-draenmelyn",
         "familyRole": "married",
         "lineageRole": "branch",
         "tags": [],
         "notes": "Onkel von Taliesin und Myfanwy; verließ den Draig-Haushalt, schlägt sich als Söldner durch und ist mit Gwenith Pendrwn verheiratet.",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "portrait": 7
+          },
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              "",
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ]
+        }
       },
       {
         "id": "emyr-pendrwn",
@@ -196,7 +370,10 @@
           "23 Jahre"
         ],
         "notes": "Unverheiratet und ohne Verlobung; zentrale Person der jüngsten Pendrwn-Generation.",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "enid-pendrwn",
@@ -219,7 +396,13 @@
             "title",
             "notes",
             "portrait"
-          ]
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "title": 3,
+            "notes": 3,
+            "portrait": 3
+          }
         }
       },
       {
@@ -238,7 +421,15 @@
         "lineageRole": "branch",
         "tags": [],
         "notes": "Unverheiratet und ohne Verlobung.",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          }
+        }
       },
       {
         "id": "aneirin-vann",
@@ -263,7 +454,429 @@
             "notes",
             "portrait"
           ],
-          "portraitAge": 21
+          "portraitAge": 21,
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "name": 3,
+            "title": 3,
+            "notes": 3,
+            "portrait": 3
+          }
+        }
+      },
+      {
+        "id": "lleueth-pendrwn",
+        "worldPersonId": "person--haus-pendrwn--lleueth-pendrwn",
+        "name": "Lleueth Pendrwn",
+        "title": "Ehemaliger Handelsfaktor · Emyrs Großonkel",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1665",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-pendrwn/lleueth-pendrwn-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-pendrwn",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 6
+          }
+        }
+      },
+      {
+        "id": "saithar-pendrwn",
+        "worldPersonId": "person--haus-pendrwn--saithar-pendrwn",
+        "name": "Saithar Pendrwn",
+        "title": "Kaufmann für Vorräte und Handelsgüter",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1691",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-pendrwn/saithar-pendrwn-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-pendrwn",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 6
+          }
+        }
+      },
+      {
+        "id": "maelban-pendrwn",
+        "worldPersonId": "person--haus-pendrwn--maelban-pendrwn",
+        "name": "Maelban Pendrwn",
+        "title": "Einkäufer und Frachtkaufmann",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1696",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-pendrwn/maelban-pendrwn-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-pendrwn",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 6
+          }
+        }
+      },
+      {
+        "id": "gwenyn-pendrwn",
+        "worldPersonId": "person--haus-pendrwn--gwenyn-pendrwn",
+        "name": "Gwenyn Pendrwn",
+        "title": "Buchhalterin im Handel",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1699",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-pendrwn/gwenyn-pendrwn-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-pendrwn",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 6
+          }
+        }
+      },
+      {
+        "id": "gweneth-pendrwn",
+        "worldPersonId": "person--haus-pendrwn--gweneth-pendrwn",
+        "name": "Gweneth Pendrwn",
+        "title": "Verkauf und Bestellbücher",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1718",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-pendrwn/gweneth-pendrwn-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-pendrwn",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 6
+          }
+        }
+      },
+      {
+        "id": "brenar-pendrwn",
+        "worldPersonId": "person--haus-pendrwn--brenar-pendrwn",
+        "name": "Brenar Pendrwn",
+        "title": "Gehilfe in der Warenannahme",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1720",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-pendrwn/brenar-pendrwn-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-pendrwn",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 6
+          }
+        }
+      },
+      {
+        "id": "avelys-pendrwn",
+        "worldPersonId": "person--haus-pendrwn--avelys-pendrwn",
+        "name": "Avelys Pendrwn",
+        "title": "Lernt Rechnen und Warenkunde",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1729",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-pendrwn/avelys-pendrwn-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-pendrwn",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 6
+          }
+        }
+      },
+      {
+        "id": "cyran-pendrwn",
+        "worldPersonId": "person--haus-pendrwn--cyran-pendrwn",
+        "name": "Cyran Pendrwn",
+        "title": "Gehilfe im Einkauf",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1723",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-pendrwn/cyran-pendrwn-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-pendrwn",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 6
+          }
+        }
+      },
+      {
+        "id": "lleirae-pendrwn",
+        "worldPersonId": "person--haus-pendrwn--lleirae-pendrwn",
+        "name": "Lleirae Pendrwn",
+        "title": "Kind des Hauses",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1731",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-pendrwn/lleirae-pendrwn-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-pendrwn",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 6
+          }
+        }
+      },
+      {
+        "id": "helygeth-pendrwn",
+        "worldPersonId": "person--haus-pendrwn--helygeth-pendrwn",
+        "name": "Helygeth Pendrwn",
+        "title": "Frühere Händlerin im Vorratsgeschäft",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1658",
+        "death": "1718",
+        "portrait": "assets/images/portraits/haus-pendrwn/helygeth-pendrwn-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-pendrwn",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 6
+          }
+        }
+      },
+      {
+        "id": "partner-lleueth-pendrwn",
+        "worldPersonId": "person--haus-pendrwn--partner-lleueth-pendrwn",
+        "name": "Unbekannte Partnerin",
+        "title": "",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Herkunft und genaue Lebensdaten sind offen.",
+        "extensions": {
+          "preparedPlaceholder": true,
+          "portraitIntentionallyAbsent": true
+        }
+      },
+      {
+        "id": "partner-saithar-pendrwn",
+        "worldPersonId": "person--haus-pendrwn--partner-saithar-pendrwn",
+        "name": "Unbekannte Partnerin",
+        "title": "",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Herkunft und genaue Lebensdaten sind offen.",
+        "extensions": {
+          "preparedPlaceholder": true,
+          "portraitIntentionallyAbsent": true
+        }
+      },
+      {
+        "id": "partner-maelban-pendrwn",
+        "worldPersonId": "person--haus-pendrwn--partner-maelban-pendrwn",
+        "name": "Unbekannte Partnerin",
+        "title": "",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Herkunft und genaue Lebensdaten sind offen.",
+        "extensions": {
+          "preparedPlaceholder": true,
+          "portraitIntentionallyAbsent": true
+        }
+      },
+      {
+        "id": "partner-gwenyn-pendrwn",
+        "worldPersonId": "person--haus-pendrwn--partner-gwenyn-pendrwn",
+        "name": "Unbekannter Partner",
+        "title": "",
+        "sex": "male",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Herkunft und genaue Lebensdaten sind offen.",
+        "extensions": {
+          "preparedPlaceholder": true,
+          "portraitIntentionallyAbsent": true
+        }
+      },
+      {
+        "id": "partner-helygeth-pendrwn",
+        "worldPersonId": "person--haus-pendrwn--partner-helygeth-pendrwn",
+        "name": "Unbekannter Partner",
+        "title": "",
+        "sex": "male",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Herkunft und genaue Lebensdaten sind offen.",
+        "extensions": {
+          "preparedPlaceholder": true,
+          "portraitIntentionallyAbsent": true
         }
       }
     ],
@@ -281,7 +894,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "Gründerehe des Hauses.",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "marriage-idwal-bronwen-pendrwn",
@@ -296,7 +912,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "marriage-meilyr-pendrwn-eirwen-swyll",
@@ -311,7 +930,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "marriage-gwenith-pendrwn-caradog-draenmelyn",
@@ -326,7 +948,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "marriage-aneirin-enid-vann",
@@ -345,7 +970,114 @@
           "crossFamilyRelationship": {
             "linkId": "marriage-aneirin-enid-vann",
             "counterpartFamilyId": "haus-vann"
-          }
+          },
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-cadwgan-mabli-pendrwn",
+        "participantIds": [
+          "cadwgan-pendrwn",
+          "mabli-spouse-pendrwn"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1708",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-lleueth-pendrwn",
+        "participantIds": [
+          "lleueth-pendrwn",
+          "partner-lleueth-pendrwn"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1691",
+        "end": "",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Verbindung im redaktionellen Arbeitsstammbaum.",
+        "extensions": {
+          "minimumAgeAtMarriage": 26
+        }
+      },
+      {
+        "id": "marriage-saithar-pendrwn",
+        "participantIds": [
+          "saithar-pendrwn",
+          "partner-saithar-pendrwn"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1717",
+        "end": "",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Verbindung im redaktionellen Arbeitsstammbaum.",
+        "extensions": {
+          "minimumAgeAtMarriage": 26,
+          "chartAlignChildGroupBelowParentPair": true
+        }
+      },
+      {
+        "id": "marriage-maelban-pendrwn",
+        "participantIds": [
+          "maelban-pendrwn",
+          "partner-maelban-pendrwn"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1722",
+        "end": "",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Verbindung im redaktionellen Arbeitsstammbaum.",
+        "extensions": {
+          "minimumAgeAtMarriage": 26,
+          "chartAlignChildGroupBelowParentPair": true
+        }
+      },
+      {
+        "id": "marriage-gwenyn-pendrwn",
+        "participantIds": [
+          "gwenyn-pendrwn",
+          "partner-gwenyn-pendrwn"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1730",
+        "end": "",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Verbindung im redaktionellen Arbeitsstammbaum.",
+        "extensions": {
+          "minimumAgeAtMarriage": 26
+        }
+      },
+      {
+        "id": "marriage-helygeth-pendrwn",
+        "participantIds": [
+          "helygeth-pendrwn",
+          "partner-helygeth-pendrwn"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "1686",
+        "end": "1718",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Verbindung im redaktionellen Arbeitsstammbaum.",
+        "extensions": {
+          "minimumAgeAtMarriage": 26
         }
       }
     ],
@@ -364,7 +1096,27 @@
         "visibility": "public",
         "notes": "Nicht einzeln überlieferte Generationen verbinden das Gründerpaar mit Idwal Pendrwn.",
         "extensions": {
-          "timeJumpId": "gap-pendrwn-to-1661"
+          "timeJumpId": "gap-pendrwn-to-1661",
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-cadwgan-pendrwn",
+        "childId": "cadwgan-pendrwn",
+        "parentIds": [
+          "idwal-pendrwn",
+          "bronwen-spouse-pendrwn"
+        ],
+        "partnershipId": "marriage-idwal-bronwen-pendrwn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
         }
       },
       {
@@ -380,7 +1132,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "parentage-gwenith-pendrwn",
@@ -395,7 +1150,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "parentage-emyr-pendrwn",
@@ -410,7 +1168,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "parentage-enid-pendrwn",
@@ -425,7 +1186,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "parentage-cadell-pendrwn",
@@ -440,6 +1204,199 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-rhun-pendrwn",
+        "childId": "rhun-pendrwn",
+        "parentIds": [
+          "cadwgan-pendrwn",
+          "mabli-spouse-pendrwn"
+        ],
+        "partnershipId": "marriage-cadwgan-mabli-pendrwn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-tesni-pendrwn",
+        "childId": "tesni-pendrwn",
+        "parentIds": [
+          "cadwgan-pendrwn",
+          "mabli-spouse-pendrwn"
+        ],
+        "partnershipId": "marriage-cadwgan-mabli-pendrwn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-helygeth-pendrwn",
+        "childId": "helygeth-pendrwn",
+        "parentIds": [
+          "haus-pendrwn-gruender",
+          "haus-pendrwn-gruenderin"
+        ],
+        "partnershipId": "marriage-haus-pendrwn-founders",
+        "type": "claimed",
+        "legitimacy": "unknown",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Herkunft über den Zeitsprung.",
+        "extensions": {
+          "timeJumpId": "gap-pendrwn-to-1661"
+        }
+      },
+      {
+        "id": "parentage-lleueth-pendrwn",
+        "childId": "lleueth-pendrwn",
+        "parentIds": [
+          "haus-pendrwn-gruender",
+          "haus-pendrwn-gruenderin"
+        ],
+        "partnershipId": "marriage-haus-pendrwn-founders",
+        "type": "claimed",
+        "legitimacy": "unknown",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Herkunft über den Zeitsprung.",
+        "extensions": {
+          "timeJumpId": "gap-pendrwn-to-1661"
+        }
+      },
+      {
+        "id": "parentage-saithar-pendrwn",
+        "childId": "saithar-pendrwn",
+        "parentIds": [
+          "lleueth-pendrwn",
+          "partner-lleueth-pendrwn"
+        ],
+        "partnershipId": "marriage-lleueth-pendrwn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-maelban-pendrwn",
+        "childId": "maelban-pendrwn",
+        "parentIds": [
+          "lleueth-pendrwn",
+          "partner-lleueth-pendrwn"
+        ],
+        "partnershipId": "marriage-lleueth-pendrwn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-gwenyn-pendrwn",
+        "childId": "gwenyn-pendrwn",
+        "parentIds": [
+          "lleueth-pendrwn",
+          "partner-lleueth-pendrwn"
+        ],
+        "partnershipId": "marriage-lleueth-pendrwn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-gweneth-pendrwn",
+        "childId": "gweneth-pendrwn",
+        "parentIds": [
+          "saithar-pendrwn",
+          "partner-saithar-pendrwn"
+        ],
+        "partnershipId": "marriage-saithar-pendrwn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-brenar-pendrwn",
+        "childId": "brenar-pendrwn",
+        "parentIds": [
+          "saithar-pendrwn",
+          "partner-saithar-pendrwn"
+        ],
+        "partnershipId": "marriage-saithar-pendrwn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-avelys-pendrwn",
+        "childId": "avelys-pendrwn",
+        "parentIds": [
+          "saithar-pendrwn",
+          "partner-saithar-pendrwn"
+        ],
+        "partnershipId": "marriage-saithar-pendrwn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-cyran-pendrwn",
+        "childId": "cyran-pendrwn",
+        "parentIds": [
+          "maelban-pendrwn",
+          "partner-maelban-pendrwn"
+        ],
+        "partnershipId": "marriage-maelban-pendrwn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-lleirae-pendrwn",
+        "childId": "lleirae-pendrwn",
+        "parentIds": [
+          "maelban-pendrwn",
+          "partner-maelban-pendrwn"
+        ],
+        "partnershipId": "marriage-maelban-pendrwn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
         "extensions": {}
       }
     ],
@@ -449,28 +1406,44 @@
         "name": "Haus Pendrwn",
         "motto": "",
         "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Pendrwn.png",
-        "status": "active"
+        "status": "active",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "house-swyll",
         "name": "Haus Swyll",
         "motto": "",
         "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Swyll.png",
-        "status": "active"
+        "status": "active",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "house-draenmelyn",
         "name": "Haus Draenmelyn",
         "motto": "",
         "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Draenmelyn.png",
-        "status": "active"
+        "status": "active",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "house-vann",
         "name": "Haus Vann",
         "motto": "",
         "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Vann.png",
-        "status": "active"
+        "status": "active",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
       }
     ],
     "cadetBranches": [
@@ -490,7 +1463,10 @@
         "founded": "",
         "targetFamilyId": "haus-draenmelyn",
         "notes": "Gwenith Pendrwn wurde an Caradog Draenmelyn verheiratet; dieselbe Ehe wird in der Draenmelyn-Gegenakte geführt.",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "married-away-enid-vann",
@@ -508,7 +1484,50 @@
         "founded": "",
         "targetFamilyId": "haus-vann",
         "notes": "Nachkommen dieser Ehe werden ausschließlich in der Vann-Akte fortgeführt.",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "wegverheiratet-gwenyn-pendrwn",
+        "name": "Unbekanntes Haus",
+        "subtitle": "Wegverheiratet",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-gwenyn-pendrwn",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "iron",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-unbekannt",
+        "notes": "",
+        "extensions": {
+          "chartAlignBelowPartnership": true
+        }
+      },
+      {
+        "id": "wegverheiratet-helygeth-pendrwn",
+        "name": "Unbekanntes Haus",
+        "subtitle": "Wegverheiratet",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-helygeth-pendrwn",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "iron",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-unbekannt",
+        "notes": "",
+        "extensions": {
+          "chartAlignBelowPartnership": true
+        }
       }
     ],
     "timeJumps": [
@@ -518,12 +1537,14 @@
         "sharedParentPartnershipIds": [],
         "parentPersonId": "",
         "childIds": [
-          "idwal-pendrwn"
+          "helygeth-pendrwn",
+          "idwal-pendrwn",
+          "lleueth-pendrwn"
         ],
         "years": 0,
         "fromYear": "????",
-        "toYear": "1661",
-        "label": "Die belegte Pendrwn-Linie setzt mit Idwals Generation um 1661 wieder ein",
+        "toYear": "1658",
+        "label": "Nicht einzeln überlieferte Generationen",
         "notes": "Der Zeitsprung bleibt der alleinige absolute Generationentrenner unter dem Pendrwn-Wappen; die konkrete Linie beginnt erst mit Emyrs Großvater Idwal.",
         "extensions": {
           "preparedPlaceholder": true,
@@ -535,7 +1556,30 @@
             "toYear",
             "label",
             "notes"
-          ]
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "parentPartnershipId": 3,
+            "parentPersonId": 3,
+            "childIds": 5,
+            "fromYear": 3,
+            "toYear": 5,
+            "label": 5,
+            "notes": 3
+          },
+          "registryManagedFieldPreviousValues": {
+            "childIds": [
+              [
+                "idwal-pendrwn"
+              ]
+            ],
+            "toYear": [
+              "1661"
+            ],
+            "label": [
+              "Die belegte Pendrwn-Linie setzt mit Idwals Generation um 1661 wieder ein"
+            ]
+          }
         }
       }
     ],
@@ -604,7 +1648,7 @@
       "blankFamily": false,
       "preparedTimeJump": true,
       "pendingDescendantReview": false,
-      "sourceRevision": 3,
+      "sourceRevision": 7,
       "registryManagedViewFields": [
         "focusPersonId",
         "limitGenerations"
@@ -617,16 +1661,30 @@
           "parentage-tudwal-pendrwn"
         ]
       },
-      "sourceNote": "Die konkrete Pendrwn-Linie reicht nur bis zu Emyrs Großvater Idwal. Emyr ist im Jahr 1740 dreiundzwanzig Jahre alt; er und Cadell bleiben unverheiratet und ohne Verlobung. Enid ist mit Aneirin Vann verheiratet; die Ehe wird in beiden Häusern geführt. Seine Mutter Eirwen Swyll und seine Tante Gweniths Ehe mit Caradog Draenmelyn werden mit gemeinsamen Weltpersonen- und Partnerschafts-IDs in den jeweiligen Gegenstammbäumen geführt. Das vorgegebene Portrait wurde lokal gesichert. Ergänzung 16.10.2026: Aneirin Vann und Enid Pendrwn heirateten 1738. Die Fortsetzung dieser Ehe steht ausschließlich im Haus Vann.",
+      "sourceNote": "Die ältere Pendrwn-Generation ist mit Emyrs Großvater Idwal und seinem Bruder Lleueth überliefert. Emyr ist im Jahr 1740 dreiundzwanzig Jahre alt; er und Cadell bleiben unverheiratet und ohne Verlobung. Enid ist mit Aneirin Vann verheiratet; die Ehe wird in beiden Häusern geführt. Seine Mutter Eirwen Swyll und seine Tante Gweniths Ehe mit Caradog Draenmelyn werden mit gemeinsamen Weltpersonen- und Partnerschafts-IDs in den jeweiligen Gegenstammbäumen geführt. Das vorgegebene Portrait wurde lokal gesichert. Ergänzung 16.10.2026: Aneirin Vann und Enid Pendrwn heirateten 1738. Die Fortsetzung dieser Ehe steht ausschließlich im Haus Vann. Ergänzt ist Cadwgans ältester, eigener Händlerzweig. Meilyrs und Gweniths bestehende Linien bleiben inhaltlich unverändert und gehören nicht zum Laden. Lleueth ist Emyrs Großonkel. Seine beiden Söhne und deren Kinder arbeiten in Einkauf, Verkauf und Fracht.",
+      "registryManagedDocumentFieldRevisions": {
+        "description": 5
+      },
+      "registryManagedHouseProfileFieldRevisions": {},
+      "registryManagedExtensionFieldRevisions": {
+        "sourceNote": 5
+      },
+      "registryManagedViewFieldRevisions": {
+        "focusPersonId": 3,
+        "limitGenerations": 3
+      },
+      "registryManagedLineageFieldRevisions": {},
+      "registryManagedEntitySourceRevision": 3,
       "houseBiographyModule": {
         "schema": "aleria.house-module",
         "schemaVersion": 1,
         "pageTitle": "Haus Pendrwn",
         "housePage": true,
-        "image": "",
-        "imageWidth": 30,
-        "imageSquare": true,
-        "description": "Haus Pendrwn ist eine bürgerliche Familie aus Gwynthor.",
+        "image": "../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Pendrwn/assets/hausfigur-2026-10-24.png",
+        "imageWidth": 38,
+        "imageSquare": false,
+        "imageTall": true,
+        "description": "Gwynthorer Händlerfamilie. Idwals Linie führt den Vollen Korb. Sein jüngerer Bruder Lleueth und dessen Kinder bauen Einkauf, Fracht und Bestellgeschäfte aus.",
         "quote": "",
         "quoteBy": "",
         "commentSequence": [],
@@ -649,23 +1707,11 @@
           ],
           [
             "Oberhaupt",
-            ""
-          ],
-          [
-            "Erbe",
-            ""
+            "Idwal Pendrwn"
           ],
           [
             "Lehnsherr",
             "Haus Draig"
-          ],
-          [
-            "Ursprung",
-            ""
-          ],
-          [
-            "Schutzpatronin",
-            ""
           ]
         ],
         "house": {
@@ -674,19 +1720,31 @@
           "connectionPortraitHeight": 80,
           "connectionTextOffset": 0,
           "biographyTitle": "Über das Haus",
-          "biographyText": "Haus Pendrwn ist eine bürgerliche Familie aus Gwynthor.",
+          "biographyText": "Gwynthorer Händlerfamilie. Idwals Linie führt den Vollen Korb. Sein jüngerer Bruder Lleueth und dessen Kinder bauen Einkauf, Fracht und Bestellgeschäfte aus.",
           "abilitiesTitle": "Einfluss und Aufgaben",
           "abilities": [],
           "historyTitle": "Geschichte",
-          "historyText": "Folgt …",
-          "worksTitle": "Hausgeschichte",
+          "historyText": "Idwal Pendrwn führt den Vollen Korb zusammen mit seinem ältesten Sohn Cadwgan. Cadwgans Gemahlin Mabli betreut die Tageskasse und den Haushaltsbedarf; Rhun nimmt Waren an und liefert aus, während Tesni verkauft und Bestellungen aufnimmt. Meilyrs Ehe mit Eirwen Swyll führt die jüngere Linie um Emyr fort. Die Generationen vor Idwal sind nicht einzeln bekannt.\n\nIdwals Bruder Lleueth ist Emyrs Großonkel. Seine Söhne Saithar und Maelban führen Bestellgeschäfte, Vorratseinkauf und Fracht neben dem Vollen Korb von Idwals Linie. Ihre Kinder nehmen im Kontor und in der Warenannahme erste Aufgaben auf.",
+          "worksTitle": "Prägende Ereignisse",
           "works": [],
           "extraSections": [
             {
               "position": "afterWorks",
               "mode": "text",
               "title": "Werte und Stellung",
-              "text": "Folgt …"
+              "text": "Sorgfalt bei Mengen, Rechnungen und Waren bestimmt den Alltag des belegten Familienbetriebs. Andere Angehörige bleiben mit eigenen Lebenswegen Teil des Hauses; aus ihrem Namen folgt keine automatische Mitarbeit im Laden."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Besitz und Lebensgrundlage",
+              "text": "Der Volle Korb bildet die belegte geschäftliche Grundlage. Das Haus unterhält eine direkte Lieferbeziehung zum Markt der Fortuna. Arbeitsplätze und Lieferverbindungen anderer Angehöriger bedeuten keinen zusätzlichen Familienbesitz."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Verbindungen",
+              "text": "Meilyr Pendrwn ist mit Eirwen Swyll verheiratet. Seine Schwester Gwenith heiratete Caradog Draenmelyn. Beide Verbindungen bleiben in den bestehenden Familienakten zusammengeführt."
             }
           ],
           "triviaTitle": "Besonderheiten",
@@ -707,12 +1765,24 @@
             {
               "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Pendrwn.png",
               "title": "Haus Pendrwn · vollständige Hausseite",
-              "text": "Wappen und bisher bekannte Angaben. Weitere Inhalte folgen.",
+              "text": "Familiengeschichte, Lebensgrundlage und verlinkte Angehörige.",
               "link": "../Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-pendrwn"
             }
           ],
           "footer": ""
         }
+      },
+      "authoredOn": "2026-11-28",
+      "registryManagedExtensionFields": [
+        "sourceNote"
+      ],
+      "registryManagedDocumentFields": [
+        "description"
+      ],
+      "marriagePortraitInventory": "assets/data/source-inventories/marriage-portraits-20261201.json",
+      "registryUpgrade": {
+        "fromRevision": 3,
+        "toRevision": 7
       }
     }
   }

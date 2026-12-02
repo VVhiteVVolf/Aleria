@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "familyId": "haus-llythfor",
-  "revision": 6,
-  "updatedAt": "2026-10-31T03:18:01.852Z",
+  "revision": 7,
+  "updatedAt": "2026-12-02T04:28:03.358Z",
   "family": {
     "schema": "aleria.family-tree",
     "schemaVersion": 1,
@@ -79,7 +79,7 @@
         "status": "alive",
         "birth": "1670",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-llythfor/gwyddno-llythfor-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-llythfor",
         "familyRole": "core",
@@ -188,6 +188,16 @@
               ],
               "footer": "Personenakte · Gwyddno Llythfor"
             }
+          },
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 9
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 9
           }
         }
       },
@@ -200,7 +210,7 @@
         "status": "alive",
         "birth": "1672",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-llythfor/gwenddydd-spouse-llythfor-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "",
         "familyRole": "married",
@@ -309,6 +319,16 @@
               ],
               "footer": "Personenakte · Gwenddydd"
             }
+          },
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 9
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 9
           }
         }
       },
@@ -321,7 +341,7 @@
         "status": "alive",
         "birth": "1695",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-llythfor/edern-llythfor-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-llythfor",
         "familyRole": "core",
@@ -444,6 +464,16 @@
               ],
               "footer": "Personenakte · Edern Llythfor"
             }
+          },
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 9
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 9
           }
         }
       },
@@ -456,7 +486,7 @@
         "status": "alive",
         "birth": "1697",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-llythfor/efrddyl-spouse-llythfor-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "",
         "familyRole": "married",
@@ -551,6 +581,16 @@
               ],
               "footer": "Personenakte · Efrddyl"
             }
+          },
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 9
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 9
           }
         }
       },
@@ -563,7 +603,7 @@
         "status": "alive",
         "birth": "1703",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-llythfor/lliwen-llythfor-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-llythfor",
         "familyRole": "core",
@@ -672,6 +712,16 @@
               ],
               "footer": "Personenakte · Lliwen Llythfor"
             }
+          },
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 9
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 9
           }
         }
       },
@@ -684,7 +734,7 @@
         "status": "alive",
         "birth": "1722",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-llythfor/gwrhyr-llythfor-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-llythfor",
         "familyRole": "core",
@@ -786,6 +836,16 @@
               ],
               "footer": "Personenakte · Gwrhyr Llythfor"
             }
+          },
+          "registryManagedSourceRevision": 4,
+          "registryManagedFieldRevisions": {
+            "portrait": 9
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 9
           }
         }
       },
@@ -1561,7 +1621,7 @@
       "blankFamily": false,
       "preparedTimeJump": true,
       "pendingDescendantReview": false,
-      "sourceRevision": 6,
+      "sourceRevision": 9,
       "registryManagedEntitySourceRevision": 4,
       "chartLayoutPolicy": "strict-v1",
       "registryManagedDocumentFields": [
@@ -1578,11 +1638,103 @@
         ]
       },
       "sourceNote": "Nutzerauftrag vom 31.10.2026: neuer bislang unbelegter Nachname Llythfor, jüngste Penrudd-Tochter als Ehefrau, Stadt-Haushalt mit der Tochter, die Trötzli benannte. Keine zusätzliche Verwandtschaft oder eigenes Hauswappen erfunden. Unbekanntes Gründerpaar → brauner Hausknoten → genau ein serieller Zeitsprung → Cynddelw und Esyllt → Eirlys. Die Penrudd-Gegenakte endet an der Hausverknüpfung; die Tochter erscheint nur hier.",
+      "registryManagedHouseProfileFieldRevisions": {},
+      "registryManagedExtensionFieldRevisions": {
+        "gwynthorHouseholdPortraitInventory": 9
+      },
+      "registryManagedViewFieldRevisions": {},
+      "registryManagedLineageFieldRevisions": {},
+      "gwynthorHouseholdPortraitInventory": "llythfor-dolweth-brynial-portraits-20261202",
+      "registryManagedExtensionFields": [
+        "gwynthorHouseholdPortraitInventory"
+      ],
+      "houseBiographyModule": {
+        "schema": "aleria.house-module",
+        "schemaVersion": 1,
+        "pageTitle": "Haus Llythfor",
+        "housePage": true,
+        "image": "../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Llythfor/assets/hausdarstellung-2026-11-03.png",
+        "imageWidth": 38,
+        "imageSquare": false,
+        "imageTall": true,
+        "description": "Haus Llythfor ist eine bürgerliche Familie mit Sitz in Gwynthor in der Grafschaft Celtigerns Wacht. Gwynthor liegt in Llamreis Ankunft.",
+        "quote": "",
+        "quoteBy": "",
+        "commentSequence": [],
+        "stats": [
+          [
+            "Voller Name",
+            "Haus Llythfor"
+          ],
+          [
+            "Rang",
+            "Bürgerlich"
+          ],
+          [
+            "Stammsitz",
+            "Gwynthor"
+          ],
+          [
+            "Grafschaft",
+            "Celtigerns Wacht"
+          ]
+        ],
+        "house": {
+          "crestImage": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Llythfor.png",
+          "sideWidth": 100,
+          "connectionPortraitHeight": 80,
+          "connectionTextOffset": 0,
+          "biographyTitle": "Über das Haus",
+          "biographyText": "Haus Llythfor ist eine bürgerliche Familie mit Sitz in Gwynthor in der Grafschaft Celtigerns Wacht. Gwynthor liegt in Llamreis Ankunft.",
+          "abilitiesTitle": "Einfluss und Aufgaben",
+          "abilities": [],
+          "historyTitle": "Bisherige Überlieferung",
+          "historyText": "Die Llythfor sind eine bescheidene Gwynthorer Familie. Schuhflicken, Wasch- und Näharbeiten sowie Cynddelws Berichte bei Celtigerns Echo tragen die Haushalte. Gwyddno und Gwenddydd, ihre Kinder und die jüngere Generation verbinden diese unterschiedlichen Aufgaben.",
+          "worksTitle": "Prägende Ereignisse",
+          "works": [],
+          "extraSections": [
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Werte und Stellung",
+              "text": "Besondere Hausbräuche und Wertvorstellungen sind bislang nicht näher überliefert."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Besitz und Lebensgrundlage",
+              "text": "Eine kleine Schuhflickerwerkstatt und die Arbeit der einzelnen Haushalte bilden die Lebensgrundlage."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Verbindungen",
+              "text": "Einzelne Bündnisse und Fehden sind bislang nicht näher überliefert."
+            }
+          ],
+          "triviaTitle": "Besonderheiten",
+          "trivia": [],
+          "quotesTitle": "Hausmotto",
+          "quotes": [],
+          "connectionsTitle": "Verbündete und Kadettenhäuser",
+          "connections": [],
+          "documentsTitle": "Mehr über das Haus",
+          "documents": [
+            {
+              "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Llythfor.png",
+              "title": "Haus Llythfor · vollständige Hausseite",
+              "text": "Familiengeschichte, Lebensgrundlage und verlinkte Angehörige.",
+              "link": "../Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-llythfor"
+            }
+          ],
+          "footer": ""
+        }
+      },
       "sourceNoteLayoutCorrection": "31.10.2026: Der irrtümliche Penrudd-Herkunftsknoten unter Cynddelws und Esyllts Ehe entfällt. Hier wird ausschließlich die Llythfor-Linie zur mittig angeordneten Tochter Eirlys fortgeführt; die wegverheiratete Verknüpfung gehört nur in die Penrudd-Akte. Bestehende Personen, Ehen, Elternzuordnungen und eigene Bearbeitungen bleiben erhalten.",
       "sourceNoteAddendum": "Nutzerkorrektur vom 31.10.2026: Eirlys ist zehn Jahre alt, geboren 1730 statt der zuvor angenommenen 1732. Neues Einzelporträt mit zwei Zöpfen, Malstift, Papierfetzen und Zahnlücke. Personen-ID und Verwandtschaft bleiben unverändert.",
       "registryUpgrade": {
-        "fromRevision": 5,
-        "toRevision": 6
+        "fromRevision": 6,
+        "toRevision": 9
       }
     }
   }

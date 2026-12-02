@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "familyId": "haus-gwernant",
-  "revision": 2,
-  "updatedAt": "2026-11-06T19:17:46.437Z",
+  "revision": 3,
+  "updatedAt": "2026-12-02T04:28:03.358Z",
   "family": {
     "schema": "aleria.family-tree",
     "schemaVersion": 1,
@@ -48,7 +48,10 @@
           "Gründerfamilie"
         ],
         "notes": "Historische Gründerfigur vor dem Überlieferungssprung; Name und genaue Lebensdaten sind noch nicht belegt.",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "haus-gwernant-gruenderin",
@@ -68,7 +71,10 @@
           "Gründerfamilie"
         ],
         "notes": "Historische Gründerfigur vor dem Überlieferungssprung; Name und genaue Lebensdaten sind noch nicht belegt.",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "bryn-gwernant",
@@ -79,7 +85,7 @@
         "status": "dead",
         "birth": "1660",
         "death": "1731",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-gwernant/bryn-gwernant-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-gwernant",
         "familyRole": "core",
@@ -87,7 +93,17 @@
         "tags": [],
         "notes": "Älteste namentlich ausgearbeitete Generation. Führte mit Mabli den kleinen Leinenhandel in Gwynthor; Idwal und Emrys sind ihre Söhne. Die unbekannten älteren Generationen werden nicht zu seinen unmittelbaren Eltern erklärt.",
         "extensions": {
-          "authoredSource": "gwernant-20261106"
+          "authoredSource": "gwernant-20261106",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
         }
       },
       {
@@ -99,7 +115,7 @@
         "status": "dead",
         "birth": "1664",
         "death": "1736",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-gwernant/mabli-spouse-gwernant-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "",
         "familyRole": "married",
@@ -107,7 +123,17 @@
         "tags": [],
         "notes": "Gemahlin Bryns seit 1686 und Mutter Idwals und Emrys’. Betreute im Familiengeschäft Garn, Bänder und kleine Nähzutaten. Ihr Herkunftshaus ist nicht festgelegt.",
         "extensions": {
-          "authoredSource": "gwernant-20261106"
+          "authoredSource": "gwernant-20261106",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
         }
       },
       {
@@ -119,7 +145,7 @@
         "status": "alive",
         "birth": "1688",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-gwernant/idwal-gwernant-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-gwernant",
         "familyRole": "core",
@@ -127,7 +153,17 @@
         "tags": [],
         "notes": "52 Jahre. Führt den kleinen Laden der Familie in Gwynthor. Ehemann Gwenllians seit 1712; Vater Catrins und Efas. Solide örtliche Kundschaft, kein Fernhandelshaus und kein politisches Amt.",
         "extensions": {
-          "authoredSource": "gwernant-20261106"
+          "authoredSource": "gwernant-20261106",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
         }
       },
       {
@@ -139,7 +175,7 @@
         "status": "alive",
         "birth": "1691",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-gwernant/gwenllian-spouse-gwernant-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "",
         "familyRole": "married",
@@ -147,7 +183,17 @@
         "tags": [],
         "notes": "49 Jahre. Gemahlin Idwals und Mutter Catrins und Efas. Betreut Haushalt und Warenpflege, hält Leinen sauber und trocken und richtet kleinere Kundenbestellungen. Herkunftsfamilie und Mädchenname bleiben offen.",
         "extensions": {
-          "authoredSource": "gwernant-20261106"
+          "authoredSource": "gwernant-20261106",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
         }
       },
       {
@@ -159,7 +205,7 @@
         "status": "alive",
         "birth": "1692",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-gwernant/emrys-gwernant-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-gwernant",
         "familyRole": "core",
@@ -167,7 +213,17 @@
         "tags": [],
         "notes": "48 Jahre. Idwals jüngerer Bruder unterstützt den gemeinsamen Familienladen beim örtlichen Wareneinkauf und bei Lieferungen. Ehemann Nerys’ und Vater Aleds; kein eigener zweiter Laden.",
         "extensions": {
-          "authoredSource": "gwernant-20261106"
+          "authoredSource": "gwernant-20261106",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
         }
       },
       {
@@ -179,7 +235,7 @@
         "status": "alive",
         "birth": "1696",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-gwernant/nerys-spouse-gwernant-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "",
         "familyRole": "married",
@@ -187,7 +243,17 @@
         "tags": [],
         "notes": "44 Jahre. Gemahlin Emrys’ seit 1719 und Mutter Aleds. Sortiert Garn und Bänder, zählt kleine Warenbestände und richtet Lieferbündel. Ihre Herkunftsfamilie ist nicht festgelegt.",
         "extensions": {
-          "authoredSource": "gwernant-20261106"
+          "authoredSource": "gwernant-20261106",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
         }
       },
       {
@@ -207,7 +273,9 @@
         "tags": [],
         "notes": "26 Jahre; unverheiratet und ohne Verlobung. Ältere Tochter Idwals und Gwenllians. Ist mit Leinen, Bändern und dem Umgang mit Kundschaft aufgewachsen. Nimmt unter Maelwen Coeddu erste Wünsche zu Maßaufträgen auf und hält Änderungen für die Schneiderei fest. Sie ist keine Schneidermeisterin.",
         "extensions": {
-          "authoredSource": "gwernant-20261106"
+          "authoredSource": "gwernant-20261106",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
         }
       },
       {
@@ -227,7 +295,9 @@
         "tags": [],
         "notes": "22 Jahre; unverheiratet und ohne Verlobung. Jüngere Tochter Idwals und Gwenllians, Catrins Schwester. Vertraut mit sorgfältiger Leinen- und Haushaltspflege. Pflegt unter Maelwen Coeddu Verkaufsraum, Vorhänge und Probiertücher und richtet die Anprobeecke her.",
         "extensions": {
-          "authoredSource": "gwernant-20261106"
+          "authoredSource": "gwernant-20261106",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
         }
       },
       {
@@ -239,7 +309,7 @@
         "status": "alive",
         "birth": "1721",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-gwernant/aled-gwernant-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-gwernant",
         "familyRole": "core",
@@ -247,7 +317,17 @@
         "tags": [],
         "notes": "19 Jahre; unverheiratet und ohne Verlobung. Sohn Emrys’ und Nerys’, Vetter Catrins und Efas. Lernt im Familienladen Warenannahme, Zählen und das saubere Verpacken kleiner Bestellungen. Kein weiterer Arbeitsplatz festgelegt.",
         "extensions": {
-          "authoredSource": "gwernant-20261106"
+          "authoredSource": "gwernant-20261106",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 3
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 3
+          }
         }
       }
     ],
@@ -265,7 +345,10 @@
         "certainty": "unknown",
         "visibility": "public",
         "notes": "Unbekanntes historisches Gründerpaar; kein erfundenes Ehejahr.",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "marriage-bryn-mabli-gwernant",
@@ -281,7 +364,9 @@
         "visibility": "public",
         "notes": "",
         "extensions": {
-          "chartAlignChildGroupBelowParentPair": true
+          "chartAlignChildGroupBelowParentPair": true,
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
         }
       },
       {
@@ -298,7 +383,9 @@
         "visibility": "public",
         "notes": "",
         "extensions": {
-          "chartAlignChildGroupBelowParentPair": true
+          "chartAlignChildGroupBelowParentPair": true,
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
         }
       },
       {
@@ -315,7 +402,9 @@
         "visibility": "public",
         "notes": "",
         "extensions": {
-          "chartAlignParentPairOverChildPersonId": "aled-gwernant"
+          "chartAlignParentPairOverChildPersonId": "aled-gwernant",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
         }
       }
     ],
@@ -334,7 +423,9 @@
         "visibility": "public",
         "notes": "Nur Zugehörigkeit über mehrere nicht ausgearbeitete Generationen; keine unmittelbare biologische Elternschaft.",
         "extensions": {
-          "timeJumpId": "gap-gwernant-to-1660"
+          "timeJumpId": "gap-gwernant-to-1660",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
         }
       },
       {
@@ -350,7 +441,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "parentage-emrys-gwernant",
@@ -365,7 +459,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "parentage-catrin-gwernant",
@@ -380,7 +477,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "parentage-efa-gwernant",
@@ -395,7 +495,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "parentage-aled-gwernant",
@@ -410,7 +513,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       }
     ],
     "houses": [
@@ -420,7 +526,10 @@
         "motto": "",
         "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Gwernant/gwernant-emblem.png",
         "status": "active",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       }
     ],
     "cadetBranches": [],
@@ -439,7 +548,9 @@
         "label": "Nicht einzeln bekannte Generationen bis Bryn Gwernant",
         "notes": "Der Zeitsprung ist der alleinige absolute Generationentrenner unter dem Hauswappen. Bekannte Nachkommen werden später ausschließlich hinter diesem Knoten ergänzt.",
         "extensions": {
-          "preparedPlaceholder": false
+          "preparedPlaceholder": false,
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
         }
       }
     ],
@@ -508,24 +619,27 @@
       "blankFamily": false,
       "preparedTimeJump": false,
       "pendingDescendantReview": false,
-      "sourceRevision": 2,
+      "sourceRevision": 3,
       "chartLayoutPolicy": "strict-v1",
       "chartAlignLineageOriginOverPersonId": "bryn-gwernant",
       "registryManagedExtensionFields": [
         "chartLayoutPolicy",
-        "chartAlignLineageOriginOverPersonId"
+        "chartAlignLineageOriginOverPersonId",
+        "gwernantPortraitInventory"
       ],
       "authoredOn": "2026-11-06",
       "sourceNote": "Neue Familie auf ausdrücklichen Nutzerauftrag vom 6. November 2026. Catrin26 und Efa22, ihre Ledigkeit, Eltern Idwal52 und Gwenllian49 sowie der gewöhnliche örtliche Leinen-/Kurzwarenhandel folgen dem angenommenen Entwurf. Großeltern, kleiner Onkelzweig und ältere Lebensdaten sind autorisierte redaktionelle Ausgestaltung. Neun benannte Personen und zwei unbekannte Gründer, drei konkrete Generationen, ein serieller Zeitsprung. Keine besondere Abstammung, kein Adel, kein neuer Kartenpin, kein separates Shopmodul und keine Beziehungen zu bestehenden Namensgleichen. Herkunftshäuser der eingeheirateten Frauen bleiben offen.",
+      "registryManagedEntitySourceRevision": 2,
+      "gwernantPortraitInventory": "gwernant-portraits-20261202",
       "registryManagedDocumentFieldRevisions": {},
       "registryManagedHouseProfileFieldRevisions": {},
       "registryManagedExtensionFieldRevisions": {
-        "chartLayoutPolicy": 2,
-        "chartAlignLineageOriginOverPersonId": 2
+        "chartLayoutPolicy": 3,
+        "chartAlignLineageOriginOverPersonId": 3,
+        "gwernantPortraitInventory": 3
       },
       "registryManagedViewFieldRevisions": {},
       "registryManagedLineageFieldRevisions": {},
-      "registryManagedEntitySourceRevision": 2,
       "houseBiographyModule": {
         "schema": "aleria.house-module",
         "schemaVersion": 1,
@@ -634,8 +748,8 @@
       },
       "registryTombstones": {},
       "registryUpgrade": {
-        "fromRevision": 1,
-        "toRevision": 2
+        "fromRevision": 2,
+        "toRevision": 3
       }
     }
   }

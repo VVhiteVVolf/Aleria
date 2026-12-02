@@ -1,0 +1,1710 @@
+{
+  "schemaVersion": 1,
+  "familyId": "haus-braglas",
+  "revision": 1,
+  "updatedAt": "2026-12-02T04:28:03.358Z",
+  "family": {
+    "schema": "aleria.family-tree",
+    "schemaVersion": 1,
+    "document": {
+      "id": "haus-braglas",
+      "title": "Haus Braglas",
+      "motto": "",
+      "description": "Wohlhabendes Gwynthorer Böttcherhaus. Die Braglas fertigen Fässer und andere Transportgebinde für Handel und Lagerhaltung.",
+      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Braglas.png",
+      "houseProfile": {
+        "rankId": "commoner",
+        "seat": "Gwynthor",
+        "barony": "Llamreis Ankunft",
+        "county": "Celtigerns Wacht",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "haus-draig",
+        "liegeHouseName": "Haus Draig",
+        "regionEmblems": {
+          "seat": "assets/images/regions/gwynthor.png",
+          "barony": "assets/images/regions/llamreis-ankunft.png",
+          "county": "assets/images/regions/celtigerns-wacht.png",
+          "kingdom": "assets/images/regions/koenigreich-cenyr.png"
+        }
+      }
+    },
+    "persons": [
+      {
+        "id": "haus-braglas-gruender",
+        "worldPersonId": "person--haus-braglas--haus-braglas-gruender",
+        "name": "???",
+        "title": "Gründer des Hauses",
+        "sex": "male",
+        "status": "dead",
+        "birth": "",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-braglas",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Gründerfamilie"
+        ],
+        "notes": "Historische Gründerfigur vor dem Überlieferungssprung; Name und genaue Lebensdaten sind noch nicht belegt.",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "haus-braglas-gruenderin",
+        "worldPersonId": "person--haus-braglas--haus-braglas-gruenderin",
+        "name": "???",
+        "title": "Gründerin des Hauses",
+        "sex": "female",
+        "status": "dead",
+        "birth": "",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-braglas",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [
+          "Gründerfamilie"
+        ],
+        "notes": "Historische Gründerfigur vor dem Überlieferungssprung; Name und genaue Lebensdaten sind noch nicht belegt.",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "ifor-braglas",
+        "worldPersonId": "person--haus-braglas--ifor-braglas",
+        "name": "Ifor Braglas",
+        "title": "Ältestes überliefertes Oberhaupt des Hauses Braglas",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1664",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-braglas/ifor-braglas-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-braglas",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ]
+        }
+      },
+      {
+        "id": "morfydd-spouse-braglas",
+        "worldPersonId": "person--family-tree--morfydd-spouse-braglas",
+        "name": "Morfydd",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1668",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "elen-braglas",
+        "worldPersonId": "person--haus-braglas--elen-braglas",
+        "name": "Elen Braglas",
+        "title": "Wegverheiratete Großtante der jüngsten Braglas-Generation",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1667",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-braglas/elen-braglas-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-braglas",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Schwester Ifor Braglas’; wurde an ein nicht überliefertes Haus verheiratet.",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ]
+        }
+      },
+      {
+        "id": "unknown-spouse-elen-braglas",
+        "worldPersonId": "person--haus-unbekannt-elen-braglas--unknown-spouse-elen-braglas",
+        "name": "Unbekannter Ehemann",
+        "title": "Ehemann Elen Braglas’",
+        "sex": "male",
+        "status": "unknown",
+        "birth": "????",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-unbekannt-elen-braglas",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "cadfan-braglas",
+        "worldPersonId": "person--haus-braglas--cadfan-braglas",
+        "name": "Cadfan Braglas",
+        "title": "Fortführer der Braglas-Hauptlinie",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1689",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-braglas/cadfan-braglas-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-braglas",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ]
+        }
+      },
+      {
+        "id": "tegwen-spouse-braglas",
+        "worldPersonId": "person--family-tree--tegwen-spouse-braglas",
+        "name": "Tegwen",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1692",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "bryn-braglas",
+        "worldPersonId": "person--haus-braglas--bryn-braglas",
+        "name": "Bryn Braglas",
+        "title": "Bruder Cadfan Braglas’",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1692",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-braglas/bryn-braglas-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-braglas",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Heiratete Anwen Aelmor; mit ihr hat er die Söhne Madoc und Iestyn.",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ]
+        }
+      },
+      {
+        "id": "anwen-aelmor",
+        "worldPersonId": "person--haus-aelmor--anwen-aelmor",
+        "name": "Anwen Aelmor",
+        "title": "An Haus Braglas verheiratete Aelmor",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1696",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-aelmor/anwen-aelmor-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-aelmor",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Schwester Goronwy Aelmors; heiratete Bryn Braglas.",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 6
+          },
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              "",
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ]
+        }
+      },
+      {
+        "id": "meurig-braglas",
+        "worldPersonId": "person--haus-braglas--meurig-braglas",
+        "name": "Meurig Braglas",
+        "title": "Lediger Seitenzweig des Hauses Braglas",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1695",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-braglas/meurig-braglas-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-braglas",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Blieb unverheiratet und ohne Kinder.",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ]
+        }
+      },
+      {
+        "id": "geraint-braglas",
+        "worldPersonId": "person--haus-braglas--geraint-braglas",
+        "name": "Geraint Braglas",
+        "title": "Ältester Sohn Cadfan Braglas’",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1714",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-braglas/geraint-braglas-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-braglas",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "26 Jahre"
+        ],
+        "notes": "Unverheiratet und ohne Verlobung; führt die nächste Braglas-Generation an.",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ]
+        }
+      },
+      {
+        "id": "emyr-braglas",
+        "worldPersonId": "person--haus-braglas--emyr-braglas",
+        "name": "Emyr Braglas",
+        "title": "Jüngerer Sohn Cadfan Braglas’",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1723",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-braglas/emyr-braglas-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-braglas",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "17 Jahre"
+        ],
+        "notes": "Unverheiratet und ohne Verlobung.",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ]
+        }
+      },
+      {
+        "id": "nerys-braglas",
+        "worldPersonId": "person--haus-braglas--nerys-braglas",
+        "name": "Nerys Braglas",
+        "title": "Jüngste Tochter Cadfan Braglas’",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1731",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-braglas/nerys-braglas-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-braglas",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "9 Jahre"
+        ],
+        "notes": "Unverheiratet; ihre weitere Lebenslinie bleibt altersbedingt offen.",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ]
+        }
+      },
+      {
+        "id": "madoc-braglas",
+        "worldPersonId": "person--haus-braglas--madoc-braglas",
+        "name": "Madoc Braglas",
+        "title": "Sohn Bryn Braglas’ und Anwen Aelmors",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1719",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-braglas/madoc-braglas-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-braglas",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "21 Jahre"
+        ],
+        "notes": "Unverheiratet und ohne Verlobung.",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ]
+        }
+      },
+      {
+        "id": "iestyn-braglas",
+        "worldPersonId": "person--haus-braglas--iestyn-braglas",
+        "name": "Iestyn Braglas",
+        "title": "Jüngerer Sohn Bryn Braglas’ und Anwen Aelmors",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1728",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-braglas/iestyn-braglas-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-braglas",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "12 Jahre"
+        ],
+        "notes": "Unverheiratet; seine weitere Lebenslinie bleibt altersbedingt offen.",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          },
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ]
+        }
+      },
+      {
+        "id": "iwrban-braglas",
+        "worldPersonId": "person--haus-braglas--iwrban-braglas",
+        "name": "Iwrban Braglas",
+        "title": "Böttchermeister",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1669",
+        "death": "1729",
+        "portrait": "assets/images/portraits/haus-braglas/iwrban-braglas-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-braglas",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "oenban-braglas",
+        "worldPersonId": "person--haus-braglas--oenban-braglas",
+        "name": "Oenban Braglas",
+        "title": "Böttchermeister",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1695",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-braglas/oenban-braglas-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-braglas",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "thaleth-braglas",
+        "worldPersonId": "person--haus-braglas--thaleth-braglas",
+        "name": "Thaleth Braglas",
+        "title": "Meister für Fassreifen und Gebinde",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1698",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-braglas/thaleth-braglas-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-braglas",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "cyrin-braglas",
+        "worldPersonId": "person--haus-braglas--cyrin-braglas",
+        "name": "Cyrin Braglas",
+        "title": "Führt Warenbuch und Rohholzkauf",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1701",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-braglas/cyrin-braglas-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-braglas",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "avelena-braglas",
+        "worldPersonId": "person--haus-braglas--avelena-braglas",
+        "name": "Avelena Braglas",
+        "title": "Junge Böttcherin",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1721",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-braglas/avelena-braglas-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-braglas",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "iwra-braglas",
+        "worldPersonId": "person--haus-braglas--iwra-braglas",
+        "name": "Iwra Braglas",
+        "title": "Arbeitet an Fassreifen",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1723",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-braglas/iwra-braglas-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-braglas",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "thalae-braglas",
+        "worldPersonId": "person--haus-braglas--thalae-braglas",
+        "name": "Thalae Braglas",
+        "title": "Lernt Warenprüfung",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1727",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-braglas/thalae-braglas-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-braglas",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "janneth-braglas",
+        "worldPersonId": "person--haus-braglas--janneth-braglas",
+        "name": "Janneth Braglas",
+        "title": "Kind des Hauses",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1731",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-braglas/janneth-braglas-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-braglas",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "oenella-braglas",
+        "worldPersonId": "person--haus-braglas--oenella-braglas",
+        "name": "Oenella Braglas",
+        "title": "Jüngste Tochter des Zweigs",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1734",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-braglas/oenella-braglas-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-braglas",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "dyran-braglas",
+        "worldPersonId": "person--haus-braglas--dyran-braglas",
+        "name": "Dyran Braglas",
+        "title": "Kind des Hauses",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1733",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-braglas/dyran-braglas-v1.webp",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-braglas",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "extensions": {
+          "cenyrBranchDraft": "cenyr-family-branches-20261128",
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 5
+          }
+        }
+      },
+      {
+        "id": "partner-iwrban-braglas",
+        "worldPersonId": "person--haus-braglas--partner-iwrban-braglas",
+        "name": "Unbekannte Partnerin",
+        "title": "",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Herkunft und genaue Lebensdaten sind offen.",
+        "extensions": {
+          "preparedPlaceholder": true,
+          "portraitIntentionallyAbsent": true
+        }
+      },
+      {
+        "id": "partner-oenban-braglas",
+        "worldPersonId": "person--haus-braglas--partner-oenban-braglas",
+        "name": "Unbekannte Partnerin",
+        "title": "",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Herkunft und genaue Lebensdaten sind offen.",
+        "extensions": {
+          "preparedPlaceholder": true,
+          "portraitIntentionallyAbsent": true
+        }
+      },
+      {
+        "id": "partner-thaleth-braglas",
+        "worldPersonId": "person--haus-braglas--partner-thaleth-braglas",
+        "name": "Unbekannte Partnerin",
+        "title": "",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Herkunft und genaue Lebensdaten sind offen.",
+        "extensions": {
+          "preparedPlaceholder": true,
+          "portraitIntentionallyAbsent": true
+        }
+      },
+      {
+        "id": "partner-cyrin-braglas",
+        "worldPersonId": "person--haus-braglas--partner-cyrin-braglas",
+        "name": "Unbekannter Partner",
+        "title": "",
+        "sex": "male",
+        "status": "unknown",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Name, Herkunft und genaue Lebensdaten sind offen.",
+        "extensions": {
+          "preparedPlaceholder": true,
+          "portraitIntentionallyAbsent": true
+        }
+      }
+    ],
+    "partnerships": [
+      {
+        "id": "marriage-haus-braglas-founders",
+        "participantIds": [
+          "haus-braglas-gruender",
+          "haus-braglas-gruenderin"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "Gründerehe des Hauses.",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-ifor-morfydd-braglas",
+        "participantIds": [
+          "ifor-braglas",
+          "morfydd-spouse-braglas"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-elen-unknown-braglas",
+        "participantIds": [
+          "elen-braglas",
+          "unknown-spouse-elen-braglas"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-cadfan-tegwen-braglas",
+        "participantIds": [
+          "cadfan-braglas",
+          "tegwen-spouse-braglas"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-bryn-braglas-anwen-aelmor",
+        "participantIds": [
+          "bryn-braglas",
+          "anwen-aelmor"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-iwrban-braglas",
+        "participantIds": [
+          "iwrban-braglas",
+          "partner-iwrban-braglas"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "1695",
+        "end": "1729",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Verbindung im redaktionellen Arbeitsstammbaum.",
+        "extensions": {
+          "minimumAgeAtMarriage": 26
+        }
+      },
+      {
+        "id": "marriage-oenban-braglas",
+        "participantIds": [
+          "oenban-braglas",
+          "partner-oenban-braglas"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1721",
+        "end": "",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Verbindung im redaktionellen Arbeitsstammbaum.",
+        "extensions": {
+          "minimumAgeAtMarriage": 26,
+          "chartAlignChildGroupBelowParentPair": true
+        }
+      },
+      {
+        "id": "marriage-thaleth-braglas",
+        "participantIds": [
+          "thaleth-braglas",
+          "partner-thaleth-braglas"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1724",
+        "end": "",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Verbindung im redaktionellen Arbeitsstammbaum.",
+        "extensions": {
+          "minimumAgeAtMarriage": 26,
+          "chartAlignParentPairOverChildPersonId": "dyran-braglas"
+        }
+      },
+      {
+        "id": "marriage-cyrin-braglas",
+        "participantIds": [
+          "cyrin-braglas",
+          "partner-cyrin-braglas"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "1730",
+        "end": "",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Verbindung im redaktionellen Arbeitsstammbaum.",
+        "extensions": {
+          "minimumAgeAtMarriage": 26
+        }
+      }
+    ],
+    "parentages": [
+      {
+        "id": "parentage-ifor-braglas",
+        "childId": "ifor-braglas",
+        "parentIds": [
+          "haus-braglas-gruender",
+          "haus-braglas-gruenderin"
+        ],
+        "partnershipId": "marriage-haus-braglas-founders",
+        "type": "claimed",
+        "legitimacy": "unknown",
+        "certainty": "probable",
+        "visibility": "public",
+        "notes": "Nicht einzeln überlieferte Generationen verbinden das Gründerpaar mit Ifor und Elen.",
+        "extensions": {
+          "timeJumpId": "gap-braglas-to-1664",
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-elen-braglas",
+        "childId": "elen-braglas",
+        "parentIds": [
+          "haus-braglas-gruender",
+          "haus-braglas-gruenderin"
+        ],
+        "partnershipId": "marriage-haus-braglas-founders",
+        "type": "claimed",
+        "legitimacy": "unknown",
+        "certainty": "probable",
+        "visibility": "public",
+        "notes": "Nicht einzeln überlieferte Generationen verbinden das Gründerpaar mit Ifor und Elen.",
+        "extensions": {
+          "timeJumpId": "gap-braglas-to-1664",
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-cadfan-braglas",
+        "childId": "cadfan-braglas",
+        "parentIds": [
+          "ifor-braglas",
+          "morfydd-spouse-braglas"
+        ],
+        "partnershipId": "marriage-ifor-morfydd-braglas",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-bryn-braglas",
+        "childId": "bryn-braglas",
+        "parentIds": [
+          "ifor-braglas",
+          "morfydd-spouse-braglas"
+        ],
+        "partnershipId": "marriage-ifor-morfydd-braglas",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-meurig-braglas",
+        "childId": "meurig-braglas",
+        "parentIds": [
+          "ifor-braglas",
+          "morfydd-spouse-braglas"
+        ],
+        "partnershipId": "marriage-ifor-morfydd-braglas",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-geraint-braglas",
+        "childId": "geraint-braglas",
+        "parentIds": [
+          "cadfan-braglas",
+          "tegwen-spouse-braglas"
+        ],
+        "partnershipId": "marriage-cadfan-tegwen-braglas",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-emyr-braglas",
+        "childId": "emyr-braglas",
+        "parentIds": [
+          "cadfan-braglas",
+          "tegwen-spouse-braglas"
+        ],
+        "partnershipId": "marriage-cadfan-tegwen-braglas",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-nerys-braglas",
+        "childId": "nerys-braglas",
+        "parentIds": [
+          "cadfan-braglas",
+          "tegwen-spouse-braglas"
+        ],
+        "partnershipId": "marriage-cadfan-tegwen-braglas",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-madoc-braglas",
+        "childId": "madoc-braglas",
+        "parentIds": [
+          "bryn-braglas",
+          "anwen-aelmor"
+        ],
+        "partnershipId": "marriage-bryn-braglas-anwen-aelmor",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-iestyn-braglas",
+        "childId": "iestyn-braglas",
+        "parentIds": [
+          "bryn-braglas",
+          "anwen-aelmor"
+        ],
+        "partnershipId": "marriage-bryn-braglas-anwen-aelmor",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "parentage-iwrban-braglas",
+        "childId": "iwrban-braglas",
+        "parentIds": [
+          "haus-braglas-gruender",
+          "haus-braglas-gruenderin"
+        ],
+        "partnershipId": "marriage-haus-braglas-founders",
+        "type": "claimed",
+        "legitimacy": "unknown",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "Herkunft über den Zeitsprung.",
+        "extensions": {
+          "timeJumpId": "gap-braglas-to-1664"
+        }
+      },
+      {
+        "id": "parentage-oenban-braglas",
+        "childId": "oenban-braglas",
+        "parentIds": [
+          "iwrban-braglas",
+          "partner-iwrban-braglas"
+        ],
+        "partnershipId": "marriage-iwrban-braglas",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-thaleth-braglas",
+        "childId": "thaleth-braglas",
+        "parentIds": [
+          "iwrban-braglas",
+          "partner-iwrban-braglas"
+        ],
+        "partnershipId": "marriage-iwrban-braglas",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-cyrin-braglas",
+        "childId": "cyrin-braglas",
+        "parentIds": [
+          "iwrban-braglas",
+          "partner-iwrban-braglas"
+        ],
+        "partnershipId": "marriage-iwrban-braglas",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-avelena-braglas",
+        "childId": "avelena-braglas",
+        "parentIds": [
+          "oenban-braglas",
+          "partner-oenban-braglas"
+        ],
+        "partnershipId": "marriage-oenban-braglas",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-iwra-braglas",
+        "childId": "iwra-braglas",
+        "parentIds": [
+          "oenban-braglas",
+          "partner-oenban-braglas"
+        ],
+        "partnershipId": "marriage-oenban-braglas",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-thalae-braglas",
+        "childId": "thalae-braglas",
+        "parentIds": [
+          "oenban-braglas",
+          "partner-oenban-braglas"
+        ],
+        "partnershipId": "marriage-oenban-braglas",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-janneth-braglas",
+        "childId": "janneth-braglas",
+        "parentIds": [
+          "oenban-braglas",
+          "partner-oenban-braglas"
+        ],
+        "partnershipId": "marriage-oenban-braglas",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-oenella-braglas",
+        "childId": "oenella-braglas",
+        "parentIds": [
+          "oenban-braglas",
+          "partner-oenban-braglas"
+        ],
+        "partnershipId": "marriage-oenban-braglas",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-dyran-braglas",
+        "childId": "dyran-braglas",
+        "parentIds": [
+          "thaleth-braglas",
+          "partner-thaleth-braglas"
+        ],
+        "partnershipId": "marriage-thaleth-braglas",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "unknown",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      }
+    ],
+    "houses": [
+      {
+        "id": "house-braglas",
+        "name": "Haus Braglas",
+        "motto": "",
+        "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Braglas.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "house-aelmor",
+        "name": "Haus Aelmor",
+        "motto": "",
+        "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Aelmor.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "house-unbekannt-elen-braglas",
+        "name": "Unbekanntes Haus",
+        "motto": "",
+        "emblem": "",
+        "status": "active",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      }
+    ],
+    "cadetBranches": [
+      {
+        "id": "married-away-unknown-elen-braglas",
+        "name": "Unbekanntes Haus",
+        "subtitle": "Wegverheiratete Linie",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-elen-unknown-braglas",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-unbekannt-elen-braglas",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-unbekannt",
+        "notes": "Elen Braglas wurde an ein nicht überliefertes Haus verheiratet.",
+        "extensions": {
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "wegverheiratet-cyrin-braglas",
+        "name": "Unbekanntes Haus",
+        "subtitle": "Wegverheiratet",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-cyrin-braglas",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "iron",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-unbekannt",
+        "notes": "",
+        "extensions": {
+          "chartAlignBelowPartnership": true
+        }
+      }
+    ],
+    "timeJumps": [
+      {
+        "id": "gap-braglas-to-1664",
+        "parentPartnershipId": "marriage-haus-braglas-founders",
+        "sharedParentPartnershipIds": [],
+        "parentPersonId": "",
+        "childIds": [
+          "ifor-braglas",
+          "elen-braglas",
+          "iwrban-braglas"
+        ],
+        "years": 0,
+        "fromYear": "????",
+        "toYear": "1664",
+        "label": "Nicht einzeln überlieferte Generationen",
+        "notes": "Der Zeitsprung bleibt der alleinige absolute Generationentrenner unter dem Braglas-Wappen; Ifor und seine Schwester Elen folgen erst geschlossen dahinter.",
+        "extensions": {
+          "preparedPlaceholder": true,
+          "registryManagedFields": [
+            "parentPartnershipId",
+            "parentPersonId",
+            "childIds",
+            "fromYear",
+            "toYear",
+            "label",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 1,
+          "registryManagedFieldRevisions": {
+            "parentPartnershipId": 1,
+            "parentPersonId": 1,
+            "childIds": 4,
+            "fromYear": 1,
+            "toYear": 4,
+            "label": 4,
+            "notes": 1
+          },
+          "registryManagedFieldPreviousValues": {
+            "childIds": [
+              [
+                "ifor-braglas",
+                "elen-braglas"
+              ]
+            ],
+            "toYear": [
+              "1664"
+            ],
+            "label": [
+              "Die belegte Braglas-Linie setzt mit Ifor und Elen um 1664 wieder ein"
+            ]
+          }
+        }
+      }
+    ],
+    "lineage": {
+      "founderPartnershipId": "marriage-haus-braglas-founders",
+      "houseId": "house-braglas",
+      "crestSubtitle": "",
+      "crestEmblemScale": 0.86,
+      "crestFrame": "iron",
+      "crestFrameScale": 1,
+      "timeGap": {
+        "enabled": false,
+        "years": 0,
+        "fromYear": "",
+        "toYear": "",
+        "label": ""
+      },
+      "originHouse": {
+        "enabled": false,
+        "id": "lineage-origin-house",
+        "houseId": "",
+        "name": "Ursprungshaus",
+        "subtitle": "",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "childIds": [],
+        "targetFamilyId": "",
+        "notes": "",
+        "timeGap": {
+          "enabled": false,
+          "years": 0,
+          "fromYear": "",
+          "toYear": "",
+          "label": ""
+        }
+      }
+    },
+    "presentation": {
+      "relationshipColors": {
+        "marriage": "#326c4a",
+        "engagement": "#b88b37",
+        "union": "#8e2724",
+        "affair": "#704485",
+        "concubinage": "#704485",
+        "political": "#9d7d48",
+        "forced": "#c7a974",
+        "biological": "#8e2724",
+        "adoptive": "#2f75a8",
+        "foster": "#2f75a8",
+        "step": "#7eb4d7",
+        "magical": "#704485",
+        "claimed": "#62615e"
+      }
+    },
+    "view": {
+      "focusPersonId": "haus-braglas-gruender",
+      "orientation": "vertical",
+      "ancestorDepth": 20,
+      "descendantDepth": 20,
+      "limitGenerations": false,
+      "showSiblings": true
+    },
+    "extensions": {
+      "blankFamily": false,
+      "preparedTimeJump": true,
+      "pendingDescendantReview": false,
+      "sourceRevision": 6,
+      "registryManagedViewFields": [
+        "focusPersonId",
+        "limitGenerations"
+      ],
+      "sourceNote": "Neben Ifors Zweig führt eine Böttcherlinie über seinen Bruder Iwrban weiter. Cadfan führt die Hauptlinie über Geraint, Emyr und Nerys fort; Bryn und die aus Haus Aelmor eingeheiratete Anwen haben Madoc und Iestyn. Alle jungen Sprösslinge sind im Jahr 1740 zwischen neun und sechsundzwanzig Jahre alt und unverheiratet. Meurig ist ein lediger, kinderloser Seitenzweig. Elen führt als wegverheiratete Großtante zu einem unbekannten Haus. Iwrbans Sohn Oenban und seine fünf Töchter bilden einen eigenen Böttcherhaushalt. Thaleth arbeitet an Reifung und Gebinden.",
+      "registryManagedDocumentFieldRevisions": {
+        "description": 4
+      },
+      "registryManagedHouseProfileFieldRevisions": {},
+      "registryManagedExtensionFieldRevisions": {
+        "sourceNote": 4
+      },
+      "registryManagedViewFieldRevisions": {
+        "focusPersonId": 1,
+        "limitGenerations": 1
+      },
+      "registryManagedLineageFieldRevisions": {},
+      "registryManagedEntitySourceRevision": 1,
+      "houseBiographyModule": {
+        "schema": "aleria.house-module",
+        "schemaVersion": 1,
+        "pageTitle": "Haus Braglas",
+        "housePage": true,
+        "image": "../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Braglas/assets/hausfigur-2026-10-24.png",
+        "imageWidth": 38,
+        "imageSquare": false,
+        "imageTall": true,
+        "description": "Wohlhabendes Gwynthorer Böttcherhaus. Die Braglas fertigen Fässer und andere Transportgebinde für Handel und Lagerhaltung.",
+        "quote": "",
+        "quoteBy": "",
+        "commentSequence": [],
+        "stats": [
+          [
+            "Voller Name",
+            "Haus Braglas"
+          ],
+          [
+            "Rang",
+            "Bürgerlich"
+          ],
+          [
+            "Stammsitz",
+            "Gwynthor"
+          ],
+          [
+            "Grafschaft",
+            "Celtigerns Wacht"
+          ],
+          [
+            "Oberhaupt",
+            "Ifor Braglas"
+          ],
+          [
+            "Lehnsherr",
+            "Haus Draig"
+          ]
+        ],
+        "house": {
+          "crestImage": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Braglas.png",
+          "sideWidth": 100,
+          "connectionPortraitHeight": 80,
+          "connectionTextOffset": 0,
+          "biographyTitle": "Über das Haus",
+          "biographyText": "Wohlhabendes Gwynthorer Böttcherhaus. Die Braglas fertigen Fässer und andere Transportgebinde für Handel und Lagerhaltung.",
+          "abilitiesTitle": "Einfluss und Aufgaben",
+          "abilities": [],
+          "historyTitle": "Geschichte",
+          "historyText": "Die wohlhabenden Braglas fertigen Fässer und andere Transportgebinde. Neben Ifors Linie arbeitet die Familie seines Bruders Iwrban in der Böttcherei. Oenban führt den Haushalt mit fünf Töchtern. Thaleth betreut Reifung und Gebinde.",
+          "worksTitle": "Prägende Ereignisse",
+          "works": [],
+          "extraSections": [
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Werte und Stellung",
+              "text": "Wohlhabendes Gwynthorer Böttcherhaus. Die Braglas fertigen Fässer und andere Transportgebinde für Handel und Lagerhaltung."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Besitz und Lebensgrundlage",
+              "text": "Wohlhabendes Gwynthorer Böttcherhaus. Die Braglas fertigen Fässer und andere Transportgebinde für Handel und Lagerhaltung."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Verbindungen",
+              "text": "Die Ehe Bryns mit Anwen begründet die bekannte Verbindung zum Bürgerhaus Aelmor."
+            }
+          ],
+          "triviaTitle": "Besonderheiten",
+          "trivia": [],
+          "quotesTitle": "Hausmotto",
+          "quotes": [],
+          "connectionsTitle": "Verbündete und Kadettenhäuser",
+          "connections": [
+            {
+              "name": "Haus Draig",
+              "detail": "Lehnsherr",
+              "image": "../Stammbäume/assets/images/houses/Llamreis Ankunft/haus-draig.png",
+              "imageFormat": "square"
+            }
+          ],
+          "documentsTitle": "Mehr über das Haus",
+          "documents": [
+            {
+              "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Braglas.png",
+              "title": "Haus Braglas · vollständige Hausseite",
+              "text": "Familiengeschichte, Lebensgrundlage und verlinkte Angehörige.",
+              "link": "../Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-braglas"
+            }
+          ],
+          "footer": ""
+        }
+      },
+      "authoredOn": "2026-11-28",
+      "registryManagedExtensionFields": [
+        "sourceNote"
+      ],
+      "registryManagedDocumentFields": [
+        "description"
+      ],
+      "marriagePortraitInventory": "assets/data/source-inventories/marriage-portraits-20261201.json"
+    }
+  }
+}

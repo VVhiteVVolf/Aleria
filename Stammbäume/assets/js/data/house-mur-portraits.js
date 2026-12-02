@@ -1,8 +1,35 @@
-// Unveränderte Porträts aus der gelieferten Familienübersicht.
+// Porträts der gelieferten Personen und der benannten Blutsverwandten.
 const root = 'assets/images/portraits/haus-mur';
 
 export const MUR_PORTRAITS = Object.freeze({
   'gwaywddur-mur': `${root}/gwaywddur-mur.jpeg`,
   'tarian-mur': `${root}/tarian-mur.jpeg`,
-  'rhydwyn-mur': `${root}/rhydwyn-mur.jpeg`
+  'rhydwyn-mur': `${root}/rhydwyn-mur.jpeg`,
+
+  'planung-mur-alte-schwester': `${root}/gwenena-mur-v1.webp`,
+  'planung-mur-wachtmeister': `${root}/gwaedyr-mur-v1.webp`,
+  'planung-mur-alter-bruder': `${root}/neddric-mur-v1.webp`,
+  'planung-mur-gwaywddurs-vater': `${root}/rhydar-mur-v1.webp`,
+  'planung-mur-schwester-des-vaters': `${root}/saireth-mur-v1.webp`,
+  'planung-mur-juengerer-onkel': `${root}/brenor-mur-v1.webp`,
+  'planung-mur-sohn-des-alten-bruders': `${root}/lleuric-mur-v1.webp`,
+  'planung-mur-gwaywddurs-schwester': `${root}/kyrella-mur-v1.webp`,
+  'planung-mur-gwaywddurs-bruder': `${root}/maelan-mur-v1.webp`,
+  'planung-mur-erstes-kind-des-onkels': `${root}/thalar-mur-v1.webp`,
+  'planung-mur-zweites-kind-des-onkels': `${root}/abaelric-mur-v1.webp`,
+  'planung-mur-gefallener-der-nebenlinie': `${root}/dyren-mur-v1.webp`,
+  'planung-mur-schwester-der-nebenlinie': `${root}/uffyrwen-mur-v1.webp`,
+  'planung-mur-tarians-gefallener-bruder': `${root}/helwyn-mur-v1.webp`,
+  'planung-mur-tarians-schwester': `${root}/cyria-mur-v1.webp`,
+  'planung-mur-tarians-juengerer-bruder': `${root}/firor-mur-v1.webp`,
+  'planung-mur-nichte-der-hauptlinie': `${root}/nerin-mur-v1.webp`,
+  'planung-mur-neffe-der-hauptlinie': `${root}/oenian-mur-v1.webp`,
+  'planung-mur-juengere-nichte': `${root}/jannae-mur-v1.webp`,
+  'planung-mur-waise-der-nebenlinie': `${root}/ellwen-mur-v1.webp`,
+  'planung-mur-sohn-des-ersten-vetters': `${root}/kyrian-mur-v1.webp`,
+  'planung-mur-tochter-des-zweiten-vetters': `${root}/perdys-mur-v1.webp`,
+  'planung-mur-kind-des-ersten-vetterssohns': `${root}/uwchan-mur-v1.webp`,
+  'planung-mur-tarians-aeltere-tochter': `${root}/gwenae-mur-v1.webp`,
+  'planung-mur-tarians-zweiter-sohn': `${root}/gwaedban-mur-v1.webp`,
+  'planung-mur-tarians-juengere-tochter': `${root}/kyrwen-mur-v1.webp`,
 });

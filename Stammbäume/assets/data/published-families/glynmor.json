@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "familyId": "glynmor",
-  "revision": 3,
-  "updatedAt": "2026-11-23T23:54:24.182Z",
+  "revision": 4,
+  "updatedAt": "2026-12-02T04:28:03.358Z",
   "family": {
     "schema": "aleria.family-tree",
     "schemaVersion": 1,
@@ -39,7 +39,7 @@
         "status": "alive",
         "birth": "",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-glynmor/glynmor-gruender-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-glynmor",
         "familyRole": "core",
@@ -48,7 +48,25 @@
           "Gründerfamilie"
         ],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "portrait"
+          ],
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "Unbekannter Gründer"
+            ]
+          },
+          "registryManagedFieldRevisions": {
+            "name": 3,
+            "portrait": 4
+          },
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 4
+          }
+        }
       },
       {
         "id": "glynmor-gruenderin",
@@ -68,7 +86,20 @@
           "Gründerfamilie"
         ],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "Unbekannte Gründerin"
+            ]
+          },
+          "registryManagedFieldRevisions": {
+            "name": 3
+          },
+          "registryManagedSourceRevision": 2
+        }
       },
       {
         "id": "person-c8d56880",
@@ -191,6 +222,10 @@
                 }
               ]
             }
+          },
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 2
           }
         }
       },
@@ -203,7 +238,7 @@
         "status": "dead",
         "birth": "1670",
         "death": "1732",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-glynmor/person-e9652261-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-glynmor",
         "familyRole": "core",
@@ -291,6 +326,16 @@
                 }
               ]
             }
+          },
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 4
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 4
           }
         }
       },
@@ -388,6 +433,10 @@
                 }
               ]
             }
+          },
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 2
           }
         }
       },
@@ -407,7 +456,20 @@
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFieldRevisions": {
+            "name": 3
+          },
+          "registryManagedSourceRevision": 2
+        }
       },
       {
         "id": "person-3ccbd57f",
@@ -418,7 +480,7 @@
         "status": "alive",
         "birth": "1685",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-glynmor/person-3ccbd57f-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-glynmor",
         "familyRole": "core",
@@ -509,6 +571,16 @@
                 }
               ]
             }
+          },
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 4
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 4
           }
         }
       },
@@ -635,6 +707,10 @@
                 }
               ]
             }
+          },
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 2
           }
         }
       },
@@ -647,7 +723,7 @@
         "status": "alive",
         "birth": "1695",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-glynmor/person-62ba96a8-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-glynmor",
         "familyRole": "core",
@@ -717,6 +793,16 @@
                 }
               ]
             }
+          },
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 4
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 4
           }
         }
       },
@@ -729,7 +815,7 @@
         "status": "alive",
         "birth": "1696",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-glynmor/person-587736d0-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-glynmor",
         "familyRole": "core",
@@ -813,6 +899,16 @@
                 }
               ]
             }
+          },
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 4
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 4
           }
         }
       },
@@ -825,7 +921,7 @@
         "status": "alive",
         "birth": "1700",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-glynmor/person-a8c037f7-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-glynmor",
         "familyRole": "core",
@@ -895,6 +991,16 @@
                 }
               ]
             }
+          },
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 4
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 4
           }
         }
       },
@@ -914,7 +1020,20 @@
         "lineageRole": "mainline",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFieldRevisions": {
+            "name": 3
+          },
+          "registryManagedSourceRevision": 2
+        }
       },
       {
         "id": "person-80f3a0c9",
@@ -932,7 +1051,20 @@
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFieldRevisions": {
+            "name": 3
+          },
+          "registryManagedSourceRevision": 2
+        }
       },
       {
         "id": "person-d313049f",
@@ -950,7 +1082,20 @@
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFieldRevisions": {
+            "name": 3
+          },
+          "registryManagedSourceRevision": 2
+        }
       },
       {
         "id": "person-8f77786a",
@@ -968,7 +1113,20 @@
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFieldRevisions": {
+            "name": 3
+          },
+          "registryManagedSourceRevision": 2
+        }
       },
       {
         "id": "person-64064dfd",
@@ -1079,6 +1237,10 @@
                 }
               ]
             }
+          },
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 2
           }
         }
       },
@@ -1191,6 +1353,10 @@
                 }
               ]
             }
+          },
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 2
           }
         }
       },
@@ -1274,6 +1440,10 @@
                 }
               ]
             }
+          },
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 2
           }
         }
       },
@@ -1487,6 +1657,10 @@
               "crestImage": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Glynmor/glynmor-wappen-v1.png"
             },
             "pageTitle": "Meera Glynmor"
+          },
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 2
           }
         }
       },
@@ -1570,6 +1744,10 @@
                 }
               ]
             }
+          },
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 2
           }
         }
       },
@@ -1582,7 +1760,7 @@
         "status": "alive",
         "birth": "",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-glynmor/person-0b1973c0-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-glynmor",
         "familyRole": "core",
@@ -1662,6 +1840,16 @@
                 }
               ]
             }
+          },
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 4
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 4
           }
         }
       },
@@ -1674,7 +1862,7 @@
         "status": "alive",
         "birth": "",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-glynmor/person-6acfc5a4-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-glynmor",
         "familyRole": "core",
@@ -1747,6 +1935,16 @@
                 }
               ]
             }
+          },
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 4
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 4
           }
         }
       },
@@ -1759,7 +1957,7 @@
         "status": "alive",
         "birth": "",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-glynmor/person-317d5918-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-glynmor",
         "familyRole": "core",
@@ -1825,6 +2023,16 @@
                 }
               ]
             }
+          },
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 4
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 4
           }
         }
       },
@@ -1844,7 +2052,20 @@
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFieldRevisions": {
+            "name": 3
+          },
+          "registryManagedSourceRevision": 2
+        }
       },
       {
         "id": "person-fd713153",
@@ -1855,7 +2076,7 @@
         "status": "alive",
         "birth": "",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-glynmor/person-fd713153-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-glynmor",
         "familyRole": "core",
@@ -1914,6 +2135,16 @@
                 }
               ]
             }
+          },
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 4
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 4
           }
         }
       },
@@ -1926,7 +2157,7 @@
         "status": "alive",
         "birth": "",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-glynmor/person-0040586f-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-glynmor",
         "familyRole": "core",
@@ -1985,6 +2216,16 @@
                 }
               ]
             }
+          },
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 4
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 4
           }
         }
       },
@@ -2004,7 +2245,20 @@
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFieldRevisions": {
+            "name": 3
+          },
+          "registryManagedSourceRevision": 2
+        }
       },
       {
         "id": "person-c0b38f3f",
@@ -2022,7 +2276,20 @@
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFieldRevisions": {
+            "name": 3
+          },
+          "registryManagedSourceRevision": 2
+        }
       },
       {
         "id": "person-9176e0d0",
@@ -2033,14 +2300,32 @@
         "status": "alive",
         "birth": "",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-glynmor/person-9176e0d0-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-glynmor",
         "familyRole": "core",
         "lineageRole": "mainline",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "portrait"
+          ],
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFieldRevisions": {
+            "name": 3,
+            "portrait": 4
+          },
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 4
+          }
+        }
       },
       {
         "id": "person-f8371211",
@@ -2129,6 +2414,10 @@
                 }
               ]
             }
+          },
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 2
           }
         }
       },
@@ -2212,6 +2501,10 @@
                 }
               ]
             }
+          },
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 2
           }
         }
       },
@@ -2295,6 +2588,10 @@
                 }
               ]
             }
+          },
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "portrait": 2
           }
         }
       },
@@ -2307,14 +2604,32 @@
         "status": "alive",
         "birth": "",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-glynmor/person-0289ab3e-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-glynmor",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "portrait"
+          ],
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFieldRevisions": {
+            "name": 3,
+            "portrait": 4
+          },
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 4
+          }
+        }
       },
       {
         "id": "person-e2cc718f",
@@ -2325,14 +2640,32 @@
         "status": "alive",
         "birth": "",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-glynmor/person-e2cc718f-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-glynmor",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "portrait"
+          ],
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFieldRevisions": {
+            "name": 3,
+            "portrait": 4
+          },
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldFillOnlyRevisions": {
+            "portrait": 4
+          }
+        }
       }
     ],
     "partnerships": [
@@ -2351,7 +2684,9 @@
         "notes": "Gründerehe des Hauses.",
         "extensions": {
           "chartAlignParentPairOverChildPersonId": "person-e9652261",
-          "chartAutomaticSingleChildAlignment": true
+          "chartAutomaticSingleChildAlignment": true,
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
         }
       },
       {
@@ -2367,7 +2702,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "partnership-a99a2fa6",
@@ -2390,6 +2728,10 @@
             "status": [
               "active"
             ]
+          },
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "status": 2
           }
         }
       },
@@ -2406,7 +2748,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "partnership-ee08986a",
@@ -2421,7 +2766,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "partnership-eceff819",
@@ -2436,7 +2784,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "partnership-a9159be0",
@@ -2451,7 +2802,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "partnership-2ae7dbeb",
@@ -2466,7 +2820,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "partnership-5664a018",
@@ -2481,7 +2838,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "partnership-4ecc8e54",
@@ -2498,7 +2858,9 @@
         "notes": "",
         "extensions": {
           "chartAlignParentPairOverChildPersonId": "person-9176e0d0",
-          "chartAutomaticSingleChildAlignment": true
+          "chartAutomaticSingleChildAlignment": true,
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
         }
       },
       {
@@ -2514,7 +2876,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "partnership-1f5c9ebc",
@@ -2529,7 +2894,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       }
     ],
     "parentages": [
@@ -2548,7 +2916,9 @@
         "notes": "Nach einem Zeitsprung wieder belegte Linie.",
         "extensions": {
           "timeJumpId": "time-jump-507dea4e",
-          "timeJumpCreated": true
+          "timeJumpCreated": true,
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
         }
       },
       {
@@ -2564,7 +2934,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "parentage-6e8075eb",
@@ -2579,7 +2952,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "parentage-743feebc",
@@ -2594,7 +2970,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "parentage-3f847e5c",
@@ -2609,7 +2988,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "parentage-5a126ab0",
@@ -2624,7 +3006,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "parentage-98a21ac6",
@@ -2639,7 +3024,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "parentage-7af868b1",
@@ -2654,7 +3042,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "parentage-215db6c3",
@@ -2669,7 +3060,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "parentage-aac2177d",
@@ -2684,7 +3078,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "parentage-46d16b49",
@@ -2699,7 +3096,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "parentage-8223fa27",
@@ -2714,7 +3114,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "parentage-a7feb0cc",
@@ -2729,7 +3132,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "parentage-75f98954",
@@ -2744,7 +3150,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "parentage-e652a89f",
@@ -2759,7 +3168,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "parentage-399a2732",
@@ -2774,7 +3186,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "parentage-731a3fc0",
@@ -2789,7 +3204,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "parentage-a2f6f689",
@@ -2804,7 +3222,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "parentage-d1978828",
@@ -2819,7 +3240,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "parentage-f4b272ac",
@@ -2834,7 +3258,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       },
       {
         "id": "parentage-12c27768",
@@ -2849,7 +3276,10 @@
         "certainty": "confirmed",
         "visibility": "public",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       }
     ],
     "houses": [
@@ -2867,6 +3297,10 @@
             "emblem": [
               "https://i.imgur.com/NrT4I6V.jpeg"
             ]
+          },
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "emblem": 2
           }
         }
       }
@@ -2886,7 +3320,10 @@
         "toYear": "",
         "label": "",
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
       }
     ],
     "lineage": {
@@ -2971,7 +3408,7 @@
         "specialTraits": ""
       },
       "blankFamily": false,
-      "sourceRevision": 3,
+      "sourceRevision": 4,
       "registryManagedEntitySourceRevision": 2,
       "registryManagedDocumentFields": [
         "title",
@@ -2990,31 +3427,34 @@
       "registryManagedExtensionFields": [
         "registry",
         "generatorProfile",
-        "sourceNote"
+        "sourceNote",
+        "glynmorPortraitInventory"
       ],
       "sourceNote": "Tudurs Herkunft führt über eine Überlieferungslücke. Iestyns Ehe ist mit seinem belegten Tod 1732 als verwitwet geführt. Haus Draig ist im Hausprofil als Lehnsherr genannt, Haus Wyrm ist Auftraggeber und Diensthaus.",
       "sourceInventory": "assets/data/source-inventories/glynmor-20261122/manifest.json",
       "registryManagedDocumentFieldRevisions": {
-        "title": 2,
-        "description": 2,
-        "emblem": 2
+        "title": 3,
+        "description": 3,
+        "emblem": 3
       },
       "registryManagedHouseProfileFieldRevisions": {
-        "seat": 2,
-        "barony": 2,
-        "county": 2,
-        "kingdom": 2,
-        "liegeHouseId": 2,
-        "liegeHouseName": 2,
-        "regionEmblems": 2
+        "seat": 3,
+        "barony": 3,
+        "county": 3,
+        "kingdom": 3,
+        "liegeHouseId": 3,
+        "liegeHouseName": 3,
+        "regionEmblems": 3
       },
       "registryManagedExtensionFieldRevisions": {
-        "registry": 2,
-        "generatorProfile": 2,
-        "sourceNote": 2
+        "registry": 3,
+        "generatorProfile": 3,
+        "sourceNote": 3,
+        "glynmorPortraitInventory": 4
       },
       "registryManagedViewFieldRevisions": {},
       "registryManagedLineageFieldRevisions": {},
+      "glynmorPortraitInventory": "glynmor-family-portraits-20261202",
       "houseBiographyModule": {
         "schema": "aleria.house-module",
         "schemaVersion": 1,
@@ -3123,8 +3563,8 @@
       },
       "registryTombstones": {},
       "registryUpgrade": {
-        "fromRevision": 0,
-        "toRevision": 2
+        "fromRevision": 3,
+        "toRevision": 4
       }
     }
   }

@@ -71,6 +71,7 @@ import { HOUSE_SELFAEN_FAMILY } from './house-selfaen-family.js';
 import { GWYNTHOR_SMALL_HOUSEHOLD_FAMILIES } from './gwynthor-small-households.js';
 import { CELTIGERNS_WACHT_SERVICE_FAMILIES } from './celtigerns-wacht-families/family-records.js';
 import { HOUSE_GWLANNOR_BRANCH_BASE, withCenyrFamilyBranches } from './cenyr-family-branches/expansion.js';
+import { withMarriageCounterpartPortraits } from './marriage-counterpart-portraits.js';
 import { GWYNTHOR_ERBSTREIT_FAMILIES } from './gwynthor-erbstreit/family-records.js';
 import { GWYNTHOR_FLEISCHSAMMLER_FAMILIES } from './gwynthor-fleischsammler/family-records.js';
 import { GWENITHEN_FAMILY } from './caer-ysgellfor/gwenithen-family.js';
@@ -172,6 +173,7 @@ function familyRecord({ id, title, family, type = 'dynasty', listing = 'listed',
   const previousPlacement = withAcceptedRealmPlacement(withReviewedAlbicPlacement(previousMetadata));
   metadataProvenance[id] = sourceMetadataProvenance(previousPlacement, family);
   family = withCenyrFamilyBranches(family);
+  family = withMarriageCounterpartPortraits(family);
   const folderPath = Object.freeze(createFolderPathFromHouseProfile(family.document.houseProfile));
   const additionalPlacements = additionalPlacementsFor(family, territorialPlacements);
   return Object.freeze({

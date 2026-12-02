@@ -1,0 +1,4486 @@
+{
+  "schemaVersion": 1,
+  "familyId": "haus-feuerherz",
+  "revision": 1,
+  "updatedAt": "2026-12-02T04:28:03.358Z",
+  "family": {
+    "schema": "aleria.family-tree",
+    "schemaVersion": 1,
+    "document": {
+      "id": "haus-feuerherz",
+      "title": "Clan Feuerherz",
+      "motto": "",
+      "description": "Hesirenclan aus Moortal und Kadettenlinie des erloschenen Hjerte-Clans. Die Feuerherzen gelten als impulsiv, tapfer und unerschütterlich ehrlich. Sie bevorzugen offene Konfrontation, verachten List und betrachten sich als die wahren Erben der Hjerte.",
+      "emblem": "assets/images/houses/Aldrimar/Kraehenmoor/clan-feuerherz.png",
+      "houseProfile": {
+        "rankId": "hesire",
+        "seat": "Moortal",
+        "barony": "Jarltümliche Herrschaft von Nebelmoor",
+        "county": "Krähenmoor",
+        "kingdom": "Aldrimar",
+        "secondarySeats": [],
+        "liegeHouseId": "house-varangr",
+        "liegeHouseName": "Clan Varangr",
+        "regionEmblems": {
+          "seat": "assets/images/regions/aldrimar-stadt.png",
+          "barony": "assets/images/regions/aldrimar-kraehenmoor-nebelmoor.png",
+          "county": "assets/images/regions/aldrimar-kraehenmoor.png",
+          "kingdom": "assets/images/regions/aldrimar.png"
+        }
+      }
+    },
+    "persons": [
+      {
+        "id": "fjalmar-hjerte",
+        "worldPersonId": "person--haus-hjerte--fjalmar-hjerte",
+        "name": "Fjalmar Hjerte",
+        "title": "Hjerte-Spross · Begründer und erster Hesir des Clans Feuerherz",
+        "sex": "male",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "assets/images/portraits/haus-hjerte/fjalmar-hjerte.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-hjerte",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [
+          "Gründer",
+          "Kadettenhausgründer"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "volga",
+        "worldPersonId": "person--family-tree--volga",
+        "name": "Volga",
+        "title": "Mitbegründerin des Clans Feuerherz",
+        "sex": "female",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [
+          "Gründerin"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "norbjorn-feuerherz",
+        "worldPersonId": "person--haus-feuerherz--norbjorn-feuerherz",
+        "name": "Norbjorn Feuerherz",
+        "title": "Hesir des Clans Feuerherz bis 1614",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1562",
+        "death": "1614",
+        "portrait": "assets/images/portraits/haus-feuerherz/norbjorn-feuerherz.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-feuerherz",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "grimny",
+        "worldPersonId": "person--family-tree--grimny",
+        "name": "Grimny",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Die Quelle nennt widersprüchlich 1685 als Geburtsjahr, obwohl ihre Kinder 1585 und 1587 geboren wurden.",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "sverin-feuerherz",
+        "worldPersonId": "person--haus-feuerherz--sverin-feuerherz",
+        "name": "Sverin Feuerherz",
+        "title": "Hesir des Clans Feuerherz von 1614 bis 1652",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1585",
+        "death": "1652",
+        "portrait": "assets/images/portraits/haus-feuerherz/sverin-feuerherz.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-feuerherz",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "alfrun-feuerherz",
+        "worldPersonId": "person--haus-feuerherz--alfrun-feuerherz",
+        "name": "Alfrun Feuerherz",
+        "title": "Wegverheiratet an Clan Leite",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1587",
+        "death": "1654",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-feuerherz",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 4,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "fjorga",
+        "worldPersonId": "person--family-tree--fjorga",
+        "name": "Fjorga",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "oran-leite",
+        "worldPersonId": "person--haus-leite--oran-leite",
+        "name": "Oran Leite",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1580",
+        "death": "1639",
+        "portrait": "assets/images/portraits/haus-feuerherz/oran-leite.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-dal-leite",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 4,
+            "death": 4,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 4,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "drengur-feuerherz",
+        "worldPersonId": "person--haus-feuerherz--drengur-feuerherz",
+        "name": "Drengur Feuerherz",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1610",
+        "death": "1641",
+        "portrait": "assets/images/portraits/haus-varangr/drengur-feuerherz.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-feuerherz",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "ingunn-1614-feuerherz",
+        "worldPersonId": "person--haus-feuerherz--ingunn-1614-feuerherz",
+        "name": "Ingunn Feuerherz",
+        "title": "Wegverheiratet an Clan Nachtjäger",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1614",
+        "death": "1651",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-feuerherz",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 6,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "haraldur-feuerherz",
+        "worldPersonId": "person--haus-feuerherz--haraldur-feuerherz",
+        "name": "Haraldur Feuerherz",
+        "title": "Hesir des Clans Feuerherz von 1652 bis 1671",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1620",
+        "death": "1671",
+        "portrait": "assets/images/portraits/haus-kummerherz/haraldur-feuerherz.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-feuerherz",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "ingunn-1611-feuerherz",
+        "worldPersonId": "person--haus-feuerherz--ingunn-1611-feuerherz",
+        "name": "Ingunn Feuerherz",
+        "title": "Wegverheiratet an Clan Ragnulf",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1611",
+        "death": "1685",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-feuerherz",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "isbjorg-feuerherz",
+        "worldPersonId": "person--haus-feuerherz--isbjorg-feuerherz",
+        "name": "Isbjörg Feuerherz",
+        "title": "Wegverheiratet an Clan Schmetterschild",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1606",
+        "death": "1700",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-feuerherz",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "vanadis-varangr",
+        "worldPersonId": "person--haus-varangr--vanadis-varangr",
+        "name": "Vanadis Varangr",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1609",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-varangr",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 7,
+            "birth": 2,
+            "death": 7,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "sturlaugr-nachtjaeger",
+        "worldPersonId": "person--haus-nachtjaeger--sturlaugr-nachtjaeger",
+        "name": "Sturlaugr Nachtjäger",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1611",
+        "death": "1652",
+        "portrait": "assets/images/portraits/haus-nachtjaeger/sturlaugr-nachtjaeger.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-nachtjaeger",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 6,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "johild-kummerherz",
+        "worldPersonId": "person--haus-kummerherz--johild-kummerherz",
+        "name": "Johild Kummerherz",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1620",
+        "death": "1704",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-kummerherz",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "ketill-ragnulf",
+        "worldPersonId": "person--haus-ragnulf--ketill-ragnulf",
+        "name": "Ketill Ragnulf",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1608",
+        "death": "1645",
+        "portrait": "assets/images/portraits/haus-feuerherz/ketill-ragnulf.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-ragnulf",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "sighvat-schmetterschild",
+        "worldPersonId": "person--haus-schmetterschild--sighvat-schmetterschild",
+        "name": "Sighvat Schmetterschild",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1600",
+        "death": "1683",
+        "portrait": "assets/images/portraits/haus-schmetterschild/sighvat-schmetterschild.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-schmetterschild",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Die Feuerherz-Quelle nennt 1653 als Todesjahr; die ausgearbeitete Schmetterschild-Gegenakte führt 1683.",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "asbjorn-feuerherz",
+        "worldPersonId": "person--haus-feuerherz--asbjorn-feuerherz",
+        "name": "Asbjörn Feuerherz",
+        "title": "Hesir des Clans Feuerherz von 1671 bis 1689",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1630",
+        "death": "1689",
+        "portrait": "assets/images/portraits/haus-silberblut/asbjorn-feuerherz.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-feuerherz",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "hildrun-feuerherz",
+        "worldPersonId": "person--haus-feuerherz--hildrun-feuerherz",
+        "name": "Hildrun Feuerherz",
+        "title": "Wegverheiratet an Clan Schattenherz",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1630",
+        "death": "1679",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-feuerherz",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "dagur-feuerherz",
+        "worldPersonId": "person--haus-feuerherz--dagur-feuerherz",
+        "name": "Dagur Feuerherz",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1638",
+        "death": "1720",
+        "portrait": "assets/images/portraits/haus-feuerherz/dagur-feuerherz.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-feuerherz",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "vanadis-silberblut",
+        "worldPersonId": "person--haus-silberblut--vanadis-silberblut",
+        "name": "Vanadis Silberblut",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1633",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-silberblut",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "iokul-schattenherz",
+        "worldPersonId": "person--haus-schattenherz--iokul-schattenherz",
+        "name": "Iokul Schattenherz",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1626",
+        "death": "1681",
+        "portrait": "assets/images/portraits/haus-schattenherz/iokul-schattenherz.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-schattenherz",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "siglind",
+        "worldPersonId": "person--family-tree--siglind",
+        "name": "Siglind",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "borkur-feuerherz",
+        "worldPersonId": "person--haus-feuerherz--borkur-feuerherz",
+        "name": "Börkur Feuerherz",
+        "title": "Hesir des Clans Feuerherz von 1689 bis 1709",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1650",
+        "death": "1709",
+        "portrait": "assets/images/portraits/haus-feuerherz/borkur-feuerherz.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-feuerherz",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "halvar-feuerherz",
+        "worldPersonId": "person--haus-feuerherz--halvar-feuerherz",
+        "name": "Halvar Feuerherz",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1658",
+        "death": "1720",
+        "portrait": "assets/images/portraits/haus-schwarzblut/halvar-feuerherz.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-feuerherz",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "runa-goldglanz",
+        "worldPersonId": "person--haus-goldglanz--runa-goldglanz",
+        "name": "Runa Goldglanz",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1648",
+        "death": "1707",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-goldglanz",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "wjardis-schwarzblut",
+        "worldPersonId": "person--haus-schwarzblut--wjardis-schwarzblut",
+        "name": "Wjardis Schwarzblut",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1654",
+        "death": "1719",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-schwarzblut",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "lythar-feuerherz",
+        "worldPersonId": "person--haus-feuerherz--lythar-feuerherz",
+        "name": "Lythar Feuerherz",
+        "title": "Hesir des Clans Feuerherz seit 1709",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1670",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-blutstahl/lythar-feuerherz.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-feuerherz",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "jodis-feuerherz",
+        "worldPersonId": "person--haus-feuerherz--jodis-feuerherz",
+        "name": "Jödis Feuerherz",
+        "title": "Wegverheiratet an Clan Goldglanz",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1674",
+        "death": "1734",
+        "portrait": "assets/images/portraits/haus-feuerherz/jodis-feuerherz.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-feuerherz",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "palsson-feuerherz",
+        "worldPersonId": "person--haus-feuerherz--palsson-feuerherz",
+        "name": "Palsson Feuerherz",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1677",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-feuerherz/palsson-feuerherz.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-feuerherz",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "leifdis-feuerherz",
+        "worldPersonId": "person--haus-feuerherz--leifdis-feuerherz",
+        "name": "Leifdis Feuerherz",
+        "title": "Wegverheiratet an Clan Eamhra",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1679",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-feuerherz/leifdis-feuerherz.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-feuerherz",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "eyrun-blutstahl",
+        "worldPersonId": "person--haus-blutstahl--eyrun-blutstahl",
+        "name": "Eyrún Blutstahl",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1674",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-blutstahl",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "nvjar-goldglanz",
+        "worldPersonId": "person--haus-goldglanz--nvjar-goldglanz",
+        "name": "Nvjar Goldglanz",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1677",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-goldglanz/nvjar-goldglanz.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-goldglanz",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 9,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          },
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              "",
+              ""
+            ]
+          }
+        }
+      },
+      {
+        "id": "lofhild",
+        "worldPersonId": "person--family-tree--lofhild",
+        "name": "Lofhild",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "hoibrean-eamhra",
+        "worldPersonId": "person--haus-eamhra--hoibrean-eamhra",
+        "name": "Hoibrean Eamhra",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1675",
+        "death": "1720",
+        "portrait": "assets/images/portraits/haus-feuerherz/hoibrean-eamhra.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-eamhra",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 4,
+            "birth": 4,
+            "death": 4,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "rolfur-feuerherz",
+        "worldPersonId": "person--haus-feuerherz--rolfur-feuerherz",
+        "name": "Rolfur Feuerherz",
+        "title": "Erster Erbe des Clans Feuerherz",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1694",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-varangr/rolfur-feuerherz.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-feuerherz",
+        "familyRole": "core",
+        "lineageRole": "mainline",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "haeva-feuerherz",
+        "worldPersonId": "person--haus-feuerherz--haeva-feuerherz",
+        "name": "Haeva Feuerherz",
+        "title": "Wegverheiratet an Clan Eisenbieger",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1702",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-feuerherz/haeva-feuerherz.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-feuerherz",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "yrkall-feuerherz",
+        "worldPersonId": "person--haus-feuerherz--yrkall-feuerherz",
+        "name": "Yrkall Feuerherz",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1698",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-feuerherz/yrkall-feuerherz.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-feuerherz",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "fenkatla-feuerherz",
+        "worldPersonId": "person--haus-feuerherz--fenkatla-feuerherz",
+        "name": "Fenkatla Feuerherz",
+        "title": "Wegverheiratet an Clan Skogg",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1697",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-skogg/fenkatla-feuerherz.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-feuerherz",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "frida-varangr",
+        "worldPersonId": "person--haus-varangr--frida-varangr",
+        "name": "Frida Varangr",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1694",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-varangr/frida-varangr.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-varangr",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "nordall-eisenbieger",
+        "worldPersonId": "person--haus-eisenbieger--nordall-eisenbieger",
+        "name": "Nordall Eisenbieger",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1698",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-kaltherz/nordall-eisenbieger.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-eisenbieger",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "islrun",
+        "worldPersonId": "person--family-tree--islrun",
+        "name": "Islrun",
+        "title": "",
+        "sex": "female",
+        "status": "unknown",
+        "birth": "????",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "stenulf-skogg",
+        "worldPersonId": "person--haus-skogg--stenulf-skogg",
+        "name": "Stenulf Skogg",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1693",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-skogg/stenulf-skogg.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "kjalmar-feuerherz",
+        "worldPersonId": "person--haus-feuerherz--kjalmar-feuerherz",
+        "name": "Kjalmar Feuerherz",
+        "title": "Zweiter Erbe des Clans Feuerherz",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1720",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-feuerherz/kjalmar-feuerherz.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-feuerherz",
+        "familyRole": "core",
+        "lineageRole": "mainline",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "stina-feuerherz",
+        "worldPersonId": "person--haus-feuerherz--stina-feuerherz",
+        "name": "Stina Feuerherz",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1723",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-feuerherz/stina-feuerherz.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-feuerherz",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "frodi-feuerherz",
+        "worldPersonId": "person--haus-feuerherz--frodi-feuerherz",
+        "name": "Frodi Feuerherz",
+        "title": "Dritter Erbe des Clans Feuerherz",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1726",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-feuerherz/frodi-feuerherz.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-feuerherz",
+        "familyRole": "core",
+        "lineageRole": "mainline",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "castar-feuerherz",
+        "worldPersonId": "person--haus-feuerherz--castar-feuerherz",
+        "name": "Castar Feuerherz",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1722",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-feuerherz/castar-feuerherz.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-feuerherz",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      },
+      {
+        "id": "ymirra-feuerherz",
+        "worldPersonId": "person--haus-feuerherz--ymirra-feuerherz",
+        "name": "Ymirra Feuerherz",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1725",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-feuerherz/ymirra-feuerherz.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-feuerherz",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 2,
+            "name": 2,
+            "title": 2,
+            "sex": 2,
+            "status": 2,
+            "birth": 2,
+            "death": 2,
+            "portrait": 2,
+            "portraitPlaceholder": 2,
+            "houseId": 2,
+            "familyRole": 2,
+            "lineageRole": 2,
+            "tags": 2,
+            "notes": 2
+          }
+        }
+      }
+    ],
+    "partnerships": [
+      {
+        "id": "marriage-fjalmar-volga-hjerte",
+        "participantIds": [
+          "fjalmar-hjerte",
+          "volga"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-norbjorn-grimny-feuerherz",
+        "participantIds": [
+          "norbjorn-feuerherz",
+          "grimny"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1614",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-sverin-fjorga-feuerherz",
+        "participantIds": [
+          "sverin-feuerherz",
+          "fjorga"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1652",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-oran-alfrun-leite",
+        "participantIds": [
+          "oran-leite",
+          "alfrun-feuerherz"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-vanadis-drengur-varangr",
+        "participantIds": [
+          "drengur-feuerherz",
+          "vanadis-varangr"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1641",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-sturlaugr-ingunn-nachtjaeger",
+        "participantIds": [
+          "sturlaugr-nachtjaeger",
+          "ingunn-1614-feuerherz"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1651",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "end": 6
+          },
+          "registryManagedFields": [
+            "end"
+          ]
+        }
+      },
+      {
+        "id": "marriage-haraldur-johild-kummerherz",
+        "participantIds": [
+          "haraldur-feuerherz",
+          "johild-kummerherz"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1671",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-ketill-ingunn-ragnulf",
+        "participantIds": [
+          "ketill-ragnulf",
+          "ingunn-1611-feuerherz"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1645",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-sighvat-isbjorg-schmetterschild",
+        "participantIds": [
+          "sighvat-schmetterschild",
+          "isbjorg-feuerherz"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1683",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-vanadis-asbjorn-silberblut",
+        "participantIds": [
+          "asbjorn-feuerherz",
+          "vanadis-silberblut"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1689",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-iokul-hildrun-schattenherz",
+        "participantIds": [
+          "iokul-schattenherz",
+          "hildrun-feuerherz"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1679",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-dagur-siglind-feuerherz",
+        "participantIds": [
+          "dagur-feuerherz",
+          "siglind"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1720",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-borkur-runa-feuerherz",
+        "participantIds": [
+          "borkur-feuerherz",
+          "runa-goldglanz"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1707",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-halvar-wjardis-feuerherz",
+        "participantIds": [
+          "halvar-feuerherz",
+          "wjardis-schwarzblut"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1719",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-jodis-nvjar-goldglanz",
+        "participantIds": [
+          "nvjar-goldglanz",
+          "jodis-feuerherz"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1734",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-eyrun-lythar-blutstahl",
+        "participantIds": [
+          "lythar-feuerherz",
+          "eyrun-blutstahl"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-palsson-lofhild-feuerherz",
+        "participantIds": [
+          "palsson-feuerherz",
+          "lofhild"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-leifdis-hoibrean-eamhra",
+        "participantIds": [
+          "hoibrean-eamhra",
+          "leifdis-feuerherz"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-frida-rolfur-varangr",
+        "participantIds": [
+          "rolfur-feuerherz",
+          "frida-varangr"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-haeva-nordall-feuerherz",
+        "participantIds": [
+          "nordall-eisenbieger",
+          "haeva-feuerherz"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-yrkall-islrun-feuerherz",
+        "participantIds": [
+          "yrkall-feuerherz",
+          "islrun"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-stenulf-fenkatla-skogg",
+        "participantIds": [
+          "stenulf-skogg",
+          "fenkatla-feuerherz"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      }
+    ],
+    "parentages": [
+      {
+        "id": "feuerherz-parentage-norbjorn-feuerherz",
+        "childId": "norbjorn-feuerherz",
+        "parentIds": [
+          "fjalmar-hjerte",
+          "volga"
+        ],
+        "partnershipId": "marriage-fjalmar-volga-hjerte",
+        "type": "claimed",
+        "legitimacy": "unknown",
+        "certainty": "probable",
+        "visibility": "public",
+        "notes": "Die Abstammung führt über nicht einzeln überlieferte Generationen.",
+        "extensions": {
+          "timeJumpId": "gap-fjalmar-to-norbjorn-feuerherz",
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "feuerherz-parentage-sverin-feuerherz",
+        "childId": "sverin-feuerherz",
+        "parentIds": [
+          "norbjorn-feuerherz",
+          "grimny"
+        ],
+        "partnershipId": "marriage-norbjorn-grimny-feuerherz",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "feuerherz-parentage-alfrun-feuerherz",
+        "childId": "alfrun-feuerherz",
+        "parentIds": [
+          "norbjorn-feuerherz",
+          "grimny"
+        ],
+        "partnershipId": "marriage-norbjorn-grimny-feuerherz",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "feuerherz-parentage-isbjorg-feuerherz",
+        "childId": "isbjorg-feuerherz",
+        "parentIds": [
+          "sverin-feuerherz",
+          "fjorga"
+        ],
+        "partnershipId": "marriage-sverin-fjorga-feuerherz",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "feuerherz-parentage-drengur-feuerherz",
+        "childId": "drengur-feuerherz",
+        "parentIds": [
+          "sverin-feuerherz",
+          "fjorga"
+        ],
+        "partnershipId": "marriage-sverin-fjorga-feuerherz",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "feuerherz-parentage-ingunn-1611-feuerherz",
+        "childId": "ingunn-1611-feuerherz",
+        "parentIds": [
+          "sverin-feuerherz",
+          "fjorga"
+        ],
+        "partnershipId": "marriage-sverin-fjorga-feuerherz",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "feuerherz-parentage-ingunn-1614-feuerherz",
+        "childId": "ingunn-1614-feuerherz",
+        "parentIds": [
+          "sverin-feuerherz",
+          "fjorga"
+        ],
+        "partnershipId": "marriage-sverin-fjorga-feuerherz",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "feuerherz-parentage-haraldur-feuerherz",
+        "childId": "haraldur-feuerherz",
+        "parentIds": [
+          "sverin-feuerherz",
+          "fjorga"
+        ],
+        "partnershipId": "marriage-sverin-fjorga-feuerherz",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "feuerherz-parentage-asbjorn-feuerherz",
+        "childId": "asbjorn-feuerherz",
+        "parentIds": [
+          "drengur-feuerherz",
+          "vanadis-varangr"
+        ],
+        "partnershipId": "marriage-vanadis-drengur-varangr",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "feuerherz-parentage-hildrun-feuerherz",
+        "childId": "hildrun-feuerherz",
+        "parentIds": [
+          "drengur-feuerherz",
+          "vanadis-varangr"
+        ],
+        "partnershipId": "marriage-vanadis-drengur-varangr",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "feuerherz-parentage-dagur-feuerherz",
+        "childId": "dagur-feuerherz",
+        "parentIds": [
+          "haraldur-feuerherz",
+          "johild-kummerherz"
+        ],
+        "partnershipId": "marriage-haraldur-johild-kummerherz",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "feuerherz-parentage-borkur-feuerherz",
+        "childId": "borkur-feuerherz",
+        "parentIds": [
+          "asbjorn-feuerherz",
+          "vanadis-silberblut"
+        ],
+        "partnershipId": "marriage-vanadis-asbjorn-silberblut",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "feuerherz-parentage-halvar-feuerherz",
+        "childId": "halvar-feuerherz",
+        "parentIds": [
+          "dagur-feuerherz",
+          "siglind"
+        ],
+        "partnershipId": "marriage-dagur-siglind-feuerherz",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "feuerherz-parentage-lythar-feuerherz",
+        "childId": "lythar-feuerherz",
+        "parentIds": [
+          "borkur-feuerherz",
+          "runa-goldglanz"
+        ],
+        "partnershipId": "marriage-borkur-runa-feuerherz",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "feuerherz-parentage-jodis-feuerherz",
+        "childId": "jodis-feuerherz",
+        "parentIds": [
+          "borkur-feuerherz",
+          "runa-goldglanz"
+        ],
+        "partnershipId": "marriage-borkur-runa-feuerherz",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "feuerherz-parentage-palsson-feuerherz",
+        "childId": "palsson-feuerherz",
+        "parentIds": [
+          "halvar-feuerherz",
+          "wjardis-schwarzblut"
+        ],
+        "partnershipId": "marriage-halvar-wjardis-feuerherz",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "feuerherz-parentage-leifdis-feuerherz",
+        "childId": "leifdis-feuerherz",
+        "parentIds": [
+          "halvar-feuerherz",
+          "wjardis-schwarzblut"
+        ],
+        "partnershipId": "marriage-halvar-wjardis-feuerherz",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "feuerherz-parentage-rolfur-feuerherz",
+        "childId": "rolfur-feuerherz",
+        "parentIds": [
+          "lythar-feuerherz",
+          "eyrun-blutstahl"
+        ],
+        "partnershipId": "marriage-eyrun-lythar-blutstahl",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "feuerherz-parentage-haeva-feuerherz",
+        "childId": "haeva-feuerherz",
+        "parentIds": [
+          "lythar-feuerherz",
+          "eyrun-blutstahl"
+        ],
+        "partnershipId": "marriage-eyrun-lythar-blutstahl",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "feuerherz-parentage-yrkall-feuerherz",
+        "childId": "yrkall-feuerherz",
+        "parentIds": [
+          "palsson-feuerherz",
+          "lofhild"
+        ],
+        "partnershipId": "marriage-palsson-lofhild-feuerherz",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "feuerherz-parentage-fenkatla-feuerherz",
+        "childId": "fenkatla-feuerherz",
+        "parentIds": [
+          "palsson-feuerherz",
+          "lofhild"
+        ],
+        "partnershipId": "marriage-palsson-lofhild-feuerherz",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "feuerherz-parentage-kjalmar-feuerherz",
+        "childId": "kjalmar-feuerherz",
+        "parentIds": [
+          "rolfur-feuerherz",
+          "frida-varangr"
+        ],
+        "partnershipId": "marriage-frida-rolfur-varangr",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "feuerherz-parentage-stina-feuerherz",
+        "childId": "stina-feuerherz",
+        "parentIds": [
+          "rolfur-feuerherz",
+          "frida-varangr"
+        ],
+        "partnershipId": "marriage-frida-rolfur-varangr",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "feuerherz-parentage-frodi-feuerherz",
+        "childId": "frodi-feuerherz",
+        "parentIds": [
+          "rolfur-feuerherz",
+          "frida-varangr"
+        ],
+        "partnershipId": "marriage-frida-rolfur-varangr",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "feuerherz-parentage-castar-feuerherz",
+        "childId": "castar-feuerherz",
+        "parentIds": [
+          "yrkall-feuerherz",
+          "islrun"
+        ],
+        "partnershipId": "marriage-yrkall-islrun-feuerherz",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "feuerherz-parentage-ymirra-feuerherz",
+        "childId": "ymirra-feuerherz",
+        "parentIds": [
+          "yrkall-feuerherz",
+          "islrun"
+        ],
+        "partnershipId": "marriage-yrkall-islrun-feuerherz",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      }
+    ],
+    "houses": [
+      {
+        "id": "house-feuerherz",
+        "name": "Clan Feuerherz",
+        "motto": "",
+        "emblem": "assets/images/houses/Aldrimar/Kraehenmoor/clan-feuerherz.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "emblem": 2,
+            "status": 2
+          }
+        }
+      },
+      {
+        "id": "house-hjerte",
+        "name": "Clan Hjerte",
+        "motto": "",
+        "emblem": "assets/images/houses/Aldrimar/Kraehenmoor/clan-hjerte.png",
+        "status": "extinct",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "emblem": 2,
+            "status": 2
+          }
+        }
+      },
+      {
+        "id": "house-leite",
+        "name": "Clan Leite",
+        "motto": "",
+        "emblem": "",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "emblem": 2,
+            "status": 2
+          }
+        }
+      },
+      {
+        "id": "house-varangr",
+        "name": "Clan Varangr",
+        "motto": "",
+        "emblem": "assets/images/houses/Aldrimar/clan-varangr.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "emblem": 2,
+            "status": 2
+          }
+        }
+      },
+      {
+        "id": "house-nachtjaeger",
+        "name": "Clan Nachtjäger",
+        "motto": "",
+        "emblem": "assets/images/houses/Aldrimar/Roriksheim/clan-nachtjaeger.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "emblem": 2,
+            "status": 2
+          }
+        }
+      },
+      {
+        "id": "house-kummerherz",
+        "name": "Clan Kummerherz",
+        "motto": "",
+        "emblem": "assets/images/houses/Aldrimar/Schwarzfenn/clan-kummerherz.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "emblem": 2,
+            "status": 2
+          }
+        }
+      },
+      {
+        "id": "house-ragnulf",
+        "name": "Clan Ragnulf",
+        "motto": "",
+        "emblem": "assets/images/houses/Aldrimar/clan-ragnulf.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "emblem": 2,
+            "status": 2
+          }
+        }
+      },
+      {
+        "id": "house-schmetterschild",
+        "name": "Clan Schmetterschild",
+        "motto": "",
+        "emblem": "assets/images/houses/Aldrimar/Schwarzfenn/clan-schmetterschild.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "emblem": 2,
+            "status": 2
+          }
+        }
+      },
+      {
+        "id": "house-silberblut",
+        "name": "Clan Silberblut",
+        "motto": "",
+        "emblem": "assets/images/houses/Aldrimar/Kraehenmoor/clan-silberblut.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "emblem": 2,
+            "status": 2
+          }
+        }
+      },
+      {
+        "id": "house-schattenherz",
+        "name": "Clan Schattenherz",
+        "motto": "",
+        "emblem": "assets/images/houses/Aldrimar/Kraehenmoor/clan-schattenherz.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "emblem": 2,
+            "status": 2
+          }
+        }
+      },
+      {
+        "id": "house-goldglanz",
+        "name": "Clan Goldglanz",
+        "motto": "",
+        "emblem": "assets/images/houses/Aldrimar/Kraehenmoor/clan-goldglanz.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "emblem": 2,
+            "status": 2
+          }
+        }
+      },
+      {
+        "id": "house-schwarzblut",
+        "name": "Clan Schwarzblut",
+        "motto": "",
+        "emblem": "assets/images/houses/Aldrimar/Kraehenmoor/clan-schwarzblut.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "emblem": 2,
+            "status": 2
+          }
+        }
+      },
+      {
+        "id": "house-blutstahl",
+        "name": "Clan Blutstahl",
+        "motto": "",
+        "emblem": "assets/images/houses/Aldrimar/Kraehenmoor/clan-blutstahl.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "emblem": 2,
+            "status": 2
+          }
+        }
+      },
+      {
+        "id": "house-eamhra",
+        "name": "Clan Eamhra",
+        "motto": "",
+        "emblem": "",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "emblem": 2,
+            "status": 2
+          }
+        }
+      },
+      {
+        "id": "house-eisenbieger",
+        "name": "Clan Eisenbieger",
+        "motto": "",
+        "emblem": "",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "emblem": 2,
+            "status": 2
+          }
+        }
+      },
+      {
+        "id": "house-skogg",
+        "name": "Clan Skogg",
+        "motto": "",
+        "emblem": "assets/images/houses/Aldrimar/Ivarsheim/clan-skogg.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "status"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "emblem": 2,
+            "status": 2
+          }
+        }
+      },
+      {
+        "id": "house-dal-leite",
+        "name": "Clan Dal’Leite",
+        "motto": "",
+        "emblem": "assets/images/houses/Ceitheach/clan-dal-leite.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem",
+            "motto",
+            "status"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 4,
+            "emblem": 4,
+            "motto": 4,
+            "status": 4
+          },
+          "registryManagedSourceRevision": 4
+        }
+      }
+    ],
+    "cadetBranches": [
+      {
+        "id": "married-away-alfrun-feuerherz-leite",
+        "name": "Clan Leite",
+        "subtitle": "Wegverheiratet an Clan Leite",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-oran-alfrun-leite",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-leite",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-leite",
+        "notes": "",
+        "extensions": {
+          "chartAlignBelowPartnership": true,
+          "registryManagedFields": [
+            "name",
+            "parentPartnershipId",
+            "houseId",
+            "targetFamilyId",
+            "emblem",
+            "subtitle"
+          ],
+          "registryManagedExtensionFields": [
+            "chartAlignBelowPartnership"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "parentPartnershipId": 2,
+            "houseId": 2,
+            "targetFamilyId": 2,
+            "emblem": 2,
+            "subtitle": 2
+          }
+        }
+      },
+      {
+        "id": "married-away-ingunn-1614-feuerherz-nachtjaeger",
+        "name": "Clan Nachtjäger",
+        "subtitle": "Wegverheiratet an Clan Nachtjäger",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-sturlaugr-ingunn-nachtjaeger",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-nachtjaeger",
+        "emblem": "assets/images/houses/Aldrimar/Roriksheim/clan-nachtjaeger.png",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-nachtjaeger",
+        "notes": "",
+        "extensions": {
+          "chartAlignBelowPartnership": true,
+          "registryManagedFields": [
+            "name",
+            "parentPartnershipId",
+            "houseId",
+            "targetFamilyId",
+            "emblem",
+            "subtitle"
+          ],
+          "registryManagedExtensionFields": [
+            "chartAlignBelowPartnership"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "parentPartnershipId": 2,
+            "houseId": 2,
+            "targetFamilyId": 2,
+            "emblem": 2,
+            "subtitle": 2
+          }
+        }
+      },
+      {
+        "id": "married-away-ingunn-1611-feuerherz-ragnulf",
+        "name": "Clan Ragnulf",
+        "subtitle": "Wegverheiratet an Clan Ragnulf",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-ketill-ingunn-ragnulf",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-ragnulf",
+        "emblem": "assets/images/houses/Aldrimar/clan-ragnulf.png",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-ragnulf",
+        "notes": "",
+        "extensions": {
+          "chartAlignBelowPartnership": true,
+          "registryManagedFields": [
+            "name",
+            "parentPartnershipId",
+            "houseId",
+            "targetFamilyId",
+            "emblem",
+            "subtitle"
+          ],
+          "registryManagedExtensionFields": [
+            "chartAlignBelowPartnership"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "parentPartnershipId": 2,
+            "houseId": 2,
+            "targetFamilyId": 2,
+            "emblem": 2,
+            "subtitle": 2
+          }
+        }
+      },
+      {
+        "id": "married-away-isbjorg-feuerherz-schmetterschild",
+        "name": "Clan Schmetterschild",
+        "subtitle": "Wegverheiratet an Clan Schmetterschild",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-sighvat-isbjorg-schmetterschild",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-schmetterschild",
+        "emblem": "assets/images/houses/Aldrimar/Schwarzfenn/clan-schmetterschild.png",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-schmetterschild",
+        "notes": "",
+        "extensions": {
+          "chartAlignBelowPartnership": true,
+          "registryManagedFields": [
+            "name",
+            "parentPartnershipId",
+            "houseId",
+            "targetFamilyId",
+            "emblem",
+            "subtitle"
+          ],
+          "registryManagedExtensionFields": [
+            "chartAlignBelowPartnership"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "parentPartnershipId": 2,
+            "houseId": 2,
+            "targetFamilyId": 2,
+            "emblem": 2,
+            "subtitle": 2
+          }
+        }
+      },
+      {
+        "id": "married-away-hildrun-feuerherz-schattenherz",
+        "name": "Clan Schattenherz",
+        "subtitle": "Wegverheiratet an Clan Schattenherz",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-iokul-hildrun-schattenherz",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-schattenherz",
+        "emblem": "assets/images/houses/Aldrimar/Kraehenmoor/clan-schattenherz.png",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-schattenherz",
+        "notes": "",
+        "extensions": {
+          "chartAlignBelowPartnership": true,
+          "registryManagedFields": [
+            "name",
+            "parentPartnershipId",
+            "houseId",
+            "targetFamilyId",
+            "emblem",
+            "subtitle"
+          ],
+          "registryManagedExtensionFields": [
+            "chartAlignBelowPartnership"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "parentPartnershipId": 2,
+            "houseId": 2,
+            "targetFamilyId": 2,
+            "emblem": 2,
+            "subtitle": 2
+          }
+        }
+      },
+      {
+        "id": "married-away-jodis-feuerherz-goldglanz",
+        "name": "Clan Goldglanz",
+        "subtitle": "Wegverheiratet an Clan Goldglanz",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-jodis-nvjar-goldglanz",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-goldglanz",
+        "emblem": "assets/images/houses/Aldrimar/Kraehenmoor/clan-goldglanz.png",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-goldglanz",
+        "notes": "",
+        "extensions": {
+          "chartAlignBelowPartnership": true,
+          "registryManagedFields": [
+            "name",
+            "parentPartnershipId",
+            "houseId",
+            "targetFamilyId",
+            "emblem",
+            "subtitle"
+          ],
+          "registryManagedExtensionFields": [
+            "chartAlignBelowPartnership"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "parentPartnershipId": 2,
+            "houseId": 2,
+            "targetFamilyId": 2,
+            "emblem": 2,
+            "subtitle": 2
+          }
+        }
+      },
+      {
+        "id": "married-away-leifdis-feuerherz-eamhra",
+        "name": "Clan Eamhra",
+        "subtitle": "Wegverheiratet an Clan Eamhra",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-leifdis-hoibrean-eamhra",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-eamhra",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-eamhra",
+        "notes": "",
+        "extensions": {
+          "chartAlignBelowPartnership": true,
+          "registryManagedFields": [
+            "name",
+            "parentPartnershipId",
+            "houseId",
+            "targetFamilyId",
+            "emblem",
+            "subtitle"
+          ],
+          "registryManagedExtensionFields": [
+            "chartAlignBelowPartnership"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "parentPartnershipId": 2,
+            "houseId": 2,
+            "targetFamilyId": 2,
+            "emblem": 2,
+            "subtitle": 2
+          }
+        }
+      },
+      {
+        "id": "married-away-haeva-feuerherz-eisenbieger",
+        "name": "Clan Eisenbieger",
+        "subtitle": "Wegverheiratet an Clan Eisenbieger",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-haeva-nordall-feuerherz",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-eisenbieger",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-eisenbieger",
+        "notes": "",
+        "extensions": {
+          "chartAlignBelowPartnership": true,
+          "registryManagedFields": [
+            "name",
+            "parentPartnershipId",
+            "houseId",
+            "targetFamilyId",
+            "emblem",
+            "subtitle"
+          ],
+          "registryManagedExtensionFields": [
+            "chartAlignBelowPartnership"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "parentPartnershipId": 2,
+            "houseId": 2,
+            "targetFamilyId": 2,
+            "emblem": 2,
+            "subtitle": 2
+          }
+        }
+      },
+      {
+        "id": "married-away-fenkatla-feuerherz-skogg",
+        "name": "Clan Skogg",
+        "subtitle": "Wegverheiratet an Clan Skogg",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-stenulf-fenkatla-skogg",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-skogg",
+        "emblem": "assets/images/houses/Aldrimar/Ivarsheim/clan-skogg.png",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-skogg",
+        "notes": "",
+        "extensions": {
+          "chartAlignBelowPartnership": true,
+          "registryManagedFields": [
+            "name",
+            "parentPartnershipId",
+            "houseId",
+            "targetFamilyId",
+            "emblem",
+            "subtitle"
+          ],
+          "registryManagedExtensionFields": [
+            "chartAlignBelowPartnership"
+          ],
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "parentPartnershipId": 2,
+            "houseId": 2,
+            "targetFamilyId": 2,
+            "emblem": 2,
+            "subtitle": 2
+          }
+        }
+      }
+    ],
+    "timeJumps": [
+      {
+        "id": "gap-fjalmar-to-norbjorn-feuerherz",
+        "parentPartnershipId": "marriage-fjalmar-volga-hjerte",
+        "sharedParentPartnershipIds": [],
+        "parentPersonId": "",
+        "childIds": [
+          "norbjorn-feuerherz"
+        ],
+        "years": 0,
+        "fromYear": "????",
+        "toYear": "1562",
+        "label": "Nicht einzeln überlieferte Generationen",
+        "notes": "Absoluter serieller Generationentrenner direkt nach dem Feuerherz-Hausknoten; kein anderer Knoten steht parallel.",
+        "extensions": {
+          "registryManagedSourceRevision": 2,
+          "registryManagedFieldRevisions": {}
+        }
+      }
+    ],
+    "lineage": {
+      "founderPartnershipId": "marriage-fjalmar-volga-hjerte",
+      "houseId": "house-feuerherz",
+      "crestSubtitle": "Hesirenclan von Moortal · Kadettenlinie der Hjerte",
+      "crestEmblemScale": 0.86,
+      "crestFrame": "gold",
+      "crestFrameScale": 1,
+      "timeGap": {
+        "enabled": false,
+        "years": 0,
+        "fromYear": "",
+        "toYear": "",
+        "label": ""
+      },
+      "originHouse": {
+        "enabled": true,
+        "id": "hjerte-origin-feuerherz",
+        "houseId": "house-hjerte",
+        "name": "Clan Hjerte",
+        "subtitle": "Ausgestorbener Norrnaigh-Ursprungsclan",
+        "emblem": "assets/images/houses/Aldrimar/Kraehenmoor/clan-hjerte.png",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "childIds": [
+          "fjalmar-hjerte"
+        ],
+        "targetFamilyId": "haus-hjerte",
+        "notes": "Fjalmar Hjerte begründet gemeinsam mit Volga den Feuerherz-Zweig.",
+        "timeGap": {
+          "enabled": false,
+          "years": 0,
+          "fromYear": "",
+          "toYear": "",
+          "label": ""
+        }
+      }
+    },
+    "presentation": {
+      "relationshipColors": {
+        "marriage": "#326c4a",
+        "engagement": "#b88b37",
+        "union": "#8e2724",
+        "affair": "#704485",
+        "concubinage": "#704485",
+        "political": "#9d7d48",
+        "forced": "#c7a974",
+        "biological": "#8e2724",
+        "adoptive": "#2f75a8",
+        "foster": "#2f75a8",
+        "step": "#7eb4d7",
+        "magical": "#704485",
+        "claimed": "#62615e"
+      }
+    },
+    "view": {
+      "focusPersonId": "fjalmar-hjerte",
+      "orientation": "vertical",
+      "ancestorDepth": 24,
+      "descendantDepth": 24,
+      "limitGenerations": false,
+      "showSiblings": true
+    },
+    "extensions": {
+      "blankFamily": false,
+      "preparedMainLine": true,
+      "sourceFamilyId": "haus-hjerte",
+      "sourceRevision": 9,
+      "sourceModule": "Clan Feuerherz (bereitgestellte Altdaten)",
+      "sourceNote": "Der vollständige Feuerherz-Stammbaum wird ohne Personenfokus von Fjalmar Hjerte und Volga bis zur jüngsten Generation des Jahres 1740 gezeigt. Hauswappen und genau ein absolut serieller Zeitsprung stehen direkt unter dem Gründerpaar. Kinder werden ausschließlich unter dem belegten Elternpaar geführt; Nachkommen aus auswärtig fortgeführten Linien bleiben in deren Gegenakten. Neun Feuerherz-Frauen erhalten direkte Wegverheiratet-Knoten unter ihrer jeweiligen Ehe. Die zwei verschiedenen Frauen namens Ingunn werden über Geburtsjahr und eigene Weltpersonen getrennt. Fünf namenlose Verlobten-Platzhalter der jüngsten Generation werden nicht importiert. Wiederholte Standardsilhouetten werden nicht als Individualporträts gespeichert. Grimnys angebliches Geburtsjahr 1685 ist mit den Geburten ihrer Kinder 1585 und 1587 unvereinbar und bleibt deshalb offen. Sighvats Todesjahr 1653 widerspricht der ausgearbeiteten Schmetterschild-Gegenakte, die 1683 führt; die kanonische Gegenakte wird beibehalten und der Konflikt dokumentiert.",
+      "sourceConflicts": [
+        {
+          "field": "persons.grimny.birth",
+          "values": [
+            "1685"
+          ],
+          "resolvedValue": "????",
+          "reason": "1685 liegt ein Jahrhundert nach den Geburten ihrer Kinder 1585 und 1587."
+        },
+        {
+          "field": "persons.sighvat-schmetterschild.death",
+          "values": [
+            "1653",
+            "1683"
+          ],
+          "resolvedValue": "1683",
+          "reason": "Die ausgearbeitete Schmetterschild-Gegenakte ist für Sighvats eigene Linie kanonisch."
+        }
+      ],
+      "registryTombstones": {
+        "persons": [
+          "haus-feuerherz-gruender",
+          "haus-feuerherz-gruenderin"
+        ],
+        "partnerships": [
+          "marriage-haus-feuerherz-founders"
+        ]
+      },
+      "registryManagedExtensionFields": [
+        "blankFamily",
+        "preparedMainLine",
+        "sourceFamilyId",
+        "sourceNote",
+        "sourceConflicts",
+        "ceitheachSourceCounterInventory",
+        "houseLoreCorrectionInventory",
+        "houseLifeStatusCorrectionInventory"
+      ],
+      "registryManagedHouseProfileFields": [
+        "rankId",
+        "seat",
+        "barony",
+        "county",
+        "kingdom",
+        "secondarySeats",
+        "liegeHouseId",
+        "liegeHouseName",
+        "regionEmblems"
+      ],
+      "registryManagedRecordFields": [
+        "folderPath"
+      ],
+      "registryManagedViewFields": [
+        "focusPersonId",
+        "limitGenerations"
+      ],
+      "registryManagedLineageFields": [
+        "founderPartnershipId",
+        "houseId",
+        "originHouse"
+      ],
+      "registryManagedEntitySourceRevision": 2,
+      "ceitheachSourceCounterInventory": "assets/data/source-inventories/ceitheach-families-2026-10-05.json",
+      "registryManagedDocumentFieldRevisions": {},
+      "registryManagedHouseProfileFieldRevisions": {
+        "rankId": 4,
+        "seat": 4,
+        "barony": 4,
+        "county": 4,
+        "kingdom": 4,
+        "secondarySeats": 4,
+        "liegeHouseId": 4,
+        "liegeHouseName": 4,
+        "regionEmblems": 4
+      },
+      "registryManagedExtensionFieldRevisions": {
+        "blankFamily": 4,
+        "preparedMainLine": 4,
+        "sourceFamilyId": 4,
+        "sourceNote": 4,
+        "sourceConflicts": 4,
+        "ceitheachSourceCounterInventory": 4,
+        "houseLoreCorrectionInventory": 6,
+        "houseLifeStatusCorrectionInventory": 7
+      },
+      "registryManagedViewFieldRevisions": {
+        "focusPersonId": 2,
+        "limitGenerations": 2
+      },
+      "registryManagedLineageFieldRevisions": {
+        "founderPartnershipId": 2,
+        "houseId": 2,
+        "originHouse": 2
+      },
+      "houseBiographyModule": {
+        "schema": "aleria.house-module",
+        "schemaVersion": 1,
+        "pageTitle": "Clan Feuerherz",
+        "housePage": true,
+        "image": "../Stammbäume/assets/images/references/haus-feuerherz/krieger.png",
+        "imageWidth": 38,
+        "imageSquare": false,
+        "imageTall": true,
+        "description": "Clan Feuerherz ist ein Hesirenclan von Moortal in Nebelmoor unter den Varangr. Er führt sein Erbe auf die Hjerte zurück und verbindet diesen Anspruch mit offener Rede, leidenschaftlichem Mut und einer ausgeprägten Abneigung gegen Täuschung.",
+        "quote": "",
+        "quoteBy": "",
+        "commentSequence": [],
+        "stats": [
+          [
+            "Voller Name",
+            "Clan Feuerherz"
+          ],
+          [
+            "Rang",
+            "Hesire"
+          ],
+          [
+            "Stammsitz",
+            "Moortal"
+          ],
+          [
+            "Jarltum",
+            "Krähenmoor"
+          ],
+          [
+            "Oberhaupt",
+            "Lythar Feuerherz"
+          ],
+          [
+            "Erbe",
+            "Rolfur Feuerherz"
+          ],
+          [
+            "Lehnsherr",
+            "Clan Varangr"
+          ]
+        ],
+        "house": {
+          "crestImage": "../Stammbäume/assets/images/houses/Aldrimar/Kraehenmoor/clan-feuerherz.png",
+          "sideWidth": 100,
+          "connectionPortraitHeight": 80,
+          "connectionTextOffset": 0,
+          "biographyTitle": "Über den Clan",
+          "biographyText": "Clan Feuerherz ist ein Hesirenclan von Moortal in Nebelmoor unter den Varangr. Er führt sein Erbe auf die Hjerte zurück und verbindet diesen Anspruch mit offener Rede, leidenschaftlichem Mut und einer ausgeprägten Abneigung gegen Täuschung.",
+          "abilitiesTitle": "Einfluss und Aufgaben",
+          "abilities": [],
+          "historyTitle": "Geschichte",
+          "historyText": "Das Haus entstand, als Fjalmar sich im Streit um die Führung der Hjerte von seinem Bruder Kjalmar trennte. Aus derselben Spaltung gingen die Kaltherzen hervor, deren berechnende Art den Feuerherzen als Verrat an den Tugenden des Stammclans gilt. Im Prätendentenkrieg unterstützten sie den Jarl. Der gemeinsame Gegner dämpfte die Fehde zeitweise; nach dem Krieg lebte sie wieder auf.",
+          "worksTitle": "Prägende Ereignisse",
+          "works": [],
+          "extraSections": [
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Werte und Stellung",
+              "text": "Tapferkeit, Ehrlichkeit und Loyalität stehen über Reichtum und raffinierter Politik. Die Feuerherzen tragen das Herz auf der Zunge und stehen offen zu ihren Taten. Dieselbe Entschlossenheit kann in Sturheit und unbedachte Angriffe umschlagen, wenn Stolz oder Ehre berührt werden."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Traditionen und Hausleben",
+              "text": "Kinder sollen lernen, Verantwortung zu übernehmen und ihr Wort zu halten. Im Kampf bevorzugt der Clan Speere, Äxte und Schwerter sowie den unmittelbaren Zusammenstoß. Seine Infanteristen und Waldläufer sind an Nässe, Schlamm und lange Entbehrungen gewöhnt."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Besitz und Lebensgrundlage",
+              "text": "Die Besitzungen liegen in den kalten Sümpfen südlich von Moortal, nahe Schimmerküste und Rabenweide. Schwieriger Boden und morsches Holz erschweren die Landwirtschaft und prägen die kleinen Holz- und Schilfsiedlungen. Zölle auf den passierbaren Wegen bilden einen wichtigen Pfeiler der Wirtschaft. Jagd, Lederverarbeitung und Handwerk ergänzen die Einnahmen; Rostklamm und Totengrundstollen liefern Erz und Steinmaterial."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Kultur und Glaube",
+              "text": "Gemeinschaft und gegenseitiger Beistand zählen mehr als Luxus. Die Härte der Heimat ist ein wesentlicher Teil des stolzen Selbstbilds."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Verbindungen",
+              "text": "Die Kaltherzen bleiben die erbitterten Rivalen um das wahre Hjerte-Erbe. Diesen Streit wollen die Feuerherzen durch sichtbaren Mut und offene Überlegenheit entscheiden."
+            }
+          ],
+          "triviaTitle": "Besonderheiten",
+          "trivia": [],
+          "quotesTitle": "Hausmotto",
+          "quotes": [],
+          "connectionsTitle": "Verbündete und Kadettenhäuser",
+          "connections": [],
+          "documentsTitle": "Mehr über das Haus",
+          "documents": [
+            {
+              "icon": "../Stammbäume/assets/images/houses/Aldrimar/Kraehenmoor/clan-feuerherz.png",
+              "title": "Clan Feuerherz · vollständige Hausseite",
+              "text": "Chronik, Besitz, Wappen und Hof mit verlinkten Portraits.",
+              "link": "../Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-feuerherz"
+            }
+          ],
+          "footer": ""
+        }
+      },
+      "houseLoreCorrectionInventory": "assets/data/source-inventories/house-lore-corrections-20261104.json",
+      "houseLifeStatusCorrectionInventory": "assets/data/source-inventories/house-life-status-corrections-20261104.json",
+      "marriagePortraitInventory": "assets/data/source-inventories/marriage-portraits-20261201.json"
+    }
+  }
+}

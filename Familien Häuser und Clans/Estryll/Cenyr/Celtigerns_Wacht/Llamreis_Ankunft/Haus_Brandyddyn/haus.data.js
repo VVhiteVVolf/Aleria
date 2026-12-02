@@ -94,7 +94,7 @@ window.HAEUSER_DATA = {
   "showMotto": false,
   "sections": {
     "overview": "Haus Brândyddyn ist eine bürgerliche Kriegerfamilie aus Gwynthor-Stadt. Pellinard Brândyddyn, Eurgain Brândyddyn dienen in der Draig-Leibgarde. Das Haus wartet noch auf seine Erhebung. Einzelne Angehörige führen bereits persönliche Rittertitel.",
-    "history": "Auf das unbekannte Gründerpaar und das Hauswappen folgt eine Überlieferungslücke. Die namentlich bekannte Linie beginnt mit Rhychwyn Brândyddyn (1637–1725).",
+    "history": "Auf das unbekannte Gründerpaar und das Hauswappen folgt eine Überlieferungslücke. Die namentlich bekannte Linie beginnt mit Rhychwyn Brândyddyn (1637–1725).\n\nTreforid steht im regulären Waffendienst der Draig. Eilwarths Zweig ist auch in ihrer Kanzlei vertreten. Treforids und Brithwals Haushalte führen die jüngeren Linien weiter.",
     "traditions": "Eigene Hausbräuche sind noch nicht überliefert.",
     "knighthood": "Das Haus wartet noch auf seine Erhebung. Einzelne Angehörige führen bereits persönliche Rittertitel.",
     "holdings": "Eine genaue Wohnstätte, weitere Besitzungen und Einnahmequellen sind nicht belegt.",
@@ -102,8 +102,8 @@ window.HAEUSER_DATA = {
     "conflictsAlliances": "Ysabel Bronnor heiratete Pellinard Brândyddyn. Ihre drei Kinder sind Eurgain, Aelwryd und Gwrgant. Eurgain ist mit 25 Jahren die Älteste und dient als Ritter der Draig-Leibgarde. Ysabel entstammt dem Ritterhaus Bronnor aus dem Tal der Milane.",
     "values": "Zwei gekreuzte silberne Schwerter vor einer kupferroten Flamme auf nachtblauem Grund. Der geschlossene Eisenring trägt ein keltisches Knotenmuster. Die Symbolik ist ein neu gestaltetes Hauszeichen; aus ihr werden keine zusätzlichen Berufe, Besitzungen oder historischen Ereignisse abgeleitet.",
     "succession": "Ceredryn Brândyddyn ist das Oberhaupt. Pellinard Brândyddyn ist der Erbe.",
-    "court": "Pellinard Brândyddyn · Leutnant der Leibgarde\nEurgain Brândyddyn · Ritter der Leibgarde\nDyfrayn Brândyddyn · Ehemaliger Kanzleischreiber der Draig\nTreforid Brândyddyn · Waffenknecht der Draig\nBrithwal Brândyddyn · Kanzleischreiber der Draig\nMaelweth Brândyddyn · Protokollführerin der Draig",
-    "familyTree": "Haus Brândyddyn ist eine Kriegerfamilie aus Gwynthor-Stadt. Von Rhychwyn stammen vier Geschwisterlinien ab. Ceredryn leitet die Familie. Sein Sohn Pellinard ist der Erbe. Eilwarths Zweig führt über Brithwal zu zwei Enkeln. Meirona heiratete in ein anderes Haus und Dyfrayn blieb ledig.",
+    "court": "Pellinard Brândyddyn · Leutnant der Leibgarde\nEurgain Brândyddyn · Ritter der Leibgarde\nDyfrayn Brândyddyn · Ehemaliger Kanzleischreiber der Draig\nTreforid Brândyddyn · Waffenknecht der Draig\nBrithwal Brândyddyn · Kanzleischreiber der Draig\nMaelweth Brândyddyn · Protokollführerin der Draig\nAerwych Brândyddyn · Waffenknecht der Draig\nGweirlun Brândyddyn · Waffenknecht der Draig",
+    "familyTree": "Kriegerisches Gwynthorer Bürgerhaus. Die Brândyddyn stellen Ritter und Waffenknechte. Eilwarths Zweig verbindet den Waffendienst mit der Kanzlei der Draig.",
     "historicalFigures": "Die Karten führen zu den jeweiligen Personen im Stammbaum."
   },
   "sectionTitles": {
@@ -166,15 +166,27 @@ window.HAEUSER_DATA = {
       "format": "portrait"
     },
     "hof-offices-5": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-brandyddyn/brithwal-brandyddyn-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-brandyddyn&mode=view&person=brithwal-brandyddyn",
       "alt": "Brithwal Brândyddyn",
       "format": "portrait"
     },
     "hof-offices-6": {
-      "src": "../Stammbäume/assets/images/placeholders/female.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-brandyddyn/maelweth-brandyddyn-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-brandyddyn&mode=view&person=maelweth-brandyddyn",
       "alt": "Maelweth Brândyddyn",
+      "format": "portrait"
+    },
+    "hof-offices-7": {
+      "src": "../Stammbäume/assets/images/portraits/haus-brandyddyn/aerwych-brandyddyn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-brandyddyn&mode=view&person=aerwych-brandyddyn",
+      "alt": "Aerwych Brândyddyn",
+      "format": "portrait"
+    },
+    "hof-offices-8": {
+      "src": "../Stammbäume/assets/images/portraits/haus-brandyddyn/gweirlun-brandyddyn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-brandyddyn&mode=view&person=gweirlun-brandyddyn",
+      "alt": "Gweirlun Brândyddyn",
       "format": "portrait"
     },
     "haus-figur-1": {
@@ -232,51 +244,117 @@ window.HAEUSER_DATA = {
       "format": "portrait"
     },
     "haus-figur-10": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+      "src": "../Stammbäume/assets/images/portraits/haus-brandyddyn/meirona-brandyddyn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-brandyddyn&mode=view&person=meirona-brandyddyn",
+      "alt": "Meirona Brândyddyn",
+      "format": "portrait"
+    },
+    "haus-figur-11": {
+      "src": "../Stammbäume/assets/images/portraits/haus-brandyddyn/eilwarth-brandyddyn-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-brandyddyn&mode=view&person=eilwarth-brandyddyn",
       "alt": "Eilwarth Brândyddyn",
       "format": "portrait"
     },
-    "haus-figur-11": {
+    "haus-figur-12": {
       "src": "../Stammbäume/assets/images/portraits/haus-brandyddyn/dyfrayn-brandyddyn-v1.png",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-brandyddyn&mode=view&person=dyfrayn-brandyddyn",
       "alt": "Dyfrayn Brândyddyn",
       "format": "portrait"
     },
-    "haus-figur-12": {
+    "haus-figur-13": {
       "src": "../Stammbäume/assets/images/portraits/haus-brandyddyn/ffraidwen-brandyddyn-v1.png",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-brandyddyn&mode=view&person=ffraidwen-brandyddyn",
       "alt": "Ffraidwen Brândyddyn",
       "format": "portrait"
     },
-    "haus-figur-13": {
+    "haus-figur-14": {
       "src": "../Stammbäume/assets/images/portraits/haus-brandyddyn/treforid-brandyddyn-v2.png",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-brandyddyn&mode=view&person=treforid-brandyddyn",
       "alt": "Treforid Brândyddyn",
       "format": "portrait"
     },
-    "haus-figur-14": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+    "haus-figur-15": {
+      "src": "../Stammbäume/assets/images/portraits/haus-brandyddyn/brithwal-brandyddyn-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-brandyddyn&mode=view&person=brithwal-brandyddyn",
       "alt": "Brithwal Brândyddyn",
       "format": "portrait"
     },
-    "haus-figur-15": {
-      "src": "../Stammbäume/assets/images/placeholders/female.png",
+    "haus-figur-16": {
+      "src": "../Stammbäume/assets/images/portraits/haus-brandyddyn/maelweth-brandyddyn-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-brandyddyn&mode=view&person=maelweth-brandyddyn",
       "alt": "Maelweth Brândyddyn",
       "format": "portrait"
     },
-    "haus-figur-16": {
-      "src": "../Stammbäume/assets/images/placeholders/male.png",
+    "haus-figur-17": {
+      "src": "../Stammbäume/assets/images/portraits/haus-brandyddyn/aerwych-brandyddyn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-brandyddyn&mode=view&person=aerwych-brandyddyn",
+      "alt": "Aerwych Brândyddyn",
+      "format": "portrait"
+    },
+    "haus-figur-18": {
+      "src": "../Stammbäume/assets/images/portraits/haus-brandyddyn/rhyfelen-brandyddyn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-brandyddyn&mode=view&person=rhyfelen-brandyddyn",
+      "alt": "Rhyfelen Brândyddyn",
+      "format": "portrait"
+    },
+    "haus-figur-19": {
+      "src": "../Stammbäume/assets/images/portraits/haus-brandyddyn/gweirlun-brandyddyn-v1.webp",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-brandyddyn&mode=view&person=gweirlun-brandyddyn",
       "alt": "Gweirlun Brândyddyn",
       "format": "portrait"
     },
-    "haus-figur-17": {
+    "haus-figur-20": {
+      "src": "../Stammbäume/assets/images/portraits/haus-brandyddyn/tangwra-brandyddyn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-brandyddyn&mode=view&person=tangwra-brandyddyn",
+      "alt": "Tangwra Brândyddyn",
+      "format": "portrait"
+    },
+    "haus-figur-21": {
       "src": "../Stammbäume/assets/images/portraits/haus-brandyddyn/enfrydwen-brandyddyn-v1.png",
       "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-brandyddyn&mode=view&person=enfrydwen-brandyddyn",
       "alt": "Enfrydwen Brândyddyn",
+      "format": "portrait"
+    },
+    "haus-figur-22": {
+      "src": "../Stammbäume/assets/images/portraits/haus-brandyddyn/celyddan-brandyddyn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-brandyddyn&mode=view&person=celyddan-brandyddyn",
+      "alt": "Celyddan Brândyddyn",
+      "format": "portrait"
+    },
+    "haus-figur-23": {
+      "src": "../Stammbäume/assets/images/portraits/haus-brandyddyn/hylfryn-brandyddyn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-brandyddyn&mode=view&person=hylfryn-brandyddyn",
+      "alt": "Hylfryn Brândyddyn",
+      "format": "portrait"
+    },
+    "haus-figur-24": {
+      "src": "../Stammbäume/assets/images/portraits/haus-brandyddyn/rhweddwen-brandyddyn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-brandyddyn&mode=view&person=rhweddwen-brandyddyn",
+      "alt": "Rhweddwen Brândyddyn",
+      "format": "portrait"
+    },
+    "haus-figur-25": {
+      "src": "../Stammbäume/assets/images/portraits/haus-brandyddyn/awrdel-brandyddyn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-brandyddyn&mode=view&person=awrdel-brandyddyn",
+      "alt": "Awrdel Brândyddyn",
+      "format": "portrait"
+    },
+    "haus-figur-26": {
+      "src": "../Stammbäume/assets/images/portraits/haus-brandyddyn/gweirfan-brandyddyn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-brandyddyn&mode=view&person=gweirfan-brandyddyn",
+      "alt": "Gweirfan Brândyddyn",
+      "format": "portrait"
+    },
+    "haus-figur-27": {
+      "src": "../Stammbäume/assets/images/portraits/haus-brandyddyn/firia-brandyddyn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-brandyddyn&mode=view&person=firia-brandyddyn",
+      "alt": "Firia Brândyddyn",
+      "format": "portrait"
+    },
+    "haus-figur-28": {
+      "src": "../Stammbäume/assets/images/portraits/haus-brandyddyn/rhewen-brandyddyn-v1.webp",
+      "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-brandyddyn&mode=view&person=rhewen-brandyddyn",
+      "alt": "Rhewen Brândyddyn",
       "format": "portrait"
     }
   },
@@ -354,6 +432,20 @@ window.HAEUSER_DATA = {
             "detail": "",
             "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-brandyddyn&mode=view&person=maelweth-brandyddyn",
             "imageKey": "hof-offices-6"
+          },
+          {
+            "name": "Aerwych Brândyddyn",
+            "role": "Waffenknecht der Draig",
+            "detail": "",
+            "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-brandyddyn&mode=view&person=aerwych-brandyddyn",
+            "imageKey": "hof-offices-7"
+          },
+          {
+            "name": "Gweirlun Brândyddyn",
+            "role": "Waffenknecht der Draig",
+            "detail": "",
+            "href": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-brandyddyn&mode=view&person=gweirlun-brandyddyn",
+            "imageKey": "hof-offices-8"
           }
         ]
       }
@@ -429,59 +521,136 @@ window.HAEUSER_DATA = {
       },
       {
         "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Meirona Brândyddyn",
+        "description": "",
+        "imageKey": "haus-figur-10"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
         "role": "Waffenmeister der Brândyddyn",
         "name": "Eilwarth Brândyddyn",
         "description": "",
-        "imageKey": "haus-figur-10"
+        "imageKey": "haus-figur-11"
       },
       {
         "group": "Namentlich bekannte Angehörige",
         "role": "Ehemaliger Kanzleischreiber der Draig",
         "name": "Dyfrayn Brândyddyn",
         "description": "Der jüngste der vier Geschwister blieb ledig.",
-        "imageKey": "haus-figur-11"
+        "imageKey": "haus-figur-12"
       },
       {
         "group": "Namentlich bekannte Angehörige",
         "role": "",
         "name": "Ffraidwen Brândyddyn",
         "description": "In ihren Briefen an die Geschwister stehen selbst zwischen ernsten Absätzen kleine Beobachtungen aus ihrem Alltag.",
-        "imageKey": "haus-figur-12"
+        "imageKey": "haus-figur-13"
       },
       {
         "group": "Namentlich bekannte Angehörige",
         "role": "Waffenknecht der Draig",
         "name": "Treforid Brândyddyn",
         "description": "",
-        "imageKey": "haus-figur-13"
+        "imageKey": "haus-figur-14"
       },
       {
         "group": "Namentlich bekannte Angehörige",
         "role": "Kanzleischreiber der Draig",
         "name": "Brithwal Brândyddyn",
         "description": "",
-        "imageKey": "haus-figur-14"
+        "imageKey": "haus-figur-15"
       },
       {
         "group": "Namentlich bekannte Angehörige",
         "role": "Protokollführerin der Draig",
         "name": "Maelweth Brândyddyn",
         "description": "",
-        "imageKey": "haus-figur-15"
+        "imageKey": "haus-figur-16"
       },
       {
         "group": "Namentlich bekannte Angehörige",
-        "role": "Krieger der Brândyddyn",
+        "role": "Waffenknecht der Draig",
+        "name": "Aerwych Brândyddyn",
+        "description": "Aerwych ist ledig. Bei Besuchen bringt er seinen Nichten und Neffen stets ein neues Rätsel mit.",
+        "imageKey": "haus-figur-17"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Rhyfelen Brândyddyn",
+        "description": "",
+        "imageKey": "haus-figur-18"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "Waffenknecht der Draig",
         "name": "Gweirlun Brândyddyn",
         "description": "",
-        "imageKey": "haus-figur-16"
+        "imageKey": "haus-figur-19"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Tangwra Brândyddyn",
+        "description": "",
+        "imageKey": "haus-figur-20"
       },
       {
         "group": "Namentlich bekannte Angehörige",
         "role": "",
         "name": "Enfrydwen Brândyddyn",
         "description": "Sie merkt sich Geschichten, indem sie einzelne Sätze in ein kleines Buch schreibt.",
-        "imageKey": "haus-figur-17"
+        "imageKey": "haus-figur-21"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Celyddan Brândyddyn",
+        "description": "",
+        "imageKey": "haus-figur-22"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Hylfryn Brândyddyn",
+        "description": "",
+        "imageKey": "haus-figur-23"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Rhweddwen Brândyddyn",
+        "description": "",
+        "imageKey": "haus-figur-24"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Awrdel Brândyddyn",
+        "description": "",
+        "imageKey": "haus-figur-25"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "",
+        "name": "Gweirfan Brândyddyn",
+        "description": "",
+        "imageKey": "haus-figur-26"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "Tochter Treforids · lernt den Dienst in der Hauskammer",
+        "name": "Firia Brândyddyn",
+        "description": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "imageKey": "haus-figur-27"
+      },
+      {
+        "group": "Namentlich bekannte Angehörige",
+        "role": "Tochter von Brithwals Zweig",
+        "name": "Rhewen Brândyddyn",
+        "description": "Name, Lebensjahre und Verwandtschaft sind redaktionelle Entwurfsdaten.",
+        "imageKey": "haus-figur-28"
       }
     ],
     "mobileLayout": "stacked"

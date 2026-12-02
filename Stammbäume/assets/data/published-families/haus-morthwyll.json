@@ -1,0 +1,2972 @@
+{
+  "schemaVersion": 1,
+  "familyId": "haus-morthwyll",
+  "revision": 1,
+  "updatedAt": "2026-12-02T04:28:03.358Z",
+  "family": {
+    "schema": "aleria.family-tree",
+    "schemaVersion": 1,
+    "document": {
+      "id": "haus-morthwyll",
+      "title": "Haus Morthwyl O'Caer Morben",
+      "motto": "Vom Meer geformt, von den Wellen geführt.",
+      "description": "Eigenständiges Ritterfürsten- und Vasallenhaus der Arth, bekannt für Schiffbau, Seefahrt und die Verteidigung von Caer Morben.",
+      "emblem": "assets/images/houses/Klaueninsel/haus-morthwyll.png",
+      "houseProfile": {
+        "rankId": "knight-prince",
+        "seat": "Caer Morben",
+        "barony": "Wellenklaue",
+        "county": "Klaueninsel",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "haus-arth",
+        "liegeHouseName": "Haus Arth O'Talgarth",
+        "regionEmblems": {
+          "seat": "",
+          "barony": "assets/images/regions/Cenyr/Klaueninsel/Wellenklaue.png",
+          "county": "assets/images/regions/klaueninsel.png",
+          "kingdom": "assets/images/regions/koenigreich-cenyr.png"
+        }
+      }
+    },
+    "persons": [
+      {
+        "id": "collen-founder-morthwyll",
+        "worldPersonId": "person--haus-morthwyll--collen-founder-morthwyll",
+        "name": "Collen Morthwyll",
+        "title": "Stammvater und erster Ritterfürst des Hauses Morthwyll",
+        "sex": "male",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-morthwyll",
+        "familyRole": "core",
+        "lineageRole": "mainline",
+        "tags": [
+          "Gründer"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 3,
+            "name": 3,
+            "title": 3,
+            "sex": 3,
+            "status": 3,
+            "birth": 3,
+            "death": 3,
+            "portrait": 3,
+            "portraitPlaceholder": 3,
+            "houseId": 3,
+            "familyRole": 3,
+            "lineageRole": 3,
+            "tags": 3,
+            "notes": 3
+          }
+        }
+      },
+      {
+        "id": "tymora-founder-morthwyll",
+        "worldPersonId": "person--family-tree--tymora-founder-morthwyll",
+        "name": "Tymora",
+        "title": "Stammmutter des Hauses Morthwyll",
+        "sex": "female",
+        "status": "dead",
+        "birth": "????",
+        "death": "????",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [
+          "Gründerin"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 3,
+            "name": 3,
+            "title": 3,
+            "sex": 3,
+            "status": 3,
+            "birth": 3,
+            "death": 3,
+            "portrait": 3,
+            "portraitPlaceholder": 3,
+            "houseId": 3,
+            "familyRole": 3,
+            "lineageRole": 3,
+            "tags": 3,
+            "notes": 3
+          }
+        }
+      },
+      {
+        "id": "merlion-morthwyll",
+        "worldPersonId": "person--haus-morthwyll--merlion-morthwyll",
+        "name": "Merlion Morthwyll",
+        "title": "Ritterfürst und Oberhaupt des Hauses Morthwyll 1644–1688",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1621",
+        "death": "1688",
+        "portrait": "assets/images/portraits/haus-dyngwn/merlion-morthwyll.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-morthwyll",
+        "familyRole": "core",
+        "lineageRole": "mainline",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 3,
+            "name": 3,
+            "title": 3,
+            "sex": 3,
+            "status": 3,
+            "birth": 3,
+            "death": 3,
+            "portrait": 3,
+            "portraitPlaceholder": 3,
+            "houseId": 3,
+            "familyRole": 3,
+            "lineageRole": 3,
+            "tags": 3,
+            "notes": 3
+          }
+        }
+      },
+      {
+        "id": "rhondia-dyngwn",
+        "worldPersonId": "person--haus-dyngwn--rhondia-dyngwn",
+        "name": "Rhondia Dyngwn",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1622",
+        "death": "1699",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-dyngwn",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Das Todesjahr 1699 folgt der ausgearbeiteten Dyngwn-Gegenakte.",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 3,
+            "name": 3,
+            "title": 3,
+            "sex": 3,
+            "status": 3,
+            "birth": 3,
+            "death": 3,
+            "portrait": 3,
+            "portraitPlaceholder": 3,
+            "houseId": 3,
+            "familyRole": 3,
+            "lineageRole": 3,
+            "tags": 3,
+            "notes": 3
+          }
+        }
+      },
+      {
+        "id": "gwenfrewi-morthwyll",
+        "worldPersonId": "person--haus-morthwyll--gwenfrewi-morthwyll",
+        "name": "Gwenfrewi Morthwyll",
+        "title": "Wegverheiratet an Haus Penderyn",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1612",
+        "death": "1664",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-morthwyll",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "Die ausgearbeitete Penderyn-Gegenakte belegt 1612–1664; die Morthwyll-Quelle nennt abweichend 1623–????.",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 3,
+            "name": 3,
+            "title": 3,
+            "sex": 3,
+            "status": 3,
+            "birth": 3,
+            "death": 3,
+            "portrait": 3,
+            "portraitPlaceholder": 3,
+            "houseId": 3,
+            "familyRole": 3,
+            "lineageRole": 3,
+            "tags": 3,
+            "notes": 3
+          }
+        }
+      },
+      {
+        "id": "dadweir-penderyn",
+        "worldPersonId": "person--haus-penderyn--dadweir-penderyn",
+        "name": "Dadweir Penderyn",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1611",
+        "death": "1678",
+        "portrait": "assets/images/portraits/haus-penderyn/dadweir-penderyn.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-penderyn",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "Lebensdaten und Weltidentität folgen der ausgearbeiteten Penderyn-Gegenakte.",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 3,
+            "name": 3,
+            "title": 3,
+            "sex": 3,
+            "status": 3,
+            "birth": 3,
+            "death": 3,
+            "portrait": 3,
+            "portraitPlaceholder": 3,
+            "houseId": 3,
+            "familyRole": 3,
+            "lineageRole": 3,
+            "tags": 3,
+            "notes": 3
+          }
+        }
+      },
+      {
+        "id": "sayres-morthwyll",
+        "worldPersonId": "person--haus-morthwyll--sayres-morthwyll",
+        "name": "Sayres Morthwyll",
+        "title": "Ritterfürst und Oberhaupt des Hauses Morthwyll 1688–1706",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1639",
+        "death": "1706",
+        "portrait": "assets/images/portraits/haus-arth/sayres-morthwyll.jpg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-morthwyll",
+        "familyRole": "core",
+        "lineageRole": "mainline",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 3,
+            "name": 3,
+            "title": 3,
+            "sex": 3,
+            "status": 3,
+            "birth": 3,
+            "death": 3,
+            "portrait": 3,
+            "portraitPlaceholder": 3,
+            "houseId": 3,
+            "familyRole": 3,
+            "lineageRole": 3,
+            "tags": 3,
+            "notes": 3
+          }
+        }
+      },
+      {
+        "id": "heddwen-arth",
+        "worldPersonId": "person--haus-arth--heddwen-arth",
+        "name": "Heddwen Arth",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1642",
+        "death": "1701",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-arth",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 3,
+            "name": 3,
+            "title": 3,
+            "sex": 3,
+            "status": 3,
+            "birth": 3,
+            "death": 3,
+            "portrait": 3,
+            "portraitPlaceholder": 3,
+            "houseId": 3,
+            "familyRole": 3,
+            "lineageRole": 3,
+            "tags": 3,
+            "notes": 3
+          }
+        }
+      },
+      {
+        "id": "braih-morthwyll",
+        "worldPersonId": "person--haus-morthwyll--braih-morthwyll",
+        "name": "Braih Morthwyll",
+        "title": "Wegverheiratet an Haus Cwingod",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1632",
+        "death": "1675",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-morthwyll",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 3,
+            "name": 3,
+            "title": 3,
+            "sex": 3,
+            "status": 3,
+            "birth": 3,
+            "death": 3,
+            "portrait": 3,
+            "portraitPlaceholder": 3,
+            "houseId": 3,
+            "familyRole": 3,
+            "lineageRole": 3,
+            "tags": 3,
+            "notes": 3
+          }
+        }
+      },
+      {
+        "id": "rhodhri-cwningod",
+        "worldPersonId": "person--haus-cwningod--rhodhri-cwningod",
+        "name": "Rhodhri Cwingod",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1631",
+        "death": "1671",
+        "portrait": "assets/images/portraits/haus-cwingod/updated-2026-10-08/rhodhri-cwningod.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-cwningod",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 3,
+            "name": 3,
+            "title": 3,
+            "sex": 3,
+            "status": 3,
+            "birth": 3,
+            "death": 3,
+            "portrait": 4,
+            "portraitPlaceholder": 3,
+            "houseId": 3,
+            "familyRole": 3,
+            "lineageRole": 3,
+            "tags": 3,
+            "notes": 3
+          },
+          "registryManagedSourceRevision": 3
+        }
+      },
+      {
+        "id": "cadwallen-morthwyll",
+        "worldPersonId": "person--haus-morthwyll--cadwallen-morthwyll",
+        "name": "Cadwallen Morthwyll",
+        "title": "Ritterfürst und Oberhaupt des Hauses Morthwyll 1706–1725",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1659",
+        "death": "1725",
+        "portrait": "assets/images/portraits/haus-morthwyll/cadwallen-morthwyll.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-morthwyll",
+        "familyRole": "core",
+        "lineageRole": "mainline",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 3,
+            "name": 3,
+            "title": 3,
+            "sex": 3,
+            "status": 3,
+            "birth": 3,
+            "death": 3,
+            "portrait": 3,
+            "portraitPlaceholder": 3,
+            "houseId": 3,
+            "familyRole": 3,
+            "lineageRole": 3,
+            "tags": 3,
+            "notes": 3
+          }
+        }
+      },
+      {
+        "id": "edeltraud-wargh",
+        "worldPersonId": "person--haus-wargh--edeltraud-wargh",
+        "name": "Edeltraud Wargh",
+        "title": "",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1660",
+        "death": "1723",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-wargh",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 3,
+            "name": 3,
+            "title": 3,
+            "sex": 3,
+            "status": 3,
+            "birth": 3,
+            "death": 3,
+            "portrait": 3,
+            "portraitPlaceholder": 3,
+            "houseId": 3,
+            "familyRole": 3,
+            "lineageRole": 3,
+            "tags": 3,
+            "notes": 3
+          }
+        }
+      },
+      {
+        "id": "tymora-morthwyll",
+        "worldPersonId": "person--haus-morthwyll--tymora-morthwyll",
+        "name": "Tymora Morthwyll",
+        "title": "Wegverheiratet an Haus Unigol",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1659",
+        "death": "1721",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-morthwyll",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 3,
+            "name": 3,
+            "title": 3,
+            "sex": 3,
+            "status": 3,
+            "birth": 3,
+            "death": 3,
+            "portrait": 3,
+            "portraitPlaceholder": 3,
+            "houseId": 3,
+            "familyRole": 3,
+            "lineageRole": 3,
+            "tags": 3,
+            "notes": 3
+          }
+        }
+      },
+      {
+        "id": "tryffin-unigol",
+        "worldPersonId": "person--haus-unigol--tryffin-unigol",
+        "name": "Tryffin Unigol",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1661",
+        "death": "1720",
+        "portrait": "assets/images/portraits/haus-unigol/tryffin-unigol.jpg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-unigol",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 3,
+            "name": 3,
+            "title": 3,
+            "sex": 3,
+            "status": 3,
+            "birth": 3,
+            "death": 3,
+            "portrait": 3,
+            "portraitPlaceholder": 3,
+            "houseId": 3,
+            "familyRole": 3,
+            "lineageRole": 3,
+            "tags": 3,
+            "notes": 3
+          }
+        }
+      },
+      {
+        "id": "senara-morthwyll",
+        "worldPersonId": "person--haus-morthwyll--senara-morthwyll",
+        "name": "Senara Morthwyll",
+        "title": "Wegverheiratet an Haus Sélwyn",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1662",
+        "death": "1717",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-morthwyll",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 3,
+            "name": 3,
+            "title": 3,
+            "sex": 3,
+            "status": 3,
+            "birth": 3,
+            "death": 3,
+            "portrait": 3,
+            "portraitPlaceholder": 3,
+            "houseId": 3,
+            "familyRole": 3,
+            "lineageRole": 3,
+            "tags": 3,
+            "notes": 3
+          }
+        }
+      },
+      {
+        "id": "berwyn-selwyn",
+        "worldPersonId": "person--haus-selwyn--berwyn-selwyn",
+        "name": "Berwyn Sélwyn",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1659",
+        "death": "1720",
+        "portrait": "assets/images/portraits/haus-morthwyll/berwyn-selwyn.jpg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-selwyn",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 3,
+            "name": 3,
+            "title": 3,
+            "sex": 3,
+            "status": 3,
+            "birth": 3,
+            "death": 3,
+            "portrait": 3,
+            "portraitPlaceholder": 3,
+            "houseId": 3,
+            "familyRole": 3,
+            "lineageRole": 3,
+            "tags": 3,
+            "notes": 3
+          }
+        }
+      },
+      {
+        "id": "glendower-morthwyll",
+        "worldPersonId": "person--haus-morthwyll--glendower-morthwyll",
+        "name": "Glendower Morthwyll",
+        "title": "Ritterfürst und Oberhaupt des Hauses Morthwyll seit 1725",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1677",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-morthwyll/glendower-morthwyll.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-morthwyll",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 3,
+            "name": 3,
+            "title": 3,
+            "sex": 3,
+            "status": 3,
+            "birth": 3,
+            "death": 3,
+            "portrait": 3,
+            "portraitPlaceholder": 3,
+            "houseId": 3,
+            "familyRole": 3,
+            "lineageRole": 3,
+            "tags": 3,
+            "notes": 3
+          }
+        }
+      },
+      {
+        "id": "ingeborg-krigsfodt",
+        "worldPersonId": "person--haus-krigsfodt--ingeborg-krigsfodt",
+        "name": "Ingeborg Krigsfodt",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1677",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-krigsfodt",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 3,
+            "name": 3,
+            "title": 3,
+            "sex": 3,
+            "status": 3,
+            "birth": 3,
+            "death": 3,
+            "portrait": 3,
+            "portraitPlaceholder": 3,
+            "houseId": 3,
+            "familyRole": 3,
+            "lineageRole": 3,
+            "tags": 3,
+            "notes": 3
+          }
+        }
+      },
+      {
+        "id": "katewen-morthwyl",
+        "worldPersonId": "person--haus-morthwyll--katewen-morthwyl",
+        "name": "Katewen Morthwyll",
+        "title": "Wegverheiratet an Haus Crefyddol",
+        "sex": "female",
+        "status": "dead",
+        "birth": "1679",
+        "death": "1735",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-morthwyll",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 3,
+            "name": 3,
+            "title": 3,
+            "sex": 3,
+            "status": 3,
+            "birth": 3,
+            "death": 3,
+            "portrait": 3,
+            "portraitPlaceholder": 3,
+            "houseId": 3,
+            "familyRole": 3,
+            "lineageRole": 3,
+            "tags": 3,
+            "notes": 3
+          }
+        }
+      },
+      {
+        "id": "gethin-crefyddol",
+        "worldPersonId": "person--haus-crefyddol--gethin-crefyddol",
+        "name": "Gethin Crefyddol",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1675",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-crefyddol/gethin-crefyddol.jpg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-crefyddol",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 3,
+            "name": 3,
+            "title": 3,
+            "sex": 3,
+            "status": 3,
+            "birth": 3,
+            "death": 3,
+            "portrait": 3,
+            "portraitPlaceholder": 3,
+            "houseId": 3,
+            "familyRole": 3,
+            "lineageRole": 3,
+            "tags": 3,
+            "notes": 3
+          }
+        }
+      },
+      {
+        "id": "grugyn-morthwyll",
+        "worldPersonId": "person--haus-morthwyll--grugyn-morthwyll",
+        "name": "Grugyn Morthwyll",
+        "title": "Erster Erbe des Hauses Morthwyll",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1695",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-morthwyll/grugyn-morthwyll.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-morthwyll",
+        "familyRole": "core",
+        "lineageRole": "mainline",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 3,
+            "name": 3,
+            "title": 3,
+            "sex": 3,
+            "status": 3,
+            "birth": 3,
+            "death": 3,
+            "portrait": 3,
+            "portraitPlaceholder": 3,
+            "houseId": 3,
+            "familyRole": 3,
+            "lineageRole": 3,
+            "tags": 3,
+            "notes": 3
+          }
+        }
+      },
+      {
+        "id": "hedvig-hyrmgardr",
+        "worldPersonId": "person--haus-hyrmgardr--hedvig-hyrmgardr",
+        "name": "Hedvig Hyrmgarthr",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1698",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-morthwyll/hedvig-hyrmgardr.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-hyrmgardr",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 3,
+            "name": 3,
+            "title": 3,
+            "sex": 3,
+            "status": 3,
+            "birth": 3,
+            "death": 3,
+            "portrait": 3,
+            "portraitPlaceholder": 3,
+            "houseId": 3,
+            "familyRole": 3,
+            "lineageRole": 3,
+            "tags": 3,
+            "notes": 3
+          }
+        }
+      },
+      {
+        "id": "guenevere-morthwyll",
+        "worldPersonId": "person--haus-morthwyll--guenevere-morthwyll",
+        "name": "Guenevere Morthwyll",
+        "title": "Wegverheiratet an Haus Trachwyll",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1697",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-morthwyll/guenevere-morthwyll.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-morthwyll",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 3,
+            "name": 3,
+            "title": 3,
+            "sex": 3,
+            "status": 3,
+            "birth": 3,
+            "death": 3,
+            "portrait": 3,
+            "portraitPlaceholder": 3,
+            "houseId": 3,
+            "familyRole": 3,
+            "lineageRole": 3,
+            "tags": 3,
+            "notes": 3
+          }
+        }
+      },
+      {
+        "id": "kane-trachwyll",
+        "worldPersonId": "person--haus-trachwyll-talfronwyn--kane-trachwyll",
+        "name": "Kane Trachwyll",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1700",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-morthwyll/kane-trachwyll.jpg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-trachwyll-talfronwyn",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 3,
+            "name": 3,
+            "title": 3,
+            "sex": 3,
+            "status": 3,
+            "birth": 3,
+            "death": 3,
+            "portrait": 3,
+            "portraitPlaceholder": 3,
+            "houseId": 3,
+            "familyRole": 3,
+            "lineageRole": 3,
+            "tags": 3,
+            "notes": 3
+          }
+        }
+      },
+      {
+        "id": "kynwrig-morthwyll",
+        "worldPersonId": "person--haus-morthwyll--kynwrig-morthwyll",
+        "name": "Kynwrig Morthwyll",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1700",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-morthwyll/kynwrig-morthwyll.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-morthwyll",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 3,
+            "name": 3,
+            "title": 3,
+            "sex": 3,
+            "status": 3,
+            "birth": 3,
+            "death": 3,
+            "portrait": 3,
+            "portraitPlaceholder": 3,
+            "houseId": 3,
+            "familyRole": 3,
+            "lineageRole": 3,
+            "tags": 3,
+            "notes": 3
+          }
+        }
+      },
+      {
+        "id": "ursula-skogg",
+        "worldPersonId": "person--haus-skogg--ursula-skogg",
+        "name": "Ursula Skogg",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1699",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-skogg/ursula-skogg.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-skogg",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 3,
+            "name": 3,
+            "title": 3,
+            "sex": 3,
+            "status": 3,
+            "birth": 3,
+            "death": 3,
+            "portrait": 6,
+            "portraitPlaceholder": 3,
+            "houseId": 3,
+            "familyRole": 3,
+            "lineageRole": 3,
+            "tags": 3,
+            "notes": 3
+          },
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              "",
+              ""
+            ]
+          }
+        }
+      },
+      {
+        "id": "arawn-morthwyll",
+        "worldPersonId": "person--haus-morthwyll--arawn-morthwyll",
+        "name": "Arawn Morthwyll",
+        "title": "Zweiter Erbe des Hauses Morthwyll",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1719",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-morthwyll/arawn-morthwyll.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-morthwyll",
+        "familyRole": "core",
+        "lineageRole": "mainline",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 3,
+            "name": 3,
+            "title": 3,
+            "sex": 3,
+            "status": 3,
+            "birth": 3,
+            "death": 3,
+            "portrait": 3,
+            "portraitPlaceholder": 3,
+            "houseId": 3,
+            "familyRole": 3,
+            "lineageRole": 3,
+            "tags": 3,
+            "notes": 3
+          }
+        }
+      },
+      {
+        "id": "nerys-morthwyll",
+        "worldPersonId": "person--haus-morthwyll--nerys-morthwyll",
+        "name": "Nerys Morthwyll",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1721",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-morthwyll/nerys-morthwyll.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-morthwyll",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 3,
+            "name": 3,
+            "title": 3,
+            "sex": 3,
+            "status": 3,
+            "birth": 3,
+            "death": 3,
+            "portrait": 3,
+            "portraitPlaceholder": 3,
+            "houseId": 3,
+            "familyRole": 3,
+            "lineageRole": 3,
+            "tags": 3,
+            "notes": 3
+          }
+        }
+      },
+      {
+        "id": "collen-1724-morthwyll",
+        "worldPersonId": "person--haus-morthwyll--collen-1724-morthwyll",
+        "name": "Collen Morthwyll",
+        "title": "Dritter Erbe des Hauses Morthwyll",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1724",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-morthwyll/collen-1724-morthwyll.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-morthwyll",
+        "familyRole": "core",
+        "lineageRole": "mainline",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 3,
+            "name": 3,
+            "title": 3,
+            "sex": 3,
+            "status": 3,
+            "birth": 3,
+            "death": 3,
+            "portrait": 3,
+            "portraitPlaceholder": 3,
+            "houseId": 3,
+            "familyRole": 3,
+            "lineageRole": 3,
+            "tags": 3,
+            "notes": 3
+          }
+        }
+      },
+      {
+        "id": "drwst-morthwyll",
+        "worldPersonId": "person--haus-morthwyll--drwst-morthwyll",
+        "name": "Drwst Morthwyll",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1723",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-morthwyll/drwst-morthwyll.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-morthwyll",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 3,
+            "name": 3,
+            "title": 3,
+            "sex": 3,
+            "status": 3,
+            "birth": 3,
+            "death": 3,
+            "portrait": 3,
+            "portraitPlaceholder": 3,
+            "houseId": 3,
+            "familyRole": 3,
+            "lineageRole": 3,
+            "tags": 3,
+            "notes": 3
+          }
+        }
+      },
+      {
+        "id": "lowri-morthwyll",
+        "worldPersonId": "person--haus-morthwyll--lowri-morthwyll",
+        "name": "Lowri Morthwyll",
+        "title": "Verlobt mit einem Mitglied des Clans Grendel",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1723",
+        "death": "",
+        "portrait": "assets/images/portraits/haus-morthwyll/lowri-morthwyll.png",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-morthwyll",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Verlobt"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 3,
+            "name": 3,
+            "title": 3,
+            "sex": 3,
+            "status": 3,
+            "birth": 3,
+            "death": 3,
+            "portrait": 3,
+            "portraitPlaceholder": 3,
+            "houseId": 3,
+            "familyRole": 3,
+            "lineageRole": 3,
+            "tags": 3,
+            "notes": 3
+          }
+        }
+      },
+      {
+        "id": "unknown-grindel-betrothed-lowri",
+        "worldPersonId": "person--haus-clan-grendel--unknown-grindel-betrothed-lowri",
+        "name": "Unbekannter Verlobter",
+        "title": "Mitglied des Clans Grendel",
+        "sex": "male",
+        "status": "alive",
+        "birth": "????",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-clan-grendel",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [
+          "Platzhalter",
+          "Verlobt"
+        ],
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "worldPersonId",
+            "name",
+            "title",
+            "sex",
+            "status",
+            "birth",
+            "death",
+            "portrait",
+            "portraitPlaceholder",
+            "houseId",
+            "familyRole",
+            "lineageRole",
+            "tags",
+            "notes"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "worldPersonId": 3,
+            "name": 3,
+            "title": 3,
+            "sex": 3,
+            "status": 3,
+            "birth": 3,
+            "death": 3,
+            "portrait": 3,
+            "portraitPlaceholder": 3,
+            "houseId": 3,
+            "familyRole": 3,
+            "lineageRole": 3,
+            "tags": 3,
+            "notes": 3
+          }
+        }
+      }
+    ],
+    "partnerships": [
+      {
+        "id": "marriage-collen-tymora-morthwyll",
+        "participantIds": [
+          "collen-founder-morthwyll",
+          "tymora-founder-morthwyll"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "Collen und Tymora stehen am Beginn der eigenständigen Morthwyll-Überlieferung.",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-rhondia-merlion-dyngwn",
+        "participantIds": [
+          "rhondia-dyngwn",
+          "merlion-morthwyll"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1688",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-dadweir-gwenfrewi-penderyn",
+        "participantIds": [
+          "dadweir-penderyn",
+          "gwenfrewi-morthwyll"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1664",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-heddwen-sayres",
+        "participantIds": [
+          "heddwen-arth",
+          "sayres-morthwyll"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1701",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-braih-rhodhri-morthwyll",
+        "participantIds": [
+          "braih-morthwyll",
+          "rhodhri-cwningod"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1671",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-cadwallen-edeltraud-morthwyll",
+        "participantIds": [
+          "cadwallen-morthwyll",
+          "edeltraud-wargh"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1723",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-tryffin-tymora-unigol",
+        "participantIds": [
+          "tryffin-unigol",
+          "tymora-morthwyll"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1720",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-senara-berwyn-morthwyll",
+        "participantIds": [
+          "senara-morthwyll",
+          "berwyn-selwyn"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1717",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-glendower-ingeborg-morthwyll",
+        "participantIds": [
+          "glendower-morthwyll",
+          "ingeborg-krigsfodt"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-gethin-katewen-crefyddol",
+        "participantIds": [
+          "gethin-crefyddol",
+          "katewen-morthwyl"
+        ],
+        "type": "marriage",
+        "status": "ended",
+        "start": "",
+        "end": "1735",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-grugyn-hedvig-morthwyll",
+        "participantIds": [
+          "grugyn-morthwyll",
+          "hedvig-hyrmgardr"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-guenevere-kane-morthwyll",
+        "participantIds": [
+          "guenevere-morthwyll",
+          "kane-trachwyll"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "marriage-kynwrig-ursula-morthwyll",
+        "participantIds": [
+          "kynwrig-morthwyll",
+          "ursula-skogg"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "engagement-lowri-grindel-morthwyll",
+        "participantIds": [
+          "lowri-morthwyll",
+          "unknown-grindel-betrothed-lowri"
+        ],
+        "type": "engagement",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "Die Hausgeschichte belegt Lowris Verlobung mit einem namentlich nicht genannten Mitglied des Clans Grendel.",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      }
+    ],
+    "parentages": [
+      {
+        "id": "morthwyll-parentage-merlion-morthwyll",
+        "childId": "merlion-morthwyll",
+        "parentIds": [
+          "collen-founder-morthwyll",
+          "tymora-founder-morthwyll"
+        ],
+        "partnershipId": "marriage-collen-tymora-morthwyll",
+        "type": "claimed",
+        "legitimacy": "unknown",
+        "certainty": "probable",
+        "visibility": "public",
+        "notes": "Die Abstammung führt über nicht einzeln überlieferte Generationen.",
+        "extensions": {
+          "timeJumpId": "gap-morthwyll-founders-merlion",
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "morthwyll-parentage-gwenfrewi-morthwyll",
+        "childId": "gwenfrewi-morthwyll",
+        "parentIds": [
+          "collen-founder-morthwyll",
+          "tymora-founder-morthwyll"
+        ],
+        "partnershipId": "marriage-collen-tymora-morthwyll",
+        "type": "claimed",
+        "legitimacy": "unknown",
+        "certainty": "probable",
+        "visibility": "public",
+        "notes": "Die Abstammung führt über nicht einzeln überlieferte Generationen.",
+        "extensions": {
+          "timeJumpId": "gap-morthwyll-founders-merlion",
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "morthwyll-parentage-sayres-morthwyll",
+        "childId": "sayres-morthwyll",
+        "parentIds": [
+          "rhondia-dyngwn",
+          "merlion-morthwyll"
+        ],
+        "partnershipId": "marriage-rhondia-merlion-dyngwn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "morthwyll-parentage-braih-morthwyll",
+        "childId": "braih-morthwyll",
+        "parentIds": [
+          "rhondia-dyngwn",
+          "merlion-morthwyll"
+        ],
+        "partnershipId": "marriage-rhondia-merlion-dyngwn",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "morthwyll-parentage-cadwallen-morthwyll",
+        "childId": "cadwallen-morthwyll",
+        "parentIds": [
+          "heddwen-arth",
+          "sayres-morthwyll"
+        ],
+        "partnershipId": "marriage-heddwen-sayres",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "morthwyll-parentage-tymora-morthwyll",
+        "childId": "tymora-morthwyll",
+        "parentIds": [
+          "heddwen-arth",
+          "sayres-morthwyll"
+        ],
+        "partnershipId": "marriage-heddwen-sayres",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "morthwyll-parentage-senara-morthwyll",
+        "childId": "senara-morthwyll",
+        "parentIds": [
+          "heddwen-arth",
+          "sayres-morthwyll"
+        ],
+        "partnershipId": "marriage-heddwen-sayres",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "morthwyll-parentage-glendower-morthwyll",
+        "childId": "glendower-morthwyll",
+        "parentIds": [
+          "cadwallen-morthwyll",
+          "edeltraud-wargh"
+        ],
+        "partnershipId": "marriage-cadwallen-edeltraud-morthwyll",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "morthwyll-parentage-katewen-morthwyl",
+        "childId": "katewen-morthwyl",
+        "parentIds": [
+          "cadwallen-morthwyll",
+          "edeltraud-wargh"
+        ],
+        "partnershipId": "marriage-cadwallen-edeltraud-morthwyll",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "morthwyll-parentage-grugyn-morthwyll",
+        "childId": "grugyn-morthwyll",
+        "parentIds": [
+          "glendower-morthwyll",
+          "ingeborg-krigsfodt"
+        ],
+        "partnershipId": "marriage-glendower-ingeborg-morthwyll",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "morthwyll-parentage-guenevere-morthwyll",
+        "childId": "guenevere-morthwyll",
+        "parentIds": [
+          "glendower-morthwyll",
+          "ingeborg-krigsfodt"
+        ],
+        "partnershipId": "marriage-glendower-ingeborg-morthwyll",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "morthwyll-parentage-kynwrig-morthwyll",
+        "childId": "kynwrig-morthwyll",
+        "parentIds": [
+          "glendower-morthwyll",
+          "ingeborg-krigsfodt"
+        ],
+        "partnershipId": "marriage-glendower-ingeborg-morthwyll",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "morthwyll-parentage-arawn-morthwyll",
+        "childId": "arawn-morthwyll",
+        "parentIds": [
+          "grugyn-morthwyll",
+          "hedvig-hyrmgardr"
+        ],
+        "partnershipId": "marriage-grugyn-hedvig-morthwyll",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "morthwyll-parentage-nerys-morthwyll",
+        "childId": "nerys-morthwyll",
+        "parentIds": [
+          "grugyn-morthwyll",
+          "hedvig-hyrmgardr"
+        ],
+        "partnershipId": "marriage-grugyn-hedvig-morthwyll",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "morthwyll-parentage-collen-1724-morthwyll",
+        "childId": "collen-1724-morthwyll",
+        "parentIds": [
+          "grugyn-morthwyll",
+          "hedvig-hyrmgardr"
+        ],
+        "partnershipId": "marriage-grugyn-hedvig-morthwyll",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "morthwyll-parentage-drwst-morthwyll",
+        "childId": "drwst-morthwyll",
+        "parentIds": [
+          "kynwrig-morthwyll",
+          "ursula-skogg"
+        ],
+        "partnershipId": "marriage-kynwrig-ursula-morthwyll",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "morthwyll-parentage-lowri-morthwyll",
+        "childId": "lowri-morthwyll",
+        "parentIds": [
+          "kynwrig-morthwyll",
+          "ursula-skogg"
+        ],
+        "partnershipId": "marriage-kynwrig-ursula-morthwyll",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      }
+    ],
+    "houses": [
+      {
+        "id": "house-morthwyll",
+        "name": "Haus Morthwyl O'Caer Morben",
+        "motto": "",
+        "emblem": "assets/images/houses/Klaueninsel/haus-morthwyll.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "name": 3,
+            "emblem": 3
+          }
+        }
+      },
+      {
+        "id": "house-arth",
+        "name": "Haus Arth O'Talgarth",
+        "motto": "",
+        "emblem": "assets/images/houses/Klaueninsel/haus-arth.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "name": 3,
+            "emblem": 3
+          }
+        }
+      },
+      {
+        "id": "house-penderyn",
+        "name": "Haus Penderyn O'Mathragon",
+        "motto": "",
+        "emblem": "assets/images/houses/Vortigerns Ruh/Tanwens Flamme/haus-penderyn.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "name": 3,
+            "emblem": 3
+          }
+        }
+      },
+      {
+        "id": "house-dyngwn",
+        "name": "Haus Dyngwn O'Mathragon",
+        "motto": "",
+        "emblem": "assets/images/houses/Vortigerns Ruh/Tanwens Flamme/haus-dyngwn.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "name": 3,
+            "emblem": 3
+          }
+        }
+      },
+      {
+        "id": "house-cwningod",
+        "name": "Haus Cwingod O'Morea",
+        "motto": "",
+        "emblem": "assets/images/houses/Klaueninsel/haus-cwningod.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 3,
+            "emblem": 3
+          },
+          "registryManagedSourceRevision": 3
+        }
+      },
+      {
+        "id": "house-wargh",
+        "name": "Haus Wargh",
+        "motto": "",
+        "emblem": "",
+        "status": "active",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "house-unigol",
+        "name": "Haus Unigol O'Caer Marwor",
+        "motto": "",
+        "emblem": "assets/images/houses/Klaueninsel/haus-unigol.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "name": 3,
+            "emblem": 3
+          }
+        }
+      },
+      {
+        "id": "house-selwyn",
+        "name": "Haus Sélwyn O'Caer Ebirth",
+        "motto": "",
+        "emblem": "assets/images/houses/Klaueninsel/haus-selwyn.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "name": 3,
+            "emblem": 3
+          }
+        }
+      },
+      {
+        "id": "house-krigsfodt",
+        "name": "Haus Krigsfodt",
+        "motto": "",
+        "emblem": "",
+        "status": "active",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "house-crefyddol",
+        "name": "Haus Crefyddol O'Llanvane",
+        "motto": "",
+        "emblem": "assets/images/houses/Silberinsel/Silberbucht/haus-crefyddol.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "name": 3,
+            "emblem": 3
+          }
+        }
+      },
+      {
+        "id": "house-hyrmgardr",
+        "name": "Clan Hyrmgarthr",
+        "motto": "",
+        "emblem": "",
+        "status": "active",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "house-trachwyll-talfronwyn",
+        "name": "Haus Trachwyll O'Talfronwyn",
+        "motto": "",
+        "emblem": "",
+        "status": "active",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "house-skogg",
+        "name": "Haus Skogg",
+        "motto": "",
+        "emblem": "",
+        "status": "active",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      },
+      {
+        "id": "house-clan-grendel",
+        "name": "Clan Grendel",
+        "motto": "",
+        "emblem": "",
+        "status": "active",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      }
+    ],
+    "cadetBranches": [
+      {
+        "id": "married-away-gwenfrewi-morthwyll-penderyn",
+        "name": "Haus Penderyn",
+        "subtitle": "Wegverheiratet an Haus Penderyn",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-dadweir-gwenfrewi-penderyn",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-penderyn",
+        "emblem": "assets/images/houses/Vortigerns Ruh/Tanwens Flamme/haus-penderyn.png",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-penderyn",
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "houseId",
+            "targetFamilyId",
+            "emblem"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "name": 3,
+            "houseId": 3,
+            "targetFamilyId": 3,
+            "emblem": 3
+          }
+        }
+      },
+      {
+        "id": "married-away-braih-morthwyll-cwningod",
+        "name": "Haus Cwingod",
+        "subtitle": "Wegverheiratet an Haus Cwingod",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-braih-rhodhri-morthwyll",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-cwningod",
+        "emblem": "assets/images/houses/Klaueninsel/haus-cwningod.png",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-cwningod",
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "houseId",
+            "targetFamilyId",
+            "emblem",
+            "notes"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 3,
+            "houseId": 3,
+            "targetFamilyId": 3,
+            "emblem": 3,
+            "notes": 3
+          },
+          "registryManagedSourceRevision": 3
+        }
+      },
+      {
+        "id": "married-away-tymora-morthwyll-unigol",
+        "name": "Haus Unigol",
+        "subtitle": "Wegverheiratet an Haus Unigol",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-tryffin-tymora-unigol",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-unigol",
+        "emblem": "assets/images/houses/Klaueninsel/haus-unigol.png",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-unigol",
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "houseId",
+            "targetFamilyId",
+            "emblem"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "name": 3,
+            "houseId": 3,
+            "targetFamilyId": 3,
+            "emblem": 3
+          }
+        }
+      },
+      {
+        "id": "married-away-senara-morthwyll-selwyn",
+        "name": "Haus Sélwyn",
+        "subtitle": "Wegverheiratet an Haus Sélwyn",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-senara-berwyn-morthwyll",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-selwyn",
+        "emblem": "assets/images/houses/Klaueninsel/haus-selwyn.png",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-selwyn",
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "houseId",
+            "targetFamilyId",
+            "emblem"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "name": 3,
+            "houseId": 3,
+            "targetFamilyId": 3,
+            "emblem": 3
+          }
+        }
+      },
+      {
+        "id": "married-away-katewen-morthwyll-crefyddol",
+        "name": "Haus Crefyddol",
+        "subtitle": "Wegverheiratet an Haus Crefyddol",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-gethin-katewen-crefyddol",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-crefyddol",
+        "emblem": "assets/images/houses/Silberinsel/Silberbucht/haus-crefyddol.png",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-crefyddol",
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "houseId",
+            "targetFamilyId",
+            "emblem"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "name": 3,
+            "houseId": 3,
+            "targetFamilyId": 3,
+            "emblem": 3
+          }
+        }
+      },
+      {
+        "id": "married-away-guenevere-morthwyll-trachwyll",
+        "name": "Haus Trachwyll O'Talfronwyn",
+        "subtitle": "Wegverheiratet an Haus Trachwyll O'Talfronwyn",
+        "linkType": "married-away",
+        "parentPartnershipId": "marriage-guenevere-kane-morthwyll",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-trachwyll-talfronwyn",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-trachwyll-talfronwyn",
+        "notes": "",
+        "extensions": {
+          "registryManagedFields": [
+            "name",
+            "houseId",
+            "targetFamilyId",
+            "emblem"
+          ],
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {
+            "name": 3,
+            "houseId": 3,
+            "targetFamilyId": 3,
+            "emblem": 3
+          }
+        }
+      }
+    ],
+    "timeJumps": [
+      {
+        "id": "gap-morthwyll-founders-merlion",
+        "parentPartnershipId": "marriage-collen-tymora-morthwyll",
+        "sharedParentPartnershipIds": [],
+        "parentPersonId": "",
+        "childIds": [
+          "merlion-morthwyll",
+          "gwenfrewi-morthwyll"
+        ],
+        "years": 0,
+        "fromYear": "????",
+        "toYear": "1612",
+        "label": "Nicht einzeln überlieferte Generationen",
+        "notes": "Absoluter Generationentrenner: Gründerpaar, Morthwyll-Hausknoten, Zeitsprung und erst danach Merlion und Gwenfrewi.",
+        "extensions": {
+          "registryManagedSourceRevision": 3,
+          "registryManagedFieldRevisions": {}
+        }
+      }
+    ],
+    "lineage": {
+      "founderPartnershipId": "marriage-collen-tymora-morthwyll",
+      "houseId": "house-morthwyll",
+      "crestSubtitle": "Eigenständiges Ritterfürstenhaus · Vasallenhaus der Arth",
+      "crestEmblemScale": 0.86,
+      "crestFrame": "gold",
+      "crestFrameScale": 1,
+      "timeGap": {
+        "enabled": false,
+        "years": 0,
+        "fromYear": "",
+        "toYear": "",
+        "label": ""
+      },
+      "originHouse": {
+        "enabled": false,
+        "id": "lineage-origin-house",
+        "houseId": "",
+        "name": "Ursprungshaus",
+        "subtitle": "",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "childIds": [],
+        "targetFamilyId": "",
+        "notes": "",
+        "timeGap": {
+          "enabled": false,
+          "years": 0,
+          "fromYear": "",
+          "toYear": "",
+          "label": ""
+        }
+      }
+    },
+    "presentation": {
+      "relationshipColors": {
+        "marriage": "#326c4a",
+        "engagement": "#b88b37",
+        "union": "#8e2724",
+        "affair": "#704485",
+        "concubinage": "#704485",
+        "political": "#9d7d48",
+        "forced": "#c7a974",
+        "biological": "#8e2724",
+        "adoptive": "#2f75a8",
+        "foster": "#2f75a8",
+        "step": "#7eb4d7",
+        "magical": "#704485",
+        "claimed": "#62615e"
+      }
+    },
+    "view": {
+      "focusPersonId": "collen-founder-morthwyll",
+      "orientation": "vertical",
+      "ancestorDepth": 20,
+      "descendantDepth": 20,
+      "limitGenerations": false,
+      "showSiblings": true
+    },
+    "extensions": {
+      "blankFamily": false,
+      "sourceRevision": 6,
+      "sourceFamilyId": "",
+      "sourcePartnershipId": "",
+      "sourceModule": "Haus Morthwyl O'Caer Morben (bereitgestellte Altdaten)",
+      "sourceNote": "Haus Morthwyll ist ein eigenständiges Ritterfürsten- und Vasallenhaus der Arth, ausdrücklich kein Arth-Kadettenhaus. Collen und Tymora stehen vor dem Hausknoten; genau ein absoluter Zeitsprung führt danach zu Merlion und Gwenfrewi. Heddwen Arth heiratet erst später zu Sayres Morthwyll ein. Gwenfrewi, Braih, Tymora, Senara, Katewen und Guenevere erhalten direkte Wegverheiratet-Knoten; ihre fremden Kinderlinien bleiben ausschließlich in Penderyn, Cwingod, Unigol, Sélwyn, Crefyddol beziehungsweise Trachwyll. Lowris in der Hausgeschichte belegte Verlobung mit einem namentlich unbekannten Mitglied des Clans Grendel wird als Verlobung ohne Wegheirat geführt. Gegenakten haben bei abweichenden Daten Vorrang: Gwenfrewi 1612–1664, Dadweir 1611–1678 und Rhondia 1622–1699. Ursulas frühere Tippfehler-ID „ursula-skog“ wurde für die gemeinsame Skogg-Gegenakte auf „ursula-skogg“ vereinheitlicht. Wiederholte Standardsilhouetten wurden nicht als Individualporträts importiert.",
+      "registryManagedExtensionFields": [
+        "blankFamily",
+        "sourceNote",
+        "sourceFamilyId",
+        "sourcePartnershipId",
+        "cwingodSourcePortraitInventory"
+      ],
+      "registryManagedHouseProfileFields": [
+        "rankId",
+        "seat",
+        "barony",
+        "county",
+        "kingdom",
+        "liegeHouseId",
+        "liegeHouseName",
+        "secondarySeats",
+        "regionEmblems"
+      ],
+      "registryManagedRecordFields": [
+        "folderPath"
+      ],
+      "registryManagedLineageFields": [
+        "founderPartnershipId",
+        "houseId",
+        "crestSubtitle",
+        "crestEmblemScale",
+        "crestFrame",
+        "crestFrameScale",
+        "timeGap"
+      ],
+      "registryManagedViewFields": [
+        "focusPersonId",
+        "limitGenerations"
+      ],
+      "cwingodHouseNameRevision": 3,
+      "registryManagedEntitySourceRevision": 3,
+      "cwingodSourcePortraitInventory": "assets/data/source-inventories/cwingod-portraits-2026-10-08.json",
+      "registryManagedDocumentFieldRevisions": {},
+      "registryManagedHouseProfileFieldRevisions": {
+        "rankId": 4,
+        "seat": 4,
+        "barony": 4,
+        "county": 4,
+        "kingdom": 4,
+        "liegeHouseId": 4,
+        "liegeHouseName": 4,
+        "secondarySeats": 4,
+        "regionEmblems": 4
+      },
+      "registryManagedExtensionFieldRevisions": {
+        "blankFamily": 4,
+        "sourceNote": 4,
+        "sourceFamilyId": 4,
+        "sourcePartnershipId": 4,
+        "cwingodSourcePortraitInventory": 4
+      },
+      "registryManagedViewFieldRevisions": {
+        "focusPersonId": 3,
+        "limitGenerations": 3
+      },
+      "registryManagedLineageFieldRevisions": {
+        "founderPartnershipId": 3,
+        "houseId": 3,
+        "crestSubtitle": 3,
+        "crestEmblemScale": 3,
+        "crestFrame": 3,
+        "crestFrameScale": 3,
+        "timeGap": 3
+      },
+      "houseBiographyModule": {
+        "schema": "aleria.house-module",
+        "schemaVersion": 1,
+        "pageTitle": "Haus Morthwyl O'Caer Morben",
+        "housePage": true,
+        "image": "../Familien Häuser und Clans/Estryll/Cenyr/Klaueninsel/Wellenklaue/Haus_Morthwyl/assets/hausdarstellung-original.png",
+        "imageWidth": 38,
+        "imageSquare": false,
+        "imageTall": true,
+        "description": "Haus Morthwyl O’Caer Morben ist ein eigenständiges Ritterfürsten- und Vasallenhaus der Arth in der Wellenklaue. Schiffbau, Seefahrt und Entdeckungsfahrten bilden den Kern seines Ansehens. Der Stammsitz liegt auf einer kleinen Insel; die Qualle im Wappen verweist auf Offenheit und die Fähigkeit, sich wechselnden Strömungen anzupassen.",
+        "quote": "Vom Meer geformt, von den Wellen geführt.",
+        "quoteBy": "",
+        "commentSequence": [],
+        "stats": [
+          [
+            "Voller Name",
+            "Haus Morthwyl O'Caer Morben"
+          ],
+          [
+            "Rang",
+            "Ritterfürst"
+          ],
+          [
+            "Stammsitz",
+            "Caer Morben"
+          ],
+          [
+            "Grafschaft",
+            "Klaueninsel"
+          ],
+          [
+            "Oberhaupt",
+            "Glendower Morthwyll"
+          ],
+          [
+            "Erbe",
+            "Grugyn Morthwyll"
+          ],
+          [
+            "Lehnsherr",
+            "Haus Arth O'Talgarth"
+          ],
+          [
+            "Ursprung",
+            "Eigenständiges Schiffbauer- und Vasallenhaus der Arth"
+          ],
+          [
+            "Schutzpatronin",
+            "Tethyra, die Seemaid; Nimue, die Dame der See"
+          ]
+        ],
+        "house": {
+          "crestImage": "../Stammbäume/assets/images/houses/Klaueninsel/haus-morthwyll.png",
+          "sideWidth": 100,
+          "connectionPortraitHeight": 80,
+          "connectionTextOffset": 0,
+          "biographyTitle": "Über das Haus",
+          "biographyText": "Haus Morthwyl O’Caer Morben ist ein eigenständiges Ritterfürsten- und Vasallenhaus der Arth in der Wellenklaue. Schiffbau, Seefahrt und Entdeckungsfahrten bilden den Kern seines Ansehens. Der Stammsitz liegt auf einer kleinen Insel; die Qualle im Wappen verweist auf Offenheit und die Fähigkeit, sich wechselnden Strömungen anzupassen.",
+          "abilitiesTitle": "Einfluss und Aufgaben",
+          "abilities": [],
+          "historyTitle": "Geschichte des Hauses",
+          "historyText": "Die Überlieferung führt den Aufstieg auf Schiffbauer zurück, die im Dienst der Arth gute Schiffe fertigten und maritime Anlagen betreuten. Ihre Leistungen wurden mit Caer Morben und der Verantwortung für das umliegende Gebiet belohnt. Collen und Tymora bilden die Gründerfamilie der bestehenden Akte. Trotz späterer Ehen mit Arth ist Morthwyl kein Kadettenzweig dieses Hauses. Ein genaues Gründungsjahr ist nicht gesichert.",
+          "worksTitle": "Prägende Ereignisse",
+          "works": [],
+          "extraSections": [
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Werte und Stellung",
+              "text": "Anpassungsfähigkeit, Pragmatismus und Loyalität bestimmen das Selbstbild. Das Haus legt Wert auf Freiheit und Bescheidenheit und lässt eher die Qualität seiner Arbeit als großen Prunk für sich sprechen. Der Leitspruch lautet „Vom Meer geformt, von den Wellen geführt“."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Traditionen und Hausleben",
+              "text": "Schiffbau wird als über Generationen weitergegebenes Handwerk und als Kunst verstanden. Fahrten in unbekannte Gewässer gelten als Möglichkeit, neues Wissen für die Heimat zu gewinnen. Auch der Beitritt zu den Möwensängern gehört zu den beschriebenen Traditionen. Die Qualle steht für aufrichtige Absichten und Beweglichkeit gegenüber Veränderungen."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Besitz und Lebensgrundlage",
+              "text": "Caer Morben, einige Fischerdörfer und die Inselwirtschaft tragen das Haus. Fischfang versorgt zunächst die Bevölkerung; Holz wird vor allem für Schiffe verwendet. Überschüsse und gebaute Schiffe werden verkauft. Trotz wertvoller maritimer Kenntnisse bleiben die Mittel begrenzt. Verbindungen nach Aldrimar bringen zusätzliche Güter ins Haus."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Kultur und Glaube",
+              "text": "Die Morthwyl sind Cenyri und Inselcenyri mit engen kulturellen Verbindungen nach Aldrimar. Ihre häufig blonde Erscheinung wird in der Hausüberlieferung mit diesen Ehen verbunden. Sie verehren die Seemaid und Nimue, die Dame der See, in einer eher praktischen als besonders inbrünstigen Form."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Verbindungen",
+              "text": "Glendower führt das Haus seit 1725. Grugyn, Arawn und Collen sind als Erben verzeichnet. Lowris Verlobung mit einem namentlich unbekannten Angehörigen des Clans Grendel wurde durch den Überfall auf Hjerim überschattet. Die Überlieferung beschreibt die Unterstützung für Überlebende und die Verbindung zu Wargh; ein erfolgreicher Abschluss der angekündigten Rückgewinnung ist nicht festgelegt."
+            }
+          ],
+          "triviaTitle": "Besonderheiten",
+          "trivia": [],
+          "quotesTitle": "Hausmotto",
+          "quotes": [],
+          "connectionsTitle": "Verbündete und Kadettenhäuser",
+          "connections": [],
+          "documentsTitle": "Mehr über das Haus",
+          "documents": [
+            {
+              "icon": "../Stammbäume/assets/images/houses/Klaueninsel/haus-morthwyll.png",
+              "title": "Haus Morthwyl O'Caer Morben · vollständige Hausseite",
+              "text": "Chronik, Besitz, Wappen und Hof mit verlinkten Portraits.",
+              "link": "../Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-morthwyll"
+            }
+          ],
+          "footer": ""
+        }
+      },
+      "marriagePortraitInventory": "assets/data/source-inventories/marriage-portraits-20261201.json"
+    }
+  }
+}

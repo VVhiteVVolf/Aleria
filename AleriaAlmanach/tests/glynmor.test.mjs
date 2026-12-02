@@ -76,8 +76,8 @@ test('the chandlery is a native Gwynthor-Stadt module with unique sessions and a
   const { entry, path, icon } = glynmorChandleryRegistration(record.family);
   const packagePath = 'Charakter Archiv Exporte/Module/Kerzenmacherei Glynmor/gwynthor-kerzenmacherei-glynmor-2026-11-22.json';
   const published = await json('Stammbäume/assets/data/published-families/glynmor.json');
-  assert.equal(published.revision, 3);
-  assert.equal(published.family.extensions.sourceRevision, 3);
+  assert.equal(published.revision, 4);
+  assert.equal(published.family.extensions.sourceRevision, 4);
   const modulePackage = await json(packagePath);
   assert.deepEqual(modulePackage.module.entry, JSON.parse(JSON.stringify(entry)));
   assert.equal(modulePackage.module.section.key, entry.title);

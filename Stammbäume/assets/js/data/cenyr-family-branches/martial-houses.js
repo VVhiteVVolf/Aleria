@@ -41,13 +41,13 @@ export const martialHouses = {
   'craigddu': {
     revision: 7,
     existingPortraitRevisions: {
-      'person-36234a87': 9,
-      'person-abdbd916': 9,
-      'person-650808a6': 9,
-      'person-f54eea82': 9,
-      'person-70f41f8d': 9,
-      'person-c5e97e4f': 9,
-      'person-9be71788': 9,
+      'person-36234a87': 11,
+      'person-abdbd916': 11,
+      'person-650808a6': 11,
+      'person-f54eea82': 11,
+      'person-70f41f8d': 11,
+      'person-c5e97e4f': 11,
+      'person-9be71788': 11,
     },
     roots: ['Lleuric'],
     description: 'Gwynthorer Baumeister- und Kriegerhaus. Brenwyns und Cyrans Zweige arbeiten in der Baukunst. Weitere Angehörige dienen den Draig als Wachen, Waffenknechte und vereinzelt als Ritter.',
@@ -75,6 +75,7 @@ export const martialHouses = {
   },
   'haus-coeddu': {
     revision: 7,
+    existingPortraitRevisions: { 'catrin-craigddu': 9 },
     roots: ['Dyrban'],
     description: 'Kriegerisches Bürgerhaus aus Gwynthor im Dienst der Draig. Brenrics Linie stellt Waffenknechte und Ritter. Der Zweig seines Vetters Dyrban führt die Waffenschmiede und versieht ebenfalls Wachdienst.',
     members: [
