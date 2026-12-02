@@ -301,7 +301,7 @@
         type: 'select',
         value: personId,
         options: personOptions(family),
-        placeholder: index < 2 ? 'Person auswÃ¤hlen' : 'Weitere Person (optional)'
+        placeholder: index < 2 ? 'Person auswählen' : 'Weitere Person (optional)'
       })).join('');
       fields = `
         ${participantFields}

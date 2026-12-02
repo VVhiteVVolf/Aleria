@@ -145,7 +145,7 @@ vm.runInContext(
 );
 
 context.AleriaFamily.workbench.mount({ root: workbench });
-assert.ok(chartConfig, 'Die Workbench muss den Stammbaum Ã¼ber den isolierten Adapter aufbauen.');
+assert.ok(chartConfig, 'Die Workbench muss den Stammbaum über den isolierten Adapter aufbauen.');
 assert.equal(personCount.textContent, '3');
 assert.equal(relationCount.textContent, '2');
 assert.match(inspector.innerHTML, /data-family-person-id="cassian-vael"/);
@@ -234,4 +234,4 @@ context.AleriaFamily.workbench.unmount({ root: workbench });
 assert.equal(destroyed, true);
 assert.equal(context.AleriaFamily.workbench.getState(workbench).chart, null);
 
-console.log('Family-Workbench OK: direkter Personeneditor, Beziehungsdialog, Fachmanager, Chart-Lifecycle und Ã„nderungsereignisse geprÃ¼ft.');
+console.log('Family-Workbench OK: direkter Personeneditor, Beziehungsdialog, Fachmanager, Chart-Lifecycle und Änderungsereignisse geprüft.');

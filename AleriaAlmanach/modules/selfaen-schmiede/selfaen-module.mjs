@@ -1,7 +1,7 @@
 import { SELFAEN_WORKSHOP_ID } from '../../../shared/selfaen/selfaen-family.mjs';
 import { GWYNTHOR_AREA_ICONS, GWYNTHOR_CITY_PATH } from '../gwynthor-geography/gwynthor-section-layout.mjs';
 import {
-  paragraphs, SELFAEN_LOCATION, SELFAEN_WORKSHOP_EMBLEM, SELFAEN_WORKSHOP_STAFF, SELFAEN_WORKSHOP_TITLE,
+  paragraphs, SELFAEN_LOCATION, SELFAEN_WORKSHOP_EMBLEM, SELFAEN_WORKSHOP_SIGN, SELFAEN_WORKSHOP_STAFF, SELFAEN_WORKSHOP_TITLE,
   selfaenFamilyDocument, selfaenHouseDocument, selfaenPersonConnection, selfaenSceneImage, selfaenStaffMember
 } from './selfaen-details.mjs';
 import { buildSelfaenGoods } from './selfaen-goods.mjs';
@@ -125,7 +125,7 @@ export function buildSelfaenModule() {
     subtitle: 'Kirchliches Metallwerk und Ausrüstung · Familie Sêlfaen im Dienst der Eneiniog',
     type: 'Kirchenschmiede und Harnischwerkstatt', category: 'Gwynthor · Geschäfte',
     image: selfaenSceneImage('aussenansicht'), previewImage: selfaenSceneImage('aussenansicht'),
-    symbol: SELFAEN_WORKSHOP_EMBLEM, icon: '✦', stamp: 'GWYNTHOR · FAMILIE SÊLFAEN',
+    symbol: SELFAEN_WORKSHOP_SIGN, icon: '✦', stamp: 'GWYNTHOR · FAMILIE SÊLFAEN',
     schemaVersion: 1, multipage: true, appendCommentsPage: true, enablePageComments: true,
     sessionCast: SELFAEN_WORKSHOP_STAFF.map(person => person.worldPersonId),
     pages: pages.map(page => ({ schemaVersion: 1, ...page }))

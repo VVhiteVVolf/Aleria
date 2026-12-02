@@ -801,7 +801,7 @@ function prepareFamilyChart(input, options = {}) {
     diagnostics.push(Object.freeze({
       severity: 'warning',
       code: 'INVALID_PERSON_APPEARANCE_PARTNERSHIP',
-      message: 'Eine zusÃ¤tzliche Personenansicht verweist nicht auf eine Beteiligung dieser Person.',
+      message: 'Eine zusätzliche Personenansicht verweist nicht auf eine Beteiligung dieser Person.',
       details: request
     }));
   });

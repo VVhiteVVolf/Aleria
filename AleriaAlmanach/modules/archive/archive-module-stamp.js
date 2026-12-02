@@ -70,8 +70,9 @@ function buildModuleStampSectionOptions(selectedSignature = '') {
 }
 
 function getModuleStampDefaultSectionSignature() {
-  const active = getModuleStampSections().find(section => (section.tab || section.key) === _activeTab);
-  return makeSectionSignature(active || getModuleStampSections()[0] || getVoidModuleSection());
+  const sections = getModuleStampSections();
+  const active = getPreferredArchiveStoredSection(sections);
+  return makeSectionSignature(active || sections[0] || getVoidModuleSection());
 }
 
 function ensureModuleStampDialog() {

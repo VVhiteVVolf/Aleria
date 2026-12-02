@@ -30,6 +30,7 @@ export async function createArchiveRenderHarness({ source, sections = 120, entri
     loadCharacters() { calls.characters++; const block = document.querySelector('.section-block[data-tab="Charaktere"]'); if (block) block.dataset.hasMatches = 'true'; },
     window: { matchMedia: () => ({ matches: false }), AleriaCreatures: { mount() { calls.creatures++; } } }
   });
+  vm.runInContext(await readFile(new URL('../../modules/archive/archive-register-split.js', import.meta.url), 'utf8'), context);
   vm.runInContext(source || await readFile(new URL('../../modules/archive/archive-view.js', import.meta.url), 'utf8'), context);
   vm.runInContext('function getSearch() { return _archiveSearchNeedle; }', context);
   return { document, context, calls, records,

@@ -7,7 +7,7 @@ import { roomModuleId } from '../modules/castell-draig-rooms/wing-layout.mjs';
 
 const moduleFiles = [
   'core/content-safety.js', 'core/app-core.js', 'module-store/module-store-tree.js',
-  'modal/modal-controller.js', 'comments/comments-routing.js', 'archive/archive-view.js',
+  'modal/modal-controller.js', 'comments/comments-routing.js', 'archive/archive-register-split.js', 'archive/archive-view.js',
   'archive/archive-card-meta.js', 'archive/archive-hierarchy-browser.js', 'archive/archive-dashboard.js',
   'scene-transition/scene-transition-state.js', 'scene-transition/scene-transition-target-picker.js'
 ];
@@ -47,7 +47,7 @@ function imageSources(html) {
 test('destination hierarchy reuses all six canonical Draig wings and their household scenes', () => {
   const { context, models, html } = harness(draigSections());
   const model = models()[0];
-  assert.equal(model.tab, 'Völker & Kulturen');
+  assert.equal(model.tab, 'Spielbereich');
   const residential = context.findArchiveHierarchyNode(model.root, roomPath);
   assert.deepEqual(new Set(residential.children.map(node => node.label)), new Set(DRAIG_WINGS.map(wing => wing.title)));
   assert.equal(residential.entries.length, DRAIG_HOUSEHOLDS.length);
@@ -57,6 +57,28 @@ test('destination hierarchy reuses all six canonical Draig wings and their house
   const gawain = context.getSceneTransitionCatalog().find(row => row.entry.id === 'modul-1781470059057');
   assert.equal(gawain.endpoint.threadId, 'modul-1781470059057::session:wohntrakte-gawain');
   assert.ok(context.getSceneTransitionTargetPath(gawain).includes('Castell Draig > Wohntrakte > Grafenflügel'));
+});
+
+test('reader registers relabel scene targets without changing endpoints or duplicate resolution', () => {
+  const entry = scene('ursprung', 'Original');
+  const duplicate = scene('ursprung', 'Duplikat');
+  const alben = scene('uisge-beatha-hueter', 'Versammlung', 'fianna');
+  const legacyTab = 'Völker & Kulturen';
+  const sections = [
+    { key: 'Bräuche und Riten', tab: legacyTab, path: ['Cenyr', 'Bräuche und Riten'], entries: [entry] },
+    { key: 'Celtigerns Wacht', tab: legacyTab, path: ['Cenyr', 'Celtigerns Wacht'], entries: [duplicate] },
+    { key: 'Gwynthor-Stadt', tab: legacyTab, path: roomPath, entries: [scene('werkstatt', 'Werkstatt', 'abend')] },
+    { key: 'Kultur', tab: legacyTab, entries: [alben] }
+  ];
+  const { context, models, html } = harness(sections);
+  const source = context.getSceneTransitionCatalog();
+  const shown = models().flatMap(model => model.root.entries.flatMap(entry => entry.transitionScenes));
+  assert.deepEqual(plain(shown.map(scene => scene.endpoint).sort((a, b) => a.threadId.localeCompare(b.threadId))),
+    plain(source.map(scene => scene.endpoint).sort((a, b) => a.threadId.localeCompare(b.threadId))));
+  assert.match(html(), /Spielbereich/);
+  assert.match(html(), /Völker &gt; Cenyr &gt; Bräuche und Riten/);
+  assert.match(html(), /Völker &gt; Alben &gt; Fianna/);
+  assert.doesNotMatch(html(), /Duplikat|Völker &amp; Kulturen/);
 });
 
 test('current source is excluded while another scene in the same module stays selectable', () => {

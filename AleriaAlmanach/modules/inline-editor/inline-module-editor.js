@@ -89,6 +89,11 @@ function syncInlinePageField(input) {
     return;
   }
 
+  if (field === 'newspaper') {
+    page.newspaper = parseArchiveNewspaperIds(input.value);
+    return;
+  }
+
   if (field === 'commentDivider') {
     page[field] = !!input.checked;
     renderPage(currentPage, 0);
@@ -495,6 +500,7 @@ function buildInlineComplexEditor(entry, page, type) {
   if (type === 'rank-directory') return wrapInlineEditor(`${moduleMeta}${buildInlineRankDirectoryEditor(page)}`);
   if (type === 'family-directory') return wrapInlineEditor(`${moduleMeta}${buildFamilyDirectoryEditorContent(page, 'inline')}`);
   if (type === 'notice-board-embed') return wrapInlineEditor(`${moduleMeta}${buildNoticeBoardEmbedEditorField(page, true)}`);
+  if (type === 'newspaper') return wrapInlineEditor(`${moduleMeta}${buildArchiveNewspaperEditorField(page, true)}`);
   if (type === 'theatre-program') return wrapInlineEditor(`${moduleMeta}${buildInlineTheatreProgramEditor(page)}`);
   if (type === 'language') return wrapInlineEditor(`${moduleMeta}${buildInlineLanguageEditor(page)}`);
   if (type === 'name-list') return wrapInlineEditor(`${moduleMeta}${buildInlineNameListEditor(page)}`);

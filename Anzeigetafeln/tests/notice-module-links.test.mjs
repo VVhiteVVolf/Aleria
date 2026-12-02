@@ -5,6 +5,7 @@ import vm from 'node:vm';
 import { NOTICE_MODULE_REFERENCES, moduleHref, moduleMentions, normalizeModuleHref } from '../assets/js/links/notice-module-links-model.mjs';
 
 const base = 'https://aleria.test/Anzeigetafeln/tafel.html';
+const registerSplit = readFileSync(new URL('../../AleriaAlmanach/modules/archive/archive-register-split.js', import.meta.url), 'utf8');
 test('only safe local Almanach entry links survive normalization', () => {
   const expected = '/AleriaAlmanach/AleriaAlmanach.html?entry=lothaires-arkaneum';
   assert.equal(moduleHref('lothaires-arkaneum'), expected);
@@ -33,19 +34,22 @@ test('all automatic destinations belong to existing canonical modules', () => {
   for (const reference of NOTICE_MODULE_REFERENCES) assert.ok(sources.includes(`"id": "${reference.id}"`), reference.id);
 });
 
-test('archive entry links open only after startup, through existing navigation, without changing other state', () => {
+test('archive entry links open only after startup, through existing navigation, without changing other state', async () => {
   const source = readFileSync(new URL('../../AleriaAlmanach/modules/archive/archive-entry-links.js', import.meta.url), 'utf8');
   for (const [search, expected] of [['?entry=lothaires-arkaneum', ['lothaires-arkaneum']], ['', []]]) {
     let ready; const opened = [];
     const context = { window: { location: { search }, addEventListener: (event, callback, options) => {
       assert.equal(event, 'almanach:app-ready'); assert.equal(options.once, true); ready = callback;
     } }, URLSearchParams, openArchiveEntryById: id => opened.push(id) };
-    vm.runInNewContext(source, context);
+    vm.runInNewContext(registerSplit + '\n' + source, context);
     assert.deepEqual(opened, []);
-    ready(); assert.deepEqual(opened, expected);
+    await ready();
+    assert.deepEqual(opened, expected);
   }
   const shell = readFileSync(new URL('../../AleriaAlmanach/AleriaAlmanach.html', import.meta.url), 'utf8');
-  assert.ok(shell.indexOf('archive-entry-links.js') < shell.indexOf('src="./app.js'));
+  const splitIndex = shell.indexOf('archive-register-split.js');
+  const linksIndex = shell.indexOf('archive-entry-links.js');
+  assert.ok(splitIndex >= 0 && splitIndex < linksIndex && linksIndex < shell.indexOf('src="./app.js'));
 });
 test('quest links select actual session pages and open only existing saved character or creature sheets', async () => {
   const source=readFileSync(new URL('../../AleriaAlmanach/modules/archive/archive-entry-links.js',import.meta.url),'utf8');
@@ -58,7 +62,7 @@ test('quest links select actual session pages and open only existing saved chara
       findCurrentSectionByEntryId:()=>({entry}),getValidSections:()=>[{entries:[entry]}],getPages:entry=>entry.pages,
       openArchiveEntryById:(id,options)=>calls.push(['module',id,options.pageIndex]),
       loadCharacters:async()=>{},getCharacterById:id=>({id}),openCharProfile:id=>calls.push(['character',id]),showAppStatus:message=>{throw Error(message);}};
-    vm.runInNewContext(routing+'\n'+source,context);await ready();
+    vm.runInNewContext(registerSplit+'\n'+routing+'\n'+source,context);await ready();
     assert.deepEqual(calls,[search.includes('thread=')?['module','inn',1]:search.includes('character=')?['character','mara']:['creature','hanno']]);
   }
 });

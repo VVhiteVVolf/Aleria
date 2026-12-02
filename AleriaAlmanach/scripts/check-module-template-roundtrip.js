@@ -45,6 +45,7 @@ const sources = [
   'modules/guild-services/guild-services-data.js',
   'modules/family-directory/family-directory-data.js',
   'modules/notice-board-embed/notice-board-embed.js',
+  'modules/newspaper-edition/newspaper-edition.js',
   'modules/rank-directory/rank-directory-data.js',
   'modules/theatre-program/theatre-program-data.js',
   'modules/theatre-program/theatre-program-renderer.js',

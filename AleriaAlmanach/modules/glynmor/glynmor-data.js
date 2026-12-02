@@ -2,26 +2,25 @@
 (function registerGwynthorGlynmor() {
   const modules = [
   {
-    "key": "Kerzenmacherei Glynmor",
+    "key": "Gwynthor-Stadt",
     "tab": "Völker & Kulturen",
     "path": [
       "Cenyr",
       "Celtigerns Wacht",
       "Llamreis Ankunft",
       "Bannkreis Gwynthor",
-      "Gwynthor-Stadt",
-      "Kerzenmacherei Glynmor"
+      "Gwynthor-Stadt"
     ],
-    "iconUrl": "./assets/glynmor/ladenschild-v1.webp",
-    "desc": "Kerzenladen und Ziehwerkstatt der Familie Glynmor in Gwynthor-Stadt.",
-    "icon": "./assets/glynmor/ladenschild-v1.webp",
-    "description": "Kerzenladen und Ziehwerkstatt der Familie Glynmor in Gwynthor-Stadt.",
+    "iconUrl": "../IconOrdner/Länder und Häuser Icons/Haus Draig/Gwynthor.png",
+    "desc": "Orte und Geschäfte innerhalb Gwynthors.",
+    "icon": "../IconOrdner/Länder und Häuser Icons/Haus Draig/Gwynthor.png",
+    "description": "Orte und Geschäfte innerhalb Gwynthors.",
     "entry": {
       "id": "gwynthor-kerzenmacherei-glynmor",
       "title": "Kerzenmacherei Glynmor",
       "subtitle": "Kerzenladen und Familienwerkstatt in Gwynthor-Stadt",
       "type": "Bürgerliches Handwerk",
-      "category": "Kerzenmacherei Glynmor",
+      "category": "Gwynthor-Stadt · Geschäfte",
       "symbol": "./assets/glynmor/ladenschild-v1.webp",
       "crest": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Glynmor/glynmor-wappen-v1.png",
       "image": "./assets/glynmor/scenes/gasse-v1.webp",

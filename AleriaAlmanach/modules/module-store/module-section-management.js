@@ -210,7 +210,7 @@ function clearModuleSectionManagerForm(options = {}) {
   const path = document.getElementById('msm-path');
   const desc = document.getElementById('msm-desc');
   const icon = document.getElementById('msm-icon');
-  if (tab) tab.value = defaultTab;
+  if (tab) tab.value = AleriaArchiveRegisterSplit.getStoredTab(defaultTab);
   if (path) path.value = '';
   if (desc) desc.value = '';
   if (icon) icon.value = '';
@@ -364,7 +364,7 @@ function getDefaultModuleImportTargetSignature(sections) {
     ? findCurrentSectionByEntryId(currentEntry.id)?.section
     : null;
   if (current) return makeSectionSignature(current);
-  const activeSection = sections.find(section => (section.tab || section.key) === _activeTab);
+  const activeSection = getPreferredArchiveStoredSection(sections);
   if (activeSection) return makeSectionSignature(activeSection);
   return sections[0] ? makeSectionSignature(sections[0]) : '';
 }
@@ -576,7 +576,7 @@ function saveModuleSectionEditor() {
   syncModuleSectionNodeEdits(nodeId, { title, desc, iconUrl });
 
   saveModuleStore();
-  _activeTab = section.tab || section.key;
+  selectArchiveSection(section);
   renderAll();
   _moduleSectionEditorSignature = `node::${nodeId}`;
   _moduleSectionEditorMode = 'edit';
@@ -627,7 +627,7 @@ function createChildModuleSectionFromEditor() {
   }
 
   saveModuleStore();
-  _activeTab = result.section.tab || result.section.key;
+  selectArchiveSection(result.section);
   _moduleSectionEditorSignature = makeSectionSignature(result.section);
   _moduleSectionEditorMode = 'edit';
   renderAll();
@@ -682,7 +682,7 @@ function moveModuleSectionToParent(signature, targetSignature) {
   });
 
   saveModuleStore();
-  _activeTab = source.tab || source.key;
+  selectArchiveSection(source);
   renderAll();
   renderModuleSectionManager();
   setModuleSectionManagerStatus(`"${getSectionLeafLabel(source)}" wurde unter "${label}" verschoben.`, 'success');
@@ -690,7 +690,7 @@ function moveModuleSectionToParent(signature, targetSignature) {
 }
 
 function saveModuleSectionFromManager() {
-  const tab = String(document.getElementById('msm-tab')?.value || '').trim();
+  const tab = AleriaArchiveRegisterSplit.getStoredTab(String(document.getElementById('msm-tab')?.value || '').trim());
   const path = parseSectionPathInput(document.getElementById('msm-path')?.value || '');
   const desc = String(document.getElementById('msm-desc')?.value || '').trim();
   const iconUrl = String(document.getElementById('msm-icon')?.value || '').trim();
@@ -713,8 +713,8 @@ function saveModuleSectionFromManager() {
   const existed = getUniqueModuleSections().some(existing => makeSectionSignature(existing) === signature);
   const result = ensureModuleSectionPath(section, { updateDesc: true });
   saveModuleStore();
-  _activeTab = tab;
-  if (typeof setActiveArchivePath === 'function') setActiveArchivePath(tab, []);
+  selectArchiveSection(result.section || section);
+  if (!AleriaArchiveRegisterSplit.isLegacyTab(tab)) setActiveArchivePath(tab, []);
   renderAll();
   renderModuleSectionManager();
   clearModuleSectionManagerForm({ mode: _moduleSectionCreateMode });
@@ -747,7 +747,7 @@ function moveModuleToSection(entryId, targetSignature, options = {}) {
   }
 
   if (!options.deferSave) saveModuleStore();
-  _activeTab = targetSection.tab || targetSection.key;
+  selectArchiveSection(targetSection, current.entry);
   if (!options.deferRender) renderAll();
   if (!options.silent) showAppStatus(`Modul nach "${getSectionOptionLabel(targetSection)}" verschoben.`, 'success');
   return true;

@@ -9,6 +9,8 @@ import { FAMILY_REGISTRY } from '../../Stammbäume/assets/js/data/families.regis
 import { assertValidFamily } from '../../Stammbäume/assets/js/domain/family-schema.js';
 import { reconcileFamilyWithProjectOrigin } from '../../Stammbäume/assets/js/modules/family-sync/project-origin-reconciliation.js';
 import { glynmorChandleryRegistration } from '../modules/glynmor/glynmor-chandlery-module.mjs';
+import { GLYNMOR_SIGN } from '../modules/glynmor/glynmor-chandlery-scenes.mjs';
+import { GWYNTHOR_AREA_ICONS, GWYNTHOR_CITY_PATH } from '../modules/gwynthor-geography/gwynthor-section-layout.mjs';
 
 const root = new URL('../../', import.meta.url);
 const read = path => readFile(new URL(path, root));
@@ -74,14 +76,9 @@ test('only the 21 named people enter the Gwynthor character register and Meera r
 
 test('the chandlery is a native Gwynthor-Stadt module with unique sessions and a complete original art inventory', async () => {
   const { entry, path, icon } = glynmorChandleryRegistration(record.family);
-  const packagePath = 'Charakter Archiv Exporte/Module/Kerzenmacherei Glynmor/gwynthor-kerzenmacherei-glynmor-2026-11-22.json';
-  const published = await json('Stammbäume/assets/data/published-families/glynmor.json');
-  assert.equal(published.revision, 4);
-  assert.equal(published.family.extensions.sourceRevision, 4);
-  const modulePackage = await json(packagePath);
-  assert.deepEqual(modulePackage.module.entry, JSON.parse(JSON.stringify(entry)));
-  assert.equal(modulePackage.module.section.key, entry.title);
-  assert.equal(path.at(-2), 'Gwynthor-Stadt');
+  assert.deepEqual(path, GWYNTHOR_CITY_PATH);
+  assert.equal(icon, GWYNTHOR_AREA_ICONS['Gwynthor-Stadt']);
+  assert.equal(entry.symbol, GLYNMOR_SIGN);
   assert.equal(entry.id, GLYNMOR_MODULE_ID);
   assert.equal(entry.pages.length, 8);
   assert.equal(new Set(entry.pages.map(page => page.commentThreadKey)).size, entry.pages.length);
@@ -98,7 +95,7 @@ test('the chandlery is a native Gwynthor-Stadt module with unique sessions and a
   const roles = trees.flatMap(tree => tree.levels.flatMap(level => level.nodes));
   assert.equal(roles.length, 7);
   const art = await json('AleriaAlmanach/assets/glynmor/manifest.json');
-  const expectedPaths = [icon, ...scenes.map(page => page.image), ...services.map(service => service.icon),
+  const expectedPaths = [entry.symbol, ...scenes.map(page => page.image), ...services.map(service => service.icon),
     ...roles.filter(role => role.portrait.includes('/roles/')).map(role => role.portrait)]
     .map(path => path.replace(/^\.\//, 'AleriaAlmanach/')).sort();
   assert.deepEqual(art.images.map(row => row.path).sort(), expectedPaths);

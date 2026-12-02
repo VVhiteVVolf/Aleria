@@ -9,6 +9,16 @@ const SECTION_THEME_META = {
     label: 'Kulturarchiv',
     note: 'Völker, Tavernen, Bräuche und Alltagsbilder der Welt.'
   },
+  Spielbereich: {
+    slug: 'kultur',
+    label: 'Spielbereich',
+    note: 'Orte und bespielbare Szenen.'
+  },
+  Völker: {
+    slug: 'kultur',
+    label: 'Völker',
+    note: 'Gemeinschaften, Bräuche und Riten.'
+  },
   'Sitte & Etiquette': {
     slug: 'kultur',
     label: 'Sitten & Gebräuche',
@@ -94,7 +104,8 @@ function encodeArchivePathData(path = []) {
 
 function decodeArchivePathData(value) {
   try {
-    const parsed = JSON.parse(decodeURIComponent(String(value || '')));
+    const serialized = String(value || '');
+    const parsed = JSON.parse(serialized.startsWith('[') ? serialized : decodeURIComponent(serialized));
     return Array.isArray(parsed) ? parsed.map(part => String(part || '').trim()).filter(Boolean) : [];
   } catch {
     return [];
@@ -102,12 +113,41 @@ function decodeArchivePathData(value) {
 }
 
 function getActiveArchivePath(tab = _activeTab) {
-  const path = _archivePathByTab.get(tab) || [];
-  return globalThis.AleriaGwynthorGeography?.projectGwynthorPath(path, tab) || path;
+  const displayTab = AleriaArchiveRegisterSplit.getDisplayTab(tab);
+  const path = _archivePathByTab.get(displayTab) || [];
+  const geographyTab = AleriaArchiveRegisterSplit.getGeographyTab(displayTab);
+  return globalThis.AleriaGwynthorGeography?.projectGwynthorPath(path, geographyTab) || path;
 }
 
 function setActiveArchivePath(tab, path = []) {
-  _archivePathByTab.set(tab, Array.isArray(path) ? path.map(part => String(part || '').trim()).filter(Boolean) : []);
+  const parts = Array.isArray(path) ? path.map(part => String(part || '').trim()).filter(Boolean) : [];
+  _archivePathByTab.set(AleriaArchiveRegisterSplit.getDisplayTab(tab, parts), parts);
+}
+
+function getArchiveDisplaySections() {
+  return AleriaArchiveRegisterSplit.projectSections(getValidSections());
+}
+
+function getPreferredArchiveStoredSection(sections, tab = _activeTab) {
+  if (!AleriaArchiveRegisterSplit.isDisplayTab(tab)) {
+    return sections.find(section => (section.tab || section.key) === tab) || null;
+  }
+  const displaySections = getArchiveTabSections(AleriaArchiveRegisterSplit.projectSections(sections), tab);
+  const path = getActiveArchivePath(tab);
+  const permitted = new Set(sections);
+  const storedTargets = displaySections
+    .map(display => ({ display, stored: AleriaArchiveRegisterSplit.getStoredSection(display) }))
+    .filter(({ stored }) => permitted.has(stored));
+  const preferred = storedTargets.find(({ display }) => archivePathsEqual(getSectionPathParts(display), path)) || storedTargets[0];
+  return preferred?.stored || null;
+}
+
+function selectArchiveSection(section, entry) {
+  const { tab, path } = AleriaArchiveRegisterSplit.getDisplayLocation(section, entry);
+  _activeTab = tab;
+  if (!AleriaArchiveRegisterSplit.isDisplayTab(tab)) return;
+  setActiveArchivePath(tab, path);
+  expandArchiveHierarchyPath(tab, path);
 }
 
 function normalizeArchivePathPart(part) {
@@ -125,9 +165,10 @@ function getSectionThemeMeta(sectionKey) {
 
 function getThemeMetaForSection(section, sections) {
   if (!section) return SECTION_THEME_META.Archive;
-  if (SECTION_THEME_META[section.key]) return getSectionThemeMeta(section.key);
   const tab = section.tab || section.key;
-  const topSection = (sections || getValidSections()).find(item =>
+  if (AleriaArchiveRegisterSplit.isDisplayTab(tab)) return getSectionThemeMeta(tab);
+  if (SECTION_THEME_META[section.key]) return getSectionThemeMeta(section.key);
+  const topSection = (sections || getArchiveDisplaySections()).find(item =>
     (item.tab || item.key) === tab && SECTION_THEME_META[item.key]
   );
   return topSection ? getSectionThemeMeta(topSection.key) : SECTION_THEME_META.Archive;
@@ -137,7 +178,8 @@ function getThemeMetaForTab(tab, sections) {
   if (tab === 'Alle') return SECTION_THEME_META.Archive;
   if (tab === 'Charaktere') return SECTION_THEME_META.Charaktere;
   if (tab === 'Kreaturen') return SECTION_THEME_META.Kreaturen;
-  const source = sections || getValidSections();
+  if (AleriaArchiveRegisterSplit.isDisplayTab(tab)) return getSectionThemeMeta(tab);
+  const source = sections || getArchiveDisplaySections();
   const section = source.find(item => (item.tab || item.key) === tab);
   return getThemeMetaForSection(section, source);
 }
@@ -145,6 +187,9 @@ function getThemeMetaForTab(tab, sections) {
 function getThemeMetaForEntry(entry) {
   if (!entry?.id) return SECTION_THEME_META.Archive;
   const found = findCurrentSectionByEntryId(entry.id);
+  if (found && AleriaArchiveRegisterSplit.isLegacyTab(found.section.tab || found.section.key)) {
+    return getSectionThemeMeta(AleriaArchiveRegisterSplit.getDisplayLocation(found.section, found.entry).tab);
+  }
   return getThemeMetaForSection(found?.section);
 }
 
@@ -154,9 +199,9 @@ function updateSidebarCurrentNote(tab = _activeTab, sections) {
   const meta = getThemeMetaForTab(tab, sections);
   const section = tab === 'Alle' || tab === 'Charaktere' || tab === 'Kreaturen'
     ? null
-    : (sections || getValidSections()).find(item => (item.tab || item.key) === tab);
+    : (sections || getArchiveDisplaySections()).find(item => (item.tab || item.key) === tab);
   const label = tab === 'Alle' ? 'Alle Bereiche' : tab;
-  const text = section?.desc || meta.note;
+  const text = AleriaArchiveRegisterSplit.isDisplayTab(tab) ? meta.note : section?.desc || meta.note;
   note.innerHTML = `
     <div class="sidebar-shelf-kicker">${escapeHtml(meta.label)}</div>
     <div class="sidebar-shelf-text">${escapeHtml(text)}</div>
@@ -184,6 +229,10 @@ function applyModalTheme(entry) {
 function openArchiveEntryById(entryId, options = {}) {
   const found = findCurrentSectionByEntryId(String(entryId || ''));
   if (!found?.entry) return;
+  if (options.revealRegister && AleriaArchiveRegisterSplit.isLegacyTab(found.section.tab || found.section.key)) {
+    selectArchiveSection(found.section, found.entry);
+    renderAll();
+  }
   openModal(found.entry, { pageIndex: options.pageIndex });
 }
 
@@ -511,14 +560,20 @@ function getArchiveRootSection(tabSections = [], tab = _activeTab) {
 }
 
 function switchTab(tab, options = {}) {
+  tab = AleriaArchiveRegisterSplit.getDisplayTab(tab, options.path);
   _activeTab = tab;
   if (options.resetPath) setActiveArchivePath(tab, []);
+  const hasPath = Array.isArray(options.path);
+  if (hasPath) {
+    setActiveArchivePath(tab, options.path);
+    expandArchiveHierarchyPath(tab, options.path);
+  }
   const main = document.getElementById('main-content');
   const rendered = main?.dataset.archiveRenderedTab === tab
     || (!!_archiveSearchNeedle && main?.dataset.archiveRenderedSearch === _archiveSearchNeedle);
   // Direct sidebar/profile navigation uses the same entry point as tab buttons.
   // Its target may not have been mounted yet on the lightweight overview.
-  if (options.render || (!options.sections && !rendered)) {
+  if (options.render || hasPath || (!options.sections && !rendered)) {
     renderAll();
     return;
   }
@@ -551,6 +606,7 @@ function renderAll() {
   const main    = document.getElementById('main-content');
   const tabsNav = document.getElementById('gallery-tabs');
   if (!main || !tabsNav) return;
+  _activeTab = AleriaArchiveRegisterSplit.getDisplayTab(_activeTab);
   const previousHierarchy = main.querySelector('[data-archive-hierarchy-tab]');
   const previousHierarchyTab = previousHierarchy?.dataset.archiveHierarchyTab || '';
   const previousHierarchyScroll = previousHierarchy?.querySelector('.archive-hierarchy-tree-scroll')?.scrollTop || 0;
@@ -559,7 +615,7 @@ function renderAll() {
     : !window.matchMedia('(max-width: 1100px)').matches;
   clearTimeout(_archiveSearchRenderTimer);
   _archiveSearchRenderTimer = null;
-  const sections = getValidSections();
+  const sections = getArchiveDisplaySections();
   const searchActive = !!_archiveSearchNeedle;
   const showDashboard = _activeTab === 'Alle' && !searchActive;
   const showCharacters = _activeTab === 'Charaktere' || searchActive;
@@ -675,7 +731,7 @@ function renderAll() {
             <div class="card-grid"></div>
           </section>
         </div>`
-      : `${renderArchiveSectionBand(section, filteredEntries, { isCustom: customSectionSignatures.has(sectionSignature) })}<div class="card-grid"></div>`;
+      : `${renderArchiveSectionBand(section, filteredEntries, { isCustom: customSectionSignatures.has(makeSectionSignature(AleriaArchiveRegisterSplit.getStoredSection(section))) })}<div class="card-grid"></div>`;
     main.appendChild(block);
     const grid = block.querySelector('.card-grid');
     priorityCardImageBudget -= renderArchiveSectionCards(grid, section, filteredEntries, {

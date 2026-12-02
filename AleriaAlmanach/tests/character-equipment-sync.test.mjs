@@ -108,8 +108,8 @@ test('ein Import verknuepft mehrere bislang unverknuepfte Waffen vor dem Inventa
     combatProfile: baseProfile({
       weapons: [
         { id: 'default-unarmed-melee', name: 'Nahkampf', weaponType: 'unarmed' },
-        { id: 'fenrir-greataxe', name: 'GroÃŸaxt', weaponType: 'axe', damageFormula: '1d12' },
-        { id: 'fenrir-handaxe-pair', name: 'EinhandÃ¤xte (Paar)', weaponType: 'axe', damageFormula: '1d6' },
+        { id: 'fenrir-greataxe', name: 'Großaxt', weaponType: 'axe', damageFormula: '1d12' },
+        { id: 'fenrir-handaxe-pair', name: 'Einhandäxte (Paar)', weaponType: 'axe', damageFormula: '1d6' },
         { id: 'fenrir-throwing-axe', name: 'Wurfaxt', weaponType: 'axe', damageFormula: '1d6' },
         { id: 'fenrir-roundshield-bash', name: 'Huskarl-Rundschild', weaponType: 'shield', damageFormula: '1d4' }
       ]

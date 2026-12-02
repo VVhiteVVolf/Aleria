@@ -30,8 +30,6 @@
 .card-image-wrap { position: relative; display: block; flex-shrink: 0; width: 100%; height: 112px; overflow: hidden; background: var(--almanach-background); }
 .card-image-wrap img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 25%; }
 .card-placeholder-inner { display: grid; width: 100%; height: 100%; place-items: center; color: var(--almanach-brass); font-size: 3rem; background: radial-gradient(ellipse, #f5f0e2, #e6d8ba); }
-.entry-card-emblem .card-image-wrap { background: radial-gradient(ellipse, #fbf8ef, #ede3ce); }
-.entry-card-emblem .card-image-wrap img { object-fit: contain; padding: 1rem; }
 .entry-card-lock { position: absolute; top: 0.65rem; right: 0.65rem; padding: 0.35rem 0.5rem; background: #f5f0e2; color: var(--almanach-ink); border: 1px solid var(--almanach-line); font: 600 0.64rem/1.3 'Cinzel', serif; }
 .entry-card-copy { display: grid; align-content: start; gap: .3rem; flex: 1; width: 100%; padding: .5rem .75rem; }
 .entry-card-category { color: var(--almanach-muted); font: 600 .64rem/1.4 'Cinzel', serif; letter-spacing: .025em; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
@@ -58,6 +56,5 @@
   .entry-card-copy { padding: .65rem; }
   .entry-card-category { font-size: .58rem; }
   .entry-card-meta { width: auto; min-height: 0; margin: 0 .65rem; padding: .4rem 0; gap: .25rem .5rem; font-size: .76rem; }
-  .entry-card-emblem .card-image-wrap img { padding: .45rem; }
 }
 @media (prefers-reduced-motion: reduce) { .entry-card { transition: none; } }

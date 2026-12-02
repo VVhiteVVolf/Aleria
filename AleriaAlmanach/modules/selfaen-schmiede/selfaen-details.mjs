@@ -3,6 +3,7 @@ import { SELFAEN_EMBLEM, SELFAEN_FAMILY_ID, SELFAEN_PEOPLE, selfaenPerson, selfa
 export const SELFAEN_WORKSHOP_TITLE = 'Kirchenschmiede Sêlfaen';
 export const SELFAEN_LOCATION = 'Gwynthor-Stadt · nahe dem Kathedralbezirk';
 export const SELFAEN_ART = './assets/selfaen-schmiede';
+export const SELFAEN_WORKSHOP_SIGN = `${SELFAEN_ART}/ladenschild-v1.webp`;
 export const SELFAEN_WORKSHOP_EMBLEM = `../Stammbäume/${SELFAEN_EMBLEM}`;
 export const SELFAEN_WORKSHOP_STAFF = SELFAEN_PEOPLE.filter(person => person.workshop);
 

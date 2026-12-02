@@ -16,7 +16,7 @@ export async function mountRoseChase(dock, { assetUrl, muted, signal, onClose })
   const localSignal = lifetime.signal;
   signal?.addEventListener('abort', stop, { once: true, signal: localSignal });
   try {
-    const stylesheet = new URL('./chase-game.css?v=20261120-rosenflucht-v11', import.meta.url).href;
+    const stylesheet = new URL('./chase-game.css?v=20261202-css-utf8-v1', import.meta.url).href;
     const [art] = await Promise.all([
       loadChaseArt(environment, assetUrl, localSignal),
       loadGameStylesheet(document, stylesheet, localSignal)

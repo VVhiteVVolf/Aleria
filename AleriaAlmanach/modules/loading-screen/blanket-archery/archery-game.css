@@ -105,7 +105,7 @@
   font: clamp(12px, 1.35vw, 17px)/1.18 Georgia, serif;
   pointer-events: none;
 }
-.blanket-archery__speech q { quotes: '„' '“' '‚' '‘'; }
+.blanket-archery__speech q { quotes: "\201e" "\201c" "\201a" "\2018"; }
 .blanket-archery__speech::after {
   content: '';
   position: absolute;

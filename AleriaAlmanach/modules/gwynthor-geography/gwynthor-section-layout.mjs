@@ -1,3 +1,6 @@
+import { BANNKREIS_ENTRY_ICONS, BANNKREIS_SECTION_ICONS } from './gwynthor-bannkreis-sidebar-icons.mjs';
+import { GWYNTHOR_CITY_ENTRY_ICONS } from './gwynthor-city-sidebar-icons.mjs';
+
 const tab = 'Völker & Kulturen';
 const region = ['Cenyr', 'Celtigerns Wacht', 'Llamreis Ankunft'];
 export const GWYNTHOR_BANNKREIS_PATH = [...region, 'Bannkreis Gwynthor'];
@@ -5,10 +8,14 @@ export const GWYNTHOR_CITY_PATH = [...GWYNTHOR_BANNKREIS_PATH, 'Gwynthor-Stadt']
 const owainPath = [...GWYNTHOR_BANNKREIS_PATH, 'Owains Anwesen & Gestüt'];
 const redGatePath = [...GWYNTHOR_BANNKREIS_PATH, 'Zum Roten Tor'];
 const owainIds = new Set(['modul-1781813764249', 'herberge-bei-owains-anwesen', 'owains-anwesen']);
+const chandleryId = 'gwynthor-kerzenmacherei-glynmor';
+const chandleryLegacyPath = [...GWYNTHOR_CITY_PATH, 'Kerzenmacherei Glynmor'];
 const normalize = value => String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
 const pathKey = path => path.map(normalize).join('/');
 const isBannkreis = label => /^(?:gwynthor\s*-?\s*bannkreis|bannkreis\s+gwynthor)$/i.test(label || '');
 const samePath = (a, b) => pathKey(a) === pathKey(b);
+const startsWithPath = (path, prefix) => prefix.every((part, index) => normalize(path[index]) === normalize(part));
+const ownIcon = (icons, key) => Object.hasOwn(icons, key) ? icons[key] : '';
 const slug = value => normalize(value).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const nodeId = path => `node:volker-kulturen:${path.map(slug).join('/')}`;
 const iconRoot = '../IconOrdner/Länder und Häuser Icons/Haus Draig/';
@@ -27,6 +34,25 @@ export const GWYNTHOR_AREA_ICONS = Object.freeze({
   'Zum Roten Drachen': '../IconOrdner/Welt Pins/Taverne.png',
   'Bräuche und Riten': '../IconOrdner/ReiterIcons/Weltpfade/sitte-etiquette.png'
 });
+
+export function sidebarEntryIcon(entry, path, sectionTab) {
+  if (sectionTab !== tab || !Array.isArray(path) || !startsWithPath(path, GWYNTHOR_BANNKREIS_PATH)) return '';
+  if (!startsWithPath(path, GWYNTHOR_CITY_PATH)) return ownIcon(BANNKREIS_ENTRY_ICONS, entry?.id);
+  const citySection = path[GWYNTHOR_CITY_PATH.length];
+  return ownIcon(GWYNTHOR_CITY_ENTRY_ICONS, entry?.id)
+    || (/^Castell (Draig|Gafyr|Saethwyr|Wyrm)$/.test(citySection || '') ? ownIcon(GWYNTHOR_AREA_ICONS, citySection) : '');
+}
+
+export function sidebarSectionIcon(path, sectionTab) {
+  if (sectionTab !== tab || !Array.isArray(path) || !path.length) return '';
+  if (path.length <= region.length) {
+    return startsWithPath(region, path) ? ownIcon(GWYNTHOR_AREA_ICONS, path.at(-1)) : '';
+  }
+  if (!startsWithPath(path, GWYNTHOR_BANNKREIS_PATH)) return '';
+  const label = path.at(-1);
+  const rural = !startsWithPath(path, GWYNTHOR_CITY_PATH) && ownIcon(BANNKREIS_SECTION_ICONS, label);
+  return rural || ownIcon(GWYNTHOR_AREA_ICONS, label);
+}
 
 export function projectGwynthorPath(path, sectionTab = tab) {
   if (sectionTab !== tab || !Array.isArray(path) || !region.every((part, i) => normalize(path[i]) === normalize(part))) return path;
@@ -59,6 +85,7 @@ function pathForEntry(entry, path, sectionTab) {
   if (sectionTab !== tab || !region.every((part, i) => normalize(path[i]) === normalize(part))) return path;
   if (owainIds.has(entry?.id)) return owainPath;
   if (/^(?:gasthof\s*[-–·]?\s*)?zum roten tor$/i.test(entry?.title || '') || entry?.id === 'zum-roten-tor') return redGatePath;
+  if (entry?.id === chandleryId && samePath(path, chandleryLegacyPath)) return GWYNTHOR_CITY_PATH;
   return path;
 }
 
@@ -82,9 +109,9 @@ export function projectGwynthorSections(sections, { nodes = [] } = {}) {
     return [...groups.values()].map(({ path, entries }) => {
       const originalNodeMatches = section.nodeId && samePath(paths.get(section.nodeId) || [], path);
       const targetNodeId = originalNodeMatches ? section.nodeId : nodeByPath.get(pathKey(path));
-      const ownIcon = GWYNTHOR_AREA_ICONS[path.at(-1)];
+      const icon = sidebarSectionIcon(path, section.tab);
       const result = { ...section, key: path.at(-1) || section.key, path, entries,
-        ...(ownIcon ? { iconUrl: ownIcon } : {}) };
+        ...(icon ? { iconUrl: icon } : {}) };
       if (targetNodeId) result.nodeId = targetNodeId;
       else if (section.nodeId && !samePath(projected, path)) delete result.nodeId;
       return result;
@@ -93,7 +120,7 @@ export function projectGwynthorSections(sections, { nodes = [] } = {}) {
 }
 
 // Node IDs and entry identities are stable references. Existing nodes are
-// reparented; duplicate legacy aliases remain valid instead of being deleted.
+// reparented; only the unused singleton section of the chandlery is retired.
 export function migrateGwynthorModuleStore(payload, builtinSections = []) {
   if (!payload || typeof payload !== 'object') return payload;
   const originalNodes = payload.moduleSectionNodes || [], oldPaths = nodePaths(originalNodes);
@@ -129,7 +156,8 @@ export function migrateGwynthorModuleStore(payload, builtinSections = []) {
   for (const node of nodes) {
     const path = desired.get(node.id); if (!path?.length) continue;
     node.parentId = ensurePath(path.slice(0, -1)); node.title = path.at(-1);
-    if (GWYNTHOR_AREA_ICONS[node.title]) node.iconUrl = GWYNTHOR_AREA_ICONS[node.title];
+    const icon = sidebarSectionIcon(path, node.tab);
+    if (icon) node.iconUrl = icon;
     if (Array.isArray(node.path)) node.path = path;
   }
   const customSections = projectGwynthorSections(payload.customSections || [], { nodes });
@@ -141,5 +169,25 @@ export function migrateGwynthorModuleStore(payload, builtinSections = []) {
   for (const section of customSections) for (const entry of section.entries || []) {
     if (owainIds.has(entry.id) && section.nodeId) assignments[entry.id] = section.nodeId;
   }
-  return { ...payload, moduleSectionNodes: nodes, customSections, moduleSectionMoves, moduleNodeAssignments: assignments };
+  const chandleryNode = assignments[chandleryId];
+  if (samePath(desired.get(chandleryNode) || [], chandleryLegacyPath)) assignments[chandleryId] = ensurePath(GWYNTHOR_CITY_PATH);
+
+  // Keep the older section when other modules or nested sections still use it.
+  const retainedNodes = new Set([
+    ...nodes.map(node => node.parentId),
+    ...Object.values(assignments),
+    ...Object.values(moduleSectionMoves).map(section => section.nodeId)
+  ]);
+  for (const section of requests) {
+    if (section.entries?.length && samePath(section.path || [], chandleryLegacyPath)) {
+      retainedNodes.add(section.nodeId || byPath.get(pathKey(section.path)));
+    }
+  }
+  const retiredNodes = new Set(nodes.filter(node => samePath(desired.get(node.id) || [], chandleryLegacyPath)
+    && !retainedNodes.has(node.id)).map(node => node.id));
+  return {
+    ...payload, moduleSectionNodes: nodes.filter(node => !retiredNodes.has(node.id)),
+    customSections: customSections.filter(section => !retiredNodes.has(section.nodeId)),
+    moduleSectionMoves, moduleNodeAssignments: assignments
+  };
 }

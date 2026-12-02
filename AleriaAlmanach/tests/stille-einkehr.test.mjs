@@ -21,7 +21,7 @@ const expectedSceneKeys = [
 ];
 const plain = value => JSON.parse(JSON.stringify(value));
 
-test('one archive folder registers idempotently in the Bannkreis with its own artwork', async () => {
+test('one archive folder registers idempotently and appears in Spielbereich with its own artwork', async () => {
   assert.equal(STILLE_EINKEHR_SECTION.tab, 'Völker & Kulturen');
   assert.deepEqual(STILLE_EINKEHR_SECTION.path, [...GWYNTHOR_BANNKREIS_PATH, 'Asketenkloster der Stillen Einkehr']);
   const neighbor = { key: 'Gruppen', tab: 'Gruppen', entries: [{ id: 'vorhandenes-modul' }] };
@@ -46,6 +46,13 @@ test('one archive folder registers idempotently in the Bannkreis with its own ar
   assert.notEqual(section.iconUrl, section.previewImage);
   assert.deepEqual(plain(section.entries), entries);
 
+  const split = await readFile(new URL('../modules/archive/archive-register-split.js', import.meta.url), 'utf8');
+  runInContext(split, context);
+  const shown = runInContext("AleriaArchiveRegisterSplit.projectSections(SECTIONS).find(section => section.tab === 'Spielbereich')", context);
+  assert.deepEqual(plain(shown.path), STILLE_EINKEHR_SECTION.path);
+  assert.equal(shown.entries[0], section.entries[0]);
+  assert.equal(shown.previewImage, section.previewImage);
+  assert.equal(section.tab, 'Völker & Kulturen');
   await Promise.all([section.iconUrl, section.previewImage].map(path => access(new URL(path, archiveUrl))));
 });
 

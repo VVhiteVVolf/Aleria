@@ -19,6 +19,9 @@ function manager() {
     escapeHtml: value => String(value ?? '').replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]),
     sanitizeImageSrc: value => value,
     saveModuleStore() {}, renderAll() {}, showAppStatus() {},
+    selectArchiveSection(section) { context._activeTab = section.tab || section.key; },
+    getPreferredArchiveStoredSection(sections) { return sections.find(section => (section.tab || section.key) === context._activeTab); },
+    setActiveArchivePath() {},
     _activeTab: 'Alle',
     SECTIONS: [
       { key: 'Magie', tab: 'Magie', entries: [{ id: 'zauber-10', title: 'Zauber 10', type: 'Zauber' }] },
@@ -27,7 +30,7 @@ function manager() {
     ]
   });
   for (const file of [
-    'core/app-core.js', 'module-store/module-store-tree.js', 'module-store/module-store-sections.js',
+    'core/app-core.js', 'archive/archive-register-split.js', 'module-store/module-store-tree.js', 'module-store/module-store-sections.js',
     'module-section-manager/module-section-manager-view.js', 'module-store/module-section-management.js'
   ]) vm.runInContext(readFileSync(new URL(`../modules/${file}`, import.meta.url), 'utf8'), context);
   vm.runInContext('sanitizeModuleEntry = entry => JSON.parse(JSON.stringify(entry));', context);

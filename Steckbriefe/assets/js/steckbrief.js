@@ -915,7 +915,7 @@
                   ${renderImageFormatOptions(profile.bildFormat || "square")}
                 </select>
               </label>
-              <label>FÃ¼llung
+              <label>Füllung
                 <select data-input="${escapeAttr(`${basePath}.profil.bildFit`)}">
                   ${renderSelectOptions([["cover", "Zuschneiden"], ["contain", "Einpassen"]], profile.bildFit || "contain")}
                 </select>

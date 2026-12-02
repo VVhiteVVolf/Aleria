@@ -43,7 +43,7 @@ function createContext() {
     document: { addEventListener() {}, querySelector() { return null; } },
     escapeHtml,
     getArchiveEntryPageCount(entry) { return entry.pages.length; },
-    getArchiveEntryPreviewImage(entry) { return entry.id === 'lore-cenyr' ? 'chronik.png' : 'court.png'; },
+    getArchiveEntryScenePreviewImage(entry) { return entry.id === 'lore-cenyr' ? 'chronik.png' : 'court.png'; },
     getSectionOptionLabel(section) { return section.tab || section.key; },
     getSectionPathParts(section) { return section.path || []; },
     getThemeMetaForSection() { return { slug: 'chroniken' }; },
@@ -56,7 +56,7 @@ function createContext() {
     getAlmanachDashboardContinuation() { return null; },
     getArchiveDashboardInsights() { return []; },
     renderArchiveDashboardInsightCards() { return ''; },
-    getValidSections() { return sections; }
+    getArchiveDisplaySections() { return sections; }
   });
   vm.runInContext(source, context, { filename: 'archive-dashboard.js' });
   return { context, sections };
@@ -70,6 +70,8 @@ test('Dashboard rendert echte Archivdaten ohne leere Platzhaltertexte', () => {
   assert.match(html, /Die Chronik von Cenyr/);
   assert.match(html, /Zuletzt kommentiert/);
   assert.match(html, /Der Hof von Celtigerns Wacht/);
+  assert.match(html, /src="chronik\.png"/);
+  assert.match(html, /src="court\.png"/);
   assert.match(html, /Wusstest du schon\?/);
   assert.doesNotMatch(html, /Noch keine|Keine interaktiven Szenen|Lorem ipsum|Platzhalter|Placeholder/i);
 });
@@ -95,7 +97,7 @@ test('activity refresh reuses the current section projection while standalone hi
   const targets = { '[data-dashboard-hero-actions]': {}, '[data-dashboard-recent]': {} };
   context.document.querySelector = selector => targets[selector] || null;
   let reads = 0;
-  context.getValidSections = () => { reads++; return sections; };
+  context.getArchiveDisplaySections = () => { reads++; return sections; };
   context.refreshArchiveDashboardHeroActions(sections);
   assert.equal(reads, 0);
   assert.match(targets['[data-dashboard-hero-actions]'].outerHTML, /Der Hof von Celtigerns Wacht/);
@@ -106,6 +108,7 @@ test('activity refresh reuses the current section projection while standalone hi
 test('Platzhalterbilder und Platzhaltertexte werden nicht als Fundstück verwendet', () => {
   const { context } = createContext();
   context.getArchiveEntryPreviewImage = () => 'assets/Platzhalter.png';
+  context.getArchiveEntryScenePreviewImage = () => '';
   assert.equal(context.getArchiveDashboardEntryImage({ id: 'x', pages: [] }), '');
   assert.equal(context.isArchiveDashboardPlaceholderText('TODO: Noch ausfüllen'), true);
   assert.equal(context.isArchiveDashboardPlaceholderText('Ein belegter Satz aus der Chronik.'), false);
@@ -146,10 +149,10 @@ test('Fundstücke bevorzugen echte Illustrationen und erhalten einen Rückfall a
     pages: [{ description: 'Ein ausführlicher Bericht ohne Illustration bewahrt das Wissen der Reisenden für kommende Generationen.' }]
   };
   sections[0].entries.push(textEntry);
-  context.getArchiveEntryPreviewImage = entry => entry.id === 'lore-cenyr' ? 'chronik.png' : '';
+  context.getArchiveEntryScenePreviewImage = entry => entry.id === 'lore-cenyr' ? 'chronik.png' : '';
   const date = new Date('2026-09-10T12:00:00Z');
   assert.equal(context.getArchiveDashboardDailyDiscovery(sections, date).entry.id, 'lore-cenyr');
-  context.getArchiveEntryPreviewImage = () => '';
+  context.getArchiveEntryScenePreviewImage = () => '';
   const discovery = context.getArchiveDashboardDailyDiscovery([{ ...sections[0], entries: [textEntry] }], date);
   assert.equal(discovery.entry.id, 'text-only');
   assert.equal(context.getArchiveDashboardDailyDiscovery([], date), null);

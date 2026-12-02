@@ -339,7 +339,7 @@ function refreshAfterModuleChange(entryIdToOpen) {
   if (next) {
     _archiveSearch = '';
     _archiveSearchNeedle = '';
-    _activeTab = next.section.tab || next.section.key || 'Alle';
+    selectArchiveSection(next.section, next.entry);
   }
   renderAll();
   loadSidebarFeed();

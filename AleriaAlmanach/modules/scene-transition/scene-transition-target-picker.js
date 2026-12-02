@@ -9,11 +9,14 @@ function getSceneTransitionTargetModels(sourceThreadId = '') {
     if (!entries.has(scene.entry.id)) entries.set(scene.entry.id, { ...scene.entry, transitionScenes: [] });
     entries.get(scene.entry.id).transitionScenes.push(scene);
   });
+  const destinationSections = sections.map(section => ({
+    ...section, entries: [...(entriesBySection.get(section)?.values() || [])]
+  }));
   const tabs = new Map();
-  sections.forEach(section => {
+  AleriaArchiveRegisterSplit.projectSections(destinationSections).forEach(section => {
     const tab = section.tab || section.key || 'Archiv';
     if (!tabs.has(tab)) tabs.set(tab, []);
-    tabs.get(tab).push({ ...section, entries: [...(entriesBySection.get(section)?.values() || [])] });
+    tabs.get(tab).push(section);
   });
   return [...tabs].map(([tab, tabSections]) => buildArchiveHierarchyModel(tabSections, tab))
     .filter(model => model.root.entries.length);
@@ -29,7 +32,9 @@ function renderSceneTransitionPlaceIcon(source = '', fallback = '▱') {
 function getSceneTransitionTargetPath(scene) {
   const labels = [scene.endpoint.entryTitle, scene.endpoint.pageTitle]
     .filter((label, index, all) => index === 0 || label !== all[index - 1]);
-  return [getSectionOptionLabel(scene.section), ...labels].join(' › ');
+  const { tab, path } = AleriaArchiveRegisterSplit.getDisplayLocation(scene.section, scene.entry);
+  const sectionLabel = AleriaArchiveRegisterSplit.isDisplayTab(tab) ? [tab, ...path].join(' > ') : getSectionOptionLabel(scene.section);
+  return [sectionLabel, ...labels].join(' › ');
 }
 
 function renderSceneTransitionTargetOption(scene) {
@@ -56,11 +61,10 @@ function renderSceneTransitionTargetEntry(entry, sourceEntryId) {
 function renderSceneTransitionTargetNode(node, model, sourceEntryId, isRoot = false, sourceSection = null) {
   if (!node.entries.length) return '';
   const count = node.entries.reduce((sum, entry) => sum + entry.transitionScenes.length, 0);
-  const sourcePath = sourceSection ? getSectionPathParts(sourceSection) : [];
+  const sourceLocation = sourceSection ? AleriaArchiveRegisterSplit.getDisplayLocation(sourceSection, { id: sourceEntryId }) : null;
   const sourceHere = node.entries.some(entry => entry.id === sourceEntryId) || (
-    sourceSection && (sourceSection.tab || sourceSection.key || 'Archiv') === model.tab
-    && node.path.length <= sourcePath.length
-    && node.path.every((part, index) => normalizeSearchText(part) === normalizeSearchText(sourcePath[index]))
+    sourceLocation?.tab === model.tab && node.path.length <= sourceLocation.path.length
+    && node.path.every((part, index) => normalizeSearchText(part) === normalizeSearchText(sourceLocation.path[index]))
   );
   const image = isRoot ? getArchiveDashboardTabIcon(model.tab, node.section?.iconUrl) : sanitizeImageSrc(node.section?.iconUrl || '');
   // image is already attribute-safe; render it directly.

@@ -26,9 +26,8 @@ function getArchiveDashboardEntries(sections = []) {
   return entries;
 }
 
-function getArchiveDashboardEntryImage(entry) {
-  const image = getArchiveEntryPreviewImage(entry);
-  return /(?:platzhalter|placeholder)/i.test(String(image || '')) ? '' : image;
+function getArchiveDashboardEntryImage(entry, section) {
+  return getArchiveEntryScenePreviewImage(entry, section);
 }
 
 function stripArchiveDashboardText(value) {
@@ -74,7 +73,7 @@ function getArchiveDashboardDailyDiscovery(sections = [], date = new Date()) {
   if (!candidates.length) return null;
 
   // Prefer an illustrated discovery; text-only archives still have a daily entry.
-  const illustrated = candidates.filter(item => getArchiveDashboardEntryImage(item.entry));
+  const illustrated = candidates.filter(item => getArchiveDashboardEntryImage(item.entry, item.section));
   const discoveries = illustrated.length ? illustrated : candidates;
 
   const dateKey = `${date.getFullYear()}-${date.getMonth() + 1}-${date.getDate()}`;
@@ -85,7 +84,7 @@ function getArchiveDashboardDailyDiscovery(sections = [], date = new Date()) {
 function buildArchiveDashboardDiscoveryPanel(sections = []) {
   const item = getArchiveDashboardDailyDiscovery(sections);
   if (!item) return '';
-  const image = getArchiveDashboardEntryImage(item.entry);
+  const image = getArchiveDashboardEntryImage(item.entry, item.section);
   const excerpt = item.excerpt.length > 220 ? `${item.excerpt.slice(0, 217).trim()}…` : item.excerpt;
   return `
     <section class="archive-dashboard-panel archive-dashboard-discovery-panel" data-dashboard-discovery-panel>
@@ -140,7 +139,7 @@ function buildArchiveDashboardSceneCards(sections = [], options = {}) {
   const limit = options.activityOnly ? 12 : 4;
   const scenes = getArchiveDashboardScenes(sections, options).slice(0, limit);
   return scenes.map(item => {
-    const image = getArchiveDashboardEntryImage(item.entry);
+    const image = getArchiveDashboardEntryImage(item.entry, item.section);
     const activity = typeof getAlmanachDashboardSceneActivity === 'function'
       ? getAlmanachDashboardSceneActivity(item.entry.id)
       : null;
@@ -232,7 +231,7 @@ function refreshArchiveDashboardHeroActions(sections) {
   const current = document.querySelector('[data-dashboard-hero-actions]');
   const recent = document.querySelector('[data-dashboard-recent]');
   if (!current && !recent) return;
-  const currentSections = Array.isArray(sections) ? sections : getValidSections();
+  const currentSections = Array.isArray(sections) ? sections : getArchiveDisplaySections();
   if (current) current.outerHTML = buildArchiveDashboardHeroActions(currentSections);
   if (recent) recent.innerHTML = buildArchiveDashboardRecentTrail(currentSections);
 }
@@ -246,6 +245,8 @@ function buildArchiveDashboardQuickCards(sections = []) {
 const ARCHIVE_DASHBOARD_TAB_ICONS = Object.freeze({
   'Gilden & Zünfte': '../IconOrdner/ReiterIcons/Weltpfade/gilden-zuenfte.png?v=20260909-pergament-v3',
   'Völker & Kulturen': '../IconOrdner/ReiterIcons/Weltpfade/voelker-kulturen.png',
+  'Spielbereich': '../IconOrdner/Etablissemant Icons/LandkarteIcon.png',
+  'Völker': '../IconOrdner/ReiterIcons/Weltpfade/voelker-kulturen.png',
   Magie: '../IconOrdner/ReiterIcons/Weltpfade/magie.png',
   Infernales: '../IconOrdner/ReiterIcons/Weltpfade/infernales.png',
   Celestiales: '../IconOrdner/ReiterIcons/Weltpfade/celestiales.png',

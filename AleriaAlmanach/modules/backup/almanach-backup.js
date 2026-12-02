@@ -296,7 +296,7 @@ async function applyFullAlmanachBackup(payload) {
   const backup = normalizeFullBackupPayload(payload);
   await window._fbAuth?.ready;
   if (!window._fb?.importBackupRecords || !window._fbAuth?.getAccess?.().canModerate) {
-    throw new Error('Vollbackups kÃ¶nnen nur mit der Firebase-Rolle Moderator oder Admin sicher importiert werden.');
+    throw new Error('Vollbackups können nur mit der Firebase-Rolle Moderator oder Admin sicher importiert werden.');
   }
   if (!confirmDiscardModuleEditorChanges('Backup importieren')) return;
   if (!confirmBackupBeforeDestructiveImport('Vollbackup importieren', 'Nicht enthaltene Daten bleiben bestehen, gleiche IDs werden ueberschrieben.')) return;
@@ -340,7 +340,7 @@ async function applyFullAlmanachBackup(payload) {
     await window._fb.importBackupRecords('comments', backup.comments.filter(comment => String(comment?.id || '').trim()));
     await window._fb.importBackupRecords('commentTurns', backup.commentTurns.filter(turn => String(turn?.id || turn?.threadId || '').trim()));
   } else {
-    throw new Error('Der sichere serverseitige Backup-Import ist nicht verfÃ¼gbar.');
+    throw new Error('Der sichere serverseitige Backup-Import ist nicht verfügbar.');
   }
 
   renderAll();

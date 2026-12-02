@@ -4,8 +4,8 @@ import test from 'node:test';
 import vm from 'node:vm';
 
 const root = new URL('../', import.meta.url);
-const files = ['core/content-safety.js', 'comments/comments-routing.js', 'archive/archive-card-meta.js', 'archive/archive-entry-card.js',
-  'archive/archive-section-icons.js', 'archive/archive-hierarchy-browser.js', 'archive/archive-dashboard.js'];
+const files = ['core/content-safety.js', 'comments/comments-routing.js', 'archive/archive-card-meta.js', 'archive/archive-scene-preview.js', 'archive/archive-entry-card.js',
+  'archive/archive-register-split.js', 'archive/archive-section-icons.js', 'archive/archive-hierarchy-browser.js', 'archive/archive-dashboard.js'];
 const sources = await Promise.all(files.map(file => readFile(new URL('modules/' + file, root), 'utf8')));
 
 function createContext() {
@@ -27,9 +27,9 @@ function imageAttributes(html) {
   return [...html.matchAll(/<img\b[^>]*\bsrc="([^"]*)"/g)].map(match => match[1]);
 }
 
-test('Firebase image query parameters survive every archive preview renderer', () => {
+test('Firebase image query parameters survive the scene card and navigation renderers', () => {
   const context = createContext();
-  for (const suffix of ['cover.png', 'room%2Fentrance.png']) {
+  for (const suffix of ['scenes%2Fcover.png', 'scenes%2Froom%2Fentrance.png']) {
     const id = 'scene';
     const url = 'https://firebasestorage.googleapis.com/v0/b/example.firebasestorage.app/o/' + suffix + '?alt=media&token=preview-token';
     const expectedAttribute = url.replaceAll('&', '&amp;');
@@ -62,16 +62,49 @@ test('activity portraits and section icons follow the same safe image-source con
   assert.deepEqual(imageAttributes(context.renderArchiveHierarchyRowIcon({ section })), [expected]);
 });
 
+test('Gwynthor register rows use the scoped emblem while their archive cards keep the preview', () => {
+  const context = createContext();
+  const tab = 'Spielbereich';
+  const path = ['Cenyr', 'Celtigerns Wacht', 'Llamreis Ankunft', 'Bannkreis Gwynthor', 'Gwynthor-Stadt'];
+  const scene = './assets/scenes/torbruecke.webp';
+  const entry = { id: 'gwynthor-osttor', title: 'Gwynthor Osttor', previewImage: './assets/icons/gate-sign.webp',
+    pages: [{ image: scene, sessionPage: true }] };
+  const emblem = 'https://example.test/gate.png?size=small&v=1';
+  context.normalizeArchivePathPart = value => String(value).toLowerCase();
+  context.archivePathsEqual = (first, second) => first.join('/') === second.join('/');
+  context.AleriaGwynthorGeography = {
+    GWYNTHOR_AREA_ICONS: {},
+    sidebarEntryIcon: (candidate, actualPath, actualTab) => candidate.id === entry.id && actualTab === 'Völker & Kulturen' && actualPath?.join('/') === path.join('/') ? emblem : ''
+  };
+  const node = context.createArchiveHierarchyNode('Gwynthor-Stadt', path);
+  node.directEntries.push(entry);
+  context.expandArchiveHierarchyPath(tab, path);
+
+  const sidebar = context.renderArchiveHierarchyNode(node, { tab });
+  assert.match(sidebar, /archive-hierarchy-entry-icon is-emblem/);
+  assert.equal(imageAttributes(sidebar).at(-1), 'https://example.test/gate.png?size=small&amp;v=1');
+  assert.deepEqual(imageAttributes(context.renderArchiveEntryCard(entry, { tab, path })), [scene]);
+
+  const legacyIcon = '../IconOrdner/Welt Pins/Zoll - Grenzposten.png';
+  const unrelated = context.renderArchiveHierarchyEntry(entry, path, 'Gruppen');
+  assert.doesNotMatch(unrelated, /is-emblem/);
+  assert.deepEqual(imageAttributes(unrelated), [legacyIcon]);
+
+  context.AleriaGwynthorGeography.sidebarEntryIcon = () => 'javascript:alert(1)';
+  assert.deepEqual(imageAttributes(context.renderArchiveHierarchyEntry(entry, path, tab)), [legacyIcon]);
+});
+
 test('preview URLs remain sanitized and cannot introduce image event handlers', () => {
   const context = createContext();
   for (const image of ['javascript:alert(1)', 'data:image/svg+xml,<svg onload=alert(1)>']) {
     const entry = { id: 'unsafe', title: 'Unsafe', pages: [{ image, sessionPage: true }] };
     assert.equal(context.getArchiveEntryPreviewImage(entry), '');
+    assert.equal(context.getArchiveEntryScenePreviewImage(entry), '');
     assert.deepEqual(imageAttributes(context.renderArchiveEntryCard(entry, {})), []);
     assert.deepEqual(imageAttributes(context.buildArchiveDashboardSceneCards([{ entries: [entry] }])), []);
   }
   const image = 'https://example.test/image.png?token=x" onerror="alert(1)';
-  const entry = { id: 'quoted', title: 'Quoted', pages: [{ image }] };
+  const entry = { id: 'quoted', title: 'Quoted', pages: [{ image, sessionPage: true }] };
   const html = context.renderArchiveEntryCard(entry, {});
   assert.deepEqual(imageAttributes(html), ['https://example.test/image.png?token=x&quot; onerror=&quot;alert(1)']);
   assert.doesNotMatch(html, /"\s+onerror=/);

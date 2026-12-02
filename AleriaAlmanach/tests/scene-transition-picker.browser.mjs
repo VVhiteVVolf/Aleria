@@ -12,7 +12,7 @@ const root = fileURLToPath(new URL('../../', import.meta.url));
 const output = resolve(root, 'diagnostics/scene-transition-20261104');
 await mkdir(output, { recursive: true });
 const scripts = await Promise.all([
-  'core/app-core.js', 'archive/archive-view.js', 'archive/archive-card-meta.js',
+  'core/app-core.js', 'archive/archive-register-split.js', 'archive/archive-view.js', 'archive/archive-card-meta.js',
   'archive/archive-dashboard.js', 'archive/archive-hierarchy-browser.js',
   'comments/comments-routing.js', 'app/dialog-manager.js',
   'scene-transition/scene-transition-state.js', 'scene-transition/scene-transition-target-picker.js',

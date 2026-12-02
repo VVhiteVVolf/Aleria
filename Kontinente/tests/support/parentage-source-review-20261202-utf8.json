@@ -1,0 +1,14 @@
+{
+  "schema": "aleria.reviewed-parentage-source-successor",
+  "schemaVersion": 1,
+  "base": "4c4749fc53d21aaec4c10f83f6195fd0fce14f19",
+  "path": "Stammbäume/assets/js/adapters/family-chart-adapter.js",
+  "predecessorSha256": "ed2f5ea5393070c6c20c02a71dbecca0a63c00e96ea10b78fc8ea1dc64223bed",
+  "currentSha256": "366387f9d429e378f4db77ac16145ffac89c4521b1b32839794abc80dc1b7246",
+  "hunks": [
+    {
+      "before": "      message: 'Eine zusÃ¤tzliche Personenansicht verweist nicht auf eine Beteiligung dieser Person.',",
+      "after": "      message: 'Eine zusätzliche Personenansicht verweist nicht auf eine Beteiligung dieser Person.',"
+    }
+  ]
+}

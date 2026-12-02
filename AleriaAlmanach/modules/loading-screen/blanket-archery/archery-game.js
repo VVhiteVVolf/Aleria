@@ -14,7 +14,7 @@ export async function mountBlanketArchery(dock, { assetUrl, muted, signal, onClo
   const stop = () => lifetime.abort();
   signal?.addEventListener('abort', stop, { once: true, signal: localSignal });
   try {
-    const stylesheet = new URL('./archery-game.css?v=20261122-carys-archery-v1', import.meta.url).href;
+    const stylesheet = new URL('./archery-game.css?v=20261202-css-utf8-v1', import.meta.url).href;
     const [art] = await Promise.all([
       loadArcheryArt(environment, assetUrl, localSignal),
       loadGameStylesheet(document, stylesheet, localSignal)

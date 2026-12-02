@@ -1,3 +1,4 @@
+import utf8Review from './parentage-source-review-20261202-utf8.json' with { type:'json' };
 import performanceReview from './parentage-source-review-20261202.json' with { type:'json' };
 import cenyrReview from './parentage-source-review-20261128.json' with { type:'json' };
 import assert from 'node:assert/strict';
@@ -18,7 +19,11 @@ export function reviewedParentageSourceHash(source,bytes) {
   assert.equal(performanceReview.path,cenyrReview.path,label+'/performance-successor-path');
   assert.equal(performanceReview.predecessorSha256,cenyrReview.currentSha256,label+'/performance-successor-chain');
   assert.equal(performanceReview.hunks.length,1,label+'/performance-hunks');
-  const november28=restoreReviewedSource(bytes,performanceReview,label+'/performance');
+  assert.equal(utf8Review.path,performanceReview.path,label+'/utf8-successor-path');
+  assert.equal(utf8Review.predecessorSha256,performanceReview.currentSha256,label+'/utf8-successor-chain');
+  assert.equal(utf8Review.hunks.length,1,label+'/utf8-hunks');
+  const beforeUtf8=restoreReviewedSource(bytes,utf8Review,label+'/utf8');
+  const november28=restoreReviewedSource(beforeUtf8,performanceReview,label+'/performance');
   const publicNovember=restoreReviewedSource(november28,cenyrReview,label+'/cenyr');
   const predecessor=restoreReviewedSource(publicNovember,layoutReview,label+'/layout');
   restoreReviewedSource(predecessor,review,label);

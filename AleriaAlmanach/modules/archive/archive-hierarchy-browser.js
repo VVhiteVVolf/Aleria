@@ -80,13 +80,14 @@ function findArchiveHierarchyNode(root, path = []) {
 
 function expandArchiveHierarchyPath(tab, path = []) {
   const parts = Array.isArray(path) ? path : [];
+  const displayTab = AleriaArchiveRegisterSplit.getDisplayTab(tab, parts);
   parts.forEach((_, index) => {
-    _expandedArchiveHierarchyNodes.add(getArchiveHierarchyNodeKey(tab, parts.slice(0, index + 1)));
+    _expandedArchiveHierarchyNodes.add(getArchiveHierarchyNodeKey(displayTab, parts.slice(0, index + 1)));
   });
 }
 
 function toggleArchiveHierarchyNode(tab, path = []) {
-  const key = getArchiveHierarchyNodeKey(tab, path);
+  const key = getArchiveHierarchyNodeKey(AleriaArchiveRegisterSplit.getDisplayTab(tab, path), path);
   if (_expandedArchiveHierarchyNodes.has(key)) _expandedArchiveHierarchyNodes.delete(key);
   else _expandedArchiveHierarchyNodes.add(key);
 }
@@ -127,14 +128,14 @@ function renderArchiveHierarchyRowIcon(node, className = 'archive-hierarchy-row-
   return `<span class="${className} archive-hierarchy-row-mark" aria-hidden="true">✦</span>`;
 }
 
-function renderArchiveHierarchyEntry(entry) {
-  const image = typeof AleriaArchiveSectionIcons !== 'undefined'
-    ? AleriaArchiveSectionIcons.entrySource(entry) : getArchiveEntryPreviewImage(entry);
+function renderArchiveHierarchyEntry(entry, path = [], tab = '') {
+  const { image, isEmblem } = typeof AleriaArchiveSectionIcons !== 'undefined'
+    ? AleriaArchiveSectionIcons.entryPresentation(entry, path, tab) : { image: getArchiveEntryPreviewImage(entry) };
   const pageCount = getArchiveEntryPageCount(entry);
   return `
     <button class="archive-hierarchy-entry" type="button" data-archive-action="open-entry" data-entry-id="${escapeHtml(entry?.id || '')}">
       ${image
-        ? `<span class="archive-hierarchy-entry-icon"><img src="${image}" data-archive-icon-fallback="../IconOrdner/ReiterIcons/Weltpfade/werke.png" alt="" loading="lazy" decoding="async"></span>`
+        ? `<span class="archive-hierarchy-entry-icon${isEmblem ? ' is-emblem' : ''}"><img src="${image}" data-archive-icon-fallback="../IconOrdner/ReiterIcons/Weltpfade/werke.png" alt="" loading="lazy" decoding="async"></span>`
         : `<span class="archive-hierarchy-entry-icon archive-hierarchy-entry-mark" aria-hidden="true">${escapeHtml(entry?.icon || '✦')}</span>`}
       <span class="archive-hierarchy-entry-title">${escapeHtml(entry?.title || 'Unbenanntes Modul')}</span>
       <span class="archive-hierarchy-entry-meta">${pageCount} S.</span>
@@ -161,7 +162,7 @@ function renderArchiveHierarchyNode(node, model, selectedPath = []) {
       </div>
       ${expanded ? `
         <div class="archive-hierarchy-children">
-          ${node.directEntries.map(renderArchiveHierarchyEntry).join('')}
+          ${node.directEntries.map(entry => renderArchiveHierarchyEntry(entry, node.path, model.tab)).join('')}
           ${node.children.map(child => renderArchiveHierarchyNode(child, model, selectedPath)).join('')}
         </div>` : ''}
     </div>`;
@@ -169,7 +170,7 @@ function renderArchiveHierarchyNode(node, model, selectedPath = []) {
 
 function renderArchiveHierarchyBrowser(model, selectedPath = [], options = {}) {
   const selectedNode = findArchiveHierarchyNode(model.root, selectedPath) || model.root;
-  const rootEntries = model.root.directEntries.map(renderArchiveHierarchyEntry).join('');
+  const rootEntries = model.root.directEntries.map(entry => renderArchiveHierarchyEntry(entry, model.root.path, model.tab)).join('');
   return `
       <details class="archive-hierarchy-tree"${options.navigationOpen ? ' open' : ''}>
         <summary><span class="archive-hierarchy-desktop-label">Inhaltsverzeichnis</span><span class="archive-hierarchy-mobile-label">Bereich wechseln</span><span class="archive-hierarchy-disclosure" aria-hidden="true">⌄</span></summary>

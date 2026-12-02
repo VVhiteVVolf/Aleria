@@ -72,6 +72,7 @@ function isCommentlessModulePage(page) {
     page?.tournamentPage ||
     page?.tournamentLeaguePage ||
     page?.questFilePage ||
+    page?.newspaperPage ||
     page?.biographyPage ||
     page?.artifactPage ||
     page?.recipePage

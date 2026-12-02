@@ -10,13 +10,18 @@
       const destination = threadId && parseCommentThreadLocation(threadId).baseEntryId === id
         ? findCommentThreadDestination(threadId, getValidSections()) : null;
       if (destination) {
-        openArchiveEntryById(destination.entry.id, { pageIndex: destination.pageIndex });
+        openArchiveEntryById(destination.entry.id, { pageIndex: destination.pageIndex, revealRegister: true });
         return;
       }
       const found = threadId ? findCurrentSectionByEntryId(id) : null;
       const pageIndex = threadId && found?.entry ? getPages(found.entry).findIndex((page, index) =>
         (getCommentThreadForPage(page, found.entry, index) || getInlineCommentThreadForPage(page, found.entry, index))?.threadId === threadId) : -1;
-      openArchiveEntryById(id, pageIndex >= 0 ? { pageIndex } : {});
+      openArchiveEntryById(id, { pageIndex: pageIndex >= 0 ? pageIndex : undefined, revealRegister: true });
+      return;
+    }
+    const archiveTab = parameters.get('tab');
+    if (AleriaArchiveRegisterSplit.isLegacyTab(archiveTab) || AleriaArchiveRegisterSplit.isDisplayTab(archiveTab)) {
+      switchTab(archiveTab, { path: decodeArchivePathData(parameters.get('path')) });
       return;
     }
     const characterId = parameters.get('character'), creatureId = parameters.get('creature');

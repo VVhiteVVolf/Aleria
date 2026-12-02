@@ -1,18 +1,19 @@
 import {
   GLYNMOR_EMBLEM, GLYNMOR_FAMILY_NAME, GLYNMOR_HOUSE_URL, GLYNMOR_MODULE_ID, GLYNMOR_TREE_URL
 } from '../../../shared/glynmor/glynmor-identity.mjs';
-import { GWYNTHOR_CITY_PATH } from '../gwynthor-geography/gwynthor-section-layout.mjs';
+import { GWYNTHOR_AREA_ICONS, GWYNTHOR_CITY_PATH } from '../gwynthor-geography/gwynthor-section-layout.mjs';
 import { buildGlynmorChandleryHierarchy } from './glynmor-chandlery-hierarchy.mjs';
 import {
   GLYNMOR_CHANDLERY_SCENES, GLYNMOR_SIGN, chandleryIllustration, glynmorSceneImage, glynmorServiceIcon
 } from './glynmor-chandlery-scenes.mjs';
 
+const chandleryTitle = 'Kerzenmacherei Glynmor';
 export const GLYNMOR_CHANDLERY_SECTION = Object.freeze({
-  key: 'Kerzenmacherei Glynmor',
+  key: 'Gwynthor-Stadt',
   tab: 'Völker & Kulturen',
-  path: Object.freeze([...GWYNTHOR_CITY_PATH, 'Kerzenmacherei Glynmor']),
-  iconUrl: GLYNMOR_SIGN,
-  desc: 'Kerzenladen und Ziehwerkstatt der Familie Glynmor in Gwynthor-Stadt.'
+  path: Object.freeze([...GWYNTHOR_CITY_PATH]),
+  iconUrl: GWYNTHOR_AREA_ICONS['Gwynthor-Stadt'],
+  desc: 'Orte und Geschäfte innerhalb Gwynthors.'
 });
 
 const services = [
@@ -63,9 +64,9 @@ function scenePage(scene) {
 export function glynmorChandleryRegistration(family) {
   const image = glynmorSceneImage('gasse');
   const entry = {
-    id: GLYNMOR_MODULE_ID, title: GLYNMOR_CHANDLERY_SECTION.key,
+    id: GLYNMOR_MODULE_ID, title: chandleryTitle,
     subtitle: 'Kerzenladen und Familienwerkstatt in Gwynthor-Stadt', type: 'Bürgerliches Handwerk',
-    category: GLYNMOR_CHANDLERY_SECTION.key, symbol: GLYNMOR_SIGN, crest: `../Stammbäume/${GLYNMOR_EMBLEM}`,
+    category: 'Gwynthor-Stadt · Geschäfte', symbol: GLYNMOR_SIGN, crest: `../Stammbäume/${GLYNMOR_EMBLEM}`,
     image, previewImage: image, stamp: 'GLYNMOR · GWYNTHOR', schemaVersion: 1,
     multipage: true, appendCommentsPage: false, enablePageComments: true, sessionCast: [],
     pages: [

@@ -134,6 +134,7 @@ function shouldUsePageImageAsEntryImage(pages = []) {
     page?.questFilePage ||
     page?.biographyPage ||
     page?.houseWarriorsPage ||
+    page?.newspaperPage ||
     page?.artifactPage ||
     page?.recipePage
   )));
@@ -288,6 +289,11 @@ function sanitizeModulePage(page, fallbackTitle = '') {
   if (page.noticeBoardEmbedPage) {
     next.noticeBoardEmbedPage = true;
     next.noticeBoardId = sanitizeNoticeBoardEmbedId(page.noticeBoardId);
+  }
+  if (page.newspaperPage) {
+    next.newspaperPage = true;
+    next.newspaper = sanitizeArchiveNewspaperData(page.newspaper);
+    next.enableComments = false;
   }
 
   if (Array.isArray(page.sessionCast) && page.sessionCast.length) {

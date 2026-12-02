@@ -18,7 +18,7 @@ var AleriaGwynthorGeography = (() => {
   };
   var __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);
 
-  // AleriaAlmanach/modules/gwynthor-geography/gwynthor-section-layout.mjs
+  // modules/gwynthor-geography/gwynthor-section-layout.mjs
   var gwynthor_section_layout_exports = {};
   __export(gwynthor_section_layout_exports, {
     GWYNTHOR_AREA_ICONS: () => GWYNTHOR_AREA_ICONS,
@@ -26,8 +26,172 @@ var AleriaGwynthorGeography = (() => {
     GWYNTHOR_CITY_PATH: () => GWYNTHOR_CITY_PATH,
     migrateGwynthorModuleStore: () => migrateGwynthorModuleStore,
     projectGwynthorPath: () => projectGwynthorPath,
-    projectGwynthorSections: () => projectGwynthorSections
+    projectGwynthorSections: () => projectGwynthorSections,
+    sidebarEntryIcon: () => sidebarEntryIcon,
+    sidebarSectionIcon: () => sidebarSectionIcon
   });
+
+  // ../shared/tirfelyn-hof/hof-areas.mjs
+  var HOF_AREAS = [
+    {
+      id: "tirfelyn-hof",
+      title: "Familie Tirfelyn",
+      label: "Familie und Haus",
+      description: "Die Familie, ihre Geschichte und ihre eigenen Wohn- und Arbeitsorte.",
+      poiKeys: ["bauernherrenhaus", "gerberhaus", "imkerei", "gestuet", "raeucherhaus", "hausgarten", "obstgarten"]
+    },
+    {
+      id: "tirfelyn-hof-holzfaeller",
+      title: "Holzf\xE4ller und Waldh\xE4user",
+      label: "Holz und Wald",
+      description: "Hallvard, Rannveig und Torleif am Holzf\xE4llerlager und in den beiden aneinandergebauten Wohnh\xE4usern.",
+      poiKeys: ["holzfaellerlager", "holzfaellerhaus-ost", "holzfaellerhaus-sued"]
+    },
+    {
+      id: "tirfelyn-hof-muehle",
+      title: "M\xFChle und M\xFCllerhaus",
+      label: "Die M\xFCllerfamilie",
+      description: "Meirigs Hofm\xFChle und der gemeinsame Haushalt mit Gwenneth, Iorfin und Eifor.",
+      poiKeys: ["muehle", "bedienstetenhuette-04"]
+    },
+    {
+      id: "tirfelyn-hof-hufschmiede",
+      title: "Hufschmiede und Schmiedehaus",
+      label: "Die Hufschmiede",
+      description: "Cynfarchs Arbeitsplatz und seine Wohnh\xFCtte auf dem Hof.",
+      poiKeys: ["hufschmiede", "bedienstetenhuette-05"]
+    },
+    {
+      id: "tirfelyn-hof-hofhelfer",
+      title: "Hofhelfer und H\xFCtten",
+      label: "Die Hofhelfer",
+      description: "Die Wohnh\xFCtten von Nefydd, Rhufon, Maldwyn und Eiluned und ihre Aufgaben im Hofalltag.",
+      poiKeys: ["bedienstetenhuette-01", "bedienstetenhuette-02", "bedienstetenhuette-03", "bedienstetenhuette-06"]
+    },
+    {
+      id: "tirfelyn-hof-felder-weiden",
+      title: "Felder und Weiden",
+      label: "Feld- und Viehwirtschaft",
+      description: "Die gemeinsam bewirtschafteten \xC4cker und Weiden des Tirfelyn-Hofs.",
+      poiKeys: ["acker-mitte", "acker-west", "getreide-suedwest", "acker-sued", "schafweide", "rinderweide-west", "rinderweide-suedost", "bullenweide", "weide-nordost"]
+    },
+    {
+      id: "tirfelyn-hof-wirtschaftshof",
+      title: "Wirtschaftsgeb\xE4ude und Vorr\xE4te",
+      label: "Der Wirtschaftshof",
+      description: "Gemeinsame Speicher, Lager, Brunnen und das Schweinegehege rund um die Wirtschaftsgeb\xE4ude.",
+      poiKeys: ["kornspeicher", "lager-west", "geraeteschuppen", "lager-sued", "lager-ost", "schweinegehege", "hofbrunnen", "wirtschaftsbrunnen"]
+    }
+  ];
+  function hofAreaFor(poi) {
+    const key = typeof poi === "string" ? poi : poi.key;
+    const area = HOF_AREAS.find((area2) => area2.poiKeys.includes(key));
+    if (!area) throw Error(`Hofbereich fehlt: ${key}`);
+    return area;
+  }
+  var hofSceneKey = (poi) => `tirfelyn-hof-poi-${typeof poi === "string" ? poi : poi.key}`;
+  function hofSceneDestination(poi) {
+    const entryId = hofAreaFor(poi).id;
+    return { entryId, threadId: `${entryId}::session:${hofSceneKey(poi)}` };
+  }
+  var HOF_SCENE_RELOCATIONS = HOF_AREAS.filter((area) => area.id !== "tirfelyn-hof").flatMap((area) => area.poiKeys.map((key) => ({ oldThreadId: `tirfelyn-hof::session:${hofSceneKey(key)}`, ...hofSceneDestination(key) })));
+
+  // modules/gwynthor-geography/gwynthor-bannkreis-sidebar-icons.mjs
+  var houseRoot = "../Stammb\xE4ume/assets/images/houses/Llamreis Ankunft";
+  var localHouse = (name) => `${houseRoot}/B\xFCrgerliche/Gwynthor/fleischsammler/haus-${name}.png`;
+  var caerHouse = (name) => `./assets/caer-ysgellfor/icons/${name}-wappen.webp`;
+  var draig = `${houseRoot}/haus-draig.png`;
+  var penrudd = `${houseRoot}/B\xFCrgerliche/Bannkreis Gwynthor/Penrudd.png`;
+  var tirfelyn = localHouse("tirfelyn");
+  var helfaen = localHouse("helfaen");
+  var marchwern = localHouse("marchwern");
+  var ysgellfor = localHouse("ysgellfor");
+  var BANNKREIS_ENTRY_ICONS = Object.freeze({
+    "modul-1781813764249": draig,
+    "owains-anwesen": draig,
+    "herberge-bei-owains-anwesen": draig,
+    "zum-roten-tor": penrudd,
+    ...Object.fromEntries(HOF_AREAS.map((area) => [area.id, tirfelyn])),
+    "jagdhaus-helfaen": helfaen,
+    "marchwern-gestuet": marchwern,
+    "caer-ysgellfor": ysgellfor,
+    "caer-ysgellfor-haus-ysgellfor": ysgellfor,
+    "caer-ysgellfor-herberge": caerHouse("gwenithen"),
+    "caer-ysgellfor-schmiede": caerHouse("haelarn"),
+    "caer-ysgellfor-vorratshof": caerHouse("porthonnen"),
+    "caer-ysgellfor-ackerhof": caerHouse("caeonwydd"),
+    "caer-ysgellfor-viehhof": caerHouse("brynlaeth"),
+    "caer-ysgellfor-kraemerladen": caerHouse("maesren"),
+    "castell-ysgellfor": "./assets/gwynthor-sidebar-icons/caer-ysgellfor-innenhof-v1.webp"
+  });
+  var BANNKREIS_SECTION_ICONS = Object.freeze({
+    "Owains Anwesen & Gest\xFCt": draig,
+    "Zum Roten Tor": penrudd,
+    "Tirfelyn-Hof": tirfelyn,
+    ...Object.fromEntries(HOF_AREAS.filter((area) => area.id !== "tirfelyn-hof").map((area) => [area.title, tirfelyn])),
+    "Jagdhaus Helfaen": helfaen,
+    "Marchwern-Gest\xFCt": marchwern,
+    "Caer Ysgellfor": ysgellfor
+  });
+
+  // modules/gwynthor-geography/gwynthor-city-sidebar-icons.mjs
+  var assets = "./assets/";
+  var crest = (name) => `../Stammb\xE4ume/assets/images/houses/Llamreis Ankunft/${name}.png`;
+  var icon = (id) => `${assets}gwynthor-sidebar-icons/${id}-v1.webp`;
+  var klingendeMuenze = "../Fraktionen/assets/emblems/gilden/klingende-muenze.webp";
+  var fortuna = "../Fraktionen/assets/emblems/gilden/markt-der-fortuna.webp";
+  var GWYNTHOR_CITY_ENTRY_ICONS = Object.freeze({
+    "die-goldene-fassung": `${assets}goldene-fassung/schild.png`,
+    "zum-silberhalm-halenrhyd": `${assets}gwynthor-horse-studs/signs/halenrhyd-schild-v1.png`,
+    "rhosmeres-roesser-gwynthor": `${assets}gwynthor-horse-studs/signs/rhosmere-schild-v1.png`,
+    "zum-schiefen-nagel-ruddgraen": `${assets}gwynthor-horse-resale/signs/schiefer-nagel-schild-v1.png`,
+    "zum-honigtoertchen": icon("zum-honigtoertchen"),
+    "gwynthor-marktplatz": icon("gwynthor-marktplatz"),
+    "gwynthor-osttor": icon("gwynthor-osttor"),
+    "gwynthor-westtor": icon("gwynthor-westtor"),
+    "gwynthor-hafen": icon("gwynthor-hafen"),
+    "gwynthor-stadtzentrum": icon("gwynthor-stadtzentrum"),
+    "gwynthor-altstadt": icon("gwynthor-altstadt"),
+    "gwynthor-nordtor": icon("gwynthor-nordtor"),
+    "gwynthor-vorstadt": icon("gwynthor-vorstadt"),
+    "lothaires-arkaneum": `${assets}herluin-lothaire/module-art/ladenschild.png`,
+    "heim-der-fearnan": `${assets}gwynthor-heime/fearnan/wappen.png`,
+    "heim-der-torvik": `${assets}gwynthor-heime/torvik/wappen.png`,
+    "heim-der-celynfor": `${assets}gwynthor-heime/celynfor/wappen.png`,
+    "coeddu-schmiede": `${assets}coeddu-schmiede/schild.webp`,
+    "selfaen-schmiede": `${assets}selfaen-schmiede/ladenschild-v1.webp`,
+    "gwynthor-kerzenmacherei-glynmor": `${assets}glynmor/ladenschild-v1.webp`,
+    "modul-1781474092957": `${assets}krumme-kanne/references/kanne-schild.png`,
+    "gwynthorer-theater": `${assets}gwynthor-theater/schild.png`,
+    "gwynthor-kampfarena": icon("gwynthor-kampfarena"),
+    "gwynthor-kathedrale-der-neun": icon("gwynthor-kathedrale-der-neun"),
+    "gwynthor-badehaus-fontani": icon("gwynthor-badehaus-fontani"),
+    "gwynthor-zum-kleinen-durst": icon("gwynthor-zum-kleinen-durst"),
+    "gwynthor-gestiefelte-muschi": `${assets}gestiefelte-muschi/schild-v2.png`,
+    "zum-dritten-funken": `${assets}gofrann-schmiede/schild.png`,
+    "gwynthor-zum-letzten-heller": icon("gwynthor-zum-letzten-heller"),
+    "gwynthor-rattenweg": icon("gwynthor-rattenweg"),
+    "gwynthor-zuberhaus-reine-ratte": `${assets}gwynthor-underworld/signs/reine-ratte-v1.png`,
+    "gwynthor-handelshof-markt-der-fortuna": fortuna,
+    "gwynthor-fortuna-interessenbuende": fortuna,
+    "goettliche-eleganz": `${assets}goettliche-eleganz/schild.png`,
+    "nadel-und-faden-gwniwr": `${assets}gwniwr/schild.png`,
+    "naht-und-siegel": `${assets}maerllys/schild.png`,
+    "celtigerns-letzte-rast": `${assets}letzte-rast/references/schild.png`,
+    "gwynthor-zum-vollen-korb": icon("gwynthor-zum-vollen-korb"),
+    "gwynthor-handelsposten-klingende-muenze": klingendeMuenze,
+    "gwynthor-klingende-muenze-interessenbuende": klingendeMuenze,
+    "gwynthor-zur-klingenden-krone": icon("gwynthor-zur-klingenden-krone"),
+    "gwynthor-gwregysdu-lagerhaeuser": crest("B\xFCrgerliche/Gwynthor/Gwregysdu"),
+    "der-sternenfang-aurdden": `${assets}loer-hofjuwelier/schild.png`,
+    "die-lachende-nixe": `${assets}lachende-nixe/references/schild.png`,
+    "gwynthor-die-rote-klaue": `${assets}rote-klaue/ladenschild.png`,
+    "gwynthor-federkiel": "../Fraktionen/assets/emblems/gilden/federkiel-v2.webp",
+    "schwarzbote-gwynthor": "../Fraktionen/assets/emblems/gilden/schwarzbote.webp",
+    ...Object.fromEntries(["postzentrale", "schreibstube", "druckerei", "kurierstation", "lager"].map((branch) => [`gwynthor-federkiel-${branch}`, `${assets}federkiel-gwynthor/aushangeschild-v1.webp`]))
+  });
+
+  // modules/gwynthor-geography/gwynthor-section-layout.mjs
   var tab = "V\xF6lker & Kulturen";
   var region = ["Cenyr", "Celtigerns Wacht", "Llamreis Ankunft"];
   var GWYNTHOR_BANNKREIS_PATH = [...region, "Bannkreis Gwynthor"];
@@ -35,10 +199,14 @@ var AleriaGwynthorGeography = (() => {
   var owainPath = [...GWYNTHOR_BANNKREIS_PATH, "Owains Anwesen & Gest\xFCt"];
   var redGatePath = [...GWYNTHOR_BANNKREIS_PATH, "Zum Roten Tor"];
   var owainIds = /* @__PURE__ */ new Set(["modul-1781813764249", "herberge-bei-owains-anwesen", "owains-anwesen"]);
+  var chandleryId = "gwynthor-kerzenmacherei-glynmor";
+  var chandleryLegacyPath = [...GWYNTHOR_CITY_PATH, "Kerzenmacherei Glynmor"];
   var normalize = (value) => String(value || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
   var pathKey = (path) => path.map(normalize).join("/");
   var isBannkreis = (label) => /^(?:gwynthor\s*-?\s*bannkreis|bannkreis\s+gwynthor)$/i.test(label || "");
   var samePath = (a, b) => pathKey(a) === pathKey(b);
+  var startsWithPath = (path, prefix) => prefix.every((part, index) => normalize(path[index]) === normalize(part));
+  var ownIcon = (icons, key) => Object.hasOwn(icons, key) ? icons[key] : "";
   var slug = (value) => normalize(value).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
   var nodeId = (path) => `node:volker-kulturen:${path.map(slug).join("/")}`;
   var iconRoot = "../IconOrdner/L\xE4nder und H\xE4user Icons/Haus Draig/";
@@ -57,6 +225,22 @@ var AleriaGwynthorGeography = (() => {
     "Zum Roten Drachen": "../IconOrdner/Welt Pins/Taverne.png",
     "Br\xE4uche und Riten": "../IconOrdner/ReiterIcons/Weltpfade/sitte-etiquette.png"
   });
+  function sidebarEntryIcon(entry, path, sectionTab) {
+    if (sectionTab !== tab || !Array.isArray(path) || !startsWithPath(path, GWYNTHOR_BANNKREIS_PATH)) return "";
+    if (!startsWithPath(path, GWYNTHOR_CITY_PATH)) return ownIcon(BANNKREIS_ENTRY_ICONS, entry?.id);
+    const citySection = path[GWYNTHOR_CITY_PATH.length];
+    return ownIcon(GWYNTHOR_CITY_ENTRY_ICONS, entry?.id) || (/^Castell (Draig|Gafyr|Saethwyr|Wyrm)$/.test(citySection || "") ? ownIcon(GWYNTHOR_AREA_ICONS, citySection) : "");
+  }
+  function sidebarSectionIcon(path, sectionTab) {
+    if (sectionTab !== tab || !Array.isArray(path) || !path.length) return "";
+    if (path.length <= region.length) {
+      return startsWithPath(region, path) ? ownIcon(GWYNTHOR_AREA_ICONS, path.at(-1)) : "";
+    }
+    if (!startsWithPath(path, GWYNTHOR_BANNKREIS_PATH)) return "";
+    const label = path.at(-1);
+    const rural = !startsWithPath(path, GWYNTHOR_CITY_PATH) && ownIcon(BANNKREIS_SECTION_ICONS, label);
+    return rural || ownIcon(GWYNTHOR_AREA_ICONS, label);
+  }
   function projectGwynthorPath(path, sectionTab = tab) {
     if (sectionTab !== tab || !Array.isArray(path) || !region.every((part, i) => normalize(path[i]) === normalize(part))) return path;
     const [first, ...tail] = path.slice(region.length);
@@ -87,6 +271,7 @@ var AleriaGwynthorGeography = (() => {
     if (sectionTab !== tab || !region.every((part, i) => normalize(path[i]) === normalize(part))) return path;
     if (owainIds.has(entry?.id)) return owainPath;
     if (/^(?:gasthof\s*[-–·]?\s*)?zum roten tor$/i.test(entry?.title || "") || entry?.id === "zum-roten-tor") return redGatePath;
+    if (entry?.id === chandleryId && samePath(path, chandleryLegacyPath)) return GWYNTHOR_CITY_PATH;
     return path;
   }
   function projectGwynthorSections(sections, { nodes = [] } = {}) {
@@ -107,13 +292,13 @@ var AleriaGwynthorGeography = (() => {
       return [...groups.values()].map(({ path, entries }) => {
         const originalNodeMatches = section.nodeId && samePath(paths.get(section.nodeId) || [], path);
         const targetNodeId = originalNodeMatches ? section.nodeId : nodeByPath.get(pathKey(path));
-        const ownIcon = GWYNTHOR_AREA_ICONS[path.at(-1)];
+        const icon2 = sidebarSectionIcon(path, section.tab);
         const result = {
           ...section,
           key: path.at(-1) || section.key,
           path,
           entries,
-          ...ownIcon ? { iconUrl: ownIcon } : {}
+          ...icon2 ? { iconUrl: icon2 } : {}
         };
         if (targetNodeId) result.nodeId = targetNodeId;
         else if (section.nodeId && !samePath(projected, path)) delete result.nodeId;
@@ -166,7 +351,8 @@ var AleriaGwynthorGeography = (() => {
       if (!path?.length) continue;
       node.parentId = ensurePath(path.slice(0, -1));
       node.title = path.at(-1);
-      if (GWYNTHOR_AREA_ICONS[node.title]) node.iconUrl = GWYNTHOR_AREA_ICONS[node.title];
+      const icon2 = sidebarSectionIcon(path, node.tab);
+      if (icon2) node.iconUrl = icon2;
       if (Array.isArray(node.path)) node.path = path;
     }
     const customSections = projectGwynthorSections(payload.customSections || [], { nodes });
@@ -178,7 +364,26 @@ var AleriaGwynthorGeography = (() => {
     for (const section of customSections) for (const entry of section.entries || []) {
       if (owainIds.has(entry.id) && section.nodeId) assignments[entry.id] = section.nodeId;
     }
-    return { ...payload, moduleSectionNodes: nodes, customSections, moduleSectionMoves, moduleNodeAssignments: assignments };
+    const chandleryNode = assignments[chandleryId];
+    if (samePath(desired.get(chandleryNode) || [], chandleryLegacyPath)) assignments[chandleryId] = ensurePath(GWYNTHOR_CITY_PATH);
+    const retainedNodes = /* @__PURE__ */ new Set([
+      ...nodes.map((node) => node.parentId),
+      ...Object.values(assignments),
+      ...Object.values(moduleSectionMoves).map((section) => section.nodeId)
+    ]);
+    for (const section of requests) {
+      if (section.entries?.length && samePath(section.path || [], chandleryLegacyPath)) {
+        retainedNodes.add(section.nodeId || byPath.get(pathKey(section.path)));
+      }
+    }
+    const retiredNodes = new Set(nodes.filter((node) => samePath(desired.get(node.id) || [], chandleryLegacyPath) && !retainedNodes.has(node.id)).map((node) => node.id));
+    return {
+      ...payload,
+      moduleSectionNodes: nodes.filter((node) => !retiredNodes.has(node.id)),
+      customSections: customSections.filter((section) => !retiredNodes.has(section.nodeId)),
+      moduleSectionMoves,
+      moduleNodeAssignments: assignments
+    };
   }
   return __toCommonJS(gwynthor_section_layout_exports);
 })();

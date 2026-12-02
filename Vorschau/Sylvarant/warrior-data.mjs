@@ -47,7 +47,7 @@ export const CLASS_PROTOTYPES = [
     "id": "prototype-03",
     "name": "Marinekrieger",
     "role": "Marinekrieger",
-    "description": "Marinekrieger mit offenem r?mischem Helm, beweglichem Stahl- und Kettenpanzer, geradem zweischneidigem Gladius und R?ckenk?cher.",
+    "description": "Marinekrieger mit offenem römischem Helm, beweglichem Stahl- und Kettenpanzer, geradem zweischneidigem Gladius und Rückenköcher.",
     "equipment": [
       "Gerader zweischneidiger Gladius",
       "Rückenköcher",
@@ -290,8 +290,8 @@ export const WARRIORS = [
     "houseId": "house-cerunia",
     "prototypeId": "prototype-03",
     "role": "Marinekrieger",
-    "description": "Marinekrieger in blau-silberner R?stung mit geradem zweischneidigem Gladius und R?ckenk?cher.",
-    "reason": "Marinekrieger in blau-silberner R?stung mit geradem zweischneidigem Gladius und R?ckenk?cher.",
+    "description": "Marinekrieger in blau-silberner Rüstung mit geradem zweischneidigem Gladius und Rückenköcher.",
+    "reason": "Marinekrieger in blau-silberner Rüstung mit geradem zweischneidigem Gladius und Rückenköcher.",
     "equipment": [
       "Gerader zweischneidiger Gladius",
       "Rückenköcher",
@@ -386,8 +386,8 @@ export const WARRIORS = [
     "houseId": "house-rinia",
     "prototypeId": "prototype-03",
     "role": "Marinekriegerin",
-    "description": "Marinekriegerin in silbernem Schuppenpanzer und petrolfarbenem Mantel mit langem Dreizack und R?ckenk?cher.",
-    "reason": "Marinekriegerin in silbernem Schuppenpanzer und petrolfarbenem Mantel mit langem Dreizack und R?ckenk?cher.",
+    "description": "Marinekriegerin in silbernem Schuppenpanzer und petrolfarbenem Mantel mit langem Dreizack und Rückenköcher.",
+    "reason": "Marinekriegerin in silbernem Schuppenpanzer und petrolfarbenem Mantel mit langem Dreizack und Rückenköcher.",
     "equipment": [
       "Dreizack mit genau drei Zinken und langem geradem Schaft",
       "Rückenköcher",
@@ -708,8 +708,8 @@ export const WARRIORS = [
     "houseId": "pool-07",
     "prototypeId": "prototype-03",
     "role": "Marinekrieger",
-    "description": "Marinekrieger in gr?n-silberner R?stung mit Schl?sselwappen, geradem zweischneidigem Schwert und R?ckenk?cher.",
-    "reason": "Marinekrieger in gr?n-silberner R?stung mit Schl?sselwappen, geradem zweischneidigem Schwert und R?ckenk?cher.",
+    "description": "Marinekrieger in grün-silberner Rüstung mit Schlüsselwappen, geradem zweischneidigem Schwert und Rückenköcher.",
+    "reason": "Marinekrieger in grün-silberner Rüstung mit Schlüsselwappen, geradem zweischneidigem Schwert und Rückenköcher.",
     "equipment": [
       "Gerades zweischneidiges Schwert",
       "Rückenköcher",
@@ -780,8 +780,8 @@ export const WARRIORS = [
     "houseId": "pool-10",
     "prototypeId": "prototype-03",
     "role": "Marinekrieger",
-    "description": "Marinekrieger in bronzefarbenem Schuppenpanzer mit Ankerwappen, geradem zweischneidigem Schwert und R?ckenk?cher.",
-    "reason": "Marinekrieger in bronzefarbenem Schuppenpanzer mit Ankerwappen, geradem zweischneidigem Schwert und R?ckenk?cher.",
+    "description": "Marinekrieger in bronzefarbenem Schuppenpanzer mit Ankerwappen, geradem zweischneidigem Schwert und Rückenköcher.",
+    "reason": "Marinekrieger in bronzefarbenem Schuppenpanzer mit Ankerwappen, geradem zweischneidigem Schwert und Rückenköcher.",
     "equipment": [
       "Gerades zweischneidiges Schwert",
       "Rückenköcher",

@@ -4,6 +4,7 @@ import { readFile } from 'node:fs/promises';
 import { runInNewContext } from 'node:vm';
 import { SELFAEN_PEOPLE } from '../../shared/selfaen/selfaen-family.mjs';
 import { buildSelfaenModule, SELFAEN_SECTION } from '../modules/selfaen-schmiede/selfaen-module.mjs';
+import { sidebarEntryIcon } from '../modules/gwynthor-geography/gwynthor-section-layout.mjs';
 import { STANDARD_ITEMS } from '../modules/item-register/item-register-standard.js';
 import { buildModuleOffers } from '../modules/item-register/item-register-module-catalog.js';
 import { loadLocalCharacterDatabase, mergeCharacterDatabases } from '../../CharakterDatenbank/assets/js/character-database-client.mjs';
@@ -15,6 +16,7 @@ test('the city workshop has an independent outline and consistent archive export
   assert.equal(entry.pages.length, 9);
   assert.equal(new Set(entry.pages.map(page => page.commentThreadKey)).size, entry.pages.length);
   assert.deepEqual(SELFAEN_SECTION.path.slice(-2), ['Bannkreis Gwynthor', 'Gwynthor-Stadt']);
+  assert.equal(sidebarEntryIcon(entry, SELFAEN_SECTION.path, SELFAEN_SECTION.tab), entry.symbol);
   const [data, exported] = await Promise.all([
     readFile(new URL('../modules/selfaen-schmiede/selfaen-data.js', import.meta.url), 'utf8'),
     readFile(new URL('../../Charakter Archiv Exporte/Module/Kirchenschmiede Sêlfaen/kirchenschmiede-selfaen-2026-12-02.json', import.meta.url), 'utf8')

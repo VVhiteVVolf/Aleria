@@ -344,6 +344,20 @@
       "reason": "Begehbarer Verkaufsort mit Güterangebot."
     },
     {
+      "id": "gwynthor-kerzenmacherei-glynmor",
+      "title": "Kerzenmacherei Glynmor",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Gwynthor-Stadt"
+      ],
+      "eligible": false,
+      "reason": "Kein konkret erwerbbares Güter- oder Badeangebot."
+    },
+    {
       "id": "der-sternenfang-aurdden",
       "title": "Der Sternenfang",
       "tab": "Völker & Kulturen",
@@ -744,21 +758,6 @@
         "Bannkreis Gwynthor",
         "Gwynthor-Stadt",
         "Gilde Federkiel - Gwynthor"
-      ],
-      "eligible": false,
-      "reason": "Kein konkret erwerbbares Güter- oder Badeangebot."
-    },
-    {
-      "id": "gwynthor-kerzenmacherei-glynmor",
-      "title": "Kerzenmacherei Glynmor",
-      "tab": "Völker & Kulturen",
-      "path": [
-        "Cenyr",
-        "Celtigerns Wacht",
-        "Llamreis Ankunft",
-        "Bannkreis Gwynthor",
-        "Gwynthor-Stadt",
-        "Kerzenmacherei Glynmor"
       ],
       "eligible": false,
       "reason": "Kein konkret erwerbbares Güter- oder Badeangebot."

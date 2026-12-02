@@ -1547,6 +1547,24 @@ const MODULE_TEMPLATE_REGISTRY = {
     renderPage: (page, entry, pageIndex, total) => buildNoticeBoardEmbedPage(page, entry, pageIndex, total),
     renderInlinePage: (page, entry, pageIndex, total) => buildInlineComplexTemplatePage(page, entry, pageIndex, total, 'notice-board-embed')
   },
+  newspaper: {
+    id: 'newspaper',
+    pageType: 'newspaper',
+    pageFlag: 'newspaperPage',
+    label: 'Zeitung und Ausgaben',
+    pageLabel: 'Zeitung und Ausgaben',
+    defaultTitle: 'Zeitung und Ausgaben',
+    defaultSubtitle: 'Ortsausgaben und ausgewählte Artikel',
+    entryType: 'Zeitung',
+    typeMatchers: ['zeitung'],
+    createPages: () => [createDefaultArchiveNewspaperPage()],
+    createPage: () => createDefaultArchiveNewspaperPage(),
+    buildEditorFields: page => buildArchiveNewspaperModuleEditorFields(page),
+    collectEditorPage: (card, page) => collectArchiveNewspaperModuleEditorPage(card, page),
+    renderPage: (page, entry, pageIndex, total) => buildArchiveNewspaperPage(page, entry, pageIndex, total),
+    mountPage: context => AleriaArchiveNewspaper.mount(context),
+    renderInlinePage: (page, entry, pageIndex, total) => buildInlineComplexTemplatePage(page, entry, pageIndex, total, 'newspaper')
+  },
   'object-profile': {
     id: 'object-profile',
     pageType: 'biography',
@@ -1760,6 +1778,7 @@ const MODULE_TEMPLATE_RUNTIME_DEPENDENCIES = {
   family: ['buildFamilyModuleEditorFields', 'collectFamilyModuleEditorPage', 'buildFamilyPage'],
   'family-directory': ['sanitizeFamilyDirectoryData', 'createDefaultFamilyDirectoryPage', 'buildFamilyDirectoryModuleEditorFields', 'collectFamilyDirectoryModuleEditorPage', 'buildFamilyDirectoryPage'],
   'notice-board-embed': ['sanitizeNoticeBoardEmbedId', 'createDefaultNoticeBoardEmbedPage', 'buildNoticeBoardEmbedModuleEditorFields', 'collectNoticeBoardEmbedModuleEditorPage', 'buildNoticeBoardEmbedPage'],
+  newspaper: ['sanitizeArchiveNewspaperData', 'createDefaultArchiveNewspaperPage', 'buildArchiveNewspaperModuleEditorFields', 'collectArchiveNewspaperModuleEditorPage', 'buildArchiveNewspaperPage'],
   'object-profile': ['buildBiographyModuleEditorFields', 'collectBiographyModuleEditorPage', 'buildBiographyPage'],
   bestiary: ['buildBestiaryModuleEditorFields', 'collectBestiaryModuleEditorPage', 'buildBestiaryPage'],
   'quest-file': ['buildQuestFileModuleEditorFields', 'collectQuestFileModuleEditorPage', 'buildQuestFilePage'],

@@ -2747,6 +2747,10 @@
       "title": "Kirchenschmiede Sêlfaen"
     },
     {
+      "id": "gwynthor-kerzenmacherei-glynmor",
+      "title": "Kerzenmacherei Glynmor"
+    },
+    {
       "id": "der-sternenfang-aurdden",
       "title": "Der Sternenfang"
     },
@@ -2821,6 +2825,94 @@
     {
       "id": "castell-wyrm-bergfried",
       "title": "Castell Wyrm – Bergfried"
+    },
+    {
+      "id": "mathragon-stadt",
+      "title": "Mathragon"
+    },
+    {
+      "id": "castell-gwyvern",
+      "title": "Burganlage und Brückentor"
+    },
+    {
+      "id": "castell-gwyvern-wallgarten-wohntrakt",
+      "title": "Wallgarten und Wohntrakt"
+    },
+    {
+      "id": "castell-gwyvern-grosser-saal",
+      "title": "Großer Saal"
+    },
+    {
+      "id": "castell-gwyvern-burghafen",
+      "title": "Burghafen"
+    },
+    {
+      "id": "castell-arwydd",
+      "title": "Burganlage auf dem Felsbogen"
+    },
+    {
+      "id": "castell-arwydd-terrassengarten",
+      "title": "Terrassengarten"
+    },
+    {
+      "id": "castell-arwydd-felsensaal-rat",
+      "title": "Felsensaal und Ratskammer"
+    },
+    {
+      "id": "castell-arwydd-burganleger",
+      "title": "Burganleger am Fels"
+    },
+    {
+      "id": "castell-gwefrydd",
+      "title": "Burganlage auf der Altstadtinsel"
+    },
+    {
+      "id": "castell-gwefrydd-ringgarten-burgstall",
+      "title": "Ringgarten und Burgstall"
+    },
+    {
+      "id": "castell-gwefrydd-saal-und-rat",
+      "title": "Großer Saal und Ratsstube"
+    },
+    {
+      "id": "castell-gwefrydd-burganleger",
+      "title": "Burganleger am Fluss"
+    },
+    {
+      "id": "castell-ceirwyn",
+      "title": "Burganlage und Zugang"
+    },
+    {
+      "id": "castell-ceirwyn-gaerten-stallungen",
+      "title": "Höhengarten und Stallungen"
+    },
+    {
+      "id": "castell-ceirwyn-saal-und-rat",
+      "title": "Herrensaal und Ratsstube"
+    },
+    {
+      "id": "castell-pendrag",
+      "title": "Königliches Hochtor und Ehrenhof"
+    },
+    {
+      "id": "castell-pendrag-koenigliche-gaerten",
+      "title": "Königliche Gärten"
+    },
+    {
+      "id": "castell-pendrag-koenigliche-stallungen",
+      "title": "Königliche Stallungen"
+    },
+    {
+      "id": "castell-pendrag-koeniglicher-thronsaal",
+      "title": "Königlicher Thronsaal"
+    },
+    {
+      "id": "castell-pendrag-ratskammer-des-koenigs",
+      "title": "Ratskammer des Königs"
+    },
+    {
+      "id": "castell-pendrag-festsaal-gemaecher",
+      "title": "Königlicher Festsaal und Gemächer"
     },
     {
       "id": "gwynthorer-theater",
@@ -3019,8 +3111,8 @@
       "title": "Das Postlager"
     },
     {
-      "id": "gwynthor-kerzenmacherei-glynmor",
-      "title": "Kerzenmacherei Glynmor"
+      "id": "schwarzbote-gwynthor",
+      "title": "Der Schwarzbote – Gwynthor"
     },
     {
       "id": "drakenschluck-soeldner",
@@ -4549,6 +4641,51 @@
       "moduleId": "selfaen-schmiede"
     },
     {
+      "id": "gwynthor-kerzenmacherei-glynmor",
+      "title": "Kerzenmacherei Glynmor",
+      "moduleId": "gwynthor-kerzenmacherei-glynmor"
+    },
+    {
+      "id": "gwynthor-kerzenmacherei-glynmor::page:glynmor-ueberblick",
+      "title": "Kerzenmacherei Glynmor · Die Kerzenmacherei Glynmor",
+      "moduleId": "gwynthor-kerzenmacherei-glynmor"
+    },
+    {
+      "id": "gwynthor-kerzenmacherei-glynmor::page:glynmor-dienstleistungen",
+      "title": "Kerzenmacherei Glynmor · Kerzen und Aufträge",
+      "moduleId": "gwynthor-kerzenmacherei-glynmor"
+    },
+    {
+      "id": "gwynthor-kerzenmacherei-glynmor::page:glynmor-betriebsordnung",
+      "title": "Kerzenmacherei Glynmor · Betriebsordnung",
+      "moduleId": "gwynthor-kerzenmacherei-glynmor"
+    },
+    {
+      "id": "gwynthor-kerzenmacherei-glynmor::session:glynmor-gasse",
+      "title": "Kerzenmacherei Glynmor · Vor dem Ladenschild",
+      "moduleId": "gwynthor-kerzenmacherei-glynmor"
+    },
+    {
+      "id": "gwynthor-kerzenmacherei-glynmor::session:glynmor-laden",
+      "title": "Kerzenmacherei Glynmor · An der Ladentheke",
+      "moduleId": "gwynthor-kerzenmacherei-glynmor"
+    },
+    {
+      "id": "gwynthor-kerzenmacherei-glynmor::session:glynmor-ziehwerkstatt",
+      "title": "Kerzenmacherei Glynmor · In der Ziehwerkstatt",
+      "moduleId": "gwynthor-kerzenmacherei-glynmor"
+    },
+    {
+      "id": "gwynthor-kerzenmacherei-glynmor::session:glynmor-zierkammer",
+      "title": "Kerzenmacherei Glynmor · In der Zierkammer",
+      "moduleId": "gwynthor-kerzenmacherei-glynmor"
+    },
+    {
+      "id": "gwynthor-kerzenmacherei-glynmor::session:glynmor-lager",
+      "title": "Kerzenmacherei Glynmor · Im Wachs- und Auftragslager",
+      "moduleId": "gwynthor-kerzenmacherei-glynmor"
+    },
+    {
       "id": "der-sternenfang-aurdden",
       "title": "Der Sternenfang",
       "moduleId": "der-sternenfang-aurdden"
@@ -5117,6 +5254,326 @@
       "id": "castell-wyrm-bergfried::session:wyrm-esssaal",
       "title": "Castell Wyrm – Bergfried · Gemeinsamer Esssaal",
       "moduleId": "castell-wyrm-bergfried"
+    },
+    {
+      "id": "mathragon-stadt",
+      "title": "Mathragon",
+      "moduleId": "mathragon-stadt"
+    },
+    {
+      "id": "mathragon-stadt::session:aussenansicht",
+      "title": "Mathragon · Vor den Mauerringen",
+      "moduleId": "mathragon-stadt"
+    },
+    {
+      "id": "castell-gwyvern",
+      "title": "Burganlage und Brückentor",
+      "moduleId": "castell-gwyvern"
+    },
+    {
+      "id": "castell-gwyvern::session:aussenansicht",
+      "title": "Burganlage und Brückentor · Die Burginsel",
+      "moduleId": "castell-gwyvern"
+    },
+    {
+      "id": "castell-gwyvern::session:brueckentor",
+      "title": "Burganlage und Brückentor · Am Brückentor",
+      "moduleId": "castell-gwyvern"
+    },
+    {
+      "id": "castell-gwyvern::session:wasserpforte",
+      "title": "Burganlage und Brückentor · An der Wasserpforte",
+      "moduleId": "castell-gwyvern"
+    },
+    {
+      "id": "castell-gwyvern::session:innerer-burghof",
+      "title": "Burganlage und Brückentor · Im inneren Burghof",
+      "moduleId": "castell-gwyvern"
+    },
+    {
+      "id": "castell-gwyvern-wallgarten-wohntrakt",
+      "title": "Wallgarten und Wohntrakt",
+      "moduleId": "castell-gwyvern-wallgarten-wohntrakt"
+    },
+    {
+      "id": "castell-gwyvern-wallgarten-wohntrakt::session:wallgarten",
+      "title": "Wallgarten und Wohntrakt · Im Wallgarten",
+      "moduleId": "castell-gwyvern-wallgarten-wohntrakt"
+    },
+    {
+      "id": "castell-gwyvern-wallgarten-wohntrakt::session:gemach",
+      "title": "Wallgarten und Wohntrakt · Im Gemach am Fluss",
+      "moduleId": "castell-gwyvern-wallgarten-wohntrakt"
+    },
+    {
+      "id": "castell-gwyvern-grosser-saal",
+      "title": "Großer Saal",
+      "moduleId": "castell-gwyvern-grosser-saal"
+    },
+    {
+      "id": "castell-gwyvern-grosser-saal::session:grosser-saal",
+      "title": "Großer Saal · Im Großen Saal",
+      "moduleId": "castell-gwyvern-grosser-saal"
+    },
+    {
+      "id": "castell-gwyvern-burghafen",
+      "title": "Burghafen",
+      "moduleId": "castell-gwyvern-burghafen"
+    },
+    {
+      "id": "castell-gwyvern-burghafen::session:burghafen",
+      "title": "Burghafen · Am geschützten Burghafen",
+      "moduleId": "castell-gwyvern-burghafen"
+    },
+    {
+      "id": "castell-arwydd",
+      "title": "Burganlage auf dem Felsbogen",
+      "moduleId": "castell-arwydd"
+    },
+    {
+      "id": "castell-arwydd::session:aussenansicht",
+      "title": "Burganlage auf dem Felsbogen · Die Burg über dem Hafen",
+      "moduleId": "castell-arwydd"
+    },
+    {
+      "id": "castell-arwydd::session:felsenpassage",
+      "title": "Burganlage auf dem Felsbogen · Unter dem Felsbogen",
+      "moduleId": "castell-arwydd"
+    },
+    {
+      "id": "castell-arwydd::session:oberer-burghof",
+      "title": "Burganlage auf dem Felsbogen · Im oberen Burghof",
+      "moduleId": "castell-arwydd"
+    },
+    {
+      "id": "castell-arwydd::session:inneres-burgtor",
+      "title": "Burganlage auf dem Felsbogen · Am inneren Burgtor",
+      "moduleId": "castell-arwydd"
+    },
+    {
+      "id": "castell-arwydd-terrassengarten",
+      "title": "Terrassengarten",
+      "moduleId": "castell-arwydd-terrassengarten"
+    },
+    {
+      "id": "castell-arwydd-terrassengarten::session:terrassengarten",
+      "title": "Terrassengarten · Im Terrassengarten",
+      "moduleId": "castell-arwydd-terrassengarten"
+    },
+    {
+      "id": "castell-arwydd-felsensaal-rat",
+      "title": "Felsensaal und Ratskammer",
+      "moduleId": "castell-arwydd-felsensaal-rat"
+    },
+    {
+      "id": "castell-arwydd-felsensaal-rat::session:felsensaal",
+      "title": "Felsensaal und Ratskammer · Im Felsensaal",
+      "moduleId": "castell-arwydd-felsensaal-rat"
+    },
+    {
+      "id": "castell-arwydd-felsensaal-rat::session:ratskammer",
+      "title": "Felsensaal und Ratskammer · In der Ratskammer",
+      "moduleId": "castell-arwydd-felsensaal-rat"
+    },
+    {
+      "id": "castell-arwydd-burganleger",
+      "title": "Burganleger am Fels",
+      "moduleId": "castell-arwydd-burganleger"
+    },
+    {
+      "id": "castell-arwydd-burganleger::session:burganleger",
+      "title": "Burganleger am Fels · Am Burganleger",
+      "moduleId": "castell-arwydd-burganleger"
+    },
+    {
+      "id": "castell-gwefrydd",
+      "title": "Burganlage auf der Altstadtinsel",
+      "moduleId": "castell-gwefrydd"
+    },
+    {
+      "id": "castell-gwefrydd::session:aussenansicht",
+      "title": "Burganlage auf der Altstadtinsel · Die Burg an der Altstadt",
+      "moduleId": "castell-gwefrydd"
+    },
+    {
+      "id": "castell-gwefrydd::session:altstadtbruecke",
+      "title": "Burganlage auf der Altstadtinsel · Auf der Altstadtbrücke",
+      "moduleId": "castell-gwefrydd"
+    },
+    {
+      "id": "castell-gwefrydd::session:burghof",
+      "title": "Burganlage auf der Altstadtinsel · Im Burghof",
+      "moduleId": "castell-gwefrydd"
+    },
+    {
+      "id": "castell-gwefrydd::session:torhaus",
+      "title": "Burganlage auf der Altstadtinsel · Im Torhaus",
+      "moduleId": "castell-gwefrydd"
+    },
+    {
+      "id": "castell-gwefrydd-ringgarten-burgstall",
+      "title": "Ringgarten und Burgstall",
+      "moduleId": "castell-gwefrydd-ringgarten-burgstall"
+    },
+    {
+      "id": "castell-gwefrydd-ringgarten-burgstall::session:ringgarten",
+      "title": "Ringgarten und Burgstall · Im Ringgarten",
+      "moduleId": "castell-gwefrydd-ringgarten-burgstall"
+    },
+    {
+      "id": "castell-gwefrydd-ringgarten-burgstall::session:burgstall",
+      "title": "Ringgarten und Burgstall · Im Burgstall",
+      "moduleId": "castell-gwefrydd-ringgarten-burgstall"
+    },
+    {
+      "id": "castell-gwefrydd-saal-und-rat",
+      "title": "Großer Saal und Ratsstube",
+      "moduleId": "castell-gwefrydd-saal-und-rat"
+    },
+    {
+      "id": "castell-gwefrydd-saal-und-rat::session:grosser-saal",
+      "title": "Großer Saal und Ratsstube · Im Großen Saal",
+      "moduleId": "castell-gwefrydd-saal-und-rat"
+    },
+    {
+      "id": "castell-gwefrydd-saal-und-rat::session:ratsstube",
+      "title": "Großer Saal und Ratsstube · In der Ratsstube am Fluss",
+      "moduleId": "castell-gwefrydd-saal-und-rat"
+    },
+    {
+      "id": "castell-gwefrydd-burganleger",
+      "title": "Burganleger am Fluss",
+      "moduleId": "castell-gwefrydd-burganleger"
+    },
+    {
+      "id": "castell-gwefrydd-burganleger::session:burganleger",
+      "title": "Burganleger am Fluss · Am Anleger der Burginsel",
+      "moduleId": "castell-gwefrydd-burganleger"
+    },
+    {
+      "id": "castell-ceirwyn",
+      "title": "Burganlage und Zugang",
+      "moduleId": "castell-ceirwyn"
+    },
+    {
+      "id": "castell-ceirwyn::session:aussenansicht",
+      "title": "Burganlage und Zugang · Die Burg über Calon",
+      "moduleId": "castell-ceirwyn"
+    },
+    {
+      "id": "castell-ceirwyn::session:waldaufstieg",
+      "title": "Burganlage und Zugang · Auf dem Waldanstieg",
+      "moduleId": "castell-ceirwyn"
+    },
+    {
+      "id": "castell-ceirwyn::session:burghof",
+      "title": "Burganlage und Zugang · Im Burghof über Calon",
+      "moduleId": "castell-ceirwyn"
+    },
+    {
+      "id": "castell-ceirwyn::session:inneres-burgtor",
+      "title": "Burganlage und Zugang · Am inneren Burgtor",
+      "moduleId": "castell-ceirwyn"
+    },
+    {
+      "id": "castell-ceirwyn-gaerten-stallungen",
+      "title": "Höhengarten und Stallungen",
+      "moduleId": "castell-ceirwyn-gaerten-stallungen"
+    },
+    {
+      "id": "castell-ceirwyn-gaerten-stallungen::session:hoehengarten",
+      "title": "Höhengarten und Stallungen · Im Höhengarten",
+      "moduleId": "castell-ceirwyn-gaerten-stallungen"
+    },
+    {
+      "id": "castell-ceirwyn-gaerten-stallungen::session:stallungen",
+      "title": "Höhengarten und Stallungen · In den Stallungen am oberen Hof",
+      "moduleId": "castell-ceirwyn-gaerten-stallungen"
+    },
+    {
+      "id": "castell-ceirwyn-saal-und-rat",
+      "title": "Herrensaal und Ratsstube",
+      "moduleId": "castell-ceirwyn-saal-und-rat"
+    },
+    {
+      "id": "castell-ceirwyn-saal-und-rat::session:herrensaal",
+      "title": "Herrensaal und Ratsstube · Im Herrensaal",
+      "moduleId": "castell-ceirwyn-saal-und-rat"
+    },
+    {
+      "id": "castell-ceirwyn-saal-und-rat::session:ratsstube",
+      "title": "Herrensaal und Ratsstube · In der Ratsstube",
+      "moduleId": "castell-ceirwyn-saal-und-rat"
+    },
+    {
+      "id": "castell-pendrag",
+      "title": "Königliches Hochtor und Ehrenhof",
+      "moduleId": "castell-pendrag"
+    },
+    {
+      "id": "castell-pendrag::session:koenigliches-hochtor",
+      "title": "Königliches Hochtor und Ehrenhof · Am Königlichen Hochtor",
+      "moduleId": "castell-pendrag"
+    },
+    {
+      "id": "castell-pendrag::session:koeniglicher-ehrenhof",
+      "title": "Königliches Hochtor und Ehrenhof · Im Königlichen Ehrenhof",
+      "moduleId": "castell-pendrag"
+    },
+    {
+      "id": "castell-pendrag-koenigliche-gaerten",
+      "title": "Königliche Gärten",
+      "moduleId": "castell-pendrag-koenigliche-gaerten"
+    },
+    {
+      "id": "castell-pendrag-koenigliche-gaerten::session:koenigliche-gaerten",
+      "title": "Königliche Gärten · In den Königlichen Gärten",
+      "moduleId": "castell-pendrag-koenigliche-gaerten"
+    },
+    {
+      "id": "castell-pendrag-koenigliche-stallungen",
+      "title": "Königliche Stallungen",
+      "moduleId": "castell-pendrag-koenigliche-stallungen"
+    },
+    {
+      "id": "castell-pendrag-koenigliche-stallungen::session:koenigliche-stallungen",
+      "title": "Königliche Stallungen · In den Königlichen Stallungen",
+      "moduleId": "castell-pendrag-koenigliche-stallungen"
+    },
+    {
+      "id": "castell-pendrag-koeniglicher-thronsaal",
+      "title": "Königlicher Thronsaal",
+      "moduleId": "castell-pendrag-koeniglicher-thronsaal"
+    },
+    {
+      "id": "castell-pendrag-koeniglicher-thronsaal::session:koeniglicher-thronsaal",
+      "title": "Königlicher Thronsaal · Im Königlichen Thronsaal",
+      "moduleId": "castell-pendrag-koeniglicher-thronsaal"
+    },
+    {
+      "id": "castell-pendrag-ratskammer-des-koenigs",
+      "title": "Ratskammer des Königs",
+      "moduleId": "castell-pendrag-ratskammer-des-koenigs"
+    },
+    {
+      "id": "castell-pendrag-ratskammer-des-koenigs::session:ratskammer-des-koenigs",
+      "title": "Ratskammer des Königs · In der Ratskammer des Königs",
+      "moduleId": "castell-pendrag-ratskammer-des-koenigs"
+    },
+    {
+      "id": "castell-pendrag-festsaal-gemaecher",
+      "title": "Königlicher Festsaal und Gemächer",
+      "moduleId": "castell-pendrag-festsaal-gemaecher"
+    },
+    {
+      "id": "castell-pendrag-festsaal-gemaecher::session:koeniglicher-festsaal",
+      "title": "Königlicher Festsaal und Gemächer · Im Königlichen Festsaal",
+      "moduleId": "castell-pendrag-festsaal-gemaecher"
+    },
+    {
+      "id": "castell-pendrag-festsaal-gemaecher::session:koenigliche-gemaecher",
+      "title": "Königlicher Festsaal und Gemächer · In den Königlichen Gemächern",
+      "moduleId": "castell-pendrag-festsaal-gemaecher"
     },
     {
       "id": "gwynthorer-theater",
@@ -6544,49 +7001,39 @@
       "moduleId": "gwynthor-federkiel-lager"
     },
     {
-      "id": "gwynthor-kerzenmacherei-glynmor",
-      "title": "Kerzenmacherei Glynmor",
-      "moduleId": "gwynthor-kerzenmacherei-glynmor"
+      "id": "schwarzbote-gwynthor",
+      "title": "Der Schwarzbote – Gwynthor",
+      "moduleId": "schwarzbote-gwynthor"
     },
     {
-      "id": "gwynthor-kerzenmacherei-glynmor::page:glynmor-ueberblick",
-      "title": "Kerzenmacherei Glynmor · Die Kerzenmacherei Glynmor",
-      "moduleId": "gwynthor-kerzenmacherei-glynmor"
+      "id": "schwarzbote-gwynthor::page:hauptzentrale",
+      "title": "Der Schwarzbote – Gwynthor · Die Hauptzentrale",
+      "moduleId": "schwarzbote-gwynthor"
     },
     {
-      "id": "gwynthor-kerzenmacherei-glynmor::page:glynmor-dienstleistungen",
-      "title": "Kerzenmacherei Glynmor · Kerzen und Aufträge",
-      "moduleId": "gwynthor-kerzenmacherei-glynmor"
+      "id": "schwarzbote-gwynthor::page:hierarchie",
+      "title": "Der Schwarzbote – Gwynthor · Hierarchie und Redaktion",
+      "moduleId": "schwarzbote-gwynthor"
     },
     {
-      "id": "gwynthor-kerzenmacherei-glynmor::page:glynmor-betriebsordnung",
-      "title": "Kerzenmacherei Glynmor · Betriebsordnung",
-      "moduleId": "gwynthor-kerzenmacherei-glynmor"
+      "id": "schwarzbote-gwynthor::page:redaktionsalltag",
+      "title": "Der Schwarzbote – Gwynthor · Vom Hinweis zur Ausgabe",
+      "moduleId": "schwarzbote-gwynthor"
     },
     {
-      "id": "gwynthor-kerzenmacherei-glynmor::session:glynmor-gasse",
-      "title": "Kerzenmacherei Glynmor · Vor dem Ladenschild",
-      "moduleId": "gwynthor-kerzenmacherei-glynmor"
+      "id": "schwarzbote-gwynthor::session:meldeschalter",
+      "title": "Der Schwarzbote – Gwynthor · Am Meldeschalter",
+      "moduleId": "schwarzbote-gwynthor"
     },
     {
-      "id": "gwynthor-kerzenmacherei-glynmor::session:glynmor-laden",
-      "title": "Kerzenmacherei Glynmor · An der Ladentheke",
-      "moduleId": "gwynthor-kerzenmacherei-glynmor"
+      "id": "schwarzbote-gwynthor::session:redaktionssaal",
+      "title": "Der Schwarzbote – Gwynthor · Im Redaktionssaal",
+      "moduleId": "schwarzbote-gwynthor"
     },
     {
-      "id": "gwynthor-kerzenmacherei-glynmor::session:glynmor-ziehwerkstatt",
-      "title": "Kerzenmacherei Glynmor · In der Ziehwerkstatt",
-      "moduleId": "gwynthor-kerzenmacherei-glynmor"
-    },
-    {
-      "id": "gwynthor-kerzenmacherei-glynmor::session:glynmor-zierkammer",
-      "title": "Kerzenmacherei Glynmor · In der Zierkammer",
-      "moduleId": "gwynthor-kerzenmacherei-glynmor"
-    },
-    {
-      "id": "gwynthor-kerzenmacherei-glynmor::session:glynmor-lager",
-      "title": "Kerzenmacherei Glynmor · Im Wachs- und Auftragslager",
-      "moduleId": "gwynthor-kerzenmacherei-glynmor"
+      "id": "schwarzbote-gwynthor::session:druckhof",
+      "title": "Der Schwarzbote – Gwynthor · In Druckstube und Ladehof",
+      "moduleId": "schwarzbote-gwynthor"
     },
     {
       "id": "drakenschluck-soeldner",
@@ -8526,6 +8973,7 @@
     "AleriaAlmanach/modules/arkaneum/arkaneum-data.js",
     "AleriaAlmanach/modules/brewer-guilds/brewer-guilds-data.js",
     "AleriaAlmanach/modules/caer-ysgellfor/ysgellfor-data.js",
+    "AleriaAlmanach/modules/cenyr-play-regions/cenyr-play-data.js",
     "AleriaAlmanach/modules/characters/character-data.js",
     "AleriaAlmanach/modules/coeddu-schmiede/coeddu-data.js",
     "AleriaAlmanach/modules/comann-braich-alba/comann-braich-alba-data.js",
@@ -8595,6 +9043,7 @@
     "AleriaAlmanach/modules/religion/nimuiten/nimuiten-entry.js",
     "AleriaAlmanach/modules/rote-klaue/klaue-data.js",
     "AleriaAlmanach/modules/rotes-tor/tor-data.js",
+    "AleriaAlmanach/modules/schwarzbote-gwynthor/schwarzbote-data.js",
     "AleriaAlmanach/modules/schwarze-zitteraale/zitteraale-data.js",
     "AleriaAlmanach/modules/schwarzfische/schwarzfische-data.js",
     "AleriaAlmanach/modules/script-table/script-table-data.js",

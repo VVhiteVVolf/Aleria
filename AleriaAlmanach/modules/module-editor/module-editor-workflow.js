@@ -1,6 +1,6 @@
 function getPreferredEditorSection() {
   const sections = getValidSections();
-  const active = sections.find(section => (section.tab || section.key) === _activeTab);
+  const active = getPreferredArchiveStoredSection(sections);
   const current = active || sections[0] || { key: 'Neuer Bereich', tab: 'Neuer Bereich', desc: '' };
   return {
     key: current.key,

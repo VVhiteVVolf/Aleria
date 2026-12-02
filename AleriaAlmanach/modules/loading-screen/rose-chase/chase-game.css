@@ -142,7 +142,7 @@
   letter-spacing: .065em;
   text-transform: uppercase;
 }
-.rose-chase__speech q { quotes: "„" "“" "‚" "‘"; }
+.rose-chase__speech q { quotes: "\201e" "\201c" "\201a" "\2018"; }
 .rose-chase__speech[data-from-garden] {
   left: 8px;
   transform: none;

@@ -3,11 +3,11 @@ import { createCeltigernsEchoPlaceholderEdition } from "../celtigerns-echo/publi
 export default createCeltigernsEchoPlaceholderEdition({
   "id": "celtigerns-echo-twr-brynmawr",
   "placeId": "twr-brynmawr",
-  "edition": "T?r Brynmawr",
+  "edition": "Tŵr Brynmawr",
   "region": "Herrschaft der Wyrm, Baronie Llamreis Ankunft",
-  "printLocation": "Redaktion T?r Brynmawr in Vorbereitung",
+  "printLocation": "Redaktion Tŵr Brynmawr in Vorbereitung",
   "location": {
-    "name": "T?r Brynmawr",
+    "name": "Tŵr Brynmawr",
     "href": "/Orte/grossstadt.html?id=twr-brynmawr"
   }
 });

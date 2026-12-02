@@ -36988,7 +36988,7 @@ test('trennt Varangrs vier Affären und Bastardgruppen nach der jeweiligen Mutte
   assert.deepEqual(
     [...legitimateChildrenRoute.childIds].sort(),
     ['fjalar-varangr', 'olesja-varangr'],
-    'RÃ¶riks legitime Kinder verwenden den geraden Stamm aus der Mitte beider Eltern.'
+    'Röriks legitime Kinder verwenden den geraden Stamm aus der Mitte beider Eltern.'
   );
   ['fjalar-varangr', 'olesja-varangr'].forEach(childId => {
     assert.equal(converted.getParentageLine(childId).hidden, true, childId);
