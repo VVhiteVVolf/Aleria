@@ -787,7 +787,8 @@
           metadata: cloneSerializableValue({
             commentMode: 'scene-transition',
             commentKind: 'scene-transition-event',
-            sceneTransition: metadata.sceneTransition
+            sceneTransition: metadata.sceneTransition,
+            sceneTransitionDateDefaults: metadata.sceneTransitionDateDefaults || null
           })
         });
         return committed.data;

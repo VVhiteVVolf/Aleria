@@ -1,0 +1,74 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-04T20:00:00Z",
+  "sourcePath": "Charakter Archiv Exporte/Amtsprofile 2026-12-04/angharad-aelgorn.json",
+  "character": {
+    "id": "person--haus-aelgorn--angharad-aelgorn",
+    "name": "Angharad Aelgorn",
+    "aliases": [],
+    "title": "Leibgardist",
+    "role": "Leibgardist",
+    "status": "active",
+    "bio": "Angharad Aelgorn dient in der Draig-Leibgarde (Leibgardist). etwa 25–35 Jahre nach äußerem Erscheinungsbild (unbestätigte Schätzung).",
+    "biography": {
+      "biography": {
+        "biographyText": "<p>Angharad Aelgorn dient in der Draig-Leibgarde (Leibgardist). etwa 25–35 Jahre nach äußerem Erscheinungsbild (unbestätigte Schätzung).</p>",
+        "portrait": "/Stammbäume/assets/images/portraits/haus-aelgorn/angharad-aelgorn.png",
+        "biographyTitle": "Grundbiografie"
+      },
+      "pageTitle": "Angharad Aelgorn",
+      "schemaVersion": 1,
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Angharad Aelgorn"
+        },
+        {
+          "label": "Dienst",
+          "value": "Leibgardist"
+        },
+        {
+          "label": "Alter nach Aussehen",
+          "value": "etwa 25–35 Jahre · unbestätigte Schätzung"
+        }
+      ],
+      "schema": "aleria.biography-module"
+    },
+    "identity": {
+      "worldPersonId": "person--haus-aelgorn--angharad-aelgorn"
+    },
+    "genealogy": {
+      "familyRole": "core",
+      "status": "alive",
+      "birth": "",
+      "houseId": "house-aelgorn",
+      "tags": [],
+      "death": "",
+      "sex": "female",
+      "sources": [
+        {
+          "familyId": "haus-aelgorn",
+          "personId": "angharad-aelgorn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-12T15:36:44.561Z",
+          "lastSyncedAt": "2026-11-12T15:36:44.561Z",
+          "url": "",
+          "fingerprint": "{\"name\":\"Angharad Aelgorn\",\"title\":\"Leibgardist\",\"birth\":\"\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-aelgorn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-aelgorn/angharad-aelgorn.png\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "worldPersonId": "person--haus-aelgorn--angharad-aelgorn",
+      "relationships": {
+        "parents": [],
+        "partners": [],
+        "children": []
+      },
+      "houseName": "Haus Aelgorn",
+      "portraitPlaceholder": "auto"
+    },
+    "currentLocation": "",
+    "archived": false,
+    "portrait": "/Stammbäume/assets/images/portraits/haus-aelgorn/angharad-aelgorn.png"
+  }
+}

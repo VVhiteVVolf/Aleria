@@ -1,4 +1,4 @@
-/* Reading aids own their presentation; person artwork remains in the chart theme. */
+/* Reading aids own their presentation and relationship highlighting. */
 .chart-reading-tools {
   display: flex;
   flex-wrap: wrap;
@@ -9,19 +9,42 @@
 
 .chart-reading-tools > button,
 .chart-reading-guide > summary {
+  min-width: 2.75rem;
+  min-height: 2.75rem;
   padding: 0.45rem 0.7rem;
   border: 1px solid #a58b61;
   border-radius: 0.35rem;
   color: #4e3825;
   background: linear-gradient(#fff8e8, #ecdbbc);
   box-shadow: 0 2px 4px #3b281412;
-  font: 600 0.8rem var(--font-body);
+  font: 600 0.9rem var(--font-body);
   cursor: pointer;
+}
+
+.chart-reading-guide > summary {
+  display: list-item;
+  line-height: 1.75rem;
 }
 
 .chart-reading-tools > button:hover,
 .chart-reading-guide > summary:hover {
   background: #fff9ec;
+}
+
+.chart-entry-person {
+  grid-column: 1 / -1;
+  justify-self: start;
+  min-height: 2.75rem;
+  padding: 0.4rem 0.65rem;
+  border: 1px solid #a58b61;
+  border-radius: 0.35rem;
+  color: #4e3825;
+  background: #fff7e5;
+  font: 600 0.9rem var(--font-body);
+}
+
+.chart-entry-person:hover {
+  background: #fffdf6;
 }
 
 .chart-reading-guide {
@@ -114,14 +137,6 @@
   pointer-events: none;
 }
 
-.family-chart-host .family-card-role {
-  margin-bottom: 0.2rem;
-  color: var(--card-subtle);
-  font-size: 0.57rem;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-}
-
 .family-chart-host .aleria-chart-card,
 .family-chart-host [data-related-card-ids] {
   transition: opacity 130ms ease;
@@ -175,18 +190,64 @@
   display: none;
 }
 
+.chart-panel.is-exporting-png .chart-heading-row {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.chart-panel.is-exporting-png .search-field {
+  display: none;
+}
+
+.chart-panel.is-exporting-png .chart-stage {
+  --family-chart-crossing-gap: #f1e7d3;
+  background: var(--family-chart-crossing-gap);
+  box-shadow: none;
+}
+
+/* html2canvas misplaces box shadows when the diagram is scaled by D3. */
+.chart-panel.is-exporting-png .family-chart-host * {
+  box-shadow: none;
+}
+
 @media (max-width: 700px) {
   .chart-panel .chart-heading-row {
-    align-items: flex-start;
-    flex-wrap: wrap;
-  }
-  .chart-reading-tools {
     position: relative;
-    width: 100%;
-    justify-content: flex-start;
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .chart-heading {
+    grid-column: 1 / -1;
+  }
+  #family-app[data-workspace-mode="view"] .chart-heading {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .chart-hint {
+    display: none;
   }
   .chart-reading-guide {
     position: static;
+  }
+  .chart-reading-guide__panel {
+    right: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .chart-panel .chart-heading-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .chart-reading-tools {
+    justify-content: flex-start;
+    column-gap: 0.25rem;
+  }
+  .chart-reading-tools > button,
+  .chart-reading-guide > summary {
+    padding-inline: 0.35rem;
+    font-size: 0.8rem;
   }
   .chart-reading-guide__panel {
     right: auto;

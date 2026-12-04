@@ -6,6 +6,7 @@ import { isAuthoringArchive } from './publication-policy.mjs';
 export const PUBLISH_DIRECTORY = '.site-publish';
 const OWNER_FILE = '.aleria-publish-stage';
 const OWNER = 'aleria-site-build-v1\n';
+const FAMILY_TREE_PAGE = 'Stammbäume/Stammbaum.html';
 const PRIVATE_ROOTS = ['firebase/', 'netlify/'];
 const AUTHORING_DIRECTORIES = ['AleriaAlmanach/scripts/', 'AleriaAlmanach/tools/',
   'Stammbäume/tools/', 'Stammbäume/scripts/', 'Karten/tools/',
@@ -22,6 +23,25 @@ export function shouldPublish(file) {
   // The browser consumes its generated horse-breeding-registry.mjs instead.
   if (file === 'Bestiarium/modules/horse-breeding/horse-breeding-data.mjs') return false;
   return !/\.(?:log|pyc|pyo)$/.test(file);
+}
+
+async function loadProjectFamilyBuilder(sourceTree) {
+  if (!sourceTree.some(({ file }) => file === FAMILY_TREE_PAGE)) return null;
+  return import('../../Stammbäume/tools/build-project-family-payloads.mjs');
+}
+
+export async function stageProjectFamilyAssets(stage, sourceTree) {
+  const builder = await loadProjectFamilyBuilder(sourceTree);
+  if (!builder) return [];
+  const { files } = await builder.generateProjectFamilyPayloads(stage, { sourceRoot: stage });
+  return files;
+}
+
+export async function readProjectFamilyAssetDigests(root, sourceTree) {
+  const builder = await loadProjectFamilyBuilder(sourceTree);
+  if (!builder) return [];
+  const payloads = await builder.collectProjectFamilyPayloads(root);
+  return payloads.map(({ file, bytes, sha }) => ({ file, bytes, sha }));
 }
 
 async function prepareStage(root) {
@@ -64,6 +84,8 @@ export async function preparePublication(root, sourceTree, { log = console.log }
       await copyFile(source, target);
     }
   }
-  log(`[site-build] Publication: ${files.length} files, ${linked} hard links; authoring tools excluded.`);
-  return { files: files.length, linked, directory: prepared.stage };
+  const projectFamilies = await stageProjectFamilyAssets(prepared.stage, sourceTree);
+  const fileCount = files.length + projectFamilies.length;
+  log(`[site-build] Publication: ${fileCount} files, ${linked} hard links; authoring tools excluded.`);
+  return { files: fileCount, linked, directory: prepared.stage };
 }

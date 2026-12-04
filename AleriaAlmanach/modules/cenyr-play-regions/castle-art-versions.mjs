@@ -1,44 +1,58 @@
 // Versions of the individual revised castle scenes. New scenes use v1 by default.
 export const CENYR_CASTLE_ART_VERSIONS = {
   'castell-arwydd': {
-    aussenansicht: 3,
-    felsenpassage: 2,
-    'oberer-burghof': 2,
-    'inneres-burgtor': 2,
-    terrassengarten: 2,
-    felsensaal: 2,
-    ratskammer: 2,
-    burganleger: 2
+    aussenansicht: 4,
+    felsenpassage: 3,
+    'oberer-burghof': 3,
+    'inneres-burgtor': 3,
+    terrassengarten: 3,
+    felsensaal: 3,
+    ratskammer: 3,
+    burganleger: 3,
+    thronsaal: 2
   },
   'castell-ceirwyn': {
-    aussenansicht: 4,
-    waldaufstieg: 2,
-    burghof: 2,
-    'inneres-burgtor': 2,
-    hoehengarten: 2,
-    stallungen: 2,
-    herrensaal: 2,
-    ratsstube: 2
+    aussenansicht: 5,
+    waldaufstieg: 3,
+    burghof: 3,
+    'inneres-burgtor': 3,
+    hoehengarten: 3,
+    stallungen: 3,
+    herrensaal: 3,
+    ratsstube: 3,
+    thronsaal: 2
   },
   'castell-gwefrydd': {
-    aussenansicht: 4,
-    altstadtbruecke: 2,
-    burghof: 2,
-    torhaus: 2,
-    ringgarten: 2,
-    burgstall: 2,
-    'grosser-saal': 2,
-    ratsstube: 2,
-    burganleger: 2
+    aussenansicht: 6,
+    altstadtbruecke: 3,
+    burghof: 3,
+    torhaus: 3,
+    ringgarten: 3,
+    burgstall: 3,
+    'grosser-saal': 3,
+    ratsstube: 3,
+    burganleger: 3,
+    thronsaal: 2
   },
   'castell-gwyvern': {
-    aussenansicht: 4,
-    brueckentor: 2,
-    wasserpforte: 2,
-    'innerer-burghof': 2,
-    wallgarten: 2,
-    gemach: 2,
-    'grosser-saal': 2,
-    burghafen: 2
+    aussenansicht: 5,
+    brueckentor: 3,
+    wasserpforte: 3,
+    'innerer-burghof': 3,
+    wallgarten: 3,
+    gemach: 3,
+    'grosser-saal': 3,
+    burghafen: 3,
+    thronsaal: 2
+  },
+  'castell-pendrag': {
+    'koenigliches-hochtor': 2,
+    'koeniglicher-ehrenhof': 2,
+    'koenigliche-gaerten': 2,
+    'koenigliche-stallungen': 2,
+    'koeniglicher-thronsaal': 2,
+    'ratskammer-des-koenigs': 2,
+    'koeniglicher-festsaal': 2,
+    'koenigliche-gemaecher': 2
   }
 };

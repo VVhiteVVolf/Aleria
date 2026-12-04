@@ -1,0 +1,267 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--haus-caelrith--urien-caelrith",
+  "slug": "urien-caelrith",
+  "identity": {
+    "name": "Urien Caelrith",
+    "aliases": [],
+    "worldPersonId": "person--haus-caelrith--urien-caelrith"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-caelrith",
+      "label": "Haus Caelrith"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-caelrith",
+        "familyTitle": "Haus Caelrith",
+        "personId": "urien-caelrith",
+        "worldPersonId": "person--haus-caelrith--urien-caelrith",
+        "houseId": "house-caelrith",
+        "houseName": "Haus Caelrith",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "../Stammbäume/Stammbaum.html?family=haus-caelrith&mode=view&person=urien-caelrith",
+        "fingerprint": "{\"name\":\"Urien Caelrith\",\"title\":\"Ritter der Leibgarde\",\"birth\":\"\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-caelrith\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caelrith/urien-caelrith.png\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"rhydwald-caelrith\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caelrith--rhydwald-caelrith\",\"name\":\"Rhydwald Caelrith\"},{\"personId\":\"partner-rhydwald-caelrith\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caelrith--partner-rhydwald-caelrith\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-urien-caelrith\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caelrith--partner-urien-caelrith\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"celywen-caelrith\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caelrith--celywen-caelrith\",\"name\":\"Celywen Caelrith\"}]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [],
+    "legacy": {
+      "tabs": [],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--haus-caelrith--urien-caelrith",
+      "documentIds": [
+        "person--haus-caelrith--urien-caelrith"
+      ],
+      "documents": [
+        {
+          "documentId": "person--haus-caelrith--urien-caelrith",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-caelrith",
+        "personId": "urien-caelrith",
+        "worldPersonId": "person--haus-caelrith--urien-caelrith",
+        "url": "../Stammbäume/Stammbaum.html?family=haus-caelrith&mode=view&person=urien-caelrith"
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Amtsprofile 2026-12-04/urien-caelrith.json",
+    "sourceExportedAt": "2026-12-04T20:00:00Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "person--haus-caelrith--urien-caelrith"
+    ],
+    "contentHash": "e50f6091dccb5b1dedaa191a6ae465d49299e815d7ed1b6696f24dc069f91fa0"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "celtigerns-amtsprofile"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "person--haus-caelrith--urien-caelrith",
+        "name": "Urien Caelrith",
+        "aliases": [],
+        "title": "Sir · Ritter der Leibgarde",
+        "role": "Ritter der Leibgarde",
+        "status": "active",
+        "bio": "Urien Caelrith dient in der Draig-Leibgarde (Ritter der Leibgarde). etwa 30–40 Jahre nach äußerem Erscheinungsbild (unbestätigte Schätzung).",
+        "biography": {
+          "biography": {
+            "portrait": "/Stammbäume/assets/images/portraits/haus-caelrith/urien-caelrith.png",
+            "biographyTitle": "Grundbiografie",
+            "biographyText": "<p>Urien Caelrith dient in der Draig-Leibgarde (Ritter der Leibgarde). etwa 30–40 Jahre nach äußerem Erscheinungsbild (unbestätigte Schätzung).</p>"
+          },
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Urien Caelrith"
+            },
+            {
+              "label": "Dienst",
+              "value": "Ritter der Leibgarde"
+            },
+            {
+              "label": "Alter nach Aussehen",
+              "value": "etwa 30–40 Jahre · unbestätigte Schätzung"
+            }
+          ],
+          "schemaVersion": 1,
+          "schema": "aleria.biography-module",
+          "pageTitle": "Urien Caelrith"
+        },
+        "identity": {
+          "worldPersonId": "person--haus-caelrith--urien-caelrith"
+        },
+        "genealogy": {
+          "houseId": "house-caelrith",
+          "death": "",
+          "worldPersonId": "person--haus-caelrith--urien-caelrith",
+          "sources": [
+            {
+              "familyId": "haus-caelrith",
+              "personId": "urien-caelrith",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-11-12T15:36:44.561Z",
+              "lastSyncedAt": "2026-11-12T15:36:44.561Z",
+              "url": "",
+              "fingerprint": "{\"name\":\"Urien Caelrith\",\"title\":\"Ritter der Leibgarde\",\"birth\":\"\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-caelrith\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caelrith/urien-caelrith.png\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[]}}"
+            }
+          ],
+          "sex": "male",
+          "relationships": {
+            "parents": [],
+            "partners": [],
+            "children": []
+          },
+          "birth": "",
+          "portraitPlaceholder": "auto",
+          "status": "alive",
+          "familyRole": "core",
+          "houseName": "Haus Caelrith",
+          "tags": []
+        },
+        "currentLocation": "",
+        "archived": false,
+        "portrait": "/Stammbäume/assets/images/portraits/haus-caelrith/urien-caelrith.png"
+      }
+    ]
+  },
+  "character": {
+    "id": "person--haus-caelrith--urien-caelrith",
+    "name": "Urien Caelrith",
+    "aliases": [],
+    "title": "Sir · Ritter der Leibgarde",
+    "role": "Ritter der Leibgarde",
+    "status": "active",
+    "bio": "Urien Caelrith dient in der Draig-Leibgarde (Ritter der Leibgarde). etwa 30–40 Jahre nach äußerem Erscheinungsbild (unbestätigte Schätzung).",
+    "biography": {
+      "biography": {
+        "portrait": "/Stammbäume/assets/images/portraits/haus-caelrith/urien-caelrith.png",
+        "biographyTitle": "Grundbiografie",
+        "biographyText": "<p>Urien Caelrith dient in der Draig-Leibgarde (Ritter der Leibgarde). etwa 30–40 Jahre nach äußerem Erscheinungsbild (unbestätigte Schätzung).</p>"
+      },
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Urien Caelrith"
+        },
+        {
+          "label": "Dienst",
+          "value": "Ritter der Leibgarde"
+        },
+        {
+          "label": "Alter nach Aussehen",
+          "value": "etwa 30–40 Jahre · unbestätigte Schätzung"
+        }
+      ],
+      "schemaVersion": 1,
+      "schema": "aleria.biography-module",
+      "pageTitle": "Urien Caelrith"
+    },
+    "identity": {
+      "worldPersonId": "person--haus-caelrith--urien-caelrith"
+    },
+    "genealogy": {
+      "houseId": "house-caelrith",
+      "death": "",
+      "worldPersonId": "person--haus-caelrith--urien-caelrith",
+      "sources": [
+        {
+          "familyId": "haus-caelrith",
+          "personId": "urien-caelrith",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-12T15:36:44.561Z",
+          "lastSyncedAt": "2026-11-12T15:36:44.561Z",
+          "url": "",
+          "fingerprint": "{\"name\":\"Urien Caelrith\",\"title\":\"Ritter der Leibgarde\",\"birth\":\"\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-caelrith\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caelrith/urien-caelrith.png\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "sex": "male",
+      "relationships": {
+        "parents": [
+          {
+            "personId": "rhydwald-caelrith",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-caelrith--rhydwald-caelrith",
+            "name": "Rhydwald Caelrith"
+          },
+          {
+            "personId": "partner-rhydwald-caelrith",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-caelrith--partner-rhydwald-caelrith",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-urien-caelrith",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-caelrith--partner-urien-caelrith",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "celywen-caelrith",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-caelrith--celywen-caelrith",
+            "name": "Celywen Caelrith"
+          }
+        ]
+      },
+      "birth": "",
+      "portraitPlaceholder": "auto",
+      "status": "alive",
+      "familyRole": "core",
+      "houseName": "Haus Caelrith",
+      "tags": []
+    },
+    "currentLocation": "",
+    "archived": false,
+    "portrait": "/Stammbäume/assets/images/portraits/haus-caelrith/urien-caelrith.png",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor"
+  }
+}

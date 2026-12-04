@@ -23,7 +23,7 @@ export const HOUSE_BIOGRAPHY = {
     ],
     [
       "Stammsitz",
-      "Offen"
+      "Gwynthor"
     ],
     [
       "Grafschaft",

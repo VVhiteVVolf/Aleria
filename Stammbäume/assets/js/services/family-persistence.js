@@ -2,6 +2,11 @@ import { assertValidFamily } from '../domain/family-schema.js';
 
 const STORAGE_KEY = 'aleria.family-tree.workspace.v2';
 const SAVED_FAMILIES_KEY = 'aleria.family-tree.saved-families.v1';
+export const DRAFTS_STORAGE_KEY = 'aleria.family-tree.local-drafts.v1';
+
+export function hasLocalFamilyWork(storage = globalThis.localStorage) {
+  return [STORAGE_KEY, SAVED_FAMILIES_KEY, DRAFTS_STORAGE_KEY].some(key => Boolean(storage?.getItem(key)));
+}
 
 export function loadPersistedFamily(storage = globalThis.localStorage) {
   try {

@@ -11,6 +11,7 @@ const LEGACY_FAMILY_ID_ALIASES = Object.freeze({
   'haus-haigh': 'haus-haig',
   'haus-macborthwick': 'haus-borthwick',
   beran: 'haus-beran',
+  clawdd: 'haus-clawdd',
   earncynne: 'haus-earncynne',
   estmere: 'haus-estmere',
   frye: 'haus-frye',
@@ -41,3 +42,4 @@ export function isLegacyFamilyId(value) {
 }
 
 export const FAMILY_ID_ALIASES = LEGACY_FAMILY_ID_ALIASES;
+export const RETIRED_FAMILY_IDS = Object.freeze(['haus-vael', 'haus-sgrechwyr']);

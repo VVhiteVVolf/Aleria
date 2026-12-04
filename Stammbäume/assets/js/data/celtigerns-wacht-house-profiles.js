@@ -13,6 +13,7 @@ export const CELTIGERNS_WACHT_REGION_EMBLEMS = Object.freeze({
     Rhosmere: 'assets/images/regions/rhosmere.png',
     // Neue Sitz-Wappen liegen in einer nach der Orts-Hierarchie verschachtelten Ordnerstruktur.
     Aberllan: 'assets/images/regions/Cenyr/Celtigerns Wacht/Camruisge/Aberllan.png',
+    Gwaulwyn: 'assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Gwaulwyn.png',
     Lynthor: 'assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Lynthor.png',
     Llysfaen: 'assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Llysfaen.png',
     // Antike, längst verfallene Sitze der Crannath-Clans tragen dasselbe Ruinen-Icon.
@@ -48,6 +49,13 @@ function profile(rankId, folderPath, options = {}) {
     secondarySeats: Object.freeze([...result.secondarySeats]),
     regionEmblems: Object.freeze({ ...result.regionEmblems })
   });
+}
+
+export function createLlamreisHouseProfile(rankId, seat, options = {}) {
+  const folderPath = Object.freeze(['Cenyr', 'Celtigerns Wacht', 'Llamreis Ankunft', seat]);
+  const result = profile(rankId, folderPath, options);
+  const folderIcons = ['kingdom', 'county', 'barony', 'seat'].map(level => result.regionEmblems[level]);
+  return Object.freeze({ ...result, folderPath, folderIcons: Object.freeze(folderIcons) });
 }
 
 export const CELTIGERNS_WACHT_HOUSE_PROFILES = Object.freeze({

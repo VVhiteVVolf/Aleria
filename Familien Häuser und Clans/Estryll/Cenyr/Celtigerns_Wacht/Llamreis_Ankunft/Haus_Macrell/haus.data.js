@@ -33,9 +33,14 @@ window.HAEUSER_DATA = {
       "slug": "celtigerns-wacht"
     },
     {
-      "type": "Herrschaft",
-      "name": "Herrschaft der Saethwyr",
-      "slug": "herrschaft-saethwyr"
+      "type": "Baronie",
+      "name": "Llamreis Ankunft",
+      "slug": "llamreis-ankunft"
+    },
+    {
+      "type": "Ort",
+      "name": "Gwynthor",
+      "slug": "gwynthor"
     },
     {
       "type": "Haus",
@@ -56,7 +61,7 @@ window.HAEUSER_DATA = {
     "highestTitle": "Einfache Ritterfamilie",
     "rank": "Einfache Ritterfamilie",
     "houseType": "Ritterhaus",
-    "seat": "Offen",
+    "seat": "Gwynthor",
     "affiliation": "Seefahrt im Dienst des Hauses Saethwyr"
   },
   "hiddenProfileGroups": [

@@ -261,13 +261,37 @@ function getLocalCommentBackend() {
       throw new Error('Fertigkeitsauswertungen müssen serverseitig geprüft werden und benötigen eine Online-Verbindung. Der Entwurf bleibt lokal erhalten.');
     },
     async addSceneTransition(sourceThreadId, targetThreadId, text, deleteCode, metadata = {}) {
+      const { deriveSceneTransitionArrival, nextSceneTransitionOrderKey } =
+        await import('../scene-transition/scene-transition-time.mjs?v=20261203-arrival-clock-v1');
       const store = readLocalCommentStore();
+      const timelineFor = threadId => sortCommentsByTimeline([...new Map([
+        ...(globalThis.getCachedCommentsForThread?.(threadId) || []), ...(store[threadId] || [])
+      ].map(comment => [comment.id, comment])).values()]);
+      const sourceHistory = timelineFor(sourceThreadId);
+      const targetHistory = timelineFor(targetThreadId);
+      const pageBundles = globalThis.AleriaCommentPageBundles;
+      const arrival = deriveSceneTransitionArrival({
+        sourceHistory,
+        targetHistory,
+        sourcePageTime: pageBundles ? {
+          anchors: pageBundles.timeAnchors(sourceHistory),
+          trailing: pageBundles.trailingTime(sourceHistory)
+        } : null,
+        sourceStartDate: metadata.sceneTransitionDateDefaults?.source,
+        targetStartDate: metadata.sceneTransitionDateDefaults?.target
+      });
+      const sceneTransition = { ...metadata.sceneTransition };
+      delete sceneTransition.arrivalTime;
       const nowClient = Date.now();
       new Set([sourceThreadId, targetThreadId].map(threadId => String(threadId || '').trim()).filter(Boolean)).forEach(threadId => {
-        const key = String(threadId || '');
-        const comments = Array.isArray(store[key]) ? store[key] : [];
-        comments.push(makeLocalSceneTransitionComment(key, text, deleteCode, metadata, nowClient));
-        store[key] = comments;
+        const history = threadId === targetThreadId ? targetHistory : sourceHistory;
+        const document = makeLocalSceneTransitionComment(threadId, text, deleteCode, { sceneTransition }, nowClient);
+        document.orderKey = nextSceneTransitionOrderKey(history, nowClient);
+        if (threadId === targetThreadId && arrival) {
+          document.sceneTransition = { ...sceneTransition, arrivalTime: arrival.arrivalTime };
+          document.sceneStartDateAleria = arrival.sceneStartDateAleria;
+        }
+        store[threadId] = [...(store[threadId] || []), document];
       });
       writeLocalCommentStore(store);
     },

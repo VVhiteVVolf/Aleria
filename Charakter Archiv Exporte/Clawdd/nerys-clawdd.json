@@ -1,0 +1,70 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-04T19:42:21Z",
+  "sourcePath": "Charakter Archiv Exporte/Clawdd/nerys-clawdd.json",
+  "character": {
+    "id": "person--clawdd--person-a4d05d31",
+    "name": "Nerys Clawdd",
+    "title": "Ritterin",
+    "gender": "female",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/nerys-clawdd-v2.webp",
+    "bio": "Nerys Clawdd ist eine junge Ritterin. In der Familie gilt sie als das Juwel des Hauses Clawdd, auch wegen ihrer Schönheit. Nerys ist Madogs Tochter, Cadells jüngere Schwester und Idwals Tante.",
+    "age": 25,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Nerys Clawdd",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Nerys Clawdd"
+        },
+        {
+          "label": "Familie",
+          "value": "Haus Clawdd"
+        },
+        {
+          "label": "Geburtsjahr (Entwurf)",
+          "value": "1715"
+        },
+        {
+          "label": "Einordnung",
+          "value": "Ritterin"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/nerys-clawdd-v2.webp",
+        "biographyTitle": "Ritterin",
+        "biographyText": "Nerys Clawdd ist eine junge Ritterin. In der Familie gilt sie als das Juwel des Hauses Clawdd, auch wegen ihrer Schönheit. Nerys ist Madogs Tochter, Cadells jüngere Schwester und Idwals Tante.",
+        "documentsTitle": "Haus und Stammbaum",
+        "documents": [
+          {
+            "title": "Personenkarte im Stammbaum",
+            "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+            "text": "Überlieferte Familienbeziehungen",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-a4d05d31"
+          },
+          {
+            "title": "Haus Clawdd",
+            "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+            "text": "Hausgeschichte und Familie",
+            "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--clawdd--person-a4d05d31"
+    },
+    "genealogy": {
+      "worldPersonId": "person--clawdd--person-a4d05d31",
+      "houseId": "house-clawdd",
+      "houseName": "Haus Clawdd",
+      "birth": "1715",
+      "death": "",
+      "status": "alive"
+    },
+    "archived": false
+  }
+}

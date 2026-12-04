@@ -1,0 +1,279 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--clawdd--person-c1f3fd6a",
+  "slug": "cadell-clawdd",
+  "identity": {
+    "name": "Cadell Clawdd",
+    "aliases": [],
+    "worldPersonId": "person--clawdd--person-c1f3fd6a"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-clawdd",
+      "label": "Haus Clawdd"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-clawdd",
+        "familyTitle": "Haus Clawdd",
+        "personId": "person-c1f3fd6a",
+        "worldPersonId": "person--clawdd--person-c1f3fd6a",
+        "houseId": "house-clawdd",
+        "houseName": "Clawdd",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-c1f3fd6a",
+        "fingerprint": "{\"name\":\"Cadell Clawdd\",\"title\":\"Ritter\",\"birth\":\"1708\",\"death\":\"\",\"sex\":\"male\",\"status\":\"dead\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/cadell-clawdd.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-605e4821\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-605e4821\",\"name\":\"Madog Clawdd\"},{\"personId\":\"person-4ac70b76\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-4ac70b76\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"person-947a2d98\",\"type\":\"marriage\",\"status\":\"ended\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-947a2d98\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"person-bbd054b9\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-bbd054b9\",\"name\":\"Idwal Clawdd\"}]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [],
+    "legacy": {
+      "tabs": [],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--clawdd--person-c1f3fd6a",
+      "documentIds": [
+        "person--clawdd--person-c1f3fd6a"
+      ],
+      "documents": [
+        {
+          "documentId": "person--clawdd--person-c1f3fd6a",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-clawdd",
+        "personId": "person-c1f3fd6a",
+        "worldPersonId": "person--clawdd--person-c1f3fd6a",
+        "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-c1f3fd6a"
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Clawdd/cadell-clawdd.json",
+    "sourceExportedAt": "2026-12-04T19:02:42Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "person--clawdd--person-c1f3fd6a"
+    ],
+    "contentHash": "d370091de1aafb65fbb942e4bf87b0f8c0f7a633ab93fe252c687f0cea3edc94"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "haus-clawdd"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "person--clawdd--person-c1f3fd6a",
+        "name": "Cadell Clawdd",
+        "title": "Ritter",
+        "gender": "male",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/cadell-clawdd.jpeg",
+        "bio": "Cadell war Ritter und der Sohn Madogs. Er ist in der Familienquelle als verstorben verzeichnet. Sein Todesjahr ist offen.",
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Cadell Clawdd",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Cadell Clawdd"
+            },
+            {
+              "label": "Familie",
+              "value": "Haus Clawdd"
+            },
+            {
+              "label": "Geburtsjahr",
+              "value": "1708"
+            },
+            {
+              "label": "Einordnung",
+              "value": "Ritter"
+            }
+          ],
+          "biography": {
+            "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/cadell-clawdd.jpeg",
+            "biographyTitle": "Ritter",
+            "biographyText": "Cadell war Ritter und der Sohn Madogs. Er ist in der Familienquelle als verstorben verzeichnet. Sein Todesjahr ist offen.",
+            "documentsTitle": "Haus und Stammbaum",
+            "documents": [
+              {
+                "title": "Personenkarte im Stammbaum",
+                "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+                "text": "Überlieferte Familienbeziehungen",
+                "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-c1f3fd6a"
+              },
+              {
+                "title": "Haus Clawdd",
+                "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+                "text": "Hausgeschichte und Familie",
+                "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+              }
+            ]
+          }
+        },
+        "identity": {
+          "worldPersonId": "person--clawdd--person-c1f3fd6a"
+        },
+        "genealogy": {
+          "worldPersonId": "person--clawdd--person-c1f3fd6a",
+          "houseId": "house-clawdd",
+          "houseName": "Haus Clawdd",
+          "birth": "1708",
+          "death": "",
+          "status": "dead"
+        },
+        "archived": false
+      }
+    ]
+  },
+  "character": {
+    "id": "person--clawdd--person-c1f3fd6a",
+    "name": "Cadell Clawdd",
+    "title": "Ritter",
+    "gender": "male",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/cadell-clawdd.jpeg",
+    "bio": "Cadell war Ritter und der Sohn Madogs. Er ist in der Familienquelle als verstorben verzeichnet. Sein Todesjahr ist offen.",
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Cadell Clawdd",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Cadell Clawdd"
+        },
+        {
+          "label": "Familie",
+          "value": "Haus Clawdd"
+        },
+        {
+          "label": "Geburtsjahr",
+          "value": "1708"
+        },
+        {
+          "label": "Einordnung",
+          "value": "Ritter"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/cadell-clawdd.jpeg",
+        "biographyTitle": "Ritter",
+        "biographyText": "Cadell war Ritter und der Sohn Madogs. Er ist in der Familienquelle als verstorben verzeichnet. Sein Todesjahr ist offen.",
+        "documentsTitle": "Haus und Stammbaum",
+        "documents": [
+          {
+            "title": "Personenkarte im Stammbaum",
+            "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+            "text": "Überlieferte Familienbeziehungen",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-c1f3fd6a"
+          },
+          {
+            "title": "Haus Clawdd",
+            "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+            "text": "Hausgeschichte und Familie",
+            "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--clawdd--person-c1f3fd6a"
+    },
+    "genealogy": {
+      "worldPersonId": "person--clawdd--person-c1f3fd6a",
+      "houseId": "house-clawdd",
+      "houseName": "Haus Clawdd",
+      "birth": "1708",
+      "death": "",
+      "status": "dead",
+      "sex": "male",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-clawdd",
+          "personId": "person-c1f3fd6a",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-04T19:02:42Z",
+          "lastSyncedAt": "2026-12-04T19:02:42Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-c1f3fd6a",
+          "fingerprint": "{\"name\":\"Cadell Clawdd\",\"title\":\"Ritter\",\"birth\":\"1708\",\"death\":\"\",\"sex\":\"male\",\"status\":\"dead\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/cadell-clawdd.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-605e4821\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-605e4821\",\"name\":\"Madog Clawdd\"},{\"personId\":\"person-4ac70b76\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-4ac70b76\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"person-947a2d98\",\"type\":\"marriage\",\"status\":\"ended\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-947a2d98\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"person-bbd054b9\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-bbd054b9\",\"name\":\"Idwal Clawdd\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "person-605e4821",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--clawdd--person-605e4821",
+            "name": "Madog Clawdd"
+          },
+          {
+            "personId": "person-4ac70b76",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--clawdd--person-4ac70b76",
+            "name": "Unbekannte Ehefrau"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "person-947a2d98",
+            "type": "marriage",
+            "status": "ended",
+            "certainty": "confirmed",
+            "worldPersonId": "person--clawdd--person-947a2d98",
+            "name": "Unbekannte Ehefrau"
+          }
+        ],
+        "children": [
+          {
+            "personId": "person-bbd054b9",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--clawdd--person-bbd054b9",
+            "name": "Idwal Clawdd"
+          }
+        ]
+      }
+    },
+    "archived": false,
+    "aliases": [],
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor"
+  }
+}

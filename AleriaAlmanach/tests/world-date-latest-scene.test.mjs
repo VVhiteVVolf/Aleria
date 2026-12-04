@@ -7,7 +7,7 @@ import { selectLatestScene, mountLatestSceneSidebar } from '../modules/world-dat
 function owners() {
   const context = vm.createContext({ console, document: { addEventListener() {} } });
   for (const path of ['core/aleria-calendar.js', 'world-date/world-date-model.js', 'world-date/world-date-scene-default.js',
-    'comments/comments-thread.js', 'scene-time/scene-time-state.js', 'comments/comments-routing.js', 'modal/modal-controller.js',
+    'comments/comments-thread.js', 'scene-time/scene-timeline-model.js', 'scene-time/scene-time-state.js', 'comments/comments-routing.js', 'modal/modal-controller.js',
     'module-store/module-section-policy.js', 'scene-transition/scene-transition-state.js']) {
     vm.runInContext(readFileSync(new URL(`../modules/${path}`, import.meta.url), 'utf8'), context);
   }

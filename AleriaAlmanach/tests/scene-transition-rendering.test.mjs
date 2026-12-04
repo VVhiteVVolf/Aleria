@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
+import { fileURLToPath } from 'node:url';
 import vm from 'node:vm';
 
 const readModule = path => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
@@ -57,11 +58,15 @@ test('local storage preserves two complete linked scene copies without altering 
   const previous = { id: 'earlier', text: 'Vorher.' };
   const values = new Map([['aleria-local-comments-v1', JSON.stringify({ [transition.source.threadId]: [previous] })]]);
   const context = createContext({
-    localStorage: { getItem: key => values.get(key) ?? null, setItem: (key, value) => values.set(key, value) },
     document: { addEventListener() {} }, addEventListener() {},
-    sortCommentsByTimeline: comments => comments
+    localStorage: { getItem: key => values.get(key) ?? null, setItem: (key, value) => values.set(key, value) },
+    sortCommentsByTimeline: comments => comments,
+    getCommentSortValue: comment => comment?.orderKey || 0
   });
-  vm.runInContext(readModule('modules/comments/comments-backend.js'), context);
+  vm.runInContext(readModule('modules/comments/comments-backend.js'), context, {
+    filename: fileURLToPath(new URL('../modules/comments/comments-backend.js', import.meta.url)),
+    importModuleDynamically: vm.constants.USE_MAIN_CONTEXT_DEFAULT_LOADER
+  });
   const backend = context.getLocalCommentBackend();
   await backend.addSceneTransition(transition.source.threadId, transition.target.threadId,
     transition.flavourText, 'code', { sceneTransition: transition });
@@ -86,11 +91,13 @@ test('the Firebase facade submits both scene copies with complete transition met
     cloneSerializableValue: value => value,
     commitNarrativeCommentCallable: async value => { payload = value; return { data: { ids: ['source-copy', 'target-copy'] } }; }
   });
+  const sceneTransitionDateDefaults = { source: { year: 1740, month: 3, day: 9 }, target: null };
   const saved = await backend.addSceneTransition(transition.source.threadId, transition.target.threadId,
-    transition.flavourText, 'code', { sceneTransition: transition });
+    transition.flavourText, 'code', { sceneTransition: transition, sceneTransitionDateDefaults });
   assert.deepEqual(Array.from(saved.ids), ['source-copy', 'target-copy']);
   assert.deepEqual(Array.from(payload.entryIds), [transition.source.threadId, transition.target.threadId]);
   assert.equal(payload.text, transition.flavourText);
   assert.equal(payload.metadata.sceneTransition, transition);
+  assert.equal(payload.metadata.sceneTransitionDateDefaults, sceneTransitionDateDefaults);
   assert.equal(payload.metadata.commentKind, 'scene-transition-event');
 });

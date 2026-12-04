@@ -7,6 +7,7 @@ import { formatHouseProfile, getHouseRank, getHouseRankIcon, isHouseProfileEmpty
 import { createAlmanachCharacterController } from '../modules/almanach-bridge/almanach-character-controller.js';
 import { createEditorToolbarController } from '../modules/editor-toolbar/editor-toolbar-controller.js';
 import { buildRegisteredHouseIndex } from '../modules/family-assets/house-emblem-index.js';
+import { createLocalFamilyLinkResolver } from '../modules/family-registry/family-navigation.js';
 import { createTreeGeneratorController } from '../modules/tree-generator/tree-generator-controller.js';
 import { createHouseBiographyDialog } from '../modules/house-biography/house-biography-dialog.js?v=20260911-gwendolyn-house-bios-h';
 import { HOUSE_BIOGRAPHY_EXTENSION_ID } from '../modules/house-biography/house-biography-model.js?v=20260911-gwendolyn-house-bios-h';
@@ -17,11 +18,6 @@ import { createRelationshipMatrixDialog } from '../modules/relationship-matrix/r
 import { exportChartAsPng } from '../services/chart-png-export.js';
 import { downloadFamilyBundle } from '../services/family-bundle-export.js';
 import { importFamilyBundle } from '../services/family-bundle-import.js';
-import {
-  listFamilyRecords,
-  loadFamilyById,
-  saveFamilyToLibrary
-} from '../services/family-library.js?v=20261104-content-lore-v1';
 import { downloadFamilyJson, parseFamilyJson } from '../services/family-transfer.js';
 import { saveFamilyRecordsAtomically } from '../services/family-persistence.js';
 import {
@@ -32,7 +28,6 @@ import {
   WORKSPACE_MODE
 } from '../services/workspace-access.js';
 import { createCadetDialog } from './cadet-dialog.js';
-import { escapeHtml } from './dom.js';
 import { createEditAccessDialog } from './edit-access-dialog.js';
 import { createFamilySaveDialog } from './family-save-dialog.js?v=20261104-content-lore-v1';
 import { renderFamilyLegend, renderFamilyReadingGuide } from './legend-ui.js';
@@ -43,6 +38,7 @@ import { createLineageOriginDialog } from './lineage-origin-dialog.js';
 import { createNewFamilyDialog } from './new-family-dialog.js?v=20261104-content-lore-v1';
 import { createPersonDialog } from './person-dialog.js';
 import { renderPersonInspector } from './person-inspector.js';
+import { createPersonSearch } from './person-search.js';
 import { createRelatedPersonDialog } from './related-person-dialog.js';
 import { createRelationActionsDialog } from './relation-actions-dialog.js?v=20261104-content-lore-v1';
 import {
@@ -89,6 +85,9 @@ export function createAppController({
   documentRef = document,
   runtime = globalThis,
   latestLocalFamilySource = null,
+  familyLibrary = null,
+  resolveFamilyLink = null,
+  resolveHouse = null,
   workspaceMode = WORKSPACE_MODE.view,
   requestEditOnInit = false,
   autoOpenTreeGenerator = false,
@@ -96,12 +95,12 @@ export function createAppController({
 }) {
   const isEditing = workspaceMode === WORKSPACE_MODE.edit;
   const root = documentRef.getElementById('family-app');
+  const houseDetails = documentRef.getElementById('family-house-details');
+  const entryPerson = documentRef.getElementById('chart-entry-person');
   const chartContainer = documentRef.getElementById('family-chart');
   const chartPanel = documentRef.querySelector('.chart-panel');
   const chartStatus = documentRef.getElementById('chart-status');
   const inspector = documentRef.getElementById('person-inspector');
-  const searchInput = documentRef.getElementById('person-search');
-  const searchResults = documentRef.getElementById('search-results');
   const importInput = documentRef.getElementById('family-import');
   const bundleImportInput = documentRef.getElementById('family-bundle-import');
   const toast = createToast(documentRef.getElementById('app-toast'));
@@ -109,14 +108,14 @@ export function createAppController({
     toolbar: documentRef.querySelector('.toolbar'),
     documentRef
   });
-  const localFamilySource = latestLocalFamilySource || Object.freeze({
-    loadById: familyId => loadFamilyById(familyId, runtime.localStorage),
-    listRecords: () => listFamilyRecords(runtime.localStorage)
-  });
+  const { loadFamilyById, saveFamilyToLibrary } = familyLibrary || {};
+  const localFamilySource = latestLocalFamilySource;
+  const resolveLink = resolveFamilyLink || createLocalFamilyLinkResolver(localFamilySource);
   let registeredHouses;
 
   function resolveRegisteredHouse(houseId) {
-    registeredHouses ||= buildRegisteredHouseIndex(localFamilySource.listRecords?.() || []);
+    if (resolveHouse) return resolveHouse(houseId);
+    registeredHouses ||= buildRegisteredHouseIndex(localFamilySource?.listRecords() || []);
     return registeredHouses.get(houseId) || null;
   }
   let chartSession = null;
@@ -154,7 +153,18 @@ export function createAppController({
   });
   const familySaveDialog = createFamilySaveDialog(documentRef);
   const editAccessDialog = createEditAccessDialog(documentRef);
-  let graph = createFamilyGraph(store.getState().family);
+  let graph;
+  let searchFocus = null;
+  const personSearch = createPersonSearch({
+    form: documentRef.getElementById('chart-search'),
+    search: query => graph.search(query),
+    describePerson: person => person.title || graph.getHouse(person.houseId)?.name || 'Personenakte',
+    locatePerson(personId) {
+      const located = chartSession?.locate(personId);
+      if (located && !isEditing) searchFocus = { familyId: graph.family.document.id, personId };
+      return isEditing ? store.selectPerson(personId) : located;
+    }
+  });
   let unsubscribe = null;
   const personBiographyDialog = createPersonBiographyDialog({
     documentRef,
@@ -204,27 +214,24 @@ export function createAppController({
       || family.document.title;
   }
 
-  function familyIdForHouse(houseId, currentFamily) {
-    if (!houseId) return '';
-    if (currentFamily.lineage.houseId === houseId) return currentFamily.document.id;
-    const registered = localFamilySource.listRecords?.().find(record => (
-      record.family?.lineage?.houseId === houseId
-    ));
-    if (registered?.id) return registered.id;
-    const conventionalId = String(houseId).replace(/^house-/, 'haus-');
-    return localFamilySource.loadById?.(conventionalId)?.id || '';
-  }
-
-  function navigateToFamily(familyId, missingMessage) {
-    if (!familyId || !localFamilySource.loadById?.(familyId)) {
-      toast(missingMessage, { error: true });
-      return false;
+  let familyNavigationRequest = 0;
+  async function navigateToFamily(link, missingMessage) {
+    const request = ++familyNavigationRequest;
+    try {
+      const familyId = await resolveLink(link);
+      if (request !== familyNavigationRequest) return;
+      if (!familyId) {
+        toast(missingMessage, { error: true });
+        return;
+      }
+      const target = new URL(runtime.location.href);
+      if (familyId !== graph.family.document.id) target.searchParams.delete('person');
+      target.searchParams.set('family', familyId);
+      target.searchParams.set('mode', workspaceMode);
+      runtime.location.assign(target.href);
+    } catch {
+      if (request === familyNavigationRequest) toast(missingMessage, { error: true });
     }
-    const target = new URL(runtime.location.href);
-    target.searchParams.set('family', familyId);
-    target.searchParams.set('mode', workspaceMode);
-    runtime.location.assign(target.href);
-    return true;
   }
 
   function openTreeNodeActions(context) {
@@ -858,6 +865,8 @@ export function createAppController({
         container: chartContainer,
         family,
         view: family.view,
+        deferImages: !isEditing,
+        portraitActionLabel: isEditing ? 'Personenaktionen öffnen' : 'Biografie öffnen',
         options: { resolveHouse: resolveRegisteredHouse, entryFocus },
         runtime,
         onPersonClick({ personId, partnershipId }) {
@@ -875,11 +884,11 @@ export function createAppController({
         onPersonCrestClick({ personId }) {
           const currentFamily = store.getState().family;
           const person = currentFamily.persons.find(entry => entry.id === personId);
-          const familyId = familyIdForHouse(person?.houseId, currentFamily);
-          return navigateToFamily(
-            familyId,
+          void navigateToFamily(
+            { houseId: person?.houseId, currentFamily },
             'Für dieses Wappen ist noch kein eigener Stammbaum im Familienregister angelegt.'
           );
+          return true;
         },
         onFamilyLinkClick({ familyId, branchId }) {
           if (!familyId) return;
@@ -887,7 +896,7 @@ export function createAppController({
             cadetDialog.openEdit(store.getState().family, branchId);
             return;
           }
-          navigateToFamily(familyId, 'Das verknüpfte Haus ist noch nicht im Familienregister angelegt.');
+          void navigateToFamily({ familyId }, 'Das verknüpfte Haus ist noch nicht im Familienregister angelegt.');
         },
         onLineageOriginClick({ familyId }) {
           if (isEditing) {
@@ -895,7 +904,7 @@ export function createAppController({
             return;
           }
           if (!familyId) return;
-          navigateToFamily(familyId, 'Das verknüpfte Ursprungshaus ist noch nicht im Familienregister angelegt.');
+          void navigateToFamily({ familyId }, 'Das verknüpfte Ursprungshaus ist noch nicht im Familienregister angelegt.');
         },
         onTimeJumpClick({ timeJumpId }) {
           if (!isEditing) return;
@@ -934,9 +943,12 @@ export function createAppController({
       return;
     }
     if (requiresFamilyChartRebuild(event)) {
+      const restoreSearchFocus = event.type === 'family-synchronized' && searchFocus?.familyId === state.family.document.id;
+      const restoreKeyboardFocus = chartContainer.contains(documentRef.activeElement);
       chartSession.destroy();
       chartSession = null;
       createChart(state.family);
+      if (restoreSearchFocus) chartSession?.locate(searchFocus.personId, { moveFocus: restoreKeyboardFocus });
       return;
     }
     try {
@@ -951,26 +963,38 @@ export function createAppController({
   }
 
   function renderHeader(family) {
-    documentRef.getElementById('family-title').textContent = family.document.title;
-    documentRef.getElementById('family-motto').textContent = family.document.motto || '—';
+    const { document: familyDocument } = family;
+    const profile = familyDocument.houseProfile;
+    const rank = getHouseRank(profile.rankId);
+    documentRef.getElementById('family-title').textContent = familyDocument.title;
+    const motto = documentRef.getElementById('family-motto');
+    motto.textContent = familyDocument.motto || '';
+    motto.hidden = !familyDocument.motto;
     const houseProfile = documentRef.getElementById('family-house-profile');
-    houseProfile.hidden = isHouseProfileEmpty(family.document.houseProfile);
-    documentRef.getElementById('family-house-profile-text').textContent = formatHouseProfile(family.document.houseProfile);
+    houseProfile.hidden = isHouseProfileEmpty(profile);
+    houseDetails.hidden = motto.hidden && houseProfile.hidden;
+    if (houseDetails.hidden) houseDetails.open = false;
+    documentRef.getElementById('family-house-profile-text').textContent = formatHouseProfile(profile);
+    const houseLine = documentRef.getElementById('family-house-line');
+    houseLine.textContent = [rank.id !== 'unknown' ? rank.label : '', profile.seat].filter(Boolean).join(' · ');
+    houseLine.hidden = !houseLine.textContent;
     const rankIcon = documentRef.getElementById('family-rank-icon');
-    const rankIconSrc = getHouseRankIcon(family.document.houseProfile.rankId);
+    const rankIconSrc = getHouseRankIcon(profile.rankId);
     rankIcon.hidden = !rankIconSrc;
-    rankIcon.src = rankIconSrc;
-    rankIcon.alt = rankIconSrc ? getHouseRank(family.document.houseProfile.rankId).label : '';
+    if (rankIconSrc) rankIcon.src = rankIconSrc;
+    else rankIcon.removeAttribute('src');
     documentRef.getElementById('person-count').textContent = String(family.persons.length);
     documentRef.getElementById('generation-count').textContent = String(graph.getGenerationCount());
-    const livingPeople = family.persons.filter(person => person.status === 'alive');
-    documentRef.getElementById('living-count').textContent = String(livingPeople.length);
-    const livingDescription = livingPeople.length
-      ? `Als lebend verzeichnet: ${livingPeople.map(person => person.name).join(', ')}`
-      : 'Keine Person ist ausdrücklich als lebend verzeichnet.';
-    documentRef.getElementById('living-stat').title = livingDescription;
-    documentRef.getElementById('living-stat').setAttribute('aria-label', livingDescription);
-    documentRef.getElementById('partnership-count').textContent = String(family.partnerships.length);
+    if (isEditing) {
+      const livingPeople = family.persons.filter(person => person.status === 'alive');
+      documentRef.getElementById('living-count').textContent = String(livingPeople.length);
+      const livingDescription = livingPeople.length
+        ? `Als lebend verzeichnet: ${livingPeople.map(person => person.name).join(', ')}`
+        : 'Keine Person ist ausdrücklich als lebend verzeichnet.';
+      documentRef.getElementById('living-stat').title = livingDescription;
+      documentRef.getElementById('living-stat').setAttribute('aria-label', livingDescription);
+      documentRef.getElementById('partnership-count').textContent = String(family.partnerships.length);
+    }
     const emblem = documentRef.getElementById('family-emblem');
     const emblemButton = documentRef.getElementById('family-emblem-button');
     const source = family.document.emblem || family.houses[0]?.emblem;
@@ -979,6 +1003,10 @@ export function createAppController({
     if (source) emblem.src = source;
     emblem.alt = source ? `Wappen von ${family.document.title}` : '';
     documentRef.title = `${family.document.title} · ${isEditing ? 'Stammbaum-Werkstatt' : 'Stammbaum'}`;
+
+    const linkedPerson = entryFocus?.familyId === familyDocument.id ? graph.getPerson(entryFocus.personId) : null;
+    entryPerson.hidden = isEditing || !linkedPerson;
+    entryPerson.textContent = linkedPerson ? `${linkedPerson.name} im Baum zeigen` : '';
   }
 
   function updateHistoryButtons(state) {
@@ -989,41 +1017,19 @@ export function createAppController({
   }
 
   function render(state, event = null) {
-    if (!event || event.affectsFamily) graph = createFamilyGraph(state.family);
-    renderHeader(state.family);
+    if (!event || event.affectsFamily) {
+      const updatingCurrentFamily = event?.type === 'family-synchronized'
+        && graph?.family.document.id === state.family.document.id;
+      graph = createFamilyGraph(state.family);
+      renderHeader(state.family);
+      if (updatingCurrentFamily) personSearch.refreshResults();
+      else personSearch.closeResults();
+    }
     if (isEditing) {
       updateHistoryButtons(state);
       renderPersonInspector(inspector, graph, state.selectedPersonId);
     }
     updateChart(state, event);
-  }
-
-  function closeSearchResults() {
-    searchResults.hidden = true;
-    searchResults.replaceChildren();
-  }
-
-  function renderSearch(query) {
-    const results = graph.search(query);
-    if (!String(query || '').trim()) {
-      closeSearchResults();
-      return;
-    }
-    if (!results.length) {
-      searchResults.innerHTML = '<div class="search-result"><span>Keine Person gefunden.</span></div>';
-      searchResults.hidden = false;
-      return;
-    }
-    searchResults.innerHTML = results.map(person => {
-      const house = graph.getHouse(person.houseId);
-      return `
-        <button class="search-result" type="button" data-action="select-person" data-person-id="${escapeHtml(person.id)}">
-          <strong>${escapeHtml(person.name)}</strong>
-          <span>${escapeHtml(person.title || house?.name || 'Personenakte')}</span>
-        </button>
-      `;
-    }).join('');
-    searchResults.hidden = false;
   }
 
   async function handleAction(actionElement) {
@@ -1046,7 +1052,13 @@ export function createAppController({
       return;
     }
     if (action === 'fit-chart') {
+      searchFocus = null;
       chartSession?.fit();
+      return;
+    }
+    if (action === 'show-entry-person' && !entryPerson.hidden) {
+      const personId = entryFocus.personId;
+      if (chartSession?.locate(personId)) searchFocus = { familyId: entryFocus.familyId, personId };
       return;
     }
     if (action === 'zoom-chart-in' || action === 'zoom-chart-out') {
@@ -1302,11 +1314,6 @@ export function createAppController({
       case 'close-family-save':
         familySaveDialog.close();
         break;
-      case 'select-person':
-        store.selectPerson(actionElement.dataset.personId);
-        closeSearchResults();
-        searchInput.value = '';
-        break;
       case 'delete-person':
         if (selected) {
           assertPersonCanBeDeleted(state.family, selected.id);
@@ -1546,20 +1553,13 @@ export function createAppController({
   }
 
   function onClick(event) {
+    if (houseDetails.open && !houseDetails.contains(event.target)) houseDetails.open = false;
     const actionElement = event.target.closest('[data-action]');
-    if (!actionElement) {
-      if (!event.target.closest('.search-field')) closeSearchResults();
-      return;
-    }
+    if (!actionElement) return;
     event.preventDefault();
     void handleAction(actionElement).catch(error => {
       toast(error.message, { error: true, duration: 5000 });
     });
-  }
-
-  function onInput(event) {
-    if (!isEditing) return;
-    if (event.target === searchInput) renderSearch(searchInput.value);
   }
 
   function onChange(event) {
@@ -1686,6 +1686,12 @@ export function createAppController({
   }
 
   function onKeydown(event) {
+    if (event.key === 'Escape' && houseDetails.open && houseDetails.contains(documentRef.activeElement)) {
+      event.preventDefault();
+      houseDetails.open = false;
+      houseDetails.querySelector('summary').focus();
+      return;
+    }
     if (!isEditing) return;
     if (!(event.ctrlKey || event.metaKey) || event.key.toLocaleLowerCase('de') !== 'z' || isTypingTarget(event.target)) return;
     event.preventDefault();
@@ -1695,19 +1701,16 @@ export function createAppController({
 
   function init() {
     root.dataset.workspaceMode = workspaceMode;
-    documentRef.getElementById('workspace-mode-label').textContent = isEditing
-      ? 'Bearbeitungsmodus'
-      : 'Ansichtsmodus';
     documentRef.getElementById('workspace-eyebrow').textContent = isEditing
       ? 'Aleria Almanach · Stammbaum-Werkstatt'
       : 'Aleria Almanach · Stammbaum';
     documentRef.getElementById('view-mode-link').href = createWorkspaceModeUrl(runtime.location, WORKSPACE_MODE.view);
     documentRef.getElementById('chart-heading').textContent = isEditing
       ? 'Stammbaum bearbeiten'
-      : 'Stammbaum ansehen';
+      : 'Stammbaum';
     documentRef.querySelector('.chart-hint').textContent = isEditing
-      ? 'Ziehen zum Verschieben · Mausrad zum Zoomen · Karte oder Portrait öffnet „Beziehung modifizieren“'
-      : 'Karte hervorheben: Beziehungen verfolgen · Karte wählen: Beziehungsübersicht · Portrait: Biographie';
+      ? 'Karte wählen, um Beziehungen zu bearbeiten.'
+      : 'Karte für Beziehungen, Porträt für Biografie wählen.';
     documentRef.querySelectorAll('[data-current-year]').forEach(element => {
       element.textContent = String(ALERIA_CURRENT_YEAR);
     });
@@ -1715,12 +1718,12 @@ export function createAppController({
     renderFamilyReadingGuide(documentRef.getElementById('chart-reading-guide'));
     if (isEditing) editorToolbarController.init();
     documentRef.addEventListener('click', onClick);
-    documentRef.addEventListener('input', onInput);
     documentRef.addEventListener('change', onChange);
     documentRef.addEventListener('submit', onSubmit);
     documentRef.addEventListener('keydown', onKeydown);
     unsubscribe = store.subscribe(render);
     render(store.getState());
+    personSearch.init();
     root.dataset.ready = 'true';
     if (requestEditOnInit) runtime.setTimeout(() => editAccessDialog.open(), 0);
     // Landingpage-CTA "＋ Neue Familie beginnen": startet immer mit einer leeren
@@ -1738,11 +1741,11 @@ export function createAppController({
 
   function destroy() {
     documentRef.removeEventListener('click', onClick);
-    documentRef.removeEventListener('input', onInput);
     documentRef.removeEventListener('change', onChange);
     documentRef.removeEventListener('submit', onSubmit);
     documentRef.removeEventListener('keydown', onKeydown);
     editorToolbarController.destroy();
+    personSearch.destroy();
     unsubscribe?.();
     chartSession?.destroy();
     personBiographyDialog.destroy();

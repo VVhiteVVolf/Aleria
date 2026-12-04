@@ -1,0 +1,70 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-04T19:02:42Z",
+  "sourcePath": "Charakter Archiv Exporte/Clawdd/hywel-clawdd.json",
+  "character": {
+    "id": "person--clawdd--person-77bbf0c2",
+    "name": "Hywel Clawdd",
+    "title": "Ritter",
+    "gender": "male",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/hywel-clawdd.jpeg",
+    "bio": "Hywel ist Ritter und Sohn Cynans. Sein Sohn Geraint dient als Knappe.",
+    "age": 46,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Hywel Clawdd",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Hywel Clawdd"
+        },
+        {
+          "label": "Familie",
+          "value": "Haus Clawdd"
+        },
+        {
+          "label": "Geburtsjahr",
+          "value": "1694"
+        },
+        {
+          "label": "Einordnung",
+          "value": "Ritter"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/hywel-clawdd.jpeg",
+        "biographyTitle": "Ritter",
+        "biographyText": "Hywel ist Ritter und Sohn Cynans. Sein Sohn Geraint dient als Knappe.",
+        "documentsTitle": "Haus und Stammbaum",
+        "documents": [
+          {
+            "title": "Personenkarte im Stammbaum",
+            "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+            "text": "Überlieferte Familienbeziehungen",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-77bbf0c2"
+          },
+          {
+            "title": "Haus Clawdd",
+            "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+            "text": "Hausgeschichte und Familie",
+            "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--clawdd--person-77bbf0c2"
+    },
+    "genealogy": {
+      "worldPersonId": "person--clawdd--person-77bbf0c2",
+      "houseId": "house-clawdd",
+      "houseName": "Haus Clawdd",
+      "birth": "1694",
+      "death": "",
+      "status": "alive"
+    },
+    "archived": false
+  }
+}

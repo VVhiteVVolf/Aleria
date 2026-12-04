@@ -1,0 +1,280 @@
+.aleria-person-card {
+  --card-ink: #fff5e3;
+  --card-muted-ink: #f0dfc8;
+  --card-rule: #c6a674;
+  --card-metal: linear-gradient(135deg, #ead29a, #9b723c 42%, #d7b87d 70%, #76502c);
+  filter: drop-shadow(0 3px 4px #2b1d1752);
+}
+
+.aleria-person-card[data-card-palette="core"] {
+  --card-raster: url('../images/frames/person-b-core-v1.webp');
+}
+
+.aleria-person-card[data-card-palette="married"] {
+  --card-raster: url('../images/frames/person-b-married-v1.webp');
+  --card-muted-ink: #e0ead9;
+}
+
+.aleria-person-card[data-card-palette="bastard"] {
+  --card-raster: url('../images/frames/person-b-bastard-v1.webp');
+  --card-muted-ink: #e9e3da;
+}
+
+.aleria-person-card[data-card-palette="affair"] {
+  --card-raster: url('../images/frames/person-b-affair-v1.webp');
+  --card-muted-ink: #eddff0;
+}
+
+.aleria-person-card[data-card-palette="forced"] {
+  --card-raster: url('../images/frames/person-b-forced-v1.webp');
+  --card-ink: #2b2117;
+  --card-muted-ink: #493927;
+  --card-rule: #7d5e36;
+}
+
+.aleria-person-card[data-card-palette="ward"] {
+  --card-raster: url('../images/frames/person-b-ward-v1.webp');
+  --card-muted-ink: #e1edf5;
+}
+
+.aleria-person-card[data-card-palette="ward-away"] {
+  --card-raster: url('../images/frames/person-b-ward-away-v1.webp');
+  --card-ink: #1c3041;
+  --card-muted-ink: #283c49;
+  --card-rule: #526475;
+}
+
+.aleria-person-card[data-card-palette="adopted"] {
+  --card-raster: url('../images/frames/person-b-adopted-v1.webp');
+  --card-muted-ink: #fff1df;
+}
+
+.aleria-person-card[data-card-palette="holy"] {
+  --card-raster: url('../images/frames/person-b-holy-v1.webp');
+  --card-ink: #2d2113;
+  --card-muted-ink: #4a3520;
+  --card-rule: #8d632b;
+  --card-metal: linear-gradient(135deg, #fff1ba, #ba8f41 42%, #f6d88c 70%, #865323);
+}
+
+.aleria-person-card[data-card-palette="infernal"] {
+  --card-raster: url('../images/frames/person-b-infernal-v1.webp');
+  --card-muted-ink: #f5dbe2;
+  --card-rule: #d1a1b8;
+  --card-metal: linear-gradient(135deg, #d3a9bc, #793c64 42%, #dba3a0 70%, #5f2337);
+}
+
+.aleria-person-card[data-card-palette="druid"] {
+  --card-raster: url('../images/frames/person-b-druid-v1.webp');
+  --card-ink: #222b18;
+  --card-muted-ink: #35432b;
+  --card-rule: #994637;
+  --card-metal: linear-gradient(135deg, #f8dea0, #9a5a36 42%, #e8bc61 70%, #793b30);
+}
+
+.aleria-person-card.lineage-mainline,
+.aleria-person-card.lineage-head {
+  filter:
+    drop-shadow(0 0 3px #ffd879e0)
+    drop-shadow(0 0 7px #d9923163)
+    drop-shadow(0 3px 4px #2b1d1740);
+}
+
+.aleria-person-card__fill {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  background: var(--card-raster, #4c4640) center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+
+.aleria-person-card[data-card-palette="holy"] .aleria-person-card__fill {
+  background-image: var(--card-raster), url('../images/frames/person-b-holy-panel-v1.webp');
+  background-size: 100% 100%, 94% 92%;
+}
+
+.aleria-person-card.frame-head .aleria-person-card__fill {
+  filter: drop-shadow(0 0 1px #ffdc80);
+}
+
+.aleria-person-card__relations,
+.aleria-person-card__portrait-action {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.aleria-person-card__relations {
+  z-index: 1;
+  border-radius: 0.6rem;
+  cursor: inherit;
+}
+
+.aleria-person-card__portrait-action {
+  cursor: pointer;
+}
+
+.aleria-person-card__relations:focus-visible,
+.aleria-person-card__portrait-action:focus-visible {
+  outline: 3px solid #fff3bb;
+  outline-offset: 3px;
+}
+
+.aleria-person-card__portrait-action:focus-visible {
+  outline-offset: -5px;
+}
+
+.aleria-person-card__portrait-window {
+  position: absolute;
+  z-index: 2;
+  inset: 10.4% 5.2% 9.6% 57%;
+  overflow: hidden;
+  border-radius: 0.44rem;
+  background: var(--card-metal);
+  clip-path: polygon(8px 0, calc(100% - 8px) 0, 100% 8px, 100% calc(100% - 8px), calc(100% - 8px) 100%, 8px 100%, 0 calc(100% - 8px), 0 8px);
+}
+
+.aleria-person-card__portrait-backdrop,
+.aleria-person-card__portrait {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: calc(100% - 4px);
+  height: calc(100% - 4px);
+  border-radius: 0.32rem;
+  clip-path: polygon(7px 0, calc(100% - 7px) 0, 100% 7px, 100% calc(100% - 7px), calc(100% - 7px) 100%, 7px 100%, 0 calc(100% - 7px), 0 7px);
+}
+
+.aleria-person-card__portrait-backdrop {
+  background: #c9b184 url('../images/portraits/backgrounds/portrait-archway.webp') center / cover no-repeat;
+  pointer-events: none;
+}
+
+.aleria-person-card__portrait {
+  object-fit: cover;
+  object-position: center top;
+  cursor: pointer;
+}
+
+.aleria-person-card__info {
+  position: absolute;
+  z-index: 3;
+  inset: 12.6% 46.5% 10.2% 7.8%;
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 0.45rem;
+  color: var(--card-ink);
+  pointer-events: none;
+}
+
+.aleria-person-card__seal-row {
+  display: flex;
+  min-height: 3.03rem;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.aleria-person-card__crest-link {
+  display: grid;
+  width: 3.03rem;
+  height: 3.03rem;
+  flex: 0 0 auto;
+  padding: 2px;
+  place-items: center;
+  border: 1px solid #805d39;
+  border-radius: 50%;
+  background: var(--card-metal);
+  box-shadow: 0 2px 3px #1c130d6b, inset 0 0 0 1px #f4dfaa9c;
+  cursor: pointer;
+  pointer-events: auto;
+  touch-action: manipulation;
+}
+
+.aleria-person-card__crest-link:hover,
+.aleria-person-card__crest-link:focus-visible {
+  outline: 2px solid #e8c982;
+  outline-offset: 2px;
+}
+
+.aleria-person-card__crest {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: #1d2730;
+  object-fit: cover;
+  pointer-events: none;
+  user-select: none;
+}
+
+.aleria-person-card__marks {
+  display: grid;
+  min-width: 0;
+  align-content: center;
+  gap: 0.18rem;
+}
+
+.aleria-person-card .family-card-role,
+.aleria-person-card__appearance {
+  display: block;
+  color: var(--card-muted-ink);
+  font-size: 0.67rem;
+  font-weight: 600;
+  line-height: 1.05;
+  overflow-wrap: anywhere;
+}
+
+.aleria-person-card__head-mark {
+  font-weight: 700;
+}
+
+.aleria-person-card__text {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.14rem;
+  overflow: hidden;
+  font-weight: 600;
+  line-height: 1.08;
+  text-align: left;
+}
+
+.aleria-person-card .family-card-name {
+  display: -webkit-box;
+  margin-bottom: 0.16rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--card-rule);
+  font-family: var(--font-body);
+  font-size: 1.16rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  line-height: 1.04;
+  overflow-wrap: anywhere;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.aleria-person-card .family-card-title {
+  display: -webkit-box;
+  font-size: 0.78rem;
+  overflow-wrap: anywhere;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.aleria-person-card .family-card-house,
+.aleria-person-card .family-card-life {
+  color: var(--card-muted-ink);
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+
+.aleria-person-card .family-card-life {
+  font-style: italic;
+}

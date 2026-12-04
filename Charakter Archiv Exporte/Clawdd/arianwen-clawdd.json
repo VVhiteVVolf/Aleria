@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-04T19:02:42Z",
+  "sourcePath": "Charakter Archiv Exporte/Clawdd/arianwen-clawdd.json",
+  "character": {
+    "id": "person--clawdd--person-7e00e3f6",
+    "name": "Arianwen Clawdd",
+    "title": "",
+    "gender": "female",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/arianwen-clawdd-v1.webp",
+    "bio": "Arianwen ist die Tochter des Ritterherrn Rhodri und die Schwester Madogs. Ihre Ehe ist im Stammbaum verzeichnet. Der Name ihres Ehemanns und das Zielhaus sind offen.",
+    "age": 47,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Arianwen Clawdd",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Arianwen Clawdd"
+        },
+        {
+          "label": "Familie",
+          "value": "Haus Clawdd"
+        },
+        {
+          "label": "Geburtsjahr",
+          "value": "1693"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/arianwen-clawdd-v1.webp",
+        "biographyTitle": "Biografie",
+        "biographyText": "Arianwen ist die Tochter des Ritterherrn Rhodri und die Schwester Madogs. Ihre Ehe ist im Stammbaum verzeichnet. Der Name ihres Ehemanns und das Zielhaus sind offen.",
+        "documentsTitle": "Haus und Stammbaum",
+        "documents": [
+          {
+            "title": "Personenkarte im Stammbaum",
+            "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+            "text": "Überlieferte Familienbeziehungen",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-7e00e3f6"
+          },
+          {
+            "title": "Haus Clawdd",
+            "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+            "text": "Hausgeschichte und Familie",
+            "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--clawdd--person-7e00e3f6"
+    },
+    "genealogy": {
+      "worldPersonId": "person--clawdd--person-7e00e3f6",
+      "houseId": "house-clawdd",
+      "houseName": "Haus Clawdd",
+      "birth": "1693",
+      "death": "",
+      "status": "alive"
+    },
+    "archived": false
+  }
+}

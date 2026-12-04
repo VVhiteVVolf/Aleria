@@ -12,6 +12,7 @@ const morning = {
 
 test('Uhrentag 2 und Kalenderanzeige Tag 1 erzeugen keine scheinbare Erholung im Kampf', () => {
   const context = vm.createContext({ sortCommentsByTimeline: comments => comments });
+  vm.runInContext(readFileSync(new URL('../modules/scene-time/scene-timeline-model.js', import.meta.url), 'utf8'), context);
   vm.runInContext(readFileSync(new URL('../modules/scene-time/scene-time-state.js', import.meta.url), 'utf8'), context);
   assert.equal(context.getSceneAleriaDayIndex([morning]), 1);
   const key = getSceneRecoveryDayKey('duel', [morning]);

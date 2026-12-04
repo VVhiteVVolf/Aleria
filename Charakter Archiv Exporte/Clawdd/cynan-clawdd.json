@@ -1,0 +1,70 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-04T19:02:42Z",
+  "sourcePath": "Charakter Archiv Exporte/Clawdd/cynan-clawdd.json",
+  "character": {
+    "id": "person--clawdd--person-a569353f",
+    "name": "Cynan Clawdd",
+    "title": "Hauptmann von Craithllyn?",
+    "gender": "male",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/cynan-clawdd.jpeg",
+    "bio": "Die Familienakte nennt Cynan als möglichen Hauptmann der Bergbausiedlung Craithllyn. Die Amtszuordnung ist offen. Hywel ist sein Sohn, Geraint sein Enkel.",
+    "age": 69,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Cynan Clawdd",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Cynan Clawdd"
+        },
+        {
+          "label": "Familie",
+          "value": "Haus Clawdd"
+        },
+        {
+          "label": "Geburtsjahr",
+          "value": "1671"
+        },
+        {
+          "label": "Einordnung",
+          "value": "Hauptmann von Craithllyn?"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/cynan-clawdd.jpeg",
+        "biographyTitle": "Hauptmann von Craithllyn?",
+        "biographyText": "Die Familienakte nennt Cynan als möglichen Hauptmann der Bergbausiedlung Craithllyn. Die Amtszuordnung ist offen. Hywel ist sein Sohn, Geraint sein Enkel.",
+        "documentsTitle": "Haus und Stammbaum",
+        "documents": [
+          {
+            "title": "Personenkarte im Stammbaum",
+            "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+            "text": "Überlieferte Familienbeziehungen",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-a569353f"
+          },
+          {
+            "title": "Haus Clawdd",
+            "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+            "text": "Hausgeschichte und Familie",
+            "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--clawdd--person-a569353f"
+    },
+    "genealogy": {
+      "worldPersonId": "person--clawdd--person-a569353f",
+      "houseId": "house-clawdd",
+      "houseName": "Haus Clawdd",
+      "birth": "1671",
+      "death": "",
+      "status": "alive"
+    },
+    "archived": false
+  }
+}

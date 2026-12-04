@@ -5,7 +5,11 @@ import { renderRegistryContent, renderRegistryNavigation } from '../assets/js/mo
 import { FAMILY_REGISTRY } from '../assets/js/data/families.registry.js';
 import { FAMILY_REGISTRY_FOLDERS } from '../assets/js/data/family-registry-folders.js';
 import { listFamilyRecords, loadFamilyById } from '../assets/js/services/family-library.js';
-import { saveFamilyRecord } from '../assets/js/services/family-persistence.js';
+import { buildProjectFamilyNavigationIndex, createLocalFamilyLinkResolver } from '../assets/js/modules/family-registry/family-navigation.js';
+import { createProjectFamilyLinkResolver } from '../assets/js/modules/family-registry/project-family-payload.js';
+import { createLatestLocalFamilySource } from '../assets/js/modules/family-sync/latest-local-family-source.js';
+import { createLocalFamilyRepository } from '../assets/js/modules/family-sync/local-family-repository.js';
+import { DRAFTS_STORAGE_KEY, persistFamily, saveFamilyRecord } from '../assets/js/services/family-persistence.js';
 import { resolveRegisteredFamilyUpgrade } from '../assets/js/services/family-registry-upgrade.js';
 import { mergePublishedRegistryRecords } from '../assets/js/modules/family-registry/published-registry-merge.js';
 import { normalizeFamily } from '../assets/js/domain/family-schema.js';
@@ -26,6 +30,51 @@ const legacyGwynthorPath = [...gwynthorPath.slice(0, -1), 'Bannkreis Gwynthor'];
 const formerValerusPath = [...gwynthorPath.slice(0, -1), 'Bürgerliche', 'Gwynthor'];
 const registeredFamily = id => FAMILY_REGISTRY.find(record => record.id === id);
 
+test('links in packaged charts fetch their navigation index once on demand', async () => {
+  const firstOwner = { id: 'haus-clawdd', family: { lineage: { houseId: 'house-gate' } } };
+  const laterOwner = { id: 'haus-clawdd-gwynthor', family: firstOwner.family };
+  const linkedOnly = { id: 'haus-branch', family: { lineage: { houseId: 'house-branch' } } };
+  const listed = [firstOwner, laterOwner];
+  const index = buildProjectFamilyNavigationIndex([...listed, linkedOnly, { id: 'haus-vael' }], listed);
+  const requests = [];
+  const resolveLink = createProjectFamilyLinkResolver(() => assert.fail('cached project index expected'), async url => {
+    requests.push(url);
+    return { ok: true, json: async () => index };
+  });
+  assert.deepEqual(requests, []);
+  assert.deepEqual(await Promise.all([
+    resolveLink({ houseId: 'house-gate' }),
+    resolveLink({ houseId: 'house-gate', currentFamily: {
+      document: { id: laterOwner.id }, lineage: { houseId: 'house-gate' }
+    } }),
+    resolveLink({ familyId: 'clawdd' }),
+    resolveLink({ familyId: linkedOnly.id }),
+    resolveLink({ houseId: 'house-branch' }),
+    resolveLink({ houseId: 'house-missing' }),
+    resolveLink({ familyId: 'haus-vael' })
+  ]), [
+    firstOwner.id, laterOwner.id, firstOwner.id, linkedOnly.id, linkedOnly.id, '', ''
+  ]);
+  assert.deepEqual(requests, ['assets/data/project-families/v1/navigation.json']);
+});
+
+test('older packages resolve family links through the normal local registry', async () => {
+  const draft = { id: 'local-draft', family: { lineage: { houseId: 'house-gate' } } };
+  const localResolver = createLocalFamilyLinkResolver({
+    loadById: id => id === draft.id ? draft : null,
+    listRecords: () => [draft]
+  });
+  let localLoads = 0;
+  const resolveLink = createProjectFamilyLinkResolver(async () => {
+    localLoads += 1;
+    return localResolver;
+  }, async () => ({ ok: false }));
+  assert.equal(await resolveLink({ houseId: 'house-gate' }), draft.id);
+  assert.equal(await resolveLink({ familyId: draft.id }), draft.id);
+  assert.equal(await resolveLink({ familyId: 'missing' }), '');
+  assert.equal(localLoads, 1);
+});
+
 test('single-family lookup also finds saved legacy entries without a record ID', () => {
   const family = normalizeFamily({ document: { id: 'local-family', title: 'Lokal gespeichert' } });
   family.document.id = ' local-family ';
@@ -34,6 +83,71 @@ test('single-family lookup also finds saved legacy entries without a record ID',
   assert.equal(found.id, 'local-family');
   assert.equal(found.family.document.title, 'Lokal gespeichert');
   assert.equal(found.source, 'local');
+});
+
+test('listing local drafts reads one snapshot and preserves the legacy draft order', () => {
+  const entries = new Map();
+  let draftReads = 0;
+  const storage = {
+    getItem(key) {
+      if (key === DRAFTS_STORAGE_KEY) draftReads += 1;
+      return entries.get(key) ?? null;
+    },
+    setItem: (key, value) => entries.set(key, value)
+  };
+  const legacy = normalizeFamily({ document: { id: 'legacy', title: 'Alte Fassung' } });
+  const current = normalizeFamily({ document: { id: 'legacy', title: 'Neue Fassung' } });
+  const other = normalizeFamily({ document: { id: 'other', title: 'Zweite Familie' } });
+  const otherDraft = { family: other, baseFamily: legacy, dirty: true };
+  const repository = createLocalFamilyRepository(storage);
+  persistFamily(legacy, storage);
+
+  entries.set(DRAFTS_STORAGE_KEY, JSON.stringify({
+    legacy: { family: current, baseFamily: legacy, baseRevision: 7 },
+    invalid: { family: other },
+    other: otherDraft
+  }));
+  const drafts = repository.listDrafts();
+  assert.deepEqual(drafts.map(draft => draft.family), [current, other]);
+  assert.deepEqual(drafts[0].baseFamily, legacy);
+  assert.equal(drafts[0].baseRevision, 7);
+  assert.equal(drafts[1].baseFamily, null);
+  assert.equal(draftReads, 1);
+
+  entries.set(DRAFTS_STORAGE_KEY, JSON.stringify({ legacy: { family: other }, other: otherDraft }));
+  assert.deepEqual(repository.listDrafts().map(draft => draft.family), [legacy, other]);
+  assert.equal(draftReads, 2);
+
+  entries.set(DRAFTS_STORAGE_KEY, JSON.stringify({ other: otherDraft }));
+  const appended = repository.listDrafts();
+  assert.deepEqual(appended.map(draft => draft.family), [other, legacy]);
+  assert.equal(appended[1].dirty, true);
+  assert.equal(draftReads, 3);
+
+  const untrimmed = { ...current, document: { ...current.document, id: ' legacy ' } };
+  entries.set(DRAFTS_STORAGE_KEY, JSON.stringify({ ' legacy ': { family: untrimmed } }));
+  assert.deepEqual(repository.listDrafts().map(draft => draft.family), [current]);
+  assert.equal(draftReads, 4);
+});
+
+test('latest local listings prefer drafts and keep saved family metadata', () => {
+  const entries = new Map();
+  const storage = { getItem: key => entries.get(key) ?? null, setItem: (key, value) => entries.set(key, value) };
+  const saved = normalizeFamily({ document: { id: 'local-listing', title: 'Gespeicherte Fassung' } });
+  const draft = normalizeFamily({ document: { id: 'local-listing', title: 'Aktueller Entwurf' } });
+  const folderPath = ['Cenyr', 'Lokale Familien'];
+  saveFamilyRecord({ family: saved, folderPath }, storage);
+  const repository = createLocalFamilyRepository(storage);
+  const source = createLatestLocalFamilySource({ draftRepository: repository, storage });
+  const listSaved = () => source.listRecords().find(record => record.id === saved.document.id);
+  assert.equal(listSaved().title, saved.document.title);
+
+  repository.persistDraft(draft, { dirty: true });
+  const record = listSaved();
+  assert.equal(record.title, draft.document.title);
+  assert.equal(record.source, 'local-draft');
+  assert.deepEqual(record.folderPath, folderPath);
+  assert.deepEqual(record, source.loadById(saved.document.id));
 });
 
 test('Valerus shares the canonical Gwynthor location, including links to the old path', () => {
@@ -73,6 +187,26 @@ test('older Valerus snapshots use the corrected location and fill Decian’s mis
   }]);
   assert.deepEqual(published.folderPath, gwynthorPath);
   assert.deepEqual(published.houseProfile.folderPath, gwynthorPath);
+});
+
+test('Clawdd’s reviewed crest replaces only older source defaults in the published register', () => {
+  const registered = registeredFamily('haus-clawdd');
+  const sourceDefault = 'https://i.imgur.com/hqWJAfd.jpeg';
+  const onlineRecord = {
+    familyId: 'clawdd', id: 'clawdd', title: 'Clawdd', sourceRevision: 0, emblem: sourceDefault
+  };
+  const [upgraded] = mergePublishedRegistryRecords([registered], [onlineRecord]);
+  assert.equal(upgraded.id, registered.id);
+  assert.equal(upgraded.emblem, registered.family.document.emblem);
+  assert.match(upgraded.emblem, /\.png$/);
+
+  const customEmblem = 'assets/images/custom-clawdd.png';
+  const [custom] = mergePublishedRegistryRecords([registered], [{ ...onlineRecord, emblem: customEmblem }]);
+  assert.equal(custom.emblem, customEmblem);
+
+  const revision = registered.family.extensions.registryManagedDocumentFieldRevisions.emblem;
+  const [upToDate] = mergePublishedRegistryRecords([registered], [{ ...onlineRecord, sourceRevision: revision }]);
+  assert.equal(upToDate.emblem, sourceDefault);
 });
 
 test('historical simple knight names and IDs share the lower-knight rank and grouping', () => {

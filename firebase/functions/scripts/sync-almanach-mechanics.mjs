@@ -148,6 +148,7 @@ const files = [
   'scene-regeneration/scene-regeneration-model.js',
   'scene-regeneration/scene-regeneration-policy.js',
   'scene-time/scene-recovery-day.js',
+  'scene-transition/scene-transition-time.mjs',
   'skill-checks/skill-check-model.js',
   'skill-checks/skill-resolution-service.js'
 ];

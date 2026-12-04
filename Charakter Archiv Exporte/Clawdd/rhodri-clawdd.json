@@ -1,0 +1,70 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-04T19:02:42Z",
+  "sourcePath": "Charakter Archiv Exporte/Clawdd/rhodri-clawdd.json",
+  "character": {
+    "id": "person--clawdd--person-757923a1",
+    "name": "Rhodri Clawdd",
+    "title": "Ritterherr",
+    "gender": "male",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/rhodri-clawdd.jpeg",
+    "bio": "Rhodri ist Ritterherr des Hauses Clawdd. Sein Sohn Madog und sein Enkel Cadell gehören der im Stammbaum weitergeführten Hauptlinie an.",
+    "age": 74,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Rhodri Clawdd",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Rhodri Clawdd"
+        },
+        {
+          "label": "Familie",
+          "value": "Haus Clawdd"
+        },
+        {
+          "label": "Geburtsjahr",
+          "value": "1666"
+        },
+        {
+          "label": "Einordnung",
+          "value": "Ritterherr"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/rhodri-clawdd.jpeg",
+        "biographyTitle": "Ritterherr",
+        "biographyText": "Rhodri ist Ritterherr des Hauses Clawdd. Sein Sohn Madog und sein Enkel Cadell gehören der im Stammbaum weitergeführten Hauptlinie an.",
+        "documentsTitle": "Haus und Stammbaum",
+        "documents": [
+          {
+            "title": "Personenkarte im Stammbaum",
+            "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+            "text": "Überlieferte Familienbeziehungen",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-757923a1"
+          },
+          {
+            "title": "Haus Clawdd",
+            "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+            "text": "Hausgeschichte und Familie",
+            "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--clawdd--person-757923a1"
+    },
+    "genealogy": {
+      "worldPersonId": "person--clawdd--person-757923a1",
+      "houseId": "house-clawdd",
+      "houseName": "Haus Clawdd",
+      "birth": "1666",
+      "death": "",
+      "status": "alive"
+    },
+    "archived": false
+  }
+}

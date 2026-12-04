@@ -11,7 +11,7 @@ function load(additions = {}) {
   const context = vm.createContext({
     console, escapeHtml: String, sortCommentsByTimeline: comments => comments, ...additions
   });
-  for (const name of ['core/aleria-calendar.js', 'scene-time/scene-time-state.js', 'scene-time/scene-time-ui.js']) {
+  for (const name of ['core/aleria-calendar.js', 'scene-time/scene-timeline-model.js', 'scene-time/scene-time-state.js', 'scene-time/scene-time-ui.js']) {
     vm.runInContext(readFileSync(new URL(`../modules/${name}`, import.meta.url), 'utf8'), context);
   }
   return context;

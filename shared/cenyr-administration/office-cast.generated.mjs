@@ -2439,7 +2439,7 @@ export const OFFICE_CAST = {
       "id": "person--celtigerns-wacht--gwenydd-anghof",
       "name": "Gwenydd Anghof",
       "portrait": "/Kontinente/modules/administration/assets/portraits/gwenydd-anghof.png",
-      "href": ""
+      "href": "/AleriaAlmanach/AleriaAlmanach.html?character=person--celtigerns-wacht--gwenydd-anghof"
     },
     {
       "id": "person--craigddu--person-28b0e0a3",
@@ -2496,7 +2496,7 @@ export const OFFICE_CAST = {
       "name": "Angharad Aelgorn",
       "portrait": "/Stammbäume/assets/images/portraits/haus-aelgorn/angharad-aelgorn.png",
       "href": "/Stammbäume/Stammbaum.html?family=haus-aelgorn&mode=view&person=angharad-aelgorn",
-      "almanacHref": "/AleriaAlmanach/AleriaAlmanach.html?entry=draig-leibgarde"
+      "almanacHref": "/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-aelgorn--angharad-aelgorn"
     },
     {
       "id": "person--haus-argall--brinthan-argall",
@@ -2670,7 +2670,7 @@ export const OFFICE_CAST = {
       "name": "Urien Caelrith",
       "portrait": "/Stammbäume/assets/images/portraits/haus-caelrith/urien-caelrith.png",
       "href": "/Stammbäume/Stammbaum.html?family=haus-caelrith&mode=view&person=urien-caelrith",
-      "almanacHref": "/AleriaAlmanach/AleriaAlmanach.html?entry=draig-leibgarde"
+      "almanacHref": "/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-caelrith--urien-caelrith"
     },
     {
       "id": "person--haus-caerlaen--trayvon-caerlaen",

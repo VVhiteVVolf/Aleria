@@ -17,6 +17,7 @@ import { HOUSE_UI_TALAMH_FAMILY } from './house-ui-talamh-family.js';
 import { HOUSE_GAFYR_FAMILY } from './house-gafyr-family.js?v=hausbio-20260911c';
 import { HOUSE_CHAMOIS_FAMILY } from './house-chamois-family.js';
 import { HOUSE_BWACH_FAMILY } from './house-bwach-family.js';
+import { HOUSE_CLAWDD_FAMILY } from './house-clawdd-family.js';
 import { GWYNTHOR_NORTHERN_FARM_FAMILIES } from './gwynthor-northern-farm-families.js';
 import { HOUSE_WYRM_FAMILY } from './house-wyrm-family.js?v=gais-bio-20260912';
 import { HOUSE_SAETHWYR_FAMILY } from './house-saethwyr-family.js?v=anwyll-bio-20260912';
@@ -119,7 +120,7 @@ import { withHouseLifeStatusCorrections } from '../modules/house-lore-correction
 
 import { withoutInheritedBiographyMaps, sourceMetadataProvenance } from './source-family-metadata-provenance.js';
 
-export const RETIRED_FAMILY_IDS = Object.freeze(['haus-vael', 'haus-sgrechwyr']);
+export { RETIRED_FAMILY_IDS } from '../modules/family-registry/family-id-aliases.js';
 const metadataProvenance = Object.create(null);
 
 function hierarchyFor(path, familyId, familyTitle) {
@@ -165,13 +166,17 @@ function familyRecord({ id, title, family, type = 'dynasty', listing = 'listed',
   family = withLagaCounterpartUpgrade(family);
   const beforeBiography = family;
   family = withHouseBiographyDefault(family, HOUSE_BIOGRAPHY_DEFAULT_CATALOG);
-  const previousMetadata = withoutInheritedBiographyMaps(beforeBiography, family);
+  const withBiography = family;
   family = withHouseLoreCorrections(family);
   family = withHouseLifeStatusCorrections(family);
   family = withReviewedAlbicPlacement(family);
   family = withAcceptedRealmPlacement(family);
-  const previousPlacement = withAcceptedRealmPlacement(withReviewedAlbicPlacement(previousMetadata));
-  metadataProvenance[id] = sourceMetadataProvenance(previousPlacement, family);
+  const withReviewedMetadata = family;
+  metadataProvenance[id] = () => {
+    const previousMetadata = withoutInheritedBiographyMaps(beforeBiography, withBiography);
+    const previousPlacement = withAcceptedRealmPlacement(withReviewedAlbicPlacement(previousMetadata));
+    return sourceMetadataProvenance(previousPlacement, withReviewedMetadata);
+  };
   family = withCenyrFamilyBranches(family);
   family = withMarriageCounterpartPortraits(family);
   const folderPath = Object.freeze(createFolderPathFromHouseProfile(family.document.houseProfile));
@@ -238,6 +243,7 @@ export const FAMILY_REGISTRY = Object.freeze([
   }),
   familyRecord({ id: 'haus-chamois', title: 'Haus Chamois', family: HOUSE_CHAMOIS_FAMILY }),
   familyRecord({ id: 'haus-bwach', title: 'Haus Bwach', family: HOUSE_BWACH_FAMILY }),
+  familyRecord({ id: 'haus-clawdd', title: 'Haus Clawdd', family: HOUSE_CLAWDD_FAMILY, type: 'lower-nobility' }),
   familyRecord({
     id: 'haus-gwefrydd',
     title: 'Haus Gwefrydd',
@@ -619,5 +625,5 @@ export function getRegisteredFamily(familyId) {
 
 /** Read-only provenance for source-generated migration metadata, never graph data. */
 export function getRegisteredSourceMetadataProvenance(familyId) {
-  return structuredClone(metadataProvenance[familyId] || { fields: [], historicalObjectOrders: [] });
+  return metadataProvenance[familyId]?.() || { fields: [], historicalObjectOrders: [] };
 }

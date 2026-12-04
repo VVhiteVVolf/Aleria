@@ -781,28 +781,21 @@ function reconcileDescendantBranchAnchors(nodes, routes, axis) {
   return resolutions;
 }
 
-function placementCollisionCount(placements, stationaryNodes, axis) {
-  let collisions = 0;
-  placements.forEach(placement => {
-    placement.nodes.forEach(node => {
-      const rectangle = cardRectangle(node, axis, placement.delta);
-      stationaryNodes.forEach(stationaryNode => {
-        if (rectanglesOverlap(rectangle, cardRectangle(stationaryNode))) collisions += 1;
-      });
-    });
-  });
-  for (let firstIndex = 0; firstIndex < placements.length; firstIndex += 1) {
-    for (let secondIndex = firstIndex + 1; secondIndex < placements.length; secondIndex += 1) {
-      placements[firstIndex].nodes.forEach(firstNode => {
-        const firstRectangle = cardRectangle(firstNode, axis, placements[firstIndex].delta);
-        placements[secondIndex].nodes.forEach(secondNode => {
-          const secondRectangle = cardRectangle(secondNode, axis, placements[secondIndex].delta);
-          if (rectanglesOverlap(firstRectangle, secondRectangle)) collisions += 1;
-        });
-      });
+function placementHasCollision(placements, stationaryRectangles, axis) {
+  const groups = placements.map(({ nodes, delta }) => nodes.map(node => cardRectangle(node, axis, delta)));
+  for (let firstIndex = 0; firstIndex < groups.length; firstIndex += 1) {
+    const firstGroup = groups[firstIndex];
+    if (firstGroup.some(rectangle => stationaryRectangles.some(other => rectanglesOverlap(rectangle, other)))) {
+      return true;
+    }
+    for (let secondIndex = firstIndex + 1; secondIndex < groups.length; secondIndex += 1) {
+      const secondGroup = groups[secondIndex];
+      if (firstGroup.some(rectangle => secondGroup.some(other => rectanglesOverlap(rectangle, other)))) {
+        return true;
+      }
     }
   }
-  return collisions;
+  return false;
 }
 
 function resolveCenteredLeafPartnerPacking(nodes, centeredRoutes, partnerRoutes, axis) {
@@ -853,7 +846,7 @@ function resolveCenteredLeafPartnerPacking(nodes, centeredRoutes, partnerRoutes,
     const leafNodes = movingNodesForRoute(nodes, leafRoute, leafPartnerNode);
     const continuingNodes = movingNodesForRoute(nodes, continuingRoute, continuingPartnerNode);
     const movingNodeSet = new Set([centeredNode, ...continuingNodes, ...leafNodes]);
-    const stationaryNodes = nodes.filter(node => !movingNodeSet.has(node));
+    const stationaryRectangles = nodes.filter(node => !movingNodeSet.has(node)).map(node => cardRectangle(node));
     const continuingIndex = centeredRoute.partnerPersonIds.indexOf(continuingRoute.partnerPersonId);
     const leafIndex = centeredRoute.partnerPersonIds.indexOf(leafRoute.partnerPersonId);
     const preferredLeafFirst = leafIndex < continuingIndex;
@@ -885,11 +878,11 @@ function resolveCenteredLeafPartnerPacking(nodes, centeredRoutes, partnerRoutes,
           continuingTarget,
           leafTarget,
           placements,
-          collisionCount: placementCollisionCount(placements, stationaryNodes, axis)
+          hasCollision: placementHasCollision(placements, stationaryRectangles, axis)
         };
       })
     ));
-    const selected = candidates.find(candidate => candidate.collisionCount === 0);
+    const selected = candidates.find(candidate => !candidate.hasCollision);
     if (!selected) return;
 
     selected.placements.forEach(placement => {
@@ -906,7 +899,7 @@ function resolveCenteredLeafPartnerPacking(nodes, centeredRoutes, partnerRoutes,
       leafPartnerPersonId: leafRoute.partnerPersonId,
       leafTargetCoordinate: selected.leafTarget,
       side: selected.leafFirst ? 'before' : 'after',
-      collisionCount: selected.collisionCount,
+      collisionCount: 0,
       strategy: 'pack-centered-leaf-partner-lane'
     }));
   });
@@ -1018,6 +1011,8 @@ function resolveCenteredPartnerCardPacking(
     });
     if (!hasCurrentCollision && !hasProspectiveCollision && !hasProximityViolation) return;
 
+    const stationaryRectangles = stationaryNodes.map(node => cardRectangle(node));
+
     const baseCoordinates = [...new Set([
       centeredCoordinateNow,
       prospectiveCenteredCoordinate,
@@ -1052,12 +1047,12 @@ function resolveCenteredPartnerCardPacking(
       return {
         targetCoordinate,
         placements,
-        collisionCount: placementCollisionCount(placements, stationaryNodes, axis),
+        hasCollision: placementHasCollision(placements, stationaryRectangles, axis),
         movement: placements.reduce((sum, placement) => sum + Math.abs(placement.delta), 0)
       };
     });
     const selected = candidates
-      .filter(candidate => candidate.collisionCount === 0)
+      .filter(candidate => !candidate.hasCollision)
       .sort((first, second) => first.movement - second.movement)[0];
     if (!selected) return;
 
@@ -1070,7 +1065,7 @@ function resolveCenteredPartnerCardPacking(
       ...centeredRoute,
       axis,
       targetCoordinate: selected.targetCoordinate,
-      collisionCount: selected.collisionCount,
+      collisionCount: 0,
       strategy: 'pack-centered-partner-cards'
     }));
   });
@@ -1105,6 +1100,7 @@ function resolveOrderedPartnerGroupPlacement(nodes, routes, partnerRoutes, axis)
     });
     const movingNodeSet = new Set(movingNodesByPerson.flat());
     const stationaryNodes = nodes.filter(node => !movingNodeSet.has(node));
+    const stationaryRectangles = stationaryNodes.map(node => cardRectangle(node));
     const currentCenter = centeredCoordinate(orderedNodes, axis);
     const baseCoordinates = [...new Set([
       anchorCoordinate,
@@ -1132,12 +1128,12 @@ function resolveOrderedPartnerGroupPlacement(nodes, routes, partnerRoutes, axis)
       return {
         targetAnchorCoordinate,
         placements,
-        collisionCount: placementCollisionCount(placements, stationaryNodes, axis),
+        hasCollision: placementHasCollision(placements, stationaryRectangles, axis),
         movement: placements.reduce((sum, placement) => sum + Math.abs(placement.delta), 0)
       };
     });
     const selected = candidates
-      .filter(candidate => candidate.collisionCount === 0)
+      .filter(candidate => !candidate.hasCollision)
       .sort((first, second) => first.movement - second.movement)[0];
     if (!selected) return;
 
@@ -1153,7 +1149,7 @@ function resolveOrderedPartnerGroupPlacement(nodes, routes, partnerRoutes, axis)
         personId: route.orderedPersonIds[index],
         coordinate: placement.targetCoordinate
       }))),
-      collisionCount: selected.collisionCount,
+      collisionCount: 0,
       strategy: 'place-ordered-partner-group'
     }));
   });

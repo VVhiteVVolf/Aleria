@@ -15,12 +15,14 @@ html[data-family-embed] .brand-emblem { width: 2.6rem; height: 2.6rem; }
 html[data-family-embed] .app-header h1 { font-size: 1.1rem; }
 
 html[data-family-embed] .header-tools,
+html[data-family-embed] .header-stats,
+html[data-family-embed] .header-house-line,
 html[data-family-embed] .app-header .eyebrow,
 html[data-family-embed] .house-motto,
 html[data-family-embed] .house-profile-summary,
 html[data-family-embed] .app-footer,
-html[data-family-embed] .chart-heading-row > div:first-child,
-html[data-family-embed] .chart-hint { display: none; }
+html[data-family-embed] .chart-heading,
+html[data-family-embed] .search-field { display: none; }
 
 html[data-family-embed] .workspace { min-height: 0; grid-template-columns: minmax(0, 1fr); }
 html[data-family-embed] .chart-panel {
@@ -29,6 +31,9 @@ html[data-family-embed] .chart-panel {
   grid-template-rows: auto minmax(0, 1fr);
 }
 
-html[data-family-embed] .chart-heading-row { justify-content: flex-end; padding: 0 0.15rem 0.35rem; }
-html[data-family-embed] .chart-stage,
-html[data-family-embed] .family-chart-host { min-height: 0; height: 100%; }
+html[data-family-embed] .chart-heading-row {
+  grid-template-columns: minmax(0, 1fr);
+  padding: 0 0.15rem 0.35rem;
+}
+html[data-family-embed] .chart-reading-tools { justify-content: flex-end; }
+html[data-family-embed] .chart-reading-guide__panel { left: auto; right: 0; }

@@ -1,8 +1,7 @@
 import { loadFamilyById, saveFamilyToLibrary } from '../../services/family-library.js?v=20261104-content-lore-v1';
-import { loadPersistedFamily, persistFamily } from '../../services/family-persistence.js';
+import { DRAFTS_STORAGE_KEY, loadPersistedFamily, persistFamily } from '../../services/family-persistence.js';
 import { assertValidFamily } from '../../domain/family-schema.js';
 
-const DRAFTS_STORAGE_KEY = 'aleria.family-tree.local-drafts.v1';
 const RECOVERY_STORAGE_KEY = 'aleria.family-tree.local-draft-recovery.v1';
 const MAX_RECOVERY_RECORDS = 12;
 
@@ -62,22 +61,26 @@ function normalizeDraft(record, familyId = '') {
   }
 }
 
+function createLegacyDraft(family) {
+  return Object.freeze({
+    family,
+    baseFamily: null,
+    baseRevision: 0,
+    dirty: true,
+    cloudFamilyId: '',
+    identityCollision: false,
+    relatedFamilyIds: Object.freeze([]),
+    updatedAt: ''
+  });
+}
+
 export function createLocalFamilyRepository(storage = globalThis.localStorage) {
   function loadDraft(familyId) {
     const stored = normalizeDraft(readDrafts(storage)[familyId], familyId);
     if (stored) return stored;
     const legacyFamily = loadPersistedFamily(storage);
     if (legacyFamily?.document?.id !== familyId) return null;
-    return Object.freeze({
-      family: legacyFamily,
-      baseFamily: null,
-      baseRevision: 0,
-      dirty: true,
-      cloudFamilyId: '',
-      identityCollision: false,
-      relatedFamilyIds: Object.freeze([]),
-      updatedAt: ''
-    });
+    return createLegacyDraft(legacyFamily);
   }
 
   function persistDraft(family, options = {}, setAsCurrent = false) {
@@ -251,13 +254,14 @@ export function createLocalFamilyRepository(storage = globalThis.localStorage) {
     loadCurrent: () => loadPersistedFamily(storage),
     loadDraft,
     listDrafts() {
-      const drafts = Object.keys(readDrafts(storage))
-        .map(loadDraft)
-        .filter(Boolean);
+      const records = readDrafts(storage);
       const legacyFamily = loadPersistedFamily(storage);
-      if (legacyFamily && !drafts.some(draft => draft.family.document.id === legacyFamily.document.id)) {
-        const legacyDraft = loadDraft(legacyFamily.document.id);
-        if (legacyDraft) drafts.push(legacyDraft);
+      const legacyId = legacyFamily?.document.id;
+      const drafts = Object.entries(records)
+        .map(([id, record]) => normalizeDraft(record, id) || (id === legacyId ? createLegacyDraft(legacyFamily) : null))
+        .filter(Boolean);
+      if (legacyFamily && !drafts.some(draft => draft.family.document.id === legacyId)) {
+        drafts.push(createLegacyDraft(legacyFamily));
       }
       return Object.freeze(drafts);
     },

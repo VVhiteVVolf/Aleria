@@ -66,7 +66,7 @@ function mergeHouseProfiles(projectProfile = {}, publishedProfile = {}) {
   };
 }
 
-function reviewedPlacement(projectRecord, publishedRecord) {
+function reviewedRegistryFields(projectRecord, publishedRecord) {
   const extensions = projectRecord?.family?.extensions || {};
   const revisions = extensions.registryManagedHouseProfileFieldRevisions || {};
   const publishedRevision = Math.max(0, Number(publishedRecord.sourceRevision || 0));
@@ -76,7 +76,18 @@ function reviewedPlacement(projectRecord, publishedRecord) {
     .map(field => [field, source[field]]));
   const ownsPath = extensions.registryManagedRecordFields?.includes('folderPath')
     && Number(revisions.folderPath || 0) > publishedRevision;
-  return { profile, folderPath: ownsPath ? projectRecord.folderPath : null };
+  const projectEmblem = projectRecord?.family?.document?.emblem;
+  const previousEmblems = extensions.registryManagedDocumentFieldPreviousValues?.emblem;
+  const ownsEmblem = projectEmblem
+    && extensions.registryManagedDocumentFields?.includes('emblem')
+    && Number(extensions.registryManagedDocumentFieldRevisions?.emblem || 0) > publishedRevision
+    && Array.isArray(previousEmblems)
+    && previousEmblems.includes(publishedRecord.emblem);
+  return {
+    profile,
+    folderPath: ownsPath ? projectRecord.folderPath : null,
+    emblem: ownsEmblem ? projectEmblem : null
+  };
 }
 
 export function mergePublishedRegistryRecords(projectRecords = [], publishedRecords = []) {
@@ -92,7 +103,7 @@ export function mergePublishedRegistryRecords(projectRecords = [], publishedReco
     if (projectRecord?.id) records.delete(projectRecord.id);
     if (canonicalId !== publishedId) records.delete(publishedId);
 
-    const reviewed = reviewedPlacement(projectRecord, publishedRecord);
+    const reviewed = reviewedRegistryFields(projectRecord, publishedRecord);
     const publishedFolderPath = nonEmptyList(publishedRecord.folderPath);
     const folderPath = reviewed.folderPath || (publishedFolderPath.length
       ? publishedFolderPath
@@ -108,6 +119,7 @@ export function mergePublishedRegistryRecords(projectRecords = [], publishedReco
       id: canonicalId,
       familyId: canonicalId,
       title: String(publishedRecord.title || projectRecord?.title || canonicalId),
+      ...(reviewed.emblem ? { emblem: reviewed.emblem } : {}),
       folderPath,
       houseProfile,
       family: projectRecord?.family,

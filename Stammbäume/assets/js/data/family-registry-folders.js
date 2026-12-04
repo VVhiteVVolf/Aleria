@@ -15,6 +15,18 @@ export const FAMILY_REGISTRY_FOLDERS = withReviewedAlbicFolders([
     formerPaths: [['Cenyr', 'Celtigerns Wacht', 'Llamreis Ankunft', 'Bürgerliche', 'Gwynthor']]
   },
   ...ACCEPTED_REALM_FOLDERS,
+  {
+    path: ['Cenyr', 'Celtigerns Wacht', 'Llamreis Ankunft', 'Gwynthor'],
+    formerPaths: [
+      ['Cenyr', 'Celtigerns Wacht', 'Llamreis Ankunft', 'Bürgerliche', 'Gwynthor'],
+      ['Cenyr', 'Celtigerns Wacht', 'Llamreis Ankunft', 'Herrschaft der Gafyr'],
+      ['Cenyr', 'Celtigerns Wacht', 'Llamreis Ankunft', 'Herrschaft der Saethwyr']
+    ]
+  },
+  {
+    path: ['Cenyr', 'Celtigerns Wacht', 'Llamreis Ankunft', 'Gwaulwyn'],
+    formerPaths: [['Cenyr', 'Celtigerns Wacht', 'Herrschaft der Gafyr', 'Gwaulwyn']]
+  },
   ...VENNYR_REGISTRY_FOLDERS,
   ...FJORDHEIM_REGISTRY_FOLDERS,
   ...DUNFAL_REGISTRY_FOLDERS,

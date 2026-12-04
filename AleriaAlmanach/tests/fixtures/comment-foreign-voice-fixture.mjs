@@ -6,12 +6,14 @@ const { parse, serialize } = require('../../node_modules/parse5');
 
 const scripts = [
   'core/content-safety.js',
+  'archive/archive-register-split.js',
   'archive/archive-view.js',
   'app/dialog-manager.js',
   'image-library/image-library-model.js',
   'characters/character-image-sets.js',
   'characters/character-comment-picker.js',
   'language/language-script-registry.js',
+  'scene-time/scene-timeline-model.js',
   'scene-time/scene-time-state.js',
   'comments/comments-foreign-voice.js',
   'comments/comments-transaction-policy.js',

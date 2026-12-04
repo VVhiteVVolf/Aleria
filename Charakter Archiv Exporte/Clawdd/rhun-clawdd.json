@@ -1,0 +1,70 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-04T19:02:42Z",
+  "sourcePath": "Charakter Archiv Exporte/Clawdd/rhun-clawdd.json",
+  "character": {
+    "id": "person--clawdd--person-fe6168a8",
+    "name": "Rhun Clawdd",
+    "title": "Ritter",
+    "gender": "male",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/rhun-clawdd.jpeg",
+    "bio": "Rhun ist Ritter und Sohn Goronvys. Sein Großvater Meurig ist als Hauptmann von Llysfael überliefert.",
+    "age": 29,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Rhun Clawdd",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Rhun Clawdd"
+        },
+        {
+          "label": "Familie",
+          "value": "Haus Clawdd"
+        },
+        {
+          "label": "Geburtsjahr",
+          "value": "1711"
+        },
+        {
+          "label": "Einordnung",
+          "value": "Ritter"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/rhun-clawdd.jpeg",
+        "biographyTitle": "Ritter",
+        "biographyText": "Rhun ist Ritter und Sohn Goronvys. Sein Großvater Meurig ist als Hauptmann von Llysfael überliefert.",
+        "documentsTitle": "Haus und Stammbaum",
+        "documents": [
+          {
+            "title": "Personenkarte im Stammbaum",
+            "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+            "text": "Überlieferte Familienbeziehungen",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-fe6168a8"
+          },
+          {
+            "title": "Haus Clawdd",
+            "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+            "text": "Hausgeschichte und Familie",
+            "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--clawdd--person-fe6168a8"
+    },
+    "genealogy": {
+      "worldPersonId": "person--clawdd--person-fe6168a8",
+      "houseId": "house-clawdd",
+      "houseName": "Haus Clawdd",
+      "birth": "1711",
+      "death": "",
+      "status": "alive"
+    },
+    "archived": false
+  }
+}

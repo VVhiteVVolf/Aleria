@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-04T19:02:42Z",
+  "sourcePath": "Charakter Archiv Exporte/Clawdd/anwen-clawdd.json",
+  "character": {
+    "id": "person--clawdd--person-aedc3048",
+    "name": "Anwen Clawdd",
+    "title": "",
+    "gender": "female",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/anwen-clawdd-v1.webp",
+    "bio": "Anwen ist Goronvys Tochter, Rhuns jüngere Schwester und die Enkelin Meurigs.",
+    "age": 24,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Anwen Clawdd",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Anwen Clawdd"
+        },
+        {
+          "label": "Familie",
+          "value": "Haus Clawdd"
+        },
+        {
+          "label": "Geburtsjahr (Entwurf)",
+          "value": "1716"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/anwen-clawdd-v1.webp",
+        "biographyTitle": "Biografie",
+        "biographyText": "Anwen ist Goronvys Tochter, Rhuns jüngere Schwester und die Enkelin Meurigs.",
+        "documentsTitle": "Haus und Stammbaum",
+        "documents": [
+          {
+            "title": "Personenkarte im Stammbaum",
+            "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+            "text": "Überlieferte Familienbeziehungen",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-aedc3048"
+          },
+          {
+            "title": "Haus Clawdd",
+            "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+            "text": "Hausgeschichte und Familie",
+            "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--clawdd--person-aedc3048"
+    },
+    "genealogy": {
+      "worldPersonId": "person--clawdd--person-aedc3048",
+      "houseId": "house-clawdd",
+      "houseName": "Haus Clawdd",
+      "birth": "1716",
+      "death": "",
+      "status": "alive"
+    },
+    "archived": false
+  }
+}

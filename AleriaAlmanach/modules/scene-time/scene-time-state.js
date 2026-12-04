@@ -1,6 +1,5 @@
 const SCENE_TIME_EVENT_KIND = 'scene-time-event';
-const SCENE_TIME_DEFAULT_SEGMENT_SECONDS = 5;
-const SCENE_TIME_SEGMENT_BREAK_PRESETS = new Set(['next-day', 'time-skip']);
+const SCENE_TIME_DEFAULT_SEGMENT_SECONDS = globalThis.AleriaSceneTimelineModel.defaultSegmentSeconds;
 
 const SCENE_TIME_EVENT_PRESETS = [
   {
@@ -88,7 +87,7 @@ function getSceneTimeEventPreset(key) {
 }
 
 function isSceneTimeSegmentBreakPreset(presetKey) {
-  return SCENE_TIME_SEGMENT_BREAK_PRESETS.has(String(presetKey || '').trim());
+  return globalThis.AleriaSceneTimelineModel.isSegmentBreakPreset(presetKey);
 }
 
 function formatSceneTimeRomanNumeral(value) {
@@ -151,14 +150,7 @@ function normalizeSceneTimeIconUrl(value) {
 
 function normalizeSceneTimeEvent(input = {}) {
   const preset = getSceneTimeEventPreset(input.presetKey || input.preset || '');
-  const describedAnchorSeconds = normalizeSceneTimeAnchorSeconds(
-    null,
-    [input.timeLabel, input.body, input.text, input.title].filter(Boolean).join(' ')
-  );
-  const storedAnchorSeconds = normalizeSceneTimeAnchorSeconds(input.anchorSeconds, input.anchorTime);
-  const segmentBreak = input.segmentBreak != null
-    ? !!input.segmentBreak
-    : isSceneTimeSegmentBreakPreset(preset.key);
+  const { anchorDay, anchorSeconds, calendarDay, segmentBreak } = globalThis.AleriaSceneTimelineModel.normalizeTimeMarker(input);
   return {
     kind: SCENE_TIME_EVENT_KIND,
     presetKey: preset.key,
@@ -168,9 +160,9 @@ function normalizeSceneTimeEvent(input = {}) {
     segmentBreak,
     segmentLabel: normalizeSceneTimeText(input.segmentLabel, input.dayLabel || ''),
     timeLabel: normalizeSceneTimeText(input.timeLabel, preset.timeLabel),
-    anchorDay: Math.max(1, Math.floor(Number(input.anchorDay) || 1)),
-    anchorSeconds: Number.isFinite(storedAnchorSeconds) ? storedAnchorSeconds : describedAnchorSeconds,
-    ...(Number.isInteger(Number(input.calendarDay)) && Number(input.calendarDay) > 0 ? { calendarDay: Number(input.calendarDay) } : {}),
+    anchorDay,
+    anchorSeconds,
+    ...(calendarDay ? { calendarDay } : {}),
     ...(typeof hasAleriaDate === 'function' && hasAleriaDate(input.calendarDate) ? { calendarDate: sanitizeAleriaDate(input.calendarDate) } : {}),
     body: normalizeSceneTimeText(input.body || input.text, ''),
     iconMark: normalizeSceneTimeText(input.iconMark, preset.iconMark),
@@ -180,36 +172,19 @@ function normalizeSceneTimeEvent(input = {}) {
 }
 
 function normalizeSceneTimeAnchorSeconds(value, fallback = '') {
-  const numeric = ['number', 'string'].includes(typeof value) && String(value).trim() !== '' ? Number(value) : NaN;
-  if (Number.isFinite(numeric)) return Math.max(0, Math.min(86399, Math.floor(numeric)));
-  const match = String(fallback || '').match(/(?:^|\s)([01]?\d|2[0-3]):([0-5]\d)(?::([0-5]\d))?/);
-  if (!match) return null;
-  return (Number(match[1]) * 3600) + (Number(match[2]) * 60) + Number(match[3] || 0);
+  return globalThis.AleriaSceneTimelineModel.normalizeAnchorSeconds(value, fallback);
 }
 
 function normalizeSceneTimeDurationSeconds(value) {
-  const seconds = value == null || typeof value === 'boolean' || String(value).trim() === '' ? NaN : Number(value);
-  return Number.isFinite(seconds) ? Math.max(0, Math.min(86400, Math.round(seconds))) : SCENE_TIME_DEFAULT_SEGMENT_SECONDS;
+  return globalThis.AleriaSceneTimelineModel.normalizeDurationSeconds(value);
 }
 
 function getSceneTimeSegmentDuration(segment = {}) {
   return normalizeSceneTimeDurationSeconds(segment.durationSeconds);
 }
 
-function getSceneTimeCommentDuration(comment = {}) {
-  if (isSceneTimeEventComment(comment)) return 0;
-  const segments = Array.isArray(comment.commentSegments)
-    ? comment.commentSegments.filter(segment => String(segment?.text || '').trim())
-    : [];
-  if (segments.length) return segments.reduce((sum, segment) => sum + getSceneTimeSegmentDuration(segment), 0);
-  const mode = String(comment.commentMode || (comment.narrator ? 'narrator' : 'character'));
-  if (!['character', 'charakter', 'manual', 'narrator'].includes(mode)) return 0;
-  return String(comment.text || '').trim() ? SCENE_TIME_DEFAULT_SEGMENT_SECONDS : 0;
-}
-
 function getSceneDayFromSeconds(totalSeconds) {
-  if (!Number.isFinite(totalSeconds)) return 1;
-  return Math.floor(totalSeconds / 86400) + 1;
+  return globalThis.AleriaSceneTimelineModel.sceneDayFromSeconds(totalSeconds);
 }
 
 function formatSceneClock(totalSeconds, includeDay = true, aleriaDate = null) {
@@ -229,61 +204,10 @@ function getSceneTimelineAleriaDate(startDate, dayIndex = 1) {
 }
 
 function buildSceneTimeline(comments = []) {
-  let cursor = null;
-  let aleriaDayIndex = 1;
   const visible = globalThis.AleriaSceneRegenerationPolicy?.filterVisible(comments) || comments;
   const pageTimeAnchors = globalThis.AleriaCommentPageBundles?.timeAnchors?.(visible);
-  return (typeof sortCommentsByTimeline === 'function' ? sortCommentsByTimeline(visible) : visible).map(comment => {
-    const pageTime = pageTimeAnchors?.get(String(comment.id || ''));
-    if (pageTime) { cursor = pageTime.endSeconds; aleriaDayIndex = pageTime.aleriaEndDayIndex; }
-    if (isSceneTimeEventComment(comment)) {
-      const event = normalizeSceneTimeEvent(comment.sceneTimeEvent || comment);
-      const previousClockDay = Number.isFinite(cursor) ? getSceneDayFromSeconds(cursor) : null;
-      if (Number.isFinite(event.anchorSeconds)) cursor = ((event.anchorDay - 1) * 86400) + event.anchorSeconds;
-      const currentClockDay = Number.isFinite(cursor) ? getSceneDayFromSeconds(cursor) : previousClockDay;
-
-      // Die numerische Szenenuhr darf vor- oder zurueckgesetzt werden, ohne dadurch
-      // stillschweigend das Welt-Datum zu veraendern. Nur ein ausdruecklicher
-      // Tages-/Segmentwechsel schreibt einen neuen Aleria-Kalendertag fest.
-      if (Number.isInteger(event.calendarDay) && event.calendarDay > 0) {
-        aleriaDayIndex = event.calendarDay;
-      } else if (isSceneTimeSegmentBreakEvent(event) && Number.isFinite(currentClockDay)) {
-        const elapsedClockDays = previousClockDay == null
-          ? Math.max(0, currentClockDay - 1)
-          : Math.max(1, currentClockDay - previousClockDay);
-        aleriaDayIndex += elapsedClockDays;
-      }
-      return {
-        comment,
-        startSeconds: cursor,
-        endSeconds: cursor,
-        durationSeconds: 0,
-        anchor: true,
-        aleriaDayIndex,
-        aleriaEndDayIndex: aleriaDayIndex
-      };
-    }
-    const durationSeconds = getSceneTimeCommentDuration(comment);
-    const startSeconds = cursor;
-    const startClockDay = Number.isFinite(startSeconds) ? getSceneDayFromSeconds(startSeconds) : null;
-    const entryAleriaDayIndex = aleriaDayIndex;
-    if (Number.isFinite(cursor)) {
-      cursor += durationSeconds;
-      const endClockDay = getSceneDayFromSeconds(cursor);
-      if (Number.isFinite(startClockDay) && endClockDay > startClockDay) {
-        aleriaDayIndex += endClockDay - startClockDay;
-      }
-    }
-    return {
-      comment,
-      startSeconds,
-      endSeconds: cursor,
-      durationSeconds,
-      anchor: false,
-      aleriaDayIndex: entryAleriaDayIndex,
-      aleriaEndDayIndex: aleriaDayIndex
-    };
-  });
+  const ordered = typeof sortCommentsByTimeline === 'function' ? sortCommentsByTimeline(visible) : visible;
+  return globalThis.AleriaSceneTimelineModel.build(ordered, { pageTimeAnchors });
 }
 
 // Liefert den Aleria-Kalendertag am Ende der vorhandenen Zeitlinie. Ein optionaler
@@ -319,9 +243,5 @@ function isSceneTimeSegmentBreakEvent(input = {}) {
 }
 
 function isSceneTimeEventComment(comment) {
-  return !!(
-    comment?.sceneTimeEvent ||
-    comment?.commentKind === SCENE_TIME_EVENT_KIND ||
-    comment?.commentMode === 'scene-time'
-  );
+  return globalThis.AleriaSceneTimelineModel.isTimeEvent(comment);
 }

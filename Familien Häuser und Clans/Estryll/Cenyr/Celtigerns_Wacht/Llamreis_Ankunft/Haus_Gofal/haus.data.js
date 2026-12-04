@@ -33,9 +33,14 @@ window.HAEUSER_DATA = {
       "slug": "celtigerns-wacht"
     },
     {
-      "type": "Herrschaft",
-      "name": "Herrschaft der Gafyr",
-      "slug": "herrschaft-gafyr"
+      "type": "Baronie",
+      "name": "Llamreis Ankunft",
+      "slug": "llamreis-ankunft"
+    },
+    {
+      "type": "Ort",
+      "name": "Gwynthor",
+      "slug": "gwynthor"
     },
     {
       "type": "Familie",
@@ -56,7 +61,7 @@ window.HAEUSER_DATA = {
     "highestTitle": "Bürgerliche Familie",
     "rank": "Bürgerliche Familie",
     "houseType": "Bürgerliches Haus",
-    "seat": "Offen",
+    "seat": "Gwynthor",
     "affiliation": "Haushalt und Verwaltung des Hauses Gafyr"
   },
   "hiddenProfileGroups": [

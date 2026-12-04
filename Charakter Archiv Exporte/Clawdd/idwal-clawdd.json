@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-04T19:02:42Z",
+  "sourcePath": "Charakter Archiv Exporte/Clawdd/idwal-clawdd.json",
+  "character": {
+    "id": "person--clawdd--person-bbd054b9",
+    "name": "Idwal Clawdd",
+    "title": "",
+    "gender": "male",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/idwal-clawdd-v1.webp",
+    "bio": "Idwal ist Cadells Sohn und Madogs Enkel. Er führt den im Stammbaum markierten Familienzweig weiter.",
+    "age": 4,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Idwal Clawdd",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Idwal Clawdd"
+        },
+        {
+          "label": "Familie",
+          "value": "Haus Clawdd"
+        },
+        {
+          "label": "Geburtsjahr (Entwurf)",
+          "value": "1736"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/idwal-clawdd-v1.webp",
+        "biographyTitle": "Biografie",
+        "biographyText": "Idwal ist Cadells Sohn und Madogs Enkel. Er führt den im Stammbaum markierten Familienzweig weiter.",
+        "documentsTitle": "Haus und Stammbaum",
+        "documents": [
+          {
+            "title": "Personenkarte im Stammbaum",
+            "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+            "text": "Überlieferte Familienbeziehungen",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-bbd054b9"
+          },
+          {
+            "title": "Haus Clawdd",
+            "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+            "text": "Hausgeschichte und Familie",
+            "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--clawdd--person-bbd054b9"
+    },
+    "genealogy": {
+      "worldPersonId": "person--clawdd--person-bbd054b9",
+      "houseId": "house-clawdd",
+      "houseName": "Haus Clawdd",
+      "birth": "1736",
+      "death": "",
+      "status": "alive"
+    },
+    "archived": false
+  }
+}

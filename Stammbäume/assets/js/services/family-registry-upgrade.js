@@ -1,4 +1,5 @@
 import { normalizeFamily } from '../domain/family-schema.js';
+import { upgradeCeltigernsWachtDraft } from '../data/celtigerns-wacht-families/legacy-structure-upgrade.js';
 import { withCwingodHouseNameUpgrade } from '../data/cwingod-house-name-upgrade.js';
 import { houseBiographyDefaultUpgrade } from '../modules/house-biography/house-biography-default-upgrade.js?v=20261104-content-lore-v1';
 import { correctRegisteredExtensionValue } from './family-registry-extension-corrections.js';
@@ -47,10 +48,19 @@ function metadataFieldsForUpgrade(registered, localRevision, key, fallback = tru
     ? localRevision < revisions[field] : fallback);
 }
 
-function mergeRegisteredManagedFields(registeredValue = {}, localValue = {}, fieldNames = []) {
+function matchesRegisteredDefault(current, registered, previousValues) {
+  if (!Array.isArray(previousValues)) return true;
+  const serialized = JSON.stringify(current);
+  return serialized === JSON.stringify(registered) || previousValues.some(value => JSON.stringify(value) === serialized);
+}
+
+function mergeRegisteredManagedFields(registeredValue = {}, localValue = {}, fieldNames = [], previousValues = {}) {
   const result = { ...registeredValue, ...localValue };
   fieldNames.forEach(fieldName => {
-    if (Object.hasOwn(registeredValue, fieldName)) result[fieldName] = registeredValue[fieldName];
+    if (Object.hasOwn(registeredValue, fieldName)
+      && matchesRegisteredDefault(localValue[fieldName], registeredValue[fieldName], previousValues[fieldName])) {
+      result[fieldName] = registeredValue[fieldName];
+    }
   });
   return result;
 }
@@ -113,9 +123,9 @@ function mergeEntities(registeredEntities = [], localEntities = [], tombstones =
         // Editorial defaults may be replaced only while the saved value still
         // matches a known former default. Personal research remains local.
         const previousValues = entity.extensions?.registryManagedFieldPreviousValues?.[fieldName];
-        if (Array.isArray(previousValues)
-          && !previousValues.some(value => JSON.stringify(value) === JSON.stringify(localEntity[fieldName]))
-          && JSON.stringify(localEntity[fieldName]) !== JSON.stringify(entity[fieldName])) return;
+        if (!matchesRegisteredDefault(localEntity[fieldName], entity[fieldName], previousValues)) {
+          return;
+        }
         // A source revision that only fills missing data preserves locally
         // supplied values. Later explicit corrections keep their usual rules.
         const fillOnlyRevision = entity.extensions?.registryManagedFieldFillOnlyRevisions?.[fieldName];
@@ -191,8 +201,8 @@ export function needsRegisteredFamilyUpgrade(registeredFamily, localFamily) {
 }
 
 export function resolveRegisteredFamilyUpgrade(registeredInput, localInput) {
-  const local = normalizeFamily(localInput);
   const sourceFamily = normalizeFamily(registeredInput);
+  const local = upgradeCeltigernsWachtDraft(sourceFamily, normalizeFamily(localInput));
   const applyManagedEntityFields = shouldApplyManagedEntityFields(sourceFamily, local);
   // Biography-only revisions must not add fresh naming-upgrade metadata to
   // otherwise unchanged house nodes. Explicit source field patches remain on
@@ -222,7 +232,8 @@ export function resolveRegisteredFamilyUpgrade(registeredInput, localInput) {
   const mergedDocument = mergeRegisteredManagedFields(
     registered.document,
     local.document,
-    metadataFieldsForUpgrade(registered, localRevision, 'registryManagedDocumentFields')
+    metadataFieldsForUpgrade(registered, localRevision, 'registryManagedDocumentFields'),
+    registered.extensions?.registryManagedDocumentFieldPreviousValues
   );
   const mergedView = mergeRegisteredManagedFields(
     registered.view,
@@ -242,6 +253,7 @@ export function resolveRegisteredFamilyUpgrade(registeredInput, localInput) {
   );
   const registryManagedUpgradeMetadata = Object.fromEntries([
     'registryManagedDocumentFields',
+    'registryManagedDocumentFieldPreviousValues',
     'registryManagedDocumentFieldRevisions',
     'registryManagedEntitySourceRevision',
     'registryManagedExtensionFields',
@@ -258,7 +270,7 @@ export function resolveRegisteredFamilyUpgrade(registeredInput, localInput) {
     if (extensionKey === 'registryManagedEntitySourceRevision') {
       return Number.isInteger(fieldNames) ? [[extensionKey, fieldNames]] : [];
     }
-    if (extensionKey.endsWith('FieldRevisions')) return fieldNames && typeof fieldNames === 'object'
+    if (extensionKey.endsWith('FieldRevisions') || extensionKey.endsWith('FieldPreviousValues')) return fieldNames && typeof fieldNames === 'object'
       ? [[extensionKey, { ...fieldNames }]] : [];
     return Array.isArray(fieldNames) ? [[extensionKey, [...fieldNames]]] : [];
   }));

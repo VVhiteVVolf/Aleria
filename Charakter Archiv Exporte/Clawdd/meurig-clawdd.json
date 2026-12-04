@@ -1,0 +1,70 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-04T19:02:42Z",
+  "sourcePath": "Charakter Archiv Exporte/Clawdd/meurig-clawdd.json",
+  "character": {
+    "id": "person--clawdd--person-01c63d0e",
+    "name": "Meurig Clawdd",
+    "title": "Hauptmann von Llysfael",
+    "gender": "male",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/meurig-clawdd.jpeg",
+    "bio": "Meurig ist Hauptmann der Bauernsiedlung Llysfael, aus der das Haus Clawdd stammt. Goronvy ist sein Sohn und Rhun sein Enkel.",
+    "age": 72,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Meurig Clawdd",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Meurig Clawdd"
+        },
+        {
+          "label": "Familie",
+          "value": "Haus Clawdd"
+        },
+        {
+          "label": "Geburtsjahr",
+          "value": "1668"
+        },
+        {
+          "label": "Einordnung",
+          "value": "Hauptmann von Llysfael"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/meurig-clawdd.jpeg",
+        "biographyTitle": "Hauptmann von Llysfael",
+        "biographyText": "Meurig ist Hauptmann der Bauernsiedlung Llysfael, aus der das Haus Clawdd stammt. Goronvy ist sein Sohn und Rhun sein Enkel.",
+        "documentsTitle": "Haus und Stammbaum",
+        "documents": [
+          {
+            "title": "Personenkarte im Stammbaum",
+            "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+            "text": "Überlieferte Familienbeziehungen",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-01c63d0e"
+          },
+          {
+            "title": "Haus Clawdd",
+            "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+            "text": "Hausgeschichte und Familie",
+            "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--clawdd--person-01c63d0e"
+    },
+    "genealogy": {
+      "worldPersonId": "person--clawdd--person-01c63d0e",
+      "houseId": "house-clawdd",
+      "houseName": "Haus Clawdd",
+      "birth": "1668",
+      "death": "",
+      "status": "alive"
+    },
+    "archived": false
+  }
+}

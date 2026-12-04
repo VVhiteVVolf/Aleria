@@ -4,6 +4,9 @@ import { isSilentSceneRegeneration } from '../scene-regeneration/scene-regenerat
 import { isTrustedSceneTimeComment } from './scene-recovery-day.js';
 import { getSceneConditionAnchor } from './scene-condition-anchor.js';
 import { getCombatPhaseEvent } from '../combat-phase-counter/combat-phase-model.js';
+import './scene-timeline-model.js';
+
+const { getArrivalTime } = globalThis.AleriaSceneTimelineModel;
 export const SCENE_CONTRIBUTION_SECONDS = 5;
 export function isConditionClockContribution(comment = {}) {
   return !comment.sceneElementSignal && !comment.sceneElementInteraction && !comment.sceneElementDetection
@@ -19,8 +22,9 @@ export function sceneSegmentSeconds(segment = {}) {
 export function advanceSceneConditionClock(clock = {}, comment = {}, segmentLimit = null) {
   if (!isConditionClockContribution(comment)) return clock;
   const event = comment.sceneTimeEvent;
-  if (event) {
-    const anchor = isTrustedSceneTimeComment(comment) ? getSceneConditionAnchor(event) : null;
+  const arrival = !event && comment.serverCommitted === true ? getArrivalTime(comment) : null;
+  if (event || arrival) {
+    const anchor = arrival || isTrustedSceneTimeComment(comment) ? getSceneConditionAnchor(arrival || event) : null;
     return anchor ? { cursor: anchor.cursor, seconds: Math.max(clock.seconds ?? anchor.cursor, anchor.cursor) } : clock;
   }
   if (!Number.isFinite(clock.cursor) || comment.combatStatus || comment.combatEncounter || comment.combatRulesRelease) return clock;

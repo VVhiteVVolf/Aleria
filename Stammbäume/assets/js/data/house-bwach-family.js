@@ -1,19 +1,18 @@
 import { createFounderTimeJumpPlaceholderHouseFamily } from './blank-house-family-factory.js';
 import { createFamilyPerson, createParentages } from './family-record-builders.js';
+import { createLlamreisHouseProfile } from './celtigerns-wacht-house-profiles.js';
 import { BWACH_WARRIOR, CADWGAN_FAMILY_EMBLEM, CADWGAN_ID, CADWGAN_NAME, CADWGAN_PORTRAIT, CADWGAN_WORLD_PERSON_ID } from '../../../../AleriaAlmanach/modules/schwarze-zitteraale/sumpfnattern-people.mjs';
 import { buildCadwganBiography } from '../../../../AleriaAlmanach/modules/schwarze-zitteraale/sumpfnattern-biography.mjs';
 
 const id = 'haus-bwach';
 const houseId = 'house-bwach';
+const placementRevision = 2;
+const placementFields = ['folderPath', 'folderIcons'];
+const { folderPath, folderIcons, rankId, kingdom, county } = createLlamreisHouseProfile('unknown', 'Gwaulwyn');
 const description = 'Haus Bwach übte früher unter den Gafyr die Herrschaft über Gwaulwyn aus. Heute gilt das Haus als ausgestoßen. Gwaulwyn steht weiterhin unter Haus Gafyr.';
 const base = createFounderTimeJumpPlaceholderHouseFamily({
   id, title: 'Haus Bwach', emblem: CADWGAN_FAMILY_EMBLEM, description,
-  houseProfile: {
-    rankId: 'unknown', kingdom: 'Cenyr', county: 'Celtigerns Wacht',
-    folderPath: ['Cenyr', 'Celtigerns Wacht', 'Herrschaft der Gafyr', 'Gwaulwyn'],
-    folderIcons: ['assets/images/regions/koenigreich-cenyr.png', 'assets/images/regions/celtigerns-wacht.png',
-      'assets/images/houses/Llamreis Ankunft/haus-gafyr.png', 'assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Gwaulwyn.png']
-  },
+  houseProfile: { rankId, kingdom, county, folderPath, folderIcons },
   toYear: 'unbekannt', timeJumpLabel: 'Nicht überlieferte Generationen bis Cadwgan'
 });
 const founderMarriage = { ...base.partnerships[0], status: 'ended', certainty: 'unknown', notes: '' };
@@ -41,7 +40,11 @@ export const HOUSE_BWACH_FAMILY = Object.freeze({
   lineage: { ...base.lineage, crestSubtitle: 'Ausgestoßen · ehemals über Gwaulwyn' },
   view: { ...base.view, focusPersonId: member.id, limitGenerations: false },
   extensions: {
-    ...base.extensions, blankFamily: false, sourceRevision: 1, chartLayoutPolicy: 'strict-v1',
+    ...base.extensions, blankFamily: false, sourceRevision: placementRevision, chartLayoutPolicy: 'strict-v1',
+    registryManagedEntitySourceRevision: 1,
+    registryManagedHouseProfileFields: placementFields,
+    registryManagedHouseProfileFieldRevisions: Object.fromEntries(placementFields.map(field => [field, placementRevision])),
+    registryManagedRecordFields: ['folderPath'],
     historicalStatus: 'outcast',
     houseBiographyModule: {
       schema: 'aleria.house-module', schemaVersion: 1, pageTitle: 'Haus Bwach', housePage: true, description,

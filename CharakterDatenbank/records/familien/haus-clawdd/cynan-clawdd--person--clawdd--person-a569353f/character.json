@@ -1,0 +1,289 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--clawdd--person-a569353f",
+  "slug": "cynan-clawdd",
+  "identity": {
+    "name": "Cynan Clawdd",
+    "aliases": [],
+    "worldPersonId": "person--clawdd--person-a569353f"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-clawdd",
+      "label": "Haus Clawdd"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-clawdd",
+        "familyTitle": "Haus Clawdd",
+        "personId": "person-a569353f",
+        "worldPersonId": "person--clawdd--person-a569353f",
+        "houseId": "house-clawdd",
+        "houseName": "Clawdd",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-a569353f",
+        "fingerprint": "{\"name\":\"Cynan Clawdd\",\"title\":\"Hauptmann von Craithllyn?\",\"birth\":\"1671\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/cynan-clawdd.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"clawdd-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--clawdd--clawdd-gruender\",\"name\":\"Unbekannter Gründer\"},{\"personId\":\"clawdd-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--clawdd--clawdd-gruenderin\",\"name\":\"Unbekannte Gründerin\"}],\"partners\":[{\"personId\":\"person-ed5ea070\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-ed5ea070\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"person-77bbf0c2\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-77bbf0c2\",\"name\":\"Hywel Clawdd\"},{\"personId\":\"person-ef08df34\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-ef08df34\",\"name\":\"Mairwen Clawdd\"}]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [],
+    "legacy": {
+      "tabs": [],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--clawdd--person-a569353f",
+      "documentIds": [
+        "person--clawdd--person-a569353f"
+      ],
+      "documents": [
+        {
+          "documentId": "person--clawdd--person-a569353f",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-clawdd",
+        "personId": "person-a569353f",
+        "worldPersonId": "person--clawdd--person-a569353f",
+        "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-a569353f"
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Clawdd/cynan-clawdd.json",
+    "sourceExportedAt": "2026-12-04T19:02:42Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "person--clawdd--person-a569353f"
+    ],
+    "contentHash": "a5da0720f986d6d7c603af83d8e1f6140f0d1195a99b3a91cabb392f512f28e3"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "haus-clawdd"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "person--clawdd--person-a569353f",
+        "name": "Cynan Clawdd",
+        "title": "Hauptmann von Craithllyn?",
+        "gender": "male",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/cynan-clawdd.jpeg",
+        "bio": "Die Familienakte nennt Cynan als möglichen Hauptmann der Bergbausiedlung Craithllyn. Die Amtszuordnung ist offen. Hywel ist sein Sohn, Geraint sein Enkel.",
+        "age": 69,
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Cynan Clawdd",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Cynan Clawdd"
+            },
+            {
+              "label": "Familie",
+              "value": "Haus Clawdd"
+            },
+            {
+              "label": "Geburtsjahr",
+              "value": "1671"
+            },
+            {
+              "label": "Einordnung",
+              "value": "Hauptmann von Craithllyn?"
+            }
+          ],
+          "biography": {
+            "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/cynan-clawdd.jpeg",
+            "biographyTitle": "Hauptmann von Craithllyn?",
+            "biographyText": "Die Familienakte nennt Cynan als möglichen Hauptmann der Bergbausiedlung Craithllyn. Die Amtszuordnung ist offen. Hywel ist sein Sohn, Geraint sein Enkel.",
+            "documentsTitle": "Haus und Stammbaum",
+            "documents": [
+              {
+                "title": "Personenkarte im Stammbaum",
+                "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+                "text": "Überlieferte Familienbeziehungen",
+                "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-a569353f"
+              },
+              {
+                "title": "Haus Clawdd",
+                "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+                "text": "Hausgeschichte und Familie",
+                "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+              }
+            ]
+          }
+        },
+        "identity": {
+          "worldPersonId": "person--clawdd--person-a569353f"
+        },
+        "genealogy": {
+          "worldPersonId": "person--clawdd--person-a569353f",
+          "houseId": "house-clawdd",
+          "houseName": "Haus Clawdd",
+          "birth": "1671",
+          "death": "",
+          "status": "alive"
+        },
+        "archived": false
+      }
+    ]
+  },
+  "character": {
+    "id": "person--clawdd--person-a569353f",
+    "name": "Cynan Clawdd",
+    "title": "Hauptmann von Craithllyn?",
+    "gender": "male",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/cynan-clawdd.jpeg",
+    "bio": "Die Familienakte nennt Cynan als möglichen Hauptmann der Bergbausiedlung Craithllyn. Die Amtszuordnung ist offen. Hywel ist sein Sohn, Geraint sein Enkel.",
+    "age": 69,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Cynan Clawdd",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Cynan Clawdd"
+        },
+        {
+          "label": "Familie",
+          "value": "Haus Clawdd"
+        },
+        {
+          "label": "Geburtsjahr",
+          "value": "1671"
+        },
+        {
+          "label": "Einordnung",
+          "value": "Hauptmann von Craithllyn?"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/cynan-clawdd.jpeg",
+        "biographyTitle": "Hauptmann von Craithllyn?",
+        "biographyText": "Die Familienakte nennt Cynan als möglichen Hauptmann der Bergbausiedlung Craithllyn. Die Amtszuordnung ist offen. Hywel ist sein Sohn, Geraint sein Enkel.",
+        "documentsTitle": "Haus und Stammbaum",
+        "documents": [
+          {
+            "title": "Personenkarte im Stammbaum",
+            "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+            "text": "Überlieferte Familienbeziehungen",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-a569353f"
+          },
+          {
+            "title": "Haus Clawdd",
+            "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+            "text": "Hausgeschichte und Familie",
+            "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--clawdd--person-a569353f"
+    },
+    "genealogy": {
+      "worldPersonId": "person--clawdd--person-a569353f",
+      "houseId": "house-clawdd",
+      "houseName": "Haus Clawdd",
+      "birth": "1671",
+      "death": "",
+      "status": "alive",
+      "sex": "male",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-clawdd",
+          "personId": "person-a569353f",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-04T19:02:42Z",
+          "lastSyncedAt": "2026-12-04T19:02:42Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-a569353f",
+          "fingerprint": "{\"name\":\"Cynan Clawdd\",\"title\":\"Hauptmann von Craithllyn?\",\"birth\":\"1671\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/cynan-clawdd.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"clawdd-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--clawdd--clawdd-gruender\",\"name\":\"Unbekannter Gründer\"},{\"personId\":\"clawdd-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--clawdd--clawdd-gruenderin\",\"name\":\"Unbekannte Gründerin\"}],\"partners\":[{\"personId\":\"person-ed5ea070\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-ed5ea070\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"person-77bbf0c2\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-77bbf0c2\",\"name\":\"Hywel Clawdd\"},{\"personId\":\"person-ef08df34\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-ef08df34\",\"name\":\"Mairwen Clawdd\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "clawdd-gruender",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "probable",
+            "worldPersonId": "person--clawdd--clawdd-gruender",
+            "name": "Unbekannter Gründer"
+          },
+          {
+            "personId": "clawdd-gruenderin",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "probable",
+            "worldPersonId": "person--clawdd--clawdd-gruenderin",
+            "name": "Unbekannte Gründerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "person-ed5ea070",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--clawdd--person-ed5ea070",
+            "name": "Unbekannte Ehefrau"
+          }
+        ],
+        "children": [
+          {
+            "personId": "person-77bbf0c2",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--clawdd--person-77bbf0c2",
+            "name": "Hywel Clawdd"
+          },
+          {
+            "personId": "person-ef08df34",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--clawdd--person-ef08df34",
+            "name": "Mairwen Clawdd"
+          }
+        ]
+      }
+    },
+    "archived": false,
+    "aliases": [],
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor"
+  }
+}

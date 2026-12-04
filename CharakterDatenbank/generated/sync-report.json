@@ -2,17 +2,17 @@
   "schema": "aleria.character-sync-report",
   "schemaVersion": 1,
   "sourceArchive": "Charakter Archiv Exporte/aleria-charakterarchiv-2026-09-04-01-59-49.json",
-  "sourceExportedAt": "2026-12-02T03:37:33.000Z",
+  "sourceExportedAt": "2026-12-04T20:00:00Z",
   "summary": {
-    "sourceDocuments": 1546,
-    "total": 865,
+    "sourceDocuments": 1565,
+    "total": 884,
     "mergedSameNameGroups": 45,
-    "familyLinked": 704,
+    "familyLinked": 722,
     "familyAmbiguous": 0,
-    "familyPending": 161,
-    "primaryFamily": 702,
+    "familyPending": 162,
+    "primaryFamily": 720,
     "primaryGroup": 33,
-    "primaryPlace": 96,
+    "primaryPlace": 97,
     "primaryUnassigned": 34,
     "duplicateWorldPeople": 0
   },
@@ -1906,6 +1906,18 @@
     {
       "recordId": "character--caer-ysgellfor-thalen",
       "name": "Thalen",
+      "status": "pending",
+      "primary": {
+        "kind": "place",
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      },
+      "familyAlternatives": []
+    },
+    {
+      "recordId": "character--person--celtigerns-wacht--gwenydd-anghof",
+      "name": "Gwenydd Anghof",
       "status": "pending",
       "primary": {
         "kind": "place",

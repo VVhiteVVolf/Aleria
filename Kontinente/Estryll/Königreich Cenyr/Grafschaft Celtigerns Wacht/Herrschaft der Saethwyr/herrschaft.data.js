@@ -26,6 +26,13 @@
         seat: "Gwynthor",
         liege: "Saethwyr",
       }),
+      data.family("Clawdd", {
+        familyId: "haus-clawdd", housePage: "kleinehaeuser.html",
+        imageSrc: `${houseRoot}/haus-clawdd-v2.png`,
+        seat: "Gwynthor",
+        liege: "Haus Saethwyr",
+        rank: "Ritterherr",
+      }),
       data.family("Eneiniog", {
         familyId: "haus-eneiniog", housePage: "kleinehaeuser.html",
         imageSrc: `${houseRoot}/haus-eneiniog.png`,

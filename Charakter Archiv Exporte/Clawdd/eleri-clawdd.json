@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-04T19:02:42Z",
+  "sourcePath": "Charakter Archiv Exporte/Clawdd/eleri-clawdd.json",
+  "character": {
+    "id": "person--clawdd--person-293d0591",
+    "name": "Eleri Clawdd",
+    "title": "",
+    "gender": "female",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/eleri-clawdd-v1.webp",
+    "bio": "Eleri ist die Tochter des Hauptmanns Meurig und die Schwester Goronvys. Ihre Ehe führt aus der Clawdd-Linie. Das Zielhaus ist offen.",
+    "age": 44,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Eleri Clawdd",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Eleri Clawdd"
+        },
+        {
+          "label": "Familie",
+          "value": "Haus Clawdd"
+        },
+        {
+          "label": "Geburtsjahr",
+          "value": "1696"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/eleri-clawdd-v1.webp",
+        "biographyTitle": "Biografie",
+        "biographyText": "Eleri ist die Tochter des Hauptmanns Meurig und die Schwester Goronvys. Ihre Ehe führt aus der Clawdd-Linie. Das Zielhaus ist offen.",
+        "documentsTitle": "Haus und Stammbaum",
+        "documents": [
+          {
+            "title": "Personenkarte im Stammbaum",
+            "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+            "text": "Überlieferte Familienbeziehungen",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-293d0591"
+          },
+          {
+            "title": "Haus Clawdd",
+            "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+            "text": "Hausgeschichte und Familie",
+            "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--clawdd--person-293d0591"
+    },
+    "genealogy": {
+      "worldPersonId": "person--clawdd--person-293d0591",
+      "houseId": "house-clawdd",
+      "houseName": "Haus Clawdd",
+      "birth": "1696",
+      "death": "",
+      "status": "alive"
+    },
+    "archived": false
+  }
+}

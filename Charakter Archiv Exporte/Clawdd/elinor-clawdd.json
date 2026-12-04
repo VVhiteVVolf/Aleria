@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-04T19:02:42Z",
+  "sourcePath": "Charakter Archiv Exporte/Clawdd/elinor-clawdd.json",
+  "character": {
+    "id": "person--clawdd--person-1c7e0f80",
+    "name": "Elinor Clawdd",
+    "title": "",
+    "gender": "female",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/elinor-clawdd-v1.webp",
+    "bio": "Elinor ist die jüngere Schwester des Knappen Geraint. Ihr Vater ist Hywel Clawdd.",
+    "age": 13,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Elinor Clawdd",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Elinor Clawdd"
+        },
+        {
+          "label": "Familie",
+          "value": "Haus Clawdd"
+        },
+        {
+          "label": "Geburtsjahr (Entwurf)",
+          "value": "1727"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/elinor-clawdd-v1.webp",
+        "biographyTitle": "Biografie",
+        "biographyText": "Elinor ist die jüngere Schwester des Knappen Geraint. Ihr Vater ist Hywel Clawdd.",
+        "documentsTitle": "Haus und Stammbaum",
+        "documents": [
+          {
+            "title": "Personenkarte im Stammbaum",
+            "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+            "text": "Überlieferte Familienbeziehungen",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-1c7e0f80"
+          },
+          {
+            "title": "Haus Clawdd",
+            "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+            "text": "Hausgeschichte und Familie",
+            "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--clawdd--person-1c7e0f80"
+    },
+    "genealogy": {
+      "worldPersonId": "person--clawdd--person-1c7e0f80",
+      "houseId": "house-clawdd",
+      "houseName": "Haus Clawdd",
+      "birth": "1727",
+      "death": "",
+      "status": "alive"
+    },
+    "archived": false
+  }
+}

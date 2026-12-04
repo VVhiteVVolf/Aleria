@@ -3,6 +3,14 @@ import { getCeltigernsWachtFamilySource } from '../../../Stammbäume/assets/js/d
 const placeRoot = '../Kontinente/Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht';
 const localImage = path => `../Stammbäume/${path}`;
 const patronBanner = name => `Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_${name}/assets/herrschaftsbanner.png`;
+const previousHouseBiographyFingerprints = {
+  mur: ['2193:a5cdf57:b325c655', '2197:c867893b:2184d869'],
+  gofal: ['2214:5dd2c26:97efa518', '2220:4b30c83a:7e0128a4'],
+  caws: ['2459:21f1712f:44cfee4d', '2595:760e4f10:943d78aa'],
+  penwaig: ['2291:2d93c51f:ccd0631', '2295:9663df83:3a825d3d'],
+  macrell: ['2538:2b3bc9d6:fc771088', '2542:884d681a:f6dffe54'],
+  hwylbren: ['2303:137c98f6:ecb0798c', '2307:b6d27792:9c778420'],
+};
 
 export function celtigernsFamilyMember(slug, id) {
   const source = getCeltigernsWachtFamilySource(slug);
@@ -41,8 +49,9 @@ export function createCeltigernsServiceFamilyContent(slug, { affiliation, sectio
     showMotto: false,
     registerPage: true,
     omitMilitaryProfile: true,
-    contentVersion: '20261127',
-    biographySourceRevision: 1,
+    contentVersion: '20261204-wohnort',
+    biographySourceRevision: 3,
+    biographyPreviousDefaultFingerprints: previousHouseBiographyFingerprints[slug],
     biographyIntroTitle: commoner ? 'Über die Familie' : 'Über das Haus',
     biographyHistoryTitle: 'Geschichte',
     biographySummary: { overview: source.summary, ...biographySummary },
@@ -51,10 +60,11 @@ export function createCeltigernsServiceFamilyContent(slug, { affiliation, sectio
       { type: 'Kontinent', name: 'Estryll', slug: 'estryll' },
       { type: 'Königreich', name: 'Cenyr', slug: 'cenyr' },
       { type: 'Grafschaft', name: 'Celtigerns Wacht', slug: 'celtigerns-wacht' },
-      { type: 'Herrschaft', name: territoryName, slug: `herrschaft-${patronId}` },
+      { type: 'Baronie', name: 'Llamreis Ankunft', slug: 'llamreis-ankunft' },
+      { type: 'Ort', name: source.seat, slug: source.seat.toLowerCase() },
       { type: commoner ? 'Familie' : 'Haus', name: source.title, slug: source.id },
     ],
-    profile: { highestTitle: rank, rank, houseType: type, seat: source.seat || 'Offen', affiliation },
+    profile: { highestTitle: rank, rank, houseType: type, seat: source.seat, affiliation },
     sections: {
       overview: source.summary,
       traditions: 'Besondere Bräuche sind offen.',

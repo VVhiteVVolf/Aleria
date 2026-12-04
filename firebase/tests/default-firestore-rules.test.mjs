@@ -6,7 +6,7 @@ import {
   initializeTestEnvironment
 } from '@firebase/rules-unit-testing';
 import assert from 'node:assert/strict';
-import { deleteDoc, doc, getDoc, setDoc, updateDoc, runTransaction } from 'firebase/firestore';
+import { collection, deleteDoc, deleteField, doc, getDoc, getDocs, query, setDoc, updateDoc, runTransaction, where, writeBatch } from 'firebase/firestore';
 import { saveCharacterContent } from '../../AleriaAlmanach/modules/characters/character-content-firebase.js';
 
 const PROJECT_ID = process.env.ALERIA_RULES_TEST_PROJECT || 'aleria-default-rules-test';
@@ -270,6 +270,72 @@ test('nur reine Zeitmarker können gezielt bearbeitet werden, ohne Rast- oder Ka
   await assertFails(updateDoc(doc(player, 'comments/time'), { createdBy: 'forged' }));
   await assertFails(updateDoc(doc(player, 'comments/time'), { combatTransaction: { id: 'forged' } }));
   await assertFails(updateDoc(doc(player, 'comments/rest-time'), { text: 'Umschreiben', sceneTimeEvent: marker }));
+});
+
+const transitionSource = 'arrival-test::session:departure';
+const transitionTarget = 'arrival-test::session:destination';
+const transitionDate = { year: 1740, month: 3, day: 10 };
+const transition = {
+  transitionId: 'clock-pair', source: { threadId: transitionSource }, target: { threadId: transitionTarget },
+  flavourText: 'Wechsel durch den Torbogen.'
+};
+const arrivalTime = { anchorDay: 1, anchorSeconds: 43200, calendarDay: 1, calendarDate: transitionDate };
+
+function transitionDocument(entryId, sceneTransition, extra = {}) {
+  return comment('owner', {
+    entryId, sceneTransition, commentMode: 'scene-transition', commentKind: 'scene-transition-event',
+    orderKey: 20, serverCommitted: true, mechanicalAudit: false, ...extra
+  });
+}
+
+test('only the server can set the bound arrival clock on a transition comment', async () => {
+  const player = environment.authenticatedContext('owner').firestore();
+  const reader = environment.unauthenticatedContext().firestore();
+  const origin = transitionDocument(transitionSource, transition);
+  const destination = transitionDocument(transitionTarget, { ...transition, arrivalTime }, { sceneStartDateAleria: transitionDate });
+  await environment.withSecurityRulesDisabled(async context => {
+    await setDoc(doc(context.firestore(), 'comments/departure'), origin);
+    await setDoc(doc(context.firestore(), 'comments/arrival'), destination);
+    await setDoc(doc(context.firestore(), 'comments/ordinary'), comment('owner'));
+  });
+  const target = doc(player, 'comments/arrival');
+  const source = doc(player, 'comments/departure');
+  await assertFails(setDoc(doc(player, 'comments/new-arrival'), destination));
+  await assertFails(updateDoc(doc(player, 'comments/ordinary'), { sceneTransition: destination.sceneTransition }));
+  await assertFails(updateDoc(source, { 'sceneTransition.arrivalTime': arrivalTime }));
+  for (const patch of [
+    { 'sceneTransition.arrivalTime.anchorSeconds': 1 },
+    { 'sceneTransition.arrivalTime': deleteField() },
+    { sceneTransition: null },
+    { 'sceneTransition.target.threadId': transitionSource },
+    { entryId: transitionSource },
+    { sceneStartDateAleria: { ...transitionDate, day: 12 } },
+    { orderKey: 3 }, { serverCommitted: false }, { localOnly: true },
+    { commentMode: 'scene-time' }, { commentKind: 'scene-time-event' }
+  ]) await assertFails(updateDoc(target, patch));
+
+  await assertSucceeds(updateDoc(target, { text: 'Ein erlaubter Textwechsel.' }));
+  await assertSucceeds(updateDoc(source, { 'sceneTransition.flavourText': 'Älterer Wechsel bleibt bearbeitbar.' }));
+  const pair = await assertSucceeds(getDocs(query(collection(reader, 'comments'), where('sceneTransition.transitionId', '==', transition.transitionId))));
+  assert.deepEqual(pair.docs.map(item => item.id).sort(), ['arrival', 'departure']);
+  assert.deepEqual((await getDoc(target)).data().sceneTransition.arrivalTime, arrivalTime);
+
+  const batch = writeBatch(player);
+  batch.delete(source);
+  batch.delete(target);
+  await assertSucceeds(batch.commit());
+  assert.equal((await getDoc(target)).exists(), false);
+  assert.equal((await getDoc(source)).exists(), false);
+});
+
+test('the time-marker update rule cannot change the clock interpretation of an arrival receipt', async () => {
+  const player = environment.authenticatedContext('owner').firestore();
+  const marker = { ...arrivalTime, title: 'Alte Uhrzeit' };
+  await environment.withSecurityRulesDisabled(context => setDoc(doc(context.firestore(), 'comments/arrival-with-marker'),
+    transitionDocument(transitionTarget, { ...transition, arrivalTime }, { sceneTimeEvent: marker })));
+  await assertFails(updateDoc(doc(player, 'comments/arrival-with-marker'), {
+    text: 'Geänderte Uhrzeit', sceneTimeEvent: { ...marker, anchorSeconds: 40000 }
+  }));
 });
 
 test('Kommentare brauchen eine Anmeldung, aber keinen bestimmten Verfasser mehr', async () => {

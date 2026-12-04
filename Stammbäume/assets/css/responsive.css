@@ -1,23 +1,10 @@
 @media (max-width: 88rem) {
-  .app-header {
+  #family-app[data-workspace-mode="edit"] .app-header {
     flex-wrap: wrap;
-    gap: 1rem;
   }
 
-  .header-tools {
-    flex: 1 1 36rem;
-    flex-wrap: wrap;
-    justify-content: flex-end;
-    gap: 0.75rem;
-  }
-
-  .header-stats {
-    display: none;
-  }
-
-  .workspace-mode-switch {
-    flex-wrap: wrap;
-    justify-content: flex-end;
+  #family-app[data-workspace-mode="edit"] .header-tools {
+    margin-left: auto;
   }
 }
 
@@ -25,34 +12,11 @@
   .workspace {
     grid-template-columns: minmax(0, 1fr) 19rem;
   }
-
-  .search-field {
-    width: min(21rem, 31vw);
-  }
 }
 
 @media (max-width: 58rem) {
-  .app-shell {
-    min-height: auto;
-  }
-
-  .app-header {
-    align-items: flex-start;
-  }
-
-  .header-tools {
-    align-items: flex-end;
-    flex-direction: column;
-    gap: 0.65rem;
-  }
-
   .toolbar {
     flex-wrap: wrap;
-  }
-
-  .search-field {
-    width: 100%;
-    order: -1;
   }
 
   .toolbar-group--end {
@@ -87,25 +51,72 @@
 @media (max-width: 38rem) {
   .app-header {
     flex-direction: column;
-    padding: 0.8rem;
+    align-items: flex-start;
   }
 
-  .header-tools,
-  .workspace-mode-switch {
+  html:not([data-family-embed]) #family-app[data-workspace-mode="view"] .app-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.65rem;
+    padding-block: 0.65rem;
+  }
+
+  #family-app[data-workspace-mode="view"] .workspace-navigation {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(4rem, 1fr));
+    gap: 0.28rem;
+  }
+
+  #family-app[data-workspace-mode="view"] .workspace-navigation .button {
     width: 100%;
+    padding-inline: 0.2rem;
+    font-size: 0.65rem;
+    letter-spacing: 0.025em;
+  }
+
+  #family-app[data-workspace-mode="view"] .header-house-details {
+    position: static;
+  }
+
+  #family-app[data-workspace-mode="view"] .header-house-details > summary {
+    gap: 0.19rem;
+  }
+
+  #family-app[data-workspace-mode="view"] .header-house-details > summary::after {
+    flex-shrink: 0;
+    margin-left: 0;
+  }
+
+  #family-app[data-workspace-mode="view"] .header-house-details__panel {
+    right: 0;
+    left: 0;
+    width: auto;
+  }
+
+  #family-app[data-workspace-mode="view"] .brand-block .eyebrow {
+    margin-bottom: 0.12rem;
+    font-size: 0.57rem;
+  }
+
+  #family-app[data-workspace-mode="view"] .header-house-line {
+    font-size: 0.78rem;
   }
 
   .header-tools {
-    flex: 0 1 auto;
+    width: 100%;
   }
 
+  .workspace-navigation .button {
+    padding-inline: 0.5rem;
+  }
+
+  .app-shell:where([data-workspace-mode="view"]) .chart-panel {
+    grid-template-rows: auto minmax(19rem, 1fr);
+  }
+
+  .workspace-navigation,
   .workspace-mode-switch {
-    flex-wrap: wrap;
-  }
-
-  .brand-emblem {
-    width: 3.4rem;
-    height: 3.4rem;
+    justify-content: flex-start;
   }
 
   .toolbar {
@@ -124,15 +135,6 @@
   .legend {
     align-items: flex-start;
     flex-direction: column;
-  }
-
-  .chart-heading-row {
-    align-items: flex-start;
-    flex-direction: column;
-  }
-
-  .chart-hint {
-    display: none;
   }
 
   .chart-panel {
@@ -156,6 +158,18 @@
 
   .app-footer {
     flex-direction: column;
+  }
+}
+
+@media (max-width: 22rem) {
+  .workspace-navigation .button {
+    padding-inline: 0.4rem;
+    font-size: 0.75rem;
+  }
+
+  #family-app[data-workspace-mode="view"] .header-house-details > summary {
+    font-size: 0.625rem;
+    letter-spacing: normal;
   }
 }
 

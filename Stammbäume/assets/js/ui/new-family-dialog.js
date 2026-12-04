@@ -1,5 +1,5 @@
 import { PORTRAIT_PLACEHOLDERS } from '../config/portrait-placeholders.js';
-import { normalizeFamilyId } from '../services/family-library.js?v=20261104-content-lore-v1';
+import { resolveCanonicalFamilyId as normalizeFamilyId } from '../modules/family-registry/family-id-aliases.js';
 import { DEFAULT_CREST_FRAME } from '../config/chart-frames.js';
 import { fillCrestFrameSelect } from './crest-frame-options.js';
 import { fillHouseRankSelect } from './house-profile-fields.js';

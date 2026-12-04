@@ -1,0 +1,112 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-04T20:00:00Z",
+  "sourcePath": "Charakter Archiv Exporte/Amtsprofile 2026-12-04/gwenydd-anghof.json",
+  "character": {
+    "id": "person--celtigerns-wacht--gwenydd-anghof",
+    "name": "Gwenydd Anghof",
+    "aliases": [],
+    "title": "Vikar · Gwendolyns Ufer",
+    "role": "Vikar · Gwendolyns Ufer",
+    "status": "active",
+    "bio": "Vikar am Hof des Barons von Gwendolyns Ufer. Verantwortet den örtlichen geistlichen Dienst und stimmt übergreifende Angelegenheiten mit dem Patriarchat Celtigerns Wacht ab. Seine genealogische Zuordnung ist nicht abschließend belegt.",
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Gwenydd Anghof"
+        },
+        {
+          "label": "Amt",
+          "value": "Vikar · Gwendolyns Ufer"
+        },
+        {
+          "label": "Dienstort",
+          "value": "Celtigerns Wacht"
+        },
+        {
+          "label": "Berichtet an",
+          "value": "Patriarch von Celtigerns Wacht"
+        }
+      ],
+      "quote": "",
+      "quoteBy": "",
+      "biography": {
+        "portrait": "",
+        "portraitStages": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "sideWidth": 100,
+        "connectionPortraitHeight": 68,
+        "connectionTextOffset": 0,
+        "biographyTitle": "Gwenydd Anghof – Vikar · Gwendolyns Ufer",
+        "biographyText": "<p>Vikar am Hof des Barons von Gwendolyns Ufer. Verantwortet den örtlichen geistlichen Dienst und stimmt übergreifende Angelegenheiten mit dem Patriarchat Celtigerns Wacht ab. Seine genealogische Zuordnung ist nicht abschließend belegt.</p>",
+        "abilitiesTitle": "Persönlichkeit",
+        "abilities": [],
+        "extraSections": [
+          {
+            "position": "afterWorks",
+            "mode": "text",
+            "title": "Vikar · Gwendolyns Ufer",
+            "text": "<p>Der örtliche geistliche Dienst verbindet den Alltag der Gemeinde mit der übergeordneten Kirche. Ein Vikar hält Bedürfnisse und Aufgaben vor Ort zusammen und stimmt weiterreichende Fragen mit dem Patriarchat ab. Die Bindung an einen Vasallenhof verändert diese geistliche Verantwortung nicht. Weltliche Amtsgewalt und ein zusätzliches Prälatenamt entstehen daraus nicht.</p>"
+          }
+        ],
+        "historyTitle": "Hintergrund",
+        "historyText": "",
+        "worksTitle": "Aufgaben im Amt",
+        "works": [
+          "Geistlichen Dienst und kirchliche Ordnung vor Ort begleiten.",
+          "Seelsorgliche Bedürfnisse der örtlichen Gemeinde aufnehmen.",
+          "Übergreifende Fragen an das Patriarchat zurückmelden."
+        ],
+        "triviaTitle": "Trivia",
+        "trivia": [],
+        "quotesTitle": "Zitate",
+        "quotes": [],
+        "connectionsTitle": "Verbindungen",
+        "connections": [],
+        "documentsTitle": "Zugehörige Orte",
+        "documents": [
+          {
+            "icon": "",
+            "title": "Baronie Gwendolyns Ufer",
+            "text": "",
+            "link": "/Kontinente/Estryll/K%C3%B6nigreich%20Cenyr/Grafschaft%20Celtigerns%20Wacht/Baronie%20Gwendolyns%20Ufer/Baronie%20Gwendolyns%20Ufer.html"
+          }
+        ],
+        "footer": "Personenakte · Gwenydd Anghof · Celtigerns Wacht"
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--celtigerns-wacht--gwenydd-anghof"
+    },
+    "genealogy": {
+      "worldPersonId": "person--celtigerns-wacht--gwenydd-anghof",
+      "sex": "",
+      "status": "",
+      "birth": "",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "",
+      "portraitPlaceholder": "",
+      "tags": [],
+      "sources": [],
+      "relationships": {
+        "parents": [],
+        "partners": [],
+        "children": []
+      }
+    },
+    "currentLocation": "Baronie Gwendolyns Ufer",
+    "archived": false,
+    "portrait": "/Kontinente/modules/administration/assets/portraits/gwenydd-anghof.png"
+  },
+  "assignedTab": "Gwynthor"
+}

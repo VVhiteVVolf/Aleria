@@ -33,9 +33,14 @@ window.HAEUSER_DATA = {
       "slug": "celtigerns-wacht"
     },
     {
-      "type": "Herrschaft",
-      "name": "Herrschaft der Gafyr",
-      "slug": "herrschaft-gafyr"
+      "type": "Baronie",
+      "name": "Llamreis Ankunft",
+      "slug": "llamreis-ankunft"
+    },
+    {
+      "type": "Ort",
+      "name": "Gwaulwyn",
+      "slug": "gwaulwyn"
     },
     {
       "type": "Familie",

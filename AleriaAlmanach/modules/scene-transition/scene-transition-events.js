@@ -129,7 +129,12 @@ async function submitSceneTransition() {
   const metadata = {
     commentMode: 'scene-transition',
     commentKind: SCENE_TRANSITION_KIND,
-    sceneTransition: payload
+    sceneTransition: payload,
+    sceneTransitionDateDefaults: {
+      source: getCurrentCommentThread()?.page?.sessionDateAleria || null,
+      target: getSceneTransitionCatalog().find(scene => scene.endpoint.threadId === payload.target.threadId)
+        ?.page?.sessionDateAleria || null
+    }
   };
   try {
     const backend = await getCommentBackend({ timeoutMs: 1200 });

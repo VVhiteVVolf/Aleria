@@ -1,0 +1,70 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-04T19:02:42Z",
+  "sourcePath": "Charakter Archiv Exporte/Clawdd/geraint-clawdd.json",
+  "character": {
+    "id": "person--clawdd--person-bbb932ed",
+    "name": "Geraint Clawdd",
+    "title": "Knappe",
+    "gender": "male",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/geraint-clawdd.jpeg",
+    "bio": "Geraint ist Knappe und Sohn des Ritters Hywel. Seine jüngere Schwester ist Elinor.",
+    "age": 17,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Geraint Clawdd",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Geraint Clawdd"
+        },
+        {
+          "label": "Familie",
+          "value": "Haus Clawdd"
+        },
+        {
+          "label": "Geburtsjahr",
+          "value": "1723"
+        },
+        {
+          "label": "Einordnung",
+          "value": "Knappe"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/geraint-clawdd.jpeg",
+        "biographyTitle": "Knappe",
+        "biographyText": "Geraint ist Knappe und Sohn des Ritters Hywel. Seine jüngere Schwester ist Elinor.",
+        "documentsTitle": "Haus und Stammbaum",
+        "documents": [
+          {
+            "title": "Personenkarte im Stammbaum",
+            "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+            "text": "Überlieferte Familienbeziehungen",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-bbb932ed"
+          },
+          {
+            "title": "Haus Clawdd",
+            "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+            "text": "Hausgeschichte und Familie",
+            "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--clawdd--person-bbb932ed"
+    },
+    "genealogy": {
+      "worldPersonId": "person--clawdd--person-bbb932ed",
+      "houseId": "house-clawdd",
+      "houseName": "Haus Clawdd",
+      "birth": "1723",
+      "death": "",
+      "status": "alive"
+    },
+    "archived": false
+  }
+}

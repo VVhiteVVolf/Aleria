@@ -36,7 +36,7 @@ test('hidden skill challenges are immutable audit mechanics before resolution', 
     commentSegments: [{ skillChallenge: { id: 'challenge-1', difficulty: 14 } }]
   }), true);
   assert.equal(narrativeCommentInternals.containsImmutableAuditMechanics({
-    commentSegments: [{ text: 'Nur erzÃ¤hlerischer Text.' }]
+    commentSegments: [{ text: 'Nur erzählerischer Text.' }]
   }), false);
 });
 
@@ -110,4 +110,147 @@ test('a committed scene comment restores its start date after reload without a m
   }
   const restored = browser.AleriaSceneDateDefaults.resolve({ page: {}, threadId: 'scene' }, [JSON.parse(JSON.stringify(saved))]);
   assert.deepEqual({ ...restored }, date);
+});
+
+const transitionSource = 'arrival-fixture::session:source';
+const transitionTarget = 'arrival-fixture::session:target';
+const sceneDate = (day, month = 3, year = 1740) => ({ year, month, day });
+
+function timedScene(entryId, { start, seconds, orderKey = 1, anchorDay = 1, calendarDay = 1 } = {}) {
+  return {
+    entryId, orderKey, serverCommitted: true, mechanicalAudit: true,
+    sceneStartDateAleria: start,
+    sceneTimeEvent: { anchorDay, anchorSeconds: seconds, calendarDay, segmentBreak: false }
+  };
+}
+
+async function moveBetweenTestScenes(db, { metadata = {}, transition = {}, entryIds = [transitionSource, transitionTarget] } = {}) {
+  const result = await commitNarrativeCommentOperation({
+    auth: { uid: 'transition-player', token: {} },
+    data: {
+      entryIds, text: 'Die Reisenden erreichen den nächsten Raum.', narrator: true,
+      metadata: {
+        ...metadata,
+        sceneTransition: {
+          transitionId: 'clock-handoff', source: { threadId: transitionSource }, target: { threadId: transitionTarget },
+          characters: [], ...transition
+        }
+      }
+    }
+  }, { database: db, now: 20 });
+  assert.equal(result.ids.length, 2);
+  const receipts = result.ids.map(id => db.data.get(`comments/${id}`));
+  return { result, departure: receipts.find(row => row.entryId === transitionSource),
+    arrival: receipts.find(row => row.entryId === transitionTarget) };
+}
+
+test('scene transition preserves the source and initializes only the target at the committed clock after midnight', async () => {
+  const previous = {
+    'comments/source-start': timedScene(transitionSource, { start: sceneDate(36, 13), seconds: 86398, anchorDay: 4, orderKey: 40 }),
+    'comments/source-contribution': { entryId: transitionSource, serverCommitted: true, orderKey: 41,
+      commentMode: 'character', text: 'Diese Handlung dauert fünf Sekunden.' },
+    'comments/target-legacy': { entryId: transitionTarget, orderKey: 80, text: 'Älterer, undatierter Beitrag.' },
+    [`comment_turns/${transitionSource}`]: { current: 'erdi', preserved: true },
+    [`comment_turns/${transitionTarget}`]: { current: 'patrick', preserved: true },
+    'characters/unrelated': { name: 'Nebenfigur', combatProfile: { hitPoints: { current: 7 } } }
+  };
+  const db = database(previous);
+  const { result, departure, arrival } = await moveBetweenTestScenes(db, {
+    // The target may be first in the request, and the proposed order may be stale.
+    entryIds: [transitionTarget, transitionSource], metadata: { orderKey: 2 }
+  });
+  const currentDate = sceneDate(1, 1, 1741);
+  assert.deepEqual(arrival.sceneTransition.arrivalTime,
+    { anchorDay: 1, anchorSeconds: 3, calendarDay: 1, calendarDate: currentDate });
+  assert.deepEqual(arrival.sceneStartDateAleria, currentDate);
+  assert.equal(arrival.commentMode, 'scene-transition');
+  assert.equal(arrival.commentKind, 'scene-transition-event');
+  assert.equal(arrival.sceneTimeEvent, null);
+  assert.equal(arrival.mechanicalAudit, false);
+  assert.equal(departure.sceneTransition.arrivalTime, undefined);
+  assert.equal(departure.sceneStartDateAleria, null);
+  assert.equal(departure.sceneTimeEvent, null);
+  assert.equal(departure.orderKey, 42);
+  assert.equal(arrival.orderKey, 81);
+  assert.deepEqual(result.profileUpdates, []);
+  assert.deepEqual(result.mechanics.criticalLifecycle, []);
+  assert.deepEqual([...db.data].filter(([key]) => Object.hasOwn(previous, key)), Object.entries(previous));
+  assert.equal(db.data.size, Object.keys(previous).length + 2);
+});
+
+test('a later absolute source date advances a timed target even when its hour is earlier', async () => {
+  const db = database({
+    'comments/source-start': timedScene(transitionSource, { start: sceneDate(11), seconds: 8 * 3600 }),
+    'comments/target-start': timedScene(transitionTarget, { start: sceneDate(10), seconds: 19 * 3600 })
+  });
+  const { arrival } = await moveBetweenTestScenes(db);
+  assert.deepEqual(arrival.sceneTransition.arrivalTime,
+    { anchorDay: 2, anchorSeconds: 8 * 3600, calendarDay: 2, calendarDate: sceneDate(11) });
+  assert.deepEqual(arrival.sceneStartDateAleria, sceneDate(10));
+});
+
+test('a legacy scene clock visible before server commitment flags still carries over', async () => {
+  const date = sceneDate(10);
+  const db = database({
+    'comments/old-narration': { entryId: transitionSource, ts: { seconds: 4 }, narrator: true, text: 'Es vergehen fünf Sekunden.' },
+    'comments/old-time-marker': { entryId: transitionSource, ts: { seconds: 3 }, commentMode: 'scene-time',
+      sceneStartDateAleria: date, sceneTimeEvent: { anchorDay: 1, anchorSeconds: 30, calendarDay: 1 } }
+  });
+  const { arrival, departure } = await moveBetweenTestScenes(db);
+  assert.deepEqual(arrival.sceneTransition.arrivalTime,
+    { anchorDay: 1, anchorSeconds: 35, calendarDay: 1, calendarDate: date });
+  assert.deepEqual(arrival.sceneStartDateAleria, date);
+  assert.equal(departure.orderKey, 4001);
+});
+
+test('a transition into a later timed target does not rewind its clock', async () => {
+  const later = timedScene(transitionTarget, { start: sceneDate(11), seconds: 8 * 3600 });
+  const db = database({
+    'comments/source-start': timedScene(transitionSource, { start: sceneDate(10), seconds: 19 * 3600 }),
+    'comments/target-start': later
+  });
+  const { arrival } = await moveBetweenTestScenes(db);
+  assert.equal(arrival.sceneTransition.arrivalTime, undefined);
+  assert.equal(arrival.sceneStartDateAleria, null);
+  assert.deepEqual(db.data.get('comments/target-start'), later);
+});
+
+test('scene transitions ignore proposed arrival, generic time and start date fields', async () => {
+  const forgedDate = sceneDate(1, 1, 9500);
+  const db = database({});
+  const { departure, arrival } = await moveBetweenTestScenes(db, {
+    transition: { arrivalTime: { anchorDay: 80, anchorSeconds: 25, calendarDay: 50, calendarDate: forgedDate } },
+    metadata: { sceneTimeEvent: { anchorDay: -1, anchorSeconds: 25 }, sceneStartDateAleria: forgedDate }
+  });
+  for (const receipt of [departure, arrival]) {
+    assert.equal(receipt.sceneTransition.arrivalTime, undefined);
+    assert.equal(receipt.sceneTimeEvent, null);
+    assert.equal(receipt.sceneStartDateAleria, null);
+    assert.equal(receipt.mechanicalAudit, false);
+  }
+  assert.equal(db.data.size, 2);
+});
+
+test('the last timed regular page supplies the departure clock, including midnight on a still empty page', async () => {
+  const start = sceneDate(10);
+  const midnight = sceneDate(11);
+  const turns = {
+    current: 'erdi', commentPageBundles: { schema: 'aleria.comment-page-bundles', version: 2, revision: 1, pages: [],
+      regularPages: [{ id: 'later-page', title: 'Neuer Tag', after: { id: 'source-before', order: 2, time: 0, stable: true },
+        time: { calendarDate: midnight, seconds: 0 } }] }
+  };
+  const db = database({
+    'comments/source-before': { entryId: transitionSource, orderKey: 2, serverCommitted: true,
+      commentMode: 'character', text: 'Der letzte Beitrag der alten Seite.' },
+    [`comment_turns/${transitionSource}`]: turns
+  });
+  const { departure, arrival } = await moveBetweenTestScenes(db, {
+    metadata: { sceneTransitionDateDefaults: { source: start, target: null } }
+  });
+  assert.deepEqual(arrival.sceneTransition.arrivalTime,
+    { anchorDay: 1, anchorSeconds: 0, calendarDay: 1, calendarDate: midnight });
+  assert.deepEqual(arrival.sceneStartDateAleria, midnight);
+  assert.equal(departure.sceneTransition.arrivalTime, undefined);
+  assert.deepEqual(db.data.get(`comment_turns/${transitionSource}`), turns);
+  assert.equal(db.data.has(`comment_turns/${transitionTarget}`), false);
 });

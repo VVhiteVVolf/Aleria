@@ -55,6 +55,7 @@ function renderFamilyCard(entry, showPaths) {
   const emblem = record.emblem || record.family?.document?.emblem || record.family?.houses?.[0]?.emblem || PORTRAIT_PLACEHOLDERS.crest;
   const people = Number(record.personCount ?? record.family?.persons?.length ?? 0);
   const lieges = profile.liegeHouses?.map(house => house.name).filter(Boolean) || [];
+  const formerSeat = record.family?.extensions?.historicalStatus === 'outcast' && !record.houseProfile?.seat;
   if (!lieges.length && profile.liegeHouseName) lieges.push(profile.liegeHouseName);
   return `<article class="registry-house-card">
     <a class="registry-house-link" href="${esc(createFamilyViewLink(record.id))}">
@@ -62,7 +63,7 @@ function renderFamilyCard(entry, showPaths) {
       <span class="registry-house-arrow" aria-hidden="true">↗</span>
     </a>
     <dl class="registry-house-details">
-      ${profile.seat ? `<div><dt>Sitz</dt><dd>${esc(profile.seat)}</dd></div>` : ''}
+      ${profile.seat ? `<div><dt>${formerSeat ? 'Ehemaliger Sitz' : 'Sitz'}</dt><dd>${esc(profile.seat)}</dd></div>` : ''}
       ${lieges.length ? `<div><dt>Untersteht</dt><dd>${esc(lieges.join(' · '))}</dd></div>` : ''}
     </dl>
     ${showPaths ? `<div class="registry-house-paths">${entry.placements.map(({ node }) => `<button type="button" ${action('select-region', node.key)} title="Gebiet öffnen">${esc(node.path.join(' › '))}</button>`).join('')}</div>` : ''}

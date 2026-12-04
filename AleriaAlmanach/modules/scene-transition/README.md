@@ -7,7 +7,9 @@ Szenen sind Ziele; bestehende Threadkennungen bleiben erhalten. Bereich, Modul
 und Seite sind reine Navigationsmetadaten und werden nicht in Belege kopiert.
 
 `scene-transition-target-picker.js` projiziert diesen Katalog auf dasselbe
-`buildArchiveHierarchyModel()` wie der Almanach. Damit folgen auch Wohntrakte,
+`buildArchiveHierarchyModel()` wie der Almanach. Die Reiter Spielbereich und
+Völker verwenden denselben Zielkatalog und dieselben Szenenschlüssel.
+Damit folgen auch Wohntrakte,
 Flügel und Gemächer automatisch Verschiebungen oder Umbenennungen. Ordner lassen
 sich per Tastatur aufklappen. Die Suche berücksichtigt sämtliche Pfadteile,
 Modul- und Szenennamen; nach dem Leeren stellt sie die vorherige Ordneransicht
@@ -18,6 +20,13 @@ keinen zusätzlichen globalen Auswahlzustand.
 `scene-transition-events.js` besitzt die delegierten Dialogaktionen, Vorschau
 und Speicherung. Reiseart und Figuren sind kompakt aufklappbar. Die Speicherung
 erhält den bestehenden gemeinsamen Vorgang für Quell- und Zielszene.
+
+Die Zeit der Ankunft wird beim Speichern aus der aktuellen Zeitlinie der
+Quellszene berechnet. Dabei zählen auch Zeitvorgaben regulärer Kommentarseiten
+und Mitternachtswechsel. Der Zielbeitrag speichert die Ankunft mit Uhrzeit und
+bekanntem Aleria-Datum. Eine bereits spätere Zielzeit bleibt bestehen. Die
+Ankunft ist ein Zeitanker ab diesem Beitrag und löst keinen neuen Erholungstag
+aus. Für lokale Beiträge wird dieselbe Berechnung verwendet.
 
 `styles/scene-transition.css` kapselt beide Darstellungen. Ereigniskarten sind
 nicht schrumpfende Flexelemente: `.comments-scroll` ist eine Flexspalte und

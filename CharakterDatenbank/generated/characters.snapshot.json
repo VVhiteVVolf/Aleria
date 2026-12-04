@@ -6,6 +6,9 @@
     "Charakter Archiv Exporte/15ml9RhSvJPXof7z4qY3-tierbegleiter-2026-10-11.json",
     "Charakter Archiv Exporte/27fN2uvUpVVNICNc4vQU-tierbegleiter-2026-10-11.json",
     "Charakter Archiv Exporte/93PwKnPytHr0sOc9mNHi-tierbegleiter-2026-10-11.json",
+    "Charakter Archiv Exporte/Amtsprofile 2026-12-04/angharad-aelgorn.json",
+    "Charakter Archiv Exporte/Amtsprofile 2026-12-04/gwenydd-anghof.json",
+    "Charakter Archiv Exporte/Amtsprofile 2026-12-04/urien-caelrith.json",
     "Charakter Archiv Exporte/Avatarsets-20261128/caer-ysgellfor/abaelen.json",
     "Charakter Archiv Exporte/Avatarsets-20261128/caer-ysgellfor/abaelor.json",
     "Charakter Archiv Exporte/Avatarsets-20261128/caer-ysgellfor/brenor.json",
@@ -824,6 +827,22 @@
     "Charakter Archiv Exporte/Chamois/saithan-chamois.json",
     "Charakter Archiv Exporte/Chamois/uffyrena-chamois.json",
     "Charakter Archiv Exporte/Chamois/uwchyr-chamois.json",
+    "Charakter Archiv Exporte/Clawdd/anwen-clawdd.json",
+    "Charakter Archiv Exporte/Clawdd/arianwen-clawdd.json",
+    "Charakter Archiv Exporte/Clawdd/cadell-clawdd.json",
+    "Charakter Archiv Exporte/Clawdd/cynan-clawdd.json",
+    "Charakter Archiv Exporte/Clawdd/eleri-clawdd.json",
+    "Charakter Archiv Exporte/Clawdd/elinor-clawdd.json",
+    "Charakter Archiv Exporte/Clawdd/geraint-clawdd.json",
+    "Charakter Archiv Exporte/Clawdd/goronvy-clawdd.json",
+    "Charakter Archiv Exporte/Clawdd/hywel-clawdd.json",
+    "Charakter Archiv Exporte/Clawdd/idwal-clawdd.json",
+    "Charakter Archiv Exporte/Clawdd/madog-clawdd.json",
+    "Charakter Archiv Exporte/Clawdd/mairwen-clawdd.json",
+    "Charakter Archiv Exporte/Clawdd/meurig-clawdd.json",
+    "Charakter Archiv Exporte/Clawdd/nerys-clawdd.json",
+    "Charakter Archiv Exporte/Clawdd/rhodri-clawdd.json",
+    "Charakter Archiv Exporte/Clawdd/rhun-clawdd.json",
     "Charakter Archiv Exporte/E8HXkgi2kdkXaqkxrnRo-tierbegleiter-2026-10-11.json",
     "Charakter Archiv Exporte/Familien/2026-11-22 Wyrm/aelwyd-wyrm.json",
     "Charakter Archiv Exporte/Familien/2026-11-22 Wyrm/anouk-rosenblueht.json",
@@ -1298,7 +1317,7 @@
     "Charakter Archiv Exporte/zitteraale-schlickzahn-2026-10-21.json",
     "Charakter Archiv Exporte/zitteraale-schwarzer-zitteraal-2026-10-21.json"
   ],
-  "sourceExportedAt": "2026-12-02T03:37:33.000Z",
+  "sourceExportedAt": "2026-12-04T20:00:00Z",
   "characters": [
     {
       "id": "kCmUm4WvMZDYetqrSWQ0",
@@ -360236,6 +360255,2918 @@
         },
         "authoredFeature": "selfaen-schmiede"
       }
+    },
+    {
+      "id": "person--clawdd--person-757923a1",
+      "name": "Rhodri Clawdd",
+      "title": "Ritterherr",
+      "gender": "male",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/rhodri-clawdd.jpeg",
+      "bio": "Rhodri ist Ritterherr des Hauses Clawdd. Sein Sohn Madog und sein Enkel Cadell gehören der im Stammbaum weitergeführten Hauptlinie an.",
+      "age": 74,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Rhodri Clawdd",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Rhodri Clawdd"
+          },
+          {
+            "label": "Familie",
+            "value": "Haus Clawdd"
+          },
+          {
+            "label": "Geburtsjahr",
+            "value": "1666"
+          },
+          {
+            "label": "Einordnung",
+            "value": "Ritterherr"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/rhodri-clawdd.jpeg",
+          "biographyTitle": "Ritterherr",
+          "biographyText": "Rhodri ist Ritterherr des Hauses Clawdd. Sein Sohn Madog und sein Enkel Cadell gehören der im Stammbaum weitergeführten Hauptlinie an.",
+          "documentsTitle": "Haus und Stammbaum",
+          "documents": [
+            {
+              "title": "Personenkarte im Stammbaum",
+              "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+              "text": "Überlieferte Familienbeziehungen",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-757923a1"
+            },
+            {
+              "title": "Haus Clawdd",
+              "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+              "text": "Hausgeschichte und Familie",
+              "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--clawdd--person-757923a1"
+      },
+      "genealogy": {
+        "worldPersonId": "person--clawdd--person-757923a1",
+        "houseId": "house-clawdd",
+        "houseName": "Haus Clawdd",
+        "birth": "1666",
+        "death": "",
+        "status": "alive",
+        "sex": "male",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-clawdd",
+            "personId": "person-757923a1",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-04T19:02:42Z",
+            "lastSyncedAt": "2026-12-04T19:02:42Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-757923a1",
+            "fingerprint": "{\"name\":\"Rhodri Clawdd\",\"title\":\"Ritterherr\",\"birth\":\"1666\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/rhodri-clawdd.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"clawdd-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--clawdd--clawdd-gruender\",\"name\":\"Unbekannter Gründer\"},{\"personId\":\"clawdd-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--clawdd--clawdd-gruenderin\",\"name\":\"Unbekannte Gründerin\"}],\"partners\":[{\"personId\":\"person-7b8fb7ea\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-7b8fb7ea\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"person-605e4821\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-605e4821\",\"name\":\"Madog Clawdd\"},{\"personId\":\"person-7e00e3f6\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-7e00e3f6\",\"name\":\"Arianwen Clawdd\"}]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "clawdd-gruender",
+              "type": "claimed",
+              "legitimacy": "unknown",
+              "certainty": "probable",
+              "worldPersonId": "person--clawdd--clawdd-gruender",
+              "name": "Unbekannter Gründer"
+            },
+            {
+              "personId": "clawdd-gruenderin",
+              "type": "claimed",
+              "legitimacy": "unknown",
+              "certainty": "probable",
+              "worldPersonId": "person--clawdd--clawdd-gruenderin",
+              "name": "Unbekannte Gründerin"
+            }
+          ],
+          "partners": [
+            {
+              "personId": "person-7b8fb7ea",
+              "type": "marriage",
+              "status": "active",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-7b8fb7ea",
+              "name": "Unbekannte Ehefrau"
+            }
+          ],
+          "children": [
+            {
+              "personId": "person-605e4821",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-605e4821",
+              "name": "Madog Clawdd"
+            },
+            {
+              "personId": "person-7e00e3f6",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-7e00e3f6",
+              "name": "Arianwen Clawdd"
+            }
+          ]
+        }
+      },
+      "archived": false,
+      "aliases": [],
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "localRecord": {
+        "recordId": "character--person--clawdd--person-757923a1",
+        "path": "records/familien/haus-clawdd/rhodri-clawdd--person--clawdd--person-757923a1/character.json",
+        "schemaVersion": 1,
+        "contentHash": "7c4a2d62eafe6434c9dd5af4ada4b3c356061970546f38ba5620b6c0d2f2f274",
+        "firestoreDocumentIds": [
+          "person--clawdd--person-757923a1"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-clawdd",
+            "label": "Haus Clawdd"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-clawdd",
+              "familyTitle": "Haus Clawdd",
+              "personId": "person-757923a1",
+              "worldPersonId": "person--clawdd--person-757923a1",
+              "houseId": "house-clawdd",
+              "houseName": "Clawdd",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-757923a1",
+              "fingerprint": "{\"name\":\"Rhodri Clawdd\",\"title\":\"Ritterherr\",\"birth\":\"1666\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/rhodri-clawdd.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"clawdd-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--clawdd--clawdd-gruender\",\"name\":\"Unbekannter Gründer\"},{\"personId\":\"clawdd-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--clawdd--clawdd-gruenderin\",\"name\":\"Unbekannte Gründerin\"}],\"partners\":[{\"personId\":\"person-7b8fb7ea\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-7b8fb7ea\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"person-605e4821\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-605e4821\",\"name\":\"Madog Clawdd\"},{\"personId\":\"person-7e00e3f6\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-7e00e3f6\",\"name\":\"Arianwen Clawdd\"}]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": []
+        },
+        "authoredFeature": "haus-clawdd"
+      }
+    },
+    {
+      "id": "person--clawdd--person-01c63d0e",
+      "name": "Meurig Clawdd",
+      "title": "Hauptmann von Llysfael",
+      "gender": "male",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/meurig-clawdd.jpeg",
+      "bio": "Meurig ist Hauptmann der Bauernsiedlung Llysfael, aus der das Haus Clawdd stammt. Goronvy ist sein Sohn und Rhun sein Enkel.",
+      "age": 72,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Meurig Clawdd",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Meurig Clawdd"
+          },
+          {
+            "label": "Familie",
+            "value": "Haus Clawdd"
+          },
+          {
+            "label": "Geburtsjahr",
+            "value": "1668"
+          },
+          {
+            "label": "Einordnung",
+            "value": "Hauptmann von Llysfael"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/meurig-clawdd.jpeg",
+          "biographyTitle": "Hauptmann von Llysfael",
+          "biographyText": "Meurig ist Hauptmann der Bauernsiedlung Llysfael, aus der das Haus Clawdd stammt. Goronvy ist sein Sohn und Rhun sein Enkel.",
+          "documentsTitle": "Haus und Stammbaum",
+          "documents": [
+            {
+              "title": "Personenkarte im Stammbaum",
+              "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+              "text": "Überlieferte Familienbeziehungen",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-01c63d0e"
+            },
+            {
+              "title": "Haus Clawdd",
+              "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+              "text": "Hausgeschichte und Familie",
+              "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--clawdd--person-01c63d0e"
+      },
+      "genealogy": {
+        "worldPersonId": "person--clawdd--person-01c63d0e",
+        "houseId": "house-clawdd",
+        "houseName": "Haus Clawdd",
+        "birth": "1668",
+        "death": "",
+        "status": "alive",
+        "sex": "male",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-clawdd",
+            "personId": "person-01c63d0e",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-04T19:02:42Z",
+            "lastSyncedAt": "2026-12-04T19:02:42Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-01c63d0e",
+            "fingerprint": "{\"name\":\"Meurig Clawdd\",\"title\":\"Hauptmann von Llysfael\",\"birth\":\"1668\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/meurig-clawdd.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"clawdd-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--clawdd--clawdd-gruender\",\"name\":\"Unbekannter Gründer\"},{\"personId\":\"clawdd-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--clawdd--clawdd-gruenderin\",\"name\":\"Unbekannte Gründerin\"}],\"partners\":[{\"personId\":\"person-afaa22cb\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-afaa22cb\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"person-af749a73\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-af749a73\",\"name\":\"Goronvy Clawdd\"},{\"personId\":\"person-293d0591\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-293d0591\",\"name\":\"Eleri Clawdd\"}]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "clawdd-gruender",
+              "type": "claimed",
+              "legitimacy": "unknown",
+              "certainty": "probable",
+              "worldPersonId": "person--clawdd--clawdd-gruender",
+              "name": "Unbekannter Gründer"
+            },
+            {
+              "personId": "clawdd-gruenderin",
+              "type": "claimed",
+              "legitimacy": "unknown",
+              "certainty": "probable",
+              "worldPersonId": "person--clawdd--clawdd-gruenderin",
+              "name": "Unbekannte Gründerin"
+            }
+          ],
+          "partners": [
+            {
+              "personId": "person-afaa22cb",
+              "type": "marriage",
+              "status": "active",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-afaa22cb",
+              "name": "Unbekannte Ehefrau"
+            }
+          ],
+          "children": [
+            {
+              "personId": "person-af749a73",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-af749a73",
+              "name": "Goronvy Clawdd"
+            },
+            {
+              "personId": "person-293d0591",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-293d0591",
+              "name": "Eleri Clawdd"
+            }
+          ]
+        }
+      },
+      "archived": false,
+      "aliases": [],
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "localRecord": {
+        "recordId": "character--person--clawdd--person-01c63d0e",
+        "path": "records/familien/haus-clawdd/meurig-clawdd--person--clawdd--person-01c63d0e/character.json",
+        "schemaVersion": 1,
+        "contentHash": "c3e4b632c0c3a2b022b852555091a59209ee359d38bc5c63c55ef52f52e69006",
+        "firestoreDocumentIds": [
+          "person--clawdd--person-01c63d0e"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-clawdd",
+            "label": "Haus Clawdd"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-clawdd",
+              "familyTitle": "Haus Clawdd",
+              "personId": "person-01c63d0e",
+              "worldPersonId": "person--clawdd--person-01c63d0e",
+              "houseId": "house-clawdd",
+              "houseName": "Clawdd",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-01c63d0e",
+              "fingerprint": "{\"name\":\"Meurig Clawdd\",\"title\":\"Hauptmann von Llysfael\",\"birth\":\"1668\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/meurig-clawdd.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"clawdd-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--clawdd--clawdd-gruender\",\"name\":\"Unbekannter Gründer\"},{\"personId\":\"clawdd-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--clawdd--clawdd-gruenderin\",\"name\":\"Unbekannte Gründerin\"}],\"partners\":[{\"personId\":\"person-afaa22cb\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-afaa22cb\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"person-af749a73\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-af749a73\",\"name\":\"Goronvy Clawdd\"},{\"personId\":\"person-293d0591\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-293d0591\",\"name\":\"Eleri Clawdd\"}]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": []
+        },
+        "authoredFeature": "haus-clawdd"
+      }
+    },
+    {
+      "id": "person--clawdd--person-a569353f",
+      "name": "Cynan Clawdd",
+      "title": "Hauptmann von Craithllyn?",
+      "gender": "male",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/cynan-clawdd.jpeg",
+      "bio": "Die Familienakte nennt Cynan als möglichen Hauptmann der Bergbausiedlung Craithllyn. Die Amtszuordnung ist offen. Hywel ist sein Sohn, Geraint sein Enkel.",
+      "age": 69,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Cynan Clawdd",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Cynan Clawdd"
+          },
+          {
+            "label": "Familie",
+            "value": "Haus Clawdd"
+          },
+          {
+            "label": "Geburtsjahr",
+            "value": "1671"
+          },
+          {
+            "label": "Einordnung",
+            "value": "Hauptmann von Craithllyn?"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/cynan-clawdd.jpeg",
+          "biographyTitle": "Hauptmann von Craithllyn?",
+          "biographyText": "Die Familienakte nennt Cynan als möglichen Hauptmann der Bergbausiedlung Craithllyn. Die Amtszuordnung ist offen. Hywel ist sein Sohn, Geraint sein Enkel.",
+          "documentsTitle": "Haus und Stammbaum",
+          "documents": [
+            {
+              "title": "Personenkarte im Stammbaum",
+              "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+              "text": "Überlieferte Familienbeziehungen",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-a569353f"
+            },
+            {
+              "title": "Haus Clawdd",
+              "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+              "text": "Hausgeschichte und Familie",
+              "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--clawdd--person-a569353f"
+      },
+      "genealogy": {
+        "worldPersonId": "person--clawdd--person-a569353f",
+        "houseId": "house-clawdd",
+        "houseName": "Haus Clawdd",
+        "birth": "1671",
+        "death": "",
+        "status": "alive",
+        "sex": "male",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-clawdd",
+            "personId": "person-a569353f",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-04T19:02:42Z",
+            "lastSyncedAt": "2026-12-04T19:02:42Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-a569353f",
+            "fingerprint": "{\"name\":\"Cynan Clawdd\",\"title\":\"Hauptmann von Craithllyn?\",\"birth\":\"1671\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/cynan-clawdd.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"clawdd-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--clawdd--clawdd-gruender\",\"name\":\"Unbekannter Gründer\"},{\"personId\":\"clawdd-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--clawdd--clawdd-gruenderin\",\"name\":\"Unbekannte Gründerin\"}],\"partners\":[{\"personId\":\"person-ed5ea070\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-ed5ea070\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"person-77bbf0c2\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-77bbf0c2\",\"name\":\"Hywel Clawdd\"},{\"personId\":\"person-ef08df34\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-ef08df34\",\"name\":\"Mairwen Clawdd\"}]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "clawdd-gruender",
+              "type": "claimed",
+              "legitimacy": "unknown",
+              "certainty": "probable",
+              "worldPersonId": "person--clawdd--clawdd-gruender",
+              "name": "Unbekannter Gründer"
+            },
+            {
+              "personId": "clawdd-gruenderin",
+              "type": "claimed",
+              "legitimacy": "unknown",
+              "certainty": "probable",
+              "worldPersonId": "person--clawdd--clawdd-gruenderin",
+              "name": "Unbekannte Gründerin"
+            }
+          ],
+          "partners": [
+            {
+              "personId": "person-ed5ea070",
+              "type": "marriage",
+              "status": "active",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-ed5ea070",
+              "name": "Unbekannte Ehefrau"
+            }
+          ],
+          "children": [
+            {
+              "personId": "person-77bbf0c2",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-77bbf0c2",
+              "name": "Hywel Clawdd"
+            },
+            {
+              "personId": "person-ef08df34",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-ef08df34",
+              "name": "Mairwen Clawdd"
+            }
+          ]
+        }
+      },
+      "archived": false,
+      "aliases": [],
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "localRecord": {
+        "recordId": "character--person--clawdd--person-a569353f",
+        "path": "records/familien/haus-clawdd/cynan-clawdd--person--clawdd--person-a569353f/character.json",
+        "schemaVersion": 1,
+        "contentHash": "a5da0720f986d6d7c603af83d8e1f6140f0d1195a99b3a91cabb392f512f28e3",
+        "firestoreDocumentIds": [
+          "person--clawdd--person-a569353f"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-clawdd",
+            "label": "Haus Clawdd"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-clawdd",
+              "familyTitle": "Haus Clawdd",
+              "personId": "person-a569353f",
+              "worldPersonId": "person--clawdd--person-a569353f",
+              "houseId": "house-clawdd",
+              "houseName": "Clawdd",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-a569353f",
+              "fingerprint": "{\"name\":\"Cynan Clawdd\",\"title\":\"Hauptmann von Craithllyn?\",\"birth\":\"1671\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/cynan-clawdd.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"clawdd-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--clawdd--clawdd-gruender\",\"name\":\"Unbekannter Gründer\"},{\"personId\":\"clawdd-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--clawdd--clawdd-gruenderin\",\"name\":\"Unbekannte Gründerin\"}],\"partners\":[{\"personId\":\"person-ed5ea070\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-ed5ea070\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"person-77bbf0c2\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-77bbf0c2\",\"name\":\"Hywel Clawdd\"},{\"personId\":\"person-ef08df34\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-ef08df34\",\"name\":\"Mairwen Clawdd\"}]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": []
+        },
+        "authoredFeature": "haus-clawdd"
+      }
+    },
+    {
+      "id": "person--clawdd--person-605e4821",
+      "name": "Madog Clawdd",
+      "title": "Ritter",
+      "gender": "male",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/madog-clawdd.jpeg",
+      "bio": "Madog ist Ritter und Sohn des Ritterherrn Rhodri. Sein Sohn Cadell gehörte ebenfalls dem Ritterstand an.",
+      "age": 54,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Madog Clawdd",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Madog Clawdd"
+          },
+          {
+            "label": "Familie",
+            "value": "Haus Clawdd"
+          },
+          {
+            "label": "Geburtsjahr",
+            "value": "1686"
+          },
+          {
+            "label": "Einordnung",
+            "value": "Ritter"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/madog-clawdd.jpeg",
+          "biographyTitle": "Ritter",
+          "biographyText": "Madog ist Ritter und Sohn des Ritterherrn Rhodri. Sein Sohn Cadell gehörte ebenfalls dem Ritterstand an.",
+          "documentsTitle": "Haus und Stammbaum",
+          "documents": [
+            {
+              "title": "Personenkarte im Stammbaum",
+              "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+              "text": "Überlieferte Familienbeziehungen",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-605e4821"
+            },
+            {
+              "title": "Haus Clawdd",
+              "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+              "text": "Hausgeschichte und Familie",
+              "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--clawdd--person-605e4821"
+      },
+      "genealogy": {
+        "worldPersonId": "person--clawdd--person-605e4821",
+        "houseId": "house-clawdd",
+        "houseName": "Haus Clawdd",
+        "birth": "1686",
+        "death": "",
+        "status": "alive",
+        "sex": "male",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-clawdd",
+            "personId": "person-605e4821",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-04T19:02:42Z",
+            "lastSyncedAt": "2026-12-04T19:02:42Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-605e4821",
+            "fingerprint": "{\"name\":\"Madog Clawdd\",\"title\":\"Ritter\",\"birth\":\"1686\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/madog-clawdd.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-757923a1\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-757923a1\",\"name\":\"Rhodri Clawdd\"},{\"personId\":\"person-7b8fb7ea\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-7b8fb7ea\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"person-4ac70b76\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-4ac70b76\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"person-c1f3fd6a\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-c1f3fd6a\",\"name\":\"Cadell Clawdd\"},{\"personId\":\"person-a4d05d31\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-a4d05d31\",\"name\":\"Nerys Clawdd\"}]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "person-757923a1",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-757923a1",
+              "name": "Rhodri Clawdd"
+            },
+            {
+              "personId": "person-7b8fb7ea",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-7b8fb7ea",
+              "name": "Unbekannte Ehefrau"
+            }
+          ],
+          "partners": [
+            {
+              "personId": "person-4ac70b76",
+              "type": "marriage",
+              "status": "active",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-4ac70b76",
+              "name": "Unbekannte Ehefrau"
+            }
+          ],
+          "children": [
+            {
+              "personId": "person-c1f3fd6a",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-c1f3fd6a",
+              "name": "Cadell Clawdd"
+            },
+            {
+              "personId": "person-a4d05d31",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-a4d05d31",
+              "name": "Nerys Clawdd"
+            }
+          ]
+        }
+      },
+      "archived": false,
+      "aliases": [],
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "localRecord": {
+        "recordId": "character--person--clawdd--person-605e4821",
+        "path": "records/familien/haus-clawdd/madog-clawdd--person--clawdd--person-605e4821/character.json",
+        "schemaVersion": 1,
+        "contentHash": "10d4fa3ebdda7b09900bf4c21221290ae5beaa80a8f9d565f1354ac74c5d20f5",
+        "firestoreDocumentIds": [
+          "person--clawdd--person-605e4821"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-clawdd",
+            "label": "Haus Clawdd"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-clawdd",
+              "familyTitle": "Haus Clawdd",
+              "personId": "person-605e4821",
+              "worldPersonId": "person--clawdd--person-605e4821",
+              "houseId": "house-clawdd",
+              "houseName": "Clawdd",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-605e4821",
+              "fingerprint": "{\"name\":\"Madog Clawdd\",\"title\":\"Ritter\",\"birth\":\"1686\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/madog-clawdd.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-757923a1\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-757923a1\",\"name\":\"Rhodri Clawdd\"},{\"personId\":\"person-7b8fb7ea\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-7b8fb7ea\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"person-4ac70b76\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-4ac70b76\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"person-c1f3fd6a\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-c1f3fd6a\",\"name\":\"Cadell Clawdd\"},{\"personId\":\"person-a4d05d31\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-a4d05d31\",\"name\":\"Nerys Clawdd\"}]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": []
+        },
+        "authoredFeature": "haus-clawdd"
+      }
+    },
+    {
+      "id": "person--clawdd--person-af749a73",
+      "name": "Goronvy Clawdd",
+      "title": "Ritter",
+      "gender": "male",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/goronvy-clawdd.jpeg",
+      "bio": "Goronvy ist Ritter, Sohn des Hauptmanns Meurig und Vater des Ritters Rhun.",
+      "age": 50,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Goronvy Clawdd",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Goronvy Clawdd"
+          },
+          {
+            "label": "Familie",
+            "value": "Haus Clawdd"
+          },
+          {
+            "label": "Geburtsjahr",
+            "value": "1690"
+          },
+          {
+            "label": "Einordnung",
+            "value": "Ritter"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/goronvy-clawdd.jpeg",
+          "biographyTitle": "Ritter",
+          "biographyText": "Goronvy ist Ritter, Sohn des Hauptmanns Meurig und Vater des Ritters Rhun.",
+          "documentsTitle": "Haus und Stammbaum",
+          "documents": [
+            {
+              "title": "Personenkarte im Stammbaum",
+              "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+              "text": "Überlieferte Familienbeziehungen",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-af749a73"
+            },
+            {
+              "title": "Haus Clawdd",
+              "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+              "text": "Hausgeschichte und Familie",
+              "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--clawdd--person-af749a73"
+      },
+      "genealogy": {
+        "worldPersonId": "person--clawdd--person-af749a73",
+        "houseId": "house-clawdd",
+        "houseName": "Haus Clawdd",
+        "birth": "1690",
+        "death": "",
+        "status": "alive",
+        "sex": "male",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-clawdd",
+            "personId": "person-af749a73",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-04T19:02:42Z",
+            "lastSyncedAt": "2026-12-04T19:02:42Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-af749a73",
+            "fingerprint": "{\"name\":\"Goronvy Clawdd\",\"title\":\"Ritter\",\"birth\":\"1690\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/goronvy-clawdd.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-01c63d0e\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-01c63d0e\",\"name\":\"Meurig Clawdd\"},{\"personId\":\"person-afaa22cb\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-afaa22cb\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"person-bb96f5b1\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-bb96f5b1\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"person-fe6168a8\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-fe6168a8\",\"name\":\"Rhun Clawdd\"},{\"personId\":\"person-aedc3048\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-aedc3048\",\"name\":\"Anwen Clawdd\"}]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "person-01c63d0e",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-01c63d0e",
+              "name": "Meurig Clawdd"
+            },
+            {
+              "personId": "person-afaa22cb",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-afaa22cb",
+              "name": "Unbekannte Ehefrau"
+            }
+          ],
+          "partners": [
+            {
+              "personId": "person-bb96f5b1",
+              "type": "marriage",
+              "status": "active",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-bb96f5b1",
+              "name": "Unbekannte Ehefrau"
+            }
+          ],
+          "children": [
+            {
+              "personId": "person-fe6168a8",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-fe6168a8",
+              "name": "Rhun Clawdd"
+            },
+            {
+              "personId": "person-aedc3048",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-aedc3048",
+              "name": "Anwen Clawdd"
+            }
+          ]
+        }
+      },
+      "archived": false,
+      "aliases": [],
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "localRecord": {
+        "recordId": "character--person--clawdd--person-af749a73",
+        "path": "records/familien/haus-clawdd/goronvy-clawdd--person--clawdd--person-af749a73/character.json",
+        "schemaVersion": 1,
+        "contentHash": "89986d00275a412dc7507f89aac791324ad8ce9883c384a7755b89170b67348c",
+        "firestoreDocumentIds": [
+          "person--clawdd--person-af749a73"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-clawdd",
+            "label": "Haus Clawdd"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-clawdd",
+              "familyTitle": "Haus Clawdd",
+              "personId": "person-af749a73",
+              "worldPersonId": "person--clawdd--person-af749a73",
+              "houseId": "house-clawdd",
+              "houseName": "Clawdd",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-af749a73",
+              "fingerprint": "{\"name\":\"Goronvy Clawdd\",\"title\":\"Ritter\",\"birth\":\"1690\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/goronvy-clawdd.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-01c63d0e\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-01c63d0e\",\"name\":\"Meurig Clawdd\"},{\"personId\":\"person-afaa22cb\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-afaa22cb\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"person-bb96f5b1\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-bb96f5b1\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"person-fe6168a8\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-fe6168a8\",\"name\":\"Rhun Clawdd\"},{\"personId\":\"person-aedc3048\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-aedc3048\",\"name\":\"Anwen Clawdd\"}]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": []
+        },
+        "authoredFeature": "haus-clawdd"
+      }
+    },
+    {
+      "id": "person--clawdd--person-77bbf0c2",
+      "name": "Hywel Clawdd",
+      "title": "Ritter",
+      "gender": "male",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/hywel-clawdd.jpeg",
+      "bio": "Hywel ist Ritter und Sohn Cynans. Sein Sohn Geraint dient als Knappe.",
+      "age": 46,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Hywel Clawdd",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Hywel Clawdd"
+          },
+          {
+            "label": "Familie",
+            "value": "Haus Clawdd"
+          },
+          {
+            "label": "Geburtsjahr",
+            "value": "1694"
+          },
+          {
+            "label": "Einordnung",
+            "value": "Ritter"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/hywel-clawdd.jpeg",
+          "biographyTitle": "Ritter",
+          "biographyText": "Hywel ist Ritter und Sohn Cynans. Sein Sohn Geraint dient als Knappe.",
+          "documentsTitle": "Haus und Stammbaum",
+          "documents": [
+            {
+              "title": "Personenkarte im Stammbaum",
+              "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+              "text": "Überlieferte Familienbeziehungen",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-77bbf0c2"
+            },
+            {
+              "title": "Haus Clawdd",
+              "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+              "text": "Hausgeschichte und Familie",
+              "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--clawdd--person-77bbf0c2"
+      },
+      "genealogy": {
+        "worldPersonId": "person--clawdd--person-77bbf0c2",
+        "houseId": "house-clawdd",
+        "houseName": "Haus Clawdd",
+        "birth": "1694",
+        "death": "",
+        "status": "alive",
+        "sex": "male",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-clawdd",
+            "personId": "person-77bbf0c2",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-04T19:02:42Z",
+            "lastSyncedAt": "2026-12-04T19:02:42Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-77bbf0c2",
+            "fingerprint": "{\"name\":\"Hywel Clawdd\",\"title\":\"Ritter\",\"birth\":\"1694\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/hywel-clawdd.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-a569353f\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-a569353f\",\"name\":\"Cynan Clawdd\"},{\"personId\":\"person-ed5ea070\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-ed5ea070\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"person-5403a005\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-5403a005\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"person-bbb932ed\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-bbb932ed\",\"name\":\"Geraint Clawdd\"},{\"personId\":\"person-1c7e0f80\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-1c7e0f80\",\"name\":\"Elinor Clawdd\"}]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "person-a569353f",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-a569353f",
+              "name": "Cynan Clawdd"
+            },
+            {
+              "personId": "person-ed5ea070",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-ed5ea070",
+              "name": "Unbekannte Ehefrau"
+            }
+          ],
+          "partners": [
+            {
+              "personId": "person-5403a005",
+              "type": "marriage",
+              "status": "active",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-5403a005",
+              "name": "Unbekannte Ehefrau"
+            }
+          ],
+          "children": [
+            {
+              "personId": "person-bbb932ed",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-bbb932ed",
+              "name": "Geraint Clawdd"
+            },
+            {
+              "personId": "person-1c7e0f80",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-1c7e0f80",
+              "name": "Elinor Clawdd"
+            }
+          ]
+        }
+      },
+      "archived": false,
+      "aliases": [],
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "localRecord": {
+        "recordId": "character--person--clawdd--person-77bbf0c2",
+        "path": "records/familien/haus-clawdd/hywel-clawdd--person--clawdd--person-77bbf0c2/character.json",
+        "schemaVersion": 1,
+        "contentHash": "49facb9a288c6a1bf98ee1fdb0c100c576a0f7c8c9ad0f0bb2c1b9ecd9eeae99",
+        "firestoreDocumentIds": [
+          "person--clawdd--person-77bbf0c2"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-clawdd",
+            "label": "Haus Clawdd"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-clawdd",
+              "familyTitle": "Haus Clawdd",
+              "personId": "person-77bbf0c2",
+              "worldPersonId": "person--clawdd--person-77bbf0c2",
+              "houseId": "house-clawdd",
+              "houseName": "Clawdd",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-77bbf0c2",
+              "fingerprint": "{\"name\":\"Hywel Clawdd\",\"title\":\"Ritter\",\"birth\":\"1694\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/hywel-clawdd.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-a569353f\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-a569353f\",\"name\":\"Cynan Clawdd\"},{\"personId\":\"person-ed5ea070\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-ed5ea070\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"person-5403a005\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-5403a005\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"person-bbb932ed\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-bbb932ed\",\"name\":\"Geraint Clawdd\"},{\"personId\":\"person-1c7e0f80\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-1c7e0f80\",\"name\":\"Elinor Clawdd\"}]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": []
+        },
+        "authoredFeature": "haus-clawdd"
+      }
+    },
+    {
+      "id": "person--clawdd--person-c1f3fd6a",
+      "name": "Cadell Clawdd",
+      "title": "Ritter",
+      "gender": "male",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/cadell-clawdd.jpeg",
+      "bio": "Cadell war Ritter und der Sohn Madogs. Er ist in der Familienquelle als verstorben verzeichnet. Sein Todesjahr ist offen.",
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Cadell Clawdd",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Cadell Clawdd"
+          },
+          {
+            "label": "Familie",
+            "value": "Haus Clawdd"
+          },
+          {
+            "label": "Geburtsjahr",
+            "value": "1708"
+          },
+          {
+            "label": "Einordnung",
+            "value": "Ritter"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/cadell-clawdd.jpeg",
+          "biographyTitle": "Ritter",
+          "biographyText": "Cadell war Ritter und der Sohn Madogs. Er ist in der Familienquelle als verstorben verzeichnet. Sein Todesjahr ist offen.",
+          "documentsTitle": "Haus und Stammbaum",
+          "documents": [
+            {
+              "title": "Personenkarte im Stammbaum",
+              "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+              "text": "Überlieferte Familienbeziehungen",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-c1f3fd6a"
+            },
+            {
+              "title": "Haus Clawdd",
+              "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+              "text": "Hausgeschichte und Familie",
+              "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--clawdd--person-c1f3fd6a"
+      },
+      "genealogy": {
+        "worldPersonId": "person--clawdd--person-c1f3fd6a",
+        "houseId": "house-clawdd",
+        "houseName": "Haus Clawdd",
+        "birth": "1708",
+        "death": "",
+        "status": "dead",
+        "sex": "male",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-clawdd",
+            "personId": "person-c1f3fd6a",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-04T19:02:42Z",
+            "lastSyncedAt": "2026-12-04T19:02:42Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-c1f3fd6a",
+            "fingerprint": "{\"name\":\"Cadell Clawdd\",\"title\":\"Ritter\",\"birth\":\"1708\",\"death\":\"\",\"sex\":\"male\",\"status\":\"dead\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/cadell-clawdd.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-605e4821\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-605e4821\",\"name\":\"Madog Clawdd\"},{\"personId\":\"person-4ac70b76\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-4ac70b76\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"person-947a2d98\",\"type\":\"marriage\",\"status\":\"ended\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-947a2d98\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"person-bbd054b9\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-bbd054b9\",\"name\":\"Idwal Clawdd\"}]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "person-605e4821",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-605e4821",
+              "name": "Madog Clawdd"
+            },
+            {
+              "personId": "person-4ac70b76",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-4ac70b76",
+              "name": "Unbekannte Ehefrau"
+            }
+          ],
+          "partners": [
+            {
+              "personId": "person-947a2d98",
+              "type": "marriage",
+              "status": "ended",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-947a2d98",
+              "name": "Unbekannte Ehefrau"
+            }
+          ],
+          "children": [
+            {
+              "personId": "person-bbd054b9",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-bbd054b9",
+              "name": "Idwal Clawdd"
+            }
+          ]
+        }
+      },
+      "archived": false,
+      "aliases": [],
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "localRecord": {
+        "recordId": "character--person--clawdd--person-c1f3fd6a",
+        "path": "records/familien/haus-clawdd/cadell-clawdd--person--clawdd--person-c1f3fd6a/character.json",
+        "schemaVersion": 1,
+        "contentHash": "d370091de1aafb65fbb942e4bf87b0f8c0f7a633ab93fe252c687f0cea3edc94",
+        "firestoreDocumentIds": [
+          "person--clawdd--person-c1f3fd6a"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-clawdd",
+            "label": "Haus Clawdd"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-clawdd",
+              "familyTitle": "Haus Clawdd",
+              "personId": "person-c1f3fd6a",
+              "worldPersonId": "person--clawdd--person-c1f3fd6a",
+              "houseId": "house-clawdd",
+              "houseName": "Clawdd",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-c1f3fd6a",
+              "fingerprint": "{\"name\":\"Cadell Clawdd\",\"title\":\"Ritter\",\"birth\":\"1708\",\"death\":\"\",\"sex\":\"male\",\"status\":\"dead\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/cadell-clawdd.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-605e4821\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-605e4821\",\"name\":\"Madog Clawdd\"},{\"personId\":\"person-4ac70b76\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-4ac70b76\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"person-947a2d98\",\"type\":\"marriage\",\"status\":\"ended\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-947a2d98\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"person-bbd054b9\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-bbd054b9\",\"name\":\"Idwal Clawdd\"}]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": []
+        },
+        "authoredFeature": "haus-clawdd"
+      }
+    },
+    {
+      "id": "person--clawdd--person-fe6168a8",
+      "name": "Rhun Clawdd",
+      "title": "Ritter",
+      "gender": "male",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/rhun-clawdd.jpeg",
+      "bio": "Rhun ist Ritter und Sohn Goronvys. Sein Großvater Meurig ist als Hauptmann von Llysfael überliefert.",
+      "age": 29,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Rhun Clawdd",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Rhun Clawdd"
+          },
+          {
+            "label": "Familie",
+            "value": "Haus Clawdd"
+          },
+          {
+            "label": "Geburtsjahr",
+            "value": "1711"
+          },
+          {
+            "label": "Einordnung",
+            "value": "Ritter"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/rhun-clawdd.jpeg",
+          "biographyTitle": "Ritter",
+          "biographyText": "Rhun ist Ritter und Sohn Goronvys. Sein Großvater Meurig ist als Hauptmann von Llysfael überliefert.",
+          "documentsTitle": "Haus und Stammbaum",
+          "documents": [
+            {
+              "title": "Personenkarte im Stammbaum",
+              "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+              "text": "Überlieferte Familienbeziehungen",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-fe6168a8"
+            },
+            {
+              "title": "Haus Clawdd",
+              "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+              "text": "Hausgeschichte und Familie",
+              "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--clawdd--person-fe6168a8"
+      },
+      "genealogy": {
+        "worldPersonId": "person--clawdd--person-fe6168a8",
+        "houseId": "house-clawdd",
+        "houseName": "Haus Clawdd",
+        "birth": "1711",
+        "death": "",
+        "status": "alive",
+        "sex": "male",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-clawdd",
+            "personId": "person-fe6168a8",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-04T19:02:42Z",
+            "lastSyncedAt": "2026-12-04T19:02:42Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-fe6168a8",
+            "fingerprint": "{\"name\":\"Rhun Clawdd\",\"title\":\"Ritter\",\"birth\":\"1711\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/rhun-clawdd.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-af749a73\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-af749a73\",\"name\":\"Goronvy Clawdd\"},{\"personId\":\"person-bb96f5b1\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-bb96f5b1\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "person-af749a73",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-af749a73",
+              "name": "Goronvy Clawdd"
+            },
+            {
+              "personId": "person-bb96f5b1",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-bb96f5b1",
+              "name": "Unbekannte Ehefrau"
+            }
+          ],
+          "partners": [],
+          "children": []
+        }
+      },
+      "archived": false,
+      "aliases": [],
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "localRecord": {
+        "recordId": "character--person--clawdd--person-fe6168a8",
+        "path": "records/familien/haus-clawdd/rhun-clawdd--person--clawdd--person-fe6168a8/character.json",
+        "schemaVersion": 1,
+        "contentHash": "dbcc9ec0d88b393f97a692769ab9d842775aed55aa7299e7ef1150471e962078",
+        "firestoreDocumentIds": [
+          "person--clawdd--person-fe6168a8"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-clawdd",
+            "label": "Haus Clawdd"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-clawdd",
+              "familyTitle": "Haus Clawdd",
+              "personId": "person-fe6168a8",
+              "worldPersonId": "person--clawdd--person-fe6168a8",
+              "houseId": "house-clawdd",
+              "houseName": "Clawdd",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-fe6168a8",
+              "fingerprint": "{\"name\":\"Rhun Clawdd\",\"title\":\"Ritter\",\"birth\":\"1711\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/rhun-clawdd.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-af749a73\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-af749a73\",\"name\":\"Goronvy Clawdd\"},{\"personId\":\"person-bb96f5b1\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-bb96f5b1\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": []
+        },
+        "authoredFeature": "haus-clawdd"
+      }
+    },
+    {
+      "id": "person--clawdd--person-bbb932ed",
+      "name": "Geraint Clawdd",
+      "title": "Knappe",
+      "gender": "male",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/geraint-clawdd.jpeg",
+      "bio": "Geraint ist Knappe und Sohn des Ritters Hywel. Seine jüngere Schwester ist Elinor.",
+      "age": 17,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Geraint Clawdd",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Geraint Clawdd"
+          },
+          {
+            "label": "Familie",
+            "value": "Haus Clawdd"
+          },
+          {
+            "label": "Geburtsjahr",
+            "value": "1723"
+          },
+          {
+            "label": "Einordnung",
+            "value": "Knappe"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/geraint-clawdd.jpeg",
+          "biographyTitle": "Knappe",
+          "biographyText": "Geraint ist Knappe und Sohn des Ritters Hywel. Seine jüngere Schwester ist Elinor.",
+          "documentsTitle": "Haus und Stammbaum",
+          "documents": [
+            {
+              "title": "Personenkarte im Stammbaum",
+              "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+              "text": "Überlieferte Familienbeziehungen",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-bbb932ed"
+            },
+            {
+              "title": "Haus Clawdd",
+              "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+              "text": "Hausgeschichte und Familie",
+              "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--clawdd--person-bbb932ed"
+      },
+      "genealogy": {
+        "worldPersonId": "person--clawdd--person-bbb932ed",
+        "houseId": "house-clawdd",
+        "houseName": "Haus Clawdd",
+        "birth": "1723",
+        "death": "",
+        "status": "alive",
+        "sex": "male",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-clawdd",
+            "personId": "person-bbb932ed",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-04T19:02:42Z",
+            "lastSyncedAt": "2026-12-04T19:02:42Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-bbb932ed",
+            "fingerprint": "{\"name\":\"Geraint Clawdd\",\"title\":\"Knappe\",\"birth\":\"1723\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/geraint-clawdd.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-77bbf0c2\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-77bbf0c2\",\"name\":\"Hywel Clawdd\"},{\"personId\":\"person-5403a005\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-5403a005\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "person-77bbf0c2",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-77bbf0c2",
+              "name": "Hywel Clawdd"
+            },
+            {
+              "personId": "person-5403a005",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-5403a005",
+              "name": "Unbekannte Ehefrau"
+            }
+          ],
+          "partners": [],
+          "children": []
+        }
+      },
+      "archived": false,
+      "aliases": [],
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "localRecord": {
+        "recordId": "character--person--clawdd--person-bbb932ed",
+        "path": "records/familien/haus-clawdd/geraint-clawdd--person--clawdd--person-bbb932ed/character.json",
+        "schemaVersion": 1,
+        "contentHash": "83ef71d7c5edd038fe1a78c1965ec552e777605b5ad8c4adf9475c8f6dc36ac0",
+        "firestoreDocumentIds": [
+          "person--clawdd--person-bbb932ed"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-clawdd",
+            "label": "Haus Clawdd"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-clawdd",
+              "familyTitle": "Haus Clawdd",
+              "personId": "person-bbb932ed",
+              "worldPersonId": "person--clawdd--person-bbb932ed",
+              "houseId": "house-clawdd",
+              "houseName": "Clawdd",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-bbb932ed",
+              "fingerprint": "{\"name\":\"Geraint Clawdd\",\"title\":\"Knappe\",\"birth\":\"1723\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/geraint-clawdd.jpeg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-77bbf0c2\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-77bbf0c2\",\"name\":\"Hywel Clawdd\"},{\"personId\":\"person-5403a005\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-5403a005\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": []
+        },
+        "authoredFeature": "haus-clawdd"
+      }
+    },
+    {
+      "id": "person--clawdd--person-7e00e3f6",
+      "name": "Arianwen Clawdd",
+      "title": "",
+      "gender": "female",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/arianwen-clawdd-v1.webp",
+      "bio": "Arianwen ist die Tochter des Ritterherrn Rhodri und die Schwester Madogs. Ihre Ehe ist im Stammbaum verzeichnet. Der Name ihres Ehemanns und das Zielhaus sind offen.",
+      "age": 47,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Arianwen Clawdd",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Arianwen Clawdd"
+          },
+          {
+            "label": "Familie",
+            "value": "Haus Clawdd"
+          },
+          {
+            "label": "Geburtsjahr",
+            "value": "1693"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/arianwen-clawdd-v1.webp",
+          "biographyTitle": "Biografie",
+          "biographyText": "Arianwen ist die Tochter des Ritterherrn Rhodri und die Schwester Madogs. Ihre Ehe ist im Stammbaum verzeichnet. Der Name ihres Ehemanns und das Zielhaus sind offen.",
+          "documentsTitle": "Haus und Stammbaum",
+          "documents": [
+            {
+              "title": "Personenkarte im Stammbaum",
+              "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+              "text": "Überlieferte Familienbeziehungen",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-7e00e3f6"
+            },
+            {
+              "title": "Haus Clawdd",
+              "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+              "text": "Hausgeschichte und Familie",
+              "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--clawdd--person-7e00e3f6"
+      },
+      "genealogy": {
+        "worldPersonId": "person--clawdd--person-7e00e3f6",
+        "houseId": "house-clawdd",
+        "houseName": "Haus Clawdd",
+        "birth": "1693",
+        "death": "",
+        "status": "alive",
+        "sex": "female",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-clawdd",
+            "personId": "person-7e00e3f6",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-04T19:02:42Z",
+            "lastSyncedAt": "2026-12-04T19:02:42Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-7e00e3f6",
+            "fingerprint": "{\"name\":\"Arianwen Clawdd\",\"title\":\"\",\"birth\":\"1693\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/arianwen-clawdd-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-757923a1\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-757923a1\",\"name\":\"Rhodri Clawdd\"},{\"personId\":\"person-7b8fb7ea\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-7b8fb7ea\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"person-114a8a3d\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-114a8a3d\",\"name\":\"Unbekannter Ehemann\"}],\"children\":[]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "person-757923a1",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-757923a1",
+              "name": "Rhodri Clawdd"
+            },
+            {
+              "personId": "person-7b8fb7ea",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-7b8fb7ea",
+              "name": "Unbekannte Ehefrau"
+            }
+          ],
+          "partners": [
+            {
+              "personId": "person-114a8a3d",
+              "type": "marriage",
+              "status": "active",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-114a8a3d",
+              "name": "Unbekannter Ehemann"
+            }
+          ],
+          "children": []
+        }
+      },
+      "archived": false,
+      "aliases": [],
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "localRecord": {
+        "recordId": "character--person--clawdd--person-7e00e3f6",
+        "path": "records/familien/haus-clawdd/arianwen-clawdd--person--clawdd--person-7e00e3f6/character.json",
+        "schemaVersion": 1,
+        "contentHash": "1580a84b1d797dda600faf797e30f25a153e34ce975f2e1155a511f4589c806a",
+        "firestoreDocumentIds": [
+          "person--clawdd--person-7e00e3f6"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-clawdd",
+            "label": "Haus Clawdd"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-clawdd",
+              "familyTitle": "Haus Clawdd",
+              "personId": "person-7e00e3f6",
+              "worldPersonId": "person--clawdd--person-7e00e3f6",
+              "houseId": "house-clawdd",
+              "houseName": "Clawdd",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-7e00e3f6",
+              "fingerprint": "{\"name\":\"Arianwen Clawdd\",\"title\":\"\",\"birth\":\"1693\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/arianwen-clawdd-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-757923a1\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-757923a1\",\"name\":\"Rhodri Clawdd\"},{\"personId\":\"person-7b8fb7ea\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-7b8fb7ea\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"person-114a8a3d\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-114a8a3d\",\"name\":\"Unbekannter Ehemann\"}],\"children\":[]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": []
+        },
+        "authoredFeature": "haus-clawdd"
+      }
+    },
+    {
+      "id": "person--clawdd--person-293d0591",
+      "name": "Eleri Clawdd",
+      "title": "",
+      "gender": "female",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/eleri-clawdd-v1.webp",
+      "bio": "Eleri ist die Tochter des Hauptmanns Meurig und die Schwester Goronvys. Ihre Ehe führt aus der Clawdd-Linie. Das Zielhaus ist offen.",
+      "age": 44,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Eleri Clawdd",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Eleri Clawdd"
+          },
+          {
+            "label": "Familie",
+            "value": "Haus Clawdd"
+          },
+          {
+            "label": "Geburtsjahr",
+            "value": "1696"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/eleri-clawdd-v1.webp",
+          "biographyTitle": "Biografie",
+          "biographyText": "Eleri ist die Tochter des Hauptmanns Meurig und die Schwester Goronvys. Ihre Ehe führt aus der Clawdd-Linie. Das Zielhaus ist offen.",
+          "documentsTitle": "Haus und Stammbaum",
+          "documents": [
+            {
+              "title": "Personenkarte im Stammbaum",
+              "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+              "text": "Überlieferte Familienbeziehungen",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-293d0591"
+            },
+            {
+              "title": "Haus Clawdd",
+              "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+              "text": "Hausgeschichte und Familie",
+              "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--clawdd--person-293d0591"
+      },
+      "genealogy": {
+        "worldPersonId": "person--clawdd--person-293d0591",
+        "houseId": "house-clawdd",
+        "houseName": "Haus Clawdd",
+        "birth": "1696",
+        "death": "",
+        "status": "alive",
+        "sex": "female",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-clawdd",
+            "personId": "person-293d0591",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-04T19:02:42Z",
+            "lastSyncedAt": "2026-12-04T19:02:42Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-293d0591",
+            "fingerprint": "{\"name\":\"Eleri Clawdd\",\"title\":\"\",\"birth\":\"1696\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/eleri-clawdd-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-01c63d0e\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-01c63d0e\",\"name\":\"Meurig Clawdd\"},{\"personId\":\"person-afaa22cb\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-afaa22cb\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"person-649fbc07\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-649fbc07\",\"name\":\"Unbekannter Ehemann\"}],\"children\":[]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "person-01c63d0e",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-01c63d0e",
+              "name": "Meurig Clawdd"
+            },
+            {
+              "personId": "person-afaa22cb",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-afaa22cb",
+              "name": "Unbekannte Ehefrau"
+            }
+          ],
+          "partners": [
+            {
+              "personId": "person-649fbc07",
+              "type": "marriage",
+              "status": "active",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-649fbc07",
+              "name": "Unbekannter Ehemann"
+            }
+          ],
+          "children": []
+        }
+      },
+      "archived": false,
+      "aliases": [],
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "localRecord": {
+        "recordId": "character--person--clawdd--person-293d0591",
+        "path": "records/familien/haus-clawdd/eleri-clawdd--person--clawdd--person-293d0591/character.json",
+        "schemaVersion": 1,
+        "contentHash": "46f18b7dfd9b3c53d45950d00395826e0eb404b774b8259a9709805a7397f9ee",
+        "firestoreDocumentIds": [
+          "person--clawdd--person-293d0591"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-clawdd",
+            "label": "Haus Clawdd"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-clawdd",
+              "familyTitle": "Haus Clawdd",
+              "personId": "person-293d0591",
+              "worldPersonId": "person--clawdd--person-293d0591",
+              "houseId": "house-clawdd",
+              "houseName": "Clawdd",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-293d0591",
+              "fingerprint": "{\"name\":\"Eleri Clawdd\",\"title\":\"\",\"birth\":\"1696\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/eleri-clawdd-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-01c63d0e\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-01c63d0e\",\"name\":\"Meurig Clawdd\"},{\"personId\":\"person-afaa22cb\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-afaa22cb\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"person-649fbc07\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-649fbc07\",\"name\":\"Unbekannter Ehemann\"}],\"children\":[]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": []
+        },
+        "authoredFeature": "haus-clawdd"
+      }
+    },
+    {
+      "id": "person--clawdd--person-ef08df34",
+      "name": "Mairwen Clawdd",
+      "title": "",
+      "gender": "female",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/mairwen-clawdd-v1.webp",
+      "bio": "Mairwen ist Cynans Tochter und Hywels Schwester. Ihre Ehe ist überliefert. Der Name ihres Ehemanns und das Zielhaus sind offen.",
+      "age": 40,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Mairwen Clawdd",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Mairwen Clawdd"
+          },
+          {
+            "label": "Familie",
+            "value": "Haus Clawdd"
+          },
+          {
+            "label": "Geburtsjahr",
+            "value": "1700"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/mairwen-clawdd-v1.webp",
+          "biographyTitle": "Biografie",
+          "biographyText": "Mairwen ist Cynans Tochter und Hywels Schwester. Ihre Ehe ist überliefert. Der Name ihres Ehemanns und das Zielhaus sind offen.",
+          "documentsTitle": "Haus und Stammbaum",
+          "documents": [
+            {
+              "title": "Personenkarte im Stammbaum",
+              "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+              "text": "Überlieferte Familienbeziehungen",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-ef08df34"
+            },
+            {
+              "title": "Haus Clawdd",
+              "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+              "text": "Hausgeschichte und Familie",
+              "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--clawdd--person-ef08df34"
+      },
+      "genealogy": {
+        "worldPersonId": "person--clawdd--person-ef08df34",
+        "houseId": "house-clawdd",
+        "houseName": "Haus Clawdd",
+        "birth": "1700",
+        "death": "",
+        "status": "alive",
+        "sex": "female",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-clawdd",
+            "personId": "person-ef08df34",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-04T19:02:42Z",
+            "lastSyncedAt": "2026-12-04T19:02:42Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-ef08df34",
+            "fingerprint": "{\"name\":\"Mairwen Clawdd\",\"title\":\"\",\"birth\":\"1700\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/mairwen-clawdd-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-a569353f\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-a569353f\",\"name\":\"Cynan Clawdd\"},{\"personId\":\"person-ed5ea070\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-ed5ea070\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"person-415b15cb\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-415b15cb\",\"name\":\"Unbekannter Ehemann\"}],\"children\":[]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "person-a569353f",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-a569353f",
+              "name": "Cynan Clawdd"
+            },
+            {
+              "personId": "person-ed5ea070",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-ed5ea070",
+              "name": "Unbekannte Ehefrau"
+            }
+          ],
+          "partners": [
+            {
+              "personId": "person-415b15cb",
+              "type": "marriage",
+              "status": "active",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-415b15cb",
+              "name": "Unbekannter Ehemann"
+            }
+          ],
+          "children": []
+        }
+      },
+      "archived": false,
+      "aliases": [],
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "localRecord": {
+        "recordId": "character--person--clawdd--person-ef08df34",
+        "path": "records/familien/haus-clawdd/mairwen-clawdd--person--clawdd--person-ef08df34/character.json",
+        "schemaVersion": 1,
+        "contentHash": "2597f9c69d6b2fd1c45223e05ec16e67f5941a5999d9cb71bbdd1aa952ab041c",
+        "firestoreDocumentIds": [
+          "person--clawdd--person-ef08df34"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-clawdd",
+            "label": "Haus Clawdd"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-clawdd",
+              "familyTitle": "Haus Clawdd",
+              "personId": "person-ef08df34",
+              "worldPersonId": "person--clawdd--person-ef08df34",
+              "houseId": "house-clawdd",
+              "houseName": "Clawdd",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-ef08df34",
+              "fingerprint": "{\"name\":\"Mairwen Clawdd\",\"title\":\"\",\"birth\":\"1700\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/mairwen-clawdd-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-a569353f\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-a569353f\",\"name\":\"Cynan Clawdd\"},{\"personId\":\"person-ed5ea070\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-ed5ea070\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"person-415b15cb\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-415b15cb\",\"name\":\"Unbekannter Ehemann\"}],\"children\":[]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": []
+        },
+        "authoredFeature": "haus-clawdd"
+      }
+    },
+    {
+      "id": "person--clawdd--person-a4d05d31",
+      "name": "Nerys Clawdd",
+      "title": "Ritterin",
+      "gender": "female",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/nerys-clawdd-v2.webp",
+      "bio": "Nerys Clawdd ist eine junge Ritterin. In der Familie gilt sie als das Juwel des Hauses Clawdd, auch wegen ihrer Schönheit. Nerys ist Madogs Tochter, Cadells jüngere Schwester und Idwals Tante.",
+      "age": 25,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Nerys Clawdd",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Nerys Clawdd"
+          },
+          {
+            "label": "Familie",
+            "value": "Haus Clawdd"
+          },
+          {
+            "label": "Geburtsjahr (Entwurf)",
+            "value": "1715"
+          },
+          {
+            "label": "Einordnung",
+            "value": "Ritterin"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/nerys-clawdd-v2.webp",
+          "biographyTitle": "Ritterin",
+          "biographyText": "Nerys Clawdd ist eine junge Ritterin. In der Familie gilt sie als das Juwel des Hauses Clawdd, auch wegen ihrer Schönheit. Nerys ist Madogs Tochter, Cadells jüngere Schwester und Idwals Tante.",
+          "documentsTitle": "Haus und Stammbaum",
+          "documents": [
+            {
+              "title": "Personenkarte im Stammbaum",
+              "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+              "text": "Überlieferte Familienbeziehungen",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-a4d05d31"
+            },
+            {
+              "title": "Haus Clawdd",
+              "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+              "text": "Hausgeschichte und Familie",
+              "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--clawdd--person-a4d05d31"
+      },
+      "genealogy": {
+        "worldPersonId": "person--clawdd--person-a4d05d31",
+        "houseId": "house-clawdd",
+        "houseName": "Haus Clawdd",
+        "birth": "1715",
+        "death": "",
+        "status": "alive",
+        "sex": "female",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-clawdd",
+            "personId": "person-a4d05d31",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-04T19:42:21Z",
+            "lastSyncedAt": "2026-12-04T19:42:21Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-a4d05d31",
+            "fingerprint": "{\"name\":\"Nerys Clawdd\",\"title\":\"Ritterin\",\"birth\":\"1715\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/nerys-clawdd-v2.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-605e4821\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-605e4821\",\"name\":\"Madog Clawdd\"},{\"personId\":\"person-4ac70b76\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-4ac70b76\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "person-605e4821",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-605e4821",
+              "name": "Madog Clawdd"
+            },
+            {
+              "personId": "person-4ac70b76",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-4ac70b76",
+              "name": "Unbekannte Ehefrau"
+            }
+          ],
+          "partners": [],
+          "children": []
+        }
+      },
+      "archived": false,
+      "aliases": [],
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "localRecord": {
+        "recordId": "character--person--clawdd--person-a4d05d31",
+        "path": "records/familien/haus-clawdd/nerys-clawdd--person--clawdd--person-a4d05d31/character.json",
+        "schemaVersion": 1,
+        "contentHash": "ed9841dd51969049b0b9c592d1dfd7d9807710ef85dfa527895f0fa67bcd0d8f",
+        "firestoreDocumentIds": [
+          "person--clawdd--person-a4d05d31"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-clawdd",
+            "label": "Haus Clawdd"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-clawdd",
+              "familyTitle": "Haus Clawdd",
+              "personId": "person-a4d05d31",
+              "worldPersonId": "person--clawdd--person-a4d05d31",
+              "houseId": "house-clawdd",
+              "houseName": "Clawdd",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-a4d05d31",
+              "fingerprint": "{\"name\":\"Nerys Clawdd\",\"title\":\"Ritterin\",\"birth\":\"1715\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/nerys-clawdd-v2.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-605e4821\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-605e4821\",\"name\":\"Madog Clawdd\"},{\"personId\":\"person-4ac70b76\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-4ac70b76\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": []
+        },
+        "authoredFeature": "haus-clawdd"
+      }
+    },
+    {
+      "id": "person--clawdd--person-aedc3048",
+      "name": "Anwen Clawdd",
+      "title": "",
+      "gender": "female",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/anwen-clawdd-v1.webp",
+      "bio": "Anwen ist Goronvys Tochter, Rhuns jüngere Schwester und die Enkelin Meurigs.",
+      "age": 24,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Anwen Clawdd",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Anwen Clawdd"
+          },
+          {
+            "label": "Familie",
+            "value": "Haus Clawdd"
+          },
+          {
+            "label": "Geburtsjahr (Entwurf)",
+            "value": "1716"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/anwen-clawdd-v1.webp",
+          "biographyTitle": "Biografie",
+          "biographyText": "Anwen ist Goronvys Tochter, Rhuns jüngere Schwester und die Enkelin Meurigs.",
+          "documentsTitle": "Haus und Stammbaum",
+          "documents": [
+            {
+              "title": "Personenkarte im Stammbaum",
+              "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+              "text": "Überlieferte Familienbeziehungen",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-aedc3048"
+            },
+            {
+              "title": "Haus Clawdd",
+              "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+              "text": "Hausgeschichte und Familie",
+              "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--clawdd--person-aedc3048"
+      },
+      "genealogy": {
+        "worldPersonId": "person--clawdd--person-aedc3048",
+        "houseId": "house-clawdd",
+        "houseName": "Haus Clawdd",
+        "birth": "1716",
+        "death": "",
+        "status": "alive",
+        "sex": "female",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-clawdd",
+            "personId": "person-aedc3048",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-04T19:02:42Z",
+            "lastSyncedAt": "2026-12-04T19:02:42Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-aedc3048",
+            "fingerprint": "{\"name\":\"Anwen Clawdd\",\"title\":\"\",\"birth\":\"1716\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/anwen-clawdd-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-af749a73\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-af749a73\",\"name\":\"Goronvy Clawdd\"},{\"personId\":\"person-bb96f5b1\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-bb96f5b1\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "person-af749a73",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-af749a73",
+              "name": "Goronvy Clawdd"
+            },
+            {
+              "personId": "person-bb96f5b1",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-bb96f5b1",
+              "name": "Unbekannte Ehefrau"
+            }
+          ],
+          "partners": [],
+          "children": []
+        }
+      },
+      "archived": false,
+      "aliases": [],
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "localRecord": {
+        "recordId": "character--person--clawdd--person-aedc3048",
+        "path": "records/familien/haus-clawdd/anwen-clawdd--person--clawdd--person-aedc3048/character.json",
+        "schemaVersion": 1,
+        "contentHash": "fca9a68d8e350fa1e01ec1d70e040a13d46a8e1e9cd6399daf81f8f7c450e45b",
+        "firestoreDocumentIds": [
+          "person--clawdd--person-aedc3048"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-clawdd",
+            "label": "Haus Clawdd"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-clawdd",
+              "familyTitle": "Haus Clawdd",
+              "personId": "person-aedc3048",
+              "worldPersonId": "person--clawdd--person-aedc3048",
+              "houseId": "house-clawdd",
+              "houseName": "Clawdd",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-aedc3048",
+              "fingerprint": "{\"name\":\"Anwen Clawdd\",\"title\":\"\",\"birth\":\"1716\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/anwen-clawdd-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-af749a73\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-af749a73\",\"name\":\"Goronvy Clawdd\"},{\"personId\":\"person-bb96f5b1\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-bb96f5b1\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": []
+        },
+        "authoredFeature": "haus-clawdd"
+      }
+    },
+    {
+      "id": "person--clawdd--person-1c7e0f80",
+      "name": "Elinor Clawdd",
+      "title": "",
+      "gender": "female",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/elinor-clawdd-v1.webp",
+      "bio": "Elinor ist die jüngere Schwester des Knappen Geraint. Ihr Vater ist Hywel Clawdd.",
+      "age": 13,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Elinor Clawdd",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Elinor Clawdd"
+          },
+          {
+            "label": "Familie",
+            "value": "Haus Clawdd"
+          },
+          {
+            "label": "Geburtsjahr (Entwurf)",
+            "value": "1727"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/elinor-clawdd-v1.webp",
+          "biographyTitle": "Biografie",
+          "biographyText": "Elinor ist die jüngere Schwester des Knappen Geraint. Ihr Vater ist Hywel Clawdd.",
+          "documentsTitle": "Haus und Stammbaum",
+          "documents": [
+            {
+              "title": "Personenkarte im Stammbaum",
+              "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+              "text": "Überlieferte Familienbeziehungen",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-1c7e0f80"
+            },
+            {
+              "title": "Haus Clawdd",
+              "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+              "text": "Hausgeschichte und Familie",
+              "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--clawdd--person-1c7e0f80"
+      },
+      "genealogy": {
+        "worldPersonId": "person--clawdd--person-1c7e0f80",
+        "houseId": "house-clawdd",
+        "houseName": "Haus Clawdd",
+        "birth": "1727",
+        "death": "",
+        "status": "alive",
+        "sex": "female",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-clawdd",
+            "personId": "person-1c7e0f80",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-04T19:02:42Z",
+            "lastSyncedAt": "2026-12-04T19:02:42Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-1c7e0f80",
+            "fingerprint": "{\"name\":\"Elinor Clawdd\",\"title\":\"\",\"birth\":\"1727\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/elinor-clawdd-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-77bbf0c2\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-77bbf0c2\",\"name\":\"Hywel Clawdd\"},{\"personId\":\"person-5403a005\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-5403a005\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "person-77bbf0c2",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-77bbf0c2",
+              "name": "Hywel Clawdd"
+            },
+            {
+              "personId": "person-5403a005",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-5403a005",
+              "name": "Unbekannte Ehefrau"
+            }
+          ],
+          "partners": [],
+          "children": []
+        }
+      },
+      "archived": false,
+      "aliases": [],
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "localRecord": {
+        "recordId": "character--person--clawdd--person-1c7e0f80",
+        "path": "records/familien/haus-clawdd/elinor-clawdd--person--clawdd--person-1c7e0f80/character.json",
+        "schemaVersion": 1,
+        "contentHash": "8aec5360976b6c0e06d3cbf2180db4d980a937c9a605588eba5118ebb8427fc2",
+        "firestoreDocumentIds": [
+          "person--clawdd--person-1c7e0f80"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-clawdd",
+            "label": "Haus Clawdd"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-clawdd",
+              "familyTitle": "Haus Clawdd",
+              "personId": "person-1c7e0f80",
+              "worldPersonId": "person--clawdd--person-1c7e0f80",
+              "houseId": "house-clawdd",
+              "houseName": "Clawdd",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-1c7e0f80",
+              "fingerprint": "{\"name\":\"Elinor Clawdd\",\"title\":\"\",\"birth\":\"1727\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/elinor-clawdd-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-77bbf0c2\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-77bbf0c2\",\"name\":\"Hywel Clawdd\"},{\"personId\":\"person-5403a005\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-5403a005\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": []
+        },
+        "authoredFeature": "haus-clawdd"
+      }
+    },
+    {
+      "id": "person--clawdd--person-bbd054b9",
+      "name": "Idwal Clawdd",
+      "title": "",
+      "gender": "male",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/idwal-clawdd-v1.webp",
+      "bio": "Idwal ist Cadells Sohn und Madogs Enkel. Er führt den im Stammbaum markierten Familienzweig weiter.",
+      "age": 4,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Idwal Clawdd",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Idwal Clawdd"
+          },
+          {
+            "label": "Familie",
+            "value": "Haus Clawdd"
+          },
+          {
+            "label": "Geburtsjahr (Entwurf)",
+            "value": "1736"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/idwal-clawdd-v1.webp",
+          "biographyTitle": "Biografie",
+          "biographyText": "Idwal ist Cadells Sohn und Madogs Enkel. Er führt den im Stammbaum markierten Familienzweig weiter.",
+          "documentsTitle": "Haus und Stammbaum",
+          "documents": [
+            {
+              "title": "Personenkarte im Stammbaum",
+              "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+              "text": "Überlieferte Familienbeziehungen",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-bbd054b9"
+            },
+            {
+              "title": "Haus Clawdd",
+              "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+              "text": "Hausgeschichte und Familie",
+              "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--clawdd--person-bbd054b9"
+      },
+      "genealogy": {
+        "worldPersonId": "person--clawdd--person-bbd054b9",
+        "houseId": "house-clawdd",
+        "houseName": "Haus Clawdd",
+        "birth": "1736",
+        "death": "",
+        "status": "alive",
+        "sex": "male",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-clawdd",
+            "personId": "person-bbd054b9",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-04T19:02:42Z",
+            "lastSyncedAt": "2026-12-04T19:02:42Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-bbd054b9",
+            "fingerprint": "{\"name\":\"Idwal Clawdd\",\"title\":\"\",\"birth\":\"1736\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/idwal-clawdd-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-c1f3fd6a\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-c1f3fd6a\",\"name\":\"Cadell Clawdd\"},{\"personId\":\"person-947a2d98\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-947a2d98\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "person-c1f3fd6a",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-c1f3fd6a",
+              "name": "Cadell Clawdd"
+            },
+            {
+              "personId": "person-947a2d98",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--clawdd--person-947a2d98",
+              "name": "Unbekannte Ehefrau"
+            }
+          ],
+          "partners": [],
+          "children": []
+        }
+      },
+      "archived": false,
+      "aliases": [],
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "localRecord": {
+        "recordId": "character--person--clawdd--person-bbd054b9",
+        "path": "records/familien/haus-clawdd/idwal-clawdd--person--clawdd--person-bbd054b9/character.json",
+        "schemaVersion": 1,
+        "contentHash": "c12a4ca88e14bacb33cbf6c7d433a19b308de686af1805caa74b76e82080a151",
+        "firestoreDocumentIds": [
+          "person--clawdd--person-bbd054b9"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-clawdd",
+            "label": "Haus Clawdd"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-clawdd",
+              "familyTitle": "Haus Clawdd",
+              "personId": "person-bbd054b9",
+              "worldPersonId": "person--clawdd--person-bbd054b9",
+              "houseId": "house-clawdd",
+              "houseName": "Clawdd",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-bbd054b9",
+              "fingerprint": "{\"name\":\"Idwal Clawdd\",\"title\":\"\",\"birth\":\"1736\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-clawdd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clawdd/idwal-clawdd-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-c1f3fd6a\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-c1f3fd6a\",\"name\":\"Cadell Clawdd\"},{\"personId\":\"person-947a2d98\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clawdd--person-947a2d98\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": []
+        },
+        "authoredFeature": "haus-clawdd"
+      }
+    },
+    {
+      "id": "person--celtigerns-wacht--gwenydd-anghof",
+      "name": "Gwenydd Anghof",
+      "aliases": [],
+      "title": "Vikar · Gwendolyns Ufer",
+      "role": "Vikar · Gwendolyns Ufer",
+      "status": "active",
+      "bio": "Vikar am Hof des Barons von Gwendolyns Ufer. Verantwortet den örtlichen geistlichen Dienst und stimmt übergreifende Angelegenheiten mit dem Patriarchat Celtigerns Wacht ab. Seine genealogische Zuordnung ist nicht abschließend belegt.",
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Gwenydd Anghof"
+          },
+          {
+            "label": "Amt",
+            "value": "Vikar · Gwendolyns Ufer"
+          },
+          {
+            "label": "Dienstort",
+            "value": "Celtigerns Wacht"
+          },
+          {
+            "label": "Berichtet an",
+            "value": "Patriarch von Celtigerns Wacht"
+          }
+        ],
+        "quote": "",
+        "quoteBy": "",
+        "biography": {
+          "portrait": "",
+          "portraitStages": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sideWidth": 100,
+          "connectionPortraitHeight": 68,
+          "connectionTextOffset": 0,
+          "biographyTitle": "Gwenydd Anghof – Vikar · Gwendolyns Ufer",
+          "biographyText": "<p>Vikar am Hof des Barons von Gwendolyns Ufer. Verantwortet den örtlichen geistlichen Dienst und stimmt übergreifende Angelegenheiten mit dem Patriarchat Celtigerns Wacht ab. Seine genealogische Zuordnung ist nicht abschließend belegt.</p>",
+          "abilitiesTitle": "Persönlichkeit",
+          "abilities": [],
+          "extraSections": [
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Vikar · Gwendolyns Ufer",
+              "text": "<p>Der örtliche geistliche Dienst verbindet den Alltag der Gemeinde mit der übergeordneten Kirche. Ein Vikar hält Bedürfnisse und Aufgaben vor Ort zusammen und stimmt weiterreichende Fragen mit dem Patriarchat ab. Die Bindung an einen Vasallenhof verändert diese geistliche Verantwortung nicht. Weltliche Amtsgewalt und ein zusätzliches Prälatenamt entstehen daraus nicht.</p>"
+            }
+          ],
+          "historyTitle": "Hintergrund",
+          "historyText": "",
+          "worksTitle": "Aufgaben im Amt",
+          "works": [
+            "Geistlichen Dienst und kirchliche Ordnung vor Ort begleiten.",
+            "Seelsorgliche Bedürfnisse der örtlichen Gemeinde aufnehmen.",
+            "Übergreifende Fragen an das Patriarchat zurückmelden."
+          ],
+          "triviaTitle": "Trivia",
+          "trivia": [],
+          "quotesTitle": "Zitate",
+          "quotes": [],
+          "connectionsTitle": "Verbindungen",
+          "connections": [],
+          "documentsTitle": "Zugehörige Orte",
+          "documents": [
+            {
+              "icon": "",
+              "title": "Baronie Gwendolyns Ufer",
+              "text": "",
+              "link": "/Kontinente/Estryll/K%C3%B6nigreich%20Cenyr/Grafschaft%20Celtigerns%20Wacht/Baronie%20Gwendolyns%20Ufer/Baronie%20Gwendolyns%20Ufer.html"
+            }
+          ],
+          "footer": "Personenakte · Gwenydd Anghof · Celtigerns Wacht"
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--celtigerns-wacht--gwenydd-anghof"
+      },
+      "genealogy": {
+        "worldPersonId": "person--celtigerns-wacht--gwenydd-anghof",
+        "sex": "",
+        "status": "",
+        "birth": "",
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "",
+        "portraitPlaceholder": "",
+        "tags": [],
+        "sources": [],
+        "relationships": {
+          "parents": [],
+          "partners": [],
+          "children": []
+        }
+      },
+      "currentLocation": "Baronie Gwendolyns Ufer",
+      "archived": false,
+      "portrait": "/Kontinente/modules/administration/assets/portraits/gwenydd-anghof.png",
+      "localRecord": {
+        "recordId": "character--person--celtigerns-wacht--gwenydd-anghof",
+        "path": "records/orte/gwynthor/gwenydd-anghof--person--celtigerns-wacht--gwenydd-anghof/character.json",
+        "schemaVersion": 1,
+        "contentHash": "cb6ed9c881fc75242ccdc9f7ee66bed1b617133be853ceac9ca5f6c1038d955d",
+        "firestoreDocumentIds": [
+          "person--celtigerns-wacht--gwenydd-anghof"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "place",
+            "id": "gwynthor",
+            "label": "Gwynthor",
+            "source": "archive-tab"
+          },
+          "familyStatus": "pending",
+          "families": [],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "celtigerns-amtsprofile"
+      }
+    },
+    {
+      "id": "person--haus-aelgorn--angharad-aelgorn",
+      "name": "Angharad Aelgorn",
+      "aliases": [],
+      "title": "Leibgardist",
+      "role": "Leibgardist",
+      "status": "active",
+      "bio": "Angharad Aelgorn dient in der Draig-Leibgarde (Leibgardist). etwa 25–35 Jahre nach äußerem Erscheinungsbild (unbestätigte Schätzung).",
+      "biography": {
+        "biography": {
+          "biographyText": "<p>Angharad Aelgorn dient in der Draig-Leibgarde (Leibgardist). etwa 25–35 Jahre nach äußerem Erscheinungsbild (unbestätigte Schätzung).</p>",
+          "portrait": "/Stammbäume/assets/images/portraits/haus-aelgorn/angharad-aelgorn.png",
+          "biographyTitle": "Grundbiografie"
+        },
+        "pageTitle": "Angharad Aelgorn",
+        "schemaVersion": 1,
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Angharad Aelgorn"
+          },
+          {
+            "label": "Dienst",
+            "value": "Leibgardist"
+          },
+          {
+            "label": "Alter nach Aussehen",
+            "value": "etwa 25–35 Jahre · unbestätigte Schätzung"
+          }
+        ],
+        "schema": "aleria.biography-module"
+      },
+      "identity": {
+        "worldPersonId": "person--haus-aelgorn--angharad-aelgorn"
+      },
+      "genealogy": {
+        "familyRole": "core",
+        "status": "alive",
+        "birth": "",
+        "houseId": "house-aelgorn",
+        "tags": [
+          "Wegverheiratet"
+        ],
+        "death": "",
+        "sex": "female",
+        "sources": [
+          {
+            "familyId": "haus-aelgorn",
+            "personId": "angharad-aelgorn",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-11-12T15:36:44.561Z",
+            "lastSyncedAt": "2026-11-12T15:36:44.561Z",
+            "url": "",
+            "fingerprint": "{\"name\":\"Angharad Aelgorn\",\"title\":\"Leibgardist\",\"birth\":\"\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-aelgorn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-aelgorn/angharad-aelgorn.png\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[]}}"
+          }
+        ],
+        "worldPersonId": "person--haus-aelgorn--angharad-aelgorn",
+        "relationships": {
+          "parents": [
+            {
+              "personId": "gwalrhan-aelgorn",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-aelgorn--gwalrhan-aelgorn",
+              "name": "Gwalrhan Aelgorn"
+            },
+            {
+              "personId": "partner-gwalrhan-aelgorn",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-aelgorn--partner-gwalrhan-aelgorn",
+              "name": "Unbekannte Partnerin"
+            }
+          ],
+          "partners": [
+            {
+              "personId": "partner-angharad-aelgorn",
+              "type": "marriage",
+              "status": "active",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-aelgorn--partner-angharad-aelgorn",
+              "name": "Unbekannter Partner"
+            }
+          ],
+          "children": []
+        },
+        "houseName": "Haus Aelgorn",
+        "portraitPlaceholder": "auto"
+      },
+      "currentLocation": "",
+      "archived": false,
+      "portrait": "/Stammbäume/assets/images/portraits/haus-aelgorn/angharad-aelgorn.png",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "localRecord": {
+        "recordId": "character--person--haus-aelgorn--angharad-aelgorn",
+        "path": "records/familien/haus-aelgorn/angharad-aelgorn--person--haus-aelgorn--angharad-aelgorn/character.json",
+        "schemaVersion": 1,
+        "contentHash": "02869c8277b4b1e6375e69dc11f55c5df245b3728afeaaa0742237e46b6f369b",
+        "firestoreDocumentIds": [
+          "person--haus-aelgorn--angharad-aelgorn"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-aelgorn",
+            "label": "Haus Aelgorn"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-aelgorn",
+              "familyTitle": "Haus Aelgorn",
+              "personId": "angharad-aelgorn",
+              "worldPersonId": "person--haus-aelgorn--angharad-aelgorn",
+              "houseId": "house-aelgorn",
+              "houseName": "Haus Aelgorn",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "../Stammbäume/Stammbaum.html?family=haus-aelgorn&mode=view&person=angharad-aelgorn",
+              "fingerprint": "{\"name\":\"Angharad Aelgorn\",\"title\":\"Leibgardist\",\"birth\":\"\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-aelgorn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-aelgorn/angharad-aelgorn.png\",\"portraitPlaceholder\":\"auto\",\"tags\":[\"Wegverheiratet\"],\"relationships\":{\"parents\":[{\"personId\":\"gwalrhan-aelgorn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-aelgorn--gwalrhan-aelgorn\",\"name\":\"Gwalrhan Aelgorn\"},{\"personId\":\"partner-gwalrhan-aelgorn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-aelgorn--partner-gwalrhan-aelgorn\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-angharad-aelgorn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-aelgorn--partner-angharad-aelgorn\",\"name\":\"Unbekannter Partner\"}],\"children\":[]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": []
+        },
+        "authoredFeature": "celtigerns-amtsprofile"
+      }
+    },
+    {
+      "id": "person--haus-caelrith--urien-caelrith",
+      "name": "Urien Caelrith",
+      "aliases": [],
+      "title": "Sir · Ritter der Leibgarde",
+      "role": "Ritter der Leibgarde",
+      "status": "active",
+      "bio": "Urien Caelrith dient in der Draig-Leibgarde (Ritter der Leibgarde). etwa 30–40 Jahre nach äußerem Erscheinungsbild (unbestätigte Schätzung).",
+      "biography": {
+        "biography": {
+          "portrait": "/Stammbäume/assets/images/portraits/haus-caelrith/urien-caelrith.png",
+          "biographyTitle": "Grundbiografie",
+          "biographyText": "<p>Urien Caelrith dient in der Draig-Leibgarde (Ritter der Leibgarde). etwa 30–40 Jahre nach äußerem Erscheinungsbild (unbestätigte Schätzung).</p>"
+        },
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Urien Caelrith"
+          },
+          {
+            "label": "Dienst",
+            "value": "Ritter der Leibgarde"
+          },
+          {
+            "label": "Alter nach Aussehen",
+            "value": "etwa 30–40 Jahre · unbestätigte Schätzung"
+          }
+        ],
+        "schemaVersion": 1,
+        "schema": "aleria.biography-module",
+        "pageTitle": "Urien Caelrith"
+      },
+      "identity": {
+        "worldPersonId": "person--haus-caelrith--urien-caelrith"
+      },
+      "genealogy": {
+        "houseId": "house-caelrith",
+        "death": "",
+        "worldPersonId": "person--haus-caelrith--urien-caelrith",
+        "sources": [
+          {
+            "familyId": "haus-caelrith",
+            "personId": "urien-caelrith",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-11-12T15:36:44.561Z",
+            "lastSyncedAt": "2026-11-12T15:36:44.561Z",
+            "url": "",
+            "fingerprint": "{\"name\":\"Urien Caelrith\",\"title\":\"Ritter der Leibgarde\",\"birth\":\"\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-caelrith\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caelrith/urien-caelrith.png\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[]}}"
+          }
+        ],
+        "sex": "male",
+        "relationships": {
+          "parents": [
+            {
+              "personId": "rhydwald-caelrith",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-caelrith--rhydwald-caelrith",
+              "name": "Rhydwald Caelrith"
+            },
+            {
+              "personId": "partner-rhydwald-caelrith",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-caelrith--partner-rhydwald-caelrith",
+              "name": "Unbekannte Partnerin"
+            }
+          ],
+          "partners": [
+            {
+              "personId": "partner-urien-caelrith",
+              "type": "marriage",
+              "status": "active",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-caelrith--partner-urien-caelrith",
+              "name": "Unbekannte Partnerin"
+            }
+          ],
+          "children": [
+            {
+              "personId": "celywen-caelrith",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-caelrith--celywen-caelrith",
+              "name": "Celywen Caelrith"
+            }
+          ]
+        },
+        "birth": "",
+        "portraitPlaceholder": "auto",
+        "status": "alive",
+        "familyRole": "core",
+        "houseName": "Haus Caelrith",
+        "tags": []
+      },
+      "currentLocation": "",
+      "archived": false,
+      "portrait": "/Stammbäume/assets/images/portraits/haus-caelrith/urien-caelrith.png",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "localRecord": {
+        "recordId": "character--person--haus-caelrith--urien-caelrith",
+        "path": "records/familien/haus-caelrith/urien-caelrith--person--haus-caelrith--urien-caelrith/character.json",
+        "schemaVersion": 1,
+        "contentHash": "e50f6091dccb5b1dedaa191a6ae465d49299e815d7ed1b6696f24dc069f91fa0",
+        "firestoreDocumentIds": [
+          "person--haus-caelrith--urien-caelrith"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-caelrith",
+            "label": "Haus Caelrith"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-caelrith",
+              "familyTitle": "Haus Caelrith",
+              "personId": "urien-caelrith",
+              "worldPersonId": "person--haus-caelrith--urien-caelrith",
+              "houseId": "house-caelrith",
+              "houseName": "Haus Caelrith",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "../Stammbäume/Stammbaum.html?family=haus-caelrith&mode=view&person=urien-caelrith",
+              "fingerprint": "{\"name\":\"Urien Caelrith\",\"title\":\"Ritter der Leibgarde\",\"birth\":\"\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-caelrith\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caelrith/urien-caelrith.png\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"rhydwald-caelrith\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caelrith--rhydwald-caelrith\",\"name\":\"Rhydwald Caelrith\"},{\"personId\":\"partner-rhydwald-caelrith\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caelrith--partner-rhydwald-caelrith\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-urien-caelrith\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caelrith--partner-urien-caelrith\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"celywen-caelrith\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caelrith--celywen-caelrith\",\"name\":\"Celywen Caelrith\"}]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": []
+        },
+        "authoredFeature": "celtigerns-amtsprofile"
+      }
     }
   ],
   "charTabs": {
@@ -360704,7 +363635,8 @@
         "person--haus-selfaen--iorwerin-selfaen",
         "person--haus-selfaen--eurig-selfaen",
         "person--haus-selfaen--eirfyd-selfaen",
-        "person--haus-selfaen--morys-selfaen"
+        "person--haus-selfaen--morys-selfaen",
+        "person--celtigerns-wacht--gwenydd-anghof"
       ],
       "Dun Athar": [
         "2bCru7S3YGrzjFnYpnN9",

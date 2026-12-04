@@ -1,6 +1,6 @@
-const archiveTab = 'Völker & Kulturen';
+import { CENYR_PLAY_ARCHIVE_TAB } from './location-scene-modules.mjs';
+
 const regionArt = '../Stammbäume/assets/images/regions';
-const houseArt = '../Stammbäume/assets/images/houses';
 const coastArt = `${regionArt}/Cenyr/Celtigerns Wacht/Gwendolyns Ufer`;
 const crownArt = `${regionArt}/Cenyr/Vortigerns Ruh`;
 
@@ -8,7 +8,7 @@ const cenyr = ['Cenyr'];
 const celtigernsWacht = [...cenyr, 'Celtigerns Wacht'];
 const vortigernsRuh = [...cenyr, 'Vortigerns Ruh'];
 const gwendolynsUfer = [...celtigernsWacht, 'Gwendolyns Ufer'];
-const artusStreben = [...celtigernsWacht, 'Artus Streben'];
+export const ARTUS_STREBEN_PATH = Object.freeze([...celtigernsWacht, 'Artus Streben']);
 const rhonwensTraenen = [...celtigernsWacht, 'Rhonwens Tränen'];
 const tanwensFlamme = [...vortigernsRuh, 'Tanwens Flamme'];
 const uthersAufstieg = [...vortigernsRuh, 'Uthers Aufstieg'];
@@ -17,64 +17,63 @@ const territories = [
   { path: cenyr, icon: `${regionArt}/koenigreich-cenyr.png` },
   { path: celtigernsWacht, icon: `${regionArt}/celtigerns-wacht.png` },
   { path: gwendolynsUfer, icon: `${regionArt}/gwendolyns-ufer.png` },
-  { path: artusStreben, icon: `${regionArt}/artus-streben.png` },
+  { path: ARTUS_STREBEN_PATH, icon: `${regionArt}/artus-streben.png` },
   { path: rhonwensTraenen, icon: `${regionArt}/rhonwens-traenen.png` },
   { path: vortigernsRuh, icon: `${regionArt}/vortigerns-ruh.png` },
   { path: tanwensFlamme, icon: `${crownArt}/Tanwens Flamme.png` },
   { path: uthersAufstieg, icon: `${crownArt}/Uthers Aufstieg.png` }
 ];
 
-const gwyvernCrest = `${houseArt}/Gwendolyns Ufer/haus-gwyvern.png`;
 const panorama = (place, version) => `./assets/cenyr-play-regions/${place}/scenes/aussenansicht-v${version}.webp`;
 const capitals = [
   {
     id: 'abergwint', name: 'Abergwint', territory: gwendolynsUfer,
-    banner: `${regionArt}/abergwint.png`, crest: gwyvernCrest,
+    placeCrest: `${regionArt}/abergwint.png`,
     previewImage: panorama('castell-gwyvern', 2),
     description: 'Hafenstadt und Sitz des Hauses Gwyvern.'
   },
   {
-    id: 'rhosmere', name: 'Rhosmere', territory: artusStreben,
-    banner: `${regionArt}/rhosmere.png`, crest: `${houseArt}/Artus Streben/haus-gwefrydd.png`,
+    id: 'rhosmere', name: 'Rhosmere', territory: ARTUS_STREBEN_PATH,
+    placeCrest: `${regionArt}/rhosmere.png`,
     previewImage: panorama('castell-gwefrydd', 2),
     description: 'Hafenstadt und Sitz des Hauses Gwefrydd.'
   },
   {
     id: 'castellbryn', name: 'Castellbryn', territory: rhonwensTraenen,
-    banner: `${regionArt}/castellbryn.png`, crest: `${houseArt}/Rhonwens Tränen/haus-arwydd.png`,
+    placeCrest: `${regionArt}/castellbryn.png`,
     previewImage: panorama('castell-arwydd', 1),
     description: 'Hafenstadt und Sitz des Hauses Arwydd.'
   },
   {
     id: 'mathragon', name: 'Mathragon', territory: tanwensFlamme,
-    banner: `${crownArt}/Mathragon.png`, crest: `${houseArt}/Vortigerns Ruh/haus-pendrag.png`,
+    placeCrest: `${crownArt}/Mathragon.png`,
     previewImage: panorama('mathragon-stadt', 2),
     description: 'Kronstadt des Hauses Pendrag.'
   },
   {
     id: 'calon', name: 'Calon', territory: uthersAufstieg,
-    banner: `${crownArt}/Calon.png`, crest: `${houseArt}/Vortigerns Ruh/Uthers Aufstieg/haus-ceirwyn.png`,
+    placeCrest: `${crownArt}/Calon.png`,
     previewImage: panorama('castell-ceirwyn', 2),
     description: 'Stadt und Sitz des Hauses Ceirwyn.'
   }
 ];
 
 // Settled places in the public Gwendolyns Ufer dominion on the Celtigerns Wacht map.
-// Some banner filenames predate the spellings used in the public map labels.
+// Some place crest filenames predate the spellings used in the public map labels.
 const coastalSettlements = [
   { id: 'treathgorn', name: 'Treathgorn', description: 'Küstennaher Handelsposten und Hafensiedlung.' },
   { id: 'garwfaen', name: 'Garwfaen', description: 'Handelssiedlung mit Handwerk und Ackerbau.' },
-  { id: 'llysbryn', name: 'Llysbryn', bannerName: 'Lysbryn', crest: gwyvernCrest, description: 'Landwirtschaftlich geprägte Siedlung.' },
+  { id: 'llysbryn', name: 'Llysbryn', crestFileName: 'Lysbryn', description: 'Landwirtschaftlich geprägte Siedlung.' },
   { id: 'morcarryn', name: 'Morcarryn', description: 'Kleiner Handelshafen.' },
-  { id: 'traethfael', name: 'Traethfael', bannerName: 'Treathfael', description: 'Hafensiedlung mit Fischerei.' },
-  { id: 'glasdraeth', name: 'Glasdraeth', bannerName: 'Glasdraith', crest: `${houseArt}/Gwendolyns Ufer/Ritterliche/Taranvyr.png`, description: 'Hafensiedlung mit Schiffbau.' },
+  { id: 'traethfael', name: 'Traethfael', crestFileName: 'Treathfael', description: 'Hafensiedlung mit Fischerei.' },
+  { id: 'glasdraeth', name: 'Glasdraeth', crestFileName: 'Glasdraith', description: 'Hafensiedlung mit Schiffbau.' },
   { id: 'mwyncarw', name: 'Mwyncarw', description: 'Bergbausiedlung mit Tenebriumabbau.' },
   { id: 'carregmawr', name: 'Carregmawr', description: 'Bergbausiedlung mit tiefen Tenebriumstollen.' },
   { id: 'craithfael', name: 'Craithfael', description: 'Bergbausiedlung im Osten der Baronie.' }
-].map(place => ({
+].map(({ crestFileName, ...place }) => ({
   ...place,
   territory: gwendolynsUfer,
-  banner: `${coastArt}/${place.bannerName || place.name}.png`
+  placeCrest: `${coastArt}/${crestFileName ?? place.name}.png`
 }));
 
 const places = [...capitals, ...coastalSettlements];
@@ -84,14 +83,14 @@ export const CENYR_PLAY_CITY_PATHS = Object.freeze(Object.fromEntries(places.map
 ])));
 
 export function buildCenyrPlayRegionSections() {
-  const placeSections = places.flatMap(({ id, banner, crest, description, previewImage }) => {
+  const placeSections = places.flatMap(({ id, placeCrest, description, previewImage }) => {
     const cityPath = CENYR_PLAY_CITY_PATHS[id];
     return [
-      { path: cityPath.slice(0, -1), icon: crest || banner },
-      { path: cityPath, icon: banner, description, previewImage }
+      { path: cityPath.slice(0, -1), icon: placeCrest },
+      { path: cityPath, icon: placeCrest, description, previewImage }
     ];
   });
   return [...territories, ...placeSections].map(({ path, icon, description = '', previewImage }) => ({
-    sectionOnly: true, tab: archiveTab, path: [...path], icon, description, ...(previewImage ? { previewImage } : {})
+    sectionOnly: true, tab: CENYR_PLAY_ARCHIVE_TAB, path: [...path], icon, description, ...(previewImage ? { previewImage } : {})
   }));
 }

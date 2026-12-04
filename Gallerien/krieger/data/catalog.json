@@ -18560,7 +18560,7 @@
       "name": "Familie Caws",
       "kind": "registered",
       "region": "Cenyr",
-      "location": "Cenyr · Celtigerns Wacht · Llamreis Ankunft · Herrschaft der Gafyr",
+      "location": "Cenyr · Celtigerns Wacht · Llamreis Ankunft · Gwaulwyn",
       "rank": "Bürgerfamilie",
       "tree": "Stammbäume/Stammbaum.html?family=haus-caws&mode=view",
       "sources": [
@@ -18576,7 +18576,7 @@
       "name": "Familie Gofal",
       "kind": "registered",
       "region": "Cenyr",
-      "location": "Cenyr · Celtigerns Wacht · Llamreis Ankunft · Herrschaft der Gafyr",
+      "location": "Cenyr · Celtigerns Wacht · Llamreis Ankunft · Gwynthor",
       "rank": "Bürgerfamilie",
       "tree": "Stammbäume/Stammbaum.html?family=haus-gofal&mode=view",
       "sources": [
@@ -18592,7 +18592,7 @@
       "name": "Familie Hwylbren",
       "kind": "registered",
       "region": "Cenyr",
-      "location": "Cenyr · Celtigerns Wacht · Llamreis Ankunft · Herrschaft der Saethwyr",
+      "location": "Cenyr · Celtigerns Wacht · Llamreis Ankunft · Gwynthor",
       "rank": "Bürgerfamilie",
       "tree": "Stammbäume/Stammbaum.html?family=haus-hwylbren&mode=view",
       "sources": [
@@ -18608,7 +18608,7 @@
       "name": "Familie Mur",
       "kind": "registered",
       "region": "Cenyr",
-      "location": "Cenyr · Celtigerns Wacht · Llamreis Ankunft · Herrschaft der Gafyr",
+      "location": "Cenyr · Celtigerns Wacht · Llamreis Ankunft · Gwynthor",
       "rank": "Bürgerfamilie",
       "tree": "Stammbäume/Stammbaum.html?family=haus-mur&mode=view",
       "sources": [
@@ -18624,7 +18624,7 @@
       "name": "Familie Penwaig",
       "kind": "registered",
       "region": "Cenyr",
-      "location": "Cenyr · Celtigerns Wacht · Llamreis Ankunft · Herrschaft der Saethwyr",
+      "location": "Cenyr · Celtigerns Wacht · Llamreis Ankunft · Gwynthor",
       "rank": "Bürgerfamilie",
       "tree": "Stammbäume/Stammbaum.html?family=haus-penwaig&mode=view",
       "sources": [
@@ -18640,14 +18640,30 @@
       "name": "Haus Macrell",
       "kind": "registered",
       "region": "Cenyr",
-      "location": "Cenyr · Celtigerns Wacht · Llamreis Ankunft · Herrschaft der Saethwyr",
-      "rank": "Einfache Ritterfamilie",
+      "location": "Cenyr · Celtigerns Wacht · Llamreis Ankunft · Gwynthor",
+      "rank": "Niederes Rittergeschlecht",
       "tree": "Stammbäume/Stammbaum.html?family=haus-macrell&mode=view",
       "sources": [
         "haus-macrell"
       ],
       "illustrationIds": [
         "bild-577d28b8436d9334"
+      ],
+      "missingNote": ""
+    },
+    {
+      "id": "haus-clawdd",
+      "name": "Haus Clawdd",
+      "kind": "registered",
+      "region": "Cenyr",
+      "location": "Cenyr · Celtigerns Wacht · Llamreis Ankunft · Gwynthor",
+      "rank": "Niederes Rittergeschlecht",
+      "tree": "Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view",
+      "sources": [
+        "haus-clawdd"
+      ],
+      "illustrationIds": [
+        "bild-43db7b39f43966f3"
       ],
       "missingNote": ""
     }
@@ -53772,6 +53788,27 @@
       ],
       "copies": [
         "Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Macrell/macrell-hausfigur-v1.png"
+      ],
+      "note": ""
+    },
+    {
+      "id": "bild-43db7b39f43966f3",
+      "name": "Haus Clawdd · Hausdarstellung",
+      "category": "Hausdarstellung",
+      "affiliation": "",
+      "image": "Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Clawdd/assets/hausmotiv.webp",
+      "sha256": "43db7b39f43966f3dc818433983cd979f7a20c1a373fc53bdac470bd1ee295d9",
+      "houseIds": [
+        "haus-clawdd"
+      ],
+      "sources": [
+        {
+          "path": "Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Clawdd/haus.content.mjs",
+          "original": ""
+        }
+      ],
+      "copies": [
+        "Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Clawdd/assets/hausmotiv.webp"
       ],
       "note": ""
     }

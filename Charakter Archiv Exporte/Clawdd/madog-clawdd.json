@@ -1,0 +1,70 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-04T19:02:42Z",
+  "sourcePath": "Charakter Archiv Exporte/Clawdd/madog-clawdd.json",
+  "character": {
+    "id": "person--clawdd--person-605e4821",
+    "name": "Madog Clawdd",
+    "title": "Ritter",
+    "gender": "male",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/madog-clawdd.jpeg",
+    "bio": "Madog ist Ritter und Sohn des Ritterherrn Rhodri. Sein Sohn Cadell gehörte ebenfalls dem Ritterstand an.",
+    "age": 54,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Madog Clawdd",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Madog Clawdd"
+        },
+        {
+          "label": "Familie",
+          "value": "Haus Clawdd"
+        },
+        {
+          "label": "Geburtsjahr",
+          "value": "1686"
+        },
+        {
+          "label": "Einordnung",
+          "value": "Ritter"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/madog-clawdd.jpeg",
+        "biographyTitle": "Ritter",
+        "biographyText": "Madog ist Ritter und Sohn des Ritterherrn Rhodri. Sein Sohn Cadell gehörte ebenfalls dem Ritterstand an.",
+        "documentsTitle": "Haus und Stammbaum",
+        "documents": [
+          {
+            "title": "Personenkarte im Stammbaum",
+            "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+            "text": "Überlieferte Familienbeziehungen",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-605e4821"
+          },
+          {
+            "title": "Haus Clawdd",
+            "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+            "text": "Hausgeschichte und Familie",
+            "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--clawdd--person-605e4821"
+    },
+    "genealogy": {
+      "worldPersonId": "person--clawdd--person-605e4821",
+      "houseId": "house-clawdd",
+      "houseName": "Haus Clawdd",
+      "birth": "1686",
+      "death": "",
+      "status": "alive"
+    },
+    "archived": false
+  }
+}

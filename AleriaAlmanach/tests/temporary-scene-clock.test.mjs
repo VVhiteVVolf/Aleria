@@ -4,6 +4,7 @@ import { readFileSync } from 'node:fs';
 import vm from 'node:vm';
 import { getSceneConditionAnchor } from '../modules/scene-time/scene-condition-anchor.js';
 import { getSceneConditionClock, sceneSegmentSeconds, sceneClockBeforeSegment } from '../modules/scene-time/scene-condition-clock.js';
+import { getSceneRecoveryDay } from '../modules/scene-time/scene-recovery-day.js';
 import { createSubstanceIntoxication, advanceSubstanceConditions } from '../modules/character-health/substance-state.js';
 import { SUBSTANCE_PROFILES } from '../modules/character-health/substance-profiles.js';
 import { deriveCombatStateFromComments } from '../modules/combat/combat-state-model.js';
@@ -28,9 +29,24 @@ test('a day-only label changes no existing duration clock and an unaudited time 
   assert.deepEqual(getSceneConditionClock([anchor(100), contribution(60), { serverCommitted: true, sceneTimeEvent: { anchorDay: 2, anchorSeconds: 0 } }]), before);
 });
 
+test('only a server-confirmed target arrival drives the condition cursor and it never creates a recovery day', () => {
+  const arrival = { entryId: 'clock-test', serverCommitted: true, commentMode: 'scene-transition',
+    sceneTransition: { source: { threadId: 'departure' }, target: { threadId: 'clock-test' },
+      arrivalTime: { anchorDay: 3, anchorSeconds: 100, calendarDay: 2, calendarDate: null } } };
+  const cursor = 2 * 86400 + 100;
+  assert.deepEqual(getSceneConditionClock([anchor(1000), arrival, contribution(7)]), { cursor: cursor + 7, seconds: cursor + 7 });
+  assert.deepEqual(getSceneConditionClock([arrival, anchor(2000)]), { cursor: 2000, seconds: cursor });
+  assert.equal(getSceneRecoveryDay([arrival]), 1);
+  for (const ignored of [{ ...arrival, entryId: 'departure' },
+    { ...arrival, serverCommitted: false, localOnly: true }, { ...arrival, importedHistoricalMechanics: true }]) {
+    assert.deepEqual(getSceneConditionClock([ignored]), {});
+  }
+});
+
 test('missing segment durations use five seconds while explicit zero remains instantaneous in both clocks', () => {
   const source = readFileSync(new URL('../modules/scene-time/scene-time-state.js', import.meta.url), 'utf8');
   const context = vm.createContext({ console, sortCommentsByTimeline: value => value });
+  vm.runInContext(readFileSync(new URL('../modules/scene-time/scene-timeline-model.js', import.meta.url), 'utf8'), context);
   vm.runInContext(`${source};globalThis.durationForTest = normalizeSceneTimeDurationSeconds;`, context);
   for (const value of [undefined, null, '', ' ', false, true]) {
     assert.equal(sceneSegmentSeconds({ durationSeconds: value }), 5);

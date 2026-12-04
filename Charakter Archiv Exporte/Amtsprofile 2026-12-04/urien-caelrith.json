@@ -1,0 +1,74 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-04T20:00:00Z",
+  "sourcePath": "Charakter Archiv Exporte/Amtsprofile 2026-12-04/urien-caelrith.json",
+  "character": {
+    "id": "person--haus-caelrith--urien-caelrith",
+    "name": "Urien Caelrith",
+    "aliases": [],
+    "title": "Sir · Ritter der Leibgarde",
+    "role": "Ritter der Leibgarde",
+    "status": "active",
+    "bio": "Urien Caelrith dient in der Draig-Leibgarde (Ritter der Leibgarde). etwa 30–40 Jahre nach äußerem Erscheinungsbild (unbestätigte Schätzung).",
+    "biography": {
+      "biography": {
+        "portrait": "/Stammbäume/assets/images/portraits/haus-caelrith/urien-caelrith.png",
+        "biographyTitle": "Grundbiografie",
+        "biographyText": "<p>Urien Caelrith dient in der Draig-Leibgarde (Ritter der Leibgarde). etwa 30–40 Jahre nach äußerem Erscheinungsbild (unbestätigte Schätzung).</p>"
+      },
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Urien Caelrith"
+        },
+        {
+          "label": "Dienst",
+          "value": "Ritter der Leibgarde"
+        },
+        {
+          "label": "Alter nach Aussehen",
+          "value": "etwa 30–40 Jahre · unbestätigte Schätzung"
+        }
+      ],
+      "schemaVersion": 1,
+      "schema": "aleria.biography-module",
+      "pageTitle": "Urien Caelrith"
+    },
+    "identity": {
+      "worldPersonId": "person--haus-caelrith--urien-caelrith"
+    },
+    "genealogy": {
+      "houseId": "house-caelrith",
+      "death": "",
+      "worldPersonId": "person--haus-caelrith--urien-caelrith",
+      "sources": [
+        {
+          "familyId": "haus-caelrith",
+          "personId": "urien-caelrith",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-12T15:36:44.561Z",
+          "lastSyncedAt": "2026-11-12T15:36:44.561Z",
+          "url": "",
+          "fingerprint": "{\"name\":\"Urien Caelrith\",\"title\":\"Ritter der Leibgarde\",\"birth\":\"\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-caelrith\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caelrith/urien-caelrith.png\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "sex": "male",
+      "relationships": {
+        "parents": [],
+        "partners": [],
+        "children": []
+      },
+      "birth": "",
+      "portraitPlaceholder": "auto",
+      "status": "alive",
+      "familyRole": "core",
+      "houseName": "Haus Caelrith",
+      "tags": []
+    },
+    "currentLocation": "",
+    "archived": false,
+    "portrait": "/Stammbäume/assets/images/portraits/haus-caelrith/urien-caelrith.png"
+  }
+}

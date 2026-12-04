@@ -1,0 +1,70 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-04T19:02:42Z",
+  "sourcePath": "Charakter Archiv Exporte/Clawdd/goronvy-clawdd.json",
+  "character": {
+    "id": "person--clawdd--person-af749a73",
+    "name": "Goronvy Clawdd",
+    "title": "Ritter",
+    "gender": "male",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/goronvy-clawdd.jpeg",
+    "bio": "Goronvy ist Ritter, Sohn des Hauptmanns Meurig und Vater des Ritters Rhun.",
+    "age": 50,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Goronvy Clawdd",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Goronvy Clawdd"
+        },
+        {
+          "label": "Familie",
+          "value": "Haus Clawdd"
+        },
+        {
+          "label": "Geburtsjahr",
+          "value": "1690"
+        },
+        {
+          "label": "Einordnung",
+          "value": "Ritter"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/goronvy-clawdd.jpeg",
+        "biographyTitle": "Ritter",
+        "biographyText": "Goronvy ist Ritter, Sohn des Hauptmanns Meurig und Vater des Ritters Rhun.",
+        "documentsTitle": "Haus und Stammbaum",
+        "documents": [
+          {
+            "title": "Personenkarte im Stammbaum",
+            "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+            "text": "Überlieferte Familienbeziehungen",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-af749a73"
+          },
+          {
+            "title": "Haus Clawdd",
+            "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+            "text": "Hausgeschichte und Familie",
+            "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--clawdd--person-af749a73"
+    },
+    "genealogy": {
+      "worldPersonId": "person--clawdd--person-af749a73",
+      "houseId": "house-clawdd",
+      "houseName": "Haus Clawdd",
+      "birth": "1690",
+      "death": "",
+      "status": "alive"
+    },
+    "archived": false
+  }
+}

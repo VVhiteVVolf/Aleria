@@ -88,7 +88,7 @@ service cloud.firestore {
     }
 
     function validTimeMarkerEdit() {
-      let event = request.resource.data.sceneTimeEvent;
+      let event = request.resource.data.get('sceneTimeEvent', null);
       return pureTimeMarker(resource.data) && pureTimeMarker(request.resource.data)
         && request.resource.data.diff(resource.data).affectedKeys().hasOnly([
           'sceneTimeEvent', 'text', 'updatedAtClient', 'activityAtClient', 'updatedAt', 'activityAt'
@@ -99,6 +99,21 @@ service cloud.firestore {
         && validCalendarDate(event.calendarDate)
         && event.title is string && event.title.size() <= 500
         && request.resource.data.text is string && request.resource.data.text.size() <= 10000;
+    }
+
+    function hasSceneTransitionArrival(data) {
+      let transition = data.get('sceneTransition', null);
+      return transition is map && transition.get('arrivalTime', null) != null;
+    }
+
+    // The target comment carries the server's clock anchor and the fields that
+    // bind it to its scene and position. The client can still delete the pair.
+    function preservesSceneTransitionArrival() {
+      return (!hasSceneTransitionArrival(resource.data) && !hasSceneTransitionArrival(request.resource.data))
+        || !request.resource.data.diff(resource.data).affectedKeys().hasAny([
+          'sceneTransition', 'entryId', 'sceneStartDateAleria', 'orderKey',
+          'serverCommitted', 'localOnly', 'commentMode', 'commentKind', 'sceneTimeEvent'
+        ]);
     }
 
     match /comment_activity/{threadId} {
@@ -117,8 +132,9 @@ service cloud.firestore {
       allow update: if !isMechanicalComment(resource.data)
         && !isMechanicalComment(request.resource.data)
         && signedIn()
-        && request.resource.data.createdBy == resource.data.createdBy;
-      allow update: if signedIn() && validTimeMarkerEdit();
+        && request.resource.data.createdBy == resource.data.createdBy
+        && preservesSceneTransitionArrival();
+      allow update: if signedIn() && preservesSceneTransitionArrival() && validTimeMarkerEdit();
       // Pure time markers do not reverse a character, inventory or combat transaction.
       allow delete: if signedIn()
         && (!isMechanicalComment(resource.data) || pureTimeMarker(resource.data));

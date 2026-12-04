@@ -1,11 +1,13 @@
 import { createFounderTimeJumpPlaceholderHouseFamily } from '../blank-house-family-factory.js';
 import { createFamilyPerson } from '../family-record-builders.js';
 import { sourceManagedFields } from '../source-family-field-upgrade.js';
-import { normalizeHouseProfile } from '../../domain/house-profile.js';
+import { createLlamreisHouseProfile } from '../celtigerns-wacht-house-profiles.js';
 import { CELTIGERNS_WACHT_FAMILY_SOURCE, CELTIGERNS_WACHT_FAMILY_SOURCES } from './family-sources.js';
 import { CELTIGERNS_WACHT_STRUCTURE_REVISION, withCeltigernsWachtStructureDraft } from './structure-draft.js';
 
 const metadataRevision = 3;
+const placementRevision = 9;
+const placementFields = ['seat', 'folderPath', 'folderIcons', 'regionEmblems'];
 
 function buildPersonBiography(person, familyTitle) {
   const age = person.age === undefined ? person.ageEstimate : `${person.age} Jahre`;
@@ -64,19 +66,11 @@ function buildPersonExtensions(person, familyTitle) {
 }
 
 function buildFamily(source) {
-  const territory = `Herrschaft der ${source.patron}`;
   const base = createFounderTimeJumpPlaceholderHouseFamily({
     id: source.id,
     title: source.title,
     emblem: source.emblem,
-    houseProfile: normalizeHouseProfile({
-      rankId: source.rank,
-      kingdom: 'Cenyr',
-      county: 'Celtigerns Wacht',
-      barony: 'Llamreis Ankunft',
-      seat: source.seat || '',
-      folderPath: ['Cenyr', 'Celtigerns Wacht', 'Llamreis Ankunft', territory],
-    }),
+    houseProfile: createLlamreisHouseProfile(source.rank, source.seat),
     description: source.summary,
     toYear: '',
     timeJumpLabel: 'Ältere Generationen und Verbindungen offen',
@@ -152,16 +146,17 @@ function buildFamily(source) {
     },
   };
   const draft = withCeltigernsWachtAgeRevision(withCeltigernsWachtStructureDraft(baseFamily, source));
+  const documentRevisions = { emblem: metadataRevision, ...(source.slug === 'caws' ? { description: metadataRevision } : {}) };
   return Object.freeze({
     ...draft,
     extensions: {
       ...draft.extensions,
-      registryManagedDocumentFields: source.seat ? ['emblem', 'description'] : ['emblem'],
-      registryManagedDocumentFieldRevisions: { emblem: metadataRevision, ...(source.seat ? { description: metadataRevision } : {}) },
-      ...(source.seat ? {
-        registryManagedHouseProfileFields: ['seat'],
-        registryManagedHouseProfileFieldRevisions: { seat: metadataRevision },
-      } : {}),
+      sourceRevision: placementRevision,
+      registryManagedDocumentFields: Object.keys(documentRevisions),
+      registryManagedDocumentFieldRevisions: documentRevisions,
+      registryManagedHouseProfileFields: placementFields,
+      registryManagedHouseProfileFieldRevisions: Object.fromEntries(placementFields.map(field => [field, placementRevision])),
+      registryManagedRecordFields: ['folderPath'],
     },
   });
 }

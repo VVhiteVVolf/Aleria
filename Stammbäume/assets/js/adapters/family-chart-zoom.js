@@ -9,3 +9,20 @@ export function changeFamilyChartZoom(container, runtime, factor) {
   d3.select(canvas).interrupt().call(zoom.scaleBy, target / current);
   return true;
 }
+
+/** Use the settled layout bounds with the same camera fit as Family Chart. */
+export function fitFamilyChartViewport(container, runtime, treeDimensions, transitionTime) {
+  const svg = container.querySelector('svg.main_svg');
+  const handlers = runtime?.f3?.handlers;
+  if (!svg || !svg.parentNode?.__zoomObj || typeof handlers?.treeFit !== 'function') return false;
+  if (!(treeDimensions?.width > 0 && treeDimensions?.height > 0)) return false;
+  const viewport = svg.getBoundingClientRect();
+  if (!(viewport.width > 0 && viewport.height > 0)) return false;
+  handlers.treeFit({
+    svg,
+    svg_dim: viewport,
+    tree_dim: treeDimensions,
+    transition_time: transitionTime
+  });
+  return true;
+}

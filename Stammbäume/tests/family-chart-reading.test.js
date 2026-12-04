@@ -16,11 +16,58 @@ import {
 } from '../assets/js/adapters/family-chart-link-renderer.js';
 import { countOrthogonalRouteCardIntersections } from '../assets/js/adapters/family-chart-route-geometry.js';
 import { changeFamilyChartZoom } from '../assets/js/adapters/family-chart-zoom.js';
+import { createFamilyChartRelationshipFocus } from '../assets/js/adapters/family-chart-relationship-focus.js';
+import { createFamilyChartCardImageLoader } from '../assets/js/adapters/family-chart-card-images.js';
 import { updateFamilyChartLayoutBounds } from '../assets/js/adapters/family-chart-layout-bounds.js';
 import { applyFamilyChartSpacingGuard } from '../assets/js/adapters/family-chart-spacing-guard.js';
 import { applyFamilyChartReferenceSpacing } from '../assets/js/adapters/family-chart-reference-spacing.js';
-import { toFamilyChartData } from '../assets/js/adapters/family-chart-adapter.js';
+import { createFamilyChartSession, toFamilyChartData } from '../assets/js/adapters/family-chart-adapter.js';
 import { loadWorkspaceScript } from '../assets/js/services/workspace-script-loader.js';
+import { exportChartAsPng } from '../assets/js/services/chart-png-export.js';
+
+test('PNG-Export gestaltet nur die Kopie und verwendet den Familiennamen als Überschrift', async () => {
+  const element = { getBoundingClientRect: () => ({ width: 900, height: 600 }) };
+  const heading = { textContent: 'Stammbaum bearbeiten' };
+  const clonedPanel = {
+    classList: new Set(),
+    querySelector(selector) {
+      assert.equal(selector, '#chart-heading');
+      return heading;
+    }
+  };
+  let downloadedFile;
+  const documentRef = {
+    fonts: { ready: Promise.resolve() },
+    createElement(tagName) {
+      assert.equal(tagName, 'a');
+      return { click() { downloadedFile = this.download; } };
+    }
+  };
+  const result = await exportChartAsPng({
+    element,
+    title: 'Haus Clawdd',
+    documentRef,
+    runtime: {
+      html2canvas(target, options) {
+        assert.equal(target, element);
+        assert.equal(options.scale, 4);
+        options.onclone({}, clonedPanel);
+        assert.equal(clonedPanel.classList.has('is-exporting-png'), true);
+        assert.equal(heading.textContent, 'Haus Clawdd');
+        return {
+          width: 3600,
+          height: 2400,
+          toBlob(accept, type) {
+            assert.equal(type, 'image/png');
+            accept(new Blob(['test'], { type }));
+          }
+        };
+      }
+    }
+  });
+  assert.equal(downloadedFile, 'haus-clawdd-3600x2400.png');
+  assert.deepEqual(result, { width: 3600, height: 2400, scale: 4 });
+});
 
 function pair(first, second, options = {}) {
   return { firstId: 'a', secondId: 'b', first, second, type: 'affair', ...options };
@@ -178,9 +225,75 @@ test('Nur wirkliche Abzweige innerhalb derselben Abstammungsgruppe erhalten eine
 
 test('Uneheliche und legitimierte Herkunft sind lesbar und die Karte ist per Tastatur erreichbar', () => {
   const html = createFamilyChartCardHtml({ data: { data: { name: '<Name>', role: 'bastard', roleLabel: 'Außerhalb der Ehe', legitimacy: 'legitimized' } } });
-  assert.match(html, /Legitimiert/);
-  assert.match(html, /tabindex="0"/);
-  assert.match(html, /&lt;Name&gt;/);
+  assert.match(html, /<button class="aleria-person-card__relations" type="button" aria-label="&lt;Name&gt; · Legitimiert · Beziehungen öffnen"><\/button>/);
+  assert.doesNotMatch(html, /role="button"|tabindex=|aleria-person-card__portrait-action/);
+});
+
+test('Öffentliche Karten behalten Porträtfläche und Wappenlink bei verzögerten Bildern', () => {
+  const person = { data: { data: { name: 'Alwen', portrait: 'portrait.webp?a=1&b=2', crest: 'wappen.webp' } } };
+  const eager = createFamilyChartCardHtml(person);
+  const deferred = createFamilyChartCardHtml(person, { deferImages: true });
+  assert.match(eager, /<button class="aleria-person-card__portrait-action" type="button" aria-label="Alwen · Biografie öffnen"><img class="aleria-person-card__portrait" src="portrait\.webp\?a=1&amp;b=2"/);
+  assert.match(deferred, /class="aleria-person-card__portrait" data-chart-image-source="portrait\.webp\?a=1&amp;b=2" decoding="async"/);
+  assert.doesNotMatch(deferred, /class="aleria-person-card__portrait"[^>]*\ssrc=/);
+  assert.match(deferred, /<button class="aleria-person-card__crest-link" type="button"/);
+  assert.match(deferred, /class="aleria-person-card__crest" data-chart-image-source="wappen\.webp"/);
+  const crest = { data: { data: { nodeKind: 'house-crest', portrait: 'wappen.webp' } } };
+  assert.match(createFamilyChartCardHtml(crest, { deferImages: true }),
+    /class="aleria-crest-node__emblem" data-chart-image-source="wappen\.webp"/);
+  assert.match(createFamilyChartCardHtml(person, { portraitActionLabel: 'Personenaktionen öffnen' }),
+    /Alwen · Personenaktionen öffnen/);
+});
+
+test('Kartenbilder laden bei lesbarer Kartenansicht und sichtbarer Bildfläche', () => {
+  const visible = { dataset: { chartImageSource: 'visible.webp' } };
+  const outside = { dataset: { chartImageSource: 'outside.webp' } };
+  const images = [visible, outside];
+  const observed = new Set();
+  let scale = 1;
+  let onZoomEnd;
+  let deliverIntersections;
+  const canvas = { __zoomObj: { on: (event, listener) => { onZoomEnd = listener; } } };
+  const container = {
+    querySelector: () => canvas,
+    querySelectorAll: () => images.filter(image => image.dataset.chartImageSource),
+    contains: image => images.includes(image)
+  };
+  const runtime = {
+    d3: { zoomTransform: () => ({ k: scale }) },
+    IntersectionObserver: class {
+      constructor(callback) { deliverIntersections = callback; }
+      observe(image) { observed.add(image); }
+      unobserve(image) { observed.delete(image); }
+      disconnect() { observed.clear(); }
+    }
+  };
+  const loader = createFamilyChartCardImageLoader({ container, runtime });
+  loader.refresh();
+  assert.equal(observed.size, 0, 'temporary initial transform must not load portraits');
+  scale = 0.08;
+  onZoomEnd();
+  assert.equal(observed.size, 0);
+
+  scale = 0.8;
+  onZoomEnd();
+  assert.equal(observed.size, 2);
+  deliverIntersections([
+    { target: visible, isIntersecting: true },
+    { target: outside, isIntersecting: false }
+  ]);
+  assert.equal(visible.src, 'visible.webp');
+  assert.equal(visible.dataset.chartImageSource, undefined);
+  assert.equal(outside.src, undefined);
+  assert.deepEqual([...observed], [outside]);
+
+  scale = 0.08;
+  deliverIntersections([{ target: outside, isIntersecting: true }]);
+  onZoomEnd();
+  assert.equal(outside.src, undefined);
+  assert.equal(observed.size, 0);
+  loader.destroy();
+  assert.equal(onZoomEnd, null);
 });
 
 test('Zoom verwendet die bestehende Chart-Kamera und verändert keine Person oder Wurzel', () => {
@@ -191,6 +304,102 @@ test('Zoom verwendet die bestehende Chart-Kamera und verändert keine Person ode
   assert.equal(changeFamilyChartZoom({ querySelector: () => canvas }, runtime, 1.3), true);
   assert.equal(calls[0][1], 1.3);
   assert.equal(changeFamilyChartZoom({ querySelector: () => canvas }, runtime, -1), false);
+});
+
+test('Einpassen und Gesamtansicht verwenden den bestehenden Baum ohne neuen Layoutlauf', () => {
+  const treeDimensions = { width: 1100, height: 800, x_off: 100, y_off: 50 };
+  const viewport = { width: 660, height: 500 };
+  const svg = { parentNode: { __zoomObj: {} }, getBoundingClientRect: () => viewport };
+  const container = {
+    classList: { add() {}, remove() {} },
+    addEventListener() {}, removeEventListener() {}, replaceChildren() {},
+    querySelector: selector => selector === 'svg.main_svg' ? svg : null,
+    querySelectorAll: () => []
+  };
+  const treeUpdates = [];
+  const mainUpdates = [];
+  const fits = [];
+  const runtime = {
+    d3: {},
+    f3: {
+      createChart: () => ({
+        store: { getTree: () => ({ dim: treeDimensions }) },
+        updateMainId: id => mainUpdates.push(id),
+        updateTree: options => treeUpdates.push(options)
+      }),
+      handlers: { treeFit: options => fits.push(options) }
+    }
+  };
+  const session = createFamilyChartSession({ container, runtime, family: { persons: [{ id: 'a', name: 'Alwen' }] } });
+  session.fit();
+  assert.equal(session.reset(), true);
+  assert.equal(treeUpdates.length, 1);
+  assert.deepEqual(mainUpdates, [session.getState().rootPersonId]);
+  assert.equal(fits.length, 2);
+  assert.deepEqual(fits[0], { svg, svg_dim: viewport, tree_dim: treeDimensions, transition_time: 260 });
+
+  delete runtime.f3.handlers.treeFit;
+  session.fit();
+  assert.deepEqual(treeUpdates[1], { initial: false, tree_position: 'fit' });
+  session.destroy();
+});
+
+test('Beziehungsmarkierung bündelt Zeigerwechsel und reagiert sofort auf Tastaturfokus', () => {
+  const listeners = new Map();
+  const scheduled = new Map();
+  let frameId = 0;
+  let queries = 0;
+  function makeCard(id) {
+    const classes = new Set();
+    return {
+      classes,
+      __data__: { data: { id } },
+      closest(selector) { return selector === '.card_cont' ? this : null; },
+      classList: { toggle: (name, value) => value ? classes.add(name) : classes.delete(name) }
+    };
+  }
+  const cards = ['a', 'b'].map(makeCard);
+  const container = {
+    classList: { toggle() {} },
+    addEventListener: (type, listener) => listeners.set(type, listener),
+    removeEventListener: type => listeners.delete(type),
+    contains: target => cards.includes(target),
+    querySelectorAll(selector) {
+      queries += 1;
+      return selector === '.card_cont' ? cards : [];
+    }
+  };
+  const focus = createFamilyChartRelationshipFocus({
+    container,
+    scheduleFrame(callback) {
+      scheduled.set(++frameId, callback);
+      return frameId;
+    },
+    cancelFrame: id => scheduled.delete(id)
+  });
+
+  focus.refresh();
+  listeners.get('pointerover')({ target: cards[0] });
+  listeners.get('pointerout')({ relatedTarget: cards[1] });
+  listeners.get('pointerover')({ target: cards[1] });
+  assert.equal(queries, 0);
+  assert.equal(scheduled.size, 1);
+  const runFrame = scheduled.get(1);
+  scheduled.clear();
+  runFrame();
+  assert.equal(cards[0].classes.has('is-relationship-origin'), false);
+  assert.equal(cards[1].classes.has('is-relationship-origin'), true);
+  assert.equal(queries, 3);
+
+  listeners.get('pointerover')({ target: cards[0] });
+  listeners.get('focusin')({ target: cards[0] });
+  assert.equal(scheduled.size, 0);
+  assert.equal(cards[0].classes.has('is-relationship-origin'), true);
+
+  listeners.get('pointerout')({ relatedTarget: null });
+  focus.destroy();
+  assert.equal(scheduled.size, 0);
+  assert.equal(cards[0].classes.has('is-relationship-origin'), false);
 });
 
 test('Vor einem Bibliotheksupdate verlassen nur die eigenen Zusatzlinien den nativen Daten-Join', () => {

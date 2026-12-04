@@ -26,7 +26,7 @@ export const CELTIGERNS_WACHT_FAMILY_SOURCES = Object.freeze([
     slug: 'mur', name: 'Mur', patron: 'Gafyr', portraits: MUR_PORTRAITS,
     figureLabel: 'Waffenknecht der Familie Mur',
     summary: 'Alteingesessene Bürgerfamilie im Waffendienst des Hauses Gafyr. Gwaywddur Mur führt die Familie und dient als Hauptmann.',
-    seat: '', head: 'gwaywddur-mur',
+    seat: 'Gwynthor', head: 'gwaywddur-mur',
     people: [
       { id: 'gwaywddur-mur', name: 'Gwaywddur Mur', sex: 'male', status: 'alive', title: 'Familienoberhaupt · Hauptmann im Dienst des Hauses Gafyr', bio: 'Gwaywddur Mur steht trotz seines hohen Alters weiterhin als Hauptmann im Dienst des Hauses Gafyr. Tarian ist sein Sohn und Rhydwyn sein Enkel.' },
       { id: 'tarian-mur', name: 'Tarian Mur', sex: 'male', title: 'Sohn von Gwaywddur Mur', bio: 'Tarian ist Gwaywddur Murs Sohn. Die Vorlage zeigt ihn in schwarzer Rüstung mit goldenen Einfassungen, einem ockerfarbenen Mantel und einem Schild. Sein eigener Dienstgrad ist offen.' },
@@ -37,6 +37,7 @@ export const CELTIGERNS_WACHT_FAMILY_SOURCES = Object.freeze([
   }),
   family({
     slug: 'gofal', name: 'Gofal', patron: 'Gafyr', portraits: GOFAL_PORTRAITS, emblemExtension: 'png',
+    seat: 'Gwynthor',
     figureLabel: 'Zofe der Familie Gofal',
     summary: 'Bürgerfamilie mit einer langen Tradition in Dienerschaft und Verwaltung des Hauses Gafyr. Luned ist oberste Zofe, Eluned dient als Zofe.',
     people: [
@@ -69,6 +70,7 @@ export const CELTIGERNS_WACHT_FAMILY_SOURCES = Object.freeze([
   }),
   family({
     slug: 'penwaig', name: 'Penwaig', patron: 'Saethwyr', portraits: PENWAIG_PORTRAITS,
+    seat: 'Gwynthor',
     figureLabel: 'Netzfischer der Familie Penwaig',
     summary: 'Alteingesessene Fischereifamilie im Herrschaftsgebiet der Saethwyr. Ihre Betriebe verbinden Fang, Räucherei, Salzerei und Handel.',
     people: [
@@ -94,6 +96,7 @@ export const CELTIGERNS_WACHT_FAMILY_SOURCES = Object.freeze([
   }),
   family({
     slug: 'macrell', name: 'Macrell', patron: 'Saethwyr', rank: 'knight', portraits: MACRELL_PORTRAITS,
+    seat: 'Gwynthor',
     figureLabel: 'Seekrieger des Hauses Macrell',
     summary: 'Junges Ritterhaus aus der Seefahrt im Umfeld des Hauses Saethwyr. Ein bürgerlicher Schiffskapitän begründete die Linie nach seinem Ritterschlag.',
     founderTitle: 'Schiffskapitän · Name offen',
@@ -116,6 +119,7 @@ export const CELTIGERNS_WACHT_FAMILY_SOURCES = Object.freeze([
   }),
   family({
     slug: 'hwylbren', name: 'Hwylbren', patron: 'Saethwyr', portraits: HWYLBREN_PORTRAITS,
+    seat: 'Gwynthor',
     figureLabel: 'Segelmacherin der Familie Hwylbren',
     summary: 'Traditionsreiche Bürger- und Handwerkerfamilie. Die Hwylbrens fertigen und reparieren Segel, Flaggen und Banner und rüsten die Flotte des Hauses Saethwyr aus.',
     people: [

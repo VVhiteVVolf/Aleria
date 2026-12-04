@@ -6,6 +6,9 @@
     "Charakter Archiv Exporte/15ml9RhSvJPXof7z4qY3-tierbegleiter-2026-10-11.json",
     "Charakter Archiv Exporte/27fN2uvUpVVNICNc4vQU-tierbegleiter-2026-10-11.json",
     "Charakter Archiv Exporte/93PwKnPytHr0sOc9mNHi-tierbegleiter-2026-10-11.json",
+    "Charakter Archiv Exporte/Amtsprofile 2026-12-04/angharad-aelgorn.json",
+    "Charakter Archiv Exporte/Amtsprofile 2026-12-04/gwenydd-anghof.json",
+    "Charakter Archiv Exporte/Amtsprofile 2026-12-04/urien-caelrith.json",
     "Charakter Archiv Exporte/Avatarsets-20261128/caer-ysgellfor/abaelen.json",
     "Charakter Archiv Exporte/Avatarsets-20261128/caer-ysgellfor/abaelor.json",
     "Charakter Archiv Exporte/Avatarsets-20261128/caer-ysgellfor/brenor.json",
@@ -824,6 +827,22 @@
     "Charakter Archiv Exporte/Chamois/saithan-chamois.json",
     "Charakter Archiv Exporte/Chamois/uffyrena-chamois.json",
     "Charakter Archiv Exporte/Chamois/uwchyr-chamois.json",
+    "Charakter Archiv Exporte/Clawdd/anwen-clawdd.json",
+    "Charakter Archiv Exporte/Clawdd/arianwen-clawdd.json",
+    "Charakter Archiv Exporte/Clawdd/cadell-clawdd.json",
+    "Charakter Archiv Exporte/Clawdd/cynan-clawdd.json",
+    "Charakter Archiv Exporte/Clawdd/eleri-clawdd.json",
+    "Charakter Archiv Exporte/Clawdd/elinor-clawdd.json",
+    "Charakter Archiv Exporte/Clawdd/geraint-clawdd.json",
+    "Charakter Archiv Exporte/Clawdd/goronvy-clawdd.json",
+    "Charakter Archiv Exporte/Clawdd/hywel-clawdd.json",
+    "Charakter Archiv Exporte/Clawdd/idwal-clawdd.json",
+    "Charakter Archiv Exporte/Clawdd/madog-clawdd.json",
+    "Charakter Archiv Exporte/Clawdd/mairwen-clawdd.json",
+    "Charakter Archiv Exporte/Clawdd/meurig-clawdd.json",
+    "Charakter Archiv Exporte/Clawdd/nerys-clawdd.json",
+    "Charakter Archiv Exporte/Clawdd/rhodri-clawdd.json",
+    "Charakter Archiv Exporte/Clawdd/rhun-clawdd.json",
     "Charakter Archiv Exporte/E8HXkgi2kdkXaqkxrnRo-tierbegleiter-2026-10-11.json",
     "Charakter Archiv Exporte/Familien/2026-11-22 Wyrm/aelwyd-wyrm.json",
     "Charakter Archiv Exporte/Familien/2026-11-22 Wyrm/anouk-rosenblueht.json",
@@ -1298,8 +1317,8 @@
     "Charakter Archiv Exporte/zitteraale-schlickzahn-2026-10-21.json",
     "Charakter Archiv Exporte/zitteraale-schwarzer-zitteraal-2026-10-21.json"
   ],
-  "sourceExportedAt": "2026-12-02T03:37:33.000Z",
-  "count": 865,
+  "sourceExportedAt": "2026-12-04T20:00:00Z",
+  "count": 884,
   "records": [
     {
       "recordId": "character--kCmUm4WvMZDYetqrSWQ0",
@@ -52164,6 +52183,960 @@
           }
         }
       }
+    },
+    {
+      "recordId": "character--person--clawdd--person-757923a1",
+      "name": "Rhodri Clawdd",
+      "aliases": [],
+      "worldPersonId": "person--clawdd--person-757923a1",
+      "firestoreDocumentId": "person--clawdd--person-757923a1",
+      "firestoreDocumentIds": [
+        "person--clawdd--person-757923a1"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-clawdd",
+        "label": "Haus Clawdd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-clawdd/rhodri-clawdd--person--clawdd--person-757923a1/character.json",
+      "contentHash": "7c4a2d62eafe6434c9dd5af4ada4b3c356061970546f38ba5620b6c0d2f2f274",
+      "directory": {
+        "sourceHash": "7c4a2d62eafe6434c9dd5af4ada4b3c356061970546f38ba5620b6c0d2f2f274",
+        "fields": {
+          "name": "Rhodri Clawdd",
+          "title": "Ritterherr",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/rhodri-clawdd.jpeg",
+          "aliases": [],
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--clawdd--person-757923a1"
+          },
+          "genealogy": {
+            "worldPersonId": "person--clawdd--person-757923a1",
+            "houseId": "house-clawdd",
+            "houseName": "Haus Clawdd",
+            "birth": "1666",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-clawdd",
+                "personId": "person-757923a1"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--clawdd--person-757923a1"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--clawdd--person-01c63d0e",
+      "name": "Meurig Clawdd",
+      "aliases": [],
+      "worldPersonId": "person--clawdd--person-01c63d0e",
+      "firestoreDocumentId": "person--clawdd--person-01c63d0e",
+      "firestoreDocumentIds": [
+        "person--clawdd--person-01c63d0e"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-clawdd",
+        "label": "Haus Clawdd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-clawdd/meurig-clawdd--person--clawdd--person-01c63d0e/character.json",
+      "contentHash": "c3e4b632c0c3a2b022b852555091a59209ee359d38bc5c63c55ef52f52e69006",
+      "directory": {
+        "sourceHash": "c3e4b632c0c3a2b022b852555091a59209ee359d38bc5c63c55ef52f52e69006",
+        "fields": {
+          "name": "Meurig Clawdd",
+          "title": "Hauptmann von Llysfael",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/meurig-clawdd.jpeg",
+          "aliases": [],
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--clawdd--person-01c63d0e"
+          },
+          "genealogy": {
+            "worldPersonId": "person--clawdd--person-01c63d0e",
+            "houseId": "house-clawdd",
+            "houseName": "Haus Clawdd",
+            "birth": "1668",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-clawdd",
+                "personId": "person-01c63d0e"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--clawdd--person-01c63d0e"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--clawdd--person-a569353f",
+      "name": "Cynan Clawdd",
+      "aliases": [],
+      "worldPersonId": "person--clawdd--person-a569353f",
+      "firestoreDocumentId": "person--clawdd--person-a569353f",
+      "firestoreDocumentIds": [
+        "person--clawdd--person-a569353f"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-clawdd",
+        "label": "Haus Clawdd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-clawdd/cynan-clawdd--person--clawdd--person-a569353f/character.json",
+      "contentHash": "a5da0720f986d6d7c603af83d8e1f6140f0d1195a99b3a91cabb392f512f28e3",
+      "directory": {
+        "sourceHash": "a5da0720f986d6d7c603af83d8e1f6140f0d1195a99b3a91cabb392f512f28e3",
+        "fields": {
+          "name": "Cynan Clawdd",
+          "title": "Hauptmann von Craithllyn?",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/cynan-clawdd.jpeg",
+          "aliases": [],
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--clawdd--person-a569353f"
+          },
+          "genealogy": {
+            "worldPersonId": "person--clawdd--person-a569353f",
+            "houseId": "house-clawdd",
+            "houseName": "Haus Clawdd",
+            "birth": "1671",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-clawdd",
+                "personId": "person-a569353f"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--clawdd--person-a569353f"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--clawdd--person-605e4821",
+      "name": "Madog Clawdd",
+      "aliases": [],
+      "worldPersonId": "person--clawdd--person-605e4821",
+      "firestoreDocumentId": "person--clawdd--person-605e4821",
+      "firestoreDocumentIds": [
+        "person--clawdd--person-605e4821"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-clawdd",
+        "label": "Haus Clawdd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-clawdd/madog-clawdd--person--clawdd--person-605e4821/character.json",
+      "contentHash": "10d4fa3ebdda7b09900bf4c21221290ae5beaa80a8f9d565f1354ac74c5d20f5",
+      "directory": {
+        "sourceHash": "10d4fa3ebdda7b09900bf4c21221290ae5beaa80a8f9d565f1354ac74c5d20f5",
+        "fields": {
+          "name": "Madog Clawdd",
+          "title": "Ritter",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/madog-clawdd.jpeg",
+          "aliases": [],
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--clawdd--person-605e4821"
+          },
+          "genealogy": {
+            "worldPersonId": "person--clawdd--person-605e4821",
+            "houseId": "house-clawdd",
+            "houseName": "Haus Clawdd",
+            "birth": "1686",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-clawdd",
+                "personId": "person-605e4821"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--clawdd--person-605e4821"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--clawdd--person-af749a73",
+      "name": "Goronvy Clawdd",
+      "aliases": [],
+      "worldPersonId": "person--clawdd--person-af749a73",
+      "firestoreDocumentId": "person--clawdd--person-af749a73",
+      "firestoreDocumentIds": [
+        "person--clawdd--person-af749a73"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-clawdd",
+        "label": "Haus Clawdd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-clawdd/goronvy-clawdd--person--clawdd--person-af749a73/character.json",
+      "contentHash": "89986d00275a412dc7507f89aac791324ad8ce9883c384a7755b89170b67348c",
+      "directory": {
+        "sourceHash": "89986d00275a412dc7507f89aac791324ad8ce9883c384a7755b89170b67348c",
+        "fields": {
+          "name": "Goronvy Clawdd",
+          "title": "Ritter",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/goronvy-clawdd.jpeg",
+          "aliases": [],
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--clawdd--person-af749a73"
+          },
+          "genealogy": {
+            "worldPersonId": "person--clawdd--person-af749a73",
+            "houseId": "house-clawdd",
+            "houseName": "Haus Clawdd",
+            "birth": "1690",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-clawdd",
+                "personId": "person-af749a73"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--clawdd--person-af749a73"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--clawdd--person-77bbf0c2",
+      "name": "Hywel Clawdd",
+      "aliases": [],
+      "worldPersonId": "person--clawdd--person-77bbf0c2",
+      "firestoreDocumentId": "person--clawdd--person-77bbf0c2",
+      "firestoreDocumentIds": [
+        "person--clawdd--person-77bbf0c2"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-clawdd",
+        "label": "Haus Clawdd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-clawdd/hywel-clawdd--person--clawdd--person-77bbf0c2/character.json",
+      "contentHash": "49facb9a288c6a1bf98ee1fdb0c100c576a0f7c8c9ad0f0bb2c1b9ecd9eeae99",
+      "directory": {
+        "sourceHash": "49facb9a288c6a1bf98ee1fdb0c100c576a0f7c8c9ad0f0bb2c1b9ecd9eeae99",
+        "fields": {
+          "name": "Hywel Clawdd",
+          "title": "Ritter",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/hywel-clawdd.jpeg",
+          "aliases": [],
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--clawdd--person-77bbf0c2"
+          },
+          "genealogy": {
+            "worldPersonId": "person--clawdd--person-77bbf0c2",
+            "houseId": "house-clawdd",
+            "houseName": "Haus Clawdd",
+            "birth": "1694",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-clawdd",
+                "personId": "person-77bbf0c2"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--clawdd--person-77bbf0c2"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--clawdd--person-c1f3fd6a",
+      "name": "Cadell Clawdd",
+      "aliases": [],
+      "worldPersonId": "person--clawdd--person-c1f3fd6a",
+      "firestoreDocumentId": "person--clawdd--person-c1f3fd6a",
+      "firestoreDocumentIds": [
+        "person--clawdd--person-c1f3fd6a"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-clawdd",
+        "label": "Haus Clawdd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-clawdd/cadell-clawdd--person--clawdd--person-c1f3fd6a/character.json",
+      "contentHash": "d370091de1aafb65fbb942e4bf87b0f8c0f7a633ab93fe252c687f0cea3edc94",
+      "directory": {
+        "sourceHash": "d370091de1aafb65fbb942e4bf87b0f8c0f7a633ab93fe252c687f0cea3edc94",
+        "fields": {
+          "name": "Cadell Clawdd",
+          "title": "Ritter",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/cadell-clawdd.jpeg",
+          "aliases": [],
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--clawdd--person-c1f3fd6a"
+          },
+          "genealogy": {
+            "worldPersonId": "person--clawdd--person-c1f3fd6a",
+            "houseId": "house-clawdd",
+            "houseName": "Haus Clawdd",
+            "birth": "1708",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-clawdd",
+                "personId": "person-c1f3fd6a"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--clawdd--person-c1f3fd6a"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--clawdd--person-fe6168a8",
+      "name": "Rhun Clawdd",
+      "aliases": [],
+      "worldPersonId": "person--clawdd--person-fe6168a8",
+      "firestoreDocumentId": "person--clawdd--person-fe6168a8",
+      "firestoreDocumentIds": [
+        "person--clawdd--person-fe6168a8"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-clawdd",
+        "label": "Haus Clawdd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-clawdd/rhun-clawdd--person--clawdd--person-fe6168a8/character.json",
+      "contentHash": "dbcc9ec0d88b393f97a692769ab9d842775aed55aa7299e7ef1150471e962078",
+      "directory": {
+        "sourceHash": "dbcc9ec0d88b393f97a692769ab9d842775aed55aa7299e7ef1150471e962078",
+        "fields": {
+          "name": "Rhun Clawdd",
+          "title": "Ritter",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/rhun-clawdd.jpeg",
+          "aliases": [],
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--clawdd--person-fe6168a8"
+          },
+          "genealogy": {
+            "worldPersonId": "person--clawdd--person-fe6168a8",
+            "houseId": "house-clawdd",
+            "houseName": "Haus Clawdd",
+            "birth": "1711",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-clawdd",
+                "personId": "person-fe6168a8"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--clawdd--person-fe6168a8"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--clawdd--person-bbb932ed",
+      "name": "Geraint Clawdd",
+      "aliases": [],
+      "worldPersonId": "person--clawdd--person-bbb932ed",
+      "firestoreDocumentId": "person--clawdd--person-bbb932ed",
+      "firestoreDocumentIds": [
+        "person--clawdd--person-bbb932ed"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-clawdd",
+        "label": "Haus Clawdd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-clawdd/geraint-clawdd--person--clawdd--person-bbb932ed/character.json",
+      "contentHash": "83ef71d7c5edd038fe1a78c1965ec552e777605b5ad8c4adf9475c8f6dc36ac0",
+      "directory": {
+        "sourceHash": "83ef71d7c5edd038fe1a78c1965ec552e777605b5ad8c4adf9475c8f6dc36ac0",
+        "fields": {
+          "name": "Geraint Clawdd",
+          "title": "Knappe",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/geraint-clawdd.jpeg",
+          "aliases": [],
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--clawdd--person-bbb932ed"
+          },
+          "genealogy": {
+            "worldPersonId": "person--clawdd--person-bbb932ed",
+            "houseId": "house-clawdd",
+            "houseName": "Haus Clawdd",
+            "birth": "1723",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-clawdd",
+                "personId": "person-bbb932ed"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--clawdd--person-bbb932ed"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--clawdd--person-7e00e3f6",
+      "name": "Arianwen Clawdd",
+      "aliases": [],
+      "worldPersonId": "person--clawdd--person-7e00e3f6",
+      "firestoreDocumentId": "person--clawdd--person-7e00e3f6",
+      "firestoreDocumentIds": [
+        "person--clawdd--person-7e00e3f6"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-clawdd",
+        "label": "Haus Clawdd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-clawdd/arianwen-clawdd--person--clawdd--person-7e00e3f6/character.json",
+      "contentHash": "1580a84b1d797dda600faf797e30f25a153e34ce975f2e1155a511f4589c806a",
+      "directory": {
+        "sourceHash": "1580a84b1d797dda600faf797e30f25a153e34ce975f2e1155a511f4589c806a",
+        "fields": {
+          "name": "Arianwen Clawdd",
+          "title": "",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/arianwen-clawdd-v1.webp",
+          "aliases": [],
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--clawdd--person-7e00e3f6"
+          },
+          "genealogy": {
+            "worldPersonId": "person--clawdd--person-7e00e3f6",
+            "houseId": "house-clawdd",
+            "houseName": "Haus Clawdd",
+            "birth": "1693",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-clawdd",
+                "personId": "person-7e00e3f6"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--clawdd--person-7e00e3f6"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--clawdd--person-293d0591",
+      "name": "Eleri Clawdd",
+      "aliases": [],
+      "worldPersonId": "person--clawdd--person-293d0591",
+      "firestoreDocumentId": "person--clawdd--person-293d0591",
+      "firestoreDocumentIds": [
+        "person--clawdd--person-293d0591"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-clawdd",
+        "label": "Haus Clawdd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-clawdd/eleri-clawdd--person--clawdd--person-293d0591/character.json",
+      "contentHash": "46f18b7dfd9b3c53d45950d00395826e0eb404b774b8259a9709805a7397f9ee",
+      "directory": {
+        "sourceHash": "46f18b7dfd9b3c53d45950d00395826e0eb404b774b8259a9709805a7397f9ee",
+        "fields": {
+          "name": "Eleri Clawdd",
+          "title": "",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/eleri-clawdd-v1.webp",
+          "aliases": [],
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--clawdd--person-293d0591"
+          },
+          "genealogy": {
+            "worldPersonId": "person--clawdd--person-293d0591",
+            "houseId": "house-clawdd",
+            "houseName": "Haus Clawdd",
+            "birth": "1696",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-clawdd",
+                "personId": "person-293d0591"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--clawdd--person-293d0591"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--clawdd--person-ef08df34",
+      "name": "Mairwen Clawdd",
+      "aliases": [],
+      "worldPersonId": "person--clawdd--person-ef08df34",
+      "firestoreDocumentId": "person--clawdd--person-ef08df34",
+      "firestoreDocumentIds": [
+        "person--clawdd--person-ef08df34"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-clawdd",
+        "label": "Haus Clawdd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-clawdd/mairwen-clawdd--person--clawdd--person-ef08df34/character.json",
+      "contentHash": "2597f9c69d6b2fd1c45223e05ec16e67f5941a5999d9cb71bbdd1aa952ab041c",
+      "directory": {
+        "sourceHash": "2597f9c69d6b2fd1c45223e05ec16e67f5941a5999d9cb71bbdd1aa952ab041c",
+        "fields": {
+          "name": "Mairwen Clawdd",
+          "title": "",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/mairwen-clawdd-v1.webp",
+          "aliases": [],
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--clawdd--person-ef08df34"
+          },
+          "genealogy": {
+            "worldPersonId": "person--clawdd--person-ef08df34",
+            "houseId": "house-clawdd",
+            "houseName": "Haus Clawdd",
+            "birth": "1700",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-clawdd",
+                "personId": "person-ef08df34"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--clawdd--person-ef08df34"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--clawdd--person-a4d05d31",
+      "name": "Nerys Clawdd",
+      "aliases": [],
+      "worldPersonId": "person--clawdd--person-a4d05d31",
+      "firestoreDocumentId": "person--clawdd--person-a4d05d31",
+      "firestoreDocumentIds": [
+        "person--clawdd--person-a4d05d31"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-clawdd",
+        "label": "Haus Clawdd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-clawdd/nerys-clawdd--person--clawdd--person-a4d05d31/character.json",
+      "contentHash": "ed9841dd51969049b0b9c592d1dfd7d9807710ef85dfa527895f0fa67bcd0d8f",
+      "directory": {
+        "sourceHash": "ed9841dd51969049b0b9c592d1dfd7d9807710ef85dfa527895f0fa67bcd0d8f",
+        "fields": {
+          "name": "Nerys Clawdd",
+          "title": "Ritterin",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/nerys-clawdd-v2.webp",
+          "aliases": [],
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--clawdd--person-a4d05d31"
+          },
+          "genealogy": {
+            "worldPersonId": "person--clawdd--person-a4d05d31",
+            "houseId": "house-clawdd",
+            "houseName": "Haus Clawdd",
+            "birth": "1715",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-clawdd",
+                "personId": "person-a4d05d31"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--clawdd--person-a4d05d31"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--clawdd--person-aedc3048",
+      "name": "Anwen Clawdd",
+      "aliases": [],
+      "worldPersonId": "person--clawdd--person-aedc3048",
+      "firestoreDocumentId": "person--clawdd--person-aedc3048",
+      "firestoreDocumentIds": [
+        "person--clawdd--person-aedc3048"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-clawdd",
+        "label": "Haus Clawdd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-clawdd/anwen-clawdd--person--clawdd--person-aedc3048/character.json",
+      "contentHash": "fca9a68d8e350fa1e01ec1d70e040a13d46a8e1e9cd6399daf81f8f7c450e45b",
+      "directory": {
+        "sourceHash": "fca9a68d8e350fa1e01ec1d70e040a13d46a8e1e9cd6399daf81f8f7c450e45b",
+        "fields": {
+          "name": "Anwen Clawdd",
+          "title": "",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/anwen-clawdd-v1.webp",
+          "aliases": [],
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--clawdd--person-aedc3048"
+          },
+          "genealogy": {
+            "worldPersonId": "person--clawdd--person-aedc3048",
+            "houseId": "house-clawdd",
+            "houseName": "Haus Clawdd",
+            "birth": "1716",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-clawdd",
+                "personId": "person-aedc3048"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--clawdd--person-aedc3048"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--clawdd--person-1c7e0f80",
+      "name": "Elinor Clawdd",
+      "aliases": [],
+      "worldPersonId": "person--clawdd--person-1c7e0f80",
+      "firestoreDocumentId": "person--clawdd--person-1c7e0f80",
+      "firestoreDocumentIds": [
+        "person--clawdd--person-1c7e0f80"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-clawdd",
+        "label": "Haus Clawdd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-clawdd/elinor-clawdd--person--clawdd--person-1c7e0f80/character.json",
+      "contentHash": "8aec5360976b6c0e06d3cbf2180db4d980a937c9a605588eba5118ebb8427fc2",
+      "directory": {
+        "sourceHash": "8aec5360976b6c0e06d3cbf2180db4d980a937c9a605588eba5118ebb8427fc2",
+        "fields": {
+          "name": "Elinor Clawdd",
+          "title": "",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/elinor-clawdd-v1.webp",
+          "aliases": [],
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--clawdd--person-1c7e0f80"
+          },
+          "genealogy": {
+            "worldPersonId": "person--clawdd--person-1c7e0f80",
+            "houseId": "house-clawdd",
+            "houseName": "Haus Clawdd",
+            "birth": "1727",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-clawdd",
+                "personId": "person-1c7e0f80"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--clawdd--person-1c7e0f80"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--clawdd--person-bbd054b9",
+      "name": "Idwal Clawdd",
+      "aliases": [],
+      "worldPersonId": "person--clawdd--person-bbd054b9",
+      "firestoreDocumentId": "person--clawdd--person-bbd054b9",
+      "firestoreDocumentIds": [
+        "person--clawdd--person-bbd054b9"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-clawdd",
+        "label": "Haus Clawdd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-clawdd/idwal-clawdd--person--clawdd--person-bbd054b9/character.json",
+      "contentHash": "c12a4ca88e14bacb33cbf6c7d433a19b308de686af1805caa74b76e82080a151",
+      "directory": {
+        "sourceHash": "c12a4ca88e14bacb33cbf6c7d433a19b308de686af1805caa74b76e82080a151",
+        "fields": {
+          "name": "Idwal Clawdd",
+          "title": "",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/idwal-clawdd-v1.webp",
+          "aliases": [],
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--clawdd--person-bbd054b9"
+          },
+          "genealogy": {
+            "worldPersonId": "person--clawdd--person-bbd054b9",
+            "houseId": "house-clawdd",
+            "houseName": "Haus Clawdd",
+            "birth": "1736",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-clawdd",
+                "personId": "person-bbd054b9"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--clawdd--person-bbd054b9"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--celtigerns-wacht--gwenydd-anghof",
+      "name": "Gwenydd Anghof",
+      "aliases": [],
+      "worldPersonId": "person--celtigerns-wacht--gwenydd-anghof",
+      "firestoreDocumentId": "person--celtigerns-wacht--gwenydd-anghof",
+      "firestoreDocumentIds": [
+        "person--celtigerns-wacht--gwenydd-anghof"
+      ],
+      "primary": {
+        "kind": "place",
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/orte/gwynthor/gwenydd-anghof--person--celtigerns-wacht--gwenydd-anghof/character.json",
+      "contentHash": "cb6ed9c881fc75242ccdc9f7ee66bed1b617133be853ceac9ca5f6c1038d955d",
+      "directory": {
+        "sourceHash": "cb6ed9c881fc75242ccdc9f7ee66bed1b617133be853ceac9ca5f6c1038d955d",
+        "fields": {
+          "name": "Gwenydd Anghof",
+          "title": "Vikar · Gwendolyns Ufer",
+          "portrait": "/Kontinente/modules/administration/assets/portraits/gwenydd-anghof.png",
+          "aliases": [],
+          "role": "Vikar · Gwendolyns Ufer",
+          "status": "active",
+          "currentLocation": "Baronie Gwendolyns Ufer",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--celtigerns-wacht--gwenydd-anghof"
+          },
+          "genealogy": {
+            "worldPersonId": "person--celtigerns-wacht--gwenydd-anghof",
+            "houseId": "",
+            "houseName": "",
+            "birth": "",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--celtigerns-wacht--gwenydd-anghof"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-aelgorn--angharad-aelgorn",
+      "name": "Angharad Aelgorn",
+      "aliases": [],
+      "worldPersonId": "person--haus-aelgorn--angharad-aelgorn",
+      "firestoreDocumentId": "person--haus-aelgorn--angharad-aelgorn",
+      "firestoreDocumentIds": [
+        "person--haus-aelgorn--angharad-aelgorn"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-aelgorn",
+        "label": "Haus Aelgorn"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-aelgorn/angharad-aelgorn--person--haus-aelgorn--angharad-aelgorn/character.json",
+      "contentHash": "02869c8277b4b1e6375e69dc11f55c5df245b3728afeaaa0742237e46b6f369b",
+      "directory": {
+        "sourceHash": "02869c8277b4b1e6375e69dc11f55c5df245b3728afeaaa0742237e46b6f369b",
+        "fields": {
+          "name": "Angharad Aelgorn",
+          "title": "Leibgardist",
+          "portrait": "/Stammbäume/assets/images/portraits/haus-aelgorn/angharad-aelgorn.png",
+          "aliases": [],
+          "role": "Leibgardist",
+          "status": "active",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--haus-aelgorn--angharad-aelgorn"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-aelgorn--angharad-aelgorn",
+            "houseId": "house-aelgorn",
+            "houseName": "Haus Aelgorn",
+            "birth": "",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-aelgorn",
+                "personId": "angharad-aelgorn"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-aelgorn--angharad-aelgorn"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-caelrith--urien-caelrith",
+      "name": "Urien Caelrith",
+      "aliases": [],
+      "worldPersonId": "person--haus-caelrith--urien-caelrith",
+      "firestoreDocumentId": "person--haus-caelrith--urien-caelrith",
+      "firestoreDocumentIds": [
+        "person--haus-caelrith--urien-caelrith"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-caelrith",
+        "label": "Haus Caelrith"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-caelrith/urien-caelrith--person--haus-caelrith--urien-caelrith/character.json",
+      "contentHash": "e50f6091dccb5b1dedaa191a6ae465d49299e815d7ed1b6696f24dc069f91fa0",
+      "directory": {
+        "sourceHash": "e50f6091dccb5b1dedaa191a6ae465d49299e815d7ed1b6696f24dc069f91fa0",
+        "fields": {
+          "name": "Urien Caelrith",
+          "title": "Sir · Ritter der Leibgarde",
+          "portrait": "/Stammbäume/assets/images/portraits/haus-caelrith/urien-caelrith.png",
+          "aliases": [],
+          "role": "Ritter der Leibgarde",
+          "status": "active",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--haus-caelrith--urien-caelrith"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-caelrith--urien-caelrith",
+            "houseId": "house-caelrith",
+            "houseName": "Haus Caelrith",
+            "birth": "",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-caelrith",
+                "personId": "urien-caelrith"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-caelrith--urien-caelrith"
+            ]
+          }
+        }
+      }
     }
   ],
   "directoryVersion": 1,
@@ -52633,7 +53606,8 @@
         "person--haus-selfaen--iorwerin-selfaen",
         "person--haus-selfaen--eurig-selfaen",
         "person--haus-selfaen--eirfyd-selfaen",
-        "person--haus-selfaen--morys-selfaen"
+        "person--haus-selfaen--morys-selfaen",
+        "person--celtigerns-wacht--gwenydd-anghof"
       ],
       "Dun Athar": [
         "2bCru7S3YGrzjFnYpnN9",

@@ -23,13 +23,14 @@ function marker(data) {
   return `<span class="family-card-marker family-card-marker--${role} family-node-marker--${nodeKind}"></span>`;
 }
 
-function optionalImage(source, className) {
-  return source
-    ? `<img class="${className}" src="${escapeHtml(source)}" alt="" draggable="false">`
-    : '';
+function optionalImage(source, className, deferred = false) {
+  if (!source) return '';
+  const url = escapeHtml(source);
+  const sourceAttribute = deferred ? `data-chart-image-source="${url}" decoding="async"` : `src="${url}"`;
+  return `<img class="${className}" ${sourceAttribute} alt="" draggable="false">`;
 }
 
-function personCrest(data) {
+function personCrest(data, deferImages) {
   if (!data.crest) return '';
   const houseName = String(data.house || '').trim();
   const label = houseName
@@ -37,20 +38,8 @@ function personCrest(data) {
     : 'Zum zugehörigen Haus';
   return `
     <button class="aleria-person-card__crest-link" type="button" aria-label="${escapeHtml(label)}" title="${escapeHtml(label)}">
-      ${optionalImage(data.crest, 'aleria-person-card__crest')}
+      ${optionalImage(data.crest, 'aleria-person-card__crest', deferImages)}
     </button>`;
-}
-
-function crestPositionStyle(position = {}) {
-  const declarations = [
-    ['--card-crest-left', position.left],
-    ['--card-crest-top', position.top],
-    ['--card-crest-width', position.width],
-    ['--card-crest-height', position.height]
-  ].filter(([, value]) => value);
-  return declarations.length
-    ? ` style="${declarations.map(([name, value]) => `${name}:${escapeHtml(value)}`).join(';')}"`
-    : '';
 }
 
 function crestScaleStyle(data = {}) {
@@ -59,43 +48,58 @@ function crestScaleStyle(data = {}) {
   return ` style="--crest-emblem-scale:${escapeHtml(emblemScale)};--crest-frame-scale:${escapeHtml(frameScale)}"`;
 }
 
-function personCard(data) {
+function personCard(data, deferImages, portraitActionLabel) {
   const role = escapeHtml(data.role || 'core');
   const lineageRole = escapeHtml(data.lineageRole || 'branch');
+  const framePalette = escapeHtml(data.framePalette || data.role || 'core');
   const frameVariant = escapeHtml(data.frameVariant || 'standard');
   const roleLabel = data.legitimacy === 'legitimized'
     ? LEGITIMACY_LABELS.legitimized
     : !['core', 'married'].includes(data.role || 'core') ? data.roleLabel : '';
+  const headLabel = data.lineageRole === 'head' ? (data.lineageRoleLabel || 'Oberhaupt') : '';
   const repeated = data.nodeKind === 'person-appearance';
-  const accessibleLabel = [data.name || 'Person', roleLabel, repeated ? 'Zweitansicht' : '', 'Beziehungen öffnen']
+  const accessibleLabel = [data.name || 'Person', headLabel, roleLabel, repeated ? 'Zweitansicht' : '', 'Beziehungen öffnen']
     .filter(Boolean).join(' · ');
+  const crest = personCrest(data, deferImages);
+  const portrait = optionalImage(data.portrait, 'aleria-person-card__portrait', deferImages);
+  const portraitLabel = `${data.name || 'Person'} · ${portraitActionLabel}`;
+  const marks = [
+    headLabel ? `<span class="family-card-role aleria-person-card__head-mark">${escapeHtml(headLabel)}</span>` : '',
+    roleLabel ? `<span class="family-card-role">${escapeHtml(roleLabel)}</span>` : '',
+    repeated ? '<span class="aleria-person-card__appearance" aria-hidden="true">Zweitansicht</span>' : ''
+  ].filter(Boolean);
   return `
-    <div class="card-inner aleria-chart-card aleria-person-card role-${role} lineage-${lineageRole} frame-${frameVariant}" data-lineage-role="${lineageRole}" tabindex="0" role="button" aria-label="${escapeHtml(accessibleLabel)}"${crestPositionStyle(data.crestPosition)}>
+    <div class="card-inner aleria-chart-card aleria-person-card role-${role} lineage-${lineageRole} frame-${frameVariant}" data-card-palette="${framePalette}" data-lineage-role="${lineageRole}">
       ${marker(data)}
       <div class="aleria-person-card__fill" aria-hidden="true"></div>
-      <div class="aleria-person-card__portrait-backdrop" aria-hidden="true"></div>
-      ${optionalImage(data.portrait, 'aleria-person-card__portrait')}
-      <div class="aleria-person-card__text">
-        ${roleLabel ? `<span class="family-card-role">${escapeHtml(roleLabel)}</span>` : ''}
-        <span class="family-card-name">${escapeHtml(data.name)}</span>
-        ${data.title ? `<span class="family-card-title">${escapeHtml(data.title)}</span>` : ''}
-        ${data.house ? `<span class="family-card-house">${escapeHtml(data.house)}</span>` : ''}
-        ${data.life ? `<span class="family-card-life">${escapeHtml(data.life)}</span>` : ''}
+      <button class="aleria-person-card__relations" type="button" aria-label="${escapeHtml(accessibleLabel)}"></button>
+      <div class="aleria-person-card__info">
+        ${crest || marks.length ? `<div class="aleria-person-card__seal-row">
+          ${crest}
+          ${marks.length ? `<div class="aleria-person-card__marks">${marks.join('')}</div>` : ''}
+        </div>` : ''}
+        <div class="aleria-person-card__text">
+          <span class="family-card-name">${escapeHtml(data.name)}</span>
+          ${data.title ? `<span class="family-card-title">${escapeHtml(data.title)}</span>` : ''}
+          ${data.house ? `<span class="family-card-house">${escapeHtml(data.house)}</span>` : ''}
+          ${data.life ? `<span class="family-card-life">${escapeHtml(data.life)}</span>` : ''}
+        </div>
       </div>
-      ${optionalImage(data.frameAsset, 'aleria-person-card__frame')}
-      ${repeated ? '<span class="aleria-person-card__appearance" aria-hidden="true">Zweitansicht</span>' : ''}
-      ${personCrest(data)}
+      <div class="aleria-person-card__portrait-window">
+        <div class="aleria-person-card__portrait-backdrop" aria-hidden="true"></div>
+        ${portrait ? `<button class="aleria-person-card__portrait-action" type="button" aria-label="${escapeHtml(portraitLabel)}">${portrait}</button>` : ''}
+      </div>
     </div>`;
 }
 
-function crestNode(data) {
+function crestNode(data, deferImages) {
   const isLinkedHouse = data.nodeKind === 'cadet-house';
   return `
     <div class="card-inner aleria-chart-card aleria-crest-node${isLinkedHouse ? ' aleria-crest-node--linked' : ''}"${isLinkedHouse ? ` style="--linked-house-offset:${FAMILY_CHART_CARD_LAYOUT.linkedHouseOffsetY}px"` : ''}>
       ${marker(data)}
       <div class="aleria-crest-node__seal"${crestScaleStyle(data)}>
         <div class="aleria-crest-node__emblem-clip">
-          ${optionalImage(data.portrait, 'aleria-crest-node__emblem')}
+          ${optionalImage(data.portrait, 'aleria-crest-node__emblem', deferImages)}
         </div>
         ${optionalImage(data.crestFrameAsset, 'aleria-crest-node__frame')}
       </div>
@@ -132,13 +136,16 @@ function timeNode(data) {
     </div>`;
 }
 
-export function createFamilyChartCardHtml(hierarchyDatum) {
+export function createFamilyChartCardHtml(hierarchyDatum, {
+  deferImages = false,
+  portraitActionLabel = 'Biografie öffnen'
+} = {}) {
   const data = hierarchyDatum?.data?.data || hierarchyDatum?.data || {};
   if (data.nodeKind === 'time-jump-stage') {
     return '<div class="card-inner aleria-chart-card aleria-time-jump-stage" aria-hidden="true"></div>';
   }
-  if (['house-crest', 'cadet-house', 'house-origin'].includes(data.nodeKind)) return crestNode(data);
+  if (['house-crest', 'cadet-house', 'house-origin'].includes(data.nodeKind)) return crestNode(data, deferImages);
   if (data.nodeKind === 'line-end') return lineEndNode(data);
   if (data.nodeKind === 'time-gap' || data.nodeKind === 'time-jump') return timeNode(data);
-  return personCard(data);
+  return personCard(data, deferImages, portraitActionLabel);
 }

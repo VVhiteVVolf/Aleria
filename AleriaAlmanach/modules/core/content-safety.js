@@ -52,13 +52,15 @@ function sanitizeStyleUrl(src) {
   return safe ? safe.replace(/['"()\\r\\n]/g, '') : '';
 }
 
-function sanitizeHref(href) {
+function sanitizeHref(href, { encodeForHtml = true } = {}) {
   const value = String(href ?? '').trim();
   if (!value) return '';
   if (/^(?:javascript|data|vbscript):/i.test(value)) return '';
-  if (/^https?:\/\//i.test(value)) return isSafeHttpUrl(value) ? escapeHtml(value) : '';
-  if (/^(?:\.{0,2}\/|\/)(?!\/|\\)/.test(value)) return escapeHtml(value);
-  return '';
+  const allowed = /^https?:\/\//i.test(value)
+    ? isSafeHttpUrl(value)
+    : /^(?:\.{0,2}\/|\/)(?!\/|\\)/.test(value);
+  if (!allowed) return '';
+  return encodeForHtml ? escapeHtml(value) : value;
 }
 
 const _preloadedImageSrcs = new Set();
@@ -96,7 +98,8 @@ function sanitizeContentHtml(value) {
     }
 
     if (el.tagName === 'A') {
-      const href = sanitizeHref(el.getAttribute('href') || '');
+      // The DOM serializer encodes attribute values when it emits HTML.
+      const href = sanitizeHref(el.getAttribute('href') || '', { encodeForHtml: false });
       const text = el.textContent || '';
       Array.from(el.attributes).forEach(attr => el.removeAttribute(attr.name));
       if (!href) {

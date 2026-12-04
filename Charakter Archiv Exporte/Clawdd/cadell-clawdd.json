@@ -1,0 +1,69 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-04T19:02:42Z",
+  "sourcePath": "Charakter Archiv Exporte/Clawdd/cadell-clawdd.json",
+  "character": {
+    "id": "person--clawdd--person-c1f3fd6a",
+    "name": "Cadell Clawdd",
+    "title": "Ritter",
+    "gender": "male",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/cadell-clawdd.jpeg",
+    "bio": "Cadell war Ritter und der Sohn Madogs. Er ist in der Familienquelle als verstorben verzeichnet. Sein Todesjahr ist offen.",
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Cadell Clawdd",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Cadell Clawdd"
+        },
+        {
+          "label": "Familie",
+          "value": "Haus Clawdd"
+        },
+        {
+          "label": "Geburtsjahr",
+          "value": "1708"
+        },
+        {
+          "label": "Einordnung",
+          "value": "Ritter"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/cadell-clawdd.jpeg",
+        "biographyTitle": "Ritter",
+        "biographyText": "Cadell war Ritter und der Sohn Madogs. Er ist in der Familienquelle als verstorben verzeichnet. Sein Todesjahr ist offen.",
+        "documentsTitle": "Haus und Stammbaum",
+        "documents": [
+          {
+            "title": "Personenkarte im Stammbaum",
+            "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+            "text": "Überlieferte Familienbeziehungen",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-c1f3fd6a"
+          },
+          {
+            "title": "Haus Clawdd",
+            "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+            "text": "Hausgeschichte und Familie",
+            "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--clawdd--person-c1f3fd6a"
+    },
+    "genealogy": {
+      "worldPersonId": "person--clawdd--person-c1f3fd6a",
+      "houseId": "house-clawdd",
+      "houseName": "Haus Clawdd",
+      "birth": "1708",
+      "death": "",
+      "status": "dead"
+    },
+    "archived": false
+  }
+}

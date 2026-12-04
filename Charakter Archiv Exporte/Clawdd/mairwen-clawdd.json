@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-04T19:02:42Z",
+  "sourcePath": "Charakter Archiv Exporte/Clawdd/mairwen-clawdd.json",
+  "character": {
+    "id": "person--clawdd--person-ef08df34",
+    "name": "Mairwen Clawdd",
+    "title": "",
+    "gender": "female",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/mairwen-clawdd-v1.webp",
+    "bio": "Mairwen ist Cynans Tochter und Hywels Schwester. Ihre Ehe ist überliefert. Der Name ihres Ehemanns und das Zielhaus sind offen.",
+    "age": 40,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Mairwen Clawdd",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Mairwen Clawdd"
+        },
+        {
+          "label": "Familie",
+          "value": "Haus Clawdd"
+        },
+        {
+          "label": "Geburtsjahr",
+          "value": "1700"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-clawdd/mairwen-clawdd-v1.webp",
+        "biographyTitle": "Biografie",
+        "biographyText": "Mairwen ist Cynans Tochter und Hywels Schwester. Ihre Ehe ist überliefert. Der Name ihres Ehemanns und das Zielhaus sind offen.",
+        "documentsTitle": "Haus und Stammbaum",
+        "documents": [
+          {
+            "title": "Personenkarte im Stammbaum",
+            "icon": "../Stammbäume/assets/images/toolbar/lineage.png",
+            "text": "Überlieferte Familienbeziehungen",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-clawdd&mode=view&person=person-ef08df34"
+          },
+          {
+            "title": "Haus Clawdd",
+            "icon": "../Stammbäume/assets/images/toolbar/overview.png",
+            "text": "Hausgeschichte und Familie",
+            "link": "../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clawdd"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--clawdd--person-ef08df34"
+    },
+    "genealogy": {
+      "worldPersonId": "person--clawdd--person-ef08df34",
+      "houseId": "house-clawdd",
+      "houseName": "Haus Clawdd",
+      "birth": "1700",
+      "death": "",
+      "status": "alive"
+    },
+    "archived": false
+  }
+}
