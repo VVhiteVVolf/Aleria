@@ -2,7 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-import successor from './support/gwniwr-maerllys-registry-upgrade-source-review-20261108.json' with { type: 'json' };
+import originHouseReview from './support/gwniwr-maerllys-registry-upgrade-source-review-20261108.json' with { type: 'json' };
+import successor from './support/celtigerns-registry-upgrade-source-review-20261204.json' with { type: 'json' };
 import argall from './support/gwynthor-argall-family-review-20261105.json' with { type: 'json' };
 import { assertReviewedArgallSourceFile } from './support/reviewed-registry-upgrade-source.mjs';
 
@@ -12,14 +13,14 @@ const source = argall.layoutRevisionCorrection.proof.sourceFiles.find(item => it
 const hash = value => createHash('sha256').update(value).digest('hex');
 const currentReview = value => ({ ...structuredClone(successor), currentSha256: hash(value) });
 
-test('the two exact source edits restore the unchanged historical source hash and receipts', () => {
+test('the reviewed source chain restores the unchanged historical source hash and receipts', () => {
   assert.equal(assertReviewedArgallSourceFile(source, bytes), source.sha256);
   assert.equal(source.sha256, 'cf920821519a469452e7f54db3b82dba93504861c6aacdec23f5b4e751ec8b96');
-  assert.deepEqual(successor.historicalReceipts, [
+  assert.deepEqual(originHouseReview.historicalReceipts, [
     { path: 'Kontinente/tests/support/gwynthor-argall-family-review-20261105.json', sha256: '4c16c5da3a30f6a3beaf0315cd1925b2bf60ddc4649a5005c556c713a3ebcd4b' },
     { path: 'Stammbäume/tests/fixtures/argall-portrait-affair-amendment-20261105.json', sha256: '38871af260392343218b453b93992c9b48e44c1c02e7591cb0835159bdce216b' }
   ]);
-  for (const receipt of successor.historicalReceipts) assert.equal(hash(readFileSync(new URL(receipt.path, root))), receipt.sha256, receipt.path);
+  for (const receipt of originHouseReview.historicalReceipts) assert.equal(hash(readFileSync(new URL(receipt.path, root))), receipt.sha256, receipt.path);
   for (const item of argall.layoutRevisionCorrection.proof.sourceFiles.filter(item => item.path !== successor.path)) {
     const actual = readFileSync(new URL(item.path, root));
     assert.equal(assertReviewedArgallSourceFile(item, actual), item.sha256, item.path);

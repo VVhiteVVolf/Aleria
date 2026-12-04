@@ -1,3 +1,4 @@
+import chartReleaseReview from './parentage-source-review-20261204-family-chart.json' with { type:'json' };
 import utf8Review from './parentage-source-review-20261202-utf8.json' with { type:'json' };
 import performanceReview from './parentage-source-review-20261202.json' with { type:'json' };
 import cenyrReview from './parentage-source-review-20261128.json' with { type:'json' };
@@ -22,7 +23,11 @@ export function reviewedParentageSourceHash(source,bytes) {
   assert.equal(utf8Review.path,performanceReview.path,label+'/utf8-successor-path');
   assert.equal(utf8Review.predecessorSha256,performanceReview.currentSha256,label+'/utf8-successor-chain');
   assert.equal(utf8Review.hunks.length,1,label+'/utf8-hunks');
-  const beforeUtf8=restoreReviewedSource(bytes,utf8Review,label+'/utf8');
+  assert.equal(chartReleaseReview.path,utf8Review.path,label+'/chart-release-successor-path');
+  assert.equal(chartReleaseReview.predecessorSha256,utf8Review.currentSha256,label+'/chart-release-successor-chain');
+  assert.equal(chartReleaseReview.hunks.length,13,label+'/chart-release-hunks');
+  const beforeChartRelease=restoreReviewedSource(bytes,chartReleaseReview,label+'/chart-release');
+  const beforeUtf8=restoreReviewedSource(beforeChartRelease,utf8Review,label+'/utf8');
   const november28=restoreReviewedSource(beforeUtf8,performanceReview,label+'/performance');
   const publicNovember=restoreReviewedSource(november28,cenyrReview,label+'/cenyr');
   const predecessor=restoreReviewedSource(publicNovember,layoutReview,label+'/layout');

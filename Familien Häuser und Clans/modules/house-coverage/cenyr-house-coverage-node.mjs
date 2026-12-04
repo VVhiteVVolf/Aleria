@@ -139,8 +139,10 @@ async function inspectFamilyCoverage(mergedRecord, authoringIndex) {
     } catch { dataEvaluation = 'requires-shared-data-runtime'; }
   }
   const publishedId = mergedRecord.publishedFamilyId || published.find(record => resolveCanonicalFamilyId(record.id || record.familyId) === id)?.familyId;
-  const snapshotUrl = publishedId ? new URL(`assets/data/published-families/${encodeURIComponent(publishedId)}.json`, genealogy) : null;
-  const snapshot = snapshotUrl && fs.existsSync(snapshotUrl) ? readJson(snapshotUrl) : null;
+  // The tree startup resolves aliases before requesting the published file.
+  const snapshotUrl = new URL(`assets/data/published-families/${encodeURIComponent(id)}.json`, genealogy);
+  const envelope = fs.existsSync(snapshotUrl) ? readJson(snapshotUrl) : null;
+  const snapshot = envelope?.family?.document?.id === id ? envelope : null;
   const seedBio = registered?.family?.extensions?.houseBiographyModule;
   let effectiveFamily = registered?.family || snapshot?.family;
   if (snapshot?.family) effectiveFamily = reconcileFamilyWithProjectOrigin({ family: snapshot.family, projectOriginFamily: registered?.family }).family;

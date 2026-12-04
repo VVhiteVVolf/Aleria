@@ -1,0 +1,39 @@
+{
+  "schema": "aleria.reviewed-source-successor",
+  "schemaVersion": 1,
+  "id": "celtigerns-registry-upgrade-source-20261204",
+  "path": "Stammbäume/assets/js/services/family-registry-upgrade.js",
+  "predecessorSha256": "3c05eb5b5e041a21d8be9c443270cda3118b2769c38fd654b2e493802e3322a7",
+  "currentSha256": "3788fb5ec772784876469b65874b0cb0c0d773205feb0e2d046620a324ff6463",
+  "reason": "Celtigerns Wacht family corrections use reviewed legacy structure upgrades and preserve custom document or person fields. Reverse these exact edits before checking the earlier originHouse review.",
+  "hunks": [
+    {
+      "before": "import { normalizeFamily } from '../domain/family-schema.js';\nimport { withCwingodHouseNameUpgrade } from '../data/cwingod-house-name-upgrade.js';\nimport { houseBiographyDefaultUpgrade } from '../modules/house-biography/house-biography-default-upgrade.js?v=20261104-content-lore-v1';\nimport { correctRegisteredExtensionValue } from './family-registry-extension-corrections.js';\n",
+      "after": "import { normalizeFamily } from '../domain/family-schema.js';\nimport { upgradeCeltigernsWachtDraft } from '../data/celtigerns-wacht-families/legacy-structure-upgrade.js';\nimport { withCwingodHouseNameUpgrade } from '../data/cwingod-house-name-upgrade.js';\nimport { houseBiographyDefaultUpgrade } from '../modules/house-biography/house-biography-default-upgrade.js?v=20261104-content-lore-v1';\nimport { correctRegisteredExtensionValue } from './family-registry-extension-corrections.js';\n"
+    },
+    {
+      "before": "    ? localRevision < revisions[field] : fallback);\n}\n\nfunction mergeRegisteredManagedFields(registeredValue = {}, localValue = {}, fieldNames = []) {\n  const result = { ...registeredValue, ...localValue };\n  fieldNames.forEach(fieldName => {\n    if (Object.hasOwn(registeredValue, fieldName)) result[fieldName] = registeredValue[fieldName];\n  });\n  return result;\n}\n",
+      "after": "    ? localRevision < revisions[field] : fallback);\n}\n\nfunction matchesRegisteredDefault(current, registered, previousValues) {\n  if (!Array.isArray(previousValues)) return true;\n  const serialized = JSON.stringify(current);\n  return serialized === JSON.stringify(registered) || previousValues.some(value => JSON.stringify(value) === serialized);\n}\n\nfunction mergeRegisteredManagedFields(registeredValue = {}, localValue = {}, fieldNames = [], previousValues = {}) {\n  const result = { ...registeredValue, ...localValue };\n  fieldNames.forEach(fieldName => {\n    if (Object.hasOwn(registeredValue, fieldName)\n      && matchesRegisteredDefault(localValue[fieldName], registeredValue[fieldName], previousValues[fieldName])) {\n      result[fieldName] = registeredValue[fieldName];\n    }\n  });\n  return result;\n}\n"
+    },
+    {
+      "before": "        // Editorial defaults may be replaced only while the saved value still\n        // matches a known former default. Personal research remains local.\n        const previousValues = entity.extensions?.registryManagedFieldPreviousValues?.[fieldName];\n        if (Array.isArray(previousValues)\n          && !previousValues.some(value => JSON.stringify(value) === JSON.stringify(localEntity[fieldName]))\n          && JSON.stringify(localEntity[fieldName]) !== JSON.stringify(entity[fieldName])) return;\n        // A source revision that only fills missing data preserves locally\n        // supplied values. Later explicit corrections keep their usual rules.\n        const fillOnlyRevision = entity.extensions?.registryManagedFieldFillOnlyRevisions?.[fieldName];\n",
+      "after": "        // Editorial defaults may be replaced only while the saved value still\n        // matches a known former default. Personal research remains local.\n        const previousValues = entity.extensions?.registryManagedFieldPreviousValues?.[fieldName];\n        if (!matchesRegisteredDefault(localEntity[fieldName], entity[fieldName], previousValues)) {\n          return;\n        }\n        // A source revision that only fills missing data preserves locally\n        // supplied values. Later explicit corrections keep their usual rules.\n        const fillOnlyRevision = entity.extensions?.registryManagedFieldFillOnlyRevisions?.[fieldName];\n"
+    },
+    {
+      "before": "}\n\nexport function resolveRegisteredFamilyUpgrade(registeredInput, localInput) {\n  const local = normalizeFamily(localInput);\n  const sourceFamily = normalizeFamily(registeredInput);\n  const applyManagedEntityFields = shouldApplyManagedEntityFields(sourceFamily, local);\n  // Biography-only revisions must not add fresh naming-upgrade metadata to\n  // otherwise unchanged house nodes. Explicit source field patches remain on\n",
+      "after": "}\n\nexport function resolveRegisteredFamilyUpgrade(registeredInput, localInput) {\n  const sourceFamily = normalizeFamily(registeredInput);\n  const local = upgradeCeltigernsWachtDraft(sourceFamily, normalizeFamily(localInput));\n  const applyManagedEntityFields = shouldApplyManagedEntityFields(sourceFamily, local);\n  // Biography-only revisions must not add fresh naming-upgrade metadata to\n  // otherwise unchanged house nodes. Explicit source field patches remain on\n"
+    },
+    {
+      "before": "  const mergedDocument = mergeRegisteredManagedFields(\n    registered.document,\n    local.document,\n    metadataFieldsForUpgrade(registered, localRevision, 'registryManagedDocumentFields')\n  );\n  const mergedView = mergeRegisteredManagedFields(\n    registered.view,\n",
+      "after": "  const mergedDocument = mergeRegisteredManagedFields(\n    registered.document,\n    local.document,\n    metadataFieldsForUpgrade(registered, localRevision, 'registryManagedDocumentFields'),\n    registered.extensions?.registryManagedDocumentFieldPreviousValues\n  );\n  const mergedView = mergeRegisteredManagedFields(\n    registered.view,\n"
+    },
+    {
+      "before": "  );\n  const registryManagedUpgradeMetadata = Object.fromEntries([\n    'registryManagedDocumentFields',\n    'registryManagedDocumentFieldRevisions',\n    'registryManagedEntitySourceRevision',\n    'registryManagedExtensionFields',\n",
+      "after": "  );\n  const registryManagedUpgradeMetadata = Object.fromEntries([\n    'registryManagedDocumentFields',\n    'registryManagedDocumentFieldPreviousValues',\n    'registryManagedDocumentFieldRevisions',\n    'registryManagedEntitySourceRevision',\n    'registryManagedExtensionFields',\n"
+    },
+    {
+      "before": "    if (extensionKey === 'registryManagedEntitySourceRevision') {\n      return Number.isInteger(fieldNames) ? [[extensionKey, fieldNames]] : [];\n    }\n    if (extensionKey.endsWith('FieldRevisions')) return fieldNames && typeof fieldNames === 'object'\n      ? [[extensionKey, { ...fieldNames }]] : [];\n    return Array.isArray(fieldNames) ? [[extensionKey, [...fieldNames]]] : [];\n  }));\n",
+      "after": "    if (extensionKey === 'registryManagedEntitySourceRevision') {\n      return Number.isInteger(fieldNames) ? [[extensionKey, fieldNames]] : [];\n    }\n    if (extensionKey.endsWith('FieldRevisions') || extensionKey.endsWith('FieldPreviousValues')) return fieldNames && typeof fieldNames === 'object'\n      ? [[extensionKey, { ...fieldNames }]] : [];\n    return Array.isArray(fieldNames) ? [[extensionKey, [...fieldNames]]] : [];\n  }));\n"
+    }
+  ]
+}

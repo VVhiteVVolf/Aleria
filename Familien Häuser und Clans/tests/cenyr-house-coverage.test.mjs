@@ -8,6 +8,10 @@ import { getCenyrPlacement, normalizePublicAllowlist, hasCenyrCoverageGaps } fro
 import { loadPublicCenyrCoverageInputs, auditCenyrHouseCoverage } from '../modules/house-coverage/cenyr-house-coverage-node.mjs';
 import { runCenyrCoverageCli } from '../scripts/check-cenyr-house-coverage.mjs';
 import { reconcileFamilyWithProjectOrigin } from '../../Stammbäume/assets/js/modules/family-sync/project-origin-reconciliation.js';
+import { applyPublishedFamilyPriority } from '../../Stammbäume/assets/js/modules/family-sync/published-family-priority.js';
+import { createGitHubFamilyRepository } from '../../Stammbäume/assets/js/modules/github-publication/github-family-repository.js';
+import { resolveCanonicalFamilyId } from '../../Stammbäume/assets/js/modules/family-registry/family-id-aliases.js';
+import { createFamilyStore } from '../../Stammbäume/assets/js/state/family-store.js';
 import { createRuralFamilyCoverageProfile } from '../modules/house-coverage/rural-family-profile.mjs';
 import { GWENITHEN_LOCALITY } from '../../Stammbäume/assets/js/data/caer-ysgellfor/gwenithen-family.js';
 import { YSGELLFOR_NEW_FAMILIES } from '../../Stammbäume/assets/js/data/caer-ysgellfor/resident-families.js';
@@ -62,6 +66,35 @@ test('the real dynamic public scope has accessible profiles, effective biographi
     assert.ok(image, record.stableId);
     assert.ok(fs.statSync(new URL(image, root)).isFile(), record.stableId);
   }
+});
+
+test('Clawdd aliases use the house biography in the canonical project family at tree startup', async () => {
+  const legacySnapshotUrl = new URL('Stammbäume/assets/data/published-families/clawdd.json', root);
+  const legacy = JSON.parse(fs.readFileSync(legacySnapshotUrl, 'utf8'));
+  assert.equal(legacy.family.document.id, 'clawdd');
+  const familyId = resolveCanonicalFamilyId(legacy.family.document.id);
+  assert.equal(familyId, 'haus-clawdd');
+  const projectOriginFamily = input.projectById.get(familyId).family;
+  const requestedUrls = [];
+  const repository = createGitHubFamilyRepository({ fetchRef: async url => {
+    requestedUrls.push(url);
+    const file = new URL(`Stammbäume/${url}`, root);
+    return fs.existsSync(file)
+      ? Response.json(JSON.parse(fs.readFileSync(file, 'utf8')))
+      : new Response(null, { status: 404 });
+  } });
+  const store = createFamilyStore(projectOriginFamily);
+  const initialBiography = store.getState().family.extensions.houseBiographyModule;
+  assert.ok(initialBiography.house.biographyText.trim());
+  assert.equal(await applyPublishedFamilyPriority({ requestedFamilyId: familyId, initialFamilyId: familyId,
+    projectOriginFamily, store, cloudRepository: repository }), false);
+  assert.deepEqual(requestedUrls, ['assets/data/published-families/haus-clawdd.json']);
+  assert.deepEqual(store.getState().family.extensions.houseBiographyModule, initialBiography);
+  const covered = report.records.find(record => record.stableId === familyId);
+  assert.equal(covered.existingBiography.present, true);
+  assert.equal(covered.existingBiography.managed, true);
+  assert.equal(covered.existingBiography.source, 'current-project-registry');
+  assert.equal(covered.links.biographyBackLinkCanonical, true);
 });
 
 test('actual house frames, family-profile links and supported biography return links use canonical local destinations', () => {

@@ -34,12 +34,19 @@ const ids = cards => Array.from(cards, card => card.id).filter(Boolean).sort();
 const visible = record => houseRegistry.byId(record.id)?.status === 'active'
   || [...local, ...Object.values(territories).flatMap(groups => groups.flatMap(group => group.cards))].some(card => card.id === record.id);
 const placements = record => [record, ...(record.additionalPlacements || [])];
+const hasCurrentLlamreisPlacement = record => record.family.extensions?.historicalStatus !== 'outcast'
+  && placements(record).some(placement => placement.folderPath.includes('Celtigerns Wacht')
+    && placement.folderPath.includes('Llamreis Ankunft'));
 
 test('Grafschaft zeigt alle großen Häuser, ausschließlich örtliche kleinere Häuser und die drei historischen Ausnahmen', () => {
   assert.deepEqual(ids(countySections[0].cards), ['arwydd','draig','gafyr','gwefrydd','gwyvern','saethwyr','wyrm'].map(id => 'haus-' + id).sort());
-  assert.deepEqual(ids([...countySections[1].cards,...countySections[2].cards]), FAMILY_REGISTRY.filter(record=>visible(record)&&placements(record).some(p=>p.folderPath.includes('Celtigerns Wacht')&&p.folderPath.includes('Llamreis Ankunft'))&&!countySections[0].cards.some(card=>card.id===record.id)).map(record=>record.id).sort());
-  for (const card of [...countySections[1].cards, ...countySections[2].cards]) {
-    assert.ok(placements(FAMILY_REGISTRY.find(record => record.id === card.id)).some(p => p.folderPath.includes('Llamreis Ankunft')), card.id);
+  const lesserCards = [...countySections[1].cards, ...countySections[2].cards];
+  const expectedLesser = FAMILY_REGISTRY.filter(record => visible(record) && hasCurrentLlamreisPlacement(record)
+    && !countySections[0].cards.some(card => card.id === record.id)).map(record => record.id).sort();
+  assert.deepEqual(ids(lesserCards), expectedLesser);
+  for (const card of lesserCards) {
+    const record = FAMILY_REGISTRY.find(candidate => candidate.id === card.id);
+    assert.ok(record && hasCurrentLlamreisPlacement(record), card.id);
   }
   assert.deepEqual(ids(countySections[3].cards), ['haus-ard-conbhron','haus-illysywen','haus-ui-talamh']);
   assert.ok(!local.some(card => card.id === 'haus-von-hochreuth'));
@@ -84,7 +91,7 @@ test('Unterherrschaften führen alle eigenen registrierten Häuser, ohne ihre kl
 test('Ritterfürsten zeigen die ihrer Herrschaft zugeordneten Häuser und Familien', () => {
   for (const [key, expected] of [
     ['gafyr', ['caws','chamois','gafyr','gofal','gostyn','mur','tlawd']],
-    ['saethwyr', ['chwedlonol','eneiniog','hwylbren','macrell','penwaig','saethwyr']],
+    ['saethwyr', ['chwedlonol','clawdd','eneiniog','hwylbren','macrell','penwaig','saethwyr']],
     ['wyrm', ['argall','blevis','brogar','cludwyr','crewe','glyn','jernigan','loer','rhyddid','talfryn','tarw','tynged','wyrm']],
   ]) {
     const cards = territories[key].filter(section => section.title !== 'Ausgestoßene Häuser').flatMap(section => section.cards);
@@ -96,6 +103,10 @@ test('Haus Bwach erscheint als ausgestoßenes ehemaliges Haus von Gwaulwyn', () 
   const section = territories.gafyr.find(group => group.title === 'Ausgestoßene Häuser');
   assert.deepEqual(ids(section.cards), ['haus-bwach']);
   const [bwach] = section.cards;
+  const record = FAMILY_REGISTRY.find(candidate => candidate.id === bwach.id);
+  assert.equal(record.family.extensions?.historicalStatus, 'outcast');
+  assert.ok(placements(record).some(placement => placement.folderPath.at(-1) === 'Gwaulwyn'));
+  assert.ok(!local.some(card => card.id === bwach.id));
   assert.equal(bwach.seat, 'Ehemals über Gwaulwyn');
   assert.equal(bwach.rank, 'Ausgestoßen');
   assert.ok(!bwach.liege);

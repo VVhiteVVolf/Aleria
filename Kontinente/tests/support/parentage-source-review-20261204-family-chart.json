@@ -1,0 +1,62 @@
+{
+  "schema": "aleria.reviewed-parentage-source-successor",
+  "schemaVersion": 1,
+  "base": "fe129e8f55f2406ac506dc232a3bba86f8c910ff",
+  "path": "Stammbäume/assets/js/adapters/family-chart-adapter.js",
+  "predecessorSha256": "366387f9d429e378f4db77ac16145ffac89c4521b1b32839794abc80dc1b7246",
+  "currentSha256": "a07a0bda0787c9ba7ff0fbdd01e772ff9fa8e61b2740754c15951fd91c5ff8b7",
+  "hunks": [
+    {
+      "before": "} from './family-chart-descendant-alignment.js';\nimport { createFamilyChartLinkRenderer } from './family-chart-link-renderer.js';\nimport { createFamilyChartRelationshipFocus } from './family-chart-relationship-focus.js';\nimport { changeFamilyChartZoom } from './family-chart-zoom.js';\nimport { createFamilyChartHouseOffshootRenderer } from './family-chart-house-offshoot-renderer.js';\nimport { applyFamilyChartLayoutPipeline } from './family-chart-layout-pipeline.js';\nimport {\n",
+      "after": "} from './family-chart-descendant-alignment.js';\nimport { createFamilyChartLinkRenderer } from './family-chart-link-renderer.js';\nimport { createFamilyChartRelationshipFocus } from './family-chart-relationship-focus.js';\nimport { createFamilyChartCardImageLoader } from './family-chart-card-images.js';\nimport { locateFamilyChartPerson } from './family-chart-person-location.js';\nimport { changeFamilyChartZoom, fitFamilyChartViewport } from './family-chart-zoom.js';\nimport { createFamilyChartHouseOffshootRenderer } from './family-chart-house-offshoot-renderer.js';\nimport { applyFamilyChartLayoutPipeline } from './family-chart-layout-pipeline.js';\nimport {\n"
+    },
+    {
+      "before": "\nconst ADAPTER_ID = 'family-chart';\nconst LIBRARY_VERSION = '0.9.0';\nconst PARENTAGE_PRIORITY = Object.freeze({\n  biological: 0,\n  adoptive: 1,\n",
+      "after": "\nconst ADAPTER_ID = 'family-chart';\nconst LIBRARY_VERSION = '0.9.0';\nconst CHART_TRANSITION_MS = 260;\nconst PARENTAGE_PRIORITY = Object.freeze({\n  biological: 0,\n  adoptive: 1,\n"
+    },
+    {
+      "before": "});\n\nexport function isPortraitCardEvent(event) {\n  return Boolean(event?.target?.closest?.('.aleria-person-card__portrait'));\n}\n\nexport function isPersonCrestCardEvent(event) {\n",
+      "after": "});\n\nexport function isPortraitCardEvent(event) {\n  return Boolean(event?.target?.closest?.('.aleria-person-card__portrait-action'));\n}\n\nexport function isPersonCrestCardEvent(event) {\n"
+    },
+    {
+      "before": "  const cardHouseEmblem = person.extensions.cardHouseEmblem || house?.emblem || '';\n  // Bastarde dürfen das Hauswappen nicht führen und tragen das neutrale Siegel –\n  // außer sie wurden nachträglich legitimiert, dann gilt das Hauswappen wieder.\n  const crest = frame.displayCrest === false\n    ? ''\n    : role.id === 'bastard' && legitimacy !== 'legitimized'\n      ? PORTRAIT_PLACEHOLDERS.crest\n      : (cardHouseEmblem || PORTRAIT_PLACEHOLDERS.crest);\n  return {\n    id: person.id,\n    data: {\n",
+      "after": "  const cardHouseEmblem = person.extensions.cardHouseEmblem || house?.emblem || '';\n  // Bastarde dürfen das Hauswappen nicht führen und tragen das neutrale Siegel –\n  // außer sie wurden nachträglich legitimiert, dann gilt das Hauswappen wieder.\n  const crest = role.id === 'bastard' && legitimacy !== 'legitimized'\n    ? PORTRAIT_PLACEHOLDERS.crest\n    : (cardHouseEmblem || PORTRAIT_PLACEHOLDERS.crest);\n  return {\n    id: person.id,\n    data: {\n"
+    },
+    {
+      "before": "      house: cardHouseName,\n      life: formatLifeLine(person),\n      portrait: resolvePortraitSource(person),\n      crest: lineageRole.isHouseHead ? '' : crest,\n      frameAsset: frame.asset,\n      frameVariant: frame.variant,\n      crestPosition: frame.crestPosition,\n      role: role.id,\n      roleLabel: role.label,\n      legitimacy,\n",
+      "after": "      house: cardHouseName,\n      life: formatLifeLine(person),\n      portrait: resolvePortraitSource(person),\n      crest,\n      framePalette: frame.palette,\n      frameVariant: frame.variant,\n      role: role.id,\n      roleLabel: role.label,\n      legitimacy,\n"
+    },
+    {
+      "before": "  let destroyed = false;\n  container.classList.add('f3', 'f3-cont');\n  const chart = runtime.f3.createChart(container, overview.data);\n\n  function ensureActive() {\n    if (destroyed) throw new Error('Die Family-Chart-Sitzung wurde bereits beendet.');\n",
+      "after": "  let destroyed = false;\n  container.classList.add('f3', 'f3-cont');\n  const chart = runtime.f3.createChart(container, overview.data);\n  const cardImages = config.deferImages ? createFamilyChartCardImageLoader({ container, runtime }) : null;\n\n  function ensureActive() {\n    if (destroyed) throw new Error('Die Family-Chart-Sitzung wurde bereits beendet.');\n"
+    },
+    {
+      "before": "\n  const relationshipFocus = createFamilyChartRelationshipFocus({\n    container,\n    onReferenceActivate(payload) {\n      const datum = converted.data.find(person => person.id === payload.personId);\n      config.onPersonClick?.({ ...payload, personId: datum?.data?.aleria?.personId || payload.personId });\n",
+      "after": "\n  const relationshipFocus = createFamilyChartRelationshipFocus({\n    container,\n    scheduleFrame: runtime.requestAnimationFrame?.bind(runtime),\n    cancelFrame: runtime.cancelAnimationFrame?.bind(runtime),\n    onReferenceActivate(payload) {\n      const datum = converted.data.find(person => person.id === payload.personId);\n      config.onPersonClick?.({ ...payload, personId: datum?.data?.aleria?.personId || payload.personId });\n"
+    },
+    {
+      "before": "\n  function applyView(render = false) {\n    const chartDepths = resolveFamilyChartViewDepths(overview.data, rootPersonId, view);\n    chart.setTransitionTime?.(260);\n    chart.setCardXSpacing?.(FAMILY_CHART_CARD_LAYOUT.horizontalSpacing);\n    chart.setCardYSpacing?.(FAMILY_CHART_CARD_LAYOUT.verticalSpacing);\n    chart.setShowSiblingsOfMain?.(view.showSiblings !== false);\n",
+      "after": "\n  function applyView(render = false) {\n    const chartDepths = resolveFamilyChartViewDepths(overview.data, rootPersonId, view);\n    chart.setTransitionTime?.(CHART_TRANSITION_MS);\n    chart.setCardXSpacing?.(FAMILY_CHART_CARD_LAYOUT.horizontalSpacing);\n    chart.setCardYSpacing?.(FAMILY_CHART_CARD_LAYOUT.verticalSpacing);\n    chart.setShowSiblingsOfMain?.(view.showSiblings !== false);\n"
+    },
+    {
+      "before": "      width: FAMILY_CHART_CARD_LAYOUT.width,\n      height: FAMILY_CHART_CARD_LAYOUT.height\n    });\n    card?.setCardInnerHtmlCreator?.(createFamilyChartCardHtml);\n    card?.setOnCardClick?.((event, datum) => {\n      const metadata = datum?.data?.data?.aleria || datum?.data?.aleria || {};\n      const chartNodeId = datum?.data?.id || datum?.id;\n",
+      "after": "      width: FAMILY_CHART_CARD_LAYOUT.width,\n      height: FAMILY_CHART_CARD_LAYOUT.height\n    });\n    card?.setCardInnerHtmlCreator?.(datum => createFamilyChartCardHtml(datum, {\n      deferImages: Boolean(cardImages),\n      portraitActionLabel: config.portraitActionLabel\n    }));\n    card?.setOnCardClick?.((event, datum) => {\n      const metadata = datum?.data?.data?.aleria || datum?.data?.aleria || {};\n      const chartNodeId = datum?.data?.id || datum?.id;\n"
+    },
+    {
+      "before": "\n  function fit() {\n    ensureActive();\n    chart.updateTree?.({ initial: false, tree_position: 'fit' });\n  }\n\n  function reset() {\n    ensureActive();\n    const defaultPersonId = resolveDefaultMainId();\n    if (!defaultPersonId) return false;\n    rootPersonId = defaultPersonId;\n    applyView(false);\n    chart.updateMainId?.(defaultPersonId);\n    chart.updateTree?.({ initial: false, tree_position: 'fit' });\n    return true;\n  }\n\n",
+      "after": "\n  function fit() {\n    ensureActive();\n    const dimensions = chart.store?.getTree?.()?.dim;\n    if (!fitFamilyChartViewport(container, runtime, dimensions, CHART_TRANSITION_MS)) {\n      chart.updateTree?.({ initial: false, tree_position: 'fit' });\n    }\n  }\n\n  function reset() {\n    ensureActive();\n    if (!rootPersonId) return false;\n    fit();\n    return true;\n  }\n\n"
+    },
+    {
+      "before": "\n  function destroy() {\n    if (destroyed) return;\n    linkRenderer.destroy();\n    relationshipFocus.destroy();\n    houseOffshootRenderer.destroy();\n",
+      "after": "\n  function destroy() {\n    if (destroyed) return;\n    cardImages?.destroy();\n    linkRenderer.destroy();\n    relationshipFocus.destroy();\n    houseOffshootRenderer.destroy();\n"
+    },
+    {
+      "before": "    );\n  });\n  chart.setAfterUpdate?.(options => {\n    linkRenderer.refresh(options?.transition_time);\n    houseOffshootRenderer.refresh(options?.transition_time);\n  });\n",
+      "after": "    );\n  });\n  chart.setAfterUpdate?.(options => {\n    cardImages?.refresh();\n    linkRenderer.refresh(options?.transition_time);\n    houseOffshootRenderer.refresh(options?.transition_time);\n  });\n"
+    },
+    {
+      "before": "  return Object.freeze({\n    update,\n    focus,\n    fit,\n    zoom(factor) {\n      ensureActive();\n",
+      "after": "  return Object.freeze({\n    update,\n    focus,\n    locate(personId, options) {\n      ensureActive();\n      return locateFamilyChartPerson(container, runtime, personId, options);\n    },\n    fit,\n    zoom(factor) {\n      ensureActive();\n"
+    }
+  ]
+}
