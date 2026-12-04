@@ -72,6 +72,40 @@
       "source": "github"
     },
     {
+      "id": "haus-feuerherz",
+      "familyId": "haus-feuerherz",
+      "title": "Clan Feuerherz",
+      "motto": "",
+      "emblem": "assets/images/houses/Aldrimar/Kraehenmoor/clan-feuerherz.png",
+      "folderPath": [
+        "Aldrimar",
+        "Krähenmoor",
+        "Jarltümliche Herrschaft von Nebelmoor",
+        "Moortal"
+      ],
+      "houseProfile": {
+        "rankId": "hesire",
+        "seat": "Moortal",
+        "barony": "Jarltümliche Herrschaft von Nebelmoor",
+        "county": "Krähenmoor",
+        "kingdom": "Aldrimar",
+        "secondarySeats": [],
+        "liegeHouseId": "house-varangr",
+        "liegeHouseName": "Clan Varangr",
+        "regionEmblems": {
+          "seat": "assets/images/regions/aldrimar-stadt.png",
+          "barony": "assets/images/regions/aldrimar-kraehenmoor-nebelmoor.png",
+          "county": "assets/images/regions/aldrimar-kraehenmoor.png",
+          "kingdom": "assets/images/regions/aldrimar.png"
+        }
+      },
+      "personCount": 49,
+      "revision": 1,
+      "updatedAt": "2026-12-02T04:28:03.358Z",
+      "link": "Stammbaum.html?family=haus-feuerherz&mode=view",
+      "source": "github"
+    },
+    {
       "id": "haus-rotstahl",
       "familyId": "haus-rotstahl",
       "title": "Clan Rotstahl",
@@ -106,6 +140,40 @@
       "source": "github"
     },
     {
+      "id": "haus-skogg",
+      "familyId": "haus-skogg",
+      "title": "Clan Skogg",
+      "motto": "",
+      "emblem": "assets/images/houses/Aldrimar/Ivarsheim/clan-skogg.png",
+      "folderPath": [
+        "Aldrimar",
+        "Ivarsheim",
+        "Saatgrund",
+        "Kornweiler"
+      ],
+      "houseProfile": {
+        "rankId": "thane",
+        "seat": "Kornweiler",
+        "barony": "Saatgrund",
+        "county": "Ivarsheim",
+        "kingdom": "Aldrimar",
+        "secondarySeats": [],
+        "liegeHouseId": "house-wargh",
+        "liegeHouseName": "Clan Wargh",
+        "regionEmblems": {
+          "seat": "assets/images/regions/aldrimar-stadt.png",
+          "barony": "assets/images/regions/aldrimar-saatgrund.png",
+          "county": "assets/images/regions/aldrimar-ivarsheim.png",
+          "kingdom": "assets/images/regions/aldrimar.png"
+        }
+      },
+      "personCount": 78,
+      "revision": 1,
+      "updatedAt": "2026-12-02T04:28:03.358Z",
+      "link": "Stammbaum.html?family=haus-skogg&mode=view",
+      "source": "github"
+    },
+    {
       "id": "haus-unholdbann",
       "familyId": "haus-unholdbann",
       "title": "Clan Unholdbann",
@@ -137,6 +205,46 @@
       "revision": 1,
       "updatedAt": "2026-10-17T22:37:50.387Z",
       "link": "Stammbaum.html?family=haus-unholdbann&mode=view",
+      "source": "github"
+    },
+    {
+      "id": "haus-varangr",
+      "familyId": "haus-varangr",
+      "title": "Clan Varangr",
+      "motto": "",
+      "emblem": "assets/images/houses/Aldrimar/clan-varangr.png",
+      "folderPath": [
+        "Aldrimar",
+        "Krähenmoor",
+        "Jarltümliche Herrschaft von Nebelmoor",
+        "Moortal"
+      ],
+      "houseProfile": {
+        "rankId": "jarl",
+        "seat": "Moortal",
+        "barony": "Jarltümliche Herrschaft von Nebelmoor",
+        "county": "Krähenmoor",
+        "kingdom": "Aldrimar",
+        "secondarySeats": [],
+        "liegeHouseId": "house-vaeren",
+        "liegeHouseName": "Clan Vaeren",
+        "folderIcons": [
+          "assets/images/regions/aldrimar.png",
+          "assets/images/regions/aldrimar-kraehenmoor.png",
+          "assets/images/regions/aldrimar-kraehenmoor-nebelmoor.png",
+          "assets/images/regions/aldrimar-stadt.png"
+        ],
+        "regionEmblems": {
+          "seat": "assets/images/regions/aldrimar-stadt.png",
+          "barony": "assets/images/regions/aldrimar-kraehenmoor-nebelmoor.png",
+          "county": "assets/images/regions/aldrimar-kraehenmoor.png",
+          "kingdom": "assets/images/regions/aldrimar.png"
+        }
+      },
+      "personCount": 109,
+      "revision": 1,
+      "updatedAt": "2026-12-02T04:28:03.358Z",
+      "link": "Stammbaum.html?family=haus-varangr&mode=view",
       "source": "github"
     },
     {
@@ -177,6 +285,36 @@
       "revision": 1,
       "updatedAt": "2026-10-17T22:37:50.387Z",
       "link": "Stammbaum.html?family=haus-varulv&mode=view",
+      "source": "github"
+    },
+    {
+      "id": "clawdd",
+      "familyId": "clawdd",
+      "title": "Clawdd",
+      "motto": "",
+      "emblem": "https://i.imgur.com/hqWJAfd.jpeg",
+      "folderPath": [],
+      "houseProfile": {
+        "rankId": "knight",
+        "seat": "",
+        "barony": "",
+        "county": "",
+        "kingdom": "",
+        "secondarySeats": [],
+        "liegeHouseId": "",
+        "liegeHouseName": "",
+        "regionEmblems": {
+          "seat": "",
+          "barony": "",
+          "county": "",
+          "kingdom": ""
+        }
+      },
+      "personCount": 28,
+      "sourceRevision": 0,
+      "revision": 1,
+      "updatedAt": "2026-12-04T18:46:35.387Z",
+      "link": "Stammbaum.html?family=clawdd&mode=view",
       "source": "github"
     },
     {
@@ -247,6 +385,160 @@
       "source": "github"
     },
     {
+      "id": "haus-bragwen",
+      "familyId": "haus-bragwen",
+      "title": "Familie Bragwen",
+      "motto": "",
+      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-bragwen.png",
+      "folderPath": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Gwynthor"
+      ],
+      "houseProfile": {
+        "rankId": "commoner",
+        "seat": "Brauerhof Bragwen & Eiddfer",
+        "barony": "Llamreis Ankunft",
+        "county": "Celtigerns Wacht",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "",
+        "liegeHouseName": "",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "regionEmblems": {
+          "seat": "",
+          "barony": "",
+          "county": "",
+          "kingdom": ""
+        }
+      },
+      "personCount": 16,
+      "revision": 1,
+      "updatedAt": "2026-12-02T04:28:03.358Z",
+      "link": "Stammbaum.html?family=haus-bragwen&mode=view",
+      "source": "github"
+    },
+    {
+      "id": "haus-brynial",
+      "familyId": "haus-brynial",
+      "title": "Familie Brynial",
+      "motto": "",
+      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-brynial.png",
+      "folderPath": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Gwynthor"
+      ],
+      "houseProfile": {
+        "rankId": "commoner",
+        "seat": "Brynial-Kate",
+        "barony": "Llamreis Ankunft",
+        "county": "Celtigerns Wacht",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "",
+        "liegeHouseName": "",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "regionEmblems": {
+          "seat": "",
+          "barony": "",
+          "county": "",
+          "kingdom": ""
+        }
+      },
+      "personCount": 12,
+      "revision": 1,
+      "updatedAt": "2026-12-02T04:28:03.358Z",
+      "link": "Stammbaum.html?family=haus-brynial&mode=view",
+      "source": "github"
+    },
+    {
+      "id": "haus-caeffyn",
+      "familyId": "haus-caeffyn",
+      "title": "Familie Caeffyn",
+      "motto": "",
+      "emblem": "../AleriaAlmanach/assets/gwynthor-horse-studs/wappen/caeffyn-wappen-v2.png",
+      "folderPath": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Gwynthor"
+      ],
+      "houseProfile": {
+        "rankId": "commoner",
+        "seat": "Gwynthor",
+        "barony": "Llamreis Ankunft",
+        "county": "Celtigerns Wacht",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "",
+        "liegeHouseName": "",
+        "regionEmblems": {
+          "seat": "",
+          "barony": "",
+          "county": "",
+          "kingdom": ""
+        }
+      },
+      "personCount": 2,
+      "revision": 1,
+      "updatedAt": "2026-12-02T04:28:03.358Z",
+      "link": "Stammbaum.html?family=haus-caeffyn&mode=view",
+      "source": "github"
+    },
+    {
+      "id": "haus-caws",
+      "familyId": "haus-caws",
+      "title": "Familie Caws",
+      "motto": "",
+      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Caws/caws-emblem.jpeg",
+      "folderPath": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Herrschaft der Gafyr"
+      ],
+      "houseProfile": {
+        "rankId": "commoner",
+        "seat": "Ziegenhof im Herrschaftsgebiet der Gafyr",
+        "barony": "Llamreis Ankunft",
+        "county": "Celtigerns Wacht",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "",
+        "liegeHouseName": "",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Herrschaft der Gafyr"
+        ],
+        "regionEmblems": {
+          "seat": "",
+          "barony": "",
+          "county": "",
+          "kingdom": ""
+        }
+      },
+      "personCount": 6,
+      "revision": 1,
+      "updatedAt": "2026-11-27T19:16:12.627Z",
+      "link": "Stammbaum.html?family=haus-caws&mode=view",
+      "source": "github"
+    },
+    {
       "id": "haus-celynfor",
       "familyId": "haus-celynfor",
       "title": "Familie Celynfor",
@@ -278,6 +570,86 @@
       "revision": 2,
       "updatedAt": "2026-10-20T17:36:18.197Z",
       "link": "Stammbaum.html?family=haus-celynfor&mode=view",
+      "source": "github"
+    },
+    {
+      "id": "haus-dolweth",
+      "familyId": "haus-dolweth",
+      "title": "Familie Dolweth",
+      "motto": "",
+      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-dolweth.png",
+      "folderPath": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Gwynthor"
+      ],
+      "houseProfile": {
+        "rankId": "commoner",
+        "seat": "Dolweth-Kate",
+        "barony": "Llamreis Ankunft",
+        "county": "Celtigerns Wacht",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "",
+        "liegeHouseName": "",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "regionEmblems": {
+          "seat": "",
+          "barony": "",
+          "county": "",
+          "kingdom": ""
+        }
+      },
+      "personCount": 12,
+      "revision": 1,
+      "updatedAt": "2026-12-02T04:28:03.358Z",
+      "link": "Stammbaum.html?family=haus-dolweth&mode=view",
+      "source": "github"
+    },
+    {
+      "id": "haus-eiddfer",
+      "familyId": "haus-eiddfer",
+      "title": "Familie Eiddfer",
+      "motto": "",
+      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-eiddfer.png",
+      "folderPath": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Gwynthor"
+      ],
+      "houseProfile": {
+        "rankId": "commoner",
+        "seat": "Brauerhof Bragwen & Eiddfer",
+        "barony": "Llamreis Ankunft",
+        "county": "Celtigerns Wacht",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "",
+        "liegeHouseName": "",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "regionEmblems": {
+          "seat": "",
+          "barony": "",
+          "county": "",
+          "kingdom": ""
+        }
+      },
+      "personCount": 14,
+      "revision": 1,
+      "updatedAt": "2026-12-02T04:28:03.358Z",
+      "link": "Stammbaum.html?family=haus-eiddfer&mode=view",
       "source": "github"
     },
     {
@@ -344,6 +716,80 @@
       "revision": 1,
       "updatedAt": "2026-11-09T15:22:06.801Z",
       "link": "Stammbaum.html?family=haus-ffals&mode=view",
+      "source": "github"
+    },
+    {
+      "id": "glynmor",
+      "familyId": "glynmor",
+      "title": "Familie Glynmor",
+      "motto": "",
+      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Glynmor/glynmor-wappen-v1.png",
+      "folderPath": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Gwynthor"
+      ],
+      "houseProfile": {
+        "rankId": "commoner",
+        "seat": "Gwynthor",
+        "barony": "Llamreis Ankunft",
+        "county": "Celtigerns Wacht",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "house-draig",
+        "liegeHouseName": "Haus Draig",
+        "regionEmblems": {
+          "seat": "assets/images/regions/gwynthor.png",
+          "barony": "assets/images/regions/llamreis-ankunft.png",
+          "county": "assets/images/regions/celtigerns-wacht.png",
+          "kingdom": "assets/images/regions/koenigreich-cenyr.png"
+        }
+      },
+      "personCount": 34,
+      "revision": 4,
+      "updatedAt": "2026-12-02T04:28:03.358Z",
+      "link": "Stammbaum.html?family=glynmor&mode=view",
+      "source": "github"
+    },
+    {
+      "id": "haus-gofal",
+      "familyId": "haus-gofal",
+      "title": "Familie Gofal",
+      "motto": "",
+      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Gofal/gofal-emblem.png",
+      "folderPath": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Herrschaft der Gafyr"
+      ],
+      "houseProfile": {
+        "rankId": "commoner",
+        "seat": "",
+        "barony": "Llamreis Ankunft",
+        "county": "Celtigerns Wacht",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "",
+        "liegeHouseName": "",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Herrschaft der Gafyr"
+        ],
+        "regionEmblems": {
+          "seat": "",
+          "barony": "",
+          "county": "",
+          "kingdom": ""
+        }
+      },
+      "personCount": 5,
+      "revision": 1,
+      "updatedAt": "2026-11-27T19:16:12.627Z",
+      "link": "Stammbaum.html?family=haus-gofal&mode=view",
       "source": "github"
     },
     {
@@ -415,6 +861,40 @@
       "source": "github"
     },
     {
+      "id": "haus-halenrhyd",
+      "familyId": "haus-halenrhyd",
+      "title": "Familie Halenrhyd",
+      "motto": "",
+      "emblem": "../AleriaAlmanach/assets/gwynthor-horse-studs/wappen/halenrhyd-wappen-v2.png",
+      "folderPath": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Gwynthor"
+      ],
+      "houseProfile": {
+        "rankId": "commoner",
+        "seat": "Gwynthor",
+        "barony": "Llamreis Ankunft",
+        "county": "Celtigerns Wacht",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "house-wyrm",
+        "liegeHouseName": "Haus Wyrm",
+        "regionEmblems": {
+          "seat": "",
+          "barony": "",
+          "county": "",
+          "kingdom": ""
+        }
+      },
+      "personCount": 27,
+      "revision": 1,
+      "updatedAt": "2026-12-02T04:28:03.358Z",
+      "link": "Stammbaum.html?family=haus-halenrhyd&mode=view",
+      "source": "github"
+    },
+    {
       "id": "haus-helfaen",
       "familyId": "haus-helfaen",
       "title": "Familie Helfaen",
@@ -452,6 +932,46 @@
       "revision": 1,
       "updatedAt": "2026-11-07T19:09:43.724Z",
       "link": "Stammbaum.html?family=haus-helfaen&mode=view",
+      "source": "github"
+    },
+    {
+      "id": "haus-hwylbren",
+      "familyId": "haus-hwylbren",
+      "title": "Familie Hwylbren",
+      "motto": "",
+      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Hwylbren/hwylbren-emblem.jpeg",
+      "folderPath": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Herrschaft der Saethwyr"
+      ],
+      "houseProfile": {
+        "rankId": "commoner",
+        "seat": "",
+        "barony": "Llamreis Ankunft",
+        "county": "Celtigerns Wacht",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "",
+        "liegeHouseName": "",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Herrschaft der Saethwyr"
+        ],
+        "regionEmblems": {
+          "seat": "",
+          "barony": "",
+          "county": "",
+          "kingdom": ""
+        }
+      },
+      "personCount": 5,
+      "revision": 1,
+      "updatedAt": "2026-11-27T19:16:12.627Z",
+      "link": "Stammbaum.html?family=haus-hwylbren&mode=view",
       "source": "github"
     },
     {
@@ -530,6 +1050,86 @@
       "source": "github"
     },
     {
+      "id": "haus-mur",
+      "familyId": "haus-mur",
+      "title": "Familie Mur",
+      "motto": "",
+      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Mur/mur-emblem.jpeg",
+      "folderPath": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Herrschaft der Gafyr"
+      ],
+      "houseProfile": {
+        "rankId": "commoner",
+        "seat": "",
+        "barony": "Llamreis Ankunft",
+        "county": "Celtigerns Wacht",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "",
+        "liegeHouseName": "",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Herrschaft der Gafyr"
+        ],
+        "regionEmblems": {
+          "seat": "",
+          "barony": "",
+          "county": "",
+          "kingdom": ""
+        }
+      },
+      "personCount": 5,
+      "revision": 1,
+      "updatedAt": "2026-11-27T19:16:12.627Z",
+      "link": "Stammbaum.html?family=haus-mur&mode=view",
+      "source": "github"
+    },
+    {
+      "id": "haus-penwaig",
+      "familyId": "haus-penwaig",
+      "title": "Familie Penwaig",
+      "motto": "",
+      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Penwaig/penwaig-emblem.jpeg",
+      "folderPath": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Herrschaft der Saethwyr"
+      ],
+      "houseProfile": {
+        "rankId": "commoner",
+        "seat": "",
+        "barony": "Llamreis Ankunft",
+        "county": "Celtigerns Wacht",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "",
+        "liegeHouseName": "",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Herrschaft der Saethwyr"
+        ],
+        "regionEmblems": {
+          "seat": "",
+          "barony": "",
+          "county": "",
+          "kingdom": ""
+        }
+      },
+      "personCount": 6,
+      "revision": 1,
+      "updatedAt": "2026-11-27T19:16:12.627Z",
+      "link": "Stammbaum.html?family=haus-penwaig&mode=view",
+      "source": "github"
+    },
+    {
       "id": "perllan",
       "familyId": "perllan",
       "title": "Familie Perllan",
@@ -597,6 +1197,40 @@
       "revision": 1,
       "updatedAt": "2026-11-06T15:58:15.606Z",
       "link": "Stammbaum.html?family=pert&mode=view",
+      "source": "github"
+    },
+    {
+      "id": "haus-selfaen",
+      "familyId": "haus-selfaen",
+      "title": "Familie Sêlfaen",
+      "motto": "",
+      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Selfaen.png",
+      "folderPath": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Gwynthor"
+      ],
+      "houseProfile": {
+        "rankId": "commoner",
+        "seat": "Gwynthor",
+        "barony": "Llamreis Ankunft",
+        "county": "Celtigerns Wacht",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "house-eneiniog",
+        "liegeHouseName": "Haus Eneiniog",
+        "regionEmblems": {
+          "seat": "",
+          "barony": "",
+          "county": "",
+          "kingdom": ""
+        }
+      },
+      "personCount": 24,
+      "revision": 1,
+      "updatedAt": "2026-12-02T04:28:03.358Z",
+      "link": "Stammbaum.html?family=haus-selfaen&mode=view",
       "source": "github"
     },
     {
@@ -674,11 +1308,11 @@
       "source": "github"
     },
     {
-      "id": "glynmor",
-      "familyId": "glynmor",
-      "title": "Familie Glynmor",
+      "id": "haus-aelgorn",
+      "familyId": "haus-aelgorn",
+      "title": "Haus Aelgorn",
       "motto": "",
-      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Glynmor/glynmor-wappen-v1.png",
+      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Aelgorn/aelgorn-emblem.png",
       "folderPath": [
         "Cenyr",
         "Celtigerns Wacht",
@@ -692,7 +1326,7 @@
         "county": "Celtigerns Wacht",
         "kingdom": "Cenyr",
         "secondarySeats": [],
-        "liegeHouseId": "house-draig",
+        "liegeHouseId": "haus-draig",
         "liegeHouseName": "Haus Draig",
         "regionEmblems": {
           "seat": "assets/images/regions/gwynthor.png",
@@ -701,10 +1335,10 @@
           "kingdom": "assets/images/regions/koenigreich-cenyr.png"
         }
       },
-      "personCount": 34,
-      "revision": 4,
+      "personCount": 36,
+      "revision": 1,
       "updatedAt": "2026-12-02T04:28:03.358Z",
-      "link": "Stammbaum.html?family=glynmor&mode=view",
+      "link": "Stammbaum.html?family=haus-aelgorn&mode=view",
       "source": "github"
     },
     {
@@ -943,6 +1577,40 @@
       "source": "github"
     },
     {
+      "id": "haus-blach",
+      "familyId": "haus-blach",
+      "title": "Haus Blach O'Aberon",
+      "motto": "",
+      "emblem": "assets/images/houses/Sonnenküste/Gersteküste/haus-blach.png",
+      "folderPath": [
+        "Cenyr",
+        "Sonnenküste",
+        "Gersteküste",
+        "Aberon"
+      ],
+      "houseProfile": {
+        "rankId": "knight-prince",
+        "seat": "Aberon",
+        "barony": "Gersteküste",
+        "county": "Sonnenküste",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "haus-illewod",
+        "liegeHouseName": "Haus Illewod O'Aberon",
+        "regionEmblems": {
+          "seat": "",
+          "barony": "assets/images/regions/Cenyr/Sonnenküste/Gersteküste.png",
+          "county": "assets/images/regions/sonnenkueste.png",
+          "kingdom": "assets/images/regions/koenigreich-cenyr.png"
+        }
+      },
+      "personCount": 64,
+      "revision": 1,
+      "updatedAt": "2026-12-02T04:28:03.358Z",
+      "link": "Stammbaum.html?family=haus-blach&mode=view",
+      "source": "github"
+    },
+    {
       "id": "haus-blodeuwedd",
       "familyId": "haus-blodeuwedd",
       "title": "Haus Blodeuwedd",
@@ -1044,6 +1712,74 @@
       "source": "github"
     },
     {
+      "id": "haus-braglas",
+      "familyId": "haus-braglas",
+      "title": "Haus Braglas",
+      "motto": "",
+      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Braglas.png",
+      "folderPath": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Gwynthor"
+      ],
+      "houseProfile": {
+        "rankId": "commoner",
+        "seat": "Gwynthor",
+        "barony": "Llamreis Ankunft",
+        "county": "Celtigerns Wacht",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "haus-draig",
+        "liegeHouseName": "Haus Draig",
+        "regionEmblems": {
+          "seat": "assets/images/regions/gwynthor.png",
+          "barony": "assets/images/regions/llamreis-ankunft.png",
+          "county": "assets/images/regions/celtigerns-wacht.png",
+          "kingdom": "assets/images/regions/koenigreich-cenyr.png"
+        }
+      },
+      "personCount": 30,
+      "revision": 1,
+      "updatedAt": "2026-12-02T04:28:03.358Z",
+      "link": "Stammbaum.html?family=haus-braglas&mode=view",
+      "source": "github"
+    },
+    {
+      "id": "haus-caelrith",
+      "familyId": "haus-caelrith",
+      "title": "Haus Caelrith",
+      "motto": "",
+      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Caelrith/caelrith-emblem.png",
+      "folderPath": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Gwynthor"
+      ],
+      "houseProfile": {
+        "rankId": "commoner",
+        "seat": "Gwynthor",
+        "barony": "Llamreis Ankunft",
+        "county": "Celtigerns Wacht",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "haus-draig",
+        "liegeHouseName": "Haus Draig",
+        "regionEmblems": {
+          "seat": "assets/images/regions/gwynthor.png",
+          "barony": "assets/images/regions/llamreis-ankunft.png",
+          "county": "assets/images/regions/celtigerns-wacht.png",
+          "kingdom": "assets/images/regions/koenigreich-cenyr.png"
+        }
+      },
+      "personCount": 38,
+      "revision": 1,
+      "updatedAt": "2026-12-02T04:28:03.358Z",
+      "link": "Stammbaum.html?family=haus-caelrith&mode=view",
+      "source": "github"
+    },
+    {
       "id": "haus-caerdyn",
       "familyId": "haus-caerdyn",
       "title": "Haus Caerdyn",
@@ -1074,6 +1810,40 @@
       "revision": 1,
       "updatedAt": "2026-10-05T09:57:14.237Z",
       "link": "Stammbaum.html?family=haus-caerdyn&mode=view",
+      "source": "github"
+    },
+    {
+      "id": "haus-chamois",
+      "familyId": "haus-chamois",
+      "title": "Haus Chamois",
+      "motto": "",
+      "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Chamois/chamois-wappen-v1.png",
+      "folderPath": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Gwynthor"
+      ],
+      "houseProfile": {
+        "rankId": "knight-simple",
+        "seat": "Gwynthor",
+        "barony": "Llamreis Ankunft",
+        "county": "Celtigerns Wacht",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "house-gafyr",
+        "liegeHouseName": "Haus Gafyr",
+        "regionEmblems": {
+          "seat": "assets/images/regions/gwynthor.png",
+          "barony": "assets/images/regions/llamreis-ankunft.png",
+          "county": "assets/images/regions/celtigerns-wacht.png",
+          "kingdom": "assets/images/regions/koenigreich-cenyr.png"
+        }
+      },
+      "personCount": 49,
+      "revision": 1,
+      "updatedAt": "2026-11-22T22:06:00.162Z",
+      "link": "Stammbaum.html?family=haus-chamois&mode=view",
       "source": "github"
     },
     {
@@ -1968,6 +2738,46 @@
       "source": "github"
     },
     {
+      "id": "haus-macrell",
+      "familyId": "haus-macrell",
+      "title": "Haus Macrell",
+      "motto": "",
+      "emblem": "assets/images/houses/Llamreis Ankunft/Ritterliche/Macrell/macrell-emblem.jpeg",
+      "folderPath": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Herrschaft der Saethwyr"
+      ],
+      "houseProfile": {
+        "rankId": "knight-simple",
+        "seat": "",
+        "barony": "Llamreis Ankunft",
+        "county": "Celtigerns Wacht",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "",
+        "liegeHouseName": "",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Herrschaft der Saethwyr"
+        ],
+        "regionEmblems": {
+          "seat": "",
+          "barony": "",
+          "county": "",
+          "kingdom": ""
+        }
+      },
+      "personCount": 5,
+      "revision": 1,
+      "updatedAt": "2026-11-27T19:16:12.627Z",
+      "link": "Stammbaum.html?family=haus-macrell&mode=view",
+      "source": "github"
+    },
+    {
       "id": "haus-maerllys",
       "familyId": "haus-maerllys",
       "title": "Haus Maerllys",
@@ -2272,6 +3082,74 @@
       "source": "github"
     },
     {
+      "id": "haus-morthwyll",
+      "familyId": "haus-morthwyll",
+      "title": "Haus Morthwyl O'Caer Morben",
+      "motto": "Vom Meer geformt, von den Wellen geführt.",
+      "emblem": "assets/images/houses/Klaueninsel/haus-morthwyll.png",
+      "folderPath": [
+        "Cenyr",
+        "Klaueninsel",
+        "Wellenklaue",
+        "Caer Morben"
+      ],
+      "houseProfile": {
+        "rankId": "knight-prince",
+        "seat": "Caer Morben",
+        "barony": "Wellenklaue",
+        "county": "Klaueninsel",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "haus-arth",
+        "liegeHouseName": "Haus Arth O'Talgarth",
+        "regionEmblems": {
+          "seat": "",
+          "barony": "assets/images/regions/Cenyr/Klaueninsel/Wellenklaue.png",
+          "county": "assets/images/regions/klaueninsel.png",
+          "kingdom": "assets/images/regions/koenigreich-cenyr.png"
+        }
+      },
+      "personCount": 32,
+      "revision": 1,
+      "updatedAt": "2026-12-02T04:28:03.358Z",
+      "link": "Stammbaum.html?family=haus-morthwyll&mode=view",
+      "source": "github"
+    },
+    {
+      "id": "haus-neidr",
+      "familyId": "haus-neidr",
+      "title": "Haus Neidr",
+      "motto": "Hau gwybodaeth, medi doethineb. – Wissen säen, Weisheit ernten.",
+      "emblem": "assets/images/houses/Silberinsel/haus-neidr.png",
+      "folderPath": [
+        "Cenyr",
+        "Silberinsel",
+        "Silberbucht",
+        "Llanvane"
+      ],
+      "houseProfile": {
+        "rankId": "county",
+        "seat": "Llanvane",
+        "barony": "Silberbucht",
+        "county": "Silberinsel",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "",
+        "liegeHouseName": "",
+        "regionEmblems": {
+          "seat": "",
+          "barony": "assets/images/regions/Cenyr/Silberinsel/Silberbucht.png",
+          "county": "assets/images/regions/silberinsel.png",
+          "kingdom": "assets/images/regions/koenigreich-cenyr.png"
+        }
+      },
+      "personCount": 104,
+      "revision": 1,
+      "updatedAt": "2026-12-02T04:28:03.358Z",
+      "link": "Stammbaum.html?family=haus-neidr&mode=view",
+      "source": "github"
+    },
+    {
       "id": "haus-parry",
       "familyId": "haus-parry",
       "title": "Haus Parry",
@@ -2337,6 +3215,40 @@
       "revision": 1,
       "updatedAt": "2026-10-05T23:57:52.973Z",
       "link": "Stammbaum.html?family=haus-pawen&mode=view",
+      "source": "github"
+    },
+    {
+      "id": "haus-pendrag",
+      "familyId": "haus-pendrag",
+      "title": "Haus Pendrag",
+      "motto": "",
+      "emblem": "assets/images/houses/Vortigerns Ruh/haus-pendrag.png",
+      "folderPath": [
+        "Cenyr",
+        "Vortigerns Ruh",
+        "Tanwens Flamme",
+        "Mathragon"
+      ],
+      "houseProfile": {
+        "rankId": "royal",
+        "seat": "Mathragon",
+        "barony": "Tanwens Flamme",
+        "county": "Vortigerns Ruh",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "",
+        "liegeHouseName": "",
+        "regionEmblems": {
+          "seat": "assets/images/regions/Cenyr/Vortigerns Ruh/Mathragon.png",
+          "barony": "assets/images/regions/Cenyr/Vortigerns Ruh/Tanwens Flamme.png",
+          "county": "assets/images/regions/vortigerns-ruh.png",
+          "kingdom": "assets/images/regions/koenigreich-cenyr.png"
+        }
+      },
+      "personCount": 110,
+      "revision": 1,
+      "updatedAt": "2026-12-02T04:28:03.358Z",
+      "link": "Stammbaum.html?family=haus-pendrag&mode=view",
       "source": "github"
     },
     {
@@ -2958,6 +3870,40 @@
       "source": "github"
     },
     {
+      "id": "haus-ui-talamh",
+      "familyId": "haus-ui-talamh",
+      "title": "Haus Ui Talamh",
+      "motto": "",
+      "emblem": "assets/images/houses/Antike Crannath Clans/haus-ui-talamh.png",
+      "folderPath": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Antike Crannath Clans",
+        "Antikes Gwynthor"
+      ],
+      "houseProfile": {
+        "rankId": "ard-tiarna",
+        "seat": "Antikes Gwynthor",
+        "barony": "Antike Crannath Clans",
+        "county": "Celtigerns Wacht",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "",
+        "liegeHouseName": "",
+        "regionEmblems": {
+          "seat": "assets/images/regions/AntikeIcon.png",
+          "barony": "assets/images/regions/AntikeIcon.png",
+          "county": "assets/images/regions/celtigerns-wacht.png",
+          "kingdom": "assets/images/regions/koenigreich-cenyr.png"
+        }
+      },
+      "personCount": 25,
+      "revision": 1,
+      "updatedAt": "2026-12-02T04:28:03.358Z",
+      "link": "Stammbaum.html?family=haus-ui-talamh&mode=view",
+      "source": "github"
+    },
+    {
       "id": "haus-valerus",
       "familyId": "haus-valerus",
       "title": "Haus Valerus",
@@ -3066,6 +4012,40 @@
       "source": "github"
     },
     {
+      "id": "haus-wylan",
+      "familyId": "haus-wylan",
+      "title": "Haus Wylan O'Cerrigarth",
+      "motto": "Gwylwyr yn y cysgod.",
+      "emblem": "assets/images/houses/Weidebucht/haus-wylan.png",
+      "folderPath": [
+        "Cenyr",
+        "Weidebucht",
+        "Melwas Au",
+        "Cerrigarth"
+      ],
+      "houseProfile": {
+        "rankId": "county",
+        "seat": "Cerrigarth",
+        "barony": "Melwas Au",
+        "county": "Weidebucht",
+        "kingdom": "Cenyr",
+        "secondarySeats": [],
+        "liegeHouseId": "",
+        "liegeHouseName": "",
+        "regionEmblems": {
+          "seat": "",
+          "barony": "assets/images/regions/Cenyr/Weidebucht/Melwas Au.png",
+          "county": "assets/images/regions/weidebucht.png",
+          "kingdom": "assets/images/regions/koenigreich-cenyr.png"
+        }
+      },
+      "personCount": 115,
+      "revision": 1,
+      "updatedAt": "2026-12-02T04:28:03.358Z",
+      "link": "Stammbaum.html?family=haus-wylan&mode=view",
+      "source": "github"
+    },
+    {
       "id": "haus-ysgrif",
       "familyId": "haus-ysgrif",
       "title": "Haus Ysgrif",
@@ -3129,956 +4109,6 @@
       "revision": 1,
       "updatedAt": "2026-08-12T11:03:00.281Z",
       "link": "Stammbaum.html?family=tharn&mode=view",
-      "source": "github"
-    },
-    {
-      "id": "haus-chamois",
-      "familyId": "haus-chamois",
-      "title": "Haus Chamois",
-      "motto": "",
-      "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Chamois/chamois-wappen-v1.png",
-      "folderPath": [
-        "Cenyr",
-        "Celtigerns Wacht",
-        "Llamreis Ankunft",
-        "Gwynthor"
-      ],
-      "houseProfile": {
-        "rankId": "knight-simple",
-        "seat": "Gwynthor",
-        "barony": "Llamreis Ankunft",
-        "county": "Celtigerns Wacht",
-        "kingdom": "Cenyr",
-        "secondarySeats": [],
-        "liegeHouseId": "house-gafyr",
-        "liegeHouseName": "Haus Gafyr",
-        "regionEmblems": {
-          "seat": "assets/images/regions/gwynthor.png",
-          "barony": "assets/images/regions/llamreis-ankunft.png",
-          "county": "assets/images/regions/celtigerns-wacht.png",
-          "kingdom": "assets/images/regions/koenigreich-cenyr.png"
-        }
-      },
-      "personCount": 49,
-      "revision": 1,
-      "updatedAt": "2026-11-22T22:06:00.162Z",
-      "link": "Stammbaum.html?family=haus-chamois&mode=view",
-      "source": "github"
-    },
-    {
-      "id": "haus-mur",
-      "familyId": "haus-mur",
-      "title": "Familie Mur",
-      "motto": "",
-      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Mur/mur-emblem.jpeg",
-      "folderPath": [
-        "Cenyr",
-        "Celtigerns Wacht",
-        "Llamreis Ankunft",
-        "Herrschaft der Gafyr"
-      ],
-      "houseProfile": {
-        "rankId": "commoner",
-        "seat": "",
-        "barony": "Llamreis Ankunft",
-        "county": "Celtigerns Wacht",
-        "kingdom": "Cenyr",
-        "secondarySeats": [],
-        "liegeHouseId": "",
-        "liegeHouseName": "",
-        "folderPath": [
-          "Cenyr",
-          "Celtigerns Wacht",
-          "Llamreis Ankunft",
-          "Herrschaft der Gafyr"
-        ],
-        "regionEmblems": {
-          "seat": "",
-          "barony": "",
-          "county": "",
-          "kingdom": ""
-        }
-      },
-      "personCount": 5,
-      "revision": 1,
-      "updatedAt": "2026-11-27T19:16:12.627Z",
-      "link": "Stammbaum.html?family=haus-mur&mode=view",
-      "source": "github"
-    },
-    {
-      "id": "haus-gofal",
-      "familyId": "haus-gofal",
-      "title": "Familie Gofal",
-      "motto": "",
-      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Gofal/gofal-emblem.png",
-      "folderPath": [
-        "Cenyr",
-        "Celtigerns Wacht",
-        "Llamreis Ankunft",
-        "Herrschaft der Gafyr"
-      ],
-      "houseProfile": {
-        "rankId": "commoner",
-        "seat": "",
-        "barony": "Llamreis Ankunft",
-        "county": "Celtigerns Wacht",
-        "kingdom": "Cenyr",
-        "secondarySeats": [],
-        "liegeHouseId": "",
-        "liegeHouseName": "",
-        "folderPath": [
-          "Cenyr",
-          "Celtigerns Wacht",
-          "Llamreis Ankunft",
-          "Herrschaft der Gafyr"
-        ],
-        "regionEmblems": {
-          "seat": "",
-          "barony": "",
-          "county": "",
-          "kingdom": ""
-        }
-      },
-      "personCount": 5,
-      "revision": 1,
-      "updatedAt": "2026-11-27T19:16:12.627Z",
-      "link": "Stammbaum.html?family=haus-gofal&mode=view",
-      "source": "github"
-    },
-    {
-      "id": "haus-caws",
-      "familyId": "haus-caws",
-      "title": "Familie Caws",
-      "motto": "",
-      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Caws/caws-emblem.jpeg",
-      "folderPath": [
-        "Cenyr",
-        "Celtigerns Wacht",
-        "Llamreis Ankunft",
-        "Herrschaft der Gafyr"
-      ],
-      "houseProfile": {
-        "rankId": "commoner",
-        "seat": "Ziegenhof im Herrschaftsgebiet der Gafyr",
-        "barony": "Llamreis Ankunft",
-        "county": "Celtigerns Wacht",
-        "kingdom": "Cenyr",
-        "secondarySeats": [],
-        "liegeHouseId": "",
-        "liegeHouseName": "",
-        "folderPath": [
-          "Cenyr",
-          "Celtigerns Wacht",
-          "Llamreis Ankunft",
-          "Herrschaft der Gafyr"
-        ],
-        "regionEmblems": {
-          "seat": "",
-          "barony": "",
-          "county": "",
-          "kingdom": ""
-        }
-      },
-      "personCount": 6,
-      "revision": 1,
-      "updatedAt": "2026-11-27T19:16:12.627Z",
-      "link": "Stammbaum.html?family=haus-caws&mode=view",
-      "source": "github"
-    },
-    {
-      "id": "haus-penwaig",
-      "familyId": "haus-penwaig",
-      "title": "Familie Penwaig",
-      "motto": "",
-      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Penwaig/penwaig-emblem.jpeg",
-      "folderPath": [
-        "Cenyr",
-        "Celtigerns Wacht",
-        "Llamreis Ankunft",
-        "Herrschaft der Saethwyr"
-      ],
-      "houseProfile": {
-        "rankId": "commoner",
-        "seat": "",
-        "barony": "Llamreis Ankunft",
-        "county": "Celtigerns Wacht",
-        "kingdom": "Cenyr",
-        "secondarySeats": [],
-        "liegeHouseId": "",
-        "liegeHouseName": "",
-        "folderPath": [
-          "Cenyr",
-          "Celtigerns Wacht",
-          "Llamreis Ankunft",
-          "Herrschaft der Saethwyr"
-        ],
-        "regionEmblems": {
-          "seat": "",
-          "barony": "",
-          "county": "",
-          "kingdom": ""
-        }
-      },
-      "personCount": 6,
-      "revision": 1,
-      "updatedAt": "2026-11-27T19:16:12.627Z",
-      "link": "Stammbaum.html?family=haus-penwaig&mode=view",
-      "source": "github"
-    },
-    {
-      "id": "haus-macrell",
-      "familyId": "haus-macrell",
-      "title": "Haus Macrell",
-      "motto": "",
-      "emblem": "assets/images/houses/Llamreis Ankunft/Ritterliche/Macrell/macrell-emblem.jpeg",
-      "folderPath": [
-        "Cenyr",
-        "Celtigerns Wacht",
-        "Llamreis Ankunft",
-        "Herrschaft der Saethwyr"
-      ],
-      "houseProfile": {
-        "rankId": "knight-simple",
-        "seat": "",
-        "barony": "Llamreis Ankunft",
-        "county": "Celtigerns Wacht",
-        "kingdom": "Cenyr",
-        "secondarySeats": [],
-        "liegeHouseId": "",
-        "liegeHouseName": "",
-        "folderPath": [
-          "Cenyr",
-          "Celtigerns Wacht",
-          "Llamreis Ankunft",
-          "Herrschaft der Saethwyr"
-        ],
-        "regionEmblems": {
-          "seat": "",
-          "barony": "",
-          "county": "",
-          "kingdom": ""
-        }
-      },
-      "personCount": 5,
-      "revision": 1,
-      "updatedAt": "2026-11-27T19:16:12.627Z",
-      "link": "Stammbaum.html?family=haus-macrell&mode=view",
-      "source": "github"
-    },
-    {
-      "id": "haus-hwylbren",
-      "familyId": "haus-hwylbren",
-      "title": "Familie Hwylbren",
-      "motto": "",
-      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Hwylbren/hwylbren-emblem.jpeg",
-      "folderPath": [
-        "Cenyr",
-        "Celtigerns Wacht",
-        "Llamreis Ankunft",
-        "Herrschaft der Saethwyr"
-      ],
-      "houseProfile": {
-        "rankId": "commoner",
-        "seat": "",
-        "barony": "Llamreis Ankunft",
-        "county": "Celtigerns Wacht",
-        "kingdom": "Cenyr",
-        "secondarySeats": [],
-        "liegeHouseId": "",
-        "liegeHouseName": "",
-        "folderPath": [
-          "Cenyr",
-          "Celtigerns Wacht",
-          "Llamreis Ankunft",
-          "Herrschaft der Saethwyr"
-        ],
-        "regionEmblems": {
-          "seat": "",
-          "barony": "",
-          "county": "",
-          "kingdom": ""
-        }
-      },
-      "personCount": 5,
-      "revision": 1,
-      "updatedAt": "2026-11-27T19:16:12.627Z",
-      "link": "Stammbaum.html?family=haus-hwylbren&mode=view",
-      "source": "github"
-    },
-    {
-      "id": "haus-caelrith",
-      "familyId": "haus-caelrith",
-      "title": "Haus Caelrith",
-      "motto": "",
-      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Caelrith/caelrith-emblem.png",
-      "folderPath": [
-        "Cenyr",
-        "Celtigerns Wacht",
-        "Llamreis Ankunft",
-        "Gwynthor"
-      ],
-      "houseProfile": {
-        "rankId": "commoner",
-        "seat": "Gwynthor",
-        "barony": "Llamreis Ankunft",
-        "county": "Celtigerns Wacht",
-        "kingdom": "Cenyr",
-        "secondarySeats": [],
-        "liegeHouseId": "haus-draig",
-        "liegeHouseName": "Haus Draig",
-        "regionEmblems": {
-          "seat": "assets/images/regions/gwynthor.png",
-          "barony": "assets/images/regions/llamreis-ankunft.png",
-          "county": "assets/images/regions/celtigerns-wacht.png",
-          "kingdom": "assets/images/regions/koenigreich-cenyr.png"
-        }
-      },
-      "personCount": 38,
-      "revision": 1,
-      "updatedAt": "2026-12-02T04:28:03.358Z",
-      "link": "Stammbaum.html?family=haus-caelrith&mode=view",
-      "source": "github"
-    },
-    {
-      "id": "haus-halenrhyd",
-      "familyId": "haus-halenrhyd",
-      "title": "Familie Halenrhyd",
-      "motto": "",
-      "emblem": "../AleriaAlmanach/assets/gwynthor-horse-studs/wappen/halenrhyd-wappen-v2.png",
-      "folderPath": [
-        "Cenyr",
-        "Celtigerns Wacht",
-        "Llamreis Ankunft",
-        "Gwynthor"
-      ],
-      "houseProfile": {
-        "rankId": "commoner",
-        "seat": "Gwynthor",
-        "barony": "Llamreis Ankunft",
-        "county": "Celtigerns Wacht",
-        "kingdom": "Cenyr",
-        "secondarySeats": [],
-        "liegeHouseId": "house-wyrm",
-        "liegeHouseName": "Haus Wyrm",
-        "regionEmblems": {
-          "seat": "",
-          "barony": "",
-          "county": "",
-          "kingdom": ""
-        }
-      },
-      "personCount": 27,
-      "revision": 1,
-      "updatedAt": "2026-12-02T04:28:03.358Z",
-      "link": "Stammbaum.html?family=haus-halenrhyd&mode=view",
-      "source": "github"
-    },
-    {
-      "id": "haus-aelgorn",
-      "familyId": "haus-aelgorn",
-      "title": "Haus Aelgorn",
-      "motto": "",
-      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Aelgorn/aelgorn-emblem.png",
-      "folderPath": [
-        "Cenyr",
-        "Celtigerns Wacht",
-        "Llamreis Ankunft",
-        "Gwynthor"
-      ],
-      "houseProfile": {
-        "rankId": "commoner",
-        "seat": "Gwynthor",
-        "barony": "Llamreis Ankunft",
-        "county": "Celtigerns Wacht",
-        "kingdom": "Cenyr",
-        "secondarySeats": [],
-        "liegeHouseId": "haus-draig",
-        "liegeHouseName": "Haus Draig",
-        "regionEmblems": {
-          "seat": "assets/images/regions/gwynthor.png",
-          "barony": "assets/images/regions/llamreis-ankunft.png",
-          "county": "assets/images/regions/celtigerns-wacht.png",
-          "kingdom": "assets/images/regions/koenigreich-cenyr.png"
-        }
-      },
-      "personCount": 36,
-      "revision": 1,
-      "updatedAt": "2026-12-02T04:28:03.358Z",
-      "link": "Stammbaum.html?family=haus-aelgorn&mode=view",
-      "source": "github"
-    },
-    {
-      "id": "haus-dolweth",
-      "familyId": "haus-dolweth",
-      "title": "Familie Dolweth",
-      "motto": "",
-      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-dolweth.png",
-      "folderPath": [
-        "Cenyr",
-        "Celtigerns Wacht",
-        "Llamreis Ankunft",
-        "Gwynthor"
-      ],
-      "houseProfile": {
-        "rankId": "commoner",
-        "seat": "Dolweth-Kate",
-        "barony": "Llamreis Ankunft",
-        "county": "Celtigerns Wacht",
-        "kingdom": "Cenyr",
-        "secondarySeats": [],
-        "liegeHouseId": "",
-        "liegeHouseName": "",
-        "folderPath": [
-          "Cenyr",
-          "Celtigerns Wacht",
-          "Llamreis Ankunft",
-          "Gwynthor"
-        ],
-        "regionEmblems": {
-          "seat": "",
-          "barony": "",
-          "county": "",
-          "kingdom": ""
-        }
-      },
-      "personCount": 12,
-      "revision": 1,
-      "updatedAt": "2026-12-02T04:28:03.358Z",
-      "link": "Stammbaum.html?family=haus-dolweth&mode=view",
-      "source": "github"
-    },
-    {
-      "id": "haus-brynial",
-      "familyId": "haus-brynial",
-      "title": "Familie Brynial",
-      "motto": "",
-      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-brynial.png",
-      "folderPath": [
-        "Cenyr",
-        "Celtigerns Wacht",
-        "Llamreis Ankunft",
-        "Gwynthor"
-      ],
-      "houseProfile": {
-        "rankId": "commoner",
-        "seat": "Brynial-Kate",
-        "barony": "Llamreis Ankunft",
-        "county": "Celtigerns Wacht",
-        "kingdom": "Cenyr",
-        "secondarySeats": [],
-        "liegeHouseId": "",
-        "liegeHouseName": "",
-        "folderPath": [
-          "Cenyr",
-          "Celtigerns Wacht",
-          "Llamreis Ankunft",
-          "Gwynthor"
-        ],
-        "regionEmblems": {
-          "seat": "",
-          "barony": "",
-          "county": "",
-          "kingdom": ""
-        }
-      },
-      "personCount": 12,
-      "revision": 1,
-      "updatedAt": "2026-12-02T04:28:03.358Z",
-      "link": "Stammbaum.html?family=haus-brynial&mode=view",
-      "source": "github"
-    },
-    {
-      "id": "haus-bragwen",
-      "familyId": "haus-bragwen",
-      "title": "Familie Bragwen",
-      "motto": "",
-      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-bragwen.png",
-      "folderPath": [
-        "Cenyr",
-        "Celtigerns Wacht",
-        "Llamreis Ankunft",
-        "Gwynthor"
-      ],
-      "houseProfile": {
-        "rankId": "commoner",
-        "seat": "Brauerhof Bragwen & Eiddfer",
-        "barony": "Llamreis Ankunft",
-        "county": "Celtigerns Wacht",
-        "kingdom": "Cenyr",
-        "secondarySeats": [],
-        "liegeHouseId": "",
-        "liegeHouseName": "",
-        "folderPath": [
-          "Cenyr",
-          "Celtigerns Wacht",
-          "Llamreis Ankunft",
-          "Gwynthor"
-        ],
-        "regionEmblems": {
-          "seat": "",
-          "barony": "",
-          "county": "",
-          "kingdom": ""
-        }
-      },
-      "personCount": 16,
-      "revision": 1,
-      "updatedAt": "2026-12-02T04:28:03.358Z",
-      "link": "Stammbaum.html?family=haus-bragwen&mode=view",
-      "source": "github"
-    },
-    {
-      "id": "haus-eiddfer",
-      "familyId": "haus-eiddfer",
-      "title": "Familie Eiddfer",
-      "motto": "",
-      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-eiddfer.png",
-      "folderPath": [
-        "Cenyr",
-        "Celtigerns Wacht",
-        "Llamreis Ankunft",
-        "Gwynthor"
-      ],
-      "houseProfile": {
-        "rankId": "commoner",
-        "seat": "Brauerhof Bragwen & Eiddfer",
-        "barony": "Llamreis Ankunft",
-        "county": "Celtigerns Wacht",
-        "kingdom": "Cenyr",
-        "secondarySeats": [],
-        "liegeHouseId": "",
-        "liegeHouseName": "",
-        "folderPath": [
-          "Cenyr",
-          "Celtigerns Wacht",
-          "Llamreis Ankunft",
-          "Gwynthor"
-        ],
-        "regionEmblems": {
-          "seat": "",
-          "barony": "",
-          "county": "",
-          "kingdom": ""
-        }
-      },
-      "personCount": 14,
-      "revision": 1,
-      "updatedAt": "2026-12-02T04:28:03.358Z",
-      "link": "Stammbaum.html?family=haus-eiddfer&mode=view",
-      "source": "github"
-    },
-    {
-      "id": "haus-selfaen",
-      "familyId": "haus-selfaen",
-      "title": "Familie Sêlfaen",
-      "motto": "",
-      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Selfaen.png",
-      "folderPath": [
-        "Cenyr",
-        "Celtigerns Wacht",
-        "Llamreis Ankunft",
-        "Gwynthor"
-      ],
-      "houseProfile": {
-        "rankId": "commoner",
-        "seat": "Gwynthor",
-        "barony": "Llamreis Ankunft",
-        "county": "Celtigerns Wacht",
-        "kingdom": "Cenyr",
-        "secondarySeats": [],
-        "liegeHouseId": "house-eneiniog",
-        "liegeHouseName": "Haus Eneiniog",
-        "regionEmblems": {
-          "seat": "",
-          "barony": "",
-          "county": "",
-          "kingdom": ""
-        }
-      },
-      "personCount": 24,
-      "revision": 1,
-      "updatedAt": "2026-12-02T04:28:03.358Z",
-      "link": "Stammbaum.html?family=haus-selfaen&mode=view",
-      "source": "github"
-    },
-    {
-      "id": "haus-blach",
-      "familyId": "haus-blach",
-      "title": "Haus Blach O'Aberon",
-      "motto": "",
-      "emblem": "assets/images/houses/Sonnenküste/Gersteküste/haus-blach.png",
-      "folderPath": [
-        "Cenyr",
-        "Sonnenküste",
-        "Gersteküste",
-        "Aberon"
-      ],
-      "houseProfile": {
-        "rankId": "knight-prince",
-        "seat": "Aberon",
-        "barony": "Gersteküste",
-        "county": "Sonnenküste",
-        "kingdom": "Cenyr",
-        "secondarySeats": [],
-        "liegeHouseId": "haus-illewod",
-        "liegeHouseName": "Haus Illewod O'Aberon",
-        "regionEmblems": {
-          "seat": "",
-          "barony": "assets/images/regions/Cenyr/Sonnenküste/Gersteküste.png",
-          "county": "assets/images/regions/sonnenkueste.png",
-          "kingdom": "assets/images/regions/koenigreich-cenyr.png"
-        }
-      },
-      "personCount": 64,
-      "revision": 1,
-      "updatedAt": "2026-12-02T04:28:03.358Z",
-      "link": "Stammbaum.html?family=haus-blach&mode=view",
-      "source": "github"
-    },
-    {
-      "id": "haus-braglas",
-      "familyId": "haus-braglas",
-      "title": "Haus Braglas",
-      "motto": "",
-      "emblem": "assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Braglas.png",
-      "folderPath": [
-        "Cenyr",
-        "Celtigerns Wacht",
-        "Llamreis Ankunft",
-        "Gwynthor"
-      ],
-      "houseProfile": {
-        "rankId": "commoner",
-        "seat": "Gwynthor",
-        "barony": "Llamreis Ankunft",
-        "county": "Celtigerns Wacht",
-        "kingdom": "Cenyr",
-        "secondarySeats": [],
-        "liegeHouseId": "haus-draig",
-        "liegeHouseName": "Haus Draig",
-        "regionEmblems": {
-          "seat": "assets/images/regions/gwynthor.png",
-          "barony": "assets/images/regions/llamreis-ankunft.png",
-          "county": "assets/images/regions/celtigerns-wacht.png",
-          "kingdom": "assets/images/regions/koenigreich-cenyr.png"
-        }
-      },
-      "personCount": 30,
-      "revision": 1,
-      "updatedAt": "2026-12-02T04:28:03.358Z",
-      "link": "Stammbaum.html?family=haus-braglas&mode=view",
-      "source": "github"
-    },
-    {
-      "id": "haus-feuerherz",
-      "familyId": "haus-feuerherz",
-      "title": "Clan Feuerherz",
-      "motto": "",
-      "emblem": "assets/images/houses/Aldrimar/Kraehenmoor/clan-feuerherz.png",
-      "folderPath": [
-        "Aldrimar",
-        "Krähenmoor",
-        "Jarltümliche Herrschaft von Nebelmoor",
-        "Moortal"
-      ],
-      "houseProfile": {
-        "rankId": "hesire",
-        "seat": "Moortal",
-        "barony": "Jarltümliche Herrschaft von Nebelmoor",
-        "county": "Krähenmoor",
-        "kingdom": "Aldrimar",
-        "secondarySeats": [],
-        "liegeHouseId": "house-varangr",
-        "liegeHouseName": "Clan Varangr",
-        "regionEmblems": {
-          "seat": "assets/images/regions/aldrimar-stadt.png",
-          "barony": "assets/images/regions/aldrimar-kraehenmoor-nebelmoor.png",
-          "county": "assets/images/regions/aldrimar-kraehenmoor.png",
-          "kingdom": "assets/images/regions/aldrimar.png"
-        }
-      },
-      "personCount": 49,
-      "revision": 1,
-      "updatedAt": "2026-12-02T04:28:03.358Z",
-      "link": "Stammbaum.html?family=haus-feuerherz&mode=view",
-      "source": "github"
-    },
-    {
-      "id": "haus-morthwyll",
-      "familyId": "haus-morthwyll",
-      "title": "Haus Morthwyl O'Caer Morben",
-      "motto": "Vom Meer geformt, von den Wellen geführt.",
-      "emblem": "assets/images/houses/Klaueninsel/haus-morthwyll.png",
-      "folderPath": [
-        "Cenyr",
-        "Klaueninsel",
-        "Wellenklaue",
-        "Caer Morben"
-      ],
-      "houseProfile": {
-        "rankId": "knight-prince",
-        "seat": "Caer Morben",
-        "barony": "Wellenklaue",
-        "county": "Klaueninsel",
-        "kingdom": "Cenyr",
-        "secondarySeats": [],
-        "liegeHouseId": "haus-arth",
-        "liegeHouseName": "Haus Arth O'Talgarth",
-        "regionEmblems": {
-          "seat": "",
-          "barony": "assets/images/regions/Cenyr/Klaueninsel/Wellenklaue.png",
-          "county": "assets/images/regions/klaueninsel.png",
-          "kingdom": "assets/images/regions/koenigreich-cenyr.png"
-        }
-      },
-      "personCount": 32,
-      "revision": 1,
-      "updatedAt": "2026-12-02T04:28:03.358Z",
-      "link": "Stammbaum.html?family=haus-morthwyll&mode=view",
-      "source": "github"
-    },
-    {
-      "id": "haus-neidr",
-      "familyId": "haus-neidr",
-      "title": "Haus Neidr",
-      "motto": "Hau gwybodaeth, medi doethineb. – Wissen säen, Weisheit ernten.",
-      "emblem": "assets/images/houses/Silberinsel/haus-neidr.png",
-      "folderPath": [
-        "Cenyr",
-        "Silberinsel",
-        "Silberbucht",
-        "Llanvane"
-      ],
-      "houseProfile": {
-        "rankId": "county",
-        "seat": "Llanvane",
-        "barony": "Silberbucht",
-        "county": "Silberinsel",
-        "kingdom": "Cenyr",
-        "secondarySeats": [],
-        "liegeHouseId": "",
-        "liegeHouseName": "",
-        "regionEmblems": {
-          "seat": "",
-          "barony": "assets/images/regions/Cenyr/Silberinsel/Silberbucht.png",
-          "county": "assets/images/regions/silberinsel.png",
-          "kingdom": "assets/images/regions/koenigreich-cenyr.png"
-        }
-      },
-      "personCount": 104,
-      "revision": 1,
-      "updatedAt": "2026-12-02T04:28:03.358Z",
-      "link": "Stammbaum.html?family=haus-neidr&mode=view",
-      "source": "github"
-    },
-    {
-      "id": "haus-pendrag",
-      "familyId": "haus-pendrag",
-      "title": "Haus Pendrag",
-      "motto": "",
-      "emblem": "assets/images/houses/Vortigerns Ruh/haus-pendrag.png",
-      "folderPath": [
-        "Cenyr",
-        "Vortigerns Ruh",
-        "Tanwens Flamme",
-        "Mathragon"
-      ],
-      "houseProfile": {
-        "rankId": "royal",
-        "seat": "Mathragon",
-        "barony": "Tanwens Flamme",
-        "county": "Vortigerns Ruh",
-        "kingdom": "Cenyr",
-        "secondarySeats": [],
-        "liegeHouseId": "",
-        "liegeHouseName": "",
-        "regionEmblems": {
-          "seat": "assets/images/regions/Cenyr/Vortigerns Ruh/Mathragon.png",
-          "barony": "assets/images/regions/Cenyr/Vortigerns Ruh/Tanwens Flamme.png",
-          "county": "assets/images/regions/vortigerns-ruh.png",
-          "kingdom": "assets/images/regions/koenigreich-cenyr.png"
-        }
-      },
-      "personCount": 110,
-      "revision": 1,
-      "updatedAt": "2026-12-02T04:28:03.358Z",
-      "link": "Stammbaum.html?family=haus-pendrag&mode=view",
-      "source": "github"
-    },
-    {
-      "id": "haus-skogg",
-      "familyId": "haus-skogg",
-      "title": "Clan Skogg",
-      "motto": "",
-      "emblem": "assets/images/houses/Aldrimar/Ivarsheim/clan-skogg.png",
-      "folderPath": [
-        "Aldrimar",
-        "Ivarsheim",
-        "Saatgrund",
-        "Kornweiler"
-      ],
-      "houseProfile": {
-        "rankId": "thane",
-        "seat": "Kornweiler",
-        "barony": "Saatgrund",
-        "county": "Ivarsheim",
-        "kingdom": "Aldrimar",
-        "secondarySeats": [],
-        "liegeHouseId": "house-wargh",
-        "liegeHouseName": "Clan Wargh",
-        "regionEmblems": {
-          "seat": "assets/images/regions/aldrimar-stadt.png",
-          "barony": "assets/images/regions/aldrimar-saatgrund.png",
-          "county": "assets/images/regions/aldrimar-ivarsheim.png",
-          "kingdom": "assets/images/regions/aldrimar.png"
-        }
-      },
-      "personCount": 78,
-      "revision": 1,
-      "updatedAt": "2026-12-02T04:28:03.358Z",
-      "link": "Stammbaum.html?family=haus-skogg&mode=view",
-      "source": "github"
-    },
-    {
-      "id": "haus-ui-talamh",
-      "familyId": "haus-ui-talamh",
-      "title": "Haus Ui Talamh",
-      "motto": "",
-      "emblem": "assets/images/houses/Antike Crannath Clans/haus-ui-talamh.png",
-      "folderPath": [
-        "Cenyr",
-        "Celtigerns Wacht",
-        "Antike Crannath Clans",
-        "Antikes Gwynthor"
-      ],
-      "houseProfile": {
-        "rankId": "ard-tiarna",
-        "seat": "Antikes Gwynthor",
-        "barony": "Antike Crannath Clans",
-        "county": "Celtigerns Wacht",
-        "kingdom": "Cenyr",
-        "secondarySeats": [],
-        "liegeHouseId": "",
-        "liegeHouseName": "",
-        "regionEmblems": {
-          "seat": "assets/images/regions/AntikeIcon.png",
-          "barony": "assets/images/regions/AntikeIcon.png",
-          "county": "assets/images/regions/celtigerns-wacht.png",
-          "kingdom": "assets/images/regions/koenigreich-cenyr.png"
-        }
-      },
-      "personCount": 25,
-      "revision": 1,
-      "updatedAt": "2026-12-02T04:28:03.358Z",
-      "link": "Stammbaum.html?family=haus-ui-talamh&mode=view",
-      "source": "github"
-    },
-    {
-      "id": "haus-varangr",
-      "familyId": "haus-varangr",
-      "title": "Clan Varangr",
-      "motto": "",
-      "emblem": "assets/images/houses/Aldrimar/clan-varangr.png",
-      "folderPath": [
-        "Aldrimar",
-        "Krähenmoor",
-        "Jarltümliche Herrschaft von Nebelmoor",
-        "Moortal"
-      ],
-      "houseProfile": {
-        "rankId": "jarl",
-        "seat": "Moortal",
-        "barony": "Jarltümliche Herrschaft von Nebelmoor",
-        "county": "Krähenmoor",
-        "kingdom": "Aldrimar",
-        "secondarySeats": [],
-        "liegeHouseId": "house-vaeren",
-        "liegeHouseName": "Clan Vaeren",
-        "folderIcons": [
-          "assets/images/regions/aldrimar.png",
-          "assets/images/regions/aldrimar-kraehenmoor.png",
-          "assets/images/regions/aldrimar-kraehenmoor-nebelmoor.png",
-          "assets/images/regions/aldrimar-stadt.png"
-        ],
-        "regionEmblems": {
-          "seat": "assets/images/regions/aldrimar-stadt.png",
-          "barony": "assets/images/regions/aldrimar-kraehenmoor-nebelmoor.png",
-          "county": "assets/images/regions/aldrimar-kraehenmoor.png",
-          "kingdom": "assets/images/regions/aldrimar.png"
-        }
-      },
-      "personCount": 109,
-      "revision": 1,
-      "updatedAt": "2026-12-02T04:28:03.358Z",
-      "link": "Stammbaum.html?family=haus-varangr&mode=view",
-      "source": "github"
-    },
-    {
-      "id": "haus-wylan",
-      "familyId": "haus-wylan",
-      "title": "Haus Wylan O'Cerrigarth",
-      "motto": "Gwylwyr yn y cysgod.",
-      "emblem": "assets/images/houses/Weidebucht/haus-wylan.png",
-      "folderPath": [
-        "Cenyr",
-        "Weidebucht",
-        "Melwas Au",
-        "Cerrigarth"
-      ],
-      "houseProfile": {
-        "rankId": "county",
-        "seat": "Cerrigarth",
-        "barony": "Melwas Au",
-        "county": "Weidebucht",
-        "kingdom": "Cenyr",
-        "secondarySeats": [],
-        "liegeHouseId": "",
-        "liegeHouseName": "",
-        "regionEmblems": {
-          "seat": "",
-          "barony": "assets/images/regions/Cenyr/Weidebucht/Melwas Au.png",
-          "county": "assets/images/regions/weidebucht.png",
-          "kingdom": "assets/images/regions/koenigreich-cenyr.png"
-        }
-      },
-      "personCount": 115,
-      "revision": 1,
-      "updatedAt": "2026-12-02T04:28:03.358Z",
-      "link": "Stammbaum.html?family=haus-wylan&mode=view",
-      "source": "github"
-    },
-    {
-      "id": "haus-caeffyn",
-      "familyId": "haus-caeffyn",
-      "title": "Familie Caeffyn",
-      "motto": "",
-      "emblem": "../AleriaAlmanach/assets/gwynthor-horse-studs/wappen/caeffyn-wappen-v2.png",
-      "folderPath": [
-        "Cenyr",
-        "Celtigerns Wacht",
-        "Llamreis Ankunft",
-        "Gwynthor"
-      ],
-      "houseProfile": {
-        "rankId": "commoner",
-        "seat": "Gwynthor",
-        "barony": "Llamreis Ankunft",
-        "county": "Celtigerns Wacht",
-        "kingdom": "Cenyr",
-        "secondarySeats": [],
-        "liegeHouseId": "",
-        "liegeHouseName": "",
-        "regionEmblems": {
-          "seat": "",
-          "barony": "",
-          "county": "",
-          "kingdom": ""
-        }
-      },
-      "personCount": 2,
-      "revision": 1,
-      "updatedAt": "2026-12-02T04:28:03.358Z",
-      "link": "Stammbaum.html?family=haus-caeffyn&mode=view",
       "source": "github"
     }
   ]

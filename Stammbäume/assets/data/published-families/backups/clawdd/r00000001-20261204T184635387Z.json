@@ -1,0 +1,1070 @@
+{
+  "schemaVersion": 1,
+  "familyId": "clawdd",
+  "revision": 1,
+  "updatedAt": "2026-12-04T18:46:35.387Z",
+  "family": {
+    "schema": "aleria.family-tree",
+    "schemaVersion": 1,
+    "document": {
+      "id": "clawdd",
+      "title": "Clawdd",
+      "motto": "",
+      "description": "",
+      "emblem": "https://i.imgur.com/hqWJAfd.jpeg",
+      "houseProfile": {
+        "rankId": "knight",
+        "seat": "",
+        "barony": "",
+        "county": "",
+        "kingdom": "",
+        "secondarySeats": [],
+        "liegeHouseId": "",
+        "liegeHouseName": "",
+        "regionEmblems": {
+          "seat": "",
+          "barony": "",
+          "county": "",
+          "kingdom": ""
+        }
+      }
+    },
+    "persons": [
+      {
+        "id": "clawdd-gruender",
+        "worldPersonId": "person--clawdd--clawdd-gruender",
+        "name": "Unbekannter Gründer",
+        "title": "Gründer des Hauses",
+        "sex": "male",
+        "status": "alive",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-clawdd",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Gründerfamilie"
+        ],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "clawdd-gruenderin",
+        "worldPersonId": "person--clawdd--clawdd-gruenderin",
+        "name": "Unbekannte Gründerin",
+        "title": "Gründerin des Hauses",
+        "sex": "female",
+        "status": "alive",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-clawdd",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [
+          "Gründerfamilie"
+        ],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-757923a1",
+        "worldPersonId": "person--clawdd--person-757923a1",
+        "name": "Rhodri",
+        "title": "Ritterherr",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1666",
+        "death": "",
+        "portrait": "https://i.imgur.com/dHts13J.jpeg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-clawdd",
+        "familyRole": "core",
+        "lineageRole": "head",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-01c63d0e",
+        "worldPersonId": "person--clawdd--person-01c63d0e",
+        "name": "Meurig",
+        "title": "Hauptmann von  Llysfael",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1668",
+        "death": "",
+        "portrait": "https://i.imgur.com/z0s83Ow.jpeg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-clawdd",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-a569353f",
+        "worldPersonId": "person--clawdd--person-a569353f",
+        "name": "Cynan",
+        "title": "Hauptmann Craithllyn?",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1671",
+        "death": "",
+        "portrait": "https://i.imgur.com/yIKGtLN.jpeg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-clawdd",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-7b8fb7ea",
+        "worldPersonId": "person--clawdd--person-7b8fb7ea",
+        "name": "??",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-afaa22cb",
+        "worldPersonId": "person--clawdd--person-afaa22cb",
+        "name": "??",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-ed5ea070",
+        "worldPersonId": "person--clawdd--person-ed5ea070",
+        "name": "??",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-605e4821",
+        "worldPersonId": "person--clawdd--person-605e4821",
+        "name": "Madog",
+        "title": "Ritter",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1686",
+        "death": "",
+        "portrait": "https://i.imgur.com/cbd7UkT.jpeg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-clawdd",
+        "familyRole": "core",
+        "lineageRole": "mainline",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-af749a73",
+        "worldPersonId": "person--clawdd--person-af749a73",
+        "name": "Goronvy",
+        "title": "Ritter",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1690",
+        "death": "",
+        "portrait": "https://i.imgur.com/w7fKp69.jpeg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-clawdd",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-77bbf0c2",
+        "worldPersonId": "person--clawdd--person-77bbf0c2",
+        "name": "Hywel",
+        "title": "Ritter",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1694",
+        "death": "",
+        "portrait": "https://i.imgur.com/DNetGOp.jpeg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-clawdd",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-7e00e3f6",
+        "worldPersonId": "person--clawdd--person-7e00e3f6",
+        "name": "??",
+        "title": "??",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1693",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-clawdd",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-293d0591",
+        "worldPersonId": "person--clawdd--person-293d0591",
+        "name": "??",
+        "title": "??",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1696",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-clawdd",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-ef08df34",
+        "worldPersonId": "person--clawdd--person-ef08df34",
+        "name": "??",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1700",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-clawdd",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-4ac70b76",
+        "worldPersonId": "person--clawdd--person-4ac70b76",
+        "name": "??",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-114a8a3d",
+        "worldPersonId": "person--clawdd--person-114a8a3d",
+        "name": "??",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-bb96f5b1",
+        "worldPersonId": "person--clawdd--person-bb96f5b1",
+        "name": "??",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-649fbc07",
+        "worldPersonId": "person--clawdd--person-649fbc07",
+        "name": "??",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-5403a005",
+        "worldPersonId": "person--clawdd--person-5403a005",
+        "name": "??",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-415b15cb",
+        "worldPersonId": "person--clawdd--person-415b15cb",
+        "name": "??",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-c1f3fd6a",
+        "worldPersonId": "person--clawdd--person-c1f3fd6a",
+        "name": "Cadell",
+        "title": "Ritter",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1708",
+        "death": "????",
+        "portrait": "https://i.imgur.com/kcpOaAq.jpeg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-clawdd",
+        "familyRole": "core",
+        "lineageRole": "mainline",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-fe6168a8",
+        "worldPersonId": "person--clawdd--person-fe6168a8",
+        "name": "Rhun",
+        "title": "Ritter",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1711",
+        "death": "",
+        "portrait": "https://i.imgur.com/0VBj1Xq.jpeg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-clawdd",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-bbb932ed",
+        "worldPersonId": "person--clawdd--person-bbb932ed",
+        "name": "Geraint",
+        "title": "Knappe",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1723",
+        "death": "",
+        "portrait": "https://i.imgur.com/tMJ4iqy.jpeg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-clawdd",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-a4d05d31",
+        "worldPersonId": "person--clawdd--person-a4d05d31",
+        "name": "??",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-clawdd",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-947a2d98",
+        "worldPersonId": "person--clawdd--person-947a2d98",
+        "name": "??",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-bbd054b9",
+        "worldPersonId": "person--clawdd--person-bbd054b9",
+        "name": "??",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-clawdd",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-aedc3048",
+        "worldPersonId": "person--clawdd--person-aedc3048",
+        "name": "??",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-clawdd",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-1c7e0f80",
+        "worldPersonId": "person--clawdd--person-1c7e0f80",
+        "name": "??",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-clawdd",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      }
+    ],
+    "partnerships": [
+      {
+        "id": "marriage-clawdd-founders",
+        "participantIds": [
+          "clawdd-gruender",
+          "clawdd-gruenderin"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "Gründerehe des Hauses.",
+        "extensions": {}
+      },
+      {
+        "id": "partnership-281caac1",
+        "participantIds": [
+          "person-757923a1",
+          "person-7b8fb7ea"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "partnership-38c3aae1",
+        "participantIds": [
+          "person-01c63d0e",
+          "person-afaa22cb"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "partnership-983d12e2",
+        "participantIds": [
+          "person-a569353f",
+          "person-ed5ea070"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "partnership-5061579e",
+        "participantIds": [
+          "person-605e4821",
+          "person-4ac70b76"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "partnership-e1ade3fe",
+        "participantIds": [
+          "person-7e00e3f6",
+          "person-114a8a3d"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "partnership-c0e6142d",
+        "participantIds": [
+          "person-af749a73",
+          "person-bb96f5b1"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "partnership-00c0d0d5",
+        "participantIds": [
+          "person-293d0591",
+          "person-649fbc07"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "partnership-b2147044",
+        "participantIds": [
+          "person-77bbf0c2",
+          "person-5403a005"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "partnership-2a354080",
+        "participantIds": [
+          "person-ef08df34",
+          "person-415b15cb"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "partnership-d9a1bf53",
+        "participantIds": [
+          "person-c1f3fd6a",
+          "person-947a2d98"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {
+          "chartAlignParentPairOverChildPersonId": "person-bbd054b9",
+          "chartAutomaticSingleChildAlignment": true
+        }
+      }
+    ],
+    "parentages": [
+      {
+        "id": "parentage-cd92024c",
+        "childId": "person-757923a1",
+        "parentIds": [
+          "clawdd-gruender",
+          "clawdd-gruenderin"
+        ],
+        "partnershipId": "marriage-clawdd-founders",
+        "type": "claimed",
+        "legitimacy": "unknown",
+        "certainty": "probable",
+        "visibility": "public",
+        "notes": "Nach einem Zeitsprung wieder belegte Linie.",
+        "extensions": {
+          "timeJumpId": "time-jump-fbbb5463",
+          "timeJumpCreated": true
+        }
+      },
+      {
+        "id": "parentage-e35d8628",
+        "childId": "person-01c63d0e",
+        "parentIds": [
+          "clawdd-gruender",
+          "clawdd-gruenderin"
+        ],
+        "partnershipId": "marriage-clawdd-founders",
+        "type": "claimed",
+        "legitimacy": "unknown",
+        "certainty": "probable",
+        "visibility": "public",
+        "notes": "Nach einem Zeitsprung wieder belegte Linie.",
+        "extensions": {
+          "timeJumpId": "time-jump-fbbb5463",
+          "timeJumpCreated": true
+        }
+      },
+      {
+        "id": "parentage-36f5bee7",
+        "childId": "person-a569353f",
+        "parentIds": [
+          "clawdd-gruender",
+          "clawdd-gruenderin"
+        ],
+        "partnershipId": "marriage-clawdd-founders",
+        "type": "claimed",
+        "legitimacy": "unknown",
+        "certainty": "probable",
+        "visibility": "public",
+        "notes": "Nach einem Zeitsprung wieder belegte Linie.",
+        "extensions": {
+          "timeJumpId": "time-jump-fbbb5463",
+          "timeJumpCreated": true
+        }
+      },
+      {
+        "id": "parentage-d97c5efa",
+        "childId": "person-605e4821",
+        "parentIds": [
+          "person-757923a1",
+          "person-7b8fb7ea"
+        ],
+        "partnershipId": "partnership-281caac1",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-d484c68c",
+        "childId": "person-af749a73",
+        "parentIds": [
+          "person-01c63d0e",
+          "person-afaa22cb"
+        ],
+        "partnershipId": "partnership-38c3aae1",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-b016f5b6",
+        "childId": "person-77bbf0c2",
+        "parentIds": [
+          "person-a569353f",
+          "person-ed5ea070"
+        ],
+        "partnershipId": "partnership-983d12e2",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-9cd86d64",
+        "childId": "person-7e00e3f6",
+        "parentIds": [
+          "person-757923a1",
+          "person-7b8fb7ea"
+        ],
+        "partnershipId": "partnership-281caac1",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-d457ceeb",
+        "childId": "person-293d0591",
+        "parentIds": [
+          "person-01c63d0e",
+          "person-afaa22cb"
+        ],
+        "partnershipId": "partnership-38c3aae1",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-dcfe1629",
+        "childId": "person-ef08df34",
+        "parentIds": [
+          "person-a569353f",
+          "person-ed5ea070"
+        ],
+        "partnershipId": "partnership-983d12e2",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-e714d5e0",
+        "childId": "person-c1f3fd6a",
+        "parentIds": [
+          "person-605e4821",
+          "person-4ac70b76"
+        ],
+        "partnershipId": "partnership-5061579e",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-d93ee3d5",
+        "childId": "person-fe6168a8",
+        "parentIds": [
+          "person-af749a73",
+          "person-bb96f5b1"
+        ],
+        "partnershipId": "partnership-c0e6142d",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-dc69549a",
+        "childId": "person-bbb932ed",
+        "parentIds": [
+          "person-77bbf0c2",
+          "person-5403a005"
+        ],
+        "partnershipId": "partnership-b2147044",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-94add54e",
+        "childId": "person-a4d05d31",
+        "parentIds": [
+          "person-605e4821",
+          "person-4ac70b76"
+        ],
+        "partnershipId": "partnership-5061579e",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-65019515",
+        "childId": "person-bbd054b9",
+        "parentIds": [
+          "person-c1f3fd6a",
+          "person-947a2d98"
+        ],
+        "partnershipId": "partnership-d9a1bf53",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-9da78501",
+        "childId": "person-aedc3048",
+        "parentIds": [
+          "person-af749a73",
+          "person-bb96f5b1"
+        ],
+        "partnershipId": "partnership-c0e6142d",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-6f88e99b",
+        "childId": "person-1c7e0f80",
+        "parentIds": [
+          "person-77bbf0c2",
+          "person-5403a005"
+        ],
+        "partnershipId": "partnership-b2147044",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      }
+    ],
+    "houses": [
+      {
+        "id": "house-clawdd",
+        "name": "Clawdd",
+        "motto": "",
+        "emblem": "https://i.imgur.com/hqWJAfd.jpeg",
+        "status": "active"
+      }
+    ],
+    "cadetBranches": [],
+    "timeJumps": [
+      {
+        "id": "time-jump-fbbb5463",
+        "parentPartnershipId": "marriage-clawdd-founders",
+        "sharedParentPartnershipIds": [],
+        "parentPersonId": "",
+        "childIds": [
+          "person-757923a1",
+          "person-01c63d0e",
+          "person-a569353f"
+        ],
+        "years": 0,
+        "fromYear": "",
+        "toYear": "",
+        "label": "",
+        "notes": "",
+        "extensions": {}
+      }
+    ],
+    "lineage": {
+      "founderPartnershipId": "marriage-clawdd-founders",
+      "houseId": "house-clawdd",
+      "crestSubtitle": "",
+      "crestEmblemScale": 0.86,
+      "crestFrame": "gold",
+      "crestFrameScale": 1,
+      "timeGap": {
+        "enabled": false,
+        "years": 0,
+        "fromYear": "",
+        "toYear": "",
+        "label": ""
+      },
+      "originHouse": {
+        "enabled": false,
+        "id": "lineage-origin-house",
+        "houseId": "",
+        "name": "Ursprungshaus",
+        "subtitle": "",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "childIds": [],
+        "targetFamilyId": "",
+        "notes": "",
+        "timeGap": {
+          "enabled": false,
+          "years": 0,
+          "fromYear": "",
+          "toYear": "",
+          "label": ""
+        }
+      }
+    },
+    "presentation": {
+      "relationshipColors": {
+        "marriage": "#326c4a",
+        "engagement": "#b88b37",
+        "union": "#8e2724",
+        "affair": "#704485",
+        "concubinage": "#704485",
+        "political": "#9d7d48",
+        "forced": "#c7a974",
+        "biological": "#8e2724",
+        "adoptive": "#2f75a8",
+        "foster": "#2f75a8",
+        "step": "#7eb4d7",
+        "magical": "#704485",
+        "claimed": "#62615e"
+      }
+    },
+    "view": {
+      "focusPersonId": "clawdd-gruender",
+      "orientation": "vertical",
+      "ancestorDepth": 8,
+      "descendantDepth": 8,
+      "limitGenerations": false,
+      "showSiblings": true
+    },
+    "extensions": {
+      "registry": {
+        "folderPath": [],
+        "unclassified": true
+      },
+      "generatorProfile": {
+        "origin": "",
+        "culture": "",
+        "religion": "",
+        "governance": "",
+        "foundingYear": "",
+        "founderHouseName": "",
+        "houseColors": "",
+        "specialTraits": ""
+      }
+    }
+  }
+}
