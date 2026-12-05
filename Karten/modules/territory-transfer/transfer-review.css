@@ -9,7 +9,7 @@ body.transfer-review { margin:0; background:#25221c; color:#30291f; font:16px/1.
 .transfer-review h1 { margin:.25rem 0;font-size:30px; }
 .transfer-review header p { margin:.3rem 0;max-width:1100px; }
 .transfer-summary { color:#e3cfa8; }
-.transfer-workbench { display:grid;grid-template-columns:310px minmax(0,1fr);gap:1px;background:#c8b89c; }
+.transfer-workbench { display:grid;grid-template-columns:clamp(310px,15vw,500px) minmax(0,1fr);gap:1px;background:#c8b89c; }
 .transfer-sidebar { background:#f1ead9;padding:16px;min-width:0; }
 .transfer-filters { display:grid;gap:10px; }
 .transfer-filters label { display:grid;gap:3px;font:12px/1.5 Verdana,sans-serif; }
@@ -26,7 +26,7 @@ body.transfer-review { margin:0; background:#25221c; color:#30291f; font:16px/1.
 .transfer-map-toolbar :is(button,select) { padding:7px 11px; }
 .transfer-map-toolbar p { margin:0;font:11px Verdana,sans-serif;color:#746451; }
 .transfer-map-canvas { background:#cec0a4; }
-.transfer-map-canvas svg { display:block;width:100%;height:min(67vh,780px);min-height:330px;touch-action:none;cursor:grab; }
+.transfer-map-canvas svg { display:block;width:100%;height:clamp(330px,67dvh,950px);touch-action:none;cursor:grab; }
 .transfer-map-pin { cursor:pointer; }
 .transfer-map-pin.is-filtered { display:none; }
 .transfer-map-pin:not(.is-confirmed) circle:not(.transfer-map-hit) { opacity:.55; }
@@ -42,7 +42,7 @@ body.transfer-review { margin:0; background:#25221c; color:#30291f; font:16px/1.
 .transfer-facts>div { display:grid;grid-template-columns:210px minmax(0,1fr);border-bottom:1px solid #d7c9ad;padding:5px 0; }
 .transfer-facts dt { color:#746451; }.transfer-facts dd { margin:0; }
 .transfer-issues { padding:12px 12px 12px 30px;background:#f2dfbd;border-left:3px solid #a37432;font:13px/1.65 Verdana,sans-serif; }
-.transfer-source-text { white-space:pre-line;line-height:1.8; }
+.transfer-source-text { max-inline-size:76ch;white-space:pre-line;line-height:1.8; }
 .transfer-detail details { padding:12px;margin-top:20px; }
 .transfer-detail pre { white-space:pre-wrap;font:12px/1.6 monospace; }
 .transfer-candidate { display:block;padding:9px 12px;margin:5px 0;text-align:left;max-width:100%; }

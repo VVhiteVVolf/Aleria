@@ -1,0 +1,206 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--roter-drache-cadfan",
+  "slug": "cadfan-gochwyr",
+  "identity": {
+    "name": "Cadfan Gochwyr",
+    "aliases": [],
+    "worldPersonId": "person--roter-drache--cadfan"
+  },
+  "classification": {
+    "primary": {
+      "kind": "group",
+      "id": "zum-roten-drachen",
+      "label": "Zum Roten Drachen",
+      "source": "archive-tab"
+    },
+    "familyStatus": "pending",
+    "families": [],
+    "familyAlternatives": [],
+    "groups": [
+      {
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      }
+    ],
+    "places": [],
+    "legacy": {
+      "tabs": [
+        "Zum Roten Drachen"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "roter-drache-cadfan",
+      "documentIds": [
+        "roter-drache-cadfan"
+      ],
+      "documents": [
+        {
+          "documentId": "roter-drache-cadfan",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/cadfan.json",
+    "sourceExportedAt": "2026-12-05T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "roter-drache-cadfan"
+    ],
+    "contentHash": "f14169249953dc943f12285f0fbe1e3ad80bb48d3949080adfd9c8a1d00761da"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "roter-drache"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "roter-drache-cadfan",
+        "name": "Cadfan Gochwyr",
+        "title": "Brauergeselle",
+        "role": "Brauergeselle",
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/cadfan-portraet-v1.webp",
+        "bio": "Cadfan arbeitet mit seinem Bruder Bryn unter Mael Ynllym. Er hilft beim Maischen, überwacht Gärung und Brennvorgänge und kümmert sich um das Fasslager.",
+        "gender": "male",
+        "fraktion": "Zum Roten Drachen",
+        "age": 28,
+        "birth": "1712",
+        "archived": false,
+        "status": "active",
+        "relevance": "minor",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+        "currentLocation": "Zum Roten Drachen",
+        "identity": {
+          "worldPersonId": "person--roter-drache--cadfan"
+        },
+        "genealogy": {
+          "worldPersonId": "person--roter-drache--cadfan",
+          "sex": "male",
+          "birth": "1712",
+          "sources": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Cadfan Gochwyr",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Cadfan Gochwyr"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "28 Jahre"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Brauergeselle"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/cadfan-portraet-v1.webp",
+            "biographyTitle": "Brauergeselle",
+            "biographyText": "<p>Cadfan arbeitet mit seinem Bruder Bryn unter Mael Ynllym. Er hilft beim Maischen, überwacht Gärung und Brennvorgänge und kümmert sich um das Fasslager.</p><p>Catrins Ehemann und Dafydds Vater.</p>",
+            "documentsTitle": "Arbeitsort",
+            "documents": [
+              {
+                "title": "Zum Roten Drachen",
+                "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "roter-drache-cadfan",
+    "name": "Cadfan Gochwyr",
+    "title": "Brauergeselle",
+    "role": "Brauergeselle",
+    "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/cadfan-portraet-v1.webp",
+    "bio": "Cadfan arbeitet mit seinem Bruder Bryn unter Mael Ynllym. Er hilft beim Maischen, überwacht Gärung und Brennvorgänge und kümmert sich um das Fasslager.",
+    "gender": "male",
+    "fraktion": "Zum Roten Drachen",
+    "age": 28,
+    "birth": "1712",
+    "archived": false,
+    "status": "active",
+    "relevance": "minor",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+    "currentLocation": "Zum Roten Drachen",
+    "identity": {
+      "worldPersonId": "person--roter-drache--cadfan"
+    },
+    "genealogy": {
+      "worldPersonId": "person--roter-drache--cadfan",
+      "sex": "male",
+      "birth": "1712",
+      "sources": [],
+      "status": "",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "",
+      "portraitPlaceholder": "",
+      "tags": [],
+      "relationships": {
+        "parents": [],
+        "partners": [],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Cadfan Gochwyr",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Cadfan Gochwyr"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "28 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Brauergeselle"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/cadfan-portraet-v1.webp",
+        "biographyTitle": "Brauergeselle",
+        "biographyText": "<p>Cadfan arbeitet mit seinem Bruder Bryn unter Mael Ynllym. Er hilft beim Maischen, überwacht Gärung und Brennvorgänge und kümmert sich um das Fasslager.</p><p>Catrins Ehemann und Dafydds Vater.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Zum Roten Drachen",
+            "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+          }
+        ]
+      }
+    },
+    "aliases": []
+  }
+}

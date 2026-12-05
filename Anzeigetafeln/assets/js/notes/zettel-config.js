@@ -1,4 +1,6 @@
 (function(){
+  const defaultReaderWidth = 1100;
+
   window.ZETTEL_TYPES = [
     {
       id:'quest', icon:'⚔', color:'#765125', label:'Quest / Auftrag',
@@ -139,7 +141,11 @@
       return Math.max(120, Math.min(320, width));
     },
     readerWidth(notice, boardWidth){
-      return Number(notice.cardWidth) || this.typeById(notice.typ)?.readerWidth || boardWidth || 1100;
+      return this.readerWidthOverride(notice, boardWidth) ?? defaultReaderWidth;
+    },
+    readerWidthOverride(notice, boardWidth){
+      const boardOverride = boardWidth === defaultReaderWidth ? null : boardWidth;
+      return Number(notice.cardWidth) || this.typeById(notice.typ)?.readerWidth || boardOverride || null;
     },
     createPerson(typeId){
       const table = this.typeById(typeId)?.personTable || [];

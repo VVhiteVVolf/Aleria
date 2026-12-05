@@ -320,7 +320,12 @@
     sidebar.replaceChildren(header, main);
     sidebar.dataset.editorKind = kind;
     sidebar.dataset.editorId = id;
-    sidebar.style.setProperty('--editor-col-width', `${clampEditorWidth(localStorage.getItem(editorWidthKey))}px`);
+    const savedWidth = Number(localStorage.getItem(editorWidthKey));
+    if (Number.isFinite(savedWidth) && savedWidth > 0) {
+      sidebar.style.setProperty('--editor-col-width', `${savedWidth}px`);
+    } else {
+      sidebar.style.removeProperty('--editor-col-width');
+    }
     sidebar.classList.add('open', 'editor-fullscreen');
     bindEditorResize();
     renderEditorPreview();

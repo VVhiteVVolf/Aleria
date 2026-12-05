@@ -1,0 +1,69 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-05T00:00:00.000Z",
+  "assignedTab": "Zum Roten Drachen",
+  "sourcePath": "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/mared.json",
+  "character": {
+    "id": "roter-drache-mared",
+    "name": "Mared Swynol",
+    "title": "Soldknechtin der Drakenschluck-Söldner",
+    "role": "Soldknechtin der Drakenschluck-Söldner",
+    "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/mared-portraet-v1.webp",
+    "bio": "Mared kennt die Penderyn-Betriebe aus ihrer Kindheit in Bragwhislyn. Sie wollte selbst über ihren Weg entscheiden und trat den Drakenschluck-Söldnern bei. Am Roten Drachen kontrolliert sie die Zugänge und begleitet Transporte unter Caradogs Führung.",
+    "gender": "female",
+    "fraktion": "Drakenschluck-Söldner",
+    "origin": "Bragwhislyn",
+    "emotes": [
+      {
+        "label": "Neutral",
+        "img": "/AleriaAlmanach/assets/roter-drache/figuren/mared-avatar-v1.webp"
+      }
+    ],
+    "archived": false,
+    "status": "active",
+    "relevance": "minor",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+    "currentLocation": "Zum Roten Drachen",
+    "identity": {
+      "worldPersonId": "person--roter-drache--mared"
+    },
+    "genealogy": {
+      "worldPersonId": "person--roter-drache--mared",
+      "sex": "female",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Mared Swynol",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Mared Swynol"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Soldknechtin der Drakenschluck-Söldner"
+        },
+        {
+          "label": "Herkunft",
+          "value": "Bragwhislyn"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/mared-portraet-v1.webp",
+        "biographyTitle": "Soldknechtin der Drakenschluck-Söldner",
+        "biographyText": "<p>Mared kennt die Penderyn-Betriebe aus ihrer Kindheit in Bragwhislyn. Sie wollte selbst über ihren Weg entscheiden und trat den Drakenschluck-Söldnern bei. Am Roten Drachen kontrolliert sie die Zugänge und begleitet Transporte unter Caradogs Führung.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Zum Roten Drachen",
+            "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+          }
+        ]
+      }
+    }
+  }
+}

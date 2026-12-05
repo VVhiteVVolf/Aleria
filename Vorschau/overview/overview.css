@@ -142,6 +142,21 @@
 .overview-skip { position: fixed; left: .8rem; top: -5rem; z-index: 10; padding: .5rem .7rem; background: #fff6df; }
 .overview-skip:focus { top: .5rem; }
 
+@media screen and (min-width: 100rem) {
+  .overview-volume {
+    max-width: var(--aleria-directory-width);
+  }
+
+  .preparation-grid {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 25rem), 1fr));
+  }
+
+  #concepts .preparation-grid,
+  #administration .preparation-grid {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 25rem), 1fr));
+  }
+}
+
 @media (max-width: 680px) {
   .overview-volume { border-width: 5px; }
   .preparation-grid { grid-template-columns: minmax(0, 1fr); }

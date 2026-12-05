@@ -19,6 +19,16 @@
   font: 0.87rem/1.5 Verdana, Arial, sans-serif;
 }
 
+@media screen and (min-width: 100rem) {
+  .world-codex :is(.kingdom-family-card-view, .kingdom-county-card-view) {
+    width: 100%;
+  }
+
+  .world-codex :is(.kingdom-family-grid, .kingdom-place-grid):not(:has(> :only-child)) {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
+  }
+}
+
 .kingdom-family-section,
 .kingdom-domain-card {
   min-width: 0;

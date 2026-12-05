@@ -1,0 +1,203 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--roter-drache-gethin",
+  "slug": "gethin-cyfrif",
+  "identity": {
+    "name": "Gethin Cyfrif",
+    "aliases": [],
+    "worldPersonId": "person--roter-drache--gethin"
+  },
+  "classification": {
+    "primary": {
+      "kind": "group",
+      "id": "zum-roten-drachen",
+      "label": "Zum Roten Drachen",
+      "source": "archive-tab"
+    },
+    "familyStatus": "pending",
+    "families": [],
+    "familyAlternatives": [],
+    "groups": [
+      {
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      }
+    ],
+    "places": [],
+    "legacy": {
+      "tabs": [
+        "Zum Roten Drachen"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "roter-drache-gethin",
+      "documentIds": [
+        "roter-drache-gethin"
+      ],
+      "documents": [
+        {
+          "documentId": "roter-drache-gethin",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/gethin.json",
+    "sourceExportedAt": "2026-12-05T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "roter-drache-gethin"
+    ],
+    "contentHash": "a06300509080070fb40364bc24412b22634d50bcd76d4dbf01e6d97569624f18"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "roter-drache"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "roter-drache-gethin",
+        "name": "Gethin Cyfrif",
+        "title": "Hofmeier und Gildenverwalter",
+        "role": "Hofmeier und Gildenverwalter",
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/gethin-portraet-v1.webp",
+        "bio": "Der Schreiber aus Mathragon diente zuvor in Bragwhislyn. Am Roten Drachen führt er die Bücher über Lieferverträge, Vorräte, Produktion und Abgaben. Seine Frau und seine erwachsenen Kinder leben weiterhin in der Hauptstadt.",
+        "gender": "male",
+        "fraktion": "Penderyn Destillerie & Brauereigilde",
+        "origin": "Mathragon",
+        "archived": false,
+        "status": "active",
+        "relevance": "minor",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+        "currentLocation": "Zum Roten Drachen",
+        "identity": {
+          "worldPersonId": "person--roter-drache--gethin"
+        },
+        "genealogy": {
+          "worldPersonId": "person--roter-drache--gethin",
+          "sex": "male",
+          "sources": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Gethin Cyfrif",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Gethin Cyfrif"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Hofmeier und Gildenverwalter"
+            },
+            {
+              "label": "Herkunft",
+              "value": "Mathragon"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/gethin-portraet-v1.webp",
+            "biographyTitle": "Hofmeier und Gildenverwalter",
+            "biographyText": "<p>Der Schreiber aus Mathragon diente zuvor in Bragwhislyn. Am Roten Drachen führt er die Bücher über Lieferverträge, Vorräte, Produktion und Abgaben. Seine Frau und seine erwachsenen Kinder leben weiterhin in der Hauptstadt.</p>",
+            "documentsTitle": "Arbeitsort",
+            "documents": [
+              {
+                "title": "Zum Roten Drachen",
+                "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "roter-drache-gethin",
+    "name": "Gethin Cyfrif",
+    "title": "Hofmeier und Gildenverwalter",
+    "role": "Hofmeier und Gildenverwalter",
+    "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/gethin-portraet-v1.webp",
+    "bio": "Der Schreiber aus Mathragon diente zuvor in Bragwhislyn. Am Roten Drachen führt er die Bücher über Lieferverträge, Vorräte, Produktion und Abgaben. Seine Frau und seine erwachsenen Kinder leben weiterhin in der Hauptstadt.",
+    "gender": "male",
+    "fraktion": "Penderyn Destillerie & Brauereigilde",
+    "origin": "Mathragon",
+    "archived": false,
+    "status": "active",
+    "relevance": "minor",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+    "currentLocation": "Zum Roten Drachen",
+    "identity": {
+      "worldPersonId": "person--roter-drache--gethin"
+    },
+    "genealogy": {
+      "worldPersonId": "person--roter-drache--gethin",
+      "sex": "male",
+      "sources": [],
+      "status": "",
+      "birth": "",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "",
+      "portraitPlaceholder": "",
+      "tags": [],
+      "relationships": {
+        "parents": [],
+        "partners": [],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Gethin Cyfrif",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Gethin Cyfrif"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Hofmeier und Gildenverwalter"
+        },
+        {
+          "label": "Herkunft",
+          "value": "Mathragon"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/gethin-portraet-v1.webp",
+        "biographyTitle": "Hofmeier und Gildenverwalter",
+        "biographyText": "<p>Der Schreiber aus Mathragon diente zuvor in Bragwhislyn. Am Roten Drachen führt er die Bücher über Lieferverträge, Vorräte, Produktion und Abgaben. Seine Frau und seine erwachsenen Kinder leben weiterhin in der Hauptstadt.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Zum Roten Drachen",
+            "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+          }
+        ]
+      }
+    },
+    "aliases": []
+  }
+}

@@ -1,4 +1,5 @@
 .family-handbook {
+  --family-shell-gutter: clamp(0.75rem, 2.5vw, 2.75rem);
   --font-display: var(--handbook-display);
   --font-body: var(--handbook-text);
   --ink-950: var(--handbook-ink);
@@ -18,6 +19,22 @@
   --shadow: 0 0.6rem 1.6rem #2a1c1c26;
   color: var(--handbook-ink);
   background: var(--handbook-page);
+}
+
+.family-landing {
+  --family-page-width: clamp(81rem, 83vw, var(--aleria-record-width, 105rem));
+}
+
+.family-registry {
+  --family-page-width: clamp(89rem, 90vw, var(--aleria-directory-width, 138rem));
+}
+
+.family-workspace {
+  --family-workspace-width: clamp(120rem, 88vw, var(--aleria-workspace-width, 176rem));
+}
+
+.family-handbook :is(.landing-shell, .registry-shell) {
+  width: min(100% - 2 * var(--family-shell-gutter), var(--family-page-width));
 }
 
 .family-handbook .eyebrow {
@@ -72,7 +89,7 @@
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  max-width: 120rem;
+  max-width: var(--family-workspace-width, 120rem);
   min-width: 0;
   gap: 0.35rem 1.25rem;
   min-height: 4.65rem;
@@ -122,6 +139,13 @@
   border-block-end-color: var(--handbook-brass);
   color: var(--handbook-light);
   background: var(--handbook-cover-raised);
+}
+
+@media (min-width: 105rem) {
+  :is(.family-landing, .family-registry) .handbook-masthead-inner {
+    max-width: var(--family-page-width);
+    padding-inline: 0;
+  }
 }
 
 @media (max-width: 38rem) {

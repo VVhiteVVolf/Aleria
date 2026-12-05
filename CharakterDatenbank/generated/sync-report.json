@@ -2,16 +2,16 @@
   "schema": "aleria.character-sync-report",
   "schemaVersion": 1,
   "sourceArchive": "Charakter Archiv Exporte/aleria-charakterarchiv-2026-09-04-01-59-49.json",
-  "sourceExportedAt": "2026-12-04T20:00:00Z",
+  "sourceExportedAt": "2026-12-05T00:00:00.000Z",
   "summary": {
-    "sourceDocuments": 1565,
-    "total": 884,
+    "sourceDocuments": 1587,
+    "total": 906,
     "mergedSameNameGroups": 45,
     "familyLinked": 722,
     "familyAmbiguous": 0,
-    "familyPending": 162,
+    "familyPending": 184,
     "primaryFamily": 720,
-    "primaryGroup": 33,
+    "primaryGroup": 55,
     "primaryPlace": 97,
     "primaryUnassigned": 34,
     "duplicateWorldPeople": 0
@@ -1923,6 +1923,270 @@
         "kind": "place",
         "id": "gwynthor",
         "label": "Gwynthor",
+        "source": "archive-tab"
+      },
+      "familyAlternatives": []
+    },
+    {
+      "recordId": "character--roter-drache-bryn",
+      "name": "Bryn Gochwyr",
+      "status": "pending",
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyAlternatives": []
+    },
+    {
+      "recordId": "character--roter-drache-rhiannon",
+      "name": "Rhiannon Gochwyr",
+      "status": "pending",
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyAlternatives": []
+    },
+    {
+      "recordId": "character--roter-drache-alun",
+      "name": "Alun Gochwyr",
+      "status": "pending",
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyAlternatives": []
+    },
+    {
+      "recordId": "character--roter-drache-cadfan",
+      "name": "Cadfan Gochwyr",
+      "status": "pending",
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyAlternatives": []
+    },
+    {
+      "recordId": "character--roter-drache-catrin",
+      "name": "Catrin Gochwyr",
+      "status": "pending",
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyAlternatives": []
+    },
+    {
+      "recordId": "character--roter-drache-dafydd",
+      "name": "Dafydd Gochwyr",
+      "status": "pending",
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyAlternatives": []
+    },
+    {
+      "recordId": "character--roter-drache-owain",
+      "name": "Owain Gochwyr",
+      "status": "pending",
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyAlternatives": []
+    },
+    {
+      "recordId": "character--roter-drache-iolo",
+      "name": "Iolo Gochwyr",
+      "status": "pending",
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyAlternatives": []
+    },
+    {
+      "recordId": "character--roter-drache-mael",
+      "name": "Mael Ynllym",
+      "status": "pending",
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyAlternatives": []
+    },
+    {
+      "recordId": "character--roter-drache-idwal",
+      "name": "Idwal",
+      "status": "pending",
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyAlternatives": []
+    },
+    {
+      "recordId": "character--roter-drache-robyn",
+      "name": "Robyn",
+      "status": "pending",
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyAlternatives": []
+    },
+    {
+      "recordId": "character--roter-drache-gethin",
+      "name": "Gethin Cyfrif",
+      "status": "pending",
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyAlternatives": []
+    },
+    {
+      "recordId": "character--roter-drache-caradog",
+      "name": "Caradog Creithiog",
+      "status": "pending",
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyAlternatives": []
+    },
+    {
+      "recordId": "character--roter-drache-haldor",
+      "name": "Haldor Hnakkrbeyr",
+      "status": "pending",
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyAlternatives": []
+    },
+    {
+      "recordId": "character--roter-drache-mared",
+      "name": "Mared Swynol",
+      "status": "pending",
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyAlternatives": []
+    },
+    {
+      "recordId": "character--roter-drache-cadwaladr",
+      "name": "Cadwaladr Brynach",
+      "status": "pending",
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyAlternatives": []
+    },
+    {
+      "recordId": "character--roter-drache-hotemra",
+      "name": "Hotemra",
+      "status": "pending",
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyAlternatives": []
+    },
+    {
+      "recordId": "character--roter-drache-goron",
+      "name": "Goron",
+      "status": "pending",
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyAlternatives": []
+    },
+    {
+      "recordId": "character--roter-drache-tegan",
+      "name": "Tegan",
+      "status": "pending",
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyAlternatives": []
+    },
+    {
+      "recordId": "character--roter-drache-irfon",
+      "name": "Irfon",
+      "status": "pending",
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyAlternatives": []
+    },
+    {
+      "recordId": "character--roter-drache-sioned",
+      "name": "Sioned",
+      "status": "pending",
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyAlternatives": []
+    },
+    {
+      "recordId": "character--roter-drache-gwilym",
+      "name": "Gwilym",
+      "status": "pending",
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
         "source": "archive-tab"
       },
       "familyAlternatives": []

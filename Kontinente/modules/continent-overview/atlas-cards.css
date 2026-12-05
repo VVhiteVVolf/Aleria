@@ -15,6 +15,11 @@
 .realm-card > .atlas-entry-status { align-self: start; }
 .realm-card--wide, .realm-grid--featured .realm-card { width: 100%; justify-self: stretch; }
 .realm-grid--featured { margin-bottom: 14px; }
+@media screen and (min-width: 100rem) {
+  .realm-grid:not(.realm-grid--featured) {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
+  }
+}
 .realm-open-emblem { display: grid; place-items: center; grid-column: 1; grid-row: 1 / span 2; width: 88px; height: 88px; border: 1px dashed var(--continent-line); border-radius: 50%; color: #a2957c; font: 30px/1 Georgia, serif; }
 .continent-card:has(a[href]), .realm-card:has(a[href]) { border-color: #b8bca8; transition: border-color 140ms ease, box-shadow 140ms ease, background-color 140ms ease; }
 .continent-card:has(a[href]):hover, .realm-card:has(a[href]):hover { background-color: #f1f4e8; border-color: var(--continent-green); box-shadow: 0 5px 16px #273e2e14; }

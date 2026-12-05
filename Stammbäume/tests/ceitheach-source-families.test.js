@@ -11,7 +11,7 @@ import {assertValidFamily} from '../assets/js/domain/family-schema.js';
 import {resolveRegisteredFamilyUpgrade} from '../assets/js/services/family-registry-upgrade.js';
 import {toFamilyChartData} from '../assets/js/adapters/family-chart-adapter.js';
 import {auditFamilyChartLayoutPolicy} from '../assets/js/adapters/family-chart-layout-policy.js';
-import {resolvePortraitSource,PORTRAIT_PLACEHOLDERS} from '../assets/js/config/portrait-placeholders.js';
+import {resolvePortraitSource,PORTRAIT_PLACEHOLDER_VARIANTS} from '../assets/js/config/portrait-placeholders.js';
 
 const ids=['haus-ui-rochraide','haus-craobhan','haus-eldath','haus-eamhra'];
 const records=ids.map(getRegisteredFamily);
@@ -89,7 +89,15 @@ test('Nutzerklärungen und sechs junge Verstorbene werden ohne erfundene Todesda
   assert.equal(children.length,6);
   for(const child of children){
     assert.ok(Number(child.death)-Number(child.birth)<16);
-    for(const record of records){const p=record.family.persons.find(p=>p.id===child.id);if(p){assert.equal(p.portrait,ALBEN_SOURCE_PORTRAITS[p.id] || '');assert.equal(resolvePortraitSource(p),ALBEN_SOURCE_PORTRAITS[p.id] || PORTRAIT_PLACEHOLDERS.child);}}
+    for (const record of records) {
+      const person = record.family.persons.find(entry => entry.id === child.id);
+      if (!person) continue;
+      const supplied = ALBEN_SOURCE_PORTRAITS[person.id];
+      assert.equal(person.portrait, supplied || '');
+      const displayed = resolvePortraitSource(person);
+      if (supplied) assert.equal(displayed, supplied);
+      else assert.ok(PORTRAIT_PLACEHOLDER_VARIANTS.child.includes(displayed));
+    }
   }
 });
 

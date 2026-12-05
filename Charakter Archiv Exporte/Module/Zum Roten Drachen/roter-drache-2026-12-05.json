@@ -1,0 +1,548 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-05T00:00:00Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Zum Roten Drachen",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Zum Roten Drachen"
+      ],
+      "desc": "Straßentaverne, Herberge und Brauhaus der Gochwyr auf dem Weg von Gwynthor nach Rhosmere.",
+      "iconUrl": "./public/assets/item-register/providers/roter-drache.png",
+      "previewImage": "./assets/archive-scene-previews/zum-roten-drachen-taverne-v1.webp"
+    },
+    "entry": {
+      "id": "roter-drache",
+      "title": "Ein Abend beim Roten Drachen",
+      "subtitle": "Vier Gespräche und eine bespielbare späte Stunde in der Schankstube",
+      "type": "Gespräche und interaktive Szene",
+      "category": "Hauptstraße Gwynthor–Rhosmere · Morddwr · Llamreis Ankunft",
+      "moduleWidth": 100,
+      "moduleHeight": 100,
+      "image": "./assets/roter-drache/scenes/abend-am-tresen-v1.webp",
+      "stamp": "ZUM ROTEN DRACHEN · MORDDWR",
+      "icon": "⚔",
+      "symbol": "./public/assets/item-register/providers/roter-drache.png",
+      "locked": false,
+      "appendCommentsPage": true,
+      "enablePageComments": false,
+      "sessionCast": [],
+      "sessionCastDetails": [],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "image": "./assets/roter-drache/scenes/abend-am-tresen-v1.webp",
+          "imageWidth": 37,
+          "pageTitle": "I. — Ein Abend am Tresen",
+          "sceneBlocks": [
+            {
+              "type": "intro",
+              "text": "Das Feuer im Herd knistert satt. Der Schankraum des Roten Drachen liegt in warmem Licht — Holz, Rauch und der schwere Geruch von Bier hängen in der Luft. Egan Gochwyr lehnt am Tresen und poliert einen Becher, als seine Frau mit festen Schritten aus dem hinteren Korridor tritt. Ihr Blick sagt alles, bevor sie auch nur den Mund aufgemacht hat."
+            },
+            {
+              "type": "speech",
+              "side": "right",
+              "name": "Mairead Gochwyr",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/mairead-avatar-v1.webp",
+              "text": "Egan. Zimmer drei. Das Dach ist wieder undicht. Ich hab einen Kübel hingestellt, aber das ist keine Lösung — das ist eine Schande. Ich hab dir vor einer Woche gesagt, dass es in Morddwr keinen vernünftigen Dachdecker gibt. Vor einer Woche hab ich gesagt: Schick jemanden nach Carregfael."
+            },
+            {
+              "type": "speech",
+              "side": "left",
+              "name": "Egan Gochwyr",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/egan-avatar-v1.webp",
+              "text": "...Ja."
+            },
+            {
+              "type": "speech",
+              "side": "right",
+              "name": "Mairead Gochwyr",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/mairead-avatar-v1.webp",
+              "text": "Ja. Das ist alles was du sagst. Ja. In Zimmer drei tropft es auf das Bett des Gastes, Egan. Auf das Bett."
+            },
+            {
+              "type": "action",
+              "text": "Egan legt den Becher auf den Tresen und seufzt tief"
+            },
+            {
+              "type": "speech",
+              "side": "left",
+              "name": "Egan Gochwyr",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/egan-avatar-v1.webp",
+              "text": "Ich hab's vergessen. Ich sag's dir gerade so, wie es ist — ich hab's schlicht vergessen. Morgen schick ich Iolo oder Cadfan rüber nach Carregfael, einen guten Dachdecker holen. Ich lass Haldor mitreiten. Die Straße nach Norden ist in letzter Zeit nicht ganz geheuer."
+            },
+            {
+              "type": "speech",
+              "side": "right",
+              "name": "Mairead Gochwyr",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/mairead-avatar-v1.webp",
+              "text": "Nicht ganz geheuer. Das sagst du jetzt. Nicht vor einer Woche, als ich darum gebeten hab. Morgen früh, Egan. Nicht morgen Mittag. Früh."
+            },
+            {
+              "type": "speech",
+              "side": "left",
+              "name": "Egan Gochwyr",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/egan-avatar-v1.webp",
+              "text": "Früh. Ich hör dich."
+            },
+            {
+              "type": "divider"
+            },
+            {
+              "type": "action",
+              "text": "Ein schweres Rülpsen unterbricht die Stille vom Ende des Tresens"
+            },
+            {
+              "type": "speech",
+              "side": "left",
+              "name": "Goron der Säufer",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/goron-portraet-v1.webp",
+              "text": "...Noch einen Krug."
+            },
+            {
+              "type": "action",
+              "text": "Egan greift schon zur Flasche"
+            },
+            {
+              "type": "speech",
+              "side": "right",
+              "name": "Mairead Gochwyr",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/mairead-avatar-v1.webp",
+              "text": "Das wird er nicht."
+            },
+            {
+              "type": "action",
+              "text": "Egan hält inne. Stellt die Flasche langsam zurück."
+            },
+            {
+              "type": "speech",
+              "side": "right",
+              "name": "Mairead Gochwyr",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/mairead-avatar-v1.webp",
+              "text": "Goron. Du hast genug gehabt. Mehr als genug. Geh raus, hol frische Luft, und komm wieder rein wenn du wieder Mensch bist."
+            },
+            {
+              "type": "speech",
+              "side": "left",
+              "name": "Goron der Säufer",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/goron-portraet-v1.webp",
+              "text": "Ich bin Mensch."
+            },
+            {
+              "type": "speech",
+              "side": "right",
+              "name": "Mairead Gochwyr",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/mairead-avatar-v1.webp",
+              "text": "Raus, Goron."
+            }
+          ]
+        },
+        {
+          "schemaVersion": 1,
+          "image": "./assets/roter-drache/scenes/morgen-in-der-taverne-v1.webp",
+          "pageTitle": "II. — Morgen in der Taverne",
+          "sceneBlocks": [
+            {
+              "type": "intro",
+              "text": "Das Frühstück ist angebrochen. Morgenlicht fällt durch die kleinen Fenster des Schankraums und legt sich über volle Tische. Eine Gruppe Waffenknechte aus Morddwr, rau, laut und noch nicht ganz wach, sitzt beisammen und löffelt, was die Küche gebracht hat. Nia Gochwyr eilt mit beladenen Tabletts hin und her, immer eine Spur zu beschäftigt, immer eine Spur zu scharfzüngig, als dass es ihr jemand leicht machen sollte."
+            },
+            {
+              "type": "speech",
+              "side": "left",
+              "name": "Waffenknecht",
+              "avatar": "./assets/roter-drache/figuren/waffenknecht-1-avatar-v1.webp",
+              "text": "Hab gehört die Schwarzen haben den Hof der Maeswyr abgefackelt. Keine zwei Tage her."
+            },
+            {
+              "type": "speech",
+              "side": "right",
+              "name": "Waffenknecht",
+              "avatar": "./assets/roter-drache/figuren/waffenknecht-2-avatar-v1.webp",
+              "text": "Scheiße. Mein Vetter wurde immer an den Hof der Maeswyr geschickt, um Patrouille zu schieben. Hab ich ihn deswegen nicht mehr gesehen?"
+            },
+            {
+              "type": "speech",
+              "side": "left",
+              "name": "Waffenknecht",
+              "avatar": "./assets/roter-drache/figuren/waffenknecht-3-avatar-v1.webp",
+              "text": "Diese Wichser. War'n gute Leute, die Maeswyr."
+            },
+            {
+              "type": "speech",
+              "side": "right",
+              "name": "Waffenknecht",
+              "avatar": "./assets/roter-drache/figuren/waffenknecht-2-avatar-v1.webp",
+              "text": "Verdammt gute Leute."
+            },
+            {
+              "type": "action",
+              "text": "Nia kommt mit einem neuen Tablett vorbei — da pfeift einer am Tisch laut, und eine Hand klatscht ihr auf den Hintern"
+            },
+            {
+              "type": "speech",
+              "side": "left",
+              "name": "Waffenknecht",
+              "avatar": "./assets/roter-drache/figuren/waffenknecht-4-avatar-v1.webp",
+              "text": "Ey du — ja du, Wundertitte — bring uns noch eine Runde! Wir verdursten hier!"
+            },
+            {
+              "type": "action",
+              "text": "Nia erstarrt. Holt Luft. Von hinter dem Tresen fällt ein einzelner, ruhiger Blick von Egan auf den Tisch — schwer wie ein Stein ins Wasser. Der Tisch wird merklich leiser."
+            },
+            {
+              "type": "speech",
+              "side": "right",
+              "name": "Nia Gochwyr",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/nia-avatar-v1.webp",
+              "text": "Wen nennst du hier Wundertitte, ich darf doch wohl bitten?! Wir sind hier nicht in Aldrimar! Ich bring euch ja was — ich hab aber keine sechs Arme, verdammt nochmal!"
+            },
+            {
+              "type": "action",
+              "text": "Sie setzt das Tablett mit einem Knall auf dem Nebentisch ab und stapft zurück in die Küche. Der Waffenknecht grinst — aber leise."
+            }
+          ]
+        },
+        {
+          "schemaVersion": 1,
+          "image": "./assets/roter-drache/scenes/drei-soeldner-v1.webp",
+          "pageTitle": "III. — Drei Söldner, ein Eintopf",
+          "sceneBlocks": [
+            {
+              "type": "intro",
+              "text": "Der Schankraum ist leer. Die letzten Gäste sind längst fort, die Fackeln brennen tief. Am hintersten Tisch sitzen Caradog, Haldor und Mared — Schüsseln vor sich, Bier in der Hand. Das Haus schläft. Sie noch nicht."
+            },
+            {
+              "type": "speech",
+              "side": "right",
+              "name": "Mared Swynol",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/mared-avatar-v1.webp",
+              "text": "Wieso bekommen wir für die Taverne nicht mehr Leute? Ich sag nur... der Überfall auf den Hof der Maeswyr — wer sagt denn, dass sie sich nicht an die Taverne wagen?"
+            },
+            {
+              "type": "speech",
+              "side": "left",
+              "name": "Haldor Hnakkrbeyr",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/haldor-avatar-v1.webp",
+              "text": "Hah! Hast du Schiss, Mädel?"
+            },
+            {
+              "type": "speech",
+              "side": "right",
+              "name": "Mared Swynol",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/mared-avatar-v1.webp",
+              "text": "Natürlich hab ich das! Das sind doch keine billigen Räuber... Einige davon sollen sogar Ritter gewesen sein!"
+            },
+            {
+              "type": "speech",
+              "side": "left",
+              "name": "Haldor Hnakkrbeyr",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/haldor-avatar-v1.webp",
+              "text": "Na und? Ich bin auch kein Ritter — die steck ich in die Tasche, glaubs mal."
+            },
+            {
+              "type": "action",
+              "text": "Caradog legt seinen Löffel ab. Sein Blick geht zu Haldor, dann zu Mared."
+            },
+            {
+              "type": "speech",
+              "side": "left",
+              "name": "Caradog Creithiog",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/caradog-avatar-v1.webp",
+              "text": "Das reicht jetzt. Esst euren Eintopf — Catrin hat den ganzen Tag in der Küche gestanden. Das ist respektlos, ihn kalt werden zu lassen."
+            },
+            {
+              "type": "action",
+              "text": "Caradog isst gelassen weiter. Nimmt einen ruhigen Schluck dunkles Bier."
+            },
+            {
+              "type": "speech",
+              "side": "left",
+              "name": "Haldor Hnakkrbeyr",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/haldor-avatar-v1.webp",
+              "text": "Die fette Köchin? Ich wette die nascht während sie kocht."
+            },
+            {
+              "type": "speech",
+              "side": "right",
+              "name": "Mared Swynol",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/mared-avatar-v1.webp",
+              "text": "Caradog..."
+            },
+            {
+              "type": "speech",
+              "side": "left",
+              "name": "Caradog Creithiog",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/caradog-avatar-v1.webp",
+              "text": "Ja, ich weiß. Drei Söldner reichen für die Taverne..."
+            },
+            {
+              "type": "speech",
+              "side": "right",
+              "name": "Mared Swynol",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/mared-avatar-v1.webp",
+              "text": "Aber..."
+            },
+            {
+              "type": "action",
+              "text": "Caradog reißt ein Stück Brot ab, tunkt es in den Eintopf, kratzt den letzten Rest aus der Schüssel. Schiebt es sich in den Rachen. Kaut bedächtig. Trinkt. Stellt den Krug ab."
+            },
+            {
+              "type": "speech",
+              "side": "left",
+              "name": "Caradog Creithiog",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/caradog-avatar-v1.webp",
+              "text": "Passt mal auf. Erstens — die Taverne ist stets gut besucht. Diese Harlunken können nie sicher sein, wer sich hier gerade herumtreibt. Zweitens — wenn sie die Taverne überfallen, überfallen sie nicht nur den guten Egan. Die pissen auch den Drakenschluck-Söldnern ans Bein. Uns. Und wenn sie uns ans Bein pinkeln..."
+            },
+            {
+              "type": "speech",
+              "side": "right",
+              "name": "Haldor Hnakkrbeyr",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/haldor-avatar-v1.webp",
+              "text": "...dann pissen sie den Penderyn ans Bein."
+            },
+            {
+              "type": "speech",
+              "side": "left",
+              "name": "Caradog Creithiog",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/caradog-avatar-v1.webp",
+              "text": "Genau. Das bedeutet mehr Drakenschluck-Söldner, ergo sicherere Straßen — das wollen die nicht. Glaub mir, die werden uns hier keine Probleme machen. Und wenn doch... ich weiß noch immer, wie man das alte Schwert schwingt."
+            },
+            {
+              "type": "action",
+              "text": "Er wirft ein paar Kupfertaler auf den Tisch. Klopft einmal drauf."
+            },
+            {
+              "type": "speech",
+              "side": "left",
+              "name": "Caradog Creithiog",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/caradog-avatar-v1.webp",
+              "text": "Macht nicht zu lang, Kinder. Morgen früh begleitet ihr Iolo nach Carregfael — der soll einen Dachdecker holen."
+            },
+            {
+              "type": "speech",
+              "side": "right",
+              "name": "Haldor Hnakkrbeyr",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/haldor-avatar-v1.webp",
+              "text": "Wurde auch Zeit... Dieser Scheißleck in meinem Zimmer nervt. Tropft auf mein Bett!"
+            },
+            {
+              "type": "speech",
+              "side": "right",
+              "name": "Mared Swynol",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/mared-avatar-v1.webp",
+              "text": "...Na schön."
+            },
+            {
+              "type": "action",
+              "text": "Mared seufzt — aber die Anspannung in ihren Schultern ist weg."
+            }
+          ]
+        },
+        {
+          "schemaVersion": 1,
+          "image": "./assets/roter-drache/scenes/stilles-fruehstueck-v1.webp",
+          "pageTitle": "IV. — Ein stilles Frühstück",
+          "sceneBlocks": [
+            {
+              "type": "intro",
+              "text": "Nächster Morgen. Der Schankraum ist noch leer — die meisten schlafen noch. Eiras Frühstücksteller ist halb aufgegessen. Alard lehnt am Tisch, zu nah für einen Zufall, zu selbstsicher für jemanden, der nichts im Schilde führt."
+            },
+            {
+              "type": "speech",
+              "side": "left",
+              "name": "Alard",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/alard-avatar-v1.webp",
+              "text": "Seh ich dich heute noch bei der alten Holzfällerhütte...?"
+            },
+            {
+              "type": "speech",
+              "side": "right",
+              "name": "Eira Gochwyr",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/eira-avatar-v1.webp",
+              "text": "Geht nicht..."
+            },
+            {
+              "type": "speech",
+              "side": "left",
+              "name": "Alard",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/alard-avatar-v1.webp",
+              "text": "Wieso nicht, mein Täubchen? Letzte Nacht ist es doch auch gegangen."
+            },
+            {
+              "type": "action",
+              "text": "Eira wirft einen kurzen Blick zur Küche. Senkt die Stimme."
+            },
+            {
+              "type": "speech",
+              "side": "right",
+              "name": "Eira Gochwyr",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/eira-avatar-v1.webp",
+              "text": "Ja, gerade deswegen nicht — wie auffällig soll's denn noch werden? Er vermutet bereits etwas!"
+            },
+            {
+              "type": "speech",
+              "side": "left",
+              "name": "Alard",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/alard-avatar-v1.webp",
+              "text": "Ach komm... Was soll er denn machen?"
+            },
+            {
+              "type": "speech",
+              "side": "right",
+              "name": "Eira Gochwyr",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/eira-avatar-v1.webp",
+              "text": "Nicht so laut! Er lässt dir von Caradog die Haut abziehen!"
+            },
+            {
+              "type": "speech",
+              "side": "left",
+              "name": "Alard",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/alard-avatar-v1.webp",
+              "text": "Vor dem hab ich keinen Schiss. Ich hab schon Schwarze Zitteraale verdrescht — mit der zähen Miesmuschel werd ich auch fertig."
+            },
+            {
+              "type": "speech",
+              "side": "right",
+              "name": "Eira Gochwyr",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/eira-avatar-v1.webp",
+              "text": "Irgendwie glaub ich dir das nicht..."
+            },
+            {
+              "type": "speech",
+              "side": "left",
+              "name": "Alard",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/alard-avatar-v1.webp",
+              "text": "Dass ich Schwarze verdrescht habe — oder ob ich mit dem Alten klarkomme?"
+            },
+            {
+              "type": "speech",
+              "side": "right",
+              "name": "Eira Gochwyr",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/eira-avatar-v1.webp",
+              "text": "Äh... beides."
+            },
+            {
+              "type": "speech",
+              "side": "left",
+              "name": "Alard",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/alard-avatar-v1.webp",
+              "text": "Komm, das hat dir letzte Nacht doch auch gefallen. Und mein Schwert kann ich genau so gut schwingen wie die Hüfte!"
+            },
+            {
+              "type": "action",
+              "text": "Eiras Wangen färben sich knallrot. Sie sieht zur Seite."
+            },
+            {
+              "type": "speech",
+              "side": "right",
+              "name": "Eira Gochwyr",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/eira-avatar-v1.webp",
+              "text": "Heute Abend... wenn ich alles erledigt habe. Aber wehe, wenn das rauskommt. Du weißt, wie er ist!"
+            },
+            {
+              "type": "speech",
+              "side": "left",
+              "name": "Alard",
+              "avatar": "/AleriaAlmanach/assets/roter-drache/figuren/alard-avatar-v1.webp",
+              "text": "Ich schieß heut einfach ein Reh und bring's vorbei. Das bringt ihn immer auf andere Gedanken."
+            },
+            {
+              "type": "action",
+              "text": "Er zwinkert ihr zu. Schiebt sich vom Tisch ab, als wäre er nie näher als nötig gewesen."
+            }
+          ]
+        },
+        {
+          "schemaVersion": 1,
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "commentThreadKey": "drache-spaeter-abend",
+          "pageTitle": "Später Abend im Roten Drachen",
+          "image": "./assets/roter-drache/scenes/abend-am-tresen-v1.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageSquare": false,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionLocation": "Zum Roten Drachen · Schankraum",
+          "sessionIntro": "<p>Der Kamin brennt satt und warm. Glut liegt zusammengerollt im Feuerschein, ein Ohr halb gehoben. Der Schankraum leert sich langsam. Egan poliert Becher, während im Hintergrund Alard Eira etwas zuflüstert. Ein einziger scharfer Blick vom Tresen reicht – der Jäger hebt beschwichtigend die Hände und verschwindet grinsend hinaus.</p>\n<p><strong>Egan</strong> \"Ich glaub, das reicht für heute, alter Freund.\"</p>\n<p><strong>Goron</strong> \"Schenk ein.\"</p>\n<p>Goron streckt den Krug aus. Es ist sein fünfter. Vielleicht sein sechster.</p>\n<p><strong>Egan</strong> \"Wenn’s nach dir ginge, würdest du mir das Lager leer trinken. Und dann noch den Keller.\" \"Geht aber nicht nach dir. Du weißt, warum.\"</p>\n<p>Goron kippt den Krug und starrt hinein, als könne er ein Wunder erzwingen.</p>\n<p><strong>Cadwaladr</strong> \"Mir kannst du einen Penderyn einschenken. Und mach ihn ehrlich.\"</p>\n<p>Egan greift hinter sich, zieht die Flasche hervor und füllt ein Glas mit Whiskey.</p>\n<p><strong>Egan</strong> \"Harter Tag?\" \"Warst den ganzen Morgen unterwegs.\"</p>\n<p><strong>Cadwaladr</strong> \"Maeswyr-Hof.\"</p>\n<p><strong>Egan</strong> \"Der, der gebrannt hat?\"</p>\n<p><strong>Cadwaladr</strong> \"Der.\"</p>\n<p>Er trinkt. Verzieht das Gesicht kaum merklich.</p>\n<p><strong>Hotemra</strong> \"Schwarze Zitteraale.\" \"Mit denen werden wir fertig. Es sind nur Männer.\"</p>\n<p><strong>Cadwaladr</strong> \"Männer, die seit fünfzehn Jahren keiner erwischt.\"</p>\n<p><strong>Hotemra</strong> \"Dann wurde es eben falsch versucht.\"</p>\n<p>Cadwaladr schnaubt leise. Sagt nichts weiter.</p>\n<p><strong>Egan</strong> \"Mir ist egal, wer sie aufhängt. Gafyr, Draig, Windreiter… Hauptsache, einer tut’s.\"</p>\n<p>Die Tür öffnet sich. Kalte Luft zieht herein. Aarion von Hundt tritt ein, Benny dicht hinter ihm. Ein Schnipsen – Nia eilt herbei.</p>\n<p><strong>Egan</strong> \"Und du?\" \"Denkst du wenigstens über mein Angebot nach?\"</p>\n<p><strong>Goron</strong> \"Du weißt doch…\" \"Man flickt kein Holzbein mit Hoffnung.\"</p>\n<p>Das Feuer knackt. Glut hebt den Kopf. Draußen heult der Wind.</p>",
+          "sessionHint": "Die Tür ist gerade ins Schloss gefallen. Hier kann der Abend weitergehen.",
+          "sessionEmptyTitle": "Die Begegnung steht noch bevor",
+          "sessionEmptyText": "Die Tür ist gerade ins Schloss gefallen. Hier kann der Abend weitergehen.",
+          "sessionCast": [
+            "sV3WumbptfbvSoVf6PAA",
+            "roter-drache-goron",
+            "roter-drache-cadwaladr",
+            "roter-drache-hotemra",
+            "gtFWOieVj64YehNR5Rpv",
+            "mOmrmO7kZW8seVwRIIDu",
+            "YwxG9YkeHojIUnKpWi5S",
+            "BNxhA7jpBQMpTuvjY2Iv",
+            "mgmmdQJY0FWLYvZ1goVs"
+          ],
+          "sessionCastDetails": [
+            {
+              "schemaVersion": 1,
+              "id": "sV3WumbptfbvSoVf6PAA",
+              "role": "Wirtsherr und Schankvogt"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "roter-drache-goron",
+              "role": "Kriegsveteran und Stammgast"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "roter-drache-cadwaladr",
+              "role": "Konstabler und Ermittler"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "roter-drache-hotemra",
+              "role": "Aufspürer der Schwarzfische"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "gtFWOieVj64YehNR5Rpv",
+              "role": "Fahrender Ritter"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "mOmrmO7kZW8seVwRIIDu",
+              "role": "Fahrender Knappe"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "YwxG9YkeHojIUnKpWi5S",
+              "role": "Schankmaid"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "BNxhA7jpBQMpTuvjY2Iv",
+              "role": "Jäger aus der Region"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "mgmmdQJY0FWLYvZ1goVs",
+              "role": "Kammerverwalterin"
+            }
+          ]
+        }
+      ],
+      "schemaVersion": 1,
+      "multipage": true,
+      "previewImage": "./assets/archive-scene-previews/roter-drache-v1.webp"
+    }
+  }
+}

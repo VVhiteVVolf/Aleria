@@ -14,6 +14,7 @@ import {
   isPortraitCardEvent,
   toFamilyChartData
 } from '../assets/js/adapters/family-chart-adapter.js';
+import { PORTRAIT_PLACEHOLDER_VARIANTS } from '../assets/js/config/portrait-placeholders.js';
 import { requiresFamilyChartRebuild } from '../assets/js/adapters/family-chart-lifecycle-policy.js';
 import { resolveFamilyChartViewDepths } from '../assets/js/adapters/family-chart-depth.js';
 import {
@@ -1715,7 +1716,7 @@ test('übersetzt Gründerwappen, Zeitsprung und Kadettenhaus im Adapter', () => 
   assert.ok(gap.rels.children.includes('maelis-vael'));
   assert.deepEqual(cadet.rels.parents, ['cassian-vael', 'seraphine-thorne']);
   assert.equal(cadet.data.aleria.targetFamilyId, 'haus-sgrechwyr');
-  assert.equal(cassian.data.portrait, 'assets/images/placeholders/male.png');
+  assert.ok(PORTRAIT_PLACEHOLDER_VARIANTS.male.includes(cassian.data.portrait));
   assert.equal(cassian.data.frameAsset, getPersonCardFrame('core').asset);
   assert.equal(cassian.data.crest, 'assets/images/emblem-house-vael.svg');
   assert.equal(crest.data.crestFrameAsset, getCrestFrame('gold').asset);

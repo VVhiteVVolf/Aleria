@@ -2,6 +2,7 @@
 // IDs refer to the existing modules, including modules saved in the module store.
 const regionalArt = '../Stammbäume/assets/images/regions/';
 const gwynthorArt = '../Orte/Koenigreich_Cenyr/Grafschaft_Celtigerns_Wacht/Baronie_Llamreis_Ankunft/Gwynthors_Bannkreis/Gwynthor/assets/etablissements/';
+const roterDracheSign = './public/assets/item-register/providers/roter-drache.png';
 
 export const PROVIDER_TRADES = Object.freeze([
   { id: 'brewers', label: 'Brauer & Brenner', image: './public/assets/brewer-guilds/nav-brauer-brenner.png' },
@@ -31,7 +32,7 @@ const directory = Object.freeze({
   'goldenglanz-brauerei': { tradeId: 'brewers', regionId: 'kraehenmoor', location: 'Silberquell · Schimmerküste' },
   'celtigerns-letzte-rast': { tradeId: 'inns', regionId: 'celtigerns-wacht', location: 'Gwynthor · Adelsdistrikt', image: `${gwynthorArt}celtigerns-letzte-rast.png` },
   'modul-1781474092957': { tradeId: 'inns', regionId: 'celtigerns-wacht', location: 'Gwynthor · Osttor & Hafen', image: `${gwynthorArt}krumme-kanne.png` },
-  'zum-roten-drachen-taverne': { tradeId: 'inns', regionId: 'celtigerns-wacht', location: 'Morddwr · Llamreis Ankunft' },
+  'zum-roten-drachen-taverne': { tradeId: 'inns', regionId: 'celtigerns-wacht', location: 'Morddwr · Llamreis Ankunft', image: roterDracheSign },
   'die-lachende-nixe': { tradeId: 'salons', regionId: 'celtigerns-wacht', location: 'Gwynthor · Südliche Docks', image: `${gwynthorArt}lachende-nixe.png` },
   'herberge-bei-owains-anwesen': { tradeId: 'inns', location: 'Bei Owains Anwesen', image: './public/assets/item-register/providers/owains-herberge.png' },
   'modul-1781813764249': { tradeId: 'studs', location: 'Owains Anwesen', image: '../Orte/modules/merchants/assets/stud.png' }
@@ -44,7 +45,7 @@ const localSigns = Object.freeze({
   'https://i.imgur.com/Ah2Bau8.png': `${gwynthorArt}krumme-kanne.png`,
   'https://i.imgur.com/oZUJ5Qv.png': `${gwynthorArt}lachende-nixe.png`,
   'https://i.imgur.com/EXqlDw8.png': '../Orte/modules/merchants/assets/stud.png',
-  'https://i.imgur.com/MuwLhG4.png': './public/assets/item-register/providers/roter-drache.png'
+  'https://i.imgur.com/MuwLhG4.png': roterDracheSign
 });
 
 export function providerImage(source) { return localSigns[source] || source; }

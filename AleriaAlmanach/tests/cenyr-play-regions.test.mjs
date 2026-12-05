@@ -213,9 +213,9 @@ test('Mathragon has a single playable city panorama and a link to its county map
   assert.equal(image.toString('ascii', 8, 12), 'WEBP');
 });
 
-test("Uathneach's Heim is a sibling of the Rhosmere Bannkreis and has eight linked scene pages", async () => {
-  const path = ['Cenyr', 'Celtigerns Wacht', 'Artus Streben', "Uathneach's Heim"];
-  const sibling = [...path.slice(0, -1), 'Bannkreis Rhosmere'];
+test("Uathneach's Heim is a sibling of the Calon Bannkreis and has eight linked scene pages", async () => {
+  const path = ['Cenyr', 'Vortigerns Ruh', 'Uthers Aufstieg', "Uathneach's Heim"];
+  const sibling = [...path.slice(0, -1), 'Bannkreis Calon'];
   assert.ok(registrations.some(row => row.sectionOnly && JSON.stringify(row.path) === JSON.stringify(sibling)));
   const scope = registrations.filter(row => row.path.at(-1) === path.at(-1));
   assert.equal(scope.length, 5);
@@ -229,6 +229,8 @@ test("Uathneach's Heim is a sibling of the Rhosmere Bannkreis and has eight link
 
   const pages = new Map();
   for (const { entry } of modules) {
+    assert.equal(entry.subtitle, 'Druidisches Heim in Uthers Aufstieg');
+    assert.equal(entry.stamp, "Uathneach's Heim · Vortigerns Ruh · Cenyr");
     assert.equal(entry.previewImage, entry.pages[0].image);
     assert.equal(entry.symbol, section.icon);
     for (const page of entry.pages) {

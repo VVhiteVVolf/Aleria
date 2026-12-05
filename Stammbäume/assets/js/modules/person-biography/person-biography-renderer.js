@@ -7,7 +7,10 @@ import { normalizePersonBiographyModule } from './person-biography-model.js';
 function biographyPortrait(person, data) {
   const fit = data.portraitFit === 'contain' ? 'contain' : 'cover';
   const captions = data.portraitCaptions || [];
-  const mainPortrait = sanitizeBiographyImageSource(data.portrait) || sanitizeBiographyImageSource(resolvePortraitSource(person));
+  const biographySource = sanitizeBiographyImageSource(data.portrait);
+  const mainPortrait = sanitizeBiographyImageSource(resolvePortraitSource({
+    ...person, portrait: biographySource || person.portrait
+  }));
   const stages = (Array.isArray(data.portraitStages) ? data.portraitStages : [])
     .map((source, index) => ({
       label: `[${index + 2}]`,

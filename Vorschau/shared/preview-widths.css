@@ -1,0 +1,7 @@
+@import url('../../shared/layout/responsive-widths.css');
+
+@media screen and (min-width: 100rem) {
+  :is(.proposal-workbench, .uathneach-preview, [data-goldmund-proposal], [data-weisenfluh-proposal]) main {
+    max-width: var(--aleria-directory-width);
+  }
+}

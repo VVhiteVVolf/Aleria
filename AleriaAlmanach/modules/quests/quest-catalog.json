@@ -2415,10 +2415,6 @@
   ],
   "modules": [
     {
-      "id": "roter-drache",
-      "title": "Zum Roten Drachen"
-    },
-    {
       "id": "arkanistenfieber",
       "title": "Das Arkanistenfieber"
     },
@@ -3139,6 +3135,14 @@
       "title": "Zum Roten Tor"
     },
     {
+      "id": "zum-roten-drachen-taverne",
+      "title": "Zum Roten Drachen · Taverne"
+    },
+    {
+      "id": "roter-drache",
+      "title": "Ein Abend beim Roten Drachen"
+    },
+    {
       "id": "schwarze-zitteraale",
       "title": "Die Schwarzen Zitteraale"
     },
@@ -3348,11 +3352,6 @@
     }
   ],
   "scenes": [
-    {
-      "id": "roter-drache",
-      "title": "Zum Roten Drachen",
-      "moduleId": "roter-drache"
-    },
     {
       "id": "arkanistenfieber",
       "title": "Das Arkanistenfieber · IV. — Viertes Stadium & Heilung",
@@ -7064,6 +7063,101 @@
       "moduleId": "zum-roten-tor"
     },
     {
+      "id": "zum-roten-drachen-taverne",
+      "title": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne"
+    },
+    {
+      "id": "zum-roten-drachen-taverne::page:0",
+      "title": "Zum Roten Drachen · Taverne · Zum Roten Drachen · Taverne und Herberge",
+      "moduleId": "zum-roten-drachen-taverne"
+    },
+    {
+      "id": "zum-roten-drachen-taverne::page:2",
+      "title": "Zum Roten Drachen · Taverne · Die Menschen im Betrieb",
+      "moduleId": "zum-roten-drachen-taverne"
+    },
+    {
+      "id": "zum-roten-drachen-taverne::page:p-mqmks8qg-z0g8a",
+      "title": "Zum Roten Drachen · Taverne · Eiras Gästebuch",
+      "moduleId": "zum-roten-drachen-taverne"
+    },
+    {
+      "id": "zum-roten-drachen-taverne::session:5",
+      "title": "Zum Roten Drachen · Taverne · Schankraum",
+      "moduleId": "zum-roten-drachen-taverne"
+    },
+    {
+      "id": "zum-roten-drachen-taverne::session:6",
+      "title": "Zum Roten Drachen · Taverne · Hinterzimmer",
+      "moduleId": "zum-roten-drachen-taverne"
+    },
+    {
+      "id": "zum-roten-drachen-taverne::session:7",
+      "title": "Zum Roten Drachen · Taverne · Privatsalon",
+      "moduleId": "zum-roten-drachen-taverne"
+    },
+    {
+      "id": "zum-roten-drachen-taverne::session:8",
+      "title": "Zum Roten Drachen · Taverne · Vorratskammer",
+      "moduleId": "zum-roten-drachen-taverne"
+    },
+    {
+      "id": "zum-roten-drachen-taverne::session:9",
+      "title": "Zum Roten Drachen · Taverne · Küche",
+      "moduleId": "zum-roten-drachen-taverne"
+    },
+    {
+      "id": "zum-roten-drachen-taverne::session:10",
+      "title": "Zum Roten Drachen · Taverne · Gästezimmer",
+      "moduleId": "zum-roten-drachen-taverne"
+    },
+    {
+      "id": "zum-roten-drachen-taverne::session:11",
+      "title": "Zum Roten Drachen · Taverne · Die besseren Kammern",
+      "moduleId": "zum-roten-drachen-taverne"
+    },
+    {
+      "id": "zum-roten-drachen-taverne::session:drache-hof-stall",
+      "title": "Zum Roten Drachen · Taverne · Wagenhof und Stallungen",
+      "moduleId": "zum-roten-drachen-taverne"
+    },
+    {
+      "id": "zum-roten-drachen-taverne::session:drache-brauhaus",
+      "title": "Zum Roten Drachen · Taverne · Brauhaus und Fasslager",
+      "moduleId": "zum-roten-drachen-taverne"
+    },
+    {
+      "id": "zum-roten-drachen-taverne::session:drache-brennhaus",
+      "title": "Zum Roten Drachen · Taverne · Brennhaus",
+      "moduleId": "zum-roten-drachen-taverne"
+    },
+    {
+      "id": "zum-roten-drachen-taverne::session:drache-werksschuppen",
+      "title": "Zum Roten Drachen · Taverne · Werksschuppen",
+      "moduleId": "zum-roten-drachen-taverne"
+    },
+    {
+      "id": "zum-roten-drachen-taverne::page:drache-dienstleistungen",
+      "title": "Zum Roten Drachen · Taverne · Herberge und Dienste",
+      "moduleId": "zum-roten-drachen-taverne"
+    },
+    {
+      "id": "zum-roten-drachen-taverne::page:drache-betrieb",
+      "title": "Zum Roten Drachen · Taverne · Pacht, Gilde und Sicherheit",
+      "moduleId": "zum-roten-drachen-taverne"
+    },
+    {
+      "id": "roter-drache",
+      "title": "Ein Abend beim Roten Drachen",
+      "moduleId": "roter-drache"
+    },
+    {
+      "id": "roter-drache::session:drache-spaeter-abend",
+      "title": "Ein Abend beim Roten Drachen · Später Abend im Roten Drachen",
+      "moduleId": "roter-drache"
+    },
+    {
       "id": "schwarze-zitteraale",
       "title": "Die Schwarzen Zitteraale",
       "moduleId": "schwarze-zitteraale"
@@ -10146,6 +10240,7 @@
     "AleriaAlmanach/modules/religion/gruener-bund/gruener-bund-entry.js",
     "AleriaAlmanach/modules/religion/nimuiten/nimuiten-entry.js",
     "AleriaAlmanach/modules/rote-klaue/klaue-data.js",
+    "AleriaAlmanach/modules/roter-drache/roter-drache-data.js",
     "AleriaAlmanach/modules/rotes-tor/tor-data.js",
     "AleriaAlmanach/modules/schwarzbote-gwynthor/schwarzbote-data.js",
     "AleriaAlmanach/modules/schwarze-zitteraale/zitteraale-data.js",

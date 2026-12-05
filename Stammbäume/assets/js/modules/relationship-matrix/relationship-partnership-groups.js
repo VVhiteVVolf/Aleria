@@ -1,17 +1,28 @@
 import { presentPartnership } from '../../domain/partnership-presentation.js';
-
-const CHILD_TYPES = new Set(['biological', 'adoptive', 'magical', 'claimed']);
+import { MATRIX_KINSHIP_OPTIONS, matrixKinshipParentages, parentageEvidence } from './relationship-parentage-evidence.js';
 
 export function buildRelationshipPartnershipGroups(graph, personId) {
   const partnerships = graph.getPartnerships(personId);
+  const childrenWithParentages = graph.getChildren(personId, MATRIX_KINSHIP_OPTIONS).map(person => ({
+    person,
+    parentages: matrixKinshipParentages(graph, person.id).filter(parentage => parentage.parentIds.includes(personId))
+  }));
+  const assignedIds = new Set();
   const groups = partnerships.map(partnership => {
-    const children = graph.getChildren(personId, { types: [...CHILD_TYPES] }).flatMap(person => {
-      const parentages = graph.getParentages(person.id).filter(parentage => CHILD_TYPES.has(parentage.type));
+    const children = childrenWithParentages.flatMap(({ person, parentages }) => {
       const parentage = parentages.find(parentage => parentage.partnershipId === partnership.id)
         || parentages.find(parentage => !parentage.partnershipId
           && partnership.participantIds.every(id => parentage.parentIds.includes(id))
           && partnerships.filter(candidate => candidate.participantIds.every(id => parentage.parentIds.includes(id))).length === 1);
-      return parentage ? [{ person, type: parentage.type, legitimacy: parentage.legitimacy }] : [];
+      if (!parentage) return [];
+      assignedIds.add(person.id);
+      return [{
+        person,
+        type: parentage.type,
+        legitimacy: parentage.legitimacy,
+        jointParentage: partnership.participantIds.every(id => parentage.parentIds.includes(id)),
+        evidence: parentageEvidence(parentage)
+      }];
     });
     return Object.freeze({
       partnership,
@@ -20,9 +31,8 @@ export function buildRelationshipPartnershipGroups(graph, personId) {
       children: Object.freeze(children)
     });
   });
-  const assignedIds = new Set(groups.flatMap(group => group.children.map(child => child.person.id)));
   return Object.freeze({
     groups: Object.freeze(groups),
-    unassignedChildren: Object.freeze(graph.getChildren(personId, { types: [...CHILD_TYPES] }).filter(child => !assignedIds.has(child.id)))
+    unassignedChildren: Object.freeze(childrenWithParentages.map(({ person }) => person).filter(person => !assignedIds.has(person.id)))
   });
 }

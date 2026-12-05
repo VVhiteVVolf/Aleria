@@ -7,26 +7,12 @@ import { FAELAORN_REGISTRY_FOLDERS } from './faelaorn-registry-folders.js';
 import { SKJAERHEIM_REGISTRY_FOLDERS } from './skjaerheim-territorial-plan.js';
 import { withReviewedAlbicFolders } from '../modules/albic-territories/family-placements.js';
 import { ACCEPTED_REALM_FOLDERS } from './accepted-realm-families.js';
+import { LLAMREIS_REGISTRY_FOLDERS } from './llamreis-registry-folders.js';
 
 // Beschreibungen und belegte Gebiete ohne Familienakte ergänzen den Familienkatalog.
 export const FAMILY_REGISTRY_FOLDERS = withReviewedAlbicFolders([
-  {
-    path: ['Cenyr', 'Celtigerns Wacht', 'Llamreis Ankunft', 'Gwynthor'],
-    formerPaths: [['Cenyr', 'Celtigerns Wacht', 'Llamreis Ankunft', 'Bürgerliche', 'Gwynthor']]
-  },
   ...ACCEPTED_REALM_FOLDERS,
-  {
-    path: ['Cenyr', 'Celtigerns Wacht', 'Llamreis Ankunft', 'Gwynthor'],
-    formerPaths: [
-      ['Cenyr', 'Celtigerns Wacht', 'Llamreis Ankunft', 'Bürgerliche', 'Gwynthor'],
-      ['Cenyr', 'Celtigerns Wacht', 'Llamreis Ankunft', 'Herrschaft der Gafyr'],
-      ['Cenyr', 'Celtigerns Wacht', 'Llamreis Ankunft', 'Herrschaft der Saethwyr']
-    ]
-  },
-  {
-    path: ['Cenyr', 'Celtigerns Wacht', 'Llamreis Ankunft', 'Gwaulwyn'],
-    formerPaths: [['Cenyr', 'Celtigerns Wacht', 'Herrschaft der Gafyr', 'Gwaulwyn']]
-  },
+  ...LLAMREIS_REGISTRY_FOLDERS,
   ...VENNYR_REGISTRY_FOLDERS,
   ...FJORDHEIM_REGISTRY_FOLDERS,
   ...DUNFAL_REGISTRY_FOLDERS,

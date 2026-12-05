@@ -83,6 +83,22 @@
 .publish-dialog p { font: 13px/1.7 system-ui, sans-serif; }
 .publish-dialog pre { max-height: 220px; overflow: auto; white-space: pre-wrap; background: #e6dfcd; padding: 16px; font: 13px/1.8 system-ui, sans-serif; border-radius: 6px; }
 [data-panel=library][aria-busy=true] .queue-bar { opacity: .6; }
+@media (min-width: 112rem) {
+  .app { --studio-workspace-width: var(--aleria-directory-width, 138rem); }
+  .app .topbar {
+    padding-inline: max(28px, calc((100% - var(--studio-workspace-width)) / 2 + 28px));
+  }
+  .app .workspace {
+    width: min(100%, var(--studio-workspace-width));
+    margin-inline: auto;
+    grid-template-columns: clamp(26.25rem, 30vw, 42rem) minmax(0, 1fr);
+  }
+  .app .editor-tabs { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .app .reading-panel {
+    max-inline-size: var(--aleria-reading-width, 76ch);
+    align-self: center;
+  }
+}
 @media (max-width: 1200px) { .app .status { display: none; } .app .topbar { padding: 16px 20px; } .app .brand { min-width: 230px; } }
 @media (max-width: 900px) { .app .workspace { grid-template-columns: minmax(300px, 350px) minmax(0, 1fr); } .app .topbar { flex-wrap: wrap; } .app .topbar-actions { margin-left: 0; } .app .preview-tools { padding: 12px; gap: 8px; } .app .preview-scroll { padding: 20px 12px; } }
 @media (max-width: 700px) {

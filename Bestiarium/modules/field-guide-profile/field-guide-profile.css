@@ -105,6 +105,12 @@
 .field-profile-sibling:hover strong,
 .field-profile-all:hover { color: var(--red); }
 
+@media screen and (min-width: 100rem) {
+  .field-profile-reading {
+    grid-template-columns: minmax(0, var(--aleria-reading-width, 76ch)) minmax(15rem, 19rem);
+    gap: clamp(2.5rem, 4vw, 4.5rem);
+  }
+}
 @media (max-width: 1180px) {
   .field-profile-hero { grid-template-columns: minmax(0, 1fr) minmax(350px, .9fr); gap: 45px; }
   .field-profile-reading { gap: 35px; }

@@ -1,5 +1,4 @@
 .registry-shell {
-  width: min(100% - clamp(1.5rem, 5vw, 5.5rem), 89rem);
   margin: clamp(1.05rem, 3vw, 2.6rem) auto 2rem;
   border: 1px solid var(--handbook-rim);
   background: var(--handbook-panel);
@@ -577,6 +576,12 @@
 
 .registry-planning-clan-heading > div {
   min-width: 0;
+}
+
+@media (min-width: 105rem) {
+  .registry-browser {
+    grid-template-columns: clamp(19rem, 13vw, 22rem) minmax(0, 1fr);
+  }
 }
 
 @media (max-width: 58rem) {

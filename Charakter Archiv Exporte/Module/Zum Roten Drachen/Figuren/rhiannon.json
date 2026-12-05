@@ -1,0 +1,61 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-05T00:00:00.000Z",
+  "assignedTab": "Zum Roten Drachen",
+  "sourcePath": "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/rhiannon.json",
+  "character": {
+    "id": "roter-drache-rhiannon",
+    "name": "Rhiannon Gochwyr",
+    "title": "Vorratsverwalterin",
+    "role": "Vorratsverwalterin",
+    "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/rhiannon-portraet-v1.webp",
+    "bio": "Rhiannon, geborene Mered, beschafft und lagert Lebensmittel, Rohstoffe und Trockenwaren. Für Liefermengen, Kosten und Abgaben gleicht sie ihre Vorratslisten mit Gethin Cyfrifs Büchern ab.",
+    "gender": "female",
+    "fraktion": "Zum Roten Drachen",
+    "aliases": [
+      "Rhiannon Mered"
+    ],
+    "archived": false,
+    "status": "active",
+    "relevance": "minor",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+    "currentLocation": "Zum Roten Drachen",
+    "identity": {
+      "worldPersonId": "person--roter-drache--rhiannon"
+    },
+    "genealogy": {
+      "worldPersonId": "person--roter-drache--rhiannon",
+      "sex": "female",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Rhiannon Gochwyr",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Rhiannon Gochwyr"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Vorratsverwalterin"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/rhiannon-portraet-v1.webp",
+        "biographyTitle": "Vorratsverwalterin",
+        "biographyText": "<p>Rhiannon, geborene Mered, beschafft und lagert Lebensmittel, Rohstoffe und Trockenwaren. Für Liefermengen, Kosten und Abgaben gleicht sie ihre Vorratslisten mit Gethin Cyfrifs Büchern ab.</p><p>Bryns Ehefrau und Aluns Mutter.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Zum Roten Drachen",
+            "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+          }
+        ]
+      }
+    }
+  }
+}

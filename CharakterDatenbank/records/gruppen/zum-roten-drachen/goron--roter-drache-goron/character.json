@@ -1,0 +1,191 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--roter-drache-goron",
+  "slug": "goron",
+  "identity": {
+    "name": "Goron",
+    "aliases": [],
+    "worldPersonId": "person--roter-drache--goron"
+  },
+  "classification": {
+    "primary": {
+      "kind": "group",
+      "id": "zum-roten-drachen",
+      "label": "Zum Roten Drachen",
+      "source": "archive-tab"
+    },
+    "familyStatus": "pending",
+    "families": [],
+    "familyAlternatives": [],
+    "groups": [
+      {
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      }
+    ],
+    "places": [],
+    "legacy": {
+      "tabs": [
+        "Zum Roten Drachen"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "roter-drache-goron",
+      "documentIds": [
+        "roter-drache-goron"
+      ],
+      "documents": [
+        {
+          "documentId": "roter-drache-goron",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/goron.json",
+    "sourceExportedAt": "2026-12-05T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "roter-drache-goron"
+    ],
+    "contentHash": "b46ce10ee8dcbd02dced241e85e7696c810396259c77954636c03bf39a9a5979"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "roter-drache"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "roter-drache-goron",
+        "name": "Goron",
+        "title": "Kriegsveteran und Stammgast",
+        "role": "Kriegsveteran und Stammgast",
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/goron-portraet-v1.webp",
+        "bio": "Goron diente im Krieg gegen Ceitheach in der Infanterie der Gafyr und verlor dort ein Bein. Egan rettete ihn und beschäftigte ihn später als Wachmann. Seit die Drakenschluck-Söldner den Posten übernehmen, sitzt Goron meist am Tresen und erzählt von den Männern, die nicht heimkehrten.",
+        "gender": "male",
+        "fraktion": "Zum Roten Drachen",
+        "archived": false,
+        "status": "active",
+        "relevance": "minor",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+        "identity": {
+          "worldPersonId": "person--roter-drache--goron"
+        },
+        "genealogy": {
+          "worldPersonId": "person--roter-drache--goron",
+          "sex": "male",
+          "sources": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Goron",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Goron"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Kriegsveteran und Stammgast"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/goron-portraet-v1.webp",
+            "biographyTitle": "Kriegsveteran und Stammgast",
+            "biographyText": "<p>Goron diente im Krieg gegen Ceitheach in der Infanterie der Gafyr und verlor dort ein Bein. Egan rettete ihn und beschäftigte ihn später als Wachmann. Seit die Drakenschluck-Söldner den Posten übernehmen, sitzt Goron meist am Tresen und erzählt von den Männern, die nicht heimkehrten.</p>",
+            "documentsTitle": "Anlaufpunkt",
+            "documents": [
+              {
+                "title": "Zum Roten Drachen",
+                "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "roter-drache-goron",
+    "name": "Goron",
+    "title": "Kriegsveteran und Stammgast",
+    "role": "Kriegsveteran und Stammgast",
+    "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/goron-portraet-v1.webp",
+    "bio": "Goron diente im Krieg gegen Ceitheach in der Infanterie der Gafyr und verlor dort ein Bein. Egan rettete ihn und beschäftigte ihn später als Wachmann. Seit die Drakenschluck-Söldner den Posten übernehmen, sitzt Goron meist am Tresen und erzählt von den Männern, die nicht heimkehrten.",
+    "gender": "male",
+    "fraktion": "Zum Roten Drachen",
+    "archived": false,
+    "status": "active",
+    "relevance": "minor",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+    "identity": {
+      "worldPersonId": "person--roter-drache--goron"
+    },
+    "genealogy": {
+      "worldPersonId": "person--roter-drache--goron",
+      "sex": "male",
+      "sources": [],
+      "status": "",
+      "birth": "",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "",
+      "portraitPlaceholder": "",
+      "tags": [],
+      "relationships": {
+        "parents": [],
+        "partners": [],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Goron",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Goron"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Kriegsveteran und Stammgast"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/goron-portraet-v1.webp",
+        "biographyTitle": "Kriegsveteran und Stammgast",
+        "biographyText": "<p>Goron diente im Krieg gegen Ceitheach in der Infanterie der Gafyr und verlor dort ein Bein. Egan rettete ihn und beschäftigte ihn später als Wachmann. Seit die Drakenschluck-Söldner den Posten übernehmen, sitzt Goron meist am Tresen und erzählt von den Männern, die nicht heimkehrten.</p>",
+        "documentsTitle": "Anlaufpunkt",
+        "documents": [
+          {
+            "title": "Zum Roten Drachen",
+            "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+          }
+        ]
+      }
+    },
+    "aliases": []
+  }
+}

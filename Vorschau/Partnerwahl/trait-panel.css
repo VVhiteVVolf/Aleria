@@ -1,0 +1,65 @@
+.trait-filter-field {
+  display: grid;
+  gap: 4px;
+  color: var(--cover-ink);
+  font-size: .83rem;
+  font-weight: 720;
+}
+.trait-filter-field input { font-weight: 400; }
+.trait-panel-status, .trait-panel-no-results {
+  color: var(--cover-muted);
+  font-size: .8rem;
+  line-height: 1.38;
+}
+.trait-panel-no-results { margin-top: 9px; }
+.trait-options { display: grid; gap: 5px; margin-top: 9px; }
+.trait-group {
+  min-width: 0;
+  border: 1px solid var(--cover-line);
+  border-radius: 2px;
+  background: #422d3373;
+}
+.trait-group summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content;
+  align-content: center;
+  column-gap: 6px;
+  min-height: 43px;
+  padding: 5px 8px;
+  list-style: none;
+}
+.trait-group summary::-webkit-details-marker { display: none; }
+.trait-group summary::after {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  align-self: center;
+  border-block: 4px solid transparent;
+  border-inline-start: 5px solid var(--focus-cover);
+  content: '';
+}
+.trait-group[open] summary::after { transform: rotate(90deg); }
+.trait-group[open] summary { border-bottom: 1px solid var(--cover-line); background: #60433862; }
+.trait-group summary:hover { background: #60433891; }
+.trait-group summary:focus-visible { outline-offset: -3px; }
+.trait-group-name { font: 700 1rem/1.26 var(--serif); overflow-wrap: anywhere; }
+.trait-group-count { grid-column: 1; color: var(--cover-muted); font: 400 .73rem/1.32 var(--sans); }
+.trait-group-list { padding: 2px 6px 6px; }
+.trait-option-row {
+  display: grid;
+  grid-template-columns: 19px minmax(0, 1fr);
+  align-items: start;
+  gap: 6px;
+  min-height: 35px;
+  padding: 6px 4px;
+  border-bottom: 1px solid #80634978;
+  font-size: .83rem;
+  cursor: pointer;
+}
+.trait-option-row:last-child { border-bottom-color: transparent; }
+.trait-option-row input { width: 16px; height: 16px; margin: 2px 0 0; accent-color: var(--focus-cover); }
+.trait-option-row:has(input:enabled):hover { background: #66463e63; }
+.trait-option-row[data-trait-status="sourced"] { cursor: default; }
+.trait-option-row[data-trait-status="selected"] { background: #72543878; }
+.trait-option-title { display: block; color: var(--cover-ink); line-height: 1.4; overflow-wrap: anywhere; }
+.trait-option-note { display: block; color: var(--cover-muted); font-size: .74rem; line-height: 1.33; overflow-wrap: anywhere; }
+.trait-option-row[data-trait-status="selected"] .trait-option-note { color: var(--focus-cover); }

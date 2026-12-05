@@ -32,35 +32,53 @@ function iconForPathLevel(profile, levelIndex) {
   return profile.regionEmblems[FOLDER_ICON_LEVELS[levelIndex]] || '';
 }
 
-function placementViewsFor(record) {
-  const primaryPath = Array.isArray(record.folderPath) ? record.folderPath : [];
-  const primaryKey = primaryPath.join('\u0000');
+const pathKey = path => (Array.isArray(path) ? path : []).join('\u0000');
+
+export function createPrimaryRegistryPlacementResolver(folderDefinitions = []) {
+  const places = new Map();
+  for (const { path, currentSeatFrom = [] } of folderDefinitions) {
+    for (const original of currentSeatFrom) places.set(pathKey([...original, path.at(-1)]), path);
+  }
+  return record => {
+    if (!Array.isArray(record.folderPath)) return record;
+    const profile = record.houseProfile || getRegistryRecordMetadata(record).houseProfile;
+    const targetPath = profile?.seat && places.get(pathKey([...record.folderPath, profile.seat]));
+    return targetPath ? { ...record, folderPath: targetPath } : record;
+  };
+}
+
+function placementViewsFor(record, placeBySeat) {
+  const primary = placeBySeat(record);
+  const primaryKey = pathKey(primary.folderPath);
   const additional = Array.isArray(record.additionalPlacements)
     ? record.additionalPlacements
     : [];
   const seen = new Set([primaryKey]);
   return [
-    record,
+    primary,
     ...additional.flatMap(placement => {
       const folderPath = Array.isArray(placement?.folderPath)
         ? placement.folderPath.map(String).filter(Boolean)
         : [];
-      const key = folderPath.join('\u0000');
-      if (!folderPath.length || seen.has(key)) return [];
-      seen.add(key);
-      return [{
+      if (!folderPath.length) return [];
+      const placed = placeBySeat({
         ...record,
         folderPath,
         houseProfile: placement.houseProfile || record.houseProfile,
         rankId: placement.rankId || placement.houseProfile?.rankId || record.rankId,
         registryPlacement: placement
-      }];
+      });
+      const key = pathKey(placed.folderPath);
+      if (seen.has(key)) return [];
+      seen.add(key);
+      return [placed];
     })
   ];
 }
 
 export function buildRegistryFolderTree(records, folderDefinitions = []) {
   const root = createFolderNode();
+  const placeBySeat = createPrimaryRegistryPlacementResolver(folderDefinitions);
   folderDefinitions.forEach(definition => {
     if (!definition.path?.length) return;
     const node = ensureFolderPath(root, definition.path);
@@ -71,7 +89,7 @@ export function buildRegistryFolderTree(records, folderDefinitions = []) {
   });
   records.forEach(record => {
     if (record.listing === 'linked-only') return;
-    placementViewsFor(record).forEach(placementRecord => {
+    placementViewsFor(record, placeBySeat).forEach(placementRecord => {
       const path = placementRecord.folderPath?.length
         ? placementRecord.folderPath
         : ['Nicht einsortiert'];

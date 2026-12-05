@@ -1,0 +1,193 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--roter-drache-irfon",
+  "slug": "irfon",
+  "identity": {
+    "name": "Irfon",
+    "aliases": [],
+    "worldPersonId": "person--roter-drache--irfon"
+  },
+  "classification": {
+    "primary": {
+      "kind": "group",
+      "id": "zum-roten-drachen",
+      "label": "Zum Roten Drachen",
+      "source": "archive-tab"
+    },
+    "familyStatus": "pending",
+    "families": [],
+    "familyAlternatives": [],
+    "groups": [
+      {
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      }
+    ],
+    "places": [],
+    "legacy": {
+      "tabs": [
+        "Zum Roten Drachen"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "roter-drache-irfon",
+      "documentIds": [
+        "roter-drache-irfon"
+      ],
+      "documents": [
+        {
+          "documentId": "roter-drache-irfon",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/irfon.json",
+    "sourceExportedAt": "2026-12-05T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "roter-drache-irfon"
+    ],
+    "contentHash": "74cdd82e2ba1b659e520677cfdc28a47140cee440fad85242c456c0cccd55f16"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "roter-drache"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "roter-drache-irfon",
+        "name": "Irfon",
+        "title": "Schankknecht",
+        "role": "Schankknecht",
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/irfon-portraet-v1.webp",
+        "bio": "Irfon holt die vollen Krüge vom Tresen, räumt die Tische ab und merkt sich die Plätze der Stammgäste. Wenn Nia gleichzeitig in Küche und Schankraum gebraucht wird, übernimmt er die Bestellungen an den hinteren Tischen.",
+        "gender": "male",
+        "fraktion": "Zum Roten Drachen",
+        "archived": false,
+        "status": "active",
+        "relevance": "minor",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+        "currentLocation": "Zum Roten Drachen",
+        "identity": {
+          "worldPersonId": "person--roter-drache--irfon"
+        },
+        "genealogy": {
+          "worldPersonId": "person--roter-drache--irfon",
+          "sex": "male",
+          "sources": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Irfon",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Irfon"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Schankknecht"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/irfon-portraet-v1.webp",
+            "biographyTitle": "Schankknecht",
+            "biographyText": "<p>Irfon holt die vollen Krüge vom Tresen, räumt die Tische ab und merkt sich die Plätze der Stammgäste. Wenn Nia gleichzeitig in Küche und Schankraum gebraucht wird, übernimmt er die Bestellungen an den hinteren Tischen.</p>",
+            "documentsTitle": "Arbeitsort",
+            "documents": [
+              {
+                "title": "Zum Roten Drachen",
+                "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "roter-drache-irfon",
+    "name": "Irfon",
+    "title": "Schankknecht",
+    "role": "Schankknecht",
+    "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/irfon-portraet-v1.webp",
+    "bio": "Irfon holt die vollen Krüge vom Tresen, räumt die Tische ab und merkt sich die Plätze der Stammgäste. Wenn Nia gleichzeitig in Küche und Schankraum gebraucht wird, übernimmt er die Bestellungen an den hinteren Tischen.",
+    "gender": "male",
+    "fraktion": "Zum Roten Drachen",
+    "archived": false,
+    "status": "active",
+    "relevance": "minor",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+    "currentLocation": "Zum Roten Drachen",
+    "identity": {
+      "worldPersonId": "person--roter-drache--irfon"
+    },
+    "genealogy": {
+      "worldPersonId": "person--roter-drache--irfon",
+      "sex": "male",
+      "sources": [],
+      "status": "",
+      "birth": "",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "",
+      "portraitPlaceholder": "",
+      "tags": [],
+      "relationships": {
+        "parents": [],
+        "partners": [],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Irfon",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Irfon"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Schankknecht"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/irfon-portraet-v1.webp",
+        "biographyTitle": "Schankknecht",
+        "biographyText": "<p>Irfon holt die vollen Krüge vom Tresen, räumt die Tische ab und merkt sich die Plätze der Stammgäste. Wenn Nia gleichzeitig in Küche und Schankraum gebraucht wird, übernimmt er die Bestellungen an den hinteren Tischen.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Zum Roten Drachen",
+            "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+          }
+        ]
+      }
+    },
+    "aliases": []
+  }
+}

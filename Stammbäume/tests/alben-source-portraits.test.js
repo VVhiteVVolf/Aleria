@@ -11,7 +11,7 @@ import { ALBEN_SOURCE_PORTRAITS as portraits, ALBEN_SOURCE_PORTRAIT_FAMILIES as 
 import { withAlbenSourcePortraitUpgrade } from '../assets/js/data/alben-source-portrait-upgrade.js';
 import { normalizeFamily } from '../assets/js/domain/family-schema.js';
 import { resolveRegisteredFamilyUpgrade } from '../assets/js/services/family-registry-upgrade.js';
-import { resolvePortraitSource, PORTRAIT_PLACEHOLDERS } from '../assets/js/config/portrait-placeholders.js';
+import { resolvePortraitSource, PORTRAIT_PLACEHOLDER_VARIANTS } from '../assets/js/config/portrait-placeholders.js';
 import { portraitInvariantFamily } from './alben-portrait-invariants.js';
 
 const read = path => JSON.parse(fs.readFileSync(new URL('../' + path, import.meta.url), 'utf8'));
@@ -94,6 +94,34 @@ test('the nine children without supplied individual images retain their child fa
   for (const entry of audit.unpicturedChildren) {
     const person = getRegisteredFamily(entry.familyId).family.persons.find(p => p.id === entry.personId);
     assert.equal(person.portrait, '');
-    assert.equal(resolvePortraitSource(person), PORTRAIT_PLACEHOLDERS.child);
+    assert.ok(PORTRAIT_PLACEHOLDER_VARIANTS.child.includes(resolvePortraitSource(person)));
   }
+});
+
+test('legacy portrait aliases use stable, varied silhouettes without replacing real portraits', () => {
+  const first = { id: 'a', sex: 'female', portrait: 'assets/images/placeholders/female.png' };
+  const second = { ...first, id: 'b' };
+  assert.deepEqual(new Set([resolvePortraitSource(first), resolvePortraitSource(second)]),
+    new Set(PORTRAIT_PLACEHOLDER_VARIANTS.female));
+  assert.equal(resolvePortraitSource(first), resolvePortraitSource({ ...first, portrait: '' }));
+  assert.equal(resolvePortraitSource(first), resolvePortraitSource({
+    ...first, portrait: '../Stammb%C3%A4ume/assets/images/placeholders/female.png?v=1'
+  }));
+  for (const portrait of [
+    'https://example.test/assets/images/placeholders/female.png',
+    'assets/images/portraits/house/my-portrait.png',
+    'assets/images/placeholders/neutral-crest.png'
+  ]) {
+    assert.equal(resolvePortraitSource({ ...first, portrait }), portrait);
+  }
+});
+
+test('a shared person identity keeps the same silhouette across family records', () => {
+  const person = { id: 'a', worldPersonId: 'aleria-1', sex: 'female', portraitPlaceholder: 'child' };
+  const displayed = resolvePortraitSource(person);
+  assert.ok(PORTRAIT_PLACEHOLDER_VARIANTS.child.includes(displayed));
+  assert.equal(resolvePortraitSource({
+    ...person, id: 'b', worldPersonId: '', extensions: { identity: { worldPersonId: 'aleria-1' } }
+  }), displayed);
+  assert.equal(resolvePortraitSource(), PORTRAIT_PLACEHOLDER_VARIANTS.unknown[0]);
 });

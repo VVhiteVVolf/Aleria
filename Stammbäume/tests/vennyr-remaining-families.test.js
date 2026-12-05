@@ -10,7 +10,7 @@ import { VENNYR_SOURCE_COUNTER_PATCHES } from '../assets/js/data/vennyr-source-c
 import { VENNYR_REMAINING_SOURCE_CATALOG } from '../assets/js/data/vennyr-remaining-source-catalog.js';
 import { toFamilyChartData } from '../assets/js/adapters/family-chart-adapter.js';
 import { auditFamilyChartLayoutPolicy } from '../assets/js/adapters/family-chart-layout-policy.js';
-import { PORTRAIT_PLACEHOLDERS, resolvePortraitSource } from '../assets/js/config/portrait-placeholders.js';
+import { PORTRAIT_PLACEHOLDER_VARIANTS, resolvePortraitSource } from '../assets/js/config/portrait-placeholders.js';
 
 const expected = { caerdyn:[34,15,18,6,1], drewi:[56,26,29,10,2], gwanrhyd:[30,13,17,5,1], bochdew:[50,23,26,12,1], udgorn:[26,12,13,6,1], balauric:[24,11,12,4,1], morgryn:[36,16,19,8,1], gwenyen:[47,22,24,13,1], crwynog:[32,15,16,7,1] };
 const records = Object.keys(expected).map(slug => getRegisteredFamily(`haus-${slug}`));
@@ -68,7 +68,7 @@ test('Illtyd und die auf Nutzerwunsch ergänzte Ilwen erhalten getrennte Identit
   assert.deepEqual([illtyd.birth,illtyd.death,illtyd.sex],['1629','1700','male']);
   assert.deepEqual([ilwen.birth,ilwen.death,ilwen.sex],['1632','1689','female']);
   assert.notEqual(illtyd.worldPersonId,ilwen.worldPersonId);
-  assert.equal(resolvePortraitSource(ilwen),PORTRAIT_PLACEHOLDERS.female);
+  assert.ok(PORTRAIT_PLACEHOLDER_VARIANTS.female.includes(resolvePortraitSource(ilwen)));
   const addedParentage=drewi.parentages.find(p=>p.childId===ilwen.id);
   assert.equal(addedParentage.type,'claimed');assert.equal(addedParentage.certainty,'uncertain');
   for(const family of [drewi,walwrs]){
@@ -111,7 +111,11 @@ test('die alte Walwrs-Akte trennt Illtyd und Ilwen beim Abgleich ohne Verlust lo
 test('alle 25 unter 16 verstorbenen Kinder verwenden die Kindersilhouette; Ysolts Ergänzung bleibt gekennzeichnet', () => {
   const children=records.flatMap(r=>r.family.persons.filter(p=>p.portraitPlaceholder==='child'));
   assert.equal(children.length,25);
-  for(const child of children){assert.equal(child.portrait,'');assert.ok(Number(child.death)-Number(child.birth)<16);assert.equal(resolvePortraitSource(child),PORTRAIT_PLACEHOLDERS.child);}
+  for (const child of children) {
+    assert.equal(child.portrait, '');
+    assert.ok(Number(child.death) - Number(child.birth) < 16);
+    assert.ok(PORTRAIT_PLACEHOLDER_VARIANTS.child.includes(resolvePortraitSource(child)));
+  }
   const ysolt=getRegisteredFamily('haus-balauric').family.persons.find(p=>p.id==='ysolt-balauric');
   assert.equal(ysolt.birth,'1715');assert.match(ysolt.notes,/Nutzerwunsch.*plausibles/);
   const bochdew=getRegisteredFamily('haus-bochdew').family;

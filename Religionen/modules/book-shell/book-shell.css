@@ -1,3 +1,5 @@
+@import url('../../../shared/layout/responsive-widths.css');
+
 :root {
   color-scheme: light;
   --faith-paper: #f2ebda;
@@ -59,6 +61,23 @@
 .codex-footer p { font-size: 13px; }
 .codex-footer small { display: block; margin-top: 5px; font-size: 10px; color: var(--faith-muted); }
 .codex-footer a { margin-left: auto; font-size: 12px; text-decoration: none; }
+@media screen and (min-width: 100rem) {
+  .religion-page {
+    --faith-page-width: var(--aleria-record-width);
+  }
+
+  .religion-page:has(.catalog-tools) {
+    --faith-page-width: var(--aleria-directory-width);
+  }
+
+  .religion-page :is(.header-inner, .codex-page) {
+    width: min(calc(100% - var(--aleria-layout-gutter) * 2), var(--faith-page-width));
+  }
+
+  .religion-page :is(.book-layout, .profile-layout) {
+    grid-template-columns: clamp(14rem, 15vw, 18rem) minmax(0, 1fr);
+  }
+}
 @media (max-width: 1100px) {
   .codex-page { width: calc(100% - 56px); }
   .book-layout, .profile-layout { grid-template-columns: 190px minmax(0, 1fr); gap: 28px; }

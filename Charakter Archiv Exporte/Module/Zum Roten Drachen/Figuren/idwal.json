@@ -1,0 +1,70 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-05T00:00:00.000Z",
+  "assignedTab": "Zum Roten Drachen",
+  "sourcePath": "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/idwal.json",
+  "character": {
+    "id": "roter-drache-idwal",
+    "name": "Idwal",
+    "title": "Brauergeselle der Penderyn",
+    "role": "Brauergeselle der Penderyn",
+    "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/idwal-portraet-v1.webp",
+    "bio": "Idwal kam mit Mael aus Mathragon. Er schürt die Feuer, kontrolliert die Gärbottiche und sammelt Erfahrung für seinen Meisterbrief. Eines Tages möchte er eine eigene Penderyn-Destillerie in einem Land eröffnen, in dem das Gildenzeichen noch fehlt.",
+    "gender": "male",
+    "fraktion": "Penderyn Destillerie & Brauereigilde",
+    "age": 31,
+    "birth": "1709",
+    "origin": "Mathragon",
+    "archived": false,
+    "status": "active",
+    "relevance": "minor",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+    "currentLocation": "Zum Roten Drachen",
+    "identity": {
+      "worldPersonId": "person--roter-drache--idwal"
+    },
+    "genealogy": {
+      "worldPersonId": "person--roter-drache--idwal",
+      "sex": "male",
+      "birth": "1709",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Idwal",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Idwal"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "31 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Brauergeselle der Penderyn"
+        },
+        {
+          "label": "Herkunft",
+          "value": "Mathragon"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/idwal-portraet-v1.webp",
+        "biographyTitle": "Brauergeselle der Penderyn",
+        "biographyText": "<p>Idwal kam mit Mael aus Mathragon. Er schürt die Feuer, kontrolliert die Gärbottiche und sammelt Erfahrung für seinen Meisterbrief. Eines Tages möchte er eine eigene Penderyn-Destillerie in einem Land eröffnen, in dem das Gildenzeichen noch fehlt.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Zum Roten Drachen",
+            "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+          }
+        ]
+      }
+    }
+  }
+}

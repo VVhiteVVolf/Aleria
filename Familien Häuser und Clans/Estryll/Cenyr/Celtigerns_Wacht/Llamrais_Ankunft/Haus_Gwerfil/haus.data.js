@@ -34,6 +34,11 @@ window.HAEUSER_DATA = {
     },
     {
       "type": "Ort",
+      "name": "Gwynthor",
+      "slug": "gwynthor"
+    },
+    {
+      "type": "Ort",
       "name": "Der Gwerfil-Hof",
       "slug": "gwerfil-hof"
     },

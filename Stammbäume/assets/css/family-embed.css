@@ -8,6 +8,8 @@ html:not([data-family-standalone]) .family-workspace {
 html[data-family-embed],
 html[data-family-embed] body { height: 100%; overflow: hidden; }
 
+html[data-family-embed] body { min-width: 0; }
+
 html[data-family-embed] .app-shell {
   width: 100%;
   height: 100dvh;
@@ -45,3 +47,11 @@ html[data-family-embed] .chart-heading-row {
 }
 html[data-family-embed] .chart-reading-tools { justify-content: flex-end; }
 html[data-family-embed] .chart-reading-guide__panel { left: auto; right: 0; }
+
+@media (max-width: 20rem) {
+  html[data-family-embed] .chart-reading-tools { gap: 0.2rem; }
+
+  html[data-family-embed] :is(.chart-reading-tools > button, .chart-reading-guide > summary) {
+    padding-inline: 0.33rem;
+  }
+}

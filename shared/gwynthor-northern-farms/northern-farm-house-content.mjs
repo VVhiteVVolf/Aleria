@@ -1,4 +1,4 @@
-import { NORTHERN_FARMS } from './northern-farms.mjs';
+import { NORTHERN_FARMS, NORTHERN_FARMS_PARENT_PLACE } from './northern-farms.mjs';
 
 const bannkreisMap = '../Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/Kartenbilder/GwynthorBannkreis.jpg';
 
@@ -10,7 +10,7 @@ export function buildNorthernFarmHouseContent(slug) {
     county: 'Celtigerns Wacht', liege: farm.liegeName, parentHouseId: `haus-${farm.liege.toLowerCase()}`,
     territoryId: 'celtigerns-wacht', territoryName: 'Celtigerns Wacht',
     territoryHref: '../Kontinente/Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht/Grafschaft Celtigerns Wacht.html',
-    registerPage: true, biographySourceRevision: 1, contentVersion: '20261124-nordhoefe-v1',
+    registerPage: true, biographySourceRevision: 1, contentVersion: '20261205-nordhoefe-bannkreis',
     showMotto: false, omitMilitaryProfile: true, familyTreeCompact: true,
     biographyIntroTitle: 'Über die Familie',
     biographySummary: { overview: farm.overview, holdings: farm.holdings, customs: farm.heraldry, character: farm.relations },
@@ -19,6 +19,7 @@ export function buildNorthernFarmHouseContent(slug) {
       { type: 'Königreich', name: 'Cenyr', slug: 'cenyr' },
       { type: 'Grafschaft', name: 'Celtigerns Wacht', slug: 'celtigerns-wacht' },
       { type: 'Baronie', name: 'Llamreis Ankunft', slug: 'llamreis-ankunft' },
+      NORTHERN_FARMS_PARENT_PLACE,
       { type: 'Ort', name: farm.seat, slug: farm.slug + '-hof' },
       { type: 'Familie', name: farm.familyName, slug: farm.familyId }
     ],

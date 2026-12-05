@@ -39,10 +39,15 @@
 .archive-hierarchy-heading-image.is-emblem { object-fit: contain; padding: 0.3rem; }
 .archive-hierarchy-content-heading > div { min-width: 0; }
 .archive-hierarchy-content-heading h2 { color: var(--almanach-ink); font: 600 clamp(1.05rem, 1.8vw, 1.4rem)/1.4 'Cinzel', serif; overflow-wrap: break-word; }
-.archive-hierarchy-content-heading p { margin: 0.35rem 0; color: var(--almanach-muted); font: 1rem/1.5 'EB Garamond', serif; }
+.archive-hierarchy-content-heading p { max-inline-size: var(--aleria-reading-width, 76ch); margin: 0.35rem 0; color: var(--almanach-muted); font: 1rem/1.5 'EB Garamond', serif; }
 .archive-hierarchy-content-heading small { display: block; margin-top: 0.4rem; color: var(--almanach-muted); font-size: 0.83rem; }
 .archive-hierarchy-section-preview { display: block; width: 100%; aspect-ratio: 16 / 9; max-height: 26rem; object-fit: cover; object-position: center; margin-bottom: 1.3rem; border: 1px solid var(--almanach-line); box-sizing: border-box; }
 .archive-browser-layout :is(button, summary):focus-visible { outline: 2px solid var(--almanach-green); outline-offset: -2px; }
+@media (min-width: 112rem) {
+  .archive-browser-layout {
+    grid-template-columns: clamp(17.5rem, 16vw, 24rem) minmax(0, 1fr);
+  }
+}
 @media (max-width: 1100px) {
   .archive-browser-layout { grid-template-columns: 1fr; gap: 1rem; }
   .archive-hierarchy-tree { position: static; padding: 0; border: 1px solid var(--almanach-line); background: #fbf8ef; }

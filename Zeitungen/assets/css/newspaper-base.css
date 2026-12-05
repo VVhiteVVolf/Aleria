@@ -1,3 +1,5 @@
+@import url('../../../shared/layout/responsive-widths.css');
+
 :root {
   --news-ink: #25180f;
   --news-ink-soft: #5d432d;
@@ -59,6 +61,12 @@ img {
   width: min(1440px, calc(100% - 32px));
   margin: 0 auto;
   padding: 34px 0 64px;
+}
+
+@media screen and (min-width: 100rem) {
+  .newspaper-page {
+    width: min(calc(100% - var(--aleria-layout-gutter) * 2), var(--aleria-record-width));
+  }
 }
 
 .newspaper-sheet {

@@ -1,3 +1,5 @@
+@import url('../../../shared/layout/responsive-widths.css');
+
 :root {
   --gruppen-page-bg: #21180f;
   --gruppen-paper: #efe0c0;
@@ -414,6 +416,13 @@ body {
   padding: 12px;
   background: var(--gruppen-paper-light);
   border: 1px solid var(--gruppen-line-soft);
+}
+
+@media screen and (min-width: 100rem) {
+  .gruppen-page {
+    --gruppen-max-width: var(--aleria-record-width);
+    width: min(calc(100% - var(--aleria-layout-gutter) * 2), var(--gruppen-max-width));
+  }
 }
 
 @media (max-width: 760px) {

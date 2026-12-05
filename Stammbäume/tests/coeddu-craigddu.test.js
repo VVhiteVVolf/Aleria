@@ -8,9 +8,23 @@ import { createFamilyCandidates } from '../../AleriaAlmanach/modules/character-g
 import { resolveRegisteredFamilyUpgrade } from '../assets/js/services/family-registry-upgrade.js';
 import { auditFamilyChartLayoutPolicy } from '../assets/js/adapters/family-chart-layout-policy.js';
 import { PORTRAIT_PLACEHOLDERS } from '../assets/js/config/portrait-placeholders.js';
+import { getMirroredFamilyTarget, resolveMirroredPersonId } from '../assets/js/modules/relationship-matrix/relationship-matrix-family-link.js';
 
 const records = ['haus-coeddu', 'craigddu'].map(id => FAMILY_REGISTRY.find(record => record.id === id));
 const [coeddu, craigddu] = records.map(record => assertValidFamily(record.family).family);
+
+test('Das Geflecht öffnet dieselbe Weltperson in der belegten Gegenakte', () => {
+  const partnership = coeddu.partnerships.find(entry => entry.id === 'marriage-llywelyn-coeddu-catrin-craigddu');
+  const source = { family: coeddu, partnership, personId: 'catrin-craigddu' };
+  assert.equal(getMirroredFamilyTarget(partnership, coeddu.document.id).familyId, craigddu.document.id);
+  assert.equal(resolveMirroredPersonId({ ...source, targetFamily: craigddu }), 'person-bc7dd4e8');
+  const modified = structuredClone(craigddu);
+  const counterpart = modified.partnerships.find(entry =>
+    entry.extensions.crossFamilyRelationship?.linkId === partnership.extensions.crossFamilyRelationship.linkId);
+  counterpart.visibility = 'secret';
+  assert.equal(resolveMirroredPersonId({ ...source, targetFamily: modified }), '');
+  assert.equal(getMirroredFamilyTarget({ ...partnership, status: 'secret' }, coeddu.document.id), null);
+});
 
 test('Coeddu behält Brenrics Zweig und Maelwens Verbindung zu Raves neben Dyrbans Linie', () => {
   assert.equal(coeddu.persons.length, 28);

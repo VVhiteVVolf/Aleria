@@ -1,3 +1,5 @@
+@import url('../../shared/layout/responsive-widths.css');
+
 @font-face {
   font-family:GallerySerif;
   src:local("Palatino Linotype"),local("Book Antiqua");
@@ -702,6 +704,12 @@ input[type=search] {
 @media(min-width:1450px) {
   .house-grid {
     grid-template-columns:repeat(5,minmax(0,1fr));
+  }
+}
+
+@media screen and (min-width: 112rem) {
+  .gallery-shell {
+    max-width: var(--aleria-directory-width);
   }
 }
 

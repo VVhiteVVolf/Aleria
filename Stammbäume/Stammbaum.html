@@ -6,6 +6,7 @@
   <meta name="description" content="Navigation und Bearbeitungswerkstatt für die Stammbäume des Aleria Almanachs">
   <meta name="aleria-firebase-enabled" content="true">
   <title>Aleria · Stammbaum</title>
+  <link rel="stylesheet" href="../shared/layout/responsive-widths.css">
   <link rel="stylesheet" href="../shared/handbook/handbook-foundation.css">
   <link rel="stylesheet" href="vendor/family-chart/0.9.0/family-chart.css">
   <link rel="stylesheet" href="assets/css/base.css">
@@ -23,7 +24,7 @@
   <link rel="stylesheet" href="../AleriaAlmanach/styles/icon-directory.css">
   <link rel="stylesheet" href="assets/css/person-biography.css?v=20261102-biography-layout-v2">
   <link rel="stylesheet" href="assets/css/house-biography.css?v=20261027-uathneach-warriors-v1">
-  <link rel="stylesheet" href="assets/css/relationship-matrix.css">
+  <link rel="stylesheet" href="assets/css/relationship-matrix.css?v=20261205-relationship-matrix-links">
   <link rel="stylesheet" href="assets/css/relation-actions.css">
   <link rel="stylesheet" href="assets/css/house-profile.css">
   <link rel="stylesheet" href="assets/css/tree-generator.css">
@@ -34,7 +35,7 @@
   <script defer src="vendor/family-chart/0.9.0/family-chart.min.js"></script>
   <script defer src="../AleriaAlmanach/modules/aleria-gpt/aleria-gpt-config.js"></script>
   <script defer src="../AleriaAlmanach/modules/aleria-gpt/aleria-gpt-client.js"></script>
-  <script type="module" src="assets/js/app.js?v=20261204-tree-workspace-v2"></script>
+  <script type="module" src="assets/js/app.js?v=20261205-relationship-matrix-links"></script>
 </head>
 <body class="family-handbook family-workspace">
   <div class="app-shell" id="family-app" data-workspace-mode="view">
@@ -1085,17 +1086,16 @@
   <dialog class="dialog person-biography-dialog" id="person-biography-dialog" aria-label="Biographie"></dialog>
   <dialog class="dialog person-biography-dialog house-biography-dialog" id="house-biography-dialog" aria-label="Clanbeschreibung"></dialog>
 
-  <dialog class="dialog relationship-matrix-dialog" id="relationship-matrix-dialog" aria-labelledby="relationship-matrix-title">
+  <dialog class="dialog relationship-matrix-dialog" id="relationship-matrix-dialog" aria-labelledby="relationship-matrix-title matrix-focus-name">
     <header class="relationship-matrix-dialog__header">
       <div>
-        <p class="eyebrow">Blut, Bündnisse und Seitenlinien</p>
-        <h2 id="relationship-matrix-title" data-matrix-title>Beziehungsgeflecht</h2>
+        <h2 id="relationship-matrix-title">Beziehungsgeflecht</h2>
         <p data-matrix-count></p>
       </div>
       <div class="relationship-matrix-dialog__actions">
         <button class="button button--quiet" type="button" data-matrix-action="back" hidden>Zurück</button>
         <button class="button button--quiet" type="button" data-matrix-action="reset" hidden>Zur Ausgangsperson</button>
-        <button class="icon-button" type="button" data-matrix-action="close" aria-label="Beziehungsmatrix schließen">×</button>
+        <button class="icon-button" type="button" data-matrix-action="close" aria-label="Beziehungsgeflecht schließen">×</button>
       </div>
     </header>
     <div class="relationship-matrix-dialog__body" data-matrix-content></div>

@@ -97,6 +97,8 @@ const SOURCE_ARCHIVE_ROOTS = [
   'Vorschau/Adharath/tests/',
   'Vorschau/Adharath/assets/originals/',
   'Vorschau/Herrschaftsverwaltung/scripts/',
+  'Vorschau/Partnerwahl/scripts/',
+  'AleriaAlmanach/modules/roter-drache/source/',
   'Vorschau/shared/heraldic-artifacts/',
   'AleriaAlmanach/assets/gwynthor-marktplatz/',
   'AleriaAlmanach/assets/gwynthor-stadtorte/',

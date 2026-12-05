@@ -1,3 +1,5 @@
+@import url('../../../shared/layout/responsive-widths.css');
+
 :root {
   color-scheme: light;
   --paper: #eee5ce;
@@ -46,6 +48,15 @@ h1, h2, h3, p, figure, blockquote { margin: 0; }
 .bestiary-footer small { display: block; font-size: 10px; color: var(--muted); margin-top: 8px; }
 .bestiary-footer a { margin-left: auto; font-size: 11px; text-decoration: none; }
 @media (min-width: 1550px) { .bestiary-page { box-shadow: 0 0 90px #48391f0c; padding-inline: 32px; width: 1384px; } }
+@media screen and (min-width: 100rem) {
+  .bestiary-page {
+    width: min(calc(100% - var(--aleria-layout-gutter) * 2), var(--aleria-record-width));
+  }
+
+  .bestiary-page:has(.creature-grid) {
+    width: min(calc(100% - var(--aleria-layout-gutter) * 2), var(--aleria-directory-width));
+  }
+}
 @media (max-width: 1050px) {
   .bestiary-page { width: calc(100% - 56px); }
   .masthead-edition { max-width: 270px; text-align: right; line-height: 1.8; }

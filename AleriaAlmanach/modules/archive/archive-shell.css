@@ -159,6 +159,24 @@
     font-size: 0.85rem;
   }
 
+  @media (min-width: 112rem) {
+    .gallery-tabs {
+      --archive-nav-inset: max(
+        var(--aleria-layout-gutter, 2rem),
+        calc((100% - var(--almanach-layout-limit, 200rem)) / 2 + 0.75rem)
+      );
+      padding-inline: var(--archive-nav-inset);
+    }
+
+    .archive-search-wrap {
+      max-inline-size: 66rem;
+    }
+
+    .archive-search-meta {
+      max-inline-size: var(--aleria-reading-width, 76ch);
+    }
+  }
+
   @media (max-width: 860px) {
     .archive-toolbar {
       align-items: stretch;

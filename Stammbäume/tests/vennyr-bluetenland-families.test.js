@@ -6,7 +6,7 @@ import { assertValidFamily, normalizeFamily } from '../assets/js/domain/family-s
 import { resolveRegisteredFamilyUpgrade } from '../assets/js/services/family-registry-upgrade.js';
 import { toFamilyChartData } from '../assets/js/adapters/family-chart-adapter.js';
 import { auditFamilyChartLayoutPolicy } from '../assets/js/adapters/family-chart-layout-policy.js';
-import { PORTRAIT_PLACEHOLDERS, resolvePortraitSource } from '../assets/js/config/portrait-placeholders.js';
+import { PORTRAIT_PLACEHOLDER_VARIANTS, resolvePortraitSource } from '../assets/js/config/portrait-placeholders.js';
 import { HOUSE_BLODEUWEDD_PORTRAITS } from '../assets/js/data/house-blodeuwedd-portraits.js';
 import { HOUSE_MORGANT_PORTRAITS } from '../assets/js/data/house-morgant-portraits.js';
 import { HOUSE_SERENOC_PORTRAITS } from '../assets/js/data/house-serenoc-portraits.js';
@@ -85,7 +85,7 @@ test('neun unter 16 verstorbene Kinder erhalten tatsächlich die Kindersilhouett
   for(const child of children){
     assert.equal(child.portrait,'');
     assert.ok(Number(child.death)-Number(child.birth)<16);
-    assert.equal(resolvePortraitSource(child),PORTRAIT_PLACEHOLDERS.child);
+    assert.ok(PORTRAIT_PLACEHOLDER_VARIANTS.child.includes(resolvePortraitSource(child)));
   }
   assert.equal(getRegisteredFamily('haus-morgant').family.persons.find(p=>p.id==='tegin-morgant').birth,'1718');
   assert.equal(getRegisteredFamily('haus-blodeuwedd').family.persons.find(p=>p.id==='rhydian-blodeuwedd').birth,'1650');

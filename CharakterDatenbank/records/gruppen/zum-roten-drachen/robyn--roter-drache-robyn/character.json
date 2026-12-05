@@ -1,0 +1,203 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--roter-drache-robyn",
+  "slug": "robyn",
+  "identity": {
+    "name": "Robyn",
+    "aliases": [],
+    "worldPersonId": "person--roter-drache--robyn"
+  },
+  "classification": {
+    "primary": {
+      "kind": "group",
+      "id": "zum-roten-drachen",
+      "label": "Zum Roten Drachen",
+      "source": "archive-tab"
+    },
+    "familyStatus": "pending",
+    "families": [],
+    "familyAlternatives": [],
+    "groups": [
+      {
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      }
+    ],
+    "places": [],
+    "legacy": {
+      "tabs": [
+        "Zum Roten Drachen"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "roter-drache-robyn",
+      "documentIds": [
+        "roter-drache-robyn"
+      ],
+      "documents": [
+        {
+          "documentId": "roter-drache-robyn",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/robyn.json",
+    "sourceExportedAt": "2026-12-05T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "roter-drache-robyn"
+    ],
+    "contentHash": "f4c041d4acb5533653576c1fb1f5a9d5517cdd878fd844ffd6776e8094b9c961"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "roter-drache"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "roter-drache-robyn",
+        "name": "Robyn",
+        "title": "Brauergeselle der Penderyn",
+        "role": "Brauergeselle der Penderyn",
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/robyn-portraet-v1.webp",
+        "bio": "Robyns Familie hält in Mathragon eine kleine Schankstube. Hier lernt er Produktion, Lagerung und Qualitätsprüfung, damit er den Familienbetrieb später mit Penderyn-Siegel führen kann. Der Lärm seiner Heimat fehlt ihm im Brauhaus.",
+        "gender": "male",
+        "fraktion": "Penderyn Destillerie & Brauereigilde",
+        "origin": "Mathragon",
+        "archived": false,
+        "status": "active",
+        "relevance": "minor",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+        "currentLocation": "Zum Roten Drachen",
+        "identity": {
+          "worldPersonId": "person--roter-drache--robyn"
+        },
+        "genealogy": {
+          "worldPersonId": "person--roter-drache--robyn",
+          "sex": "male",
+          "sources": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Robyn",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Robyn"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Brauergeselle der Penderyn"
+            },
+            {
+              "label": "Herkunft",
+              "value": "Mathragon"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/robyn-portraet-v1.webp",
+            "biographyTitle": "Brauergeselle der Penderyn",
+            "biographyText": "<p>Robyns Familie hält in Mathragon eine kleine Schankstube. Hier lernt er Produktion, Lagerung und Qualitätsprüfung, damit er den Familienbetrieb später mit Penderyn-Siegel führen kann. Der Lärm seiner Heimat fehlt ihm im Brauhaus.</p>",
+            "documentsTitle": "Arbeitsort",
+            "documents": [
+              {
+                "title": "Zum Roten Drachen",
+                "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "roter-drache-robyn",
+    "name": "Robyn",
+    "title": "Brauergeselle der Penderyn",
+    "role": "Brauergeselle der Penderyn",
+    "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/robyn-portraet-v1.webp",
+    "bio": "Robyns Familie hält in Mathragon eine kleine Schankstube. Hier lernt er Produktion, Lagerung und Qualitätsprüfung, damit er den Familienbetrieb später mit Penderyn-Siegel führen kann. Der Lärm seiner Heimat fehlt ihm im Brauhaus.",
+    "gender": "male",
+    "fraktion": "Penderyn Destillerie & Brauereigilde",
+    "origin": "Mathragon",
+    "archived": false,
+    "status": "active",
+    "relevance": "minor",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+    "currentLocation": "Zum Roten Drachen",
+    "identity": {
+      "worldPersonId": "person--roter-drache--robyn"
+    },
+    "genealogy": {
+      "worldPersonId": "person--roter-drache--robyn",
+      "sex": "male",
+      "sources": [],
+      "status": "",
+      "birth": "",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "",
+      "portraitPlaceholder": "",
+      "tags": [],
+      "relationships": {
+        "parents": [],
+        "partners": [],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Robyn",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Robyn"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Brauergeselle der Penderyn"
+        },
+        {
+          "label": "Herkunft",
+          "value": "Mathragon"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/robyn-portraet-v1.webp",
+        "biographyTitle": "Brauergeselle der Penderyn",
+        "biographyText": "<p>Robyns Familie hält in Mathragon eine kleine Schankstube. Hier lernt er Produktion, Lagerung und Qualitätsprüfung, damit er den Familienbetrieb später mit Penderyn-Siegel führen kann. Der Lärm seiner Heimat fehlt ihm im Brauhaus.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Zum Roten Drachen",
+            "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+          }
+        ]
+      }
+    },
+    "aliases": []
+  }
+}

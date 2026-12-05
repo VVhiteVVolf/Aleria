@@ -1,0 +1,7 @@
+:root {
+  --aleria-layout-gutter: clamp(1rem, 2vw, 3rem);
+  --aleria-reading-width: 76ch;
+  --aleria-record-width: 105rem;
+  --aleria-directory-width: 138rem;
+  --aleria-workspace-width: 176rem;
+}

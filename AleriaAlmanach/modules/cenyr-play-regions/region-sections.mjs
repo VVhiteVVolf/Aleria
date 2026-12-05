@@ -11,7 +11,7 @@ const gwendolynsUfer = [...celtigernsWacht, 'Gwendolyns Ufer'];
 export const ARTUS_STREBEN_PATH = Object.freeze([...celtigernsWacht, 'Artus Streben']);
 const rhonwensTraenen = [...celtigernsWacht, 'Rhonwens Tränen'];
 const tanwensFlamme = [...vortigernsRuh, 'Tanwens Flamme'];
-const uthersAufstieg = [...vortigernsRuh, 'Uthers Aufstieg'];
+export const UTHERS_AUFSTIEG_PATH = Object.freeze([...vortigernsRuh, 'Uthers Aufstieg']);
 
 const territories = [
   { path: cenyr, icon: `${regionArt}/koenigreich-cenyr.png` },
@@ -21,7 +21,7 @@ const territories = [
   { path: rhonwensTraenen, icon: `${regionArt}/rhonwens-traenen.png` },
   { path: vortigernsRuh, icon: `${regionArt}/vortigerns-ruh.png` },
   { path: tanwensFlamme, icon: `${crownArt}/Tanwens Flamme.png` },
-  { path: uthersAufstieg, icon: `${crownArt}/Uthers Aufstieg.png` }
+  { path: UTHERS_AUFSTIEG_PATH, icon: `${crownArt}/Uthers Aufstieg.png` }
 ];
 
 const panorama = (place, version) => `./assets/cenyr-play-regions/${place}/scenes/aussenansicht-v${version}.webp`;
@@ -51,7 +51,7 @@ const capitals = [
     description: 'Kronstadt des Hauses Pendrag.'
   },
   {
-    id: 'calon', name: 'Calon', territory: uthersAufstieg,
+    id: 'calon', name: 'Calon', territory: UTHERS_AUFSTIEG_PATH,
     placeCrest: `${crownArt}/Calon.png`,
     previewImage: panorama('castell-ceirwyn', 2),
     description: 'Stadt und Sitz des Hauses Ceirwyn.'

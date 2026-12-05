@@ -10,6 +10,14 @@ function containsLocalFamilyRecords(serialized) {
   return Boolean(serialized) && !/^(?:\[\s*\]|\{\s*\})$/.test(serialized.trim());
 }
 
+export function hasSavedFamilyRecords(storage = globalThis.localStorage) {
+  try {
+    return containsLocalFamilyRecords(storage?.getItem(SAVED_FAMILIES_KEY));
+  } catch {
+    return false;
+  }
+}
+
 export function hasLocalFamilyWork(storage = globalThis.localStorage) {
   return Boolean(storage?.getItem(STORAGE_KEY))
     || [SAVED_FAMILIES_KEY, DRAFTS_STORAGE_KEY].some(key => containsLocalFamilyRecords(storage?.getItem(key)));

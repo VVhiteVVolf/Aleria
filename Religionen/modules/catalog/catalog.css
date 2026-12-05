@@ -38,6 +38,11 @@
 .faith-card-action { display: flex; justify-content: center; align-items: center; gap: 18px; width: 100%; margin-top: auto; padding-top: 20px; color: var(--faith-gold); font-size: 11px; }
 .faith-card-action > span { font-size: 17px; line-height: 1; }
 .pantheon-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+@media screen and (min-width: 100rem) {
+  .faith-grid:not(.pantheon-grid) {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
+  }
+}
 .pantheon-grid .faith-card:first-child { background: linear-gradient(130deg, #fff9e6b3, #dfc47b20); border-top: 3px solid var(--faith-gold); }
 .pantheon-grid .faith-card:last-child { background: linear-gradient(130deg, #f7eee2a3, #9c3d3320); border-top: 3px solid var(--faith-rust); }
 .pantheon-grid .faith-card-link { display: grid; grid-template-columns: 105px minmax(0, 1fr); gap: 18px; text-align: left; padding: 23px 20px; }

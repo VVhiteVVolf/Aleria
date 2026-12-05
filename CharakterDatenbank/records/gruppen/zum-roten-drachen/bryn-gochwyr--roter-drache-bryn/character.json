@@ -1,0 +1,206 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--roter-drache-bryn",
+  "slug": "bryn-gochwyr",
+  "identity": {
+    "name": "Bryn Gochwyr",
+    "aliases": [],
+    "worldPersonId": "person--roter-drache--bryn"
+  },
+  "classification": {
+    "primary": {
+      "kind": "group",
+      "id": "zum-roten-drachen",
+      "label": "Zum Roten Drachen",
+      "source": "archive-tab"
+    },
+    "familyStatus": "pending",
+    "families": [],
+    "familyAlternatives": [],
+    "groups": [
+      {
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      }
+    ],
+    "places": [],
+    "legacy": {
+      "tabs": [
+        "Zum Roten Drachen"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "roter-drache-bryn",
+      "documentIds": [
+        "roter-drache-bryn"
+      ],
+      "documents": [
+        {
+          "documentId": "roter-drache-bryn",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/bryn.json",
+    "sourceExportedAt": "2026-12-05T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "roter-drache-bryn"
+    ],
+    "contentHash": "0056598a21ba1fe1caab970ab58f208b1fe825d0c18e5e36d912cbcb217c30c4"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "roter-drache"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "roter-drache-bryn",
+        "name": "Bryn Gochwyr",
+        "title": "Brauergeselle",
+        "role": "Brauergeselle",
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/bryn-portraet-v1.webp",
+        "bio": "Egans ältester Sohn arbeitet im Brau- und Destillierhaus unter Mael Ynllym. Er lernt Herstellung, Lagerung und Qualitätsprüfung, damit die Familie den Betrieb später aus eigener Kraft weiterführen kann.",
+        "gender": "male",
+        "fraktion": "Zum Roten Drachen",
+        "age": 32,
+        "birth": "1708",
+        "archived": false,
+        "status": "active",
+        "relevance": "minor",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+        "currentLocation": "Zum Roten Drachen",
+        "identity": {
+          "worldPersonId": "person--roter-drache--bryn"
+        },
+        "genealogy": {
+          "worldPersonId": "person--roter-drache--bryn",
+          "sex": "male",
+          "birth": "1708",
+          "sources": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Bryn Gochwyr",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Bryn Gochwyr"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "32 Jahre"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Brauergeselle"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/bryn-portraet-v1.webp",
+            "biographyTitle": "Brauergeselle",
+            "biographyText": "<p>Egans ältester Sohn arbeitet im Brau- und Destillierhaus unter Mael Ynllym. Er lernt Herstellung, Lagerung und Qualitätsprüfung, damit die Familie den Betrieb später aus eigener Kraft weiterführen kann.</p><p>Rhiannons Ehemann und Aluns Vater.</p>",
+            "documentsTitle": "Arbeitsort",
+            "documents": [
+              {
+                "title": "Zum Roten Drachen",
+                "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "roter-drache-bryn",
+    "name": "Bryn Gochwyr",
+    "title": "Brauergeselle",
+    "role": "Brauergeselle",
+    "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/bryn-portraet-v1.webp",
+    "bio": "Egans ältester Sohn arbeitet im Brau- und Destillierhaus unter Mael Ynllym. Er lernt Herstellung, Lagerung und Qualitätsprüfung, damit die Familie den Betrieb später aus eigener Kraft weiterführen kann.",
+    "gender": "male",
+    "fraktion": "Zum Roten Drachen",
+    "age": 32,
+    "birth": "1708",
+    "archived": false,
+    "status": "active",
+    "relevance": "minor",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+    "currentLocation": "Zum Roten Drachen",
+    "identity": {
+      "worldPersonId": "person--roter-drache--bryn"
+    },
+    "genealogy": {
+      "worldPersonId": "person--roter-drache--bryn",
+      "sex": "male",
+      "birth": "1708",
+      "sources": [],
+      "status": "",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "",
+      "portraitPlaceholder": "",
+      "tags": [],
+      "relationships": {
+        "parents": [],
+        "partners": [],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Bryn Gochwyr",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Bryn Gochwyr"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "32 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Brauergeselle"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/bryn-portraet-v1.webp",
+        "biographyTitle": "Brauergeselle",
+        "biographyText": "<p>Egans ältester Sohn arbeitet im Brau- und Destillierhaus unter Mael Ynllym. Er lernt Herstellung, Lagerung und Qualitätsprüfung, damit die Familie den Betrieb später aus eigener Kraft weiterführen kann.</p><p>Rhiannons Ehemann und Aluns Vater.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Zum Roten Drachen",
+            "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+          }
+        ]
+      }
+    },
+    "aliases": []
+  }
+}

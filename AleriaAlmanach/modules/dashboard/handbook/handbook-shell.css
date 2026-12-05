@@ -26,6 +26,8 @@
 }
 
 .almanach-app[data-almanach-design="handbook"] {
+  --almanach-layout-inset: 0px;
+  --almanach-layout-limit: var(--aleria-record-width, 105rem);
   --almanach-paper: #f1e4c9;
   --almanach-background: #d9c7a3;
   --almanach-ink: var(--handbook-ink);
@@ -167,8 +169,6 @@
 }
 
 [data-almanach-design="handbook"] .page-layout {
-  max-width: 105rem;
-  width: 100%;
   background: var(--handbook-cover);
 }
 
@@ -317,12 +317,11 @@
 }
 
 @media (min-width: 112rem) {
-  [data-almanach-design="handbook"]
-    .gallery-tabs:has(.gallery-tab-btn[data-tab="Alle"][aria-current="page"]) + .page-layout {
+  .almanach-app[data-almanach-design="handbook"] {
+    --almanach-layout-inset: clamp(2rem, 4vw, 7rem);
+    --almanach-layout-limit: var(--aleria-workspace-width, 176rem);
     --handbook-register-width: clamp(13rem, 10vw, 17rem);
     --handbook-margin-width: clamp(17rem, 13vw, 22rem);
-    width: calc(100% - clamp(2rem, 4vw, 7rem));
-    max-width: 176rem;
   }
 }
 

@@ -1,3 +1,5 @@
+@import url('../shared/layout/responsive-widths.css');
+
 :root {
   --page-bg: #c8ad76;
   --parchment: #ead9b3;
@@ -559,6 +561,26 @@ img {
   background: rgba(255, 248, 226, 0.66);
   color: var(--accent-dark);
   font-size: 0.86rem;
+}
+
+@media screen and (min-width: 100rem) {
+  .site {
+    width: min(calc(100% - var(--aleria-layout-gutter) * 2), var(--aleria-directory-width));
+  }
+
+  .intro-copy,
+  .hero-welcome p,
+  .media-card p {
+    max-inline-size: var(--aleria-reading-width);
+  }
+
+  .intro-panel {
+    grid-template-columns: minmax(0, 1fr) minmax(18.75rem, 23rem);
+  }
+
+  .portal-box.wide:has(> .media-card) {
+    grid-column: auto;
+  }
 }
 
 @media (max-width: 1180px) {

@@ -1,0 +1,68 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-05T00:00:00.000Z",
+  "assignedTab": "Zum Roten Drachen",
+  "sourcePath": "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/dafydd.json",
+  "character": {
+    "id": "roter-drache-dafydd",
+    "name": "Dafydd Gochwyr",
+    "title": "Kind der Wirtsfamilie",
+    "role": "Kind der Wirtsfamilie",
+    "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/dafydd-portraet-v1.webp",
+    "bio": "Dafydd wird im Haus „Bubi“ gerufen. Wenn Caradog vorbeikommt, fragt er ihn am liebsten nach Schwert und Rüstung.",
+    "gender": "male",
+    "fraktion": "Zum Roten Drachen",
+    "age": 3,
+    "birth": "1737",
+    "aliases": [
+      "Bubi"
+    ],
+    "archived": false,
+    "status": "active",
+    "relevance": "minor",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+    "currentLocation": "Zum Roten Drachen",
+    "identity": {
+      "worldPersonId": "person--roter-drache--dafydd"
+    },
+    "genealogy": {
+      "worldPersonId": "person--roter-drache--dafydd",
+      "sex": "male",
+      "birth": "1737",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Dafydd Gochwyr",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Dafydd Gochwyr"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "3 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Kind der Wirtsfamilie"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/dafydd-portraet-v1.webp",
+        "biographyTitle": "Kind der Wirtsfamilie",
+        "biographyText": "<p>Dafydd wird im Haus „Bubi“ gerufen. Wenn Caradog vorbeikommt, fragt er ihn am liebsten nach Schwert und Rüstung.</p><p>Sohn von Cadfan und Catrin.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Zum Roten Drachen",
+            "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+          }
+        ]
+      }
+    }
+  }
+}

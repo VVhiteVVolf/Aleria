@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <title>Taverne „Zum Kupferkrug“ – Markt & Angebot</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="shared/layout/responsive-widths.css">
 
   <style>
     :root{
@@ -119,6 +120,12 @@
     details.scene{border:1px dashed #c9c2b4;border-radius:8px;padding:10px;background:#fff}
     details.scene summary{cursor:pointer;font-weight:700;color:var(--accent)}
     details.scene .scene-body{margin-top:10px;background:#fbf7ef;border:1px solid #e8e0d0;border-radius:8px;padding:12px;font-family:Georgia,"Times New Roman",serif}
+
+    @media screen and (min-width: 100rem){
+      :root{--maxw:var(--aleria-record-width)}
+      .split{grid-template-columns:minmax(0,1fr) clamp(22rem,24vw,28rem)}
+      .wrap{padding-inline:var(--aleria-layout-gutter)}
+    }
 
     @media (max-width: 980px){
       .split{grid-template-columns:1fr}

@@ -18,6 +18,7 @@ import { createPersonBiographyDialog } from '../modules/person-biography/person-
 import { PERSON_BIOGRAPHY_EXTENSION_ID, createRemovedPersonBiographyModule } from '../modules/person-biography/person-biography-model.js';
 import { assertUsablePortraitSource } from '../modules/person-portrait/person-portrait-source.js';
 import { createRelationshipMatrixDialog } from '../modules/relationship-matrix/relationship-matrix-dialog.js';
+import { getMirroredFamilyTarget, resolveMirroredPersonId } from '../modules/relationship-matrix/relationship-matrix-family-link.js';
 import { exportChartAsPng } from '../services/chart-png-export.js';
 import { downloadFamilyBundle } from '../services/family-bundle-export.js';
 import { importFamilyBundle } from '../services/family-bundle-import.js';
@@ -91,6 +92,7 @@ export function createAppController({
   listLocalDrafts = null,
   familyLibrary = null,
   resolveFamilyLink = null,
+  loadLinkedFamilyRecord = null,
   resolveHouse = null,
   workspaceMode = WORKSPACE_MODE.view,
   requestEditOnInit = false,
@@ -197,7 +199,19 @@ export function createAppController({
       toast('Clanbeschreibung wurde entfernt.');
     }
   });
-  const relationshipMatrixDialog = createRelationshipMatrixDialog(documentRef);
+  const relationshipMatrixDialog = createRelationshipMatrixDialog(documentRef, {
+    openLinkedFamily: loadLinkedFamilyRecord && (async ({ family, partnership, personId, isCurrent }) => {
+      const target = getMirroredFamilyTarget(partnership, family.document.id);
+      if (!target) return;
+      await navigateToFamily(target, 'Die verknüpfte Person ist in der anderen Familienakte derzeit nicht verfügbar.', {
+        isCurrent,
+        async resolvePersonId(familyId) {
+          const record = await loadLinkedFamilyRecord(familyId);
+          return resolveMirroredPersonId({ family, partnership, personId, targetFamily: record?.family });
+        }
+      });
+    })
+  });
 
   function emptyChartMessage() {
     return isEditing
@@ -222,22 +236,25 @@ export function createAppController({
   }
 
   let familyNavigationRequest = 0;
-  async function navigateToFamily(link, missingMessage) {
+  async function navigateToFamily(link, missingMessage, { resolvePersonId, isCurrent = () => true } = {}) {
     const request = ++familyNavigationRequest;
     try {
       const familyId = await resolveLink(link);
-      if (request !== familyNavigationRequest) return;
-      if (!familyId) {
+      if (request !== familyNavigationRequest || !isCurrent()) return;
+      const personId = familyId && resolvePersonId ? await resolvePersonId(familyId) : '';
+      if (request !== familyNavigationRequest || !isCurrent()) return;
+      if (!familyId || (resolvePersonId && !personId)) {
         toast(missingMessage, { error: true });
         return;
       }
       const target = new URL(runtime.location.href);
       if (familyId !== graph.family.document.id) target.searchParams.delete('person');
+      if (personId) target.searchParams.set('person', personId);
       target.searchParams.set('family', familyId);
       target.searchParams.set('mode', workspaceMode);
       runtime.location.assign(target.href);
     } catch {
-      if (request === familyNavigationRequest) toast(missingMessage, { error: true });
+      if (request === familyNavigationRequest && isCurrent()) toast(missingMessage, { error: true });
     }
   }
 
@@ -879,8 +896,17 @@ export function createAppController({
         portraitActionLabel: isEditing ? 'Personenaktionen öffnen' : 'Biografie öffnen',
         options: { resolveHouse: resolveRegisteredHouse, entryFocus },
         runtime,
-        onPersonClick({ personId, partnershipId }) {
-          if (!isEditing) return relationshipMatrixDialog.open(store.getState().family, personId, partnershipId);
+        onPersonClick({ personId, partnershipId, event }) {
+          if (!isEditing) {
+            const currentFamily = store.getState().family;
+            const opener = event?.target?.closest?.('button');
+            return relationshipMatrixDialog.open(currentFamily, personId, partnershipId, {
+              restoreFocus() {
+                if (opener?.isConnected) opener.focus({ preventScroll: true });
+                else if (currentFamily.document.id === store.getState().family.document.id) chartSession?.locate(personId);
+              }
+            });
+          }
           store.selectPerson(personId);
           return openRelationActions(personId, partnershipId);
         },

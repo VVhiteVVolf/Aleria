@@ -1,0 +1,65 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-05T00:00:00.000Z",
+  "assignedTab": "Zum Roten Drachen",
+  "sourcePath": "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/bryn.json",
+  "character": {
+    "id": "roter-drache-bryn",
+    "name": "Bryn Gochwyr",
+    "title": "Brauergeselle",
+    "role": "Brauergeselle",
+    "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/bryn-portraet-v1.webp",
+    "bio": "Egans ältester Sohn arbeitet im Brau- und Destillierhaus unter Mael Ynllym. Er lernt Herstellung, Lagerung und Qualitätsprüfung, damit die Familie den Betrieb später aus eigener Kraft weiterführen kann.",
+    "gender": "male",
+    "fraktion": "Zum Roten Drachen",
+    "age": 32,
+    "birth": "1708",
+    "archived": false,
+    "status": "active",
+    "relevance": "minor",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+    "currentLocation": "Zum Roten Drachen",
+    "identity": {
+      "worldPersonId": "person--roter-drache--bryn"
+    },
+    "genealogy": {
+      "worldPersonId": "person--roter-drache--bryn",
+      "sex": "male",
+      "birth": "1708",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Bryn Gochwyr",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Bryn Gochwyr"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "32 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Brauergeselle"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/bryn-portraet-v1.webp",
+        "biographyTitle": "Brauergeselle",
+        "biographyText": "<p>Egans ältester Sohn arbeitet im Brau- und Destillierhaus unter Mael Ynllym. Er lernt Herstellung, Lagerung und Qualitätsprüfung, damit die Familie den Betrieb später aus eigener Kraft weiterführen kann.</p><p>Rhiannons Ehemann und Aluns Vater.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Zum Roten Drachen",
+            "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+          }
+        ]
+      }
+    }
+  }
+}

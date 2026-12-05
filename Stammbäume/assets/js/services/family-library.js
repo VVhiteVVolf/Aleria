@@ -1,6 +1,6 @@
 import {
-  FAMILY_REGISTRY,
   getRegisteredFamily,
+  listRegisteredFamilyRecords,
   RETIRED_FAMILY_IDS
 } from '../modules/family-registry/project-registry-source.js';
 import { normalizeFamily } from '../domain/family-schema.js';
@@ -26,15 +26,11 @@ export function parseFolderPath(value) {
 
 export function listFamilyRecords(storage = globalThis.localStorage) {
   const retiredIds = new Set(RETIRED_FAMILY_IDS);
-  const byId = new Map(FAMILY_REGISTRY.map(record => [record.id, { ...record, source: 'registry' }]));
-  loadSavedFamilyRecords(storage).forEach(record => {
-    if (retiredIds.has(record.id)) return;
-    const registered = getRegisteredFamily(record.id);
-    byId.set(record.id, resolveFamilyRecord(registered, record));
-  });
-  return [...byId.values()]
-    .filter(record => record.listing !== 'linked-only')
-    .sort((first, second) => first.title.localeCompare(second.title, 'de'));
+  const overrides = new Map();
+  for (const record of loadSavedFamilyRecords(storage)) {
+    if (!retiredIds.has(record.id)) overrides.set(record.id, resolveFamilyRecord(getRegisteredFamily(record.id), record));
+  }
+  return listRegisteredFamilyRecords(overrides);
 }
 
 export function loadFamilyById(familyId, storage = globalThis.localStorage) {

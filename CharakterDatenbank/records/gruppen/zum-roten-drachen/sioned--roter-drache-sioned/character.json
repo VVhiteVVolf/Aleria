@@ -1,0 +1,193 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--roter-drache-sioned",
+  "slug": "sioned",
+  "identity": {
+    "name": "Sioned",
+    "aliases": [],
+    "worldPersonId": "person--roter-drache--sioned"
+  },
+  "classification": {
+    "primary": {
+      "kind": "group",
+      "id": "zum-roten-drachen",
+      "label": "Zum Roten Drachen",
+      "source": "archive-tab"
+    },
+    "familyStatus": "pending",
+    "families": [],
+    "familyAlternatives": [],
+    "groups": [
+      {
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      }
+    ],
+    "places": [],
+    "legacy": {
+      "tabs": [
+        "Zum Roten Drachen"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "roter-drache-sioned",
+      "documentIds": [
+        "roter-drache-sioned"
+      ],
+      "documents": [
+        {
+          "documentId": "roter-drache-sioned",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/sioned.json",
+    "sourceExportedAt": "2026-12-05T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "roter-drache-sioned"
+    ],
+    "contentHash": "d7fdb7c8fb1c035b8a8de713411ae87e12e555ec0d34170a9d795d4a5e126807"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "roter-drache"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "roter-drache-sioned",
+        "name": "Sioned",
+        "title": "Zimmer- und Wäschedienst",
+        "role": "Zimmer- und Wäschedienst",
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/sioned-portraet-v1.webp",
+        "bio": "Sioned bezieht unter Eiras Aufsicht die Betten, bringt Waschwasser und legt trockenes Leinen bereit. Klemmende Riegel oder nasse Matratzen meldet sie beim ersten Rundgang.",
+        "gender": "female",
+        "fraktion": "Zum Roten Drachen",
+        "archived": false,
+        "status": "active",
+        "relevance": "minor",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+        "currentLocation": "Zum Roten Drachen",
+        "identity": {
+          "worldPersonId": "person--roter-drache--sioned"
+        },
+        "genealogy": {
+          "worldPersonId": "person--roter-drache--sioned",
+          "sex": "female",
+          "sources": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Sioned",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Sioned"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Zimmer- und Wäschedienst"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/sioned-portraet-v1.webp",
+            "biographyTitle": "Zimmer- und Wäschedienst",
+            "biographyText": "<p>Sioned bezieht unter Eiras Aufsicht die Betten, bringt Waschwasser und legt trockenes Leinen bereit. Klemmende Riegel oder nasse Matratzen meldet sie beim ersten Rundgang.</p>",
+            "documentsTitle": "Arbeitsort",
+            "documents": [
+              {
+                "title": "Zum Roten Drachen",
+                "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "roter-drache-sioned",
+    "name": "Sioned",
+    "title": "Zimmer- und Wäschedienst",
+    "role": "Zimmer- und Wäschedienst",
+    "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/sioned-portraet-v1.webp",
+    "bio": "Sioned bezieht unter Eiras Aufsicht die Betten, bringt Waschwasser und legt trockenes Leinen bereit. Klemmende Riegel oder nasse Matratzen meldet sie beim ersten Rundgang.",
+    "gender": "female",
+    "fraktion": "Zum Roten Drachen",
+    "archived": false,
+    "status": "active",
+    "relevance": "minor",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+    "currentLocation": "Zum Roten Drachen",
+    "identity": {
+      "worldPersonId": "person--roter-drache--sioned"
+    },
+    "genealogy": {
+      "worldPersonId": "person--roter-drache--sioned",
+      "sex": "female",
+      "sources": [],
+      "status": "",
+      "birth": "",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "",
+      "portraitPlaceholder": "",
+      "tags": [],
+      "relationships": {
+        "parents": [],
+        "partners": [],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Sioned",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Sioned"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Zimmer- und Wäschedienst"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/sioned-portraet-v1.webp",
+        "biographyTitle": "Zimmer- und Wäschedienst",
+        "biographyText": "<p>Sioned bezieht unter Eiras Aufsicht die Betten, bringt Waschwasser und legt trockenes Leinen bereit. Klemmende Riegel oder nasse Matratzen meldet sie beim ersten Rundgang.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Zum Roten Drachen",
+            "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+          }
+        ]
+      }
+    },
+    "aliases": []
+  }
+}

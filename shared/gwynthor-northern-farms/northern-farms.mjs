@@ -1,4 +1,5 @@
 export const NORTHERN_FARMS_MAP = 'cenyr-celtigerns-wacht-llamrais-ankunft-gwynthor-bannkreis';
+export const NORTHERN_FARMS_PARENT_PLACE = Object.freeze({ type: 'Ort', name: 'Gwynthor', slug: 'gwynthor' });
 
 const farms = [
   {

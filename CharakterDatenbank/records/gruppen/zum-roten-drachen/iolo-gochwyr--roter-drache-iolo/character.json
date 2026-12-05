@@ -1,0 +1,206 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--roter-drache-iolo",
+  "slug": "iolo-gochwyr",
+  "identity": {
+    "name": "Iolo Gochwyr",
+    "aliases": [],
+    "worldPersonId": "person--roter-drache--iolo"
+  },
+  "classification": {
+    "primary": {
+      "kind": "group",
+      "id": "zum-roten-drachen",
+      "label": "Zum Roten Drachen",
+      "source": "archive-tab"
+    },
+    "familyStatus": "pending",
+    "families": [],
+    "familyAlternatives": [],
+    "groups": [
+      {
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      }
+    ],
+    "places": [],
+    "legacy": {
+      "tabs": [
+        "Zum Roten Drachen"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "roter-drache-iolo",
+      "documentIds": [
+        "roter-drache-iolo"
+      ],
+      "documents": [
+        {
+          "documentId": "roter-drache-iolo",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/iolo.json",
+    "sourceExportedAt": "2026-12-05T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "roter-drache-iolo"
+    ],
+    "contentHash": "b4c013e2a5b0ed7df04e5d8f1c3ad9f070fc1a4eede1c4251a550eda1cafd290"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "roter-drache"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "roter-drache-iolo",
+        "name": "Iolo Gochwyr",
+        "title": "Stallknecht",
+        "role": "Stallknecht",
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/iolo-portraet-v1.webp",
+        "bio": "Iolo füttert und versorgt die Pferde, reinigt die Boxen und spannt die Gespanne an. Bei Fuhrten oder Reparaturen hilft er seinem Vater im Hof und in der Werkstatt.",
+        "gender": "male",
+        "fraktion": "Zum Roten Drachen",
+        "age": 22,
+        "birth": "1718",
+        "archived": false,
+        "status": "active",
+        "relevance": "minor",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+        "currentLocation": "Zum Roten Drachen",
+        "identity": {
+          "worldPersonId": "person--roter-drache--iolo"
+        },
+        "genealogy": {
+          "worldPersonId": "person--roter-drache--iolo",
+          "sex": "male",
+          "birth": "1718",
+          "sources": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Iolo Gochwyr",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Iolo Gochwyr"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "22 Jahre"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Stallknecht"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/iolo-portraet-v1.webp",
+            "biographyTitle": "Stallknecht",
+            "biographyText": "<p>Iolo füttert und versorgt die Pferde, reinigt die Boxen und spannt die Gespanne an. Bei Fuhrten oder Reparaturen hilft er seinem Vater im Hof und in der Werkstatt.</p><p>Owains Sohn und Nias Bruder.</p>",
+            "documentsTitle": "Arbeitsort",
+            "documents": [
+              {
+                "title": "Zum Roten Drachen",
+                "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "roter-drache-iolo",
+    "name": "Iolo Gochwyr",
+    "title": "Stallknecht",
+    "role": "Stallknecht",
+    "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/iolo-portraet-v1.webp",
+    "bio": "Iolo füttert und versorgt die Pferde, reinigt die Boxen und spannt die Gespanne an. Bei Fuhrten oder Reparaturen hilft er seinem Vater im Hof und in der Werkstatt.",
+    "gender": "male",
+    "fraktion": "Zum Roten Drachen",
+    "age": 22,
+    "birth": "1718",
+    "archived": false,
+    "status": "active",
+    "relevance": "minor",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+    "currentLocation": "Zum Roten Drachen",
+    "identity": {
+      "worldPersonId": "person--roter-drache--iolo"
+    },
+    "genealogy": {
+      "worldPersonId": "person--roter-drache--iolo",
+      "sex": "male",
+      "birth": "1718",
+      "sources": [],
+      "status": "",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "",
+      "portraitPlaceholder": "",
+      "tags": [],
+      "relationships": {
+        "parents": [],
+        "partners": [],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Iolo Gochwyr",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Iolo Gochwyr"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "22 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Stallknecht"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/iolo-portraet-v1.webp",
+        "biographyTitle": "Stallknecht",
+        "biographyText": "<p>Iolo füttert und versorgt die Pferde, reinigt die Boxen und spannt die Gespanne an. Bei Fuhrten oder Reparaturen hilft er seinem Vater im Hof und in der Werkstatt.</p><p>Owains Sohn und Nias Bruder.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Zum Roten Drachen",
+            "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+          }
+        ]
+      }
+    },
+    "aliases": []
+  }
+}

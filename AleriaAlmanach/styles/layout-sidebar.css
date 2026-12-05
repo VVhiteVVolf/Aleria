@@ -7,8 +7,8 @@
     margin: 0 auto;
     gap: 0;
     /* Fill wide windows while retaining a small parchment border. */
-    width: calc(100% - clamp(0px, 3vw - 33px, 96px));
-    max-width: 200rem;
+    width: calc(100% - var(--almanach-layout-inset, clamp(0px, 3vw - 33px, 96px)));
+    max-width: var(--almanach-layout-limit, 200rem);
     background: var(--almanach-paper);
   }
 

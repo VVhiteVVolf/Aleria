@@ -2,7 +2,7 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   grid-template-rows: auto auto auto auto minmax(0, 1fr) auto;
-  width: min(100%, 120rem);
+  width: min(100%, var(--family-workspace-width, 120rem));
   min-height: 100vh;
   min-height: 100dvh;
   margin: 0 auto;
@@ -242,7 +242,7 @@ html:not([data-family-embed]) #family-app[data-workspace-mode="view"] .app-heade
 
 .workspace {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 22rem;
+  grid-template-columns: minmax(0, 1fr) clamp(22rem, 13vw, 28rem);
   min-height: 0;
 }
 
@@ -264,7 +264,7 @@ html:not([data-family-embed]) #family-app[data-workspace-mode="view"] .app-heade
 
 .chart-heading-row {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(10rem, 18rem) auto;
+  grid-template-columns: minmax(0, 1fr) minmax(10rem, clamp(18rem, 14vw, 27rem)) auto;
   align-items: center;
   gap: 0.55rem 0.85rem;
   padding: 0 0 0.75rem;

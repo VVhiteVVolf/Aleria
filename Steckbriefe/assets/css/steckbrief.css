@@ -1,3 +1,5 @@
+@import url('../../../shared/layout/responsive-widths.css');
+
 :root {
   --paper: #f7edd1;
   --paper-2: #ebd6a8;
@@ -698,6 +700,12 @@ a {
 .page-shell {
   width: min(1120px, calc(100% - 32px));
   margin: 24px auto 40px;
+}
+
+@media screen and (min-width: 100rem) {
+  .page-shell {
+    width: min(calc(100% - var(--aleria-layout-gutter) * 2), var(--aleria-record-width));
+  }
 }
 
 .profile-hero,

@@ -1,3 +1,5 @@
+@import url('../../../shared/layout/responsive-widths.css');
+
 .events-page {
   --events-paper: #f3edde;
   --events-light: #fcf8ef;
@@ -75,6 +77,12 @@
 .events-footer p { flex: 1; font-size: 14px; }
 .events-footer small { display: block; color: var(--events-muted); font-size: 10px; }
 .events-footer a { font-size: 12px; }
+@media screen and (min-width: 100rem) {
+  .events-page :is(.events-header-inner, .events-book, .events-footer) {
+    width: min(calc(100% - var(--aleria-layout-gutter) * 2), var(--aleria-record-width));
+  }
+}
+
 @media (max-width: 950px) {
   .events-header-inner { width: calc(100% - 40px); }
   .events-book, .events-footer { width: calc(100% - 48px); }

@@ -1,5 +1,4 @@
 .landing-shell {
-  width: min(100% - clamp(1.5rem, 5vw, 5.5rem), 81rem);
   margin: clamp(1.05rem, 3vw, 2.6rem) auto 0;
   padding-bottom: 1.5rem;
 }
@@ -108,6 +107,7 @@
 }
 
 .landing-spotlight-text {
+  max-width: 54ch;
   margin: 0;
   color: var(--handbook-ink);
   font-size: 1rem;
@@ -257,6 +257,42 @@
   justify-content: flex-end;
   padding-top: 1rem;
   border-top: 1px solid var(--handbook-sepia);
+}
+
+@media (min-width: 105rem) {
+  .landing-shell:has(.landing-spotlight:not([hidden])) {
+    display: grid;
+    grid-template-columns: minmax(0, 3.2fr) minmax(17rem, 1fr);
+    column-gap: clamp(1rem, 1.5vw, 2rem);
+  }
+
+  .landing-shell > :is(.landing-content, .landing-footer) {
+    grid-column: 1 / -1;
+  }
+
+  .landing-content + .landing-content {
+    margin-block-start: 0;
+  }
+
+  .landing-hero-text {
+    padding-inline: clamp(2rem, 3vw, 3.7rem);
+  }
+
+  .landing-hero-text h1 {
+    font-size: clamp(4.2rem, 4.7vw, 6.1rem);
+  }
+
+  .landing-spotlight {
+    grid-template-columns: 2rem minmax(0, 1fr);
+    align-content: center;
+    margin-top: 0;
+  }
+
+  .landing-spotlight-next {
+    grid-column: 2;
+    justify-self: start;
+    white-space: normal;
+  }
 }
 
 @media (max-width: 46rem) {

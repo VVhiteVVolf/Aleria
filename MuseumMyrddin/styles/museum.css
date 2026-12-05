@@ -128,7 +128,7 @@ h1 {
 
 main {
   position: relative;
-  max-width: 1320px;
+  max-width: clamp(82.5rem, calc(85vw - 10rem), 122rem);
   margin: 0 auto;
   padding: 2.4rem 1.4rem 5rem;
 }
@@ -230,7 +230,7 @@ main {
 
 .module-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16.25rem), 1fr));
   gap: 1.2rem;
 }
 
@@ -380,7 +380,7 @@ main {
 
 .module-book {
   position: relative;
-  width: min(1120px, 100%);
+  width: min(clamp(70rem, calc(58vw + 5rem), 90rem), 100%);
   min-height: 620px;
   background:
     linear-gradient(90deg, rgba(80,50,20,0.08), transparent 4%, transparent 96%, rgba(80,50,20,0.08)),
@@ -468,6 +468,7 @@ main {
 
 .detail-description {
   margin-top: 1.2rem;
+  max-inline-size: 76ch;
   font-size: 1.12rem;
 }
 
@@ -830,7 +831,7 @@ button:disabled {
 @media (max-width: 820px) {
   .intro-panel,
   .book-spread {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .intro-portrait { width: 112px; }
@@ -844,4 +845,10 @@ button:disabled {
   .comment-entry { max-width: 100%; }
 
   .comment-card { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 30rem) {
+  .book-page { padding: clamp(0.9rem, 5vw, 1.5rem); }
+  .master-comment { grid-template-columns: minmax(0, 1fr); }
+  .master-comment-text { overflow-wrap: anywhere; }
 }

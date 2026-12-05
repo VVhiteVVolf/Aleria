@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="shared/layout/responsive-widths.css">
 <title>BilderPrompting</title>
 <style>
 :root {
@@ -664,6 +665,16 @@ blockquote span[style*="background-color:rgb(255,0,0)"] {
   width: 42px;
   padding: 0;
   font-size: 1.35rem;
+}
+
+@media screen and (min-width: 100rem) {
+  :is(.page-hero, .prompt-toolbar, .prompt-layout) {
+    max-width: var(--aleria-directory-width);
+  }
+
+  .prompt-layout {
+    grid-template-columns: clamp(16.25rem, 15vw, 21rem) minmax(0, 1fr);
+  }
 }
 
 @media (max-width: 960px) {

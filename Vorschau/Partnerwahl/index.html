@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Beziehungen, Hausgründungen und Abzweigungen anhand von Alerias Familienakten planen.">
+  <title>Partnerwahl · Aleria</title>
+  <link rel="icon" href="assets/icons/ehe.webp" type="image/webp">
+  <link rel="stylesheet" href="partnerwahl.css">
+  <link rel="stylesheet" href="house-planning.css">
+  <link rel="stylesheet" href="planning-transfer.css">
+  <link rel="stylesheet" href="trait-panel.css">
+  <link rel="stylesheet" href="family-picker.css">
+  <script type="module" src="bootstrap.mjs"></script>
+</head>
+<body data-matchmaker>
+  <a class="skip-link" href="#workspace">Zur Partnerwahl</a>
+  <header class="masthead">
+    <nav class="page-width masthead-inner" aria-label="Aleria">
+      <a class="wordmark" href="../index.html">Aleria <span>Vorbereitungen</span></a>
+      <a href="../../Stammb%C3%A4ume/register.html">Stammbaumregister ↗</a>
+    </nav>
+  </header>
+  <main class="page-width" id="workspace">
+    <header class="page-heading">
+      <h1>Partnerwahl</h1>
+      <p>Beziehungen und Hauszweige aus den Stammbaumakten planen.</p>
+    </header>
+    <div class="workspace-tabs" role="tablist" aria-label="Arbeitsbereiche" data-role="tabs">
+      <button id="search-tab" type="button" role="tab" aria-selected="true" aria-controls="search-panel" data-action="show-tab" data-tab="search" disabled>Vorschläge</button>
+      <button id="plan-tab" type="button" role="tab" tabindex="-1" aria-selected="false" aria-controls="plan-panel" data-action="show-tab" data-tab="plan" disabled><img class="workspace-tab-icon" src="assets/icons/planung.webp" width="23" height="23" alt="">Planung <span class="tab-count" data-role="plan-count">0</span></button>
+    </div>
+    <p class="workspace-status" data-role="workspace-status" role="status">Familienakten werden geladen …</p>
+    <section id="search-panel" role="tabpanel" aria-labelledby="search-tab" data-role="search-panel" hidden>
+      <section class="relationship-overview" id="relationship-overview" data-role="relationship-overview" aria-labelledby="relationship-overview-title">
+        <header class="category-heading">
+          <h2 id="relationship-overview-title">Beziehungen wählen</h2>
+        </header>
+        <div class="category-grid" data-role="category-grid"></div>
+      </section>
+      <section class="relationship-workspace" id="relationship-workspace" data-role="relationship-workspace" aria-labelledby="category-title" hidden>
+        <div class="category-toolbar">
+          <button type="button" class="category-back" data-action="back-categories" aria-controls="relationship-overview"><span aria-hidden="true">←</span> Alle Beziehungen</button>
+          <nav class="category-switcher" data-role="category-switcher" aria-label="Beziehungsbereiche"></nav>
+        </div>
+        <header class="category-workbench-heading">
+          <img class="category-current-icon" data-role="category-current-icon" width="76" height="76" alt="">
+          <div>
+            <h2 id="category-title" data-role="category-title" tabindex="-1"></h2>
+            <p class="category-description" data-role="category-description"></p>
+          </div>
+        </header>
+        <div class="workspace">
+          <aside class="selection-panel" aria-labelledby="selection-title">
+            <h3 id="selection-title">Ausgangsfigur</h3>
+            <div class="selection-fields">
+              <label for="relationship-select" data-role="relationship-label">Beziehung</label>
+              <select id="relationship-select" data-role="relationship-select" aria-describedby="relationship-help"></select>
+              <p class="relationship-help" id="relationship-help" data-role="relationship-help"></p>
+              <label for="family-picker-trigger">Familie</label>
+              <button id="family-picker-trigger" class="family-picker-trigger" type="button" data-role="family-picker-trigger" data-action="choose-family" aria-haspopup="dialog" aria-controls="family-picker-dialog" aria-labelledby="selected-family-title" aria-describedby="selected-family-place">
+                <span class="family-picker-trigger-copy">
+                  <strong id="selected-family-title" data-family-selection-title>Familie auswählen</strong>
+                  <small id="selected-family-place" data-family-selection-place hidden></small>
+                </span>
+                <span class="family-picker-trigger-arrow" aria-hidden="true">›</span>
+              </button>
+              <label for="subject-select">Person</label>
+              <select id="subject-select" data-role="subject-select" disabled><option value="">Zuerst eine Familie wählen</option></select>
+            </div>
+            <div data-role="subject-card" hidden></div>
+            <details class="trait-panel" data-role="trait-panel" hidden>
+              <summary>Merkmale des Hauses</summary>
+              <div data-role="trait-facts"></div>
+              <form data-role="trait-form">
+                <p class="fine-print">Zusätzliche Merkmale gelten für deine lokale Planung.</p>
+                <label class="trait-filter-field">Merkmale suchen
+                  <input type="search" data-role="trait-filter" autocomplete="off" placeholder="z. B. Handel, Heilkunst oder Erbrecht">
+                </label>
+                <p class="trait-panel-status" data-role="trait-filter-summary" role="status"></p>
+                <p class="trait-panel-no-results" data-role="trait-filter-empty" hidden>Keine Merkmale passen zu dieser Suche.</p>
+                <div class="trait-options" data-role="trait-options"></div>
+                <button type="submit" class="primary-button">Merkmale speichern</button>
+                <p class="fine-print" data-role="trait-status" role="status"></p>
+              </form>
+            </details>
+          </aside>
+          <section class="candidate-panel" aria-labelledby="candidate-title">
+            <div class="panel-heading">
+              <h3 id="candidate-title">Passende Gegenüber</h3>
+              <p data-role="result-count" role="status"></p>
+            </div>
+            <fieldset class="candidate-filters" data-role="filters" disabled>
+              <legend class="visually-hidden">Vorschläge filtern</legend>
+              <label class="candidate-query">Person oder Haus<input type="search" data-role="candidate-query" autocomplete="off" placeholder="Name, Sitz, Titel"></label>
+              <label>Gebiet<select data-role="region-filter"><option value="">Alle Gebiete</option></select></label>
+              <label>Geschlecht<select data-role="sex-filter"><option value="">Alle</option><option value="female">Weiblich</option><option value="male">Männlich</option><option value="other">Weitere / offen</option></select></label>
+              <label data-role="status-filter-field">Familienstand<select data-role="status-filter"><option value="">Alle Angaben</option></select></label>
+            </fieldset>
+            <button class="clear-filters" type="button" data-action="clear-filters" hidden>Filter zurücksetzen</button>
+            <p class="empty-state" data-role="results-empty">Wähle eine Familie und eine Person, um Vorschläge zu sehen.</p>
+            <ol class="candidate-list" data-role="candidate-list" aria-label="Vorschläge nach Passung"></ol>
+            <button class="secondary-button more-button" type="button" data-action="more-results" hidden>Weitere Vorschläge</button>
+          </section>
+        </div>
+      </section>
+    </section>
+    <section class="planning-panel" id="plan-panel" role="tabpanel" aria-labelledby="plan-tab" data-role="plan-panel" hidden>
+      <div class="panel-heading">
+        <h2>Planungsmappe</h2>
+        <p data-role="plan-persistence">Die Planung ist in diesem Browser gespeichert.</p>
+      </div>
+      <div class="plan-transfer-toolbar" role="group" aria-label="Planungsdatei">
+        <button class="secondary-button" type="button" data-action="import-planning"><img src="../../shared/cenyr-administration/assets/icons/import.webp" width="21" height="21" alt="">Importieren</button>
+        <button class="primary-button" type="button" data-action="export-planning"><img src="../../shared/cenyr-administration/assets/icons/export.webp" width="21" height="21" alt="">Exportieren</button>
+      </div>
+      <p class="fine-print" data-role="plan-status" role="status"></p>
+      <section class="relationship-plans" aria-labelledby="relationship-plans-title">
+        <h3 id="relationship-plans-title">Vorgemerkte Beziehungen</h3>
+        <p class="empty-state" data-role="plan-empty">Du hast noch keine Beziehungen vorgemerkt.</p>
+        <ul class="plan-list" data-role="plan-list"></ul>
+      </section>
+      <section class="house-planning" data-role="house-planning" aria-labelledby="house-planning-title"></section>
+    </section>
+  </main>
+  <dialog id="family-picker-dialog" class="family-picker" data-role="family-picker" aria-labelledby="family-picker-title"></dialog>
+  <dialog class="match-dialog" data-role="match-dialog" aria-labelledby="match-title">
+    <header class="match-dialog-header">
+      <h2 id="match-title">Vorschlag prüfen</h2>
+      <button type="button" class="close-button" data-action="close-match" aria-label="Vorschlag schließen">×</button>
+    </header>
+    <div class="match-dialog-content" data-role="match-details"></div>
+    <form class="proposal-form" data-role="proposal-form">
+      <label for="proposal-note">Notiz <span class="fine-print">optional</span></label>
+      <textarea id="proposal-note" name="note" rows="2" maxlength="1200"></textarea>
+      <div class="proposal-actions">
+        <p data-role="proposal-status" role="status"></p>
+        <button type="submit" class="primary-button">Vorschlag vormerken</button>
+      </div>
+    </form>
+  </dialog>
+  <input type="file" accept=".json,application/json" data-role="transfer-file" hidden>
+  <dialog class="match-dialog transfer-dialog" data-role="transfer-dialog" aria-labelledby="transfer-title">
+    <header class="match-dialog-header">
+      <h2 id="transfer-title">Planung importieren</h2>
+      <button type="button" class="close-button" data-action="close-transfer" aria-label="Import schließen">×</button>
+    </header>
+    <form class="transfer-form">
+      <p>Vorhandene Vormerkungen bleiben erhalten. Hausmerkmale werden ergänzt.</p>
+      <dl class="transfer-summary" data-role="transfer-summary"></dl>
+      <p role="status" data-role="transfer-status"></p>
+      <button class="primary-button" type="submit">Planung zusammenführen</button>
+    </form>
+  </dialog>
+  <noscript><p class="page-width">Die Partnerwahl benötigt JavaScript.</p></noscript>
+</body>
+</html>

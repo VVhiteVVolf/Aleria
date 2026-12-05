@@ -33,6 +33,7 @@
     carregdrag: settlementHeraldryPath("Llamreis Ankunft", "Carregdrag"),
     "twr-gwyntstorm": settlementHeraldryPath("Llamreis Ankunft", "Tŵr Gwyntstorm"),
     "twr-rhewgorn": settlementHeraldryPath("Llamreis Ankunft", "Tŵr Rhewgorn"),
+    "twr-traethlan": heraldryPath("houses", "Llamreis Ankunft", "haus-cymrath-o-traethlan"),
 
     "twr-morlan": settlementHeraldryPath("Gwendolyns Ufer", "Twr Morlan"),
     "castell-rhewglyn": settlementHeraldryPath("Gwendolyns Ufer", "Castell Rhewglyn"),
@@ -71,6 +72,7 @@
     Object.freeze({ type: "Königreich", name: "Cenyr", slug: "cenyr" }),
     Object.freeze({ type: "Grafschaft", name: "Celtigerns Wacht", slug: "celtigerns-wacht" })
   ]);
+  const llamreisBarony = Object.freeze({ type: "Baronie", name: "Llamreis Ankunft", slug: "llamreis-ankunft" });
 
   const domains = Object.freeze({
     county: Object.freeze({
@@ -83,11 +85,9 @@
     }),
     arthus: domain("Arthus Streben", "Baronie", domainPage("Baronie Arthus Streben"), "Haus Gwefrydd"),
     gwendolyn: domain("Gwendolyns Ufer", "Baronie", domainPage("Baronie Gwendolyns Ufer"), "Haus Gwyvern"),
-    gafyr: domain("Herrschaft der Gafyr", "Herrschaft", domainPage("Herrschaft der Gafyr"), "Haus Gafyr"),
-    saethwyr: domain("Herrschaft der Saethwyr", "Herrschaft", domainPage("Herrschaft der Saethwyr"), "Haus Saethwyr"),
-    wyrm: domain("Herrschaft der Wyrm", "Herrschaft", domainPage("Herrschaft der Wyrm"), "Haus Wyrm", [
-      { type: "Baronie", name: "Llamreis Ankunft", slug: "llamreis-ankunft" }
-    ]),
+    gafyr: domain("Herrschaft der Gafyr", "Herrschaft", domainPage("Herrschaft der Gafyr"), "Haus Gafyr", [llamreisBarony]),
+    saethwyr: domain("Herrschaft der Saethwyr", "Herrschaft", domainPage("Herrschaft der Saethwyr"), "Haus Saethwyr", [llamreisBarony]),
+    wyrm: domain("Herrschaft der Wyrm", "Herrschaft", domainPage("Herrschaft der Wyrm"), "Haus Wyrm", [llamreisBarony]),
     rhonwen: domain("Rhonwens Tränen", "Herrschaft", domainPage("Herrschaft Rhonwens Tränen"), "Haus Arwydd"),
     camruisge: domain("Camruisge", "Region", domainPage("Insel Camruisge"), "Gwyl Celtigern")
   });
@@ -98,7 +98,7 @@
       dataPath: "Koenigreich_Cenyr/Grafschaft_Celtigerns_Wacht/Baronie_Llamreis_Ankunft/Gwynthors_Bannkreis/Gwynthor/ort.data.js?v=20261106-gwernant-v1",
       hierarchy: [
         ...baseHierarchy,
-        { type: "Baronie", name: "Llamreis Ankunft", slug: "llamreis-ankunft" },
+        llamreisBarony,
         { type: "Bannkreis", name: "Gwynthors Bannkreis", slug: "gwynthors-bannkreis" },
         { type: "Großstadt", name: "Gwynthor", slug: "gwynthor" }
       ]
@@ -135,23 +135,26 @@
       ]
     }),
 
-    define("nyth-conraich", "Nyth Conraich", "Ruine", "county"),
-    define("lycath", "Lycath", "Ruine", "county"),
-    define("conbryn", "Conbryn", "Ruine", "county"),
-    define("conmar", "Conmar", "Ruine", "county"),
-    define("brawneth", "Brawneth", "Ruine", "county"),
-    define("zum-roten-drachen", "Zum roten Drachen", "Taverne", "county"),
-    define("tan-maelfa", "Tan Maelfa", "Abendschilde", "county"),
-    define("twr-dragwyn", "Tŵr Dragwyn", "Arkanum von Avallorn", "county"),
+    defineInLlamreis("nyth-conraich", "Nyth Conraich", "Ruine"),
+    defineInLlamreis("lycath", "Lycath", "Ruine"),
+    defineInLlamreis("conbryn", "Conbryn", "Ruine"),
+    defineInLlamreis("conmar", "Conmar", "Ruine"),
+    defineInLlamreis("brawneth", "Brawneth", "Ruine"),
+    defineInLlamreis("zum-roten-drachen", "Zum roten Drachen", "Taverne"),
+    defineInLlamreis("tan-maelfa", "Tan Maelfa", "Abendschilde"),
+    defineInLlamreis("twr-dragwyn", "Tŵr Dragwyn", "Arkanum von Avallorn"),
     define("lynthor", "Lynthor", "Bewahrer von Avallorn", "county", mappedPlaceOptions("lynthor", "Lynthor", "Bewahrer von Avallorn")),
-    define("fluesterspalt", "Flüsterspalt", "Höhle", "county"),
-    define("wetterspalte", "Wetterspalte", "Höhle", "county"),
-    define("perlentaucherin", "Perlentaucherin", "Schiffswrack", "county"),
-    define("cor-ffynnonfaen", "Côr Ffynnonfaen", "Befestigte Siedlung", "county"),
-    define("mwynfaen", "Mwynfaen", "Bergbausiedlung", "county"),
-    define("carregdrag", "Carregdrag", "Bergbausiedlung", "county"),
-    define("twr-gwyntstorm", "Tŵr Gwyntstorm", "Turm", "county"),
+    defineInLlamreis("fluesterspalt", "Flüsterspalt", "Höhle"),
+    defineInLlamreis("wetterspalte", "Wetterspalte", "Höhle"),
+    defineInLlamreis("perlentaucherin", "Perlentaucherin", "Schiffswrack"),
+    defineInLlamreis("cor-ffynnonfaen", "Côr Ffynnonfaen", "Befestigte Siedlung"),
+    defineInLlamreis("mwynfaen", "Mwynfaen", "Bergbausiedlung"),
+    defineInLlamreis("carregdrag", "Carregdrag", "Bergbausiedlung"),
+    defineInLlamreis("twr-gwyntstorm", "Tŵr Gwyntstorm", "Turm"),
     define("twr-rhewgorn", "Tŵr Rhewgorn", "Turm", "county", mappedPlaceOptions("twr-rhewgorn", "Tŵr Rhewgorn", "Turm")),
+    defineInLlamreis("twr-traethlan", "Tŵr Traethlan", "Turm", {
+      dataPath: "Koenigreich_Cenyr/Grafschaft_Celtigerns_Wacht/Baronie_Llamreis_Ankunft/Twr_Traethlan/ort.data.js?v=20261205-traethlan-v1"
+    }),
 
     define("twr-coedlorn", "Tŵr Coedlorn", "Turm", "arthus"),
     define("llyswynfa", "Llyswynfa", "Siedlung", "arthus"),
@@ -301,6 +304,13 @@
     });
   }
 
+  function defineInLlamreis(id, name, placeType, options = {}) {
+    return define(id, name, placeType, "county", {
+      ...options,
+      hierarchy: [...baseHierarchy, llamreisBarony, { type: placeType, name, slug: id }]
+    });
+  }
+
   function find(nameOrId) {
     const normalized = normalizeId(nameOrId);
     return placesById.get(normalized) || placesByName.get(normalized) || null;
@@ -373,7 +383,7 @@
       dataPath: llamreisMappedDataPath,
       hierarchy: [
         ...baseHierarchy,
-        { type: "Baronie", name: "Llamreis Ankunft", slug: "llamreis-ankunft" },
+        llamreisBarony,
         ...(underWyrm ? [{ type: "Herrschaft", name: "Herrschaft der Wyrm", slug: "herrschaft-der-wyrm" }] : []),
         { type: "Bannkreis", name: `${name} – Bannkreis`, slug: `${id}-bannkreis` },
         { type: placeType, name, slug: id }

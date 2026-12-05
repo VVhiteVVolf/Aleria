@@ -1056,6 +1056,28 @@
     "Charakter Archiv Exporte/Melog Honigtoertchen/person-d32c2160.json",
     "Charakter Archiv Exporte/Melog Honigtoertchen/person-d5f1d52b.json",
     "Charakter Archiv Exporte/Melog Honigtoertchen/person-d9df75d6.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/alun.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/bryn.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/cadfan.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/cadwaladr.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/caradog.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/catrin.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/dafydd.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/gethin.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/goron.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/gwilym.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/haldor.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/hotemra.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/idwal.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/iolo.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/irfon.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/mael.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/mared.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/owain.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/rhiannon.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/robyn.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/sioned.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/tegan.json",
     "Charakter Archiv Exporte/Patrick Biografien 2026-11-03/person--family-tree--unknown-cadogan-spouse.json",
     "Charakter Archiv Exporte/Patrick Biografien 2026-11-03/person--haus-draenmelyn--rhiannon-draenmelyn.json",
     "Charakter Archiv Exporte/Patrick Biografien 2026-11-03/person--haus-sgrechiwr--cadogan-sgrechiwr.json",
@@ -1317,8 +1339,8 @@
     "Charakter Archiv Exporte/zitteraale-schlickzahn-2026-10-21.json",
     "Charakter Archiv Exporte/zitteraale-schwarzer-zitteraal-2026-10-21.json"
   ],
-  "sourceExportedAt": "2026-12-04T20:00:00Z",
-  "count": 884,
+  "sourceExportedAt": "2026-12-05T00:00:00.000Z",
+  "count": 906,
   "records": [
     {
       "recordId": "character--kCmUm4WvMZDYetqrSWQ0",
@@ -53137,6 +53159,1156 @@
           }
         }
       }
+    },
+    {
+      "recordId": "character--roter-drache-bryn",
+      "name": "Bryn Gochwyr",
+      "aliases": [],
+      "worldPersonId": "person--roter-drache--bryn",
+      "firestoreDocumentId": "roter-drache-bryn",
+      "firestoreDocumentIds": [
+        "roter-drache-bryn"
+      ],
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/gruppen/zum-roten-drachen/bryn-gochwyr--roter-drache-bryn/character.json",
+      "contentHash": "0056598a21ba1fe1caab970ab58f208b1fe825d0c18e5e36d912cbcb217c30c4",
+      "directory": {
+        "sourceHash": "0056598a21ba1fe1caab970ab58f208b1fe825d0c18e5e36d912cbcb217c30c4",
+        "fields": {
+          "name": "Bryn Gochwyr",
+          "title": "Brauergeselle",
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/bryn-portraet-v1.webp",
+          "aliases": [],
+          "fraktion": "Zum Roten Drachen",
+          "role": "Brauergeselle",
+          "status": "active",
+          "relevance": "minor",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+          "currentLocation": "Zum Roten Drachen",
+          "birth": "1708",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--roter-drache--bryn"
+          },
+          "genealogy": {
+            "worldPersonId": "person--roter-drache--bryn",
+            "houseId": "",
+            "houseName": "",
+            "birth": "1708",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "roter-drache-bryn"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--roter-drache-rhiannon",
+      "name": "Rhiannon Gochwyr",
+      "aliases": [
+        "Rhiannon Mered"
+      ],
+      "worldPersonId": "person--roter-drache--rhiannon",
+      "firestoreDocumentId": "roter-drache-rhiannon",
+      "firestoreDocumentIds": [
+        "roter-drache-rhiannon"
+      ],
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/gruppen/zum-roten-drachen/rhiannon-gochwyr--roter-drache-rhiannon/character.json",
+      "contentHash": "97eecfcd8caf6f0104c1a9e119219d399c00ed7a476285678ac49306faab058f",
+      "directory": {
+        "sourceHash": "97eecfcd8caf6f0104c1a9e119219d399c00ed7a476285678ac49306faab058f",
+        "fields": {
+          "name": "Rhiannon Gochwyr",
+          "title": "Vorratsverwalterin",
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/rhiannon-portraet-v1.webp",
+          "aliases": [
+            "Rhiannon Mered"
+          ],
+          "fraktion": "Zum Roten Drachen",
+          "role": "Vorratsverwalterin",
+          "status": "active",
+          "relevance": "minor",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+          "currentLocation": "Zum Roten Drachen",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--roter-drache--rhiannon"
+          },
+          "genealogy": {
+            "worldPersonId": "person--roter-drache--rhiannon",
+            "houseId": "",
+            "houseName": "",
+            "birth": "",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "roter-drache-rhiannon"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--roter-drache-alun",
+      "name": "Alun Gochwyr",
+      "aliases": [],
+      "worldPersonId": "person--roter-drache--alun",
+      "firestoreDocumentId": "roter-drache-alun",
+      "firestoreDocumentIds": [
+        "roter-drache-alun"
+      ],
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/gruppen/zum-roten-drachen/alun-gochwyr--roter-drache-alun/character.json",
+      "contentHash": "d6ae01b337b94441fff2b5111714b824e42cb3287a6aedadaf5d365e20312310",
+      "directory": {
+        "sourceHash": "d6ae01b337b94441fff2b5111714b824e42cb3287a6aedadaf5d365e20312310",
+        "fields": {
+          "name": "Alun Gochwyr",
+          "title": "Kind der Wirtsfamilie",
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/alun-portraet-v1.webp",
+          "aliases": [],
+          "fraktion": "Zum Roten Drachen",
+          "role": "Kind der Wirtsfamilie",
+          "status": "active",
+          "relevance": "minor",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+          "currentLocation": "Zum Roten Drachen",
+          "birth": "1734",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--roter-drache--alun"
+          },
+          "genealogy": {
+            "worldPersonId": "person--roter-drache--alun",
+            "houseId": "",
+            "houseName": "",
+            "birth": "1734",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "roter-drache-alun"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--roter-drache-cadfan",
+      "name": "Cadfan Gochwyr",
+      "aliases": [],
+      "worldPersonId": "person--roter-drache--cadfan",
+      "firestoreDocumentId": "roter-drache-cadfan",
+      "firestoreDocumentIds": [
+        "roter-drache-cadfan"
+      ],
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/gruppen/zum-roten-drachen/cadfan-gochwyr--roter-drache-cadfan/character.json",
+      "contentHash": "f14169249953dc943f12285f0fbe1e3ad80bb48d3949080adfd9c8a1d00761da",
+      "directory": {
+        "sourceHash": "f14169249953dc943f12285f0fbe1e3ad80bb48d3949080adfd9c8a1d00761da",
+        "fields": {
+          "name": "Cadfan Gochwyr",
+          "title": "Brauergeselle",
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/cadfan-portraet-v1.webp",
+          "aliases": [],
+          "fraktion": "Zum Roten Drachen",
+          "role": "Brauergeselle",
+          "status": "active",
+          "relevance": "minor",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+          "currentLocation": "Zum Roten Drachen",
+          "birth": "1712",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--roter-drache--cadfan"
+          },
+          "genealogy": {
+            "worldPersonId": "person--roter-drache--cadfan",
+            "houseId": "",
+            "houseName": "",
+            "birth": "1712",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "roter-drache-cadfan"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--roter-drache-catrin",
+      "name": "Catrin Gochwyr",
+      "aliases": [
+        "Catrin Talan"
+      ],
+      "worldPersonId": "person--roter-drache--catrin",
+      "firestoreDocumentId": "roter-drache-catrin",
+      "firestoreDocumentIds": [
+        "roter-drache-catrin"
+      ],
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/gruppen/zum-roten-drachen/catrin-gochwyr--roter-drache-catrin/character.json",
+      "contentHash": "6c32c4f3af21dddcb752a1a5537b17352f500214d4e97ef96ec1b96efdb9642f",
+      "directory": {
+        "sourceHash": "6c32c4f3af21dddcb752a1a5537b17352f500214d4e97ef96ec1b96efdb9642f",
+        "fields": {
+          "name": "Catrin Gochwyr",
+          "title": "Tavernenköchin",
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/catrin-portraet-v1.webp",
+          "aliases": [
+            "Catrin Talan"
+          ],
+          "fraktion": "Zum Roten Drachen",
+          "role": "Tavernenköchin",
+          "status": "active",
+          "relevance": "minor",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+          "currentLocation": "Zum Roten Drachen",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--roter-drache--catrin"
+          },
+          "genealogy": {
+            "worldPersonId": "person--roter-drache--catrin",
+            "houseId": "",
+            "houseName": "",
+            "birth": "",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "roter-drache-catrin"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--roter-drache-dafydd",
+      "name": "Dafydd Gochwyr",
+      "aliases": [
+        "Bubi"
+      ],
+      "worldPersonId": "person--roter-drache--dafydd",
+      "firestoreDocumentId": "roter-drache-dafydd",
+      "firestoreDocumentIds": [
+        "roter-drache-dafydd"
+      ],
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/gruppen/zum-roten-drachen/dafydd-gochwyr--roter-drache-dafydd/character.json",
+      "contentHash": "2cfa1f7f30a71a56052cad7b64a1c0fdb652219fd7eacb39e033b991378471f4",
+      "directory": {
+        "sourceHash": "2cfa1f7f30a71a56052cad7b64a1c0fdb652219fd7eacb39e033b991378471f4",
+        "fields": {
+          "name": "Dafydd Gochwyr",
+          "title": "Kind der Wirtsfamilie",
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/dafydd-portraet-v1.webp",
+          "aliases": [
+            "Bubi"
+          ],
+          "fraktion": "Zum Roten Drachen",
+          "role": "Kind der Wirtsfamilie",
+          "status": "active",
+          "relevance": "minor",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+          "currentLocation": "Zum Roten Drachen",
+          "birth": "1737",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--roter-drache--dafydd"
+          },
+          "genealogy": {
+            "worldPersonId": "person--roter-drache--dafydd",
+            "houseId": "",
+            "houseName": "",
+            "birth": "1737",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "roter-drache-dafydd"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--roter-drache-owain",
+      "name": "Owain Gochwyr",
+      "aliases": [],
+      "worldPersonId": "person--roter-drache--owain",
+      "firestoreDocumentId": "roter-drache-owain",
+      "firestoreDocumentIds": [
+        "roter-drache-owain"
+      ],
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/gruppen/zum-roten-drachen/owain-gochwyr--roter-drache-owain/character.json",
+      "contentHash": "d6a3befac5348b116e70d5c3d9ed6a1c015a8c2fcecfe2344a0f87edccc2079d",
+      "directory": {
+        "sourceHash": "d6a3befac5348b116e70d5c3d9ed6a1c015a8c2fcecfe2344a0f87edccc2079d",
+        "fields": {
+          "name": "Owain Gochwyr",
+          "title": "Stallherr und Gerätemeister",
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/owain-portraet-v1.webp",
+          "aliases": [],
+          "fraktion": "Zum Roten Drachen",
+          "role": "Stallherr und Gerätemeister",
+          "status": "active",
+          "relevance": "minor",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+          "currentLocation": "Zum Roten Drachen",
+          "birth": "1680",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--roter-drache--owain"
+          },
+          "genealogy": {
+            "worldPersonId": "person--roter-drache--owain",
+            "houseId": "",
+            "houseName": "",
+            "birth": "1680",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "roter-drache-owain"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--roter-drache-iolo",
+      "name": "Iolo Gochwyr",
+      "aliases": [],
+      "worldPersonId": "person--roter-drache--iolo",
+      "firestoreDocumentId": "roter-drache-iolo",
+      "firestoreDocumentIds": [
+        "roter-drache-iolo"
+      ],
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/gruppen/zum-roten-drachen/iolo-gochwyr--roter-drache-iolo/character.json",
+      "contentHash": "b4c013e2a5b0ed7df04e5d8f1c3ad9f070fc1a4eede1c4251a550eda1cafd290",
+      "directory": {
+        "sourceHash": "b4c013e2a5b0ed7df04e5d8f1c3ad9f070fc1a4eede1c4251a550eda1cafd290",
+        "fields": {
+          "name": "Iolo Gochwyr",
+          "title": "Stallknecht",
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/iolo-portraet-v1.webp",
+          "aliases": [],
+          "fraktion": "Zum Roten Drachen",
+          "role": "Stallknecht",
+          "status": "active",
+          "relevance": "minor",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+          "currentLocation": "Zum Roten Drachen",
+          "birth": "1718",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--roter-drache--iolo"
+          },
+          "genealogy": {
+            "worldPersonId": "person--roter-drache--iolo",
+            "houseId": "",
+            "houseName": "",
+            "birth": "1718",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "roter-drache-iolo"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--roter-drache-mael",
+      "name": "Mael Ynllym",
+      "aliases": [],
+      "worldPersonId": "person--roter-drache--mael",
+      "firestoreDocumentId": "roter-drache-mael",
+      "firestoreDocumentIds": [
+        "roter-drache-mael"
+      ],
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/gruppen/zum-roten-drachen/mael-ynllym--roter-drache-mael/character.json",
+      "contentHash": "24101b41fb761b1f91e8f792f1ebc237f82bf62e226bf4e90405ae4932f397c6",
+      "directory": {
+        "sourceHash": "24101b41fb761b1f91e8f792f1ebc237f82bf62e226bf4e90405ae4932f397c6",
+        "fields": {
+          "name": "Mael Ynllym",
+          "title": "Brau- und Destilliermeister",
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/mael-portraet-v1.webp",
+          "aliases": [],
+          "fraktion": "Penderyn Destillerie & Brauereigilde",
+          "role": "Brau- und Destilliermeister",
+          "status": "active",
+          "relevance": "minor",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+          "currentLocation": "Zum Roten Drachen",
+          "origin": "Mathragon",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--roter-drache--mael"
+          },
+          "genealogy": {
+            "worldPersonId": "person--roter-drache--mael",
+            "houseId": "",
+            "houseName": "",
+            "birth": "",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "roter-drache-mael"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--roter-drache-idwal",
+      "name": "Idwal",
+      "aliases": [],
+      "worldPersonId": "person--roter-drache--idwal",
+      "firestoreDocumentId": "roter-drache-idwal",
+      "firestoreDocumentIds": [
+        "roter-drache-idwal"
+      ],
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/gruppen/zum-roten-drachen/idwal--roter-drache-idwal/character.json",
+      "contentHash": "09f8a31bc51c5635964bf213d0715cc1121d9e509f98fe5ca42d0e0ccef2076a",
+      "directory": {
+        "sourceHash": "09f8a31bc51c5635964bf213d0715cc1121d9e509f98fe5ca42d0e0ccef2076a",
+        "fields": {
+          "name": "Idwal",
+          "title": "Brauergeselle der Penderyn",
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/idwal-portraet-v1.webp",
+          "aliases": [],
+          "fraktion": "Penderyn Destillerie & Brauereigilde",
+          "role": "Brauergeselle der Penderyn",
+          "status": "active",
+          "relevance": "minor",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+          "currentLocation": "Zum Roten Drachen",
+          "origin": "Mathragon",
+          "birth": "1709",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--roter-drache--idwal"
+          },
+          "genealogy": {
+            "worldPersonId": "person--roter-drache--idwal",
+            "houseId": "",
+            "houseName": "",
+            "birth": "1709",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "roter-drache-idwal"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--roter-drache-robyn",
+      "name": "Robyn",
+      "aliases": [],
+      "worldPersonId": "person--roter-drache--robyn",
+      "firestoreDocumentId": "roter-drache-robyn",
+      "firestoreDocumentIds": [
+        "roter-drache-robyn"
+      ],
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/gruppen/zum-roten-drachen/robyn--roter-drache-robyn/character.json",
+      "contentHash": "f4c041d4acb5533653576c1fb1f5a9d5517cdd878fd844ffd6776e8094b9c961",
+      "directory": {
+        "sourceHash": "f4c041d4acb5533653576c1fb1f5a9d5517cdd878fd844ffd6776e8094b9c961",
+        "fields": {
+          "name": "Robyn",
+          "title": "Brauergeselle der Penderyn",
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/robyn-portraet-v1.webp",
+          "aliases": [],
+          "fraktion": "Penderyn Destillerie & Brauereigilde",
+          "role": "Brauergeselle der Penderyn",
+          "status": "active",
+          "relevance": "minor",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+          "currentLocation": "Zum Roten Drachen",
+          "origin": "Mathragon",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--roter-drache--robyn"
+          },
+          "genealogy": {
+            "worldPersonId": "person--roter-drache--robyn",
+            "houseId": "",
+            "houseName": "",
+            "birth": "",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "roter-drache-robyn"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--roter-drache-gethin",
+      "name": "Gethin Cyfrif",
+      "aliases": [],
+      "worldPersonId": "person--roter-drache--gethin",
+      "firestoreDocumentId": "roter-drache-gethin",
+      "firestoreDocumentIds": [
+        "roter-drache-gethin"
+      ],
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/gruppen/zum-roten-drachen/gethin-cyfrif--roter-drache-gethin/character.json",
+      "contentHash": "a06300509080070fb40364bc24412b22634d50bcd76d4dbf01e6d97569624f18",
+      "directory": {
+        "sourceHash": "a06300509080070fb40364bc24412b22634d50bcd76d4dbf01e6d97569624f18",
+        "fields": {
+          "name": "Gethin Cyfrif",
+          "title": "Hofmeier und Gildenverwalter",
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/gethin-portraet-v1.webp",
+          "aliases": [],
+          "fraktion": "Penderyn Destillerie & Brauereigilde",
+          "role": "Hofmeier und Gildenverwalter",
+          "status": "active",
+          "relevance": "minor",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+          "currentLocation": "Zum Roten Drachen",
+          "origin": "Mathragon",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--roter-drache--gethin"
+          },
+          "genealogy": {
+            "worldPersonId": "person--roter-drache--gethin",
+            "houseId": "",
+            "houseName": "",
+            "birth": "",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "roter-drache-gethin"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--roter-drache-caradog",
+      "name": "Caradog Creithiog",
+      "aliases": [],
+      "worldPersonId": "person--roter-drache--caradog",
+      "firestoreDocumentId": "roter-drache-caradog",
+      "firestoreDocumentIds": [
+        "roter-drache-caradog"
+      ],
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/gruppen/zum-roten-drachen/caradog-creithiog--roter-drache-caradog/character.json",
+      "contentHash": "199db8897218fc3a5692c57c356adda990dac313a319bea1e3422ba58b476584",
+      "directory": {
+        "sourceHash": "199db8897218fc3a5692c57c356adda990dac313a319bea1e3422ba58b476584",
+        "fields": {
+          "name": "Caradog Creithiog",
+          "title": "Unteroffizier der Drakenschluck-Söldner",
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/caradog-portraet-v1.webp",
+          "aliases": [],
+          "fraktion": "Drakenschluck-Söldner",
+          "role": "Unteroffizier der Drakenschluck-Söldner",
+          "status": "active",
+          "relevance": "minor",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+          "currentLocation": "Zum Roten Drachen",
+          "origin": "Bragwhislyn",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--roter-drache--caradog"
+          },
+          "genealogy": {
+            "worldPersonId": "person--roter-drache--caradog",
+            "houseId": "",
+            "houseName": "",
+            "birth": "",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "roter-drache-caradog"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--roter-drache-haldor",
+      "name": "Haldor Hnakkrbeyr",
+      "aliases": [
+        "Haldor von Aldrimar"
+      ],
+      "worldPersonId": "person--roter-drache--haldor",
+      "firestoreDocumentId": "roter-drache-haldor",
+      "firestoreDocumentIds": [
+        "roter-drache-haldor"
+      ],
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/gruppen/zum-roten-drachen/haldor-hnakkrbeyr--roter-drache-haldor/character.json",
+      "contentHash": "1e64cd38ce6f2b58738f573b7ad85a70cba8d21c4e2a1b4ac5fa65bbf56c8c41",
+      "directory": {
+        "sourceHash": "1e64cd38ce6f2b58738f573b7ad85a70cba8d21c4e2a1b4ac5fa65bbf56c8c41",
+        "fields": {
+          "name": "Haldor Hnakkrbeyr",
+          "title": "Soldknecht der Drakenschluck-Söldner",
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/haldor-portraet-v1.webp",
+          "aliases": [
+            "Haldor von Aldrimar"
+          ],
+          "fraktion": "Drakenschluck-Söldner",
+          "role": "Soldknecht der Drakenschluck-Söldner",
+          "status": "active",
+          "relevance": "minor",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+          "currentLocation": "Zum Roten Drachen",
+          "origin": "Bjoernsfurt · Aldrimar",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--roter-drache--haldor"
+          },
+          "genealogy": {
+            "worldPersonId": "person--roter-drache--haldor",
+            "houseId": "",
+            "houseName": "",
+            "birth": "",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "roter-drache-haldor"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--roter-drache-mared",
+      "name": "Mared Swynol",
+      "aliases": [],
+      "worldPersonId": "person--roter-drache--mared",
+      "firestoreDocumentId": "roter-drache-mared",
+      "firestoreDocumentIds": [
+        "roter-drache-mared"
+      ],
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/gruppen/zum-roten-drachen/mared-swynol--roter-drache-mared/character.json",
+      "contentHash": "f11c9f75054981c26a5edfe3c31364174107481f141e6bf412a4bad21c940b1c",
+      "directory": {
+        "sourceHash": "f11c9f75054981c26a5edfe3c31364174107481f141e6bf412a4bad21c940b1c",
+        "fields": {
+          "name": "Mared Swynol",
+          "title": "Soldknechtin der Drakenschluck-Söldner",
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/mared-portraet-v1.webp",
+          "aliases": [],
+          "fraktion": "Drakenschluck-Söldner",
+          "role": "Soldknechtin der Drakenschluck-Söldner",
+          "status": "active",
+          "relevance": "minor",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+          "currentLocation": "Zum Roten Drachen",
+          "origin": "Bragwhislyn",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--roter-drache--mared"
+          },
+          "genealogy": {
+            "worldPersonId": "person--roter-drache--mared",
+            "houseId": "",
+            "houseName": "",
+            "birth": "",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "roter-drache-mared"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--roter-drache-cadwaladr",
+      "name": "Cadwaladr Brynach",
+      "aliases": [],
+      "worldPersonId": "person--roter-drache--cadwaladr",
+      "firestoreDocumentId": "roter-drache-cadwaladr",
+      "firestoreDocumentIds": [
+        "roter-drache-cadwaladr"
+      ],
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/gruppen/zum-roten-drachen/cadwaladr-brynach--roter-drache-cadwaladr/character.json",
+      "contentHash": "b821617354704d368bca150ff1ecd7ab1c738841c59bb92b740361864a865180",
+      "directory": {
+        "sourceHash": "b821617354704d368bca150ff1ecd7ab1c738841c59bb92b740361864a865180",
+        "fields": {
+          "name": "Cadwaladr Brynach",
+          "title": "Konstabler und Ermittler",
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/cadwaladr-portraet-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Gafyr",
+          "role": "Konstabler und Ermittler",
+          "status": "active",
+          "relevance": "minor",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--roter-drache--cadwaladr"
+          },
+          "genealogy": {
+            "worldPersonId": "person--roter-drache--cadwaladr",
+            "houseId": "",
+            "houseName": "",
+            "birth": "",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "roter-drache-cadwaladr"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--roter-drache-hotemra",
+      "name": "Hotemra",
+      "aliases": [],
+      "worldPersonId": "person--roter-drache--hotemra",
+      "firestoreDocumentId": "roter-drache-hotemra",
+      "firestoreDocumentIds": [
+        "roter-drache-hotemra"
+      ],
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/gruppen/zum-roten-drachen/hotemra--roter-drache-hotemra/character.json",
+      "contentHash": "2bfa15e50a8f2eaca2f1eeb4888c90eafd92ef8125988b3c0b0f00e1c2563edd",
+      "directory": {
+        "sourceHash": "2bfa15e50a8f2eaca2f1eeb4888c90eafd92ef8125988b3c0b0f00e1c2563edd",
+        "fields": {
+          "name": "Hotemra",
+          "title": "Aufspürer der Schwarzfische",
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/hotemra-portraet-v1.webp",
+          "aliases": [],
+          "fraktion": "Schwarzfische",
+          "role": "Aufspürer der Schwarzfische",
+          "status": "active",
+          "relevance": "minor",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+          "origin": "Kemetara",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--roter-drache--hotemra"
+          },
+          "genealogy": {
+            "worldPersonId": "person--roter-drache--hotemra",
+            "houseId": "",
+            "houseName": "",
+            "birth": "",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "roter-drache-hotemra"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--roter-drache-goron",
+      "name": "Goron",
+      "aliases": [],
+      "worldPersonId": "person--roter-drache--goron",
+      "firestoreDocumentId": "roter-drache-goron",
+      "firestoreDocumentIds": [
+        "roter-drache-goron"
+      ],
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/gruppen/zum-roten-drachen/goron--roter-drache-goron/character.json",
+      "contentHash": "b46ce10ee8dcbd02dced241e85e7696c810396259c77954636c03bf39a9a5979",
+      "directory": {
+        "sourceHash": "b46ce10ee8dcbd02dced241e85e7696c810396259c77954636c03bf39a9a5979",
+        "fields": {
+          "name": "Goron",
+          "title": "Kriegsveteran und Stammgast",
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/goron-portraet-v1.webp",
+          "aliases": [],
+          "fraktion": "Zum Roten Drachen",
+          "role": "Kriegsveteran und Stammgast",
+          "status": "active",
+          "relevance": "minor",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--roter-drache--goron"
+          },
+          "genealogy": {
+            "worldPersonId": "person--roter-drache--goron",
+            "houseId": "",
+            "houseName": "",
+            "birth": "",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "roter-drache-goron"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--roter-drache-tegan",
+      "name": "Tegan",
+      "aliases": [],
+      "worldPersonId": "person--roter-drache--tegan",
+      "firestoreDocumentId": "roter-drache-tegan",
+      "firestoreDocumentIds": [
+        "roter-drache-tegan"
+      ],
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/gruppen/zum-roten-drachen/tegan--roter-drache-tegan/character.json",
+      "contentHash": "6e6502590915f1d92da8d5ebc68236e892508ff6529cd2cc70dd8ce6eaa25f81",
+      "directory": {
+        "sourceHash": "6e6502590915f1d92da8d5ebc68236e892508ff6529cd2cc70dd8ce6eaa25f81",
+        "fields": {
+          "name": "Tegan",
+          "title": "Küchenhilfe",
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/tegan-portraet-v1.webp",
+          "aliases": [],
+          "fraktion": "Zum Roten Drachen",
+          "role": "Küchenhilfe",
+          "status": "active",
+          "relevance": "minor",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+          "currentLocation": "Zum Roten Drachen",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--roter-drache--tegan"
+          },
+          "genealogy": {
+            "worldPersonId": "person--roter-drache--tegan",
+            "houseId": "",
+            "houseName": "",
+            "birth": "",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "roter-drache-tegan"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--roter-drache-irfon",
+      "name": "Irfon",
+      "aliases": [],
+      "worldPersonId": "person--roter-drache--irfon",
+      "firestoreDocumentId": "roter-drache-irfon",
+      "firestoreDocumentIds": [
+        "roter-drache-irfon"
+      ],
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/gruppen/zum-roten-drachen/irfon--roter-drache-irfon/character.json",
+      "contentHash": "74cdd82e2ba1b659e520677cfdc28a47140cee440fad85242c456c0cccd55f16",
+      "directory": {
+        "sourceHash": "74cdd82e2ba1b659e520677cfdc28a47140cee440fad85242c456c0cccd55f16",
+        "fields": {
+          "name": "Irfon",
+          "title": "Schankknecht",
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/irfon-portraet-v1.webp",
+          "aliases": [],
+          "fraktion": "Zum Roten Drachen",
+          "role": "Schankknecht",
+          "status": "active",
+          "relevance": "minor",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+          "currentLocation": "Zum Roten Drachen",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--roter-drache--irfon"
+          },
+          "genealogy": {
+            "worldPersonId": "person--roter-drache--irfon",
+            "houseId": "",
+            "houseName": "",
+            "birth": "",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "roter-drache-irfon"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--roter-drache-sioned",
+      "name": "Sioned",
+      "aliases": [],
+      "worldPersonId": "person--roter-drache--sioned",
+      "firestoreDocumentId": "roter-drache-sioned",
+      "firestoreDocumentIds": [
+        "roter-drache-sioned"
+      ],
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/gruppen/zum-roten-drachen/sioned--roter-drache-sioned/character.json",
+      "contentHash": "d7fdb7c8fb1c035b8a8de713411ae87e12e555ec0d34170a9d795d4a5e126807",
+      "directory": {
+        "sourceHash": "d7fdb7c8fb1c035b8a8de713411ae87e12e555ec0d34170a9d795d4a5e126807",
+        "fields": {
+          "name": "Sioned",
+          "title": "Zimmer- und Wäschedienst",
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/sioned-portraet-v1.webp",
+          "aliases": [],
+          "fraktion": "Zum Roten Drachen",
+          "role": "Zimmer- und Wäschedienst",
+          "status": "active",
+          "relevance": "minor",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+          "currentLocation": "Zum Roten Drachen",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--roter-drache--sioned"
+          },
+          "genealogy": {
+            "worldPersonId": "person--roter-drache--sioned",
+            "houseId": "",
+            "houseName": "",
+            "birth": "",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "roter-drache-sioned"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--roter-drache-gwilym",
+      "name": "Gwilym",
+      "aliases": [],
+      "worldPersonId": "person--roter-drache--gwilym",
+      "firestoreDocumentId": "roter-drache-gwilym",
+      "firestoreDocumentIds": [
+        "roter-drache-gwilym"
+      ],
+      "primary": {
+        "kind": "group",
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/gruppen/zum-roten-drachen/gwilym--roter-drache-gwilym/character.json",
+      "contentHash": "34a293678d5231dba2282aaf0943a1a0a31c8c9f747fe5940f576f7989929689",
+      "directory": {
+        "sourceHash": "34a293678d5231dba2282aaf0943a1a0a31c8c9f747fe5940f576f7989929689",
+        "fields": {
+          "name": "Gwilym",
+          "title": "Fuhr- und Fassknecht",
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/gwilym-portraet-v1.webp",
+          "aliases": [],
+          "fraktion": "Zum Roten Drachen",
+          "role": "Fuhr- und Fassknecht",
+          "status": "active",
+          "relevance": "minor",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+          "currentLocation": "Zum Roten Drachen",
+          "archived": false,
+          "identity": {
+            "worldPersonId": "person--roter-drache--gwilym"
+          },
+          "genealogy": {
+            "worldPersonId": "person--roter-drache--gwilym",
+            "houseId": "",
+            "houseName": "",
+            "birth": "",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "roter-drache-gwilym"
+            ]
+          }
+        }
+      }
     }
   ],
   "directoryVersion": 1,
@@ -53678,7 +54850,29 @@
         "BNxhA7jpBQMpTuvjY2Iv",
         "sV3WumbptfbvSoVf6PAA",
         "YwxG9YkeHojIUnKpWi5S",
-        "mgmmdQJY0FWLYvZ1goVs"
+        "mgmmdQJY0FWLYvZ1goVs",
+        "roter-drache-bryn",
+        "roter-drache-rhiannon",
+        "roter-drache-alun",
+        "roter-drache-cadfan",
+        "roter-drache-catrin",
+        "roter-drache-dafydd",
+        "roter-drache-owain",
+        "roter-drache-iolo",
+        "roter-drache-mael",
+        "roter-drache-idwal",
+        "roter-drache-robyn",
+        "roter-drache-gethin",
+        "roter-drache-caradog",
+        "roter-drache-haldor",
+        "roter-drache-mared",
+        "roter-drache-cadwaladr",
+        "roter-drache-hotemra",
+        "roter-drache-goron",
+        "roter-drache-tegan",
+        "roter-drache-irfon",
+        "roter-drache-sioned",
+        "roter-drache-gwilym"
       ],
       "Bradrhith Hof": [
         "nLIylooQSlgWjUsA1fpI",

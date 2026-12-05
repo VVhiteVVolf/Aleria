@@ -46,8 +46,12 @@
       document.getElementById('scroll-actions').append(questLink);
     }
     const card = document.getElementById('scroll-card');
-    const readerWidth = window.TafelZettelConfig.readerWidth(notice, rt().state().cardWidth);
-    card.style.width = `min(${readerWidth}px, calc(100vw - 32px))`;
+    const readerWidth = window.TafelZettelConfig.readerWidthOverride(notice, rt().state().cardWidth);
+    if (readerWidth) {
+      card.style.setProperty('--notice-reader-width', `${readerWidth}px`);
+    } else {
+      card.style.removeProperty('--notice-reader-width');
+    }
     card.setAttribute('aria-label', notice.title || 'Aushang');
     card.classList.toggle('is-stacked', stack.length > 1);
     stopTypography = window.TafelNoticeTypography.mount(content, notice);

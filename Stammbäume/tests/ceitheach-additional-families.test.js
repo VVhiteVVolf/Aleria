@@ -9,7 +9,7 @@ import {assertValidFamily} from '../assets/js/domain/family-schema.js';
 import {resolveRegisteredFamilyUpgrade} from '../assets/js/services/family-registry-upgrade.js';
 import {toFamilyChartData} from '../assets/js/adapters/family-chart-adapter.js';
 import {auditFamilyChartLayoutPolicy} from '../assets/js/adapters/family-chart-layout-policy.js';
-import {resolvePortraitSource,PORTRAIT_PLACEHOLDERS} from '../assets/js/config/portrait-placeholders.js';
+import {resolvePortraitSource,PORTRAIT_PLACEHOLDER_VARIANTS} from '../assets/js/config/portrait-placeholders.js';
 
 const counts={'seaghda':54,'mac-tuirseach':49,'dal-leite':73,'nic-holloran':75,'an-morchoe':71,'ua-nic-ceinselaig':51,'tir-an-tordarroch':48,'an-bhaird':38};
 const records=Object.keys(counts).map(slug=>getRegisteredFamily('haus-'+slug));
@@ -96,7 +96,13 @@ test('unter 16 zählt das tatsächliche Alter bei Tod oder im Weltjahr 1740 und 
     const end=p.status==='dead'?Number(/^\d{4}$/.test(p.death)?p.death:NaN):1740;
     const age=end-Number(p.birth);if(!Number.isFinite(age)||age<0)continue;
     assert.equal(p.portraitPlaceholder==='child',age<16,p.id);
-    if(age<16){assert.equal(p.portrait,ALBEN_SOURCE_PORTRAITS[p.id] || '');assert.equal(resolvePortraitSource(p),ALBEN_SOURCE_PORTRAITS[p.id] || PORTRAIT_PLACEHOLDERS.child);}
+    if (age < 16) {
+      const supplied = ALBEN_SOURCE_PORTRAITS[p.id];
+      assert.equal(p.portrait, supplied || '');
+      const displayed = resolvePortraitSource(p);
+      if (supplied) assert.equal(displayed, supplied);
+      else assert.ok(PORTRAIT_PLACEHOLDER_VARIANTS.child.includes(displayed));
+    }
   }
 });
 

@@ -1,37 +1,51 @@
+@import url('../../../shared/cenyr-administration/administration-materials.css');
+
 .relationship-matrix-dialog {
-  width: min(96rem, calc(100vw - 1rem));
-  height: min(58rem, calc(100vh - 1rem));
+  --matrix-paper: #fff3d4;
+  --matrix-ink: #382719;
+  --matrix-muted: #63492e;
+  --matrix-accent: #69372e;
+  --matrix-brass: #a7834b;
+  --matrix-divider: #b69a69;
+  --matrix-cream: #f9e9c6;
+  --matrix-focus: #88511d;
+  width: min(81rem, calc(100vw - 1.5rem));
+  height: fit-content;
   max-width: none;
-  max-height: none;
+  max-height: min(56rem, calc(100dvh - 1.5rem));
   padding: 0;
   overflow: hidden;
-  border: 1px solid #9b6b2f;
-  background:
-    radial-gradient(circle at 50% 44%, rgba(255, 240, 191, 0.98) 0 14%, rgba(238, 211, 151, 0.96) 42%, rgba(199, 157, 88, 0.98) 100%);
-  box-shadow: 0 1.5rem 5rem rgba(42, 22, 8, 0.6), inset 0 0 0 0.25rem rgba(255, 239, 190, 0.5);
-  color: #38200f;
+  border: 3px double var(--matrix-brass);
+  border-radius: 0.25rem;
+  background: var(--administration-paper, var(--matrix-paper));
+  color: var(--matrix-ink);
+  box-shadow: 0 0 0 4px #352324, 0 1rem 2.5rem #1c1117a6;
 }
 
 .relationship-matrix-dialog::backdrop {
-  background: rgba(22, 13, 9, 0.76);
-  backdrop-filter: blur(0.25rem);
+  background: #26171bd1;
 }
 
-.relationship-matrix-dialog[open] { display: flex; flex-direction: column; }
+.relationship-matrix-dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
 
 .relationship-matrix-dialog__header {
   position: relative;
-  z-index: 3;
   display: flex;
+  flex-shrink: 0;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
-  min-height: 5.75rem;
-  flex-shrink: 0;
-  padding: 1rem 1.25rem;
-  border-bottom: 1px solid rgba(112, 69, 25, 0.45);
-  background: linear-gradient(90deg, rgba(82, 31, 24, 0.97), rgba(124, 50, 38, 0.96) 55%, rgba(65, 72, 45, 0.96));
-  color: #fff0c8;
+  gap: 0.75rem;
+  padding: 0.7rem 1rem;
+  border-bottom: 2px solid var(--matrix-brass);
+  background: var(--administration-cover, #352324);
+  color: var(--matrix-cream);
+}
+
+.relationship-matrix-dialog__header > div:first-child {
+  min-width: 0;
 }
 
 .relationship-matrix-dialog__header h2,
@@ -40,334 +54,453 @@
 }
 
 .relationship-matrix-dialog__header h2 {
-  font-family: Cinzel, serif;
-  font-size: clamp(1.15rem, 2vw, 1.75rem);
+  font: 700 clamp(1.13rem, 2.4vw, 1.55rem)/1.2 var(--font-display);
+  overflow-wrap: anywhere;
 }
 
 .relationship-matrix-dialog__header [data-matrix-count] {
-  margin-top: 0.2rem;
-  color: rgba(255, 240, 200, 0.76);
-  font-family: "EB Garamond", serif;
+  margin-top: 0.12rem;
+  color: #e4cda2;
+  font-size: 0.91rem;
 }
 
 .relationship-matrix-dialog__actions {
   display: flex;
-  align-items: center;
-  gap: 0.65rem;
   flex-wrap: wrap;
+  align-items: center;
   justify-content: flex-end;
+  gap: 0.45rem;
 }
-.relationship-matrix-dialog__actions .icon-button { color: #fff0c8; background: #ffffff12; border: 1px solid #cba66d66; flex-shrink: 0; }
+
+.relationship-matrix-dialog__actions :is(.button, .icon-button) {
+  border: 1px solid #cba66d80;
+  border-radius: 0.17rem;
+  background: #ffebc916;
+  color: var(--matrix-cream);
+}
+
+.relationship-matrix-dialog__actions :is(.button, .icon-button):hover {
+  border-color: #efca85;
+  background: #ffebc928;
+}
+
+.relationship-matrix-dialog__actions :focus-visible {
+  outline: 2px solid #efca85;
+  outline-offset: 3px;
+}
 
 .relationship-matrix-dialog__body {
-  flex: 1;
+  flex: 1 1 auto;
   min-height: 0;
   overflow: auto;
+  overscroll-behavior: contain;
 }
 
 .relationship-matrix-shell {
-  position: relative;
-  min-width: 0;
-  min-height: 100%;
-  padding: 1.25rem;
-  background-image:
-    linear-gradient(rgba(104, 71, 30, 0.035) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(104, 71, 30, 0.035) 1px, transparent 1px);
-  background-size: 1rem 1rem;
-}
-
-.relationship-matrix-grid {
-  position: relative;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  grid-template-areas:
-    "focus focus focus"
-    "unions unions unions"
-    "ancestors collateral descendants"
-    "bonds bonds bonds";
-  gap: 1.15rem;
-  isolation: isolate;
+  gap: clamp(0.55rem, 1.4vw, 1rem);
+  min-width: 0;
+  padding: clamp(0.65rem, 1.6vw, 1.15rem);
 }
 
-.relationship-matrix-grid::before,
-.relationship-matrix-grid::after {
-  content: none;
+.relationship-matrix-focus {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(0.6rem, 1.8vw, 1.1rem);
+  min-width: 0;
+  padding: clamp(0.5rem, 1.7vw, 0.85rem);
+  border: 3px double var(--matrix-brass);
+  background: var(--administration-paper-light, var(--matrix-paper));
 }
 
-.relationship-matrix-sector {
-  position: relative;
-  z-index: 1;
-  padding: 0.85rem;
-  border: 1px solid rgba(126, 80, 31, 0.4);
-  border-radius: 0.65rem;
-  background: rgba(255, 247, 218, 0.77);
-  box-shadow: 0 0.55rem 1.5rem rgba(76, 42, 14, 0.13), inset 0 0 0 1px rgba(255, 251, 231, 0.7);
+.relationship-matrix-focus__portrait {
+  width: clamp(3.55rem, 8vw, 5.2rem);
+  height: clamp(4.5rem, 10.1vw, 6.15rem);
+  padding: 2px;
+  border: 1px solid var(--matrix-brass);
+  background: #debb85;
 }
 
-.relationship-matrix-sector--ancestors { grid-area: ancestors; }
-.relationship-matrix-sector--collateral { grid-area: collateral; }
-.relationship-matrix-sector--bonds { grid-area: bonds; }
-.relationship-matrix-sector--descendants { grid-area: descendants; }
-
-.relationship-matrix-sector > header {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 1rem;
-  margin-bottom: 0.7rem;
-  padding-bottom: 0.5rem;
-  border-bottom: 1px solid rgba(126, 80, 31, 0.28);
-  flex-wrap: wrap;
+.relationship-matrix-portrait {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
 }
 
-.relationship-matrix-sector > header h3,
-.relationship-matrix-sector > header span {
+.relationship-matrix-focus__copy {
+  min-width: 0;
+}
+
+.relationship-matrix-focus h3,
+.relationship-matrix-focus p {
   margin: 0;
 }
 
-.relationship-matrix-sector > header h3 {
-  font-family: Cinzel, serif;
-  font-size: 1rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+.relationship-matrix-focus h3 {
+  color: var(--matrix-accent);
+  font: 700 clamp(1.12rem, 3.2vw, 1.85rem)/1.12 var(--font-display);
+  overflow-wrap: anywhere;
 }
 
-.relationship-matrix-sector > header span {
-  color: #765533;
-  font-family: "EB Garamond", serif;
-  font-size: 0.88rem;
-  font-style: italic;
-  order: 2;
+.relationship-matrix-focus :is(p, small) {
+  display: block;
+  margin-top: 0.17rem;
+  color: var(--matrix-muted);
+  line-height: 1.28;
+  overflow-wrap: anywhere;
 }
 
-.relationship-matrix-sector__list {
+.relationship-matrix-focus h3:focus-visible {
+  outline: 2px solid var(--matrix-focus);
+  outline-offset: 3px;
+}
+
+.relationship-matrix-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.relationship-matrix-jump {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.35rem;
+  min-width: 0;
+  min-height: 40px;
+  padding: 0.3rem 0.65rem;
+  border: 1px solid var(--matrix-divider);
+  border-radius: 0.2rem;
+  background: #fff2d6a8;
+  color: var(--matrix-accent);
+  font: 700 0.95rem/1.12 var(--font-body);
+  text-align: left;
+  cursor: pointer;
+}
+
+.relationship-matrix-jump :first-child {
+  overflow-wrap: anywhere;
+}
+
+.relationship-matrix-jump small {
+  display: inline-grid;
+  place-items: center;
+  min-height: 1.35rem;
+  min-width: 1.35rem;
+  padding-inline: 0.18rem;
+  border: 1px solid #ab88518c;
+  border-radius: 0.17rem;
+  background: #edcc8f70;
+  color: var(--matrix-muted);
+  font-size: 0.76rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.relationship-matrix-jump:hover,
+.relationship-matrix-jump:focus-visible {
+  border-color: var(--matrix-focus);
+  background: #efd39e;
+}
+
+.relationship-matrix-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
-  gap: 0.55rem;
+  gap: 0.65rem;
 }
 
-.relationship-matrix-sector--collateral .relationship-matrix-sector__list {
-  grid-template-columns: 1fr;
+.relationship-matrix-sector {
+  min-width: 0;
+  border: 1px solid var(--matrix-divider);
+  background: #fff6db99;
+}
+
+.relationship-matrix-sector__heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 43px;
+  padding: 0.42rem 0.65rem;
+  list-style: none;
+  background: var(--administration-paper-dark, #ead09d);
+  cursor: pointer;
+}
+
+.relationship-matrix-sector__heading::-webkit-details-marker {
+  display: none;
+}
+
+.relationship-matrix-sector__heading::after {
+  border-block: 4px solid transparent;
+  border-inline-start: 5px solid var(--matrix-accent);
+  content: '';
+}
+
+.relationship-matrix-sector[open] > .relationship-matrix-sector__heading {
+  border-block-end: 1px solid var(--matrix-divider);
+}
+
+.relationship-matrix-sector[open] > .relationship-matrix-sector__heading::after {
+  transform: rotate(90deg);
+}
+
+.relationship-matrix-sector__heading h3 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.2rem 0.8rem;
+  min-width: 0;
+  margin: 0;
+  color: var(--matrix-accent);
+  font: 700 clamp(0.9rem, 1.5vw, 1.09rem)/1.2 var(--font-display);
+  overflow-wrap: anywhere;
+}
+
+.relationship-matrix-sector__count {
+  color: var(--matrix-muted);
+  font: 600 0.82rem/1.1 var(--font-body);
+  white-space: nowrap;
+}
+
+.relationship-matrix-sector__body {
+  min-width: 0;
+  padding: clamp(0.4rem, 1.1vw, 0.65rem);
+}
+
+.relationship-matrix-cards,
+.relationship-matrix-unions__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
+  gap: 0.45rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.relationship-matrix-cards > li {
+  display: flex;
+  min-width: 0;
 }
 
 .relationship-matrix-card {
   display: grid;
-  grid-template-columns: 3.35rem minmax(0, 1fr);
+  grid-template-columns: clamp(2.1rem, 4vw, 2.9rem) minmax(0, 1fr) max-content;
   align-items: center;
-  gap: 0.7rem;
+  width: 100%;
   min-width: 0;
-  padding: 0.45rem;
-  border: 1px solid rgba(115, 72, 27, 0.3);
-  border-radius: 0.35rem;
-  background: rgba(255, 252, 234, 0.86);
-  color: #3e240f;
+  gap: 0.46rem;
+  padding: 0.34rem 0.4rem;
+  border: 1px solid #bb9c6c;
+  border-radius: 2px;
+  background: #fff8e4d9;
+  color: var(--matrix-ink);
   text-align: left;
-  box-shadow: 0 0.18rem 0.55rem rgba(76, 42, 14, 0.1);
   cursor: pointer;
-  transition: transform 150ms ease, border-color 150ms ease, box-shadow 150ms ease;
 }
 
 .relationship-matrix-card:hover,
 .relationship-matrix-card:focus-visible {
-  transform: translateY(-2px);
-  border-color: #9b5b2a;
-  box-shadow: 0 0.45rem 1rem rgba(76, 42, 14, 0.2);
-  outline: none;
+  border-color: var(--matrix-focus);
+  background: #f5dfb1;
 }
 
-.relationship-matrix-card__portrait {
-  width: 3.35rem;
-  height: 3.35rem;
-  object-fit: cover;
-  object-position: center top;
-  border: 2px solid #b7843e;
-  border-radius: 50%;
-  background: #c7a273;
+.relationship-matrix-dialog :is(.relationship-matrix-card, .relationship-matrix-sector__heading, .relationship-matrix-jump):focus-visible {
+  position: relative;
+  z-index: 1;
+  outline: 2px solid var(--matrix-focus);
+  outline-offset: -2px;
+}
+
+.relationship-matrix-card .relationship-matrix-portrait {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  border: 1px solid var(--matrix-brass);
+  background: #dec196;
 }
 
 .relationship-matrix-card__copy {
   display: grid;
   min-width: 0;
+  gap: 0.08rem;
+  line-height: 1.15;
 }
 
-.relationship-matrix-card__copy strong,
-.relationship-matrix-card__copy small,
-.relationship-matrix-card__relations {
+.relationship-matrix-card__copy > * {
   overflow-wrap: anywhere;
 }
 
 .relationship-matrix-card__copy strong {
-  font-family: Cinzel, serif;
-  font-size: 0.82rem;
+  font: 700 clamp(0.84rem, 1.35vw, 1.02rem)/1.18 var(--font-display);
 }
 
 .relationship-matrix-card__copy small {
-  color: #765533;
-  font-family: "EB Garamond", serif;
+  color: var(--matrix-muted);
+  font-size: 0.81rem;
 }
 
 .relationship-matrix-card__relations {
-  color: #8e2724;
-  font-family: Cinzel, serif;
-  font-size: 0.62rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  color: var(--matrix-accent);
+  font: 750 0.78rem/1.1 var(--font-body);
 }
 
-.relationship-matrix-focus {
-  grid-area: focus;
-  place-self: center;
-  position: relative;
-  z-index: 2;
-  display: grid;
-  grid-template-columns: 6rem minmax(0, 1fr) auto;
-  column-gap: 1.25rem;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  padding: 1.2rem;
-  border: 0.22rem double #d5a849;
-  border-radius: 0.65rem;
-  background: linear-gradient(110deg, #fff5cf, #e6cc97);
-  box-shadow: 0 0.5rem 1.5rem #3c1d0c20;
+.relationship-matrix-card__arrow {
+  color: var(--matrix-accent);
+  font: 700 1.35rem/1 var(--font-body);
+}
+
+.relationship-matrix-unions__list {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  align-items: start;
+  gap: 0.6rem;
+}
+
+.relationship-matrix-union,
+.relationship-matrix-unassigned {
+  min-width: 0;
+  padding: 0.63rem;
+  border: 1px solid var(--matrix-divider);
+  background: var(--administration-paper-light, var(--matrix-paper));
+}
+
+.relationship-matrix-union.is-selected {
+  border-color: var(--matrix-focus);
+  outline: 2px solid var(--matrix-focus);
+  outline-offset: 1px;
+}
+
+.relationship-matrix-union__header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.2rem 0.55rem;
+  margin-bottom: 0.45rem;
+}
+
+.relationship-matrix-union h4,
+.relationship-matrix-unassigned h4 {
+  margin: 0;
+  color: var(--matrix-accent);
+  font: 700 0.92rem/1.2 var(--font-display);
+  overflow-wrap: anywhere;
+}
+
+.relationship-matrix-union__header p {
+  margin: 0;
+  color: var(--matrix-muted);
+  font-size: 0.85rem;
+}
+
+.relationship-matrix-union__note {
+  margin: 0 0 0.55rem;
+  color: var(--matrix-muted);
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.relationship-matrix-family-link {
+  margin-top: 0.48rem;
+  line-height: 1.2;
   text-align: left;
 }
 
-.relationship-matrix-focus__orbit {
-  display: none;
+.relationship-matrix-union__children {
+  margin-top: 0.55rem;
+  padding-left: 0.62rem;
+  border-inline-start: 2px solid var(--matrix-divider);
 }
 
-.relationship-matrix-focus__portrait {
-  width: 6rem;
-  height: 6rem;
-  grid-column: 1;
-  grid-row: 1 / 5;
-  padding: 0.25rem;
-  border: 2px solid #80502b;
-  border-radius: 50%;
-  background: #d1aa75;
-  box-shadow: inset 0 0 0 0.2rem #e9c873, 0 0.55rem 1.1rem rgba(62, 29, 10, 0.28);
+.relationship-matrix-union__children h5 {
+  margin: 0 0 0.35rem;
+  color: var(--matrix-accent);
+  font: 750 0.86rem/1.18 var(--font-body);
 }
 
-.relationship-matrix-focus__portrait img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center top;
-  border-radius: 50%;
+.relationship-matrix-union__children h5 span {
+  margin-left: 0.3rem;
+  color: var(--matrix-muted);
+  font-weight: 500;
 }
 
-.relationship-matrix-focus__eyebrow {
-  grid-column: 2;
-  color: #8e2724;
-  font-family: Cinzel, serif;
-  font-size: 0.62rem;
-  font-weight: 700;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
+.relationship-matrix-unassigned {
+  margin-top: 0.55rem;
 }
 
-.relationship-matrix-focus h3,
-.relationship-matrix-focus p,
-.relationship-matrix-focus small {
-  margin: 0;
-  grid-column: 2;
+.relationship-matrix-unassigned h4 {
+  margin-bottom: 0.45rem;
 }
-
-.relationship-matrix-focus h3 {
-  margin-top: 0.2rem;
-  font-family: Cinzel, serif;
-  font-size: 1.25rem;
-}
-
-.relationship-matrix-focus p,
-.relationship-matrix-focus small {
-  font-family: "EB Garamond", serif;
-}
-
-.relationship-matrix-focus__count {
-  grid-column: 3;
-  grid-row: 1 / 5;
-  padding: 0.22rem 0.65rem;
-  border: 1px solid rgba(113, 66, 26, 0.35);
-  border-radius: 999px;
-  background: rgba(255, 245, 207, 0.55);
-  color: #6d4323;
-  font-size: 0.68rem;
-}
-
-.relationship-matrix-unions { grid-area: unions; min-width: 0; }
-.relationship-matrix-unions > header h3 { margin: 0; font: 600 1.05rem Cinzel, serif; }
-.relationship-matrix-unions > header p { margin: 0.35rem 0 0.9rem; color: #765533; }
-.relationship-matrix-unions__list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 0.85rem; }
-.relationship-matrix-union { padding: 0.85rem; border: 1px solid #9d7b4c; border-radius: 0.6rem; background: #fff7e1d9; box-shadow: 0 0.3rem 1rem #4c2a0e14; }
-.relationship-matrix-union.is-selected { outline: 3px solid #98651e; outline-offset: 2px; }
-.relationship-matrix-union > header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.3rem; margin-bottom: 0.65rem; }
-.relationship-matrix-union > header strong { color: #704485; font: 700 0.9rem Cinzel, serif; }
-.relationship-matrix-union > header span { font-size: 0.8rem; color: #765533; }
-.relationship-matrix-union__children { margin: 0.8rem 0 0 1rem; padding-left: 0.8rem; border-left: 2px solid #b49a71; }
-.relationship-matrix-union__children h4, .relationship-matrix-unassigned h4 { margin: 0 0 0.5rem; font-size: 0.8rem; }
-.relationship-matrix-union__children .relationship-matrix-card { width: 100%; margin-bottom: 0.4rem; }
-.relationship-matrix-unassigned { margin-top: 0.9rem; padding: 0.75rem; border: 1px dashed #9d7b4c; }
 
 .relationship-matrix-empty {
   margin: 0;
-  color: #856847;
-  font-family: "EB Garamond", serif;
-  font-style: italic;
+  color: var(--matrix-muted);
+  font-size: 0.86rem;
 }
 
-@media (max-width: 760px) {
+.relationship-matrix-missing {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.65rem;
+  padding: 0.45rem 0.55rem;
+  border: 1px dashed var(--matrix-divider);
+  background: #f8e6be65;
+  color: var(--matrix-muted);
+  font-size: 0.87rem;
+}
+
+.relationship-matrix-missing p {
+  margin: 0;
+  color: var(--matrix-accent);
+  font-weight: 700;
+}
+
+.relationship-matrix-missing ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.17rem 0.65rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.relationship-matrix-missing li::before {
+  margin-inline-end: 0.25rem;
+  content: '·';
+}
+
+@media (max-width: 620px) {
+  .relationship-matrix-dialog {
+    width: calc(100vw - 1rem);
+    max-height: calc(100dvh - 1rem);
+  }
+
   .relationship-matrix-dialog__header {
-    align-items: flex-start;
+    display: block;
+    padding: 0.58rem 3.65rem 0.58rem 0.72rem;
   }
 
-  .relationship-matrix-dialog__header [data-matrix-count] {
-    display: none;
+  .relationship-matrix-dialog__actions {
+    justify-content: flex-start;
   }
 
-  .relationship-matrix-shell {
-    min-width: 0;
-    padding: 0.75rem;
+  .relationship-matrix-dialog__actions:has(.button:not([hidden])) {
+    margin-top: 0.35rem;
   }
 
-  .relationship-matrix-grid {
-    display: flex;
-    flex-direction: column;
-    min-height: auto;
+  .relationship-matrix-dialog__actions [data-matrix-action="close"] {
+    position: absolute;
+    top: 0.53rem;
+    right: 0.62rem;
   }
 
-  .relationship-matrix-focus {
-    order: -2;
-    grid-template-columns: 5rem minmax(0, 1fr);
-    padding: 0.75rem;
-    column-gap: 0.75rem;
+  .relationship-matrix-dialog__actions .button {
+    min-height: 33px;
+    padding: 0.32rem 0.48rem;
+    font-size: 0.72rem;
   }
 
-  .relationship-matrix-focus__portrait { width: 5rem; height: 5rem; }
-  .relationship-matrix-unions { order: -1; }
-  .relationship-matrix-focus__count { grid-column: 2; grid-row: 5; margin-top: 0.4rem; }
-  .relationship-matrix-dialog__header { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.5rem; padding: 0.75rem; }
-  .relationship-matrix-dialog__actions { display: grid; grid-template-columns: 1fr auto; gap: 0.3rem; }
-  .relationship-matrix-dialog__actions [data-matrix-action="back"] { grid-column: 1; grid-row: 1; }
-  .relationship-matrix-dialog__actions [data-matrix-action="close"] { grid-column: 2; grid-row: 1; }
-  .relationship-matrix-dialog__actions [data-matrix-action="reset"] { grid-column: 1 / 3; grid-row: 2; }
-  .relationship-matrix-dialog__actions .button { padding: 0.4rem; font-size: 0.7rem; }
-
-  .relationship-matrix-sector > header {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 0.15rem;
-  }
-
-  .relationship-matrix-sector > header span {
-    order: initial;
-  }
-}
-.relationship-matrix-union__note {
-  margin: 0 0 12px;
-  color: var(--ink-muted, #6b6259);
-  overflow-wrap: anywhere;
-  white-space: pre-wrap;
 }

@@ -1,0 +1,191 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--roter-drache-cadwaladr",
+  "slug": "cadwaladr-brynach",
+  "identity": {
+    "name": "Cadwaladr Brynach",
+    "aliases": [],
+    "worldPersonId": "person--roter-drache--cadwaladr"
+  },
+  "classification": {
+    "primary": {
+      "kind": "group",
+      "id": "zum-roten-drachen",
+      "label": "Zum Roten Drachen",
+      "source": "archive-tab"
+    },
+    "familyStatus": "pending",
+    "families": [],
+    "familyAlternatives": [],
+    "groups": [
+      {
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      }
+    ],
+    "places": [],
+    "legacy": {
+      "tabs": [
+        "Zum Roten Drachen"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "roter-drache-cadwaladr",
+      "documentIds": [
+        "roter-drache-cadwaladr"
+      ],
+      "documents": [
+        {
+          "documentId": "roter-drache-cadwaladr",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/cadwaladr.json",
+    "sourceExportedAt": "2026-12-05T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "roter-drache-cadwaladr"
+    ],
+    "contentHash": "b821617354704d368bca150ff1ecd7ab1c738841c59bb92b740361864a865180"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "roter-drache"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "roter-drache-cadwaladr",
+        "name": "Cadwaladr Brynach",
+        "title": "Konstabler und Ermittler",
+        "role": "Konstabler und Ermittler",
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/cadwaladr-portraet-v1.webp",
+        "bio": "Cadwaladr sammelt im Auftrag der Gafyr Aussagen und Spuren zu den Schwarzen Zitteraalen. Am Tresen hört er aufmerksam zu. In seiner Kammer ordnet er Zeugenaussagen und Schadensprotokolle für den wöchentlichen Bericht an den Kriegswart.",
+        "gender": "male",
+        "fraktion": "Haus Gafyr",
+        "archived": false,
+        "status": "active",
+        "relevance": "minor",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+        "identity": {
+          "worldPersonId": "person--roter-drache--cadwaladr"
+        },
+        "genealogy": {
+          "worldPersonId": "person--roter-drache--cadwaladr",
+          "sex": "male",
+          "sources": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Cadwaladr Brynach",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Cadwaladr Brynach"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Konstabler und Ermittler"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/cadwaladr-portraet-v1.webp",
+            "biographyTitle": "Konstabler und Ermittler",
+            "biographyText": "<p>Cadwaladr sammelt im Auftrag der Gafyr Aussagen und Spuren zu den Schwarzen Zitteraalen. Am Tresen hört er aufmerksam zu. In seiner Kammer ordnet er Zeugenaussagen und Schadensprotokolle für den wöchentlichen Bericht an den Kriegswart.</p>",
+            "documentsTitle": "Anlaufpunkt",
+            "documents": [
+              {
+                "title": "Zum Roten Drachen",
+                "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "roter-drache-cadwaladr",
+    "name": "Cadwaladr Brynach",
+    "title": "Konstabler und Ermittler",
+    "role": "Konstabler und Ermittler",
+    "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/cadwaladr-portraet-v1.webp",
+    "bio": "Cadwaladr sammelt im Auftrag der Gafyr Aussagen und Spuren zu den Schwarzen Zitteraalen. Am Tresen hört er aufmerksam zu. In seiner Kammer ordnet er Zeugenaussagen und Schadensprotokolle für den wöchentlichen Bericht an den Kriegswart.",
+    "gender": "male",
+    "fraktion": "Haus Gafyr",
+    "archived": false,
+    "status": "active",
+    "relevance": "minor",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+    "identity": {
+      "worldPersonId": "person--roter-drache--cadwaladr"
+    },
+    "genealogy": {
+      "worldPersonId": "person--roter-drache--cadwaladr",
+      "sex": "male",
+      "sources": [],
+      "status": "",
+      "birth": "",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "",
+      "portraitPlaceholder": "",
+      "tags": [],
+      "relationships": {
+        "parents": [],
+        "partners": [],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Cadwaladr Brynach",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Cadwaladr Brynach"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Konstabler und Ermittler"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/cadwaladr-portraet-v1.webp",
+        "biographyTitle": "Konstabler und Ermittler",
+        "biographyText": "<p>Cadwaladr sammelt im Auftrag der Gafyr Aussagen und Spuren zu den Schwarzen Zitteraalen. Am Tresen hört er aufmerksam zu. In seiner Kammer ordnet er Zeugenaussagen und Schadensprotokolle für den wöchentlichen Bericht an den Kriegswart.</p>",
+        "documentsTitle": "Anlaufpunkt",
+        "documents": [
+          {
+            "title": "Zum Roten Drachen",
+            "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+          }
+        ]
+      }
+    },
+    "aliases": []
+  }
+}

@@ -1,3 +1,5 @@
+@import url('../../shared/layout/responsive-widths.css');
+
 /* The world atlas is opt-in. Editors, maps and other applications keep their own styles. */
 body.world-codex {
   --codex-ink: #30291f;
@@ -10,6 +12,7 @@ body.world-codex {
   --codex-serif: 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif;
   --codex-label: Verdana, Arial, sans-serif;
   --codex-width: 1280px;
+  --codex-gutters: 64px;
   margin: 0;
   color: var(--codex-ink);
   background: radial-gradient(ellipse at 50% 0, #42392b, transparent 65rem), #201e19;
@@ -17,7 +20,7 @@ body.world-codex {
 }
 
 .world-codex :is(.kingdom-page, .place-page, .haeuser-page) {
-  width: min(calc(100% - 64px), var(--codex-width));
+  width: min(calc(100% - var(--codex-gutters)), var(--codex-width));
   margin: 0 auto 64px;
   padding: 0 clamp(20px, 3.5vw, 48px) 48px;
   border: 1px solid #b7a27b;
@@ -93,7 +96,7 @@ body.world-codex {
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  width: min(calc(100% - 64px), var(--codex-width));
+  width: min(calc(100% - var(--codex-gutters)), var(--codex-width));
   min-height: 76px;
   margin: auto;
   color: #cbb998;
@@ -121,6 +124,17 @@ body.world-codex {
 }
 .codex-chapter-list a { display: block; padding: 9px 4px; color: var(--codex-ink); text-decoration: none; border-bottom: 1px solid var(--codex-rule); }
 .codex-chapter-list a:hover { color: var(--codex-rubric); background: #e5d7ba; }
+
+@media screen and (min-width: 100rem) {
+  body.world-codex {
+    --codex-width: var(--aleria-record-width);
+    --codex-gutters: calc(var(--aleria-layout-gutter) * 2);
+  }
+
+  .world-codex :is(.herrschaft-copy, .kingdom-main-column, .orte-place-prose) > :is(p, ul, ol) {
+    max-inline-size: var(--aleria-reading-width);
+  }
+}
 
 @media (max-width: 760px) {
   body.world-codex { font-size: 16px; }

@@ -4,7 +4,7 @@ import { createGitHubFamilyRepository } from './modules/github-publication/githu
 import { createAlmanachCharacterRepository } from './modules/almanach-bridge/almanach-character-repository.js';
 import { resolveCanonicalFamilyId, RETIRED_FAMILY_IDS } from './modules/family-registry/family-id-aliases.js';
 import { createLocalFamilyLinkResolver } from './modules/family-registry/family-navigation.js';
-import { createProjectFamilyLinkResolver, loadProjectFamilyPayload } from './modules/family-registry/project-family-payload.js';
+import { createProjectFamilyLinkResolver, loadProjectFamilyPayload, loadProjectFamilyRecord } from './modules/family-registry/project-family-payload.js';
 import { applyPublishedFamilyPriority } from './modules/family-sync/published-family-priority.js?v=20261104-content-lore-v1';
 import { hasLocalFamilyWork } from './services/family-persistence.js';
 import {
@@ -48,7 +48,7 @@ async function loadWorkspaceData() {
 }
 
 const [{ createAppController }, { projectPayload, registryWorkspace }] = await Promise.all([
-  import('./ui/app-controller.js?v=20261204-tree-workspace-v2'),
+  import('./ui/app-controller.js?v=20261205-relationship-matrix-links'),
   loadWorkspaceData()
 ]);
 const projectOriginFamily = registryWorkspace?.projectOriginFamily || projectPayload?.family;
@@ -74,6 +74,10 @@ const controller = createAppController({
   listLocalDrafts: registryWorkspace?.listLocalDrafts,
   familyLibrary: registryWorkspace?.familyLibrary,
   resolveFamilyLink,
+  loadLinkedFamilyRecord: projectPayload
+    ? loadProjectFamilyRecord
+    : familyId => registryWorkspace.familyLibrary.loadFamilyById(familyId, storage)
+      || registryWorkspace.latestLocalFamilySource.loadById(familyId),
   resolveHouse: projectPayload?.resolveHouse,
   workspaceMode: workspaceAccess.mode,
   requestEditOnInit: workspaceAccess.shouldRequestPassword,

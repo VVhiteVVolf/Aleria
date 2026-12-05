@@ -31,6 +31,12 @@ export const PREPARATIONS = Object.freeze([
     summary:'Figuren, Häuser, Orte, Fraktionen, Kreaturen und Gegenstände in einer Mappe entwerfen. Bildvarianten vergleichen, Entwürfe verknüpfen und Entscheidungen festhalten. Mit sechs Musterentwürfen und dem Orts-Pitch für Caer Ysgellfor.',
     keywords:'Charakter Persönlichkeit Traits Haus Familie Wappen Gefährten Ortswerkstatt Fraktionswerkstatt Kreaturenwerkstatt Gegenstandsentwurf Item Planung Caer Ysgellfor Orts-Pitch'
   },
+  {
+    id:'partnerwahl',name:'Partnerwahl',folder:'Partnerwahl',group:'concepts',
+    kind:'Beziehungsplanung',image:'./Partnerwahl/assets/icons/planung.webp',
+    summary:'Ehen, Vormundschaften, Rittervaterschaften und weitere Beziehungen aus den Stammbaumakten planen.',
+    keywords:'Matchmaker Ehe Verlobung Mündel Vormundschaft Rittervaterschaft Freundschaft Fehde'
+  },
   {id:'adharath',name:'Adharath · Dúinreach',folder:'Adharath',group:'realms',kind:'Nomadenvolk',crest:'assets/emblems/previews/realm-duinreach.webp',summary:'Zwölf wandernde albische Stämme bewahren das Erbe des verlorenen Fürstentums Dúinreach.'},
   {id:'blutstadt',name:'Die Blutstadt',folder:'Blutstadt',group:'realms',kind:'Stadt und Inselherrschaften',crest:'assets/crests/blutstadt.webp',summary:'Die ehemalige Kaiserstadt zwischen Alerischer Kirche, Gilden und mächtigen Bürgerhäusern.'},
   {id:'ishtaran',name:'Ishtaran',folder:'Ishtaran',group:'realms',kind:'Sultanat',crest:'assets/emblems/previews/source-07.webp',summary:'Das Erbe Maghneachs, die Dualität und die Häuser der Steppen- und Reiterkultur.'},

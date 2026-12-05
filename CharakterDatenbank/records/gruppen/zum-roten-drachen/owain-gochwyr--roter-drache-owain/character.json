@@ -1,0 +1,206 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--roter-drache-owain",
+  "slug": "owain-gochwyr",
+  "identity": {
+    "name": "Owain Gochwyr",
+    "aliases": [],
+    "worldPersonId": "person--roter-drache--owain"
+  },
+  "classification": {
+    "primary": {
+      "kind": "group",
+      "id": "zum-roten-drachen",
+      "label": "Zum Roten Drachen",
+      "source": "archive-tab"
+    },
+    "familyStatus": "pending",
+    "families": [],
+    "familyAlternatives": [],
+    "groups": [
+      {
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      }
+    ],
+    "places": [],
+    "legacy": {
+      "tabs": [
+        "Zum Roten Drachen"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "roter-drache-owain",
+      "documentIds": [
+        "roter-drache-owain"
+      ],
+      "documents": [
+        {
+          "documentId": "roter-drache-owain",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/owain.json",
+    "sourceExportedAt": "2026-12-05T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "roter-drache-owain"
+    ],
+    "contentHash": "d6a3befac5348b116e70d5c3d9ed6a1c015a8c2fcecfe2344a0f87edccc2079d"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "roter-drache"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "roter-drache-owain",
+        "name": "Owain Gochwyr",
+        "title": "Stallherr und Gerätemeister",
+        "role": "Stallherr und Gerätemeister",
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/owain-portraet-v1.webp",
+        "bio": "Owain verantwortet Pferde, Anspannungen und Geräte. Im Werksschuppen repariert er Wagen und Werkzeug. Zusammen mit Iolo und der Hofhilfe hält er Zufahrt und Stall für die nächste Fuhre bereit.",
+        "gender": "male",
+        "fraktion": "Zum Roten Drachen",
+        "age": 60,
+        "birth": "1680",
+        "archived": false,
+        "status": "active",
+        "relevance": "minor",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+        "currentLocation": "Zum Roten Drachen",
+        "identity": {
+          "worldPersonId": "person--roter-drache--owain"
+        },
+        "genealogy": {
+          "worldPersonId": "person--roter-drache--owain",
+          "sex": "male",
+          "birth": "1680",
+          "sources": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Owain Gochwyr",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Owain Gochwyr"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "60 Jahre"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Stallherr und Gerätemeister"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/owain-portraet-v1.webp",
+            "biographyTitle": "Stallherr und Gerätemeister",
+            "biographyText": "<p>Owain verantwortet Pferde, Anspannungen und Geräte. Im Werksschuppen repariert er Wagen und Werkzeug. Zusammen mit Iolo und der Hofhilfe hält er Zufahrt und Stall für die nächste Fuhre bereit.</p><p>Egans älterer Bruder. Vater von Iolo und Nia.</p>",
+            "documentsTitle": "Arbeitsort",
+            "documents": [
+              {
+                "title": "Zum Roten Drachen",
+                "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "roter-drache-owain",
+    "name": "Owain Gochwyr",
+    "title": "Stallherr und Gerätemeister",
+    "role": "Stallherr und Gerätemeister",
+    "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/owain-portraet-v1.webp",
+    "bio": "Owain verantwortet Pferde, Anspannungen und Geräte. Im Werksschuppen repariert er Wagen und Werkzeug. Zusammen mit Iolo und der Hofhilfe hält er Zufahrt und Stall für die nächste Fuhre bereit.",
+    "gender": "male",
+    "fraktion": "Zum Roten Drachen",
+    "age": 60,
+    "birth": "1680",
+    "archived": false,
+    "status": "active",
+    "relevance": "minor",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+    "currentLocation": "Zum Roten Drachen",
+    "identity": {
+      "worldPersonId": "person--roter-drache--owain"
+    },
+    "genealogy": {
+      "worldPersonId": "person--roter-drache--owain",
+      "sex": "male",
+      "birth": "1680",
+      "sources": [],
+      "status": "",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "",
+      "portraitPlaceholder": "",
+      "tags": [],
+      "relationships": {
+        "parents": [],
+        "partners": [],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Owain Gochwyr",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Owain Gochwyr"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "60 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Stallherr und Gerätemeister"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/owain-portraet-v1.webp",
+        "biographyTitle": "Stallherr und Gerätemeister",
+        "biographyText": "<p>Owain verantwortet Pferde, Anspannungen und Geräte. Im Werksschuppen repariert er Wagen und Werkzeug. Zusammen mit Iolo und der Hofhilfe hält er Zufahrt und Stall für die nächste Fuhre bereit.</p><p>Egans älterer Bruder. Vater von Iolo und Nia.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Zum Roten Drachen",
+            "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+          }
+        ]
+      }
+    },
+    "aliases": []
+  }
+}

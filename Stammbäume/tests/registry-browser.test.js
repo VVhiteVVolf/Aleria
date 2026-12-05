@@ -381,13 +381,13 @@ test('historical simple knight names and IDs share the lower-knight rank and gro
   assert.ok(searchRegistry(index, 'Einfaches Ritterhaus Chamois').families.some(entry => entry.record.id === 'haus-chamois'));
 });
 
-test('Falto lives only under Venalys; Twyllod and Penrudd share the existing Gwynthor location', () => {
+test('Falto lives under Venalys; Twyllod is filed under its farm in the existing Gwynthor area', () => {
   const index = createRegistryBrowserIndex(FAMILY_REGISTRY, FAMILY_REGISTRY_FOLDERS);
   assert.equal(index.nodes.has(registryPathKey(legacyGwynthorPath)), false);
   const gwynthor = resolveRegistryLocation(index, gwynthorPath);
-  for (const id of ['haus-twyllod', 'haus-penrudd']) {
-    assert.ok(gwynthor.records.some(record => record.id === id), id);
-  }
+  const twyllod = resolveRegistryLocation(index, [...gwynthorPath, 'Twyllod-Hof']);
+  assert.deepEqual(twyllod.records.map(record => record.id), ['haus-twyllod']);
+  assert.ok(gwynthor.records.some(record => record.id === 'haus-penrudd'));
   assert.ok(!gwynthor.familyIds.has('haus-falto'));
   const falto = index.families.get('haus-falto');
   assert.deepEqual(falto.placements.map(({ node }) => node.path), [['Venalys']]);

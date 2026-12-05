@@ -85,6 +85,13 @@
 }
 .inline-module-splitter { background: var(--module-line); border: none; }
 
+@media (min-width: 112rem) {
+  .modal-story-description:not(:has(table, img, iframe, video)),
+  .modal-story-description > :is(p, ul, ol, blockquote) {
+    max-inline-size: var(--aleria-reading-width, 76ch);
+  }
+}
+
 @container (max-width: 680px) {
   .modal-story-row { flex-direction: column; overflow-y: auto; }
   .modal-story-row .modal-img-col { min-width: 100%; max-width: 100%; height: 240px; flex: 0 0 auto; border-right: none; }

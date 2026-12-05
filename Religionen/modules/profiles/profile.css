@@ -44,6 +44,12 @@
 .profile-pagination a { text-decoration: none; font-size: 15px; color: var(--faith-green); padding-block: 8px; }
 .profile-pagination small { display: block; color: var(--faith-muted); font-size: 10px; margin-bottom: 8px; }
 .profile-pagination a:last-child { text-align: right; }
+@media screen and (min-width: 100rem) {
+  .profile-body {
+    grid-template-columns: minmax(0, var(--aleria-reading-width, 76ch)) minmax(13rem, 17rem);
+  }
+}
+
 @media (max-width: 1100px) {
   .profile-cover.has-portrait { grid-template-columns: minmax(0, 1fr) 265px; gap: 24px; }
   .profile-cover { grid-template-columns: minmax(0, 1fr) 175px; gap: 22px; }

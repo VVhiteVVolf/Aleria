@@ -74,7 +74,11 @@ button { cursor: pointer; }
   object-fit: contain;
 }
 
-.hero-copy { max-width: 720px; }
+.hero-copy {
+  min-width: 0;
+  max-width: 720px;
+  overflow-wrap: anywhere;
+}
 
 .eyebrow {
   margin: 0 0 10px;

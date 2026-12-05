@@ -1,0 +1,62 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-05T00:00:00.000Z",
+  "assignedTab": "Zum Roten Drachen",
+  "sourcePath": "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/hotemra.json",
+  "character": {
+    "id": "roter-drache-hotemra",
+    "name": "Hotemra",
+    "title": "Aufspürer der Schwarzfische",
+    "role": "Aufspürer der Schwarzfische",
+    "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/hotemra-portraet-v1.webp",
+    "bio": "Hotemra stammt aus Kemetara und dient als Aufspürer der Schwarzfische. Zwischen Morddwr und Bronfelen übernimmt er kleinere Aufträge, solange deren Verhandlungen mit der Grafschaft laufen. Im Roten Drachen beobachtet er den Verkehr auf der Straße und hört auf Neuigkeiten.",
+    "gender": "male",
+    "fraktion": "Schwarzfische",
+    "origin": "Kemetara",
+    "archived": false,
+    "status": "active",
+    "relevance": "minor",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+    "identity": {
+      "worldPersonId": "person--roter-drache--hotemra"
+    },
+    "genealogy": {
+      "worldPersonId": "person--roter-drache--hotemra",
+      "sex": "male",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Hotemra",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Hotemra"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Aufspürer der Schwarzfische"
+        },
+        {
+          "label": "Herkunft",
+          "value": "Kemetara"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/hotemra-portraet-v1.webp",
+        "biographyTitle": "Aufspürer der Schwarzfische",
+        "biographyText": "<p>Hotemra stammt aus Kemetara und dient als Aufspürer der Schwarzfische. Zwischen Morddwr und Bronfelen übernimmt er kleinere Aufträge, solange deren Verhandlungen mit der Grafschaft laufen. Im Roten Drachen beobachtet er den Verkehr auf der Straße und hört auf Neuigkeiten.</p>",
+        "documentsTitle": "Anlaufpunkt",
+        "documents": [
+          {
+            "title": "Zum Roten Drachen",
+            "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+          }
+        ]
+      }
+    }
+  }
+}

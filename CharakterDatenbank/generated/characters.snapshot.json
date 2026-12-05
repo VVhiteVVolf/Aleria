@@ -1056,6 +1056,28 @@
     "Charakter Archiv Exporte/Melog Honigtoertchen/person-d32c2160.json",
     "Charakter Archiv Exporte/Melog Honigtoertchen/person-d5f1d52b.json",
     "Charakter Archiv Exporte/Melog Honigtoertchen/person-d9df75d6.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/alun.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/bryn.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/cadfan.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/cadwaladr.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/caradog.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/catrin.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/dafydd.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/gethin.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/goron.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/gwilym.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/haldor.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/hotemra.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/idwal.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/iolo.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/irfon.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/mael.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/mared.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/owain.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/rhiannon.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/robyn.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/sioned.json",
+    "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/tegan.json",
     "Charakter Archiv Exporte/Patrick Biografien 2026-11-03/person--family-tree--unknown-cadogan-spouse.json",
     "Charakter Archiv Exporte/Patrick Biografien 2026-11-03/person--haus-draenmelyn--rhiannon-draenmelyn.json",
     "Charakter Archiv Exporte/Patrick Biografien 2026-11-03/person--haus-sgrechiwr--cadogan-sgrechiwr.json",
@@ -1317,7 +1339,7 @@
     "Charakter Archiv Exporte/zitteraale-schlickzahn-2026-10-21.json",
     "Charakter Archiv Exporte/zitteraale-schwarzer-zitteraal-2026-10-21.json"
   ],
-  "sourceExportedAt": "2026-12-04T20:00:00Z",
+  "sourceExportedAt": "2026-12-05T00:00:00.000Z",
   "characters": [
     {
       "id": "kCmUm4WvMZDYetqrSWQ0",
@@ -363167,6 +363189,2157 @@
         },
         "authoredFeature": "celtigerns-amtsprofile"
       }
+    },
+    {
+      "id": "roter-drache-bryn",
+      "name": "Bryn Gochwyr",
+      "title": "Brauergeselle",
+      "role": "Brauergeselle",
+      "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/bryn-portraet-v1.webp",
+      "bio": "Egans ältester Sohn arbeitet im Brau- und Destillierhaus unter Mael Ynllym. Er lernt Herstellung, Lagerung und Qualitätsprüfung, damit die Familie den Betrieb später aus eigener Kraft weiterführen kann.",
+      "gender": "male",
+      "fraktion": "Zum Roten Drachen",
+      "age": 32,
+      "birth": "1708",
+      "archived": false,
+      "status": "active",
+      "relevance": "minor",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+      "currentLocation": "Zum Roten Drachen",
+      "identity": {
+        "worldPersonId": "person--roter-drache--bryn"
+      },
+      "genealogy": {
+        "worldPersonId": "person--roter-drache--bryn",
+        "sex": "male",
+        "birth": "1708",
+        "sources": [],
+        "status": "",
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "",
+        "portraitPlaceholder": "",
+        "tags": [],
+        "relationships": {
+          "parents": [],
+          "partners": [],
+          "children": []
+        }
+      },
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Bryn Gochwyr",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Bryn Gochwyr"
+          },
+          {
+            "label": "Alter 1740",
+            "value": "32 Jahre"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Brauergeselle"
+          }
+        ],
+        "biography": {
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/bryn-portraet-v1.webp",
+          "biographyTitle": "Brauergeselle",
+          "biographyText": "<p>Egans ältester Sohn arbeitet im Brau- und Destillierhaus unter Mael Ynllym. Er lernt Herstellung, Lagerung und Qualitätsprüfung, damit die Familie den Betrieb später aus eigener Kraft weiterführen kann.</p><p>Rhiannons Ehemann und Aluns Vater.</p>",
+          "documentsTitle": "Arbeitsort",
+          "documents": [
+            {
+              "title": "Zum Roten Drachen",
+              "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+              "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+            }
+          ]
+        }
+      },
+      "aliases": [],
+      "localRecord": {
+        "recordId": "character--roter-drache-bryn",
+        "path": "records/gruppen/zum-roten-drachen/bryn-gochwyr--roter-drache-bryn/character.json",
+        "schemaVersion": 1,
+        "contentHash": "0056598a21ba1fe1caab970ab58f208b1fe825d0c18e5e36d912cbcb217c30c4",
+        "firestoreDocumentIds": [
+          "roter-drache-bryn"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "group",
+            "id": "zum-roten-drachen",
+            "label": "Zum Roten Drachen",
+            "source": "archive-tab"
+          },
+          "familyStatus": "pending",
+          "families": [],
+          "groups": [
+            {
+              "id": "zum-roten-drachen",
+              "label": "Zum Roten Drachen",
+              "source": "archive-tab"
+            }
+          ],
+          "places": []
+        },
+        "authoredFeature": "roter-drache"
+      }
+    },
+    {
+      "id": "roter-drache-rhiannon",
+      "name": "Rhiannon Gochwyr",
+      "title": "Vorratsverwalterin",
+      "role": "Vorratsverwalterin",
+      "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/rhiannon-portraet-v1.webp",
+      "bio": "Rhiannon, geborene Mered, beschafft und lagert Lebensmittel, Rohstoffe und Trockenwaren. Für Liefermengen, Kosten und Abgaben gleicht sie ihre Vorratslisten mit Gethin Cyfrifs Büchern ab.",
+      "gender": "female",
+      "fraktion": "Zum Roten Drachen",
+      "aliases": [
+        "Rhiannon Mered"
+      ],
+      "archived": false,
+      "status": "active",
+      "relevance": "minor",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+      "currentLocation": "Zum Roten Drachen",
+      "identity": {
+        "worldPersonId": "person--roter-drache--rhiannon"
+      },
+      "genealogy": {
+        "worldPersonId": "person--roter-drache--rhiannon",
+        "sex": "female",
+        "sources": [],
+        "status": "",
+        "birth": "",
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "",
+        "portraitPlaceholder": "",
+        "tags": [],
+        "relationships": {
+          "parents": [],
+          "partners": [],
+          "children": []
+        }
+      },
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Rhiannon Gochwyr",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Rhiannon Gochwyr"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Vorratsverwalterin"
+          }
+        ],
+        "biography": {
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/rhiannon-portraet-v1.webp",
+          "biographyTitle": "Vorratsverwalterin",
+          "biographyText": "<p>Rhiannon, geborene Mered, beschafft und lagert Lebensmittel, Rohstoffe und Trockenwaren. Für Liefermengen, Kosten und Abgaben gleicht sie ihre Vorratslisten mit Gethin Cyfrifs Büchern ab.</p><p>Bryns Ehefrau und Aluns Mutter.</p>",
+          "documentsTitle": "Arbeitsort",
+          "documents": [
+            {
+              "title": "Zum Roten Drachen",
+              "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+              "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+            }
+          ]
+        }
+      },
+      "localRecord": {
+        "recordId": "character--roter-drache-rhiannon",
+        "path": "records/gruppen/zum-roten-drachen/rhiannon-gochwyr--roter-drache-rhiannon/character.json",
+        "schemaVersion": 1,
+        "contentHash": "97eecfcd8caf6f0104c1a9e119219d399c00ed7a476285678ac49306faab058f",
+        "firestoreDocumentIds": [
+          "roter-drache-rhiannon"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "group",
+            "id": "zum-roten-drachen",
+            "label": "Zum Roten Drachen",
+            "source": "archive-tab"
+          },
+          "familyStatus": "pending",
+          "families": [],
+          "groups": [
+            {
+              "id": "zum-roten-drachen",
+              "label": "Zum Roten Drachen",
+              "source": "archive-tab"
+            }
+          ],
+          "places": []
+        },
+        "authoredFeature": "roter-drache"
+      }
+    },
+    {
+      "id": "roter-drache-alun",
+      "name": "Alun Gochwyr",
+      "title": "Kind der Wirtsfamilie",
+      "role": "Kind der Wirtsfamilie",
+      "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/alun-portraet-v1.webp",
+      "bio": "Alun wächst zwischen Hof und Schankstube auf. Ab und zu hilft er bei einem kleinen Handgriff. Feste Aufgaben hat er noch keine.",
+      "gender": "male",
+      "fraktion": "Zum Roten Drachen",
+      "age": 6,
+      "birth": "1734",
+      "archived": false,
+      "status": "active",
+      "relevance": "minor",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+      "currentLocation": "Zum Roten Drachen",
+      "identity": {
+        "worldPersonId": "person--roter-drache--alun"
+      },
+      "genealogy": {
+        "worldPersonId": "person--roter-drache--alun",
+        "sex": "male",
+        "birth": "1734",
+        "sources": [],
+        "status": "",
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "",
+        "portraitPlaceholder": "",
+        "tags": [],
+        "relationships": {
+          "parents": [],
+          "partners": [],
+          "children": []
+        }
+      },
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Alun Gochwyr",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Alun Gochwyr"
+          },
+          {
+            "label": "Alter 1740",
+            "value": "6 Jahre"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Kind der Wirtsfamilie"
+          }
+        ],
+        "biography": {
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/alun-portraet-v1.webp",
+          "biographyTitle": "Kind der Wirtsfamilie",
+          "biographyText": "<p>Alun wächst zwischen Hof und Schankstube auf. Ab und zu hilft er bei einem kleinen Handgriff. Feste Aufgaben hat er noch keine.</p><p>Sohn von Bryn und Rhiannon.</p>",
+          "documentsTitle": "Arbeitsort",
+          "documents": [
+            {
+              "title": "Zum Roten Drachen",
+              "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+              "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+            }
+          ]
+        }
+      },
+      "aliases": [],
+      "localRecord": {
+        "recordId": "character--roter-drache-alun",
+        "path": "records/gruppen/zum-roten-drachen/alun-gochwyr--roter-drache-alun/character.json",
+        "schemaVersion": 1,
+        "contentHash": "d6ae01b337b94441fff2b5111714b824e42cb3287a6aedadaf5d365e20312310",
+        "firestoreDocumentIds": [
+          "roter-drache-alun"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "group",
+            "id": "zum-roten-drachen",
+            "label": "Zum Roten Drachen",
+            "source": "archive-tab"
+          },
+          "familyStatus": "pending",
+          "families": [],
+          "groups": [
+            {
+              "id": "zum-roten-drachen",
+              "label": "Zum Roten Drachen",
+              "source": "archive-tab"
+            }
+          ],
+          "places": []
+        },
+        "authoredFeature": "roter-drache"
+      }
+    },
+    {
+      "id": "roter-drache-cadfan",
+      "name": "Cadfan Gochwyr",
+      "title": "Brauergeselle",
+      "role": "Brauergeselle",
+      "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/cadfan-portraet-v1.webp",
+      "bio": "Cadfan arbeitet mit seinem Bruder Bryn unter Mael Ynllym. Er hilft beim Maischen, überwacht Gärung und Brennvorgänge und kümmert sich um das Fasslager.",
+      "gender": "male",
+      "fraktion": "Zum Roten Drachen",
+      "age": 28,
+      "birth": "1712",
+      "archived": false,
+      "status": "active",
+      "relevance": "minor",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+      "currentLocation": "Zum Roten Drachen",
+      "identity": {
+        "worldPersonId": "person--roter-drache--cadfan"
+      },
+      "genealogy": {
+        "worldPersonId": "person--roter-drache--cadfan",
+        "sex": "male",
+        "birth": "1712",
+        "sources": [],
+        "status": "",
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "",
+        "portraitPlaceholder": "",
+        "tags": [],
+        "relationships": {
+          "parents": [],
+          "partners": [],
+          "children": []
+        }
+      },
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Cadfan Gochwyr",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Cadfan Gochwyr"
+          },
+          {
+            "label": "Alter 1740",
+            "value": "28 Jahre"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Brauergeselle"
+          }
+        ],
+        "biography": {
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/cadfan-portraet-v1.webp",
+          "biographyTitle": "Brauergeselle",
+          "biographyText": "<p>Cadfan arbeitet mit seinem Bruder Bryn unter Mael Ynllym. Er hilft beim Maischen, überwacht Gärung und Brennvorgänge und kümmert sich um das Fasslager.</p><p>Catrins Ehemann und Dafydds Vater.</p>",
+          "documentsTitle": "Arbeitsort",
+          "documents": [
+            {
+              "title": "Zum Roten Drachen",
+              "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+              "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+            }
+          ]
+        }
+      },
+      "aliases": [],
+      "localRecord": {
+        "recordId": "character--roter-drache-cadfan",
+        "path": "records/gruppen/zum-roten-drachen/cadfan-gochwyr--roter-drache-cadfan/character.json",
+        "schemaVersion": 1,
+        "contentHash": "f14169249953dc943f12285f0fbe1e3ad80bb48d3949080adfd9c8a1d00761da",
+        "firestoreDocumentIds": [
+          "roter-drache-cadfan"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "group",
+            "id": "zum-roten-drachen",
+            "label": "Zum Roten Drachen",
+            "source": "archive-tab"
+          },
+          "familyStatus": "pending",
+          "families": [],
+          "groups": [
+            {
+              "id": "zum-roten-drachen",
+              "label": "Zum Roten Drachen",
+              "source": "archive-tab"
+            }
+          ],
+          "places": []
+        },
+        "authoredFeature": "roter-drache"
+      }
+    },
+    {
+      "id": "roter-drache-catrin",
+      "name": "Catrin Gochwyr",
+      "title": "Tavernenköchin",
+      "role": "Tavernenköchin",
+      "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/catrin-portraet-v1.webp",
+      "bio": "Catrin, geborene Talan, führt den Herd, plant die Mahlzeiten und teilt die Arbeit in der Küche ein. Sie sorgt dafür, dass Reisende am Morgen genauso zuverlässig eine warme Schüssel erhalten wie die Wache am Ende ihrer Schicht.",
+      "gender": "female",
+      "fraktion": "Zum Roten Drachen",
+      "aliases": [
+        "Catrin Talan"
+      ],
+      "archived": false,
+      "status": "active",
+      "relevance": "minor",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+      "currentLocation": "Zum Roten Drachen",
+      "identity": {
+        "worldPersonId": "person--roter-drache--catrin"
+      },
+      "genealogy": {
+        "worldPersonId": "person--roter-drache--catrin",
+        "sex": "female",
+        "sources": [],
+        "status": "",
+        "birth": "",
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "",
+        "portraitPlaceholder": "",
+        "tags": [],
+        "relationships": {
+          "parents": [],
+          "partners": [],
+          "children": []
+        }
+      },
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Catrin Gochwyr",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Catrin Gochwyr"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Tavernenköchin"
+          }
+        ],
+        "biography": {
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/catrin-portraet-v1.webp",
+          "biographyTitle": "Tavernenköchin",
+          "biographyText": "<p>Catrin, geborene Talan, führt den Herd, plant die Mahlzeiten und teilt die Arbeit in der Küche ein. Sie sorgt dafür, dass Reisende am Morgen genauso zuverlässig eine warme Schüssel erhalten wie die Wache am Ende ihrer Schicht.</p><p>Cadfans Ehefrau und Dafydds Mutter.</p>",
+          "documentsTitle": "Arbeitsort",
+          "documents": [
+            {
+              "title": "Zum Roten Drachen",
+              "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+              "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+            }
+          ]
+        }
+      },
+      "localRecord": {
+        "recordId": "character--roter-drache-catrin",
+        "path": "records/gruppen/zum-roten-drachen/catrin-gochwyr--roter-drache-catrin/character.json",
+        "schemaVersion": 1,
+        "contentHash": "6c32c4f3af21dddcb752a1a5537b17352f500214d4e97ef96ec1b96efdb9642f",
+        "firestoreDocumentIds": [
+          "roter-drache-catrin"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "group",
+            "id": "zum-roten-drachen",
+            "label": "Zum Roten Drachen",
+            "source": "archive-tab"
+          },
+          "familyStatus": "pending",
+          "families": [],
+          "groups": [
+            {
+              "id": "zum-roten-drachen",
+              "label": "Zum Roten Drachen",
+              "source": "archive-tab"
+            }
+          ],
+          "places": []
+        },
+        "authoredFeature": "roter-drache"
+      }
+    },
+    {
+      "id": "roter-drache-dafydd",
+      "name": "Dafydd Gochwyr",
+      "title": "Kind der Wirtsfamilie",
+      "role": "Kind der Wirtsfamilie",
+      "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/dafydd-portraet-v1.webp",
+      "bio": "Dafydd wird im Haus „Bubi“ gerufen. Wenn Caradog vorbeikommt, fragt er ihn am liebsten nach Schwert und Rüstung.",
+      "gender": "male",
+      "fraktion": "Zum Roten Drachen",
+      "age": 3,
+      "birth": "1737",
+      "aliases": [
+        "Bubi"
+      ],
+      "archived": false,
+      "status": "active",
+      "relevance": "minor",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+      "currentLocation": "Zum Roten Drachen",
+      "identity": {
+        "worldPersonId": "person--roter-drache--dafydd"
+      },
+      "genealogy": {
+        "worldPersonId": "person--roter-drache--dafydd",
+        "sex": "male",
+        "birth": "1737",
+        "sources": [],
+        "status": "",
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "",
+        "portraitPlaceholder": "",
+        "tags": [],
+        "relationships": {
+          "parents": [],
+          "partners": [],
+          "children": []
+        }
+      },
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Dafydd Gochwyr",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Dafydd Gochwyr"
+          },
+          {
+            "label": "Alter 1740",
+            "value": "3 Jahre"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Kind der Wirtsfamilie"
+          }
+        ],
+        "biography": {
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/dafydd-portraet-v1.webp",
+          "biographyTitle": "Kind der Wirtsfamilie",
+          "biographyText": "<p>Dafydd wird im Haus „Bubi“ gerufen. Wenn Caradog vorbeikommt, fragt er ihn am liebsten nach Schwert und Rüstung.</p><p>Sohn von Cadfan und Catrin.</p>",
+          "documentsTitle": "Arbeitsort",
+          "documents": [
+            {
+              "title": "Zum Roten Drachen",
+              "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+              "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+            }
+          ]
+        }
+      },
+      "localRecord": {
+        "recordId": "character--roter-drache-dafydd",
+        "path": "records/gruppen/zum-roten-drachen/dafydd-gochwyr--roter-drache-dafydd/character.json",
+        "schemaVersion": 1,
+        "contentHash": "2cfa1f7f30a71a56052cad7b64a1c0fdb652219fd7eacb39e033b991378471f4",
+        "firestoreDocumentIds": [
+          "roter-drache-dafydd"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "group",
+            "id": "zum-roten-drachen",
+            "label": "Zum Roten Drachen",
+            "source": "archive-tab"
+          },
+          "familyStatus": "pending",
+          "families": [],
+          "groups": [
+            {
+              "id": "zum-roten-drachen",
+              "label": "Zum Roten Drachen",
+              "source": "archive-tab"
+            }
+          ],
+          "places": []
+        },
+        "authoredFeature": "roter-drache"
+      }
+    },
+    {
+      "id": "roter-drache-owain",
+      "name": "Owain Gochwyr",
+      "title": "Stallherr und Gerätemeister",
+      "role": "Stallherr und Gerätemeister",
+      "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/owain-portraet-v1.webp",
+      "bio": "Owain verantwortet Pferde, Anspannungen und Geräte. Im Werksschuppen repariert er Wagen und Werkzeug. Zusammen mit Iolo und der Hofhilfe hält er Zufahrt und Stall für die nächste Fuhre bereit.",
+      "gender": "male",
+      "fraktion": "Zum Roten Drachen",
+      "age": 60,
+      "birth": "1680",
+      "archived": false,
+      "status": "active",
+      "relevance": "minor",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+      "currentLocation": "Zum Roten Drachen",
+      "identity": {
+        "worldPersonId": "person--roter-drache--owain"
+      },
+      "genealogy": {
+        "worldPersonId": "person--roter-drache--owain",
+        "sex": "male",
+        "birth": "1680",
+        "sources": [],
+        "status": "",
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "",
+        "portraitPlaceholder": "",
+        "tags": [],
+        "relationships": {
+          "parents": [],
+          "partners": [],
+          "children": []
+        }
+      },
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Owain Gochwyr",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Owain Gochwyr"
+          },
+          {
+            "label": "Alter 1740",
+            "value": "60 Jahre"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Stallherr und Gerätemeister"
+          }
+        ],
+        "biography": {
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/owain-portraet-v1.webp",
+          "biographyTitle": "Stallherr und Gerätemeister",
+          "biographyText": "<p>Owain verantwortet Pferde, Anspannungen und Geräte. Im Werksschuppen repariert er Wagen und Werkzeug. Zusammen mit Iolo und der Hofhilfe hält er Zufahrt und Stall für die nächste Fuhre bereit.</p><p>Egans älterer Bruder. Vater von Iolo und Nia.</p>",
+          "documentsTitle": "Arbeitsort",
+          "documents": [
+            {
+              "title": "Zum Roten Drachen",
+              "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+              "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+            }
+          ]
+        }
+      },
+      "aliases": [],
+      "localRecord": {
+        "recordId": "character--roter-drache-owain",
+        "path": "records/gruppen/zum-roten-drachen/owain-gochwyr--roter-drache-owain/character.json",
+        "schemaVersion": 1,
+        "contentHash": "d6a3befac5348b116e70d5c3d9ed6a1c015a8c2fcecfe2344a0f87edccc2079d",
+        "firestoreDocumentIds": [
+          "roter-drache-owain"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "group",
+            "id": "zum-roten-drachen",
+            "label": "Zum Roten Drachen",
+            "source": "archive-tab"
+          },
+          "familyStatus": "pending",
+          "families": [],
+          "groups": [
+            {
+              "id": "zum-roten-drachen",
+              "label": "Zum Roten Drachen",
+              "source": "archive-tab"
+            }
+          ],
+          "places": []
+        },
+        "authoredFeature": "roter-drache"
+      }
+    },
+    {
+      "id": "roter-drache-iolo",
+      "name": "Iolo Gochwyr",
+      "title": "Stallknecht",
+      "role": "Stallknecht",
+      "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/iolo-portraet-v1.webp",
+      "bio": "Iolo füttert und versorgt die Pferde, reinigt die Boxen und spannt die Gespanne an. Bei Fuhrten oder Reparaturen hilft er seinem Vater im Hof und in der Werkstatt.",
+      "gender": "male",
+      "fraktion": "Zum Roten Drachen",
+      "age": 22,
+      "birth": "1718",
+      "archived": false,
+      "status": "active",
+      "relevance": "minor",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+      "currentLocation": "Zum Roten Drachen",
+      "identity": {
+        "worldPersonId": "person--roter-drache--iolo"
+      },
+      "genealogy": {
+        "worldPersonId": "person--roter-drache--iolo",
+        "sex": "male",
+        "birth": "1718",
+        "sources": [],
+        "status": "",
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "",
+        "portraitPlaceholder": "",
+        "tags": [],
+        "relationships": {
+          "parents": [],
+          "partners": [],
+          "children": []
+        }
+      },
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Iolo Gochwyr",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Iolo Gochwyr"
+          },
+          {
+            "label": "Alter 1740",
+            "value": "22 Jahre"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Stallknecht"
+          }
+        ],
+        "biography": {
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/iolo-portraet-v1.webp",
+          "biographyTitle": "Stallknecht",
+          "biographyText": "<p>Iolo füttert und versorgt die Pferde, reinigt die Boxen und spannt die Gespanne an. Bei Fuhrten oder Reparaturen hilft er seinem Vater im Hof und in der Werkstatt.</p><p>Owains Sohn und Nias Bruder.</p>",
+          "documentsTitle": "Arbeitsort",
+          "documents": [
+            {
+              "title": "Zum Roten Drachen",
+              "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+              "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+            }
+          ]
+        }
+      },
+      "aliases": [],
+      "localRecord": {
+        "recordId": "character--roter-drache-iolo",
+        "path": "records/gruppen/zum-roten-drachen/iolo-gochwyr--roter-drache-iolo/character.json",
+        "schemaVersion": 1,
+        "contentHash": "b4c013e2a5b0ed7df04e5d8f1c3ad9f070fc1a4eede1c4251a550eda1cafd290",
+        "firestoreDocumentIds": [
+          "roter-drache-iolo"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "group",
+            "id": "zum-roten-drachen",
+            "label": "Zum Roten Drachen",
+            "source": "archive-tab"
+          },
+          "familyStatus": "pending",
+          "families": [],
+          "groups": [
+            {
+              "id": "zum-roten-drachen",
+              "label": "Zum Roten Drachen",
+              "source": "archive-tab"
+            }
+          ],
+          "places": []
+        },
+        "authoredFeature": "roter-drache"
+      }
+    },
+    {
+      "id": "roter-drache-mael",
+      "name": "Mael Ynllym",
+      "title": "Brau- und Destilliermeister",
+      "role": "Brau- und Destilliermeister",
+      "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/mael-portraet-v1.webp",
+      "bio": "Mael entstammt dem niederen Rittergeschlecht der Ynllym in Mathragon. Die Penderyn haben ihn zur fachlichen Leitung ans Brau- und Brennhaus entsandt. Er achtet auf Rezepturen und Qualität und bildet Bryn und Cadfan aus. Nach Abschluss der Ausbildung kehrt er nach Mathragon zurück.",
+      "gender": "male",
+      "fraktion": "Penderyn Destillerie & Brauereigilde",
+      "origin": "Mathragon",
+      "archived": false,
+      "status": "active",
+      "relevance": "minor",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+      "currentLocation": "Zum Roten Drachen",
+      "identity": {
+        "worldPersonId": "person--roter-drache--mael"
+      },
+      "genealogy": {
+        "worldPersonId": "person--roter-drache--mael",
+        "sex": "male",
+        "sources": [],
+        "status": "",
+        "birth": "",
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "",
+        "portraitPlaceholder": "",
+        "tags": [],
+        "relationships": {
+          "parents": [],
+          "partners": [],
+          "children": []
+        }
+      },
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Mael Ynllym",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Mael Ynllym"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Brau- und Destilliermeister"
+          },
+          {
+            "label": "Herkunft",
+            "value": "Mathragon"
+          }
+        ],
+        "biography": {
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/mael-portraet-v1.webp",
+          "biographyTitle": "Brau- und Destilliermeister",
+          "biographyText": "<p>Mael entstammt dem niederen Rittergeschlecht der Ynllym in Mathragon. Die Penderyn haben ihn zur fachlichen Leitung ans Brau- und Brennhaus entsandt. Er achtet auf Rezepturen und Qualität und bildet Bryn und Cadfan aus. Nach Abschluss der Ausbildung kehrt er nach Mathragon zurück.</p>",
+          "documentsTitle": "Arbeitsort",
+          "documents": [
+            {
+              "title": "Zum Roten Drachen",
+              "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+              "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+            }
+          ]
+        }
+      },
+      "aliases": [],
+      "localRecord": {
+        "recordId": "character--roter-drache-mael",
+        "path": "records/gruppen/zum-roten-drachen/mael-ynllym--roter-drache-mael/character.json",
+        "schemaVersion": 1,
+        "contentHash": "24101b41fb761b1f91e8f792f1ebc237f82bf62e226bf4e90405ae4932f397c6",
+        "firestoreDocumentIds": [
+          "roter-drache-mael"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "group",
+            "id": "zum-roten-drachen",
+            "label": "Zum Roten Drachen",
+            "source": "archive-tab"
+          },
+          "familyStatus": "pending",
+          "families": [],
+          "groups": [
+            {
+              "id": "zum-roten-drachen",
+              "label": "Zum Roten Drachen",
+              "source": "archive-tab"
+            }
+          ],
+          "places": []
+        },
+        "authoredFeature": "roter-drache"
+      }
+    },
+    {
+      "id": "roter-drache-idwal",
+      "name": "Idwal",
+      "title": "Brauergeselle der Penderyn",
+      "role": "Brauergeselle der Penderyn",
+      "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/idwal-portraet-v1.webp",
+      "bio": "Idwal kam mit Mael aus Mathragon. Er schürt die Feuer, kontrolliert die Gärbottiche und sammelt Erfahrung für seinen Meisterbrief. Eines Tages möchte er eine eigene Penderyn-Destillerie in einem Land eröffnen, in dem das Gildenzeichen noch fehlt.",
+      "gender": "male",
+      "fraktion": "Penderyn Destillerie & Brauereigilde",
+      "age": 31,
+      "birth": "1709",
+      "origin": "Mathragon",
+      "archived": false,
+      "status": "active",
+      "relevance": "minor",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+      "currentLocation": "Zum Roten Drachen",
+      "identity": {
+        "worldPersonId": "person--roter-drache--idwal"
+      },
+      "genealogy": {
+        "worldPersonId": "person--roter-drache--idwal",
+        "sex": "male",
+        "birth": "1709",
+        "sources": [],
+        "status": "",
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "",
+        "portraitPlaceholder": "",
+        "tags": [],
+        "relationships": {
+          "parents": [],
+          "partners": [],
+          "children": []
+        }
+      },
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Idwal",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Idwal"
+          },
+          {
+            "label": "Alter 1740",
+            "value": "31 Jahre"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Brauergeselle der Penderyn"
+          },
+          {
+            "label": "Herkunft",
+            "value": "Mathragon"
+          }
+        ],
+        "biography": {
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/idwal-portraet-v1.webp",
+          "biographyTitle": "Brauergeselle der Penderyn",
+          "biographyText": "<p>Idwal kam mit Mael aus Mathragon. Er schürt die Feuer, kontrolliert die Gärbottiche und sammelt Erfahrung für seinen Meisterbrief. Eines Tages möchte er eine eigene Penderyn-Destillerie in einem Land eröffnen, in dem das Gildenzeichen noch fehlt.</p>",
+          "documentsTitle": "Arbeitsort",
+          "documents": [
+            {
+              "title": "Zum Roten Drachen",
+              "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+              "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+            }
+          ]
+        }
+      },
+      "aliases": [],
+      "localRecord": {
+        "recordId": "character--roter-drache-idwal",
+        "path": "records/gruppen/zum-roten-drachen/idwal--roter-drache-idwal/character.json",
+        "schemaVersion": 1,
+        "contentHash": "09f8a31bc51c5635964bf213d0715cc1121d9e509f98fe5ca42d0e0ccef2076a",
+        "firestoreDocumentIds": [
+          "roter-drache-idwal"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "group",
+            "id": "zum-roten-drachen",
+            "label": "Zum Roten Drachen",
+            "source": "archive-tab"
+          },
+          "familyStatus": "pending",
+          "families": [],
+          "groups": [
+            {
+              "id": "zum-roten-drachen",
+              "label": "Zum Roten Drachen",
+              "source": "archive-tab"
+            }
+          ],
+          "places": []
+        },
+        "authoredFeature": "roter-drache"
+      }
+    },
+    {
+      "id": "roter-drache-robyn",
+      "name": "Robyn",
+      "title": "Brauergeselle der Penderyn",
+      "role": "Brauergeselle der Penderyn",
+      "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/robyn-portraet-v1.webp",
+      "bio": "Robyns Familie hält in Mathragon eine kleine Schankstube. Hier lernt er Produktion, Lagerung und Qualitätsprüfung, damit er den Familienbetrieb später mit Penderyn-Siegel führen kann. Der Lärm seiner Heimat fehlt ihm im Brauhaus.",
+      "gender": "male",
+      "fraktion": "Penderyn Destillerie & Brauereigilde",
+      "origin": "Mathragon",
+      "archived": false,
+      "status": "active",
+      "relevance": "minor",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+      "currentLocation": "Zum Roten Drachen",
+      "identity": {
+        "worldPersonId": "person--roter-drache--robyn"
+      },
+      "genealogy": {
+        "worldPersonId": "person--roter-drache--robyn",
+        "sex": "male",
+        "sources": [],
+        "status": "",
+        "birth": "",
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "",
+        "portraitPlaceholder": "",
+        "tags": [],
+        "relationships": {
+          "parents": [],
+          "partners": [],
+          "children": []
+        }
+      },
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Robyn",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Robyn"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Brauergeselle der Penderyn"
+          },
+          {
+            "label": "Herkunft",
+            "value": "Mathragon"
+          }
+        ],
+        "biography": {
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/robyn-portraet-v1.webp",
+          "biographyTitle": "Brauergeselle der Penderyn",
+          "biographyText": "<p>Robyns Familie hält in Mathragon eine kleine Schankstube. Hier lernt er Produktion, Lagerung und Qualitätsprüfung, damit er den Familienbetrieb später mit Penderyn-Siegel führen kann. Der Lärm seiner Heimat fehlt ihm im Brauhaus.</p>",
+          "documentsTitle": "Arbeitsort",
+          "documents": [
+            {
+              "title": "Zum Roten Drachen",
+              "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+              "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+            }
+          ]
+        }
+      },
+      "aliases": [],
+      "localRecord": {
+        "recordId": "character--roter-drache-robyn",
+        "path": "records/gruppen/zum-roten-drachen/robyn--roter-drache-robyn/character.json",
+        "schemaVersion": 1,
+        "contentHash": "f4c041d4acb5533653576c1fb1f5a9d5517cdd878fd844ffd6776e8094b9c961",
+        "firestoreDocumentIds": [
+          "roter-drache-robyn"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "group",
+            "id": "zum-roten-drachen",
+            "label": "Zum Roten Drachen",
+            "source": "archive-tab"
+          },
+          "familyStatus": "pending",
+          "families": [],
+          "groups": [
+            {
+              "id": "zum-roten-drachen",
+              "label": "Zum Roten Drachen",
+              "source": "archive-tab"
+            }
+          ],
+          "places": []
+        },
+        "authoredFeature": "roter-drache"
+      }
+    },
+    {
+      "id": "roter-drache-gethin",
+      "name": "Gethin Cyfrif",
+      "title": "Hofmeier und Gildenverwalter",
+      "role": "Hofmeier und Gildenverwalter",
+      "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/gethin-portraet-v1.webp",
+      "bio": "Der Schreiber aus Mathragon diente zuvor in Bragwhislyn. Am Roten Drachen führt er die Bücher über Lieferverträge, Vorräte, Produktion und Abgaben. Seine Frau und seine erwachsenen Kinder leben weiterhin in der Hauptstadt.",
+      "gender": "male",
+      "fraktion": "Penderyn Destillerie & Brauereigilde",
+      "origin": "Mathragon",
+      "archived": false,
+      "status": "active",
+      "relevance": "minor",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+      "currentLocation": "Zum Roten Drachen",
+      "identity": {
+        "worldPersonId": "person--roter-drache--gethin"
+      },
+      "genealogy": {
+        "worldPersonId": "person--roter-drache--gethin",
+        "sex": "male",
+        "sources": [],
+        "status": "",
+        "birth": "",
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "",
+        "portraitPlaceholder": "",
+        "tags": [],
+        "relationships": {
+          "parents": [],
+          "partners": [],
+          "children": []
+        }
+      },
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Gethin Cyfrif",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Gethin Cyfrif"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Hofmeier und Gildenverwalter"
+          },
+          {
+            "label": "Herkunft",
+            "value": "Mathragon"
+          }
+        ],
+        "biography": {
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/gethin-portraet-v1.webp",
+          "biographyTitle": "Hofmeier und Gildenverwalter",
+          "biographyText": "<p>Der Schreiber aus Mathragon diente zuvor in Bragwhislyn. Am Roten Drachen führt er die Bücher über Lieferverträge, Vorräte, Produktion und Abgaben. Seine Frau und seine erwachsenen Kinder leben weiterhin in der Hauptstadt.</p>",
+          "documentsTitle": "Arbeitsort",
+          "documents": [
+            {
+              "title": "Zum Roten Drachen",
+              "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+              "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+            }
+          ]
+        }
+      },
+      "aliases": [],
+      "localRecord": {
+        "recordId": "character--roter-drache-gethin",
+        "path": "records/gruppen/zum-roten-drachen/gethin-cyfrif--roter-drache-gethin/character.json",
+        "schemaVersion": 1,
+        "contentHash": "a06300509080070fb40364bc24412b22634d50bcd76d4dbf01e6d97569624f18",
+        "firestoreDocumentIds": [
+          "roter-drache-gethin"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "group",
+            "id": "zum-roten-drachen",
+            "label": "Zum Roten Drachen",
+            "source": "archive-tab"
+          },
+          "familyStatus": "pending",
+          "families": [],
+          "groups": [
+            {
+              "id": "zum-roten-drachen",
+              "label": "Zum Roten Drachen",
+              "source": "archive-tab"
+            }
+          ],
+          "places": []
+        },
+        "authoredFeature": "roter-drache"
+      }
+    },
+    {
+      "id": "roter-drache-caradog",
+      "name": "Caradog Creithiog",
+      "title": "Unteroffizier der Drakenschluck-Söldner",
+      "role": "Unteroffizier der Drakenschluck-Söldner",
+      "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/caradog-portraet-v1.webp",
+      "bio": "Caradog stammt aus einer Bragwhislyner Brauerfamilie. Er führt den stationierten Posten und koordiniert Wachen, Lieferbegleitung und den Schutz des Brennhauses. Bei Dafydds Fragen nach seiner Rüstung nimmt selbst der wortkarge Unteroffizier sich Zeit.",
+      "gender": "male",
+      "fraktion": "Drakenschluck-Söldner",
+      "origin": "Bragwhislyn",
+      "emotes": [
+        {
+          "label": "Neutral",
+          "img": "/AleriaAlmanach/assets/roter-drache/figuren/caradog-avatar-v1.webp"
+        }
+      ],
+      "archived": false,
+      "status": "active",
+      "relevance": "minor",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+      "currentLocation": "Zum Roten Drachen",
+      "identity": {
+        "worldPersonId": "person--roter-drache--caradog"
+      },
+      "genealogy": {
+        "worldPersonId": "person--roter-drache--caradog",
+        "sex": "male",
+        "sources": [],
+        "status": "",
+        "birth": "",
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "",
+        "portraitPlaceholder": "",
+        "tags": [],
+        "relationships": {
+          "parents": [],
+          "partners": [],
+          "children": []
+        }
+      },
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Caradog Creithiog",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Caradog Creithiog"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Unteroffizier der Drakenschluck-Söldner"
+          },
+          {
+            "label": "Herkunft",
+            "value": "Bragwhislyn"
+          }
+        ],
+        "biography": {
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/caradog-portraet-v1.webp",
+          "biographyTitle": "Unteroffizier der Drakenschluck-Söldner",
+          "biographyText": "<p>Caradog stammt aus einer Bragwhislyner Brauerfamilie. Er führt den stationierten Posten und koordiniert Wachen, Lieferbegleitung und den Schutz des Brennhauses. Bei Dafydds Fragen nach seiner Rüstung nimmt selbst der wortkarge Unteroffizier sich Zeit.</p>",
+          "documentsTitle": "Arbeitsort",
+          "documents": [
+            {
+              "title": "Zum Roten Drachen",
+              "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+              "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+            }
+          ]
+        }
+      },
+      "aliases": [],
+      "localRecord": {
+        "recordId": "character--roter-drache-caradog",
+        "path": "records/gruppen/zum-roten-drachen/caradog-creithiog--roter-drache-caradog/character.json",
+        "schemaVersion": 1,
+        "contentHash": "199db8897218fc3a5692c57c356adda990dac313a319bea1e3422ba58b476584",
+        "firestoreDocumentIds": [
+          "roter-drache-caradog"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "group",
+            "id": "zum-roten-drachen",
+            "label": "Zum Roten Drachen",
+            "source": "archive-tab"
+          },
+          "familyStatus": "pending",
+          "families": [],
+          "groups": [
+            {
+              "id": "zum-roten-drachen",
+              "label": "Zum Roten Drachen",
+              "source": "archive-tab"
+            }
+          ],
+          "places": []
+        },
+        "authoredFeature": "roter-drache"
+      }
+    },
+    {
+      "id": "roter-drache-haldor",
+      "name": "Haldor Hnakkrbeyr",
+      "title": "Soldknecht der Drakenschluck-Söldner",
+      "role": "Soldknecht der Drakenschluck-Söldner",
+      "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/haldor-portraet-v1.webp",
+      "bio": "Haldor wuchs in einer Fischerfamilie in Bjoernsfurt auf und suchte sein Auskommen als Söldner. Unter Caradog übernimmt er Nachtposten, Hofwachen und die Sicherung von Lieferungen. Wenn er genug Sold gespart hat, möchte er einen eigenen Betrieb oder das Boot seines Vaters kaufen.",
+      "gender": "male",
+      "fraktion": "Drakenschluck-Söldner",
+      "origin": "Bjoernsfurt · Aldrimar",
+      "aliases": [
+        "Haldor von Aldrimar"
+      ],
+      "emotes": [
+        {
+          "label": "Neutral",
+          "img": "/AleriaAlmanach/assets/roter-drache/figuren/haldor-avatar-v1.webp"
+        }
+      ],
+      "archived": false,
+      "status": "active",
+      "relevance": "minor",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+      "currentLocation": "Zum Roten Drachen",
+      "identity": {
+        "worldPersonId": "person--roter-drache--haldor"
+      },
+      "genealogy": {
+        "worldPersonId": "person--roter-drache--haldor",
+        "sex": "male",
+        "sources": [],
+        "status": "",
+        "birth": "",
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "",
+        "portraitPlaceholder": "",
+        "tags": [],
+        "relationships": {
+          "parents": [],
+          "partners": [],
+          "children": []
+        }
+      },
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Haldor Hnakkrbeyr",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Haldor Hnakkrbeyr"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Soldknecht der Drakenschluck-Söldner"
+          },
+          {
+            "label": "Herkunft",
+            "value": "Bjoernsfurt · Aldrimar"
+          }
+        ],
+        "biography": {
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/haldor-portraet-v1.webp",
+          "biographyTitle": "Soldknecht der Drakenschluck-Söldner",
+          "biographyText": "<p>Haldor wuchs in einer Fischerfamilie in Bjoernsfurt auf und suchte sein Auskommen als Söldner. Unter Caradog übernimmt er Nachtposten, Hofwachen und die Sicherung von Lieferungen. Wenn er genug Sold gespart hat, möchte er einen eigenen Betrieb oder das Boot seines Vaters kaufen.</p>",
+          "documentsTitle": "Arbeitsort",
+          "documents": [
+            {
+              "title": "Zum Roten Drachen",
+              "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+              "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+            }
+          ]
+        }
+      },
+      "localRecord": {
+        "recordId": "character--roter-drache-haldor",
+        "path": "records/gruppen/zum-roten-drachen/haldor-hnakkrbeyr--roter-drache-haldor/character.json",
+        "schemaVersion": 1,
+        "contentHash": "1e64cd38ce6f2b58738f573b7ad85a70cba8d21c4e2a1b4ac5fa65bbf56c8c41",
+        "firestoreDocumentIds": [
+          "roter-drache-haldor"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "group",
+            "id": "zum-roten-drachen",
+            "label": "Zum Roten Drachen",
+            "source": "archive-tab"
+          },
+          "familyStatus": "pending",
+          "families": [],
+          "groups": [
+            {
+              "id": "zum-roten-drachen",
+              "label": "Zum Roten Drachen",
+              "source": "archive-tab"
+            }
+          ],
+          "places": []
+        },
+        "authoredFeature": "roter-drache"
+      }
+    },
+    {
+      "id": "roter-drache-mared",
+      "name": "Mared Swynol",
+      "title": "Soldknechtin der Drakenschluck-Söldner",
+      "role": "Soldknechtin der Drakenschluck-Söldner",
+      "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/mared-portraet-v1.webp",
+      "bio": "Mared kennt die Penderyn-Betriebe aus ihrer Kindheit in Bragwhislyn. Sie wollte selbst über ihren Weg entscheiden und trat den Drakenschluck-Söldnern bei. Am Roten Drachen kontrolliert sie die Zugänge und begleitet Transporte unter Caradogs Führung.",
+      "gender": "female",
+      "fraktion": "Drakenschluck-Söldner",
+      "origin": "Bragwhislyn",
+      "emotes": [
+        {
+          "label": "Neutral",
+          "img": "/AleriaAlmanach/assets/roter-drache/figuren/mared-avatar-v1.webp"
+        }
+      ],
+      "archived": false,
+      "status": "active",
+      "relevance": "minor",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+      "currentLocation": "Zum Roten Drachen",
+      "identity": {
+        "worldPersonId": "person--roter-drache--mared"
+      },
+      "genealogy": {
+        "worldPersonId": "person--roter-drache--mared",
+        "sex": "female",
+        "sources": [],
+        "status": "",
+        "birth": "",
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "",
+        "portraitPlaceholder": "",
+        "tags": [],
+        "relationships": {
+          "parents": [],
+          "partners": [],
+          "children": []
+        }
+      },
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Mared Swynol",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Mared Swynol"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Soldknechtin der Drakenschluck-Söldner"
+          },
+          {
+            "label": "Herkunft",
+            "value": "Bragwhislyn"
+          }
+        ],
+        "biography": {
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/mared-portraet-v1.webp",
+          "biographyTitle": "Soldknechtin der Drakenschluck-Söldner",
+          "biographyText": "<p>Mared kennt die Penderyn-Betriebe aus ihrer Kindheit in Bragwhislyn. Sie wollte selbst über ihren Weg entscheiden und trat den Drakenschluck-Söldnern bei. Am Roten Drachen kontrolliert sie die Zugänge und begleitet Transporte unter Caradogs Führung.</p>",
+          "documentsTitle": "Arbeitsort",
+          "documents": [
+            {
+              "title": "Zum Roten Drachen",
+              "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+              "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+            }
+          ]
+        }
+      },
+      "aliases": [],
+      "localRecord": {
+        "recordId": "character--roter-drache-mared",
+        "path": "records/gruppen/zum-roten-drachen/mared-swynol--roter-drache-mared/character.json",
+        "schemaVersion": 1,
+        "contentHash": "f11c9f75054981c26a5edfe3c31364174107481f141e6bf412a4bad21c940b1c",
+        "firestoreDocumentIds": [
+          "roter-drache-mared"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "group",
+            "id": "zum-roten-drachen",
+            "label": "Zum Roten Drachen",
+            "source": "archive-tab"
+          },
+          "familyStatus": "pending",
+          "families": [],
+          "groups": [
+            {
+              "id": "zum-roten-drachen",
+              "label": "Zum Roten Drachen",
+              "source": "archive-tab"
+            }
+          ],
+          "places": []
+        },
+        "authoredFeature": "roter-drache"
+      }
+    },
+    {
+      "id": "roter-drache-cadwaladr",
+      "name": "Cadwaladr Brynach",
+      "title": "Konstabler und Ermittler",
+      "role": "Konstabler und Ermittler",
+      "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/cadwaladr-portraet-v1.webp",
+      "bio": "Cadwaladr sammelt im Auftrag der Gafyr Aussagen und Spuren zu den Schwarzen Zitteraalen. Am Tresen hört er aufmerksam zu. In seiner Kammer ordnet er Zeugenaussagen und Schadensprotokolle für den wöchentlichen Bericht an den Kriegswart.",
+      "gender": "male",
+      "fraktion": "Haus Gafyr",
+      "archived": false,
+      "status": "active",
+      "relevance": "minor",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+      "identity": {
+        "worldPersonId": "person--roter-drache--cadwaladr"
+      },
+      "genealogy": {
+        "worldPersonId": "person--roter-drache--cadwaladr",
+        "sex": "male",
+        "sources": [],
+        "status": "",
+        "birth": "",
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "",
+        "portraitPlaceholder": "",
+        "tags": [],
+        "relationships": {
+          "parents": [],
+          "partners": [],
+          "children": []
+        }
+      },
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Cadwaladr Brynach",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Cadwaladr Brynach"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Konstabler und Ermittler"
+          }
+        ],
+        "biography": {
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/cadwaladr-portraet-v1.webp",
+          "biographyTitle": "Konstabler und Ermittler",
+          "biographyText": "<p>Cadwaladr sammelt im Auftrag der Gafyr Aussagen und Spuren zu den Schwarzen Zitteraalen. Am Tresen hört er aufmerksam zu. In seiner Kammer ordnet er Zeugenaussagen und Schadensprotokolle für den wöchentlichen Bericht an den Kriegswart.</p>",
+          "documentsTitle": "Anlaufpunkt",
+          "documents": [
+            {
+              "title": "Zum Roten Drachen",
+              "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+              "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+            }
+          ]
+        }
+      },
+      "aliases": [],
+      "localRecord": {
+        "recordId": "character--roter-drache-cadwaladr",
+        "path": "records/gruppen/zum-roten-drachen/cadwaladr-brynach--roter-drache-cadwaladr/character.json",
+        "schemaVersion": 1,
+        "contentHash": "b821617354704d368bca150ff1ecd7ab1c738841c59bb92b740361864a865180",
+        "firestoreDocumentIds": [
+          "roter-drache-cadwaladr"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "group",
+            "id": "zum-roten-drachen",
+            "label": "Zum Roten Drachen",
+            "source": "archive-tab"
+          },
+          "familyStatus": "pending",
+          "families": [],
+          "groups": [
+            {
+              "id": "zum-roten-drachen",
+              "label": "Zum Roten Drachen",
+              "source": "archive-tab"
+            }
+          ],
+          "places": []
+        },
+        "authoredFeature": "roter-drache"
+      }
+    },
+    {
+      "id": "roter-drache-hotemra",
+      "name": "Hotemra",
+      "title": "Aufspürer der Schwarzfische",
+      "role": "Aufspürer der Schwarzfische",
+      "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/hotemra-portraet-v1.webp",
+      "bio": "Hotemra stammt aus Kemetara und dient als Aufspürer der Schwarzfische. Zwischen Morddwr und Bronfelen übernimmt er kleinere Aufträge, solange deren Verhandlungen mit der Grafschaft laufen. Im Roten Drachen beobachtet er den Verkehr auf der Straße und hört auf Neuigkeiten.",
+      "gender": "male",
+      "fraktion": "Schwarzfische",
+      "origin": "Kemetara",
+      "archived": false,
+      "status": "active",
+      "relevance": "minor",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+      "identity": {
+        "worldPersonId": "person--roter-drache--hotemra"
+      },
+      "genealogy": {
+        "worldPersonId": "person--roter-drache--hotemra",
+        "sex": "male",
+        "sources": [],
+        "status": "",
+        "birth": "",
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "",
+        "portraitPlaceholder": "",
+        "tags": [],
+        "relationships": {
+          "parents": [],
+          "partners": [],
+          "children": []
+        }
+      },
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Hotemra",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Hotemra"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Aufspürer der Schwarzfische"
+          },
+          {
+            "label": "Herkunft",
+            "value": "Kemetara"
+          }
+        ],
+        "biography": {
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/hotemra-portraet-v1.webp",
+          "biographyTitle": "Aufspürer der Schwarzfische",
+          "biographyText": "<p>Hotemra stammt aus Kemetara und dient als Aufspürer der Schwarzfische. Zwischen Morddwr und Bronfelen übernimmt er kleinere Aufträge, solange deren Verhandlungen mit der Grafschaft laufen. Im Roten Drachen beobachtet er den Verkehr auf der Straße und hört auf Neuigkeiten.</p>",
+          "documentsTitle": "Anlaufpunkt",
+          "documents": [
+            {
+              "title": "Zum Roten Drachen",
+              "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+              "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+            }
+          ]
+        }
+      },
+      "aliases": [],
+      "localRecord": {
+        "recordId": "character--roter-drache-hotemra",
+        "path": "records/gruppen/zum-roten-drachen/hotemra--roter-drache-hotemra/character.json",
+        "schemaVersion": 1,
+        "contentHash": "2bfa15e50a8f2eaca2f1eeb4888c90eafd92ef8125988b3c0b0f00e1c2563edd",
+        "firestoreDocumentIds": [
+          "roter-drache-hotemra"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "group",
+            "id": "zum-roten-drachen",
+            "label": "Zum Roten Drachen",
+            "source": "archive-tab"
+          },
+          "familyStatus": "pending",
+          "families": [],
+          "groups": [
+            {
+              "id": "zum-roten-drachen",
+              "label": "Zum Roten Drachen",
+              "source": "archive-tab"
+            }
+          ],
+          "places": []
+        },
+        "authoredFeature": "roter-drache"
+      }
+    },
+    {
+      "id": "roter-drache-goron",
+      "name": "Goron",
+      "title": "Kriegsveteran und Stammgast",
+      "role": "Kriegsveteran und Stammgast",
+      "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/goron-portraet-v1.webp",
+      "bio": "Goron diente im Krieg gegen Ceitheach in der Infanterie der Gafyr und verlor dort ein Bein. Egan rettete ihn und beschäftigte ihn später als Wachmann. Seit die Drakenschluck-Söldner den Posten übernehmen, sitzt Goron meist am Tresen und erzählt von den Männern, die nicht heimkehrten.",
+      "gender": "male",
+      "fraktion": "Zum Roten Drachen",
+      "archived": false,
+      "status": "active",
+      "relevance": "minor",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+      "identity": {
+        "worldPersonId": "person--roter-drache--goron"
+      },
+      "genealogy": {
+        "worldPersonId": "person--roter-drache--goron",
+        "sex": "male",
+        "sources": [],
+        "status": "",
+        "birth": "",
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "",
+        "portraitPlaceholder": "",
+        "tags": [],
+        "relationships": {
+          "parents": [],
+          "partners": [],
+          "children": []
+        }
+      },
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Goron",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Goron"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Kriegsveteran und Stammgast"
+          }
+        ],
+        "biography": {
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/goron-portraet-v1.webp",
+          "biographyTitle": "Kriegsveteran und Stammgast",
+          "biographyText": "<p>Goron diente im Krieg gegen Ceitheach in der Infanterie der Gafyr und verlor dort ein Bein. Egan rettete ihn und beschäftigte ihn später als Wachmann. Seit die Drakenschluck-Söldner den Posten übernehmen, sitzt Goron meist am Tresen und erzählt von den Männern, die nicht heimkehrten.</p>",
+          "documentsTitle": "Anlaufpunkt",
+          "documents": [
+            {
+              "title": "Zum Roten Drachen",
+              "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+              "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+            }
+          ]
+        }
+      },
+      "aliases": [],
+      "localRecord": {
+        "recordId": "character--roter-drache-goron",
+        "path": "records/gruppen/zum-roten-drachen/goron--roter-drache-goron/character.json",
+        "schemaVersion": 1,
+        "contentHash": "b46ce10ee8dcbd02dced241e85e7696c810396259c77954636c03bf39a9a5979",
+        "firestoreDocumentIds": [
+          "roter-drache-goron"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "group",
+            "id": "zum-roten-drachen",
+            "label": "Zum Roten Drachen",
+            "source": "archive-tab"
+          },
+          "familyStatus": "pending",
+          "families": [],
+          "groups": [
+            {
+              "id": "zum-roten-drachen",
+              "label": "Zum Roten Drachen",
+              "source": "archive-tab"
+            }
+          ],
+          "places": []
+        },
+        "authoredFeature": "roter-drache"
+      }
+    },
+    {
+      "id": "roter-drache-tegan",
+      "name": "Tegan",
+      "title": "Küchenhilfe",
+      "role": "Küchenhilfe",
+      "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/tegan-portraet-v1.webp",
+      "bio": "Tegan setzt früh die Brühe an, putzt Wurzeln und stellt die Portionen für die Morgengäste bereit. Bei voller Stube hält sie Catrin den Herd frei und bringt Nachschub aus Rhiannons Vorratskammer.",
+      "gender": "female",
+      "fraktion": "Zum Roten Drachen",
+      "archived": false,
+      "status": "active",
+      "relevance": "minor",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+      "currentLocation": "Zum Roten Drachen",
+      "identity": {
+        "worldPersonId": "person--roter-drache--tegan"
+      },
+      "genealogy": {
+        "worldPersonId": "person--roter-drache--tegan",
+        "sex": "female",
+        "sources": [],
+        "status": "",
+        "birth": "",
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "",
+        "portraitPlaceholder": "",
+        "tags": [],
+        "relationships": {
+          "parents": [],
+          "partners": [],
+          "children": []
+        }
+      },
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Tegan",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Tegan"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Küchenhilfe"
+          }
+        ],
+        "biography": {
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/tegan-portraet-v1.webp",
+          "biographyTitle": "Küchenhilfe",
+          "biographyText": "<p>Tegan setzt früh die Brühe an, putzt Wurzeln und stellt die Portionen für die Morgengäste bereit. Bei voller Stube hält sie Catrin den Herd frei und bringt Nachschub aus Rhiannons Vorratskammer.</p>",
+          "documentsTitle": "Arbeitsort",
+          "documents": [
+            {
+              "title": "Zum Roten Drachen",
+              "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+              "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+            }
+          ]
+        }
+      },
+      "aliases": [],
+      "localRecord": {
+        "recordId": "character--roter-drache-tegan",
+        "path": "records/gruppen/zum-roten-drachen/tegan--roter-drache-tegan/character.json",
+        "schemaVersion": 1,
+        "contentHash": "6e6502590915f1d92da8d5ebc68236e892508ff6529cd2cc70dd8ce6eaa25f81",
+        "firestoreDocumentIds": [
+          "roter-drache-tegan"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "group",
+            "id": "zum-roten-drachen",
+            "label": "Zum Roten Drachen",
+            "source": "archive-tab"
+          },
+          "familyStatus": "pending",
+          "families": [],
+          "groups": [
+            {
+              "id": "zum-roten-drachen",
+              "label": "Zum Roten Drachen",
+              "source": "archive-tab"
+            }
+          ],
+          "places": []
+        },
+        "authoredFeature": "roter-drache"
+      }
+    },
+    {
+      "id": "roter-drache-irfon",
+      "name": "Irfon",
+      "title": "Schankknecht",
+      "role": "Schankknecht",
+      "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/irfon-portraet-v1.webp",
+      "bio": "Irfon holt die vollen Krüge vom Tresen, räumt die Tische ab und merkt sich die Plätze der Stammgäste. Wenn Nia gleichzeitig in Küche und Schankraum gebraucht wird, übernimmt er die Bestellungen an den hinteren Tischen.",
+      "gender": "male",
+      "fraktion": "Zum Roten Drachen",
+      "archived": false,
+      "status": "active",
+      "relevance": "minor",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+      "currentLocation": "Zum Roten Drachen",
+      "identity": {
+        "worldPersonId": "person--roter-drache--irfon"
+      },
+      "genealogy": {
+        "worldPersonId": "person--roter-drache--irfon",
+        "sex": "male",
+        "sources": [],
+        "status": "",
+        "birth": "",
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "",
+        "portraitPlaceholder": "",
+        "tags": [],
+        "relationships": {
+          "parents": [],
+          "partners": [],
+          "children": []
+        }
+      },
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Irfon",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Irfon"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Schankknecht"
+          }
+        ],
+        "biography": {
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/irfon-portraet-v1.webp",
+          "biographyTitle": "Schankknecht",
+          "biographyText": "<p>Irfon holt die vollen Krüge vom Tresen, räumt die Tische ab und merkt sich die Plätze der Stammgäste. Wenn Nia gleichzeitig in Küche und Schankraum gebraucht wird, übernimmt er die Bestellungen an den hinteren Tischen.</p>",
+          "documentsTitle": "Arbeitsort",
+          "documents": [
+            {
+              "title": "Zum Roten Drachen",
+              "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+              "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+            }
+          ]
+        }
+      },
+      "aliases": [],
+      "localRecord": {
+        "recordId": "character--roter-drache-irfon",
+        "path": "records/gruppen/zum-roten-drachen/irfon--roter-drache-irfon/character.json",
+        "schemaVersion": 1,
+        "contentHash": "74cdd82e2ba1b659e520677cfdc28a47140cee440fad85242c456c0cccd55f16",
+        "firestoreDocumentIds": [
+          "roter-drache-irfon"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "group",
+            "id": "zum-roten-drachen",
+            "label": "Zum Roten Drachen",
+            "source": "archive-tab"
+          },
+          "familyStatus": "pending",
+          "families": [],
+          "groups": [
+            {
+              "id": "zum-roten-drachen",
+              "label": "Zum Roten Drachen",
+              "source": "archive-tab"
+            }
+          ],
+          "places": []
+        },
+        "authoredFeature": "roter-drache"
+      }
+    },
+    {
+      "id": "roter-drache-sioned",
+      "name": "Sioned",
+      "title": "Zimmer- und Wäschedienst",
+      "role": "Zimmer- und Wäschedienst",
+      "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/sioned-portraet-v1.webp",
+      "bio": "Sioned bezieht unter Eiras Aufsicht die Betten, bringt Waschwasser und legt trockenes Leinen bereit. Klemmende Riegel oder nasse Matratzen meldet sie beim ersten Rundgang.",
+      "gender": "female",
+      "fraktion": "Zum Roten Drachen",
+      "archived": false,
+      "status": "active",
+      "relevance": "minor",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+      "currentLocation": "Zum Roten Drachen",
+      "identity": {
+        "worldPersonId": "person--roter-drache--sioned"
+      },
+      "genealogy": {
+        "worldPersonId": "person--roter-drache--sioned",
+        "sex": "female",
+        "sources": [],
+        "status": "",
+        "birth": "",
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "",
+        "portraitPlaceholder": "",
+        "tags": [],
+        "relationships": {
+          "parents": [],
+          "partners": [],
+          "children": []
+        }
+      },
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Sioned",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Sioned"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Zimmer- und Wäschedienst"
+          }
+        ],
+        "biography": {
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/sioned-portraet-v1.webp",
+          "biographyTitle": "Zimmer- und Wäschedienst",
+          "biographyText": "<p>Sioned bezieht unter Eiras Aufsicht die Betten, bringt Waschwasser und legt trockenes Leinen bereit. Klemmende Riegel oder nasse Matratzen meldet sie beim ersten Rundgang.</p>",
+          "documentsTitle": "Arbeitsort",
+          "documents": [
+            {
+              "title": "Zum Roten Drachen",
+              "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+              "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+            }
+          ]
+        }
+      },
+      "aliases": [],
+      "localRecord": {
+        "recordId": "character--roter-drache-sioned",
+        "path": "records/gruppen/zum-roten-drachen/sioned--roter-drache-sioned/character.json",
+        "schemaVersion": 1,
+        "contentHash": "d7fdb7c8fb1c035b8a8de713411ae87e12e555ec0d34170a9d795d4a5e126807",
+        "firestoreDocumentIds": [
+          "roter-drache-sioned"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "group",
+            "id": "zum-roten-drachen",
+            "label": "Zum Roten Drachen",
+            "source": "archive-tab"
+          },
+          "familyStatus": "pending",
+          "families": [],
+          "groups": [
+            {
+              "id": "zum-roten-drachen",
+              "label": "Zum Roten Drachen",
+              "source": "archive-tab"
+            }
+          ],
+          "places": []
+        },
+        "authoredFeature": "roter-drache"
+      }
+    },
+    {
+      "id": "roter-drache-gwilym",
+      "name": "Gwilym",
+      "title": "Fuhr- und Fassknecht",
+      "role": "Fuhr- und Fassknecht",
+      "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/gwilym-portraet-v1.webp",
+      "bio": "Gwilym nimmt unter Owains Aufsicht die Fuhrwerke im Hof an, hilft beim Umladen und fährt leere Fässer zum Fassboden. Ware für das Brennhaus übergibt er dem Braudienst mit dem zugehörigen Lieferschein.",
+      "gender": "male",
+      "fraktion": "Zum Roten Drachen",
+      "archived": false,
+      "status": "active",
+      "relevance": "minor",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+      "currentLocation": "Zum Roten Drachen",
+      "identity": {
+        "worldPersonId": "person--roter-drache--gwilym"
+      },
+      "genealogy": {
+        "worldPersonId": "person--roter-drache--gwilym",
+        "sex": "male",
+        "sources": [],
+        "status": "",
+        "birth": "",
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "",
+        "portraitPlaceholder": "",
+        "tags": [],
+        "relationships": {
+          "parents": [],
+          "partners": [],
+          "children": []
+        }
+      },
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Gwilym",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Gwilym"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Fuhr- und Fassknecht"
+          }
+        ],
+        "biography": {
+          "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/gwilym-portraet-v1.webp",
+          "biographyTitle": "Fuhr- und Fassknecht",
+          "biographyText": "<p>Gwilym nimmt unter Owains Aufsicht die Fuhrwerke im Hof an, hilft beim Umladen und fährt leere Fässer zum Fassboden. Ware für das Brennhaus übergibt er dem Braudienst mit dem zugehörigen Lieferschein.</p>",
+          "documentsTitle": "Arbeitsort",
+          "documents": [
+            {
+              "title": "Zum Roten Drachen",
+              "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+              "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+            }
+          ]
+        }
+      },
+      "aliases": [],
+      "localRecord": {
+        "recordId": "character--roter-drache-gwilym",
+        "path": "records/gruppen/zum-roten-drachen/gwilym--roter-drache-gwilym/character.json",
+        "schemaVersion": 1,
+        "contentHash": "34a293678d5231dba2282aaf0943a1a0a31c8c9f747fe5940f576f7989929689",
+        "firestoreDocumentIds": [
+          "roter-drache-gwilym"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "group",
+            "id": "zum-roten-drachen",
+            "label": "Zum Roten Drachen",
+            "source": "archive-tab"
+          },
+          "familyStatus": "pending",
+          "families": [],
+          "groups": [
+            {
+              "id": "zum-roten-drachen",
+              "label": "Zum Roten Drachen",
+              "source": "archive-tab"
+            }
+          ],
+          "places": []
+        },
+        "authoredFeature": "roter-drache"
+      }
     }
   ],
   "charTabs": {
@@ -363707,7 +365880,29 @@
         "BNxhA7jpBQMpTuvjY2Iv",
         "sV3WumbptfbvSoVf6PAA",
         "YwxG9YkeHojIUnKpWi5S",
-        "mgmmdQJY0FWLYvZ1goVs"
+        "mgmmdQJY0FWLYvZ1goVs",
+        "roter-drache-bryn",
+        "roter-drache-rhiannon",
+        "roter-drache-alun",
+        "roter-drache-cadfan",
+        "roter-drache-catrin",
+        "roter-drache-dafydd",
+        "roter-drache-owain",
+        "roter-drache-iolo",
+        "roter-drache-mael",
+        "roter-drache-idwal",
+        "roter-drache-robyn",
+        "roter-drache-gethin",
+        "roter-drache-caradog",
+        "roter-drache-haldor",
+        "roter-drache-mared",
+        "roter-drache-cadwaladr",
+        "roter-drache-hotemra",
+        "roter-drache-goron",
+        "roter-drache-tegan",
+        "roter-drache-irfon",
+        "roter-drache-sioned",
+        "roter-drache-gwilym"
       ],
       "Bradrhith Hof": [
         "nLIylooQSlgWjUsA1fpI",

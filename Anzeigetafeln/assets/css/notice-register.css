@@ -1,5 +1,5 @@
 /* The register owns its controls and scroll area; filtering never changes the board data. */
-.notice-register { width: 300px; flex: 0 0 300px; display: flex; flex-direction: column; min-height: 0; color: #382e21; background: var(--parch), linear-gradient(90deg, #e9dcbc, #f2e6cd 80%, #deccaa); border-right: 3px double #977b48; box-shadow: 5px 0 20px #0003; z-index: 5; }
+.notice-register { --notice-register-width: clamp(300px, calc(14vw + 32px), 410px); width: var(--notice-register-width); flex: 0 0 var(--notice-register-width); display: flex; flex-direction: column; min-height: 0; color: #382e21; background: var(--parch), linear-gradient(90deg, #e9dcbc, #f2e6cd 80%, #deccaa); border-right: 3px double #977b48; box-shadow: 5px 0 20px #0003; z-index: 5; }
 .notice-register[hidden] { display: none; }
 .notice-register-heading { display: flex; align-items: center; gap: .8rem; padding: 1.4rem 1.1rem 1rem; }
 .notice-register-heading > span { font-size: 2rem; color: #8a6b38; }

@@ -25,6 +25,7 @@
     width: min(calc(100vw - 16px), var(--module-width, 100vw));
     max-width: 1840px;
     height: min(calc(100vh - 16px), var(--module-height, 100vh));
+    max-height: calc(100dvh - 16px);
     background: var(--parchment-dark);
     border: 2px solid var(--gold);
     box-shadow: 0 16px 60px rgba(0,0,0,0.85);
@@ -39,6 +40,11 @@
     max-height: none;
     border-width: 0;
     box-shadow: none;
+  }
+  @media (min-width: 112rem) {
+    .modal-card:not(.session-focus-expanded):is(.inline-module-editing, :has(.session-page)) {
+      max-width: var(--aleria-workspace-width, 176rem);
+    }
   }
   .modal-card.session-focus-expanded .modal-close {
     top: 4px;

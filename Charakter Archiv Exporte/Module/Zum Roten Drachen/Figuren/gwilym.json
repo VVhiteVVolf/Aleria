@@ -1,0 +1,58 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-05T00:00:00.000Z",
+  "assignedTab": "Zum Roten Drachen",
+  "sourcePath": "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/gwilym.json",
+  "character": {
+    "id": "roter-drache-gwilym",
+    "name": "Gwilym",
+    "title": "Fuhr- und Fassknecht",
+    "role": "Fuhr- und Fassknecht",
+    "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/gwilym-portraet-v1.webp",
+    "bio": "Gwilym nimmt unter Owains Aufsicht die Fuhrwerke im Hof an, hilft beim Umladen und fährt leere Fässer zum Fassboden. Ware für das Brennhaus übergibt er dem Braudienst mit dem zugehörigen Lieferschein.",
+    "gender": "male",
+    "fraktion": "Zum Roten Drachen",
+    "archived": false,
+    "status": "active",
+    "relevance": "minor",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+    "currentLocation": "Zum Roten Drachen",
+    "identity": {
+      "worldPersonId": "person--roter-drache--gwilym"
+    },
+    "genealogy": {
+      "worldPersonId": "person--roter-drache--gwilym",
+      "sex": "male",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Gwilym",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Gwilym"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Fuhr- und Fassknecht"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/gwilym-portraet-v1.webp",
+        "biographyTitle": "Fuhr- und Fassknecht",
+        "biographyText": "<p>Gwilym nimmt unter Owains Aufsicht die Fuhrwerke im Hof an, hilft beim Umladen und fährt leere Fässer zum Fassboden. Ware für das Brennhaus übergibt er dem Braudienst mit dem zugehörigen Lieferschein.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Zum Roten Drachen",
+            "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+          }
+        ]
+      }
+    }
+  }
+}

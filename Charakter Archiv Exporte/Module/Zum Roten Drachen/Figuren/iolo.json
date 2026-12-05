@@ -1,0 +1,65 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-05T00:00:00.000Z",
+  "assignedTab": "Zum Roten Drachen",
+  "sourcePath": "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/iolo.json",
+  "character": {
+    "id": "roter-drache-iolo",
+    "name": "Iolo Gochwyr",
+    "title": "Stallknecht",
+    "role": "Stallknecht",
+    "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/iolo-portraet-v1.webp",
+    "bio": "Iolo füttert und versorgt die Pferde, reinigt die Boxen und spannt die Gespanne an. Bei Fuhrten oder Reparaturen hilft er seinem Vater im Hof und in der Werkstatt.",
+    "gender": "male",
+    "fraktion": "Zum Roten Drachen",
+    "age": 22,
+    "birth": "1718",
+    "archived": false,
+    "status": "active",
+    "relevance": "minor",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+    "currentLocation": "Zum Roten Drachen",
+    "identity": {
+      "worldPersonId": "person--roter-drache--iolo"
+    },
+    "genealogy": {
+      "worldPersonId": "person--roter-drache--iolo",
+      "sex": "male",
+      "birth": "1718",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Iolo Gochwyr",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Iolo Gochwyr"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "22 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Stallknecht"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/iolo-portraet-v1.webp",
+        "biographyTitle": "Stallknecht",
+        "biographyText": "<p>Iolo füttert und versorgt die Pferde, reinigt die Boxen und spannt die Gespanne an. Bei Fuhrten oder Reparaturen hilft er seinem Vater im Hof und in der Werkstatt.</p><p>Owains Sohn und Nias Bruder.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Zum Roten Drachen",
+            "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -994,7 +994,10 @@ function applyEditorSplitWidth(value){
 }
 
 function restoreEditorSplitWidth(){
-  applyEditorSplitWidth(localStorage.getItem(EDITOR_SPLIT_KEY)||520);
+  const width=Number(localStorage.getItem(EDITOR_SPLIT_KEY));
+  const style=document.getElementById('sidebar')?.style;
+  if(Number.isFinite(width)&&width>0) style?.setProperty('--editor-col-width',width+'px');
+  else style?.removeProperty('--editor-col-width');
 }
 
 function startEditorResize(event){

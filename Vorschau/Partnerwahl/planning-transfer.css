@@ -1,0 +1,45 @@
+.transfer-dialog {
+  width: min(530px, calc(100% - 32px));
+}
+
+.transfer-form {
+  display: grid;
+  gap: 14px;
+  overflow: auto;
+  padding: clamp(14px, 4vw, 23px);
+}
+
+.transfer-summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content;
+  align-items: baseline;
+  gap: 5px 12px;
+  padding: 11px 12px;
+  border: 1px solid var(--line);
+  background: #fff3d648;
+}
+
+.transfer-summary dd {
+  justify-self: end;
+  font-variant-numeric: tabular-nums;
+}
+
+.transfer-form [role="status"]:empty {
+  display: none;
+}
+
+.transfer-form .primary-button {
+  justify-self: end;
+}
+
+@media (max-width: 360px) {
+  .transfer-summary {
+    grid-template-columns: 1fr;
+    gap: 1px;
+  }
+
+  .transfer-summary dd {
+    justify-self: start;
+    margin-bottom: 5px;
+  }
+}

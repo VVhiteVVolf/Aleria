@@ -1,10 +1,15 @@
 /* Location card: shared by the reading dialog and editor preview. */
+.editor-preview-card,
+#scroll-card {
+  --map-card-width: clamp(73.75rem, 64vw, 95rem);
+}
+
 /* A modal reading card covers the map sidebars and their fixed toggles. */
 #scroll-mo { z-index: 850; }
 
 #scroll-card {
   position: relative;
-  width: min(1180px, calc(100vw - 32px));
+  width: min(var(--map-card-width), calc(100vw - 32px));
   max-height: calc(100dvh - 32px);
   display: flex;
   flex-direction: column;
@@ -146,13 +151,13 @@
 .sv-lore { padding: 1.25rem 1.6rem 1.45rem; border-top: 1px solid #d0bb7a; }
 .sv-section-title { display: flex; align-items: center; gap: .8rem; margin: 0 0 .75rem; font: 600 .72rem 'Cinzel', serif; letter-spacing: .08em; color: #886828; }
 .sv-section-title::after { content: ''; width: 60px; height: 1px; background: #ccb579; }
-.sv-text { font: 1.08rem/1.75 'EB Garamond', serif; color: var(--ink2); overflow-wrap: anywhere; }
+.sv-text { max-inline-size: 76ch; font: 1.08rem/1.75 'EB Garamond', serif; color: var(--ink2); overflow-wrap: anywhere; }
 .sv-text p { margin: 0 0 .6rem; }
 .sv-text p:last-child { margin-bottom: 0; }
 .sv-text strong { color: var(--ink); }
 .sv-linked-media { display: block; width: 100%; height: 100%; color: inherit; text-decoration: none; }
 .sv-linked-media:focus-visible { outline: 2px solid #8a641f; outline-offset: -3px; }
-.editor-preview-card { width: min(1180px, 100%); margin: 0 auto; border: 1px solid #b99b55; border-radius: 3px; overflow: hidden; box-shadow: 0 12px 36px rgba(0, 0, 0, .22); }
+.editor-preview-card { width: min(var(--map-card-width), 100%); margin: 0 auto; border: 1px solid #b99b55; border-radius: 3px; overflow: hidden; box-shadow: 0 12px 36px rgba(0, 0, 0, .22); }
 
 @container pin-card (max-width: 620px) {
   .sv-header { padding: 1.1rem 2.8rem 1.1rem 1rem; gap: .75rem; }

@@ -1,0 +1,61 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-05T00:00:00.000Z",
+  "assignedTab": "Zum Roten Drachen",
+  "sourcePath": "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/catrin.json",
+  "character": {
+    "id": "roter-drache-catrin",
+    "name": "Catrin Gochwyr",
+    "title": "Tavernenköchin",
+    "role": "Tavernenköchin",
+    "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/catrin-portraet-v1.webp",
+    "bio": "Catrin, geborene Talan, führt den Herd, plant die Mahlzeiten und teilt die Arbeit in der Küche ein. Sie sorgt dafür, dass Reisende am Morgen genauso zuverlässig eine warme Schüssel erhalten wie die Wache am Ende ihrer Schicht.",
+    "gender": "female",
+    "fraktion": "Zum Roten Drachen",
+    "aliases": [
+      "Catrin Talan"
+    ],
+    "archived": false,
+    "status": "active",
+    "relevance": "minor",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+    "currentLocation": "Zum Roten Drachen",
+    "identity": {
+      "worldPersonId": "person--roter-drache--catrin"
+    },
+    "genealogy": {
+      "worldPersonId": "person--roter-drache--catrin",
+      "sex": "female",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Catrin Gochwyr",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Catrin Gochwyr"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Tavernenköchin"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/catrin-portraet-v1.webp",
+        "biographyTitle": "Tavernenköchin",
+        "biographyText": "<p>Catrin, geborene Talan, führt den Herd, plant die Mahlzeiten und teilt die Arbeit in der Küche ein. Sie sorgt dafür, dass Reisende am Morgen genauso zuverlässig eine warme Schüssel erhalten wie die Wache am Ende ihrer Schicht.</p><p>Cadfans Ehefrau und Dafydds Mutter.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Zum Roten Drachen",
+            "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+          }
+        ]
+      }
+    }
+  }
+}

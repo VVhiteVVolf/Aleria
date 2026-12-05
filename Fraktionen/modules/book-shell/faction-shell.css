@@ -1,3 +1,5 @@
+@import url('../../../shared/layout/responsive-widths.css');
+
 :root {
   color-scheme: light;
   --faction-paper: #f1e8d5;
@@ -58,6 +60,12 @@
 .faction-footer { display: flex; align-items: center; gap: 20px; padding: 28px 0 36px; margin-top: 60px; border-top: 3px double var(--faction-line); font-size: 13px; }
 .faction-footer small { display: block; margin-top: 4px; font-size: 11px; color: var(--faction-muted); }
 .faction-footer > a { margin-left: auto; font-size: 12px; text-decoration: none; }
+@media screen and (min-width: 100rem) {
+  .factions-page :is(.header-inner, .faction-book) {
+    width: min(calc(100% - var(--aleria-layout-gutter) * 2), var(--aleria-directory-width));
+  }
+}
+
 @media (max-width: 1100px) {
   .faction-book { width: calc(100% - 56px); }
   .book-layout { grid-template-columns: 190px minmax(0, 1fr); gap: 28px; }

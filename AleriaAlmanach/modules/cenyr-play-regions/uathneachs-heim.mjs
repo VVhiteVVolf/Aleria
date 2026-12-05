@@ -1,15 +1,15 @@
 import { buildLocationModule, CENYR_PLAY_ARCHIVE_TAB, locationModuleId, locationSceneLink } from './location-scene-modules.mjs';
-import { ARTUS_STREBEN_PATH } from './region-sections.mjs';
+import { UTHERS_AUFSTIEG_PATH } from './region-sections.mjs';
 
 const assets = './assets/uathneachs-heim';
 const home = {
   id: 'uathneachs-heim',
   title: "Uathneach's Heim",
   type: 'Ort',
-  subtitle: 'Druidisches Heim in Artus Streben',
+  subtitle: 'Druidisches Heim in Uthers Aufstieg',
   symbol: `${assets}/ortsicon-v1.webp`
 };
-const path = [...ARTUS_STREBEN_PATH, home.title];
+const path = [...UTHERS_AUFSTIEG_PATH, home.title];
 const scene = (id, title, ...intro) => ({ id, title, intro });
 const getSceneImage = ({ id }) => `${assets}/scenes/${id}-v1.webp`;
 

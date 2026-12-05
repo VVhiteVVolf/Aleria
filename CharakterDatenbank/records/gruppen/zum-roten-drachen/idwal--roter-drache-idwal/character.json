@@ -1,0 +1,216 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--roter-drache-idwal",
+  "slug": "idwal",
+  "identity": {
+    "name": "Idwal",
+    "aliases": [],
+    "worldPersonId": "person--roter-drache--idwal"
+  },
+  "classification": {
+    "primary": {
+      "kind": "group",
+      "id": "zum-roten-drachen",
+      "label": "Zum Roten Drachen",
+      "source": "archive-tab"
+    },
+    "familyStatus": "pending",
+    "families": [],
+    "familyAlternatives": [],
+    "groups": [
+      {
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      }
+    ],
+    "places": [],
+    "legacy": {
+      "tabs": [
+        "Zum Roten Drachen"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "roter-drache-idwal",
+      "documentIds": [
+        "roter-drache-idwal"
+      ],
+      "documents": [
+        {
+          "documentId": "roter-drache-idwal",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/idwal.json",
+    "sourceExportedAt": "2026-12-05T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "roter-drache-idwal"
+    ],
+    "contentHash": "09f8a31bc51c5635964bf213d0715cc1121d9e509f98fe5ca42d0e0ccef2076a"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "roter-drache"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "roter-drache-idwal",
+        "name": "Idwal",
+        "title": "Brauergeselle der Penderyn",
+        "role": "Brauergeselle der Penderyn",
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/idwal-portraet-v1.webp",
+        "bio": "Idwal kam mit Mael aus Mathragon. Er schürt die Feuer, kontrolliert die Gärbottiche und sammelt Erfahrung für seinen Meisterbrief. Eines Tages möchte er eine eigene Penderyn-Destillerie in einem Land eröffnen, in dem das Gildenzeichen noch fehlt.",
+        "gender": "male",
+        "fraktion": "Penderyn Destillerie & Brauereigilde",
+        "age": 31,
+        "birth": "1709",
+        "origin": "Mathragon",
+        "archived": false,
+        "status": "active",
+        "relevance": "minor",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+        "currentLocation": "Zum Roten Drachen",
+        "identity": {
+          "worldPersonId": "person--roter-drache--idwal"
+        },
+        "genealogy": {
+          "worldPersonId": "person--roter-drache--idwal",
+          "sex": "male",
+          "birth": "1709",
+          "sources": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Idwal",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Idwal"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "31 Jahre"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Brauergeselle der Penderyn"
+            },
+            {
+              "label": "Herkunft",
+              "value": "Mathragon"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/idwal-portraet-v1.webp",
+            "biographyTitle": "Brauergeselle der Penderyn",
+            "biographyText": "<p>Idwal kam mit Mael aus Mathragon. Er schürt die Feuer, kontrolliert die Gärbottiche und sammelt Erfahrung für seinen Meisterbrief. Eines Tages möchte er eine eigene Penderyn-Destillerie in einem Land eröffnen, in dem das Gildenzeichen noch fehlt.</p>",
+            "documentsTitle": "Arbeitsort",
+            "documents": [
+              {
+                "title": "Zum Roten Drachen",
+                "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "roter-drache-idwal",
+    "name": "Idwal",
+    "title": "Brauergeselle der Penderyn",
+    "role": "Brauergeselle der Penderyn",
+    "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/idwal-portraet-v1.webp",
+    "bio": "Idwal kam mit Mael aus Mathragon. Er schürt die Feuer, kontrolliert die Gärbottiche und sammelt Erfahrung für seinen Meisterbrief. Eines Tages möchte er eine eigene Penderyn-Destillerie in einem Land eröffnen, in dem das Gildenzeichen noch fehlt.",
+    "gender": "male",
+    "fraktion": "Penderyn Destillerie & Brauereigilde",
+    "age": 31,
+    "birth": "1709",
+    "origin": "Mathragon",
+    "archived": false,
+    "status": "active",
+    "relevance": "minor",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+    "currentLocation": "Zum Roten Drachen",
+    "identity": {
+      "worldPersonId": "person--roter-drache--idwal"
+    },
+    "genealogy": {
+      "worldPersonId": "person--roter-drache--idwal",
+      "sex": "male",
+      "birth": "1709",
+      "sources": [],
+      "status": "",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "",
+      "portraitPlaceholder": "",
+      "tags": [],
+      "relationships": {
+        "parents": [],
+        "partners": [],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Idwal",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Idwal"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "31 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Brauergeselle der Penderyn"
+        },
+        {
+          "label": "Herkunft",
+          "value": "Mathragon"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/idwal-portraet-v1.webp",
+        "biographyTitle": "Brauergeselle der Penderyn",
+        "biographyText": "<p>Idwal kam mit Mael aus Mathragon. Er schürt die Feuer, kontrolliert die Gärbottiche und sammelt Erfahrung für seinen Meisterbrief. Eines Tages möchte er eine eigene Penderyn-Destillerie in einem Land eröffnen, in dem das Gildenzeichen noch fehlt.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Zum Roten Drachen",
+            "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+          }
+        ]
+      }
+    },
+    "aliases": []
+  }
+}

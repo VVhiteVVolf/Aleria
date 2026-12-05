@@ -1,3 +1,5 @@
+@import url('../../shared/layout/responsive-widths.css');
+
 [data-administration-workbench] {
   --canvas: #241b20;
   color: var(--ink);
@@ -181,6 +183,20 @@
 .office-title-editor { background: var(--paper); border-color: var(--brass); border-radius: 3px; }
 .office-title-editor::backdrop { background: #20151ca0; }
 .office-title-editor [role="status"]:empty { display: none; }
+
+@media screen and (min-width: 100rem) {
+  [data-administration-workbench] :is(.page-width, .workbench-volume) {
+    width: min(var(--aleria-directory-width), calc(100% - var(--aleria-layout-gutter) * 2));
+  }
+
+  [data-administration-workbench] .workbench-layout {
+    grid-template-columns: clamp(13.5625rem, 14vw, 20rem) minmax(0, 1fr);
+  }
+
+  [data-administration-workbench] .register-spread {
+    grid-template-columns: minmax(0, 1fr) clamp(14rem, 18vw, 22rem);
+  }
+}
 
 @media (max-width: 920px) {
   [data-administration-workbench] .workbench-layout { grid-template-columns: minmax(0, 1fr); }

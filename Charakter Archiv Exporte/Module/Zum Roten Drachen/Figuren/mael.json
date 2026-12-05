@@ -1,0 +1,63 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-05T00:00:00.000Z",
+  "assignedTab": "Zum Roten Drachen",
+  "sourcePath": "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/mael.json",
+  "character": {
+    "id": "roter-drache-mael",
+    "name": "Mael Ynllym",
+    "title": "Brau- und Destilliermeister",
+    "role": "Brau- und Destilliermeister",
+    "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/mael-portraet-v1.webp",
+    "bio": "Mael entstammt dem niederen Rittergeschlecht der Ynllym in Mathragon. Die Penderyn haben ihn zur fachlichen Leitung ans Brau- und Brennhaus entsandt. Er achtet auf Rezepturen und Qualität und bildet Bryn und Cadfan aus. Nach Abschluss der Ausbildung kehrt er nach Mathragon zurück.",
+    "gender": "male",
+    "fraktion": "Penderyn Destillerie & Brauereigilde",
+    "origin": "Mathragon",
+    "archived": false,
+    "status": "active",
+    "relevance": "minor",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+    "currentLocation": "Zum Roten Drachen",
+    "identity": {
+      "worldPersonId": "person--roter-drache--mael"
+    },
+    "genealogy": {
+      "worldPersonId": "person--roter-drache--mael",
+      "sex": "male",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Mael Ynllym",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Mael Ynllym"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Brau- und Destilliermeister"
+        },
+        {
+          "label": "Herkunft",
+          "value": "Mathragon"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/mael-portraet-v1.webp",
+        "biographyTitle": "Brau- und Destilliermeister",
+        "biographyText": "<p>Mael entstammt dem niederen Rittergeschlecht der Ynllym in Mathragon. Die Penderyn haben ihn zur fachlichen Leitung ans Brau- und Brennhaus entsandt. Er achtet auf Rezepturen und Qualität und bildet Bryn und Cadfan aus. Nach Abschluss der Ausbildung kehrt er nach Mathragon zurück.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Zum Roten Drachen",
+            "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+          }
+        ]
+      }
+    }
+  }
+}

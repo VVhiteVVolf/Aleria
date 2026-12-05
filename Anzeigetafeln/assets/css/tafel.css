@@ -282,7 +282,8 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9999;
 
 /* ══ SCROLL / INFO CARD ══ */
 #scroll-card{
-  position:relative;width:min(1100px,calc(100vw - 32px));max-height:calc(100vh - 32px);
+  --notice-default-reader-width:clamp(68.75rem,60vw,88rem);
+  position:relative;width:min(var(--notice-reader-width,var(--notice-default-reader-width)),calc(100vw - 32px));max-height:calc(100dvh - 32px);
   display:flex;flex-direction:column;animation:unroll .28s ease;
   background:#f8efd2;
   border:2px solid #b99b55;
@@ -590,7 +591,8 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9999;
 #sidebar.editor-fullscreen.open{transform:translateX(0);}
 #sidebar.editor-fullscreen #sb-main{
   display:grid;
-  grid-template-columns:minmax(460px,var(--editor-col-width,660px)) 10px minmax(420px,1fr);
+  --editor-default-width:clamp(660px,31vw,900px);
+  grid-template-columns:minmax(460px,min(var(--editor-col-width,var(--editor-default-width)),calc(100vw - 430px))) 10px minmax(420px,1fr);
   min-height:0;
 }
 #sidebar.editor-fullscreen #sb-editor-col{

@@ -4,9 +4,9 @@
   "moneyUnit": "Kupfertaler",
   "method": "Interne Konsistenzprüfung einer fiktiven Wirtschaft. Vergleichsskala: 24 KT sparsamer Vierpersonenbedarf + 3 KT freie Mittel; 27 KT Hafenlohn bei sechs Diensttagen. Keine historische Preisstatistik.",
   "summary": {
-    "rows": 1682,
-    "adjusted": 148,
-    "retained": 1327,
+    "rows": 1689,
+    "adjusted": 139,
+    "retained": 1343,
     "notOffered": 205,
     "unavailable": 2,
     "eligibleVenues": 27,
@@ -461,6 +461,32 @@
       "reason": "Begehbarer Verkaufsort mit Güterangebot."
     },
     {
+      "id": "zum-roten-drachen-taverne",
+      "title": "Zum Roten Drachen · Taverne",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Zum Roten Drachen"
+      ],
+      "eligible": true,
+      "reason": "Begehbarer Verkaufsort mit Güterangebot."
+    },
+    {
+      "id": "roter-drache",
+      "title": "Ein Abend beim Roten Drachen",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Zum Roten Drachen"
+      ],
+      "eligible": false,
+      "reason": "Kein konkret erwerbbares Güter- oder Badeangebot."
+    },
+    {
       "id": "caer-ysgellfor",
       "title": "Caer Ysgellfor",
       "tab": "Völker & Kulturen",
@@ -754,19 +780,6 @@
         "Llamreis Ankunft",
         "Bannkreis Gwynthor",
         "Owains Anwesen & Gestüt"
-      ],
-      "eligible": true,
-      "reason": "Begehbarer Verkaufsort mit Güterangebot."
-    },
-    {
-      "id": "zum-roten-drachen-taverne",
-      "title": "Zum Roten Drachen - Taverne",
-      "tab": "Völker & Kulturen",
-      "path": [
-        "Cenyr",
-        "Celtigerns Wacht",
-        "Llamreis Ankunft",
-        "Zum Roten Drachen"
       ],
       "eligible": true,
       "reason": "Begehbarer Verkaufsort mit Güterangebot."
@@ -31872,6 +31885,1064 @@
       "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
     },
     {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 0,
+      "id": "drache-bestand-01",
+      "optionIndex": 0,
+      "name": "Eintopf des Tages",
+      "unit": "Pro Schüssel",
+      "price": {
+        "minCopper": 0.9,
+        "maxCopper": 0.9
+      },
+      "category": "speisen",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.9,
+        0.9
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 1,
+      "id": "drache-bestand-02",
+      "optionIndex": 0,
+      "name": "Geröstetes Fleisch",
+      "unit": "Pro Teller",
+      "price": {
+        "minCopper": 4,
+        "maxCopper": 4
+      },
+      "category": "speisen",
+      "status": "available",
+      "before": null,
+      "after": [
+        4,
+        4
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 2,
+      "id": "drache-bestand-03",
+      "optionIndex": 0,
+      "name": "Hafergrütze mit Schmalz",
+      "unit": "Pro Schüssel",
+      "price": {
+        "minCopper": 0.25,
+        "maxCopper": 0.25
+      },
+      "category": "speisen",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.25,
+        0.25
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 3,
+      "id": "drache-bestand-04",
+      "optionIndex": 0,
+      "name": "Blutwurst & Kraut",
+      "unit": "Pro Teller",
+      "price": {
+        "minCopper": 1.1,
+        "maxCopper": 1.1
+      },
+      "category": "speisen",
+      "status": "available",
+      "before": null,
+      "after": [
+        1.1,
+        1.1
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 4,
+      "id": "drache-bestand-05",
+      "optionIndex": 0,
+      "name": "Gebackenes Huhn",
+      "unit": "Pro Teller",
+      "price": {
+        "minCopper": 4.5,
+        "maxCopper": 4.5
+      },
+      "category": "speisen",
+      "status": "available",
+      "before": null,
+      "after": [
+        4.5,
+        4.5
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 5,
+      "id": "drache-bestand-06",
+      "optionIndex": 0,
+      "name": "Bohneneintopf",
+      "unit": "Pro Schüssel",
+      "price": {
+        "minCopper": 0.85,
+        "maxCopper": 0.85
+      },
+      "category": "speisen",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.85,
+        0.85
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 6,
+      "id": "drache-bestand-07",
+      "optionIndex": 0,
+      "name": "Geröstetes Bauernbrot",
+      "unit": "Pro Teller",
+      "price": {
+        "minCopper": 0.2,
+        "maxCopper": 0.2
+      },
+      "category": "speisen",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.2,
+        0.2
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 7,
+      "id": "drache-bestand-08",
+      "optionIndex": 0,
+      "name": "Frühstücksteller",
+      "unit": "Pro Teller",
+      "price": {
+        "minCopper": 1.2,
+        "maxCopper": 1.2
+      },
+      "category": "speisen",
+      "status": "available",
+      "before": null,
+      "after": [
+        1.2,
+        1.2
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 8,
+      "id": "drache-bestand-09",
+      "optionIndex": 0,
+      "name": "Räucherfleisch",
+      "unit": "Pro Teller",
+      "price": {
+        "minCopper": 2,
+        "maxCopper": 2
+      },
+      "category": "speisen",
+      "status": "available",
+      "before": null,
+      "after": [
+        2,
+        2
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 9,
+      "id": "drache-bestand-10",
+      "optionIndex": 0,
+      "name": "Räucherfisch",
+      "unit": "Pro Teller",
+      "price": {
+        "minCopper": 3,
+        "maxCopper": 3
+      },
+      "category": "speisen",
+      "status": "available",
+      "before": null,
+      "after": [
+        3,
+        3
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 10,
+      "id": "drache-bestand-11",
+      "optionIndex": 0,
+      "name": "Sauergemüse",
+      "unit": "Pro Teller",
+      "price": {
+        "minCopper": 0.3,
+        "maxCopper": 0.3
+      },
+      "category": "speisen",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.3,
+        0.3
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 11,
+      "id": "standard-teigtaschen",
+      "optionIndex": 0,
+      "name": "Teigtaschen",
+      "unit": "Pro Teller",
+      "price": {
+        "minCopper": 0.85,
+        "maxCopper": 0.85
+      },
+      "category": "speisen",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.85,
+        0.85
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 12,
+      "id": "klassisch-knechtfrass",
+      "optionIndex": 0,
+      "name": "Knechtfraß",
+      "unit": "Ein Hausmenü",
+      "price": {
+        "minCopper": 1,
+        "maxCopper": 1
+      },
+      "category": "klassische-menus",
+      "status": "available",
+      "before": null,
+      "after": [
+        1,
+        1
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 13,
+      "id": "klassisch-kurgrunden-teller",
+      "optionIndex": 0,
+      "name": "Kurgrunden Teller",
+      "unit": "Ein Hausmenü",
+      "price": {
+        "minCopper": 3,
+        "maxCopper": 3
+      },
+      "category": "klassische-menus",
+      "status": "available",
+      "before": null,
+      "after": [
+        3,
+        3
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 14,
+      "id": "klassisch-bardenmahl",
+      "optionIndex": 0,
+      "name": "Bardenmahl",
+      "unit": "Ein Hausmenü",
+      "price": {
+        "minCopper": 4,
+        "maxCopper": 4
+      },
+      "category": "klassische-menus",
+      "status": "available",
+      "before": null,
+      "after": [
+        4,
+        4
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 15,
+      "id": "drache-bestand-12",
+      "optionIndex": 0,
+      "name": "Dünnes gewä. Bier",
+      "unit": "Pro Krug",
+      "price": {
+        "minCopper": 0.15,
+        "maxCopper": 0.15
+      },
+      "category": "getranke",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.15,
+        0.15
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 16,
+      "id": "drache-bestand-13",
+      "optionIndex": 0,
+      "name": "Einfaches Starkbier",
+      "unit": "Pro Krug",
+      "price": {
+        "minCopper": 0.5,
+        "maxCopper": 0.5
+      },
+      "category": "getranke",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.5,
+        0.5
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 17,
+      "id": "drache-bestand-14",
+      "optionIndex": 0,
+      "name": "Schlichter Honigmet",
+      "unit": "Pro Krug",
+      "price": {
+        "minCopper": 1,
+        "maxCopper": 1
+      },
+      "category": "getranke",
+      "status": "available",
+      "before": null,
+      "after": [
+        1,
+        1
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 18,
+      "id": "drache-bestand-15",
+      "optionIndex": 0,
+      "name": "Apfelwein",
+      "unit": "Pro Glas",
+      "price": {
+        "minCopper": 0.6,
+        "maxCopper": 0.6
+      },
+      "category": "getranke",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.6,
+        0.6
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 19,
+      "id": "drache-bestand-16",
+      "optionIndex": 0,
+      "name": "Wasser",
+      "unit": "Pro Becher",
+      "price": {
+        "minCopper": 0.03,
+        "maxCopper": 0.03
+      },
+      "category": "getranke",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.03,
+        0.03
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 20,
+      "id": "drache-bestand-17",
+      "optionIndex": 0,
+      "name": "Klosterbier",
+      "unit": "Pro Krug",
+      "price": {
+        "minCopper": 1,
+        "maxCopper": 1
+      },
+      "category": "getranke",
+      "status": "available",
+      "before": null,
+      "after": [
+        1,
+        1
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 21,
+      "id": "drache-bestand-18",
+      "optionIndex": 0,
+      "name": "Kräuteraufguss (Tee)",
+      "unit": "Pro Tasse",
+      "price": {
+        "minCopper": 0.25,
+        "maxCopper": 0.25
+      },
+      "category": "getranke",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.25,
+        0.25
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 22,
+      "id": "drache-bestand-19",
+      "optionIndex": 0,
+      "name": "Einfacher Branntwein",
+      "unit": "Pro Glas",
+      "price": {
+        "minCopper": 1,
+        "maxCopper": 1
+      },
+      "category": "schnaps",
+      "status": "available",
+      "before": null,
+      "after": [
+        1,
+        1
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 23,
+      "id": "drache-bestand-20",
+      "optionIndex": 0,
+      "name": "Lokaler Kräuterschnaps",
+      "unit": "Pro Glas",
+      "price": {
+        "minCopper": 2,
+        "maxCopper": 3
+      },
+      "category": "schnaps",
+      "status": "available",
+      "before": null,
+      "after": [
+        2,
+        3
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 24,
+      "id": "drache-bestand-21",
+      "optionIndex": 0,
+      "name": "Kloster \"Spiritus\"",
+      "unit": "Pro Glas",
+      "price": {
+        "minCopper": 3,
+        "maxCopper": 5
+      },
+      "category": "schnaps",
+      "status": "available",
+      "before": null,
+      "after": [
+        3,
+        5
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 25,
+      "id": "drache-bestand-22",
+      "optionIndex": 0,
+      "name": "Morddwrer Fischsuppe",
+      "unit": "Pro Schüssel",
+      "price": {
+        "minCopper": 1.2,
+        "maxCopper": 1.2
+      },
+      "category": "besonderes-menu",
+      "status": "available",
+      "before": null,
+      "after": [
+        1.2,
+        1.2
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 26,
+      "id": "whisky-penderyn",
+      "optionIndex": 0,
+      "name": "Penderyn Whiskey",
+      "unit": "Pro Glas · 4 cl",
+      "price": {
+        "minCopper": 12,
+        "maxCopper": 12
+      },
+      "category": "besonderes-menu2",
+      "status": "available",
+      "before": null,
+      "after": [
+        12,
+        12
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 27,
+      "id": "whisky-rhagorol",
+      "optionIndex": 0,
+      "name": "Rhagorol Whiskey",
+      "unit": "Pro Glas · 4 cl",
+      "price": {
+        "minCopper": 6.5,
+        "maxCopper": 6.5
+      },
+      "category": "besonderes-menu2",
+      "status": "available",
+      "before": null,
+      "after": [
+        6.5,
+        6.5
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 28,
+      "id": "bier-drachenblut",
+      "optionIndex": 0,
+      "name": "Drachenblut Bier",
+      "unit": "Pro Bierkrug",
+      "price": {
+        "minCopper": 4,
+        "maxCopper": 4
+      },
+      "category": "besonderes-menu2",
+      "status": "available",
+      "before": null,
+      "after": [
+        4,
+        4
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 29,
+      "id": "bier-goldschuppen",
+      "optionIndex": 0,
+      "name": "Goldschuppen Bier",
+      "unit": "Pro Bierkrug",
+      "price": {
+        "minCopper": 2,
+        "maxCopper": 2
+      },
+      "category": "besonderes-menu2",
+      "status": "available",
+      "before": null,
+      "after": [
+        2,
+        2
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 30,
+      "id": "bier-brandhorn",
+      "optionIndex": 0,
+      "name": "Brandhorn Bier",
+      "unit": "Pro Bierkrug",
+      "price": {
+        "minCopper": 3,
+        "maxCopper": 3
+      },
+      "category": "besonderes-menu2",
+      "status": "available",
+      "before": null,
+      "after": [
+        3,
+        3
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 31,
+      "id": "drache-bestand-28",
+      "optionIndex": 0,
+      "name": "Morgenfeuer auf dunklem Laib",
+      "unit": "Pro Teller",
+      "price": {
+        "minCopper": 2,
+        "maxCopper": 2
+      },
+      "category": "besonderes-menu",
+      "status": "available",
+      "before": null,
+      "after": [
+        2,
+        2
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 32,
+      "id": "drache-bestand-29",
+      "optionIndex": 0,
+      "name": "Morddwrer Frühstück",
+      "unit": "Pro Teller",
+      "price": {
+        "minCopper": 1.2,
+        "maxCopper": 1.2
+      },
+      "category": "besonderes-menu",
+      "status": "available",
+      "before": null,
+      "after": [
+        1.2,
+        1.2
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 33,
+      "id": "drache-bestand-30",
+      "optionIndex": 0,
+      "name": "Honig im Federkleid",
+      "unit": "Pro Teller",
+      "price": {
+        "minCopper": 3,
+        "maxCopper": 3
+      },
+      "category": "besonderes-menu",
+      "status": "available",
+      "before": null,
+      "after": [
+        3,
+        3
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 34,
+      "id": "drache-bestand-31",
+      "optionIndex": 0,
+      "name": "Schwere Glut",
+      "unit": "Pro Teller",
+      "price": {
+        "minCopper": 5,
+        "maxCopper": 5
+      },
+      "category": "besonderes-menu",
+      "status": "available",
+      "before": null,
+      "after": [
+        5,
+        5
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 35,
+      "id": "drache-bestand-32",
+      "optionIndex": 0,
+      "name": "Wacholder und Wild",
+      "unit": "Pro Teller",
+      "price": {
+        "minCopper": 4,
+        "maxCopper": 4
+      },
+      "category": "besonderes-menu",
+      "status": "available",
+      "before": null,
+      "after": [
+        4,
+        4
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 36,
+      "id": "drache-bestand-33",
+      "optionIndex": 0,
+      "name": "Silber im Buttterlicht",
+      "unit": "Pro Teller",
+      "price": {
+        "minCopper": 3,
+        "maxCopper": 3
+      },
+      "category": "besonderes-menu",
+      "status": "available",
+      "before": null,
+      "after": [
+        3,
+        3
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 37,
+      "id": "drache-bestand-34",
+      "optionIndex": 0,
+      "name": "Herz des Herbstes",
+      "unit": "Pro Teller",
+      "price": {
+        "minCopper": 6,
+        "maxCopper": 6
+      },
+      "category": "besonderes-menu",
+      "status": "available",
+      "before": null,
+      "after": [
+        6,
+        6
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 38,
+      "id": "drache-bestand-35",
+      "optionIndex": 0,
+      "name": "Goldene Welle",
+      "unit": "Pro Teller",
+      "price": {
+        "minCopper": 3,
+        "maxCopper": 3
+      },
+      "category": "besonderes-menu",
+      "status": "available",
+      "before": null,
+      "after": [
+        3,
+        3
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 39,
+      "id": "drache-bestand-36",
+      "optionIndex": 0,
+      "name": "Honig am Knochen",
+      "unit": "Pro Teller",
+      "price": {
+        "minCopper": 6,
+        "maxCopper": 6
+      },
+      "category": "besonderes-menu",
+      "status": "available",
+      "before": null,
+      "after": [
+        6,
+        6
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 40,
+      "id": "drache-bestand-37",
+      "optionIndex": 0,
+      "name": "Morgengold des Drachen",
+      "unit": "Pro Teller",
+      "price": {
+        "minCopper": 2,
+        "maxCopper": 2
+      },
+      "category": "besonderes-menu",
+      "status": "available",
+      "before": null,
+      "after": [
+        2,
+        2
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 41,
+      "id": "drache-bestand-38",
+      "optionIndex": 0,
+      "name": "Süße Rast",
+      "unit": "Pro Teller",
+      "price": {
+        "minCopper": 1,
+        "maxCopper": 1
+      },
+      "category": "besonderes-menu",
+      "status": "available",
+      "before": null,
+      "after": [
+        1,
+        1
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "pageIndex": 4,
+      "itemIndex": 42,
+      "id": "drache-bestand-39",
+      "optionIndex": 0,
+      "name": "Feuer am Spieß",
+      "unit": "Pro Spieß",
+      "price": {
+        "minCopper": 8,
+        "maxCopper": 8
+      },
+      "category": "besonderes-menu",
+      "status": "available",
+      "before": null,
+      "after": [
+        8,
+        8
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "id": "service-0",
+      "name": "Zimmer für die Nacht",
+      "unit": "Übernachtung · nach freier Kammer",
+      "price": {
+        "minCopper": 10,
+        "maxCopper": 10
+      },
+      "category": "Dienstleistung",
+      "unchangedService": true,
+      "before": [
+        10,
+        10
+      ],
+      "after": [
+        10,
+        10
+      ],
+      "decision": "beibehalten",
+      "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "id": "service-2",
+      "name": "Pferdepflege und Fütterung",
+      "unit": "Pflege und Futter für ein Pferd",
+      "price": {
+        "minCopper": 1,
+        "maxCopper": 1
+      },
+      "category": "Dienstleistung",
+      "unchangedService": true,
+      "before": [
+        1,
+        1
+      ],
+      "after": [
+        1,
+        1
+      ],
+      "decision": "beibehalten",
+      "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
+    },
+    {
+      "source": "Zum Roten Drachen · Taverne",
+      "moduleId": "zum-roten-drachen-taverne",
+      "id": "service-3",
+      "name": "Wäschedienst",
+      "unit": "Wäsche für die Weiterreise",
+      "price": {
+        "minCopper": 0.5,
+        "maxCopper": 0.5
+      },
+      "category": "Dienstleistung",
+      "unchangedService": true,
+      "before": [
+        0.5,
+        0.5
+      ],
+      "after": [
+        0.5,
+        0.5
+      ],
+      "decision": "beibehalten",
+      "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
+    },
+    {
       "source": "Zur Ährengarbe",
       "moduleId": "caer-ysgellfor-herberge",
       "pageIndex": 2,
@@ -36987,903 +38058,6 @@
       "after": null,
       "decision": "kein bepreistes Angebot",
       "reason": "Vorlage, nicht ausgearbeiteter Sortimentsplatz oder Ausrüstung ohne Verkaufspreis; kein erfundener Nullpreis."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:0",
-      "name": "Eintopf des Tages",
-      "unit": "Pro Schüssel",
-      "price": {
-        "minCopper": 0.9,
-        "maxCopper": 0.9
-      },
-      "category": "speisen",
-      "before": [
-        0.5,
-        0.5
-      ],
-      "after": [
-        0.9,
-        0.9
-      ],
-      "decision": "angepasst",
-      "reason": "Alten Preisbeleg mit dem aktuellen Standard- oder Markenangebot abgeglichen; keine pauschale Teuerung."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:1",
-      "name": "Geröstetes Fleisch",
-      "unit": "Pro Teller",
-      "price": {
-        "minCopper": 4,
-        "maxCopper": 4
-      },
-      "category": "speisen",
-      "before": [
-        4,
-        4
-      ],
-      "after": [
-        4,
-        4
-      ],
-      "decision": "beibehalten",
-      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:2",
-      "name": "Hafergrütze mit Schmalz",
-      "unit": "Pro Schüssel",
-      "price": {
-        "minCopper": 0.25,
-        "maxCopper": 0.25
-      },
-      "category": "speisen",
-      "before": [
-        0.1,
-        0.1
-      ],
-      "after": [
-        0.25,
-        0.25
-      ],
-      "decision": "angepasst",
-      "reason": "Alten Preisbeleg mit dem aktuellen Standard- oder Markenangebot abgeglichen; keine pauschale Teuerung."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:3",
-      "name": "Blutwurst & Kraut​",
-      "unit": "Pro Teller",
-      "price": {
-        "minCopper": 1.1,
-        "maxCopper": 1.1
-      },
-      "category": "speisen",
-      "before": [
-        1.1,
-        1.1
-      ],
-      "after": [
-        1.1,
-        1.1
-      ],
-      "decision": "beibehalten",
-      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:4",
-      "name": "Gebackenes Huhn",
-      "unit": "Pro Teller",
-      "price": {
-        "minCopper": 4.5,
-        "maxCopper": 4.5
-      },
-      "category": "speisen",
-      "before": [
-        1.8,
-        1.8
-      ],
-      "after": [
-        4.5,
-        4.5
-      ],
-      "decision": "angepasst",
-      "reason": "Alten Preisbeleg mit dem aktuellen Standard- oder Markenangebot abgeglichen; keine pauschale Teuerung."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:5",
-      "name": "Bohneneintopf",
-      "unit": "Pro Schüssel",
-      "price": {
-        "minCopper": 0.85,
-        "maxCopper": 0.85
-      },
-      "category": "speisen",
-      "before": [
-        0.85,
-        0.85
-      ],
-      "after": [
-        0.85,
-        0.85
-      ],
-      "decision": "beibehalten",
-      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:6",
-      "name": "Geröstetes Bauernbrot",
-      "unit": "Pro Teller",
-      "price": {
-        "minCopper": 0.2,
-        "maxCopper": 0.2
-      },
-      "category": "speisen",
-      "before": [
-        0.15,
-        0.15
-      ],
-      "after": [
-        0.2,
-        0.2
-      ],
-      "decision": "angepasst",
-      "reason": "Alten Preisbeleg mit dem aktuellen Standard- oder Markenangebot abgeglichen; keine pauschale Teuerung."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:7",
-      "name": "Frühstücksteller",
-      "unit": "Pro Teller",
-      "price": {
-        "minCopper": 1.2,
-        "maxCopper": 1.2
-      },
-      "category": "speisen",
-      "before": [
-        0.5,
-        0.5
-      ],
-      "after": [
-        1.2,
-        1.2
-      ],
-      "decision": "angepasst",
-      "reason": "Alten Preisbeleg mit dem aktuellen Standard- oder Markenangebot abgeglichen; keine pauschale Teuerung."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:8",
-      "name": "Räucherfleisch",
-      "unit": "Pro Teller",
-      "price": {
-        "minCopper": 2,
-        "maxCopper": 2
-      },
-      "category": "speisen",
-      "before": [
-        2,
-        2
-      ],
-      "after": [
-        2,
-        2
-      ],
-      "decision": "beibehalten",
-      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:9",
-      "name": "Räucherfisch",
-      "unit": "Pro Teller",
-      "price": {
-        "minCopper": 3,
-        "maxCopper": 3
-      },
-      "category": "speisen",
-      "before": [
-        3,
-        3
-      ],
-      "after": [
-        3,
-        3
-      ],
-      "decision": "beibehalten",
-      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:10",
-      "name": "Sauergemüse",
-      "unit": "Pro Teller",
-      "price": {
-        "minCopper": 0.3,
-        "maxCopper": 0.3
-      },
-      "category": "speisen",
-      "before": [
-        0.3,
-        0.3
-      ],
-      "after": [
-        0.3,
-        0.3
-      ],
-      "decision": "beibehalten",
-      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:11",
-      "name": "Dünnes gewä. Bier",
-      "unit": "Pro Krug",
-      "price": {
-        "minCopper": 0.15,
-        "maxCopper": 0.15
-      },
-      "category": "getranke",
-      "before": [
-        0.15,
-        0.15
-      ],
-      "after": [
-        0.15,
-        0.15
-      ],
-      "decision": "beibehalten",
-      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:12",
-      "name": "Einfaches Starkbier",
-      "unit": "Pro Krug",
-      "price": {
-        "minCopper": 0.5,
-        "maxCopper": 0.5
-      },
-      "category": "getranke",
-      "before": [
-        0.5,
-        0.5
-      ],
-      "after": [
-        0.5,
-        0.5
-      ],
-      "decision": "beibehalten",
-      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:13",
-      "name": "Schlichter Honigmet",
-      "unit": "Pro Krug",
-      "price": {
-        "minCopper": 1,
-        "maxCopper": 1
-      },
-      "category": "getranke",
-      "before": [
-        1,
-        1
-      ],
-      "after": [
-        1,
-        1
-      ],
-      "decision": "beibehalten",
-      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:14",
-      "name": "Apfelwein",
-      "unit": "Pro Glas",
-      "price": {
-        "minCopper": 0.6,
-        "maxCopper": 0.6
-      },
-      "category": "getranke",
-      "before": [
-        0.6,
-        0.6
-      ],
-      "after": [
-        0.6,
-        0.6
-      ],
-      "decision": "beibehalten",
-      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:15",
-      "name": "Wasser",
-      "unit": "Pro Becher",
-      "price": {
-        "minCopper": 0.03,
-        "maxCopper": 0.03
-      },
-      "category": "getranke",
-      "before": [
-        0.03,
-        0.03
-      ],
-      "after": [
-        0.03,
-        0.03
-      ],
-      "decision": "beibehalten",
-      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:16",
-      "name": "Klosterbier",
-      "unit": "Pro Krug",
-      "price": {
-        "minCopper": 1,
-        "maxCopper": 1
-      },
-      "category": "getranke",
-      "before": [
-        1,
-        1
-      ],
-      "after": [
-        1,
-        1
-      ],
-      "decision": "beibehalten",
-      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:17",
-      "name": "Kräuteraufguss (Tee)",
-      "unit": "Pro Tasse",
-      "price": {
-        "minCopper": 0.25,
-        "maxCopper": 0.25
-      },
-      "category": "getranke",
-      "before": [
-        0.25,
-        0.25
-      ],
-      "after": [
-        0.25,
-        0.25
-      ],
-      "decision": "beibehalten",
-      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:18",
-      "name": "Einfacher Branntwein",
-      "unit": "Pro Glas",
-      "price": {
-        "minCopper": 1,
-        "maxCopper": 1
-      },
-      "category": "getranke",
-      "before": [
-        1,
-        1
-      ],
-      "after": [
-        1,
-        1
-      ],
-      "decision": "beibehalten",
-      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:19",
-      "name": "Lokaler Kräuterschnaps",
-      "unit": "Pro Glas",
-      "price": {
-        "minCopper": 2,
-        "maxCopper": 3
-      },
-      "category": "getranke",
-      "before": [
-        1,
-        1
-      ],
-      "after": [
-        2,
-        3
-      ],
-      "decision": "angepasst",
-      "reason": "Alten Preisbeleg mit dem aktuellen Standard- oder Markenangebot abgeglichen; keine pauschale Teuerung."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:20",
-      "name": "Kloster \"Spiritus\"",
-      "unit": "Pro Glas",
-      "price": {
-        "minCopper": 3,
-        "maxCopper": 5
-      },
-      "category": "getranke",
-      "before": [
-        1,
-        1
-      ],
-      "after": [
-        3,
-        5
-      ],
-      "decision": "angepasst",
-      "reason": "Alten Preisbeleg mit dem aktuellen Standard- oder Markenangebot abgeglichen; keine pauschale Teuerung."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:21",
-      "name": "Morddwrer Fischsuppe",
-      "unit": "Pro Schüssel",
-      "price": {
-        "minCopper": 1.2,
-        "maxCopper": 1.2
-      },
-      "category": "besonderes-menu",
-      "before": [
-        1.2,
-        1.2
-      ],
-      "after": [
-        1.2,
-        1.2
-      ],
-      "decision": "beibehalten",
-      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:22",
-      "name": "Penderyn Whiskey",
-      "unit": "Pro Glas · 4 cl",
-      "price": {
-        "minCopper": 12,
-        "maxCopper": 12
-      },
-      "category": "besonderes-menu2",
-      "before": [
-        8,
-        8
-      ],
-      "after": [
-        12,
-        12
-      ],
-      "decision": "angepasst",
-      "reason": "Alten Preisbeleg mit dem aktuellen Standard- oder Markenangebot abgeglichen; keine pauschale Teuerung."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:23",
-      "name": "Rhagorol Whiskey",
-      "unit": "Pro Glas · 4 cl",
-      "price": {
-        "minCopper": 6.5,
-        "maxCopper": 6.5
-      },
-      "category": "besonderes-menu2",
-      "before": [
-        5,
-        5
-      ],
-      "after": [
-        6.5,
-        6.5
-      ],
-      "decision": "angepasst",
-      "reason": "Alten Preisbeleg mit dem aktuellen Standard- oder Markenangebot abgeglichen; keine pauschale Teuerung."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:24",
-      "name": "Drachenblut Bier",
-      "unit": "Pro Bierkrug",
-      "price": {
-        "minCopper": 4,
-        "maxCopper": 4
-      },
-      "category": "besonderes-menu2",
-      "before": [
-        4,
-        4
-      ],
-      "after": [
-        4,
-        4
-      ],
-      "decision": "beibehalten",
-      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:25",
-      "name": "Goldschuppen Bier",
-      "unit": "Pro Bierkrug",
-      "price": {
-        "minCopper": 2,
-        "maxCopper": 2
-      },
-      "category": "besonderes-menu2",
-      "before": [
-        2,
-        2
-      ],
-      "after": [
-        2,
-        2
-      ],
-      "decision": "beibehalten",
-      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:26",
-      "name": "Brandhorn Bier",
-      "unit": "Pro Bierkrug",
-      "price": {
-        "minCopper": 3,
-        "maxCopper": 3
-      },
-      "category": "besonderes-menu2",
-      "before": [
-        3,
-        3
-      ],
-      "after": [
-        3,
-        3
-      ],
-      "decision": "beibehalten",
-      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:27",
-      "name": "Morgenfeuer auf dunklem Laib",
-      "unit": "Pro Teller",
-      "price": {
-        "minCopper": 2,
-        "maxCopper": 2
-      },
-      "category": "besonderes-menu",
-      "before": [
-        2,
-        2
-      ],
-      "after": [
-        2,
-        2
-      ],
-      "decision": "beibehalten",
-      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:28",
-      "name": "Morddwrer Frühstück",
-      "unit": "Pro Teller",
-      "price": {
-        "minCopper": 1.2,
-        "maxCopper": 1.2
-      },
-      "category": "besonderes-menu",
-      "before": [
-        1.2,
-        1.2
-      ],
-      "after": [
-        1.2,
-        1.2
-      ],
-      "decision": "beibehalten",
-      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:29",
-      "name": "Honig im Federkleid",
-      "unit": "Pro Teller",
-      "price": {
-        "minCopper": 3,
-        "maxCopper": 3
-      },
-      "category": "besonderes-menu",
-      "before": [
-        3,
-        3
-      ],
-      "after": [
-        3,
-        3
-      ],
-      "decision": "beibehalten",
-      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:30",
-      "name": "Schwere Glut",
-      "unit": "Pro Teller",
-      "price": {
-        "minCopper": 5,
-        "maxCopper": 5
-      },
-      "category": "besonderes-menu",
-      "before": [
-        5,
-        5
-      ],
-      "after": [
-        5,
-        5
-      ],
-      "decision": "beibehalten",
-      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:31",
-      "name": "Wacholder und Wild",
-      "unit": "Pro Teller",
-      "price": {
-        "minCopper": 4,
-        "maxCopper": 4
-      },
-      "category": "besonderes-menu",
-      "before": [
-        4,
-        4
-      ],
-      "after": [
-        4,
-        4
-      ],
-      "decision": "beibehalten",
-      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:32",
-      "name": "Silber im Buttterlicht",
-      "unit": "Pro Teller",
-      "price": {
-        "minCopper": 3,
-        "maxCopper": 3
-      },
-      "category": "besonderes-menu",
-      "before": [
-        3,
-        3
-      ],
-      "after": [
-        3,
-        3
-      ],
-      "decision": "beibehalten",
-      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:33",
-      "name": "Herz des Herbstes",
-      "unit": "Pro Teller",
-      "price": {
-        "minCopper": 6,
-        "maxCopper": 6
-      },
-      "category": "besonderes-menu",
-      "before": [
-        6,
-        6
-      ],
-      "after": [
-        6,
-        6
-      ],
-      "decision": "beibehalten",
-      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:34",
-      "name": "Goldene Welle",
-      "unit": "Pro Teller",
-      "price": {
-        "minCopper": 3,
-        "maxCopper": 3
-      },
-      "category": "besonderes-menu",
-      "before": [
-        3,
-        3
-      ],
-      "after": [
-        3,
-        3
-      ],
-      "decision": "beibehalten",
-      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:35",
-      "name": "Honig am Knochen",
-      "unit": "Pro Teller",
-      "price": {
-        "minCopper": 6,
-        "maxCopper": 6
-      },
-      "category": "besonderes-menu",
-      "before": [
-        6,
-        6
-      ],
-      "after": [
-        6,
-        6
-      ],
-      "decision": "beibehalten",
-      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:36",
-      "name": "Morgengold des Drachen",
-      "unit": "Pro Teller",
-      "price": {
-        "minCopper": 2,
-        "maxCopper": 2
-      },
-      "category": "besonderes-menu",
-      "before": [
-        2,
-        2
-      ],
-      "after": [
-        2,
-        2
-      ],
-      "decision": "beibehalten",
-      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:37",
-      "name": "Süße Rast",
-      "unit": "Pro Teller",
-      "price": {
-        "minCopper": 1,
-        "maxCopper": 1
-      },
-      "category": "besonderes-menu",
-      "before": [
-        1,
-        1
-      ],
-      "after": [
-        1,
-        1
-      ],
-      "decision": "beibehalten",
-      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
-    },
-    {
-      "source": "Zum Roten Drachen - Taverne",
-      "moduleId": "zum-roten-drachen-taverne",
-      "pageIndex": 4,
-      "id": "angebot:38",
-      "name": "Feuer am Spieß",
-      "unit": "Pro Spieß",
-      "price": {
-        "minCopper": 8,
-        "maxCopper": 8
-      },
-      "category": "besonderes-menu",
-      "before": [
-        8,
-        8
-      ],
-      "after": [
-        8,
-        8
-      ],
-      "decision": "beibehalten",
-      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
     }
   ]
 }

@@ -1,0 +1,193 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--roter-drache-tegan",
+  "slug": "tegan",
+  "identity": {
+    "name": "Tegan",
+    "aliases": [],
+    "worldPersonId": "person--roter-drache--tegan"
+  },
+  "classification": {
+    "primary": {
+      "kind": "group",
+      "id": "zum-roten-drachen",
+      "label": "Zum Roten Drachen",
+      "source": "archive-tab"
+    },
+    "familyStatus": "pending",
+    "families": [],
+    "familyAlternatives": [],
+    "groups": [
+      {
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      }
+    ],
+    "places": [],
+    "legacy": {
+      "tabs": [
+        "Zum Roten Drachen"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "roter-drache-tegan",
+      "documentIds": [
+        "roter-drache-tegan"
+      ],
+      "documents": [
+        {
+          "documentId": "roter-drache-tegan",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/tegan.json",
+    "sourceExportedAt": "2026-12-05T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "roter-drache-tegan"
+    ],
+    "contentHash": "6e6502590915f1d92da8d5ebc68236e892508ff6529cd2cc70dd8ce6eaa25f81"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "roter-drache"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "roter-drache-tegan",
+        "name": "Tegan",
+        "title": "Küchenhilfe",
+        "role": "Küchenhilfe",
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/tegan-portraet-v1.webp",
+        "bio": "Tegan setzt früh die Brühe an, putzt Wurzeln und stellt die Portionen für die Morgengäste bereit. Bei voller Stube hält sie Catrin den Herd frei und bringt Nachschub aus Rhiannons Vorratskammer.",
+        "gender": "female",
+        "fraktion": "Zum Roten Drachen",
+        "archived": false,
+        "status": "active",
+        "relevance": "minor",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+        "currentLocation": "Zum Roten Drachen",
+        "identity": {
+          "worldPersonId": "person--roter-drache--tegan"
+        },
+        "genealogy": {
+          "worldPersonId": "person--roter-drache--tegan",
+          "sex": "female",
+          "sources": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Tegan",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Tegan"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Küchenhilfe"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/tegan-portraet-v1.webp",
+            "biographyTitle": "Küchenhilfe",
+            "biographyText": "<p>Tegan setzt früh die Brühe an, putzt Wurzeln und stellt die Portionen für die Morgengäste bereit. Bei voller Stube hält sie Catrin den Herd frei und bringt Nachschub aus Rhiannons Vorratskammer.</p>",
+            "documentsTitle": "Arbeitsort",
+            "documents": [
+              {
+                "title": "Zum Roten Drachen",
+                "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "roter-drache-tegan",
+    "name": "Tegan",
+    "title": "Küchenhilfe",
+    "role": "Küchenhilfe",
+    "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/tegan-portraet-v1.webp",
+    "bio": "Tegan setzt früh die Brühe an, putzt Wurzeln und stellt die Portionen für die Morgengäste bereit. Bei voller Stube hält sie Catrin den Herd frei und bringt Nachschub aus Rhiannons Vorratskammer.",
+    "gender": "female",
+    "fraktion": "Zum Roten Drachen",
+    "archived": false,
+    "status": "active",
+    "relevance": "minor",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+    "currentLocation": "Zum Roten Drachen",
+    "identity": {
+      "worldPersonId": "person--roter-drache--tegan"
+    },
+    "genealogy": {
+      "worldPersonId": "person--roter-drache--tegan",
+      "sex": "female",
+      "sources": [],
+      "status": "",
+      "birth": "",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "",
+      "portraitPlaceholder": "",
+      "tags": [],
+      "relationships": {
+        "parents": [],
+        "partners": [],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Tegan",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Tegan"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Küchenhilfe"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/tegan-portraet-v1.webp",
+        "biographyTitle": "Küchenhilfe",
+        "biographyText": "<p>Tegan setzt früh die Brühe an, putzt Wurzeln und stellt die Portionen für die Morgengäste bereit. Bei voller Stube hält sie Catrin den Herd frei und bringt Nachschub aus Rhiannons Vorratskammer.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Zum Roten Drachen",
+            "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+          }
+        ]
+      }
+    },
+    "aliases": []
+  }
+}

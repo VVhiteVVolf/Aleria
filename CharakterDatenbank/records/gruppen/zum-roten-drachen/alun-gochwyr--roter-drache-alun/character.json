@@ -1,0 +1,206 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--roter-drache-alun",
+  "slug": "alun-gochwyr",
+  "identity": {
+    "name": "Alun Gochwyr",
+    "aliases": [],
+    "worldPersonId": "person--roter-drache--alun"
+  },
+  "classification": {
+    "primary": {
+      "kind": "group",
+      "id": "zum-roten-drachen",
+      "label": "Zum Roten Drachen",
+      "source": "archive-tab"
+    },
+    "familyStatus": "pending",
+    "families": [],
+    "familyAlternatives": [],
+    "groups": [
+      {
+        "id": "zum-roten-drachen",
+        "label": "Zum Roten Drachen",
+        "source": "archive-tab"
+      }
+    ],
+    "places": [],
+    "legacy": {
+      "tabs": [
+        "Zum Roten Drachen"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "roter-drache-alun",
+      "documentIds": [
+        "roter-drache-alun"
+      ],
+      "documents": [
+        {
+          "documentId": "roter-drache-alun",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/alun.json",
+    "sourceExportedAt": "2026-12-05T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "roter-drache-alun"
+    ],
+    "contentHash": "d6ae01b337b94441fff2b5111714b824e42cb3287a6aedadaf5d365e20312310"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "roter-drache"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "roter-drache-alun",
+        "name": "Alun Gochwyr",
+        "title": "Kind der Wirtsfamilie",
+        "role": "Kind der Wirtsfamilie",
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/alun-portraet-v1.webp",
+        "bio": "Alun wächst zwischen Hof und Schankstube auf. Ab und zu hilft er bei einem kleinen Handgriff. Feste Aufgaben hat er noch keine.",
+        "gender": "male",
+        "fraktion": "Zum Roten Drachen",
+        "age": 6,
+        "birth": "1734",
+        "archived": false,
+        "status": "active",
+        "relevance": "minor",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+        "currentLocation": "Zum Roten Drachen",
+        "identity": {
+          "worldPersonId": "person--roter-drache--alun"
+        },
+        "genealogy": {
+          "worldPersonId": "person--roter-drache--alun",
+          "sex": "male",
+          "birth": "1734",
+          "sources": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Alun Gochwyr",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Alun Gochwyr"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "6 Jahre"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Kind der Wirtsfamilie"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/alun-portraet-v1.webp",
+            "biographyTitle": "Kind der Wirtsfamilie",
+            "biographyText": "<p>Alun wächst zwischen Hof und Schankstube auf. Ab und zu hilft er bei einem kleinen Handgriff. Feste Aufgaben hat er noch keine.</p><p>Sohn von Bryn und Rhiannon.</p>",
+            "documentsTitle": "Arbeitsort",
+            "documents": [
+              {
+                "title": "Zum Roten Drachen",
+                "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "roter-drache-alun",
+    "name": "Alun Gochwyr",
+    "title": "Kind der Wirtsfamilie",
+    "role": "Kind der Wirtsfamilie",
+    "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/alun-portraet-v1.webp",
+    "bio": "Alun wächst zwischen Hof und Schankstube auf. Ab und zu hilft er bei einem kleinen Handgriff. Feste Aufgaben hat er noch keine.",
+    "gender": "male",
+    "fraktion": "Zum Roten Drachen",
+    "age": 6,
+    "birth": "1734",
+    "archived": false,
+    "status": "active",
+    "relevance": "minor",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft",
+    "currentLocation": "Zum Roten Drachen",
+    "identity": {
+      "worldPersonId": "person--roter-drache--alun"
+    },
+    "genealogy": {
+      "worldPersonId": "person--roter-drache--alun",
+      "sex": "male",
+      "birth": "1734",
+      "sources": [],
+      "status": "",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "",
+      "portraitPlaceholder": "",
+      "tags": [],
+      "relationships": {
+        "parents": [],
+        "partners": [],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Alun Gochwyr",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Alun Gochwyr"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "6 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Kind der Wirtsfamilie"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/roter-drache/figuren/alun-portraet-v1.webp",
+        "biographyTitle": "Kind der Wirtsfamilie",
+        "biographyText": "<p>Alun wächst zwischen Hof und Schankstube auf. Ab und zu hilft er bei einem kleinen Handgriff. Feste Aufgaben hat er noch keine.</p><p>Sohn von Bryn und Rhiannon.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Zum Roten Drachen",
+            "text": "Taverne, Herberge und Brauhaus an der Straße zwischen Gwynthor und Rhosmere",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne"
+          }
+        ]
+      }
+    },
+    "aliases": []
+  }
+}
