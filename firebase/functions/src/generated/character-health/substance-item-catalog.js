@@ -2671,15 +2671,14 @@ export const SUBSTANCE_ITEM_CATALOG = Object.freeze([
     ],
     "sourceRefs": [
       {
-        "kind": "goods-register",
+        "kind": "trade-catalog",
         "pageIndex": 4,
-        "pageTitle": "✦ — Angebot— ✦",
-        "tableId": "angebot",
-        "tableTitle": "Angebot",
-        "rowIndex": 24,
+        "pageTitle": "Speis und Trunk",
+        "itemId": "bier-drachenblut",
+        "itemIndex": 28,
         "moduleId": "zum-roten-drachen-taverne",
-        "moduleTitle": "Zum Roten Drachen - Taverne",
-        "moduleType": "Tavernenübersicht"
+        "moduleTitle": "Zum Roten Drachen · Taverne",
+        "moduleType": "Taverne und Herberge"
       }
     ]
   },
@@ -2700,15 +2699,14 @@ export const SUBSTANCE_ITEM_CATALOG = Object.freeze([
     ],
     "sourceRefs": [
       {
-        "kind": "goods-register",
+        "kind": "trade-catalog",
         "pageIndex": 4,
-        "pageTitle": "✦ — Angebot— ✦",
-        "tableId": "angebot",
-        "tableTitle": "Angebot",
-        "rowIndex": 23,
+        "pageTitle": "Speis und Trunk",
+        "itemId": "whisky-rhagorol",
+        "itemIndex": 27,
         "moduleId": "zum-roten-drachen-taverne",
-        "moduleTitle": "Zum Roten Drachen - Taverne",
-        "moduleType": "Tavernenübersicht"
+        "moduleTitle": "Zum Roten Drachen · Taverne",
+        "moduleType": "Taverne und Herberge"
       }
     ]
   },
@@ -2729,15 +2727,14 @@ export const SUBSTANCE_ITEM_CATALOG = Object.freeze([
     ],
     "sourceRefs": [
       {
-        "kind": "goods-register",
+        "kind": "trade-catalog",
         "pageIndex": 4,
-        "pageTitle": "✦ — Angebot— ✦",
-        "tableId": "angebot",
-        "tableTitle": "Angebot",
-        "rowIndex": 25,
+        "pageTitle": "Speis und Trunk",
+        "itemId": "bier-goldschuppen",
+        "itemIndex": 29,
         "moduleId": "zum-roten-drachen-taverne",
-        "moduleTitle": "Zum Roten Drachen - Taverne",
-        "moduleType": "Tavernenübersicht"
+        "moduleTitle": "Zum Roten Drachen · Taverne",
+        "moduleType": "Taverne und Herberge"
       }
     ]
   },
@@ -2758,15 +2755,14 @@ export const SUBSTANCE_ITEM_CATALOG = Object.freeze([
     ],
     "sourceRefs": [
       {
-        "kind": "goods-register",
+        "kind": "trade-catalog",
         "pageIndex": 4,
-        "pageTitle": "✦ — Angebot— ✦",
-        "tableId": "angebot",
-        "tableTitle": "Angebot",
-        "rowIndex": 22,
+        "pageTitle": "Speis und Trunk",
+        "itemId": "whisky-penderyn",
+        "itemIndex": 26,
         "moduleId": "zum-roten-drachen-taverne",
-        "moduleTitle": "Zum Roten Drachen - Taverne",
-        "moduleType": "Tavernenübersicht"
+        "moduleTitle": "Zum Roten Drachen · Taverne",
+        "moduleType": "Taverne und Herberge"
       }
     ]
   },
@@ -2787,15 +2783,14 @@ export const SUBSTANCE_ITEM_CATALOG = Object.freeze([
     ],
     "sourceRefs": [
       {
-        "kind": "goods-register",
+        "kind": "trade-catalog",
         "pageIndex": 4,
-        "pageTitle": "✦ — Angebot— ✦",
-        "tableId": "angebot",
-        "tableTitle": "Angebot",
-        "rowIndex": 26,
+        "pageTitle": "Speis und Trunk",
+        "itemId": "bier-brandhorn",
+        "itemIndex": 30,
         "moduleId": "zum-roten-drachen-taverne",
-        "moduleTitle": "Zum Roten Drachen - Taverne",
-        "moduleType": "Tavernenübersicht"
+        "moduleTitle": "Zum Roten Drachen · Taverne",
+        "moduleType": "Taverne und Herberge"
       }
     ]
   },
@@ -4883,10 +4878,10 @@ export const SUBSTANCE_ITEM_CATALOG = Object.freeze([
       "module:6c37eddd73eea15b:c55d99ab26e3cfa1",
       "module:47dc8f522b82c38e:05897558b580e4ce",
       "module:33ee466eddb114ac:05897558b580e4ce",
+      "module:cd9d8d3689ad3fa0:c55d99ab26e3cfa1",
       "module:a8ef98e7487e8ceb:05897558b580e4ce",
       "module:cda6f697f4f9fb2f:c55d99ab26e3cfa1",
-      "module:3e46fe141133ca66:c55d99ab26e3cfa1",
-      "module:cd9d8d3689ad3fa0:c55d99ab26e3cfa1"
+      "module:3e46fe141133ca66:c55d99ab26e3cfa1"
     ],
     "sourceRefs": [
       {
@@ -4918,9 +4913,9 @@ export const SUBSTANCE_ITEM_CATALOG = Object.freeze([
       "module:2a43feed37decd3d:55264175a280ac95",
       "module:47dc8f522b82c38e:332abf1ba62adfd5",
       "module:33ee466eddb114ac:332abf1ba62adfd5",
+      "module:cd9d8d3689ad3fa0:b0567ac389a4b0bb",
       "module:cda6f697f4f9fb2f:b0567ac389a4b0bb",
-      "module:3e46fe141133ca66:b0567ac389a4b0bb",
-      "module:cd9d8d3689ad3fa0:b0567ac389a4b0bb"
+      "module:3e46fe141133ca66:b0567ac389a4b0bb"
     ],
     "sourceRefs": [
       {
@@ -4951,10 +4946,10 @@ export const SUBSTANCE_ITEM_CATALOG = Object.freeze([
       "module:2a43feed37decd3d:d89602825319f6f4",
       "module:47dc8f522b82c38e:b1c2059d22379f2f",
       "module:33ee466eddb114ac:b1c2059d22379f2f",
+      "module:cd9d8d3689ad3fa0:4d74c889cefc9459",
       "module:a8ef98e7487e8ceb:b1c2059d22379f2f",
       "module:cda6f697f4f9fb2f:4d74c889cefc9459",
-      "module:3e46fe141133ca66:4d74c889cefc9459",
-      "module:cd9d8d3689ad3fa0:4d74c889cefc9459"
+      "module:3e46fe141133ca66:4d74c889cefc9459"
     ],
     "sourceRefs": [
       {
@@ -4983,9 +4978,9 @@ export const SUBSTANCE_ITEM_CATALOG = Object.freeze([
       "module:2043cc3b7c87b0cd:8768198b46ceecdb",
       "module:6c37eddd73eea15b:245ec52a62ff97f6",
       "module:47dc8f522b82c38e:8768198b46ceecdb",
+      "module:cd9d8d3689ad3fa0:245ec52a62ff97f6",
       "module:cda6f697f4f9fb2f:245ec52a62ff97f6",
-      "module:3e46fe141133ca66:245ec52a62ff97f6",
-      "module:cd9d8d3689ad3fa0:245ec52a62ff97f6"
+      "module:3e46fe141133ca66:245ec52a62ff97f6"
     ],
     "sourceRefs": [
       {
@@ -5014,9 +5009,9 @@ export const SUBSTANCE_ITEM_CATALOG = Object.freeze([
       "module:2043cc3b7c87b0cd:e0bec1882ceb2ba2",
       "module:6c37eddd73eea15b:c64b3151c87aaacf",
       "module:47dc8f522b82c38e:e0bec1882ceb2ba2",
+      "module:cd9d8d3689ad3fa0:c64b3151c87aaacf",
       "module:cda6f697f4f9fb2f:c64b3151c87aaacf",
-      "module:3e46fe141133ca66:c64b3151c87aaacf",
-      "module:cd9d8d3689ad3fa0:c64b3151c87aaacf"
+      "module:3e46fe141133ca66:c64b3151c87aaacf"
     ],
     "sourceRefs": [
       {
@@ -5048,9 +5043,9 @@ export const SUBSTANCE_ITEM_CATALOG = Object.freeze([
       "module:2a43feed37decd3d:f67d2f540c0f08aa",
       "module:47dc8f522b82c38e:2f7c42d79ec32271",
       "module:33ee466eddb114ac:2f7c42d79ec32271",
+      "module:cd9d8d3689ad3fa0:e18c808a5ce61cdc",
       "module:cda6f697f4f9fb2f:e18c808a5ce61cdc",
-      "module:3e46fe141133ca66:e18c808a5ce61cdc",
-      "module:cd9d8d3689ad3fa0:e18c808a5ce61cdc"
+      "module:3e46fe141133ca66:e18c808a5ce61cdc"
     ],
     "sourceRefs": [
       {
@@ -5079,9 +5074,9 @@ export const SUBSTANCE_ITEM_CATALOG = Object.freeze([
       "module:2043cc3b7c87b0cd:c6158d266efc8f96",
       "module:6c37eddd73eea15b:f3d718fb237ed1fb",
       "module:47dc8f522b82c38e:c6158d266efc8f96",
+      "module:cd9d8d3689ad3fa0:f3d718fb237ed1fb",
       "module:cda6f697f4f9fb2f:f3d718fb237ed1fb",
-      "module:3e46fe141133ca66:f3d718fb237ed1fb",
-      "module:cd9d8d3689ad3fa0:f3d718fb237ed1fb"
+      "module:3e46fe141133ca66:f3d718fb237ed1fb"
     ],
     "sourceRefs": [
       {
@@ -5111,10 +5106,10 @@ export const SUBSTANCE_ITEM_CATALOG = Object.freeze([
       "module:6c37eddd73eea15b:ab1b5d0718181e43",
       "module:47dc8f522b82c38e:fecbe8561ee6deae",
       "module:33ee466eddb114ac:fecbe8561ee6deae",
+      "module:cd9d8d3689ad3fa0:ab1b5d0718181e43",
       "module:a8ef98e7487e8ceb:fecbe8561ee6deae",
       "module:cda6f697f4f9fb2f:ab1b5d0718181e43",
-      "module:3e46fe141133ca66:ab1b5d0718181e43",
-      "module:cd9d8d3689ad3fa0:ab1b5d0718181e43"
+      "module:3e46fe141133ca66:ab1b5d0718181e43"
     ],
     "sourceRefs": [
       {
