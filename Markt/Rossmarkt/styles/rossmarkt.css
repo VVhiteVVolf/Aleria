@@ -1,3 +1,5 @@
+@import url("../../styles/market-layout.css");
+
 :root {
     --parchment:        #f5edd8;
     --parchment-mid:    #ecdbb8;
@@ -34,7 +36,7 @@
   }
 
   .page-wrap {
-    max-width: 1120px;
+    max-width: var(--horse-market-page-width, 70rem);
     margin: 0 auto;
     background: var(--parchment);
     border: 3px solid var(--page-edge);
