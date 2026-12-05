@@ -71,6 +71,7 @@ const controller = createAppController({
   almanachCharacterRepository: editing ? createAlmanachCharacterRepository() : null,
   assetRepository,
   latestLocalFamilySource: registryWorkspace?.latestLocalFamilySource,
+  listLocalDrafts: registryWorkspace?.listLocalDrafts,
   familyLibrary: registryWorkspace?.familyLibrary,
   resolveFamilyLink,
   resolveHouse: projectPayload?.resolveHouse,

@@ -1,50 +1,54 @@
-.registry-body {
-  padding: clamp(0.8rem, 3vw, 3rem);
-  background:
-    radial-gradient(circle at 14% 0%, rgba(183, 133, 57, 0.2), transparent 30rem),
-    linear-gradient(145deg, #211713, #100c0a);
-}
-
 .registry-shell {
-  width: min(92rem, 100%);
-  min-height: calc(100vh - clamp(1.6rem, 6vw, 6rem));
-  margin: 0 auto;
-  overflow: hidden;
-  border: 1px solid rgba(224, 189, 108, 0.42);
-  border-radius: 0.35rem;
-  background: var(--paper-100);
-  box-shadow: 0 2rem 6rem rgba(0, 0, 0, 0.42);
+  width: min(100% - clamp(1.5rem, 5vw, 5.5rem), 89rem);
+  margin: clamp(1.05rem, 3vw, 2.6rem) auto 2rem;
+  border: 1px solid var(--handbook-rim);
+  background: var(--handbook-panel);
+  box-shadow: 0 4px 0 -1px #ccb085, 0 5px 0 -1px var(--handbook-rim);
 }
 
 .registry-header {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 2rem;
-  padding: clamp(1.3rem, 3vw, 2.6rem);
-  color: #f8ecd1;
-  background:
-    linear-gradient(110deg, rgba(142, 39, 36, 0.22), transparent 54%),
-    linear-gradient(180deg, #271a14, #15100d);
+  gap: 1.15rem;
+  padding: clamp(1.05rem, 3.25vw, 2.65rem);
+  color: var(--handbook-ink);
+  background: var(--handbook-panel) var(--handbook-paper-art) 50% 52% / cover no-repeat;
 }
 
 .registry-header h1 {
-  margin-bottom: 0.4rem;
-  color: #f0d69a;
-  font-size: clamp(1.55rem, 3vw, 2.5rem);
-  letter-spacing: 0.06em;
+  margin: 0.4rem 0 0.55rem;
+  color: var(--handbook-ink);
+  font: 700 clamp(2.6rem, 5.35vw, 5rem)/0.94 var(--handbook-display);
+  letter-spacing: -0.027em;
+  overflow-wrap: anywhere;
 }
 
 .registry-header p:last-child {
-  max-width: 42rem;
+  max-width: 48ch;
   margin: 0;
-  color: #c1a984;
+  color: var(--ink-650);
+  font: italic 400 clamp(1rem, 1.45vw, 1.16rem)/1.45 var(--handbook-text);
 }
 
 .registry-header-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.6rem;
+  align-items: center;
+  gap: 0.65rem 1rem;
+}
+
+.registry-header-actions .button {
+  min-height: 2.75rem;
+}
+
+.registry-gallery-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  color: var(--handbook-wine);
+  font: 650 0.78rem/1.35 var(--handbook-ui);
+  text-underline-offset: 0.2em;
 }
 
 .registry-toolbar {
@@ -52,76 +56,87 @@
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  padding: 0.85rem clamp(1rem, 3vw, 2.2rem);
-  border-bottom: 1px solid rgba(73, 48, 28, 0.18);
-  background: var(--paper-200);
+  padding: 0.85rem clamp(1rem, 3.25vw, 2.65rem);
+  border-block: 1px solid var(--handbook-rim);
+  background: var(--handbook-page);
 }
 
 .registry-toolbar p {
   margin: 0;
-  color: var(--ink-500);
-  font-family: var(--font-display);
-  font-size: 0.66rem;
-  letter-spacing: 0.08em;
+  color: var(--ink-650);
+  font: 650 0.73rem/1.3 var(--handbook-ui);
+  letter-spacing: 0.06em;
   text-transform: uppercase;
+}
+
+.registry-toolbar strong {
+  color: var(--handbook-wine);
+  font: 700 1.21rem/1 var(--handbook-display);
 }
 
 .registry-search {
   display: flex;
-  width: min(28rem, 60vw);
+  width: min(37rem, 62vw);
   align-items: center;
   gap: 0.55rem;
   padding: 0 0.7rem;
-  border: 1px solid rgba(78, 54, 32, 0.34);
-  background: rgba(255, 251, 241, 0.76);
+  border: 1px solid var(--handbook-rim);
+  background: #f8edd6;
 }
 
 .registry-search span:first-child {
-  color: var(--gold-500);
+  color: var(--handbook-wine);
   font-size: 1.2rem;
 }
 
 .registry-search input {
   width: 100%;
-  min-height: 2.4rem;
+  min-width: 0;
+  min-height: 2.75rem;
   border: 0;
   outline: 0;
-  color: var(--ink-950);
+  color: var(--handbook-ink);
   background: transparent;
+}
+
+.registry-search input::placeholder {
+  color: var(--handbook-muted);
+  opacity: 1;
 }
 
 /* Territory navigation and house cards are owned by the registry browser. */
 .registry-browser {
   display: grid;
-  grid-template-columns: minmax(16rem, 21rem) minmax(0, 1fr);
+  grid-template-columns: clamp(15rem, 21vw, 19rem) minmax(0, 1fr);
 }
 
 .registry-sidebar {
-  padding: 1.25rem 0.8rem;
-  border-right: 1px solid #cbb990;
-  background: #ede0c1;
+  min-width: 0;
+  padding: 1.1rem 0.7rem;
+  border-right: 1px solid var(--handbook-rim);
+  color: var(--handbook-light);
+  background: linear-gradient(100deg, var(--handbook-cover-raised), var(--handbook-cover));
 }
 
 .registry-sidebar summary {
-  padding: 0.4rem 0.5rem;
-  color: var(--ink-800);
-  font-family: var(--font-display);
-  font-size: 0.8rem;
+  min-height: 2.75rem;
+  padding: 0.42rem 0.5rem;
+  color: var(--handbook-brass);
+  font: 700 1.37rem/1.2 var(--handbook-display);
   cursor: pointer;
 }
 
 .registry-sidebar summary span {
   display: block;
   margin: 0.35rem 0 0 1rem;
-  color: #756044;
-  font-family: var(--font-body);
-  font-size: 0.85rem;
+  color: var(--handbook-light-muted);
+  font: 500 0.74rem/1.4 var(--handbook-ui);
 }
 
 .registry-navigation-hint {
   margin: 0.8rem 0.5rem;
-  color: #6f5a3f;
-  font-size: 0.8rem;
+  color: var(--handbook-light-muted);
+  font-size: 0.77rem;
 }
 
 .registry-sidebar nav {
@@ -129,7 +144,7 @@
   overflow: auto;
   padding-right: 0.25rem;
   scrollbar-width: thin;
-  scrollbar-color: #b79c69 transparent;
+  scrollbar-color: var(--handbook-rim) transparent;
 }
 
 .registry-nav-list, .registry-nav-list ul {
@@ -141,29 +156,31 @@
 .registry-nav-list ul {
   margin-left: 0.65rem;
   padding-left: 0.4rem;
-  border-left: 1px solid #c4b18a;
+  border-left: 1px solid var(--handbook-rule);
 }
 
 .registry-nav-row {
   display: flex;
   align-items: center;
-  margin: 0.15rem 0;
-  border-radius: 0.2rem;
+  margin: 0.22rem 0;
+  border: 1px solid var(--handbook-rule);
+  background: var(--handbook-cover-raised);
 }
 
 .registry-nav-row:hover {
-  background: #e2d0a9;
+  background: var(--handbook-cover-hover);
 }
 
 .registry-nav-row.is-selected {
-  background: #f9f1df;
-  box-shadow: inset 3px 0 #8e2724;
+  border-color: var(--handbook-rim);
+  background: var(--handbook-cover-hover);
+  box-shadow: inset 3px 0 var(--handbook-brass);
 }
 
 .registry-nav-toggle, .registry-nav-select, .registry-nav-home {
   border: 0;
   background: transparent;
-  color: var(--ink-800);
+  color: var(--handbook-light);
   cursor: pointer;
 }
 
@@ -175,7 +192,7 @@
 }
 
 .registry-nav-toggle {
-  color: #825a23;
+  color: var(--handbook-brass);
 }
 
 .registry-nav-select {
@@ -192,12 +209,12 @@
 .registry-nav-select > span {
   flex: 1;
   overflow-wrap: anywhere;
-  font-size: 0.88rem;
+  font: 650 0.81rem/1.3 var(--handbook-ui);
 }
 
 .registry-nav-select small {
   margin-left: auto;
-  color: #70532d;
+  color: var(--handbook-light-muted);
   font-size: 0.78rem;
 }
 
@@ -208,13 +225,13 @@
   width: 100%;
   padding: 0.85rem 0.5rem;
   margin-bottom: 0.6rem;
-  border-bottom: 1px solid #c4b18a;
+  border-bottom: 1px solid var(--handbook-rim);
   text-align: left;
-  font-weight: 600;
+  font: 650 0.82rem/1.4 var(--handbook-ui);
 }
 
 .registry-nav-home[aria-current] {
-  color: #8e2724;
+  color: var(--handbook-brass);
 }
 
 .registry-folder-icon {
@@ -232,7 +249,8 @@
 
 .registry-content {
   min-width: 0;
-  padding: clamp(1rem, 2.8vw, 2.4rem);
+  padding: clamp(1rem, 3.25vw, 2.65rem);
+  background: var(--handbook-panel);
 }
 
 .registry-breadcrumbs ol {
@@ -255,7 +273,7 @@
   padding: 0.2rem 0;
   border: 0;
   background: none;
-  color: #765122;
+  color: var(--handbook-wine);
   font: inherit;
   text-align: left;
   cursor: pointer;
@@ -267,29 +285,29 @@
 }
 
 .registry-breadcrumbs [aria-current] {
-  color: #7c211b;
+  color: var(--handbook-ink);
   font-weight: 600;
 }
 
 .registry-breadcrumbs span {
-  color: #9c8155;
+  color: var(--handbook-sepia);
 }
 
 .registry-panel-heading {
   padding-bottom: 1.25rem;
-  border-bottom: 1px solid #ccb58b;
+  border-bottom: 1px solid var(--handbook-sepia);
 }
 
 .registry-panel-heading h2 {
   margin: 0 0 0.5rem;
-  color: var(--ink-800);
-  font-size: clamp(1.5rem, 2.4vw, 2.2rem);
+  color: var(--handbook-ink);
+  font: 700 clamp(1.85rem, 3.5vw, 2.95rem)/1 var(--handbook-display);
   overflow-wrap: anywhere;
 }
 
 .registry-panel-heading p:last-of-type {
   margin: 0;
-  color: #715b3c;
+  color: var(--ink-650);
 }
 
 .registry-text-button {
@@ -304,25 +322,25 @@
 
 .registry-section > h3 {
   margin: 0 0 0.9rem;
-  color: #6d4c1c;
-  font-size: 0.88rem;
+  color: var(--handbook-wine);
+  font: 700 1.53rem/1.1 var(--handbook-display);
 }
 
 .registry-region-grid, .registry-house-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
-  gap: 0.75rem;
+  gap: 0.62rem;
 }
 
 .registry-region-card {
   display: flex;
   align-items: center;
   gap: 0.8rem;
-  padding: 0.8rem 1rem;
-  min-height: 5rem;
-  border: 1px solid #cdb78f;
-  background: #efe2c5;
-  color: var(--ink-800);
+  padding: 0.82rem 1rem;
+  min-height: 4.65rem;
+  border: 1px solid #baa47c;
+  background: #f8edd6;
+  color: var(--handbook-ink);
   text-align: left;
   cursor: pointer;
 }
@@ -334,19 +352,18 @@
 
 .registry-region-card strong {
   display: block;
-  font-family: var(--font-display);
-  font-size: 0.78rem;
+  font: 700 1.36rem/1.12 var(--handbook-display);
   overflow-wrap: anywhere;
 }
 
 .registry-region-card small {
   display: block;
   margin-top: 0.3rem;
-  color: #705735;
+  color: var(--ink-650);
 }
 
 .registry-region-card .registry-result-path {
-  color: #826b48;
+  color: var(--ink-650);
   font-size: 0.75rem;
   overflow-wrap: anywhere;
 }
@@ -367,19 +384,19 @@
   align-items: center;
   gap: 0.55rem;
   margin: 0 0 0.65rem;
-  color: #765122;
-  font-size: 0.78rem;
+  color: var(--handbook-wine);
+  font: 700 1.18rem/1.2 var(--handbook-display);
 }
 
 .registry-rank-heading::after {
   content: '';
   flex: 1;
   height: 1px;
-  background: linear-gradient(90deg, #cbb082, transparent);
+  background: linear-gradient(90deg, var(--handbook-sepia), transparent);
 }
 
 .registry-rank-heading small {
-  font-family: var(--font-body);
+  font: 650 0.72rem/1.3 var(--handbook-ui);
 }
 
 .registry-rank-icon {
@@ -390,8 +407,8 @@
 
 .registry-house-card {
   min-width: 0;
-  border: 1px solid #cdbb98;
-  background: #fcf5e5;
+  border: 1px solid #baa47c;
+  background: #faefd9;
 }
 
 .registry-house-link {
@@ -399,7 +416,7 @@
   align-items: center;
   gap: 0.8rem;
   padding: 1rem;
-  color: var(--ink-800);
+  color: var(--handbook-ink);
   text-decoration: none;
 }
 
@@ -409,15 +426,14 @@
 
 .registry-house-link strong {
   display: block;
-  font-family: var(--font-display);
-  font-size: 0.88rem;
+  font: 700 1.4rem/1.12 var(--handbook-display);
   overflow-wrap: anywhere;
 }
 
 .registry-house-link small {
   display: block;
   margin-top: 0.4rem;
-  color: #786244;
+  color: var(--ink-650);
   font-size: 0.8rem;
 }
 
@@ -431,7 +447,7 @@
 
 .registry-house-arrow {
   margin-left: auto;
-  color: #ac8850;
+  color: var(--handbook-wine);
 }
 
 .registry-house-details {
@@ -454,12 +470,12 @@
 
 .registry-house-details dt {
   flex: 0 0 4.5rem;
-  color: #8a7451;
+  color: var(--ink-650);
 }
 
 .registry-house-details dd {
   margin: 0;
-  color: #56412b;
+  color: var(--handbook-ink);
   overflow-wrap: anywhere;
 }
 
@@ -468,7 +484,7 @@
   gap: 0.3rem;
   padding: 0.7rem 1rem;
   border-top: 1px solid #e4d5b8;
-  background: #f4e9d2;
+  background: var(--handbook-panel);
 }
 
 .registry-house-paths button {
@@ -477,22 +493,27 @@
 }
 
 .registry-region-card:hover, .registry-house-link:hover {
-  background: #fffaf0;
-  color: #8e2724;
+  background: #fff5df;
+  color: var(--handbook-wine);
 }
 
 .registry-house-paths button:hover, .registry-breadcrumbs button:hover {
-  color: #8e2724;
+  color: var(--handbook-wine);
   text-decoration: underline;
 }
 
-.registry-shell button:focus-visible, .registry-shell a:focus-visible, .registry-sidebar summary:focus-visible {
-  outline: 2px solid #8e2724;
+.registry-shell :is(button, a, summary):focus-visible {
+  outline: 2px solid var(--handbook-wine);
   outline-offset: 2px;
 }
 
+.registry-sidebar :is(button, summary):focus-visible {
+  outline-color: var(--handbook-brass);
+  outline-offset: -2px;
+}
+
 .registry-search:focus-within {
-  outline: 2px solid #8e2724;
+  outline: 2px solid var(--handbook-wine);
   outline-offset: 2px;
 }
 
@@ -575,7 +596,7 @@
 
   .registry-sidebar {
     border-right: 0;
-    border-bottom: 1px solid #cbb990;
+    border-bottom: 1px solid var(--handbook-rim);
   }
 
   .registry-sidebar nav {

@@ -2,7 +2,7 @@ import { spawn } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { mkdir, lstat, realpath, readFile, writeFile, link, rm, unlink } from 'node:fs/promises';
 import path from 'node:path';
-import { shouldPublish, PUBLISH_DIRECTORY } from '../build/site-publish.mjs';
+import { shouldPublish, stageProjectFamilyAssets, PUBLISH_DIRECTORY } from '../build/site-publish.mjs';
 import { canLinkCanonicalAsset, openCanonicalSource } from './canonical-source.mjs';
 
 const OWNER_FILE = '.aleria-publish-stage';
@@ -154,6 +154,7 @@ export async function snapshotPublication(root, tree, { overlays = [], log = con
       const index = manifest.findIndex(entry => entry.file === file);
       if (index < 0) manifest.push(item); else manifest[index] = item;
     }
+    manifest.push(...await stageProjectFamilyAssets(stage, selected));
     // Function imports resolve against the same immutable modules as the site.
     // The support tree is outside the upload directory and contains no secrets.
     for (const item of manifest.filter(item => /\.(?:js|mjs|json)$/.test(item.file))) {

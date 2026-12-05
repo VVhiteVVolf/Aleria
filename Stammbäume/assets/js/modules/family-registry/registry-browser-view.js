@@ -5,6 +5,7 @@ import { escapeHtml as esc } from '../../ui/dom.js';
 import { getRegistryRecordHouseProfile } from './registry-folder-tree.js';
 import { groupRegistryFamilies, registryPathKey, searchRegistry } from './registry-browser-model.js';
 import { renderPlannedHousePreviews, renderRegistryPlanning } from './registry-planning-view.js';
+import { getRegistryRecordMetadata } from './registry-record-metadata.js';
 
 const housesLabel = count => `${count} ${count === 1 ? 'Haus' : 'Häuser'}`;
 const action = (name, key) => `data-action="${name}" data-path="${esc(key)}"`;
@@ -55,7 +56,7 @@ function renderFamilyCard(entry, showPaths) {
   const emblem = record.emblem || record.family?.document?.emblem || record.family?.houses?.[0]?.emblem || PORTRAIT_PLACEHOLDERS.crest;
   const people = Number(record.personCount ?? record.family?.persons?.length ?? 0);
   const lieges = profile.liegeHouses?.map(house => house.name).filter(Boolean) || [];
-  const formerSeat = record.family?.extensions?.historicalStatus === 'outcast' && !record.houseProfile?.seat;
+  const formerSeat = getRegistryRecordMetadata(record).historicalStatus === 'outcast' && !record.houseProfile?.seat;
   if (!lieges.length && profile.liegeHouseName) lieges.push(profile.liegeHouseName);
   return `<article class="registry-house-card">
     <a class="registry-house-link" href="${esc(createFamilyViewLink(record.id))}">

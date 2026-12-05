@@ -6,26 +6,35 @@
   <meta name="description" content="Startseite der Aleria-Stammbäume: neue Familie beginnen oder bestehende Häuser entdecken">
   <meta name="aleria-firebase-enabled" content="true">
   <title>Aleria · Stammbäume</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/base.css">
   <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="../shared/handbook/handbook-foundation.css">
+  <link rel="stylesheet" href="assets/css/handbook-shell.css">
   <link rel="stylesheet" href="assets/css/landing.css">
 </head>
-<body class="landing-body">
+<body class="family-handbook">
+  <header class="handbook-masthead">
+    <div class="handbook-masthead-inner">
+      <a class="handbook-brand" href="../AleriaAlmanach/AleriaAlmanach.html"><span class="handbook-brand-mark" aria-hidden="true"></span>Aleria Almanach</a>
+      <nav class="handbook-nav" aria-label="Stammbaum-Bereiche">
+        <a href="index.html" aria-current="page">Stammbäume</a>
+        <a href="register.html">Familienregister</a>
+      </nav>
+    </div>
+  </header>
   <main class="landing-shell">
     <header class="landing-hero">
       <div class="landing-hero-text">
-        <p class="eyebrow">Aleria Almanach · Genealogische Archive</p>
+        <p class="eyebrow">Genealogische Archive</p>
         <h1>Stammbäume</h1>
-        <p>Baue eine neue Dynastie von Grund auf oder entdecke, welche Häuser Aleria bereits bevölkern.</p>
+        <p class="landing-hero-lead">Entdecke die Häuser und Familienlinien Alerias oder lege eine neue Familienakte an.</p>
+        <div class="landing-hero-actions">
+          <a class="button" href="register.html">Familienregister durchsuchen</a>
+          <a class="button button--quiet" href="Stammbaum.html?mode=edit&amp;action=start-tree-generator">Neue Familie beginnen</a>
+        </div>
+        <a class="landing-hero-gallery" href="../Gallerien/krieger/index.html">Krieger- &amp; Rüstungsgalerie</a>
       </div>
-      <div class="landing-hero-actions">
-        <a class="button" href="Stammbaum.html?mode=edit&amp;action=start-tree-generator">＋ Neue Familie beginnen</a>
-        <a class="button button--quiet" href="register.html">Familienregister durchsuchen</a>
-        <a class="button button--quiet" href="../Gallerien/krieger/index.html">Krieger- &amp; Rüstungsgalerie</a>
-      </div>
+      <img class="landing-hero-art" src="../AleriaAlmanach/assets/cenyr-play-regions/castell-pendrag/scenes/koenigliches-archiv-v1.webp" width="960" height="1440" alt="">
     </header>
 
     <section class="landing-spotlight" id="landing-spotlight" aria-live="polite" hidden>
@@ -40,9 +49,8 @@
 
     <section class="landing-content" aria-labelledby="landing-trivia-title">
       <div class="landing-intro">
-        <p class="eyebrow">Aus den Archiven</p>
         <h2 id="landing-trivia-title">Bereits verzeichnete Häuser</h2>
-        <p>Eine kleine, zufällige Auswahl — bei jedem Aufruf wechselt sie.</p>
+        <a href="register.html">Alle Familienakten öffnen</a>
       </div>
       <div class="landing-trivia-grid" id="landing-trivia-grid"></div>
       <p class="landing-trivia-empty" id="landing-trivia-empty" hidden>Noch keine Familien mit verzeichneten Personen vorhanden.</p>
@@ -50,16 +58,13 @@
 
     <section class="landing-content landing-bio-section" aria-labelledby="landing-bio-title">
       <div class="landing-intro">
-        <p class="eyebrow">Charakterbiografien</p>
         <h2 id="landing-bio-title">Aus den Lebensläufen</h2>
-        <p id="landing-bio-intro">Ein Blick auf ausgearbeitete Personenakten der Sammlung.</p>
       </div>
       <div class="landing-bio-grid" id="landing-bio-grid"></div>
     </section>
 
     <footer class="landing-footer">
-      <span>Aleria Almanach · Stammbaum-Werkstatt</span>
-      <a href="register.html">Zum vollständigen Familienregister</a>
+      <a href="../AleriaAlmanach/AleriaAlmanach.html">Zum Aleria Almanach</a>
     </footer>
   </main>
 

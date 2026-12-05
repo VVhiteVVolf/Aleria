@@ -1,0 +1,46 @@
+@font-face {
+  font-family: 'Handbuch Cormorant';
+  src: url('../../AleriaAlmanach/public/assets/archive-handbook/fonts/cormorant-garamond-latin.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 600 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Handbuch Source Serif';
+  src: url('../../AleriaAlmanach/public/assets/archive-handbook/fonts/source-serif-4-latin.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400 650;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Handbuch Source Serif';
+  src: url('../../AleriaAlmanach/public/assets/archive-handbook/fonts/source-serif-4-latin-italic.woff2') format('woff2');
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  --handbook-display: 'Handbuch Cormorant', Georgia, serif;
+  --handbook-text: 'Handbuch Source Serif', Georgia, serif;
+  --handbook-ui: system-ui, sans-serif;
+  --handbook-cover: #2a1c1c;
+  --handbook-cover-raised: #39272a;
+  --handbook-cover-hover: #503437;
+  --handbook-wine: #642f2e;
+  --handbook-rim: #886b48;
+  --handbook-rule: #61463b;
+  --handbook-brass: #d8b978;
+  --handbook-light: #f2e4c6;
+  --handbook-light-muted: #c9b995;
+  --handbook-page: #eaddc2;
+  --handbook-panel: #f3e7cd;
+  --handbook-ink: #302619;
+  --handbook-muted: #574630;
+  --handbook-page-rule: #b9a17a;
+  --handbook-sepia: #9c7c50;
+  --handbook-paper-art: url('/AleriaAlmanach/public/assets/archive-handbook/kartenseite-v1.webp');
+  --handbook-signs: url('/AleriaAlmanach/public/assets/archive-handbook/kapitelzeichen-v1.webp');
+}

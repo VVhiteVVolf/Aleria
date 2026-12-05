@@ -3,11 +3,14 @@ import { requiresFamilyChartRebuild } from '../adapters/family-chart-lifecycle-p
 import { ALERIA_CURRENT_YEAR } from '../config/chronology.js';
 import { createEmptyFamily, createFoundingFamily } from '../domain/family-factory.js';
 import { createFamilyGraph } from '../domain/family-graph.js';
+import { createRecordId } from '../domain/family-schema.js';
 import { formatHouseProfile, getHouseRank, getHouseRankIcon, isHouseProfileEmpty } from '../domain/house-profile.js';
 import { createAlmanachCharacterController } from '../modules/almanach-bridge/almanach-character-controller.js';
 import { createEditorToolbarController } from '../modules/editor-toolbar/editor-toolbar-controller.js';
 import { buildRegisteredHouseIndex } from '../modules/family-assets/house-emblem-index.js';
 import { createLocalFamilyLinkResolver } from '../modules/family-registry/family-navigation.js';
+import { resolveCanonicalFamilyId, RETIRED_FAMILY_IDS } from '../modules/family-registry/family-id-aliases.js';
+import { createLocalDraftBrowser } from '../modules/family-sync/local-draft-browser.js';
 import { createTreeGeneratorController } from '../modules/tree-generator/tree-generator-controller.js';
 import { createHouseBiographyDialog } from '../modules/house-biography/house-biography-dialog.js?v=20260911-gwendolyn-house-bios-h';
 import { HOUSE_BIOGRAPHY_EXTENSION_ID } from '../modules/house-biography/house-biography-model.js?v=20260911-gwendolyn-house-bios-h';
@@ -85,6 +88,7 @@ export function createAppController({
   documentRef = document,
   runtime = globalThis,
   latestLocalFamilySource = null,
+  listLocalDrafts = null,
   familyLibrary = null,
   resolveFamilyLink = null,
   resolveHouse = null,
@@ -147,11 +151,14 @@ export function createAppController({
     notify: toast,
     relationActionsDialog,
     cadetDialog,
+    isProfileIdAvailable: familyId => isNewFamilyIdAvailable(familyId, { allowCurrent: true }),
     focusPerson(personId) {
       chartSession?.focus(personId, { fit: true });
     }
   });
   const familySaveDialog = createFamilySaveDialog(documentRef);
+  const localDraftBrowser = isEditing && listLocalDrafts
+    ? createLocalDraftBrowser({ documentRef, listLocalDrafts }) : null;
   const editAccessDialog = createEditAccessDialog(documentRef);
   let graph;
   let searchFocus = null;
@@ -316,11 +323,11 @@ export function createAppController({
     return preferred?.participantIds.find(id => id !== personId) || '';
   }
 
-  function openRelationActions(personId) {
+  function openRelationActions(personId, partnershipId = '') {
     const state = store.getState();
     const person = state.family.persons.find(item => item.id === personId);
     if (!person) return false;
-    relationActionsDialog.open(person, state.family);
+    relationActionsDialog.open(person, state.family, { partnershipId });
     return true;
   }
 
@@ -672,8 +679,9 @@ export function createAppController({
     }
 
     if (values.action === 'divorce') {
-      const partnership = state.family.partnerships.find(item => item.id === values.partnershipId);
-      if (!partnership) throw new Error('Bitte eine Verbindung wählen.');
+      const partnership = relationshipActionState(state.family, person.id).separable
+        .find(item => item.id === values.partnershipId);
+      if (!partnership) throw new Error('Bitte eine aktive Verbindung wählen.');
       const wasEngagement = partnership.type === 'engagement';
       const changes = {
         status: partnership.type === 'marriage' ? 'divorced' : 'ended',
@@ -691,7 +699,8 @@ export function createAppController({
     }
 
     if (values.action === 'delete-partnership') {
-      const partnership = state.family.partnerships.find(item => item.id === values.removalId);
+      const partnership = relationshipActionState(state.family, person.id).removablePartnerships
+        .find(item => item.id === values.removalId);
       if (!partnership) throw new Error('Bitte eine Verbindung zum Entfernen wählen.');
       const otherPersonIds = partnership.participantIds.filter(id => id !== person.id);
       const mirrored = removeRegistryPartnership({ state, partnership });
@@ -727,8 +736,9 @@ export function createAppController({
     }
 
     if (values.action === 'upgrade-engagement') {
-      const partnership = state.family.partnerships.find(item => item.id === values.partnershipId);
-      if (!partnership) throw new Error('Bitte ein Verlöbnis wählen.');
+      const partnership = relationshipActionState(state.family, person.id).engagements
+        .find(item => item.id === values.partnershipId);
+      if (!partnership) throw new Error('Bitte ein aktives Verlöbnis wählen.');
       const changes = { type: 'marriage', status: 'active', start: String(ALERIA_CURRENT_YEAR), end: '' };
       const mirrored = updateRegistryPartnership({ state, partnership, values: changes });
       if (!mirrored) {
@@ -865,14 +875,14 @@ export function createAppController({
         container: chartContainer,
         family,
         view: family.view,
-        deferImages: !isEditing,
+        deferImages: true,
         portraitActionLabel: isEditing ? 'Personenaktionen öffnen' : 'Biografie öffnen',
         options: { resolveHouse: resolveRegisteredHouse, entryFocus },
         runtime,
         onPersonClick({ personId, partnershipId }) {
           if (!isEditing) return relationshipMatrixDialog.open(store.getState().family, personId, partnershipId);
           store.selectPerson(personId);
-          return openRelationActions(personId);
+          return openRelationActions(personId, partnershipId);
         },
         onPortraitClick({ personId }) {
           if (isEditing) {
@@ -1032,6 +1042,25 @@ export function createAppController({
     updateChart(state, event);
   }
 
+  function isNewFamilyIdAvailable(familyId, { allowCurrent = false } = {}) {
+    const currentId = store.getState().family.document.id;
+    if (allowCurrent && familyId === currentId) return true;
+    return familyId !== currentId
+      && resolveCanonicalFamilyId(familyId) === familyId
+      && !RETIRED_FAMILY_IDS.includes(familyId)
+      && !localFamilySource?.loadById(familyId);
+  }
+
+  function createEmptyWorkspaceFamily() {
+    const usedIds = [store.getState().family.document.id];
+    let familyId = createRecordId('entwurf', usedIds);
+    while (localFamilySource?.loadById(familyId)) {
+      usedIds.push(familyId);
+      familyId = createRecordId('entwurf', usedIds);
+    }
+    return createEmptyFamily(familyId);
+  }
+
   async function handleAction(actionElement) {
     const action = actionElement.dataset.action;
     if (action === 'request-edit-mode') {
@@ -1075,9 +1104,13 @@ export function createAppController({
       case 'redo':
         store.redo();
         break;
-      case 'show-default-view':
-        chartSession?.reset();
+      case 'select-person': {
+        const personId = actionElement.dataset.personId;
+        if (personId && store.selectPerson(personId) && !chartSession?.locate(personId)) {
+          inspector.querySelector('.inspector-hero h2')?.focus();
+        }
         break;
+      }
       case 'toggle-orientation':
         store.setOrientation(state.family.view.orientation === 'vertical' ? 'horizontal' : 'vertical');
         break;
@@ -1295,7 +1328,7 @@ export function createAppController({
         break;
       }
       case 'start-empty-family': {
-        const family = createEmptyFamily();
+        const family = createEmptyWorkspaceFamily();
         store.replaceFamily(family, { source: 'new-empty-family' });
         store.selectPerson('');
         const target = new URL(runtime.location.href);
@@ -1314,14 +1347,8 @@ export function createAppController({
       case 'close-family-save':
         familySaveDialog.close();
         break;
-      case 'delete-person':
-        if (selected) {
-          assertPersonCanBeDeleted(state.family, selected.id);
-        }
-        if (selected && runtime.confirm(`„${selected.name}“ und ihre direkten Verknüpfungen löschen?`)) {
-          store.deletePerson(selected.id);
-          toast(`${selected.name} wurde gelöscht.`);
-        }
+      case 'open-local-drafts':
+        localDraftBrowser?.open(state.family.document.id, actionElement);
         break;
       case 'export-family':
         downloadFamilyJson(state.family, documentRef);
@@ -1411,8 +1438,9 @@ export function createAppController({
       throw new Error('Bitte beide Personen des Gründerpaares benennen.');
     }
     const family = createFoundingFamily(values);
-    if (family.document.id === store.getState().family.document.id) {
-      throw new Error('Diese Familien-ID gehört bereits zur geöffneten Akte. Bitte für die neue Familie eine andere ID wählen.');
+    if (!isNewFamilyIdAvailable(family.document.id)) {
+      newFamilyDialog.showIdError('Diese Familien-ID ist bereits vergeben oder reserviert. Bitte eine andere ID wählen.');
+      return;
     }
     store.replaceFamily(family, { source: 'new-founding-family' });
     store.selectPerson(family.view.focusPersonId);
@@ -1702,8 +1730,8 @@ export function createAppController({
   function init() {
     root.dataset.workspaceMode = workspaceMode;
     documentRef.getElementById('workspace-eyebrow').textContent = isEditing
-      ? 'Aleria Almanach · Stammbaum-Werkstatt'
-      : 'Aleria Almanach · Stammbaum';
+      ? 'Stammbaum-Werkstatt'
+      : 'Familienakte';
     documentRef.getElementById('view-mode-link').href = createWorkspaceModeUrl(runtime.location, WORKSPACE_MODE.view);
     documentRef.getElementById('chart-heading').textContent = isEditing
       ? 'Stammbaum bearbeiten'
@@ -1732,7 +1760,7 @@ export function createAppController({
     // Generation fortzusetzen. Der Merker wird hier ein für alle Mal konsumiert.
     if (autoOpenTreeGenerator && isEditing && consumePendingTreeGeneratorLaunch(runtime.sessionStorage)) {
       runtime.setTimeout(() => {
-        store.replaceFamily(createEmptyFamily(), { source: 'tree-generator-cta' });
+        store.replaceFamily(createEmptyWorkspaceFamily(), { source: 'tree-generator-cta' });
         store.selectPerson('');
         treeGeneratorController.open();
       }, 0);

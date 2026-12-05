@@ -101,9 +101,9 @@
   margin: 0;
   gap: 0.5rem;
   padding: 0 0.7rem;
-  border: 1px solid rgba(89, 62, 38, 0.34);
-  border-radius: 0.35rem;
-  background: rgba(255, 251, 241, 0.82);
+  border: 1px solid var(--paper-500);
+  border-radius: 2px;
+  background: var(--paper-50);
 }
 
 .search-field > span {
@@ -161,7 +161,7 @@
 
 .search-result strong {
   font-family: var(--font-display);
-  font-size: 0.72rem;
+  font-size: 1.05rem;
 }
 
 .search-result span {
@@ -173,8 +173,8 @@
   display: inline-flex;
   align-items: center;
   gap: 0.42rem;
-  font-family: var(--font-display);
-  font-size: 0.59rem;
+  font-family: var(--handbook-ui, sans-serif);
+  font-size: 0.63rem;
   font-weight: 600;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -183,6 +183,7 @@
 .legend-swatch,
 .person-role-mark {
   display: inline-block;
+  flex: 0 0 auto;
   width: 1.4rem;
   height: 0.72rem;
   border: 1px solid var(--role-border);
@@ -260,8 +261,13 @@
 
 .inspector-hero h2 {
   margin: 0.15rem 0 0.28rem;
-  font-size: 1.02rem;
-  line-height: 1.25;
+  font-size: 1.65rem;
+  line-height: 1.02;
+  overflow-wrap: anywhere;
+}
+
+.family-handbook .inspector-hero .eyebrow {
+  color: currentColor;
 }
 
 .inspector-title,
@@ -290,7 +296,8 @@
 .inspector-section h3 {
   margin-bottom: 0.7rem;
   color: var(--ink-650);
-  font-size: 0.66rem;
+  font-family: var(--handbook-ui, sans-serif);
+  font-size: 0.7rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
@@ -455,7 +462,8 @@
 
 .dialog-header h2 {
   margin: 0;
-  font-size: 1rem;
+  font-size: clamp(1.45rem, 3vw, 2rem);
+  line-height: 1.04;
 }
 
 .dialog-body {
@@ -619,12 +627,13 @@
   right: 1.2rem;
   bottom: 1.2rem;
   z-index: 100;
-  max-width: min(26rem, calc(100vw - 2.4rem));
+  max-width: min(26rem, calc(100% - 2.4rem));
   padding: 0.75rem 1rem;
-  color: #fff4d6;
+  color: var(--handbook-light, #fff4d6);
   border: 1px solid rgba(224, 189, 108, 0.5);
-  background: #211713;
+  background: var(--night-900);
   box-shadow: var(--shadow);
+  overflow-wrap: anywhere;
   opacity: 0;
   pointer-events: none;
   transform: translateY(0.5rem);

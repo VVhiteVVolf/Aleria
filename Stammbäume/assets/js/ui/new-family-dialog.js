@@ -10,6 +10,7 @@ export function createNewFamilyDialog(documentRef = document) {
   const form = documentRef.getElementById('new-family-form');
   const titleInput = form.elements.namedItem('documentTitle');
   const idInput = form.elements.namedItem('documentId');
+  const idError = documentRef.getElementById('new-family-id-error');
   const rankSelect = form.elements.namedItem('rankId');
   const placementFields = createHousePlacementFields(
     form.querySelector('[data-new-family-placement]'),
@@ -17,9 +18,21 @@ export function createNewFamilyDialog(documentRef = document) {
   );
   let idWasEdited = false;
 
+  function showIdError(message = '') {
+    idError.textContent = message;
+    idError.hidden = !message;
+    if (message) {
+      idInput.setAttribute('aria-invalid', 'true');
+      idInput.focus();
+    } else {
+      idInput.removeAttribute('aria-invalid');
+    }
+  }
+
   function open() {
     form.reset();
     idWasEdited = false;
+    showIdError();
     fillCrestFrameSelect(form.elements.namedItem('crestFrame'), DEFAULT_CREST_FRAME);
     fillHouseRankSelect(rankSelect, 'unknown', { requireKnownRank: true });
     placementFields.setValue({ unclassified: false, rankId: 'unknown' });
@@ -56,12 +69,16 @@ export function createNewFamilyDialog(documentRef = document) {
   }
 
   titleInput.addEventListener('input', () => {
-    if (!idWasEdited) idInput.value = normalizeFamilyId(titleInput.value);
+    if (!idWasEdited) {
+      idInput.value = normalizeFamilyId(titleInput.value);
+      showIdError();
+    }
   });
   idInput.addEventListener('input', () => {
     idWasEdited = true;
     idInput.value = normalizeFamilyId(idInput.value);
+    showIdError();
   });
 
-  return Object.freeze({ dialog, form, open, close: () => dialog.close(), read });
+  return Object.freeze({ dialog, form, open, close: () => dialog.close(), read, showIdError });
 }

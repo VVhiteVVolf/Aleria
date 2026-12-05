@@ -35,13 +35,18 @@ werden an Wortgrenzen umbrochen. Das Tagesfundstück bevorzugt Einträge mit ech
 Illustrationen; in einem Archiv ohne Bilder bleiben Textfundstücke möglich.
 Die dekorative Kompassrose liegt als SVG in `public/assets/dashboard/compass.svg`.
 
-## Experimentelle Handbuchansicht
+## Handbuch und klassische Ansicht
 
-Die Hauptseite `AleriaAlmanach.html?ansicht=handbuch` und der Link
-**Handbuch-Ansicht** im Seitenkopf öffnen die Gestaltung. Der Wechsel verwendet
-die aktuelle Adresse und erhält die laufende Ansicht. `handbook-view.js` setzt
-das Darstellungsattribut am Almanach. `handbook-shell.css` gestaltet Seitenkopf,
-Register und Suche. `handbook-dashboard.css` gestaltet Titelblatt und Übersicht.
+Die Hauptseite `AleriaAlmanach.html` öffnet im Handbuchstil. Bisherige Links
+mit `?ansicht=handbuch` zeigen dieselbe Gestaltung. Über **Klassische Ansicht**
+im Seitenkopf lässt sich das vorherige Layout wählen. `?ansicht=klassisch`
+speichert die Auswahl in der Adresse und lässt sich als direkter Link öffnen.
+**Handbuch-Ansicht** führt zurück zur Standardansicht. Der Wechsel erhält
+weitere Adressparameter, die Sprungmarke und die laufende Archivansicht.
+`handbook-view.js` setzt das Darstellungsattribut am Almanach.
+Die Schrift- und Farbwerte stammen aus `shared/handbook/handbook-foundation.css`.
+`handbook-shell.css` gestaltet Seitenkopf, Register und Suche.
+`handbook-dashboard.css` gestaltet Titelblatt und Übersicht.
 Die Farbgebung verbindet weinrotes Buchleder, Messing und warmes Pergament.
 Die bestehenden Archivcontroller besitzen weiterhin Inhalte, Suche und Aktionen.
 

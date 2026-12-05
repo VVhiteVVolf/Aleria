@@ -1,0 +1,141 @@
+.family-handbook {
+  --font-display: var(--handbook-display);
+  --font-body: var(--handbook-text);
+  --ink-950: var(--handbook-ink);
+  --ink-800: #412f23;
+  --ink-650: var(--handbook-muted);
+  --ink-500: #715838;
+  --paper-50: #fcf4e3;
+  --paper-100: var(--handbook-panel);
+  --paper-200: var(--handbook-page);
+  --paper-300: #d6bd94;
+  --paper-500: var(--handbook-sepia);
+  --night-950: var(--handbook-cover);
+  --night-900: var(--handbook-cover-raised);
+  --gold-300: var(--handbook-brass);
+  --gold-500: var(--handbook-rim);
+  --focus: var(--handbook-wine);
+  --shadow: 0 0.6rem 1.6rem #2a1c1c26;
+  color: var(--handbook-ink);
+  background: var(--handbook-page);
+}
+
+.family-handbook .eyebrow {
+  color: var(--handbook-wine);
+  font-family: var(--handbook-ui);
+  font-size: 0.7rem;
+  letter-spacing: 0.11em;
+}
+
+.family-handbook :is(.button, .icon-button) {
+  border-color: var(--handbook-rule);
+  border-radius: 2px;
+  color: var(--handbook-light);
+  background: var(--handbook-wine);
+  font-family: var(--handbook-ui);
+  font-size: 0.78rem;
+  font-weight: 650;
+  letter-spacing: 0;
+}
+
+.family-handbook .button:hover:not(:disabled) {
+  color: #fff7e7;
+  background: var(--handbook-cover-hover);
+  transform: none;
+}
+
+.family-handbook .button--quiet {
+  border-color: var(--handbook-sepia);
+  color: var(--handbook-ink);
+  background: var(--handbook-panel);
+}
+
+.family-handbook .button--quiet:hover:not(:disabled) {
+  color: var(--handbook-wine);
+  border-color: var(--handbook-rim);
+  background: var(--paper-50);
+}
+
+.family-handbook a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.handbook-masthead {
+  border-bottom: 3px double var(--handbook-rim);
+  color: var(--handbook-light);
+  background: linear-gradient(170deg, #452c2d, var(--handbook-cover) 65%, #221717);
+}
+
+.handbook-masthead-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 120rem;
+  min-width: 0;
+  gap: 0.35rem 1.25rem;
+  min-height: 4.65rem;
+  margin-inline: auto;
+  padding: 0.48rem clamp(0.85rem, 3vw, 3rem);
+}
+
+.handbook-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-width: 0;
+  color: inherit;
+  font: 700 clamp(1.9rem, 3.1vw, 3.15rem)/1 var(--handbook-display);
+  text-decoration: none;
+  text-wrap: balance;
+}
+
+.handbook-brand-mark {
+  flex: 0 0 2.7rem;
+  height: 2.7rem;
+  background: var(--handbook-signs) 0 0 / 300% 200% no-repeat;
+}
+
+.handbook-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.4rem;
+  min-width: 0;
+}
+
+.handbook-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0.4rem 0.72rem;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  color: var(--handbook-light-muted);
+  font: 650 0.8rem/1.2 var(--handbook-ui);
+  text-decoration: none;
+}
+
+.handbook-nav a:is(:hover, [aria-current]) {
+  border-color: var(--handbook-rule);
+  border-block-end-color: var(--handbook-brass);
+  color: var(--handbook-light);
+  background: var(--handbook-cover-raised);
+}
+
+@media (max-width: 38rem) {
+  .handbook-masthead-inner {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .handbook-brand-mark {
+    flex-basis: 2.2rem;
+    height: 2.2rem;
+  }
+
+  .handbook-nav a {
+    padding-inline: 0.58rem;
+  }
+}

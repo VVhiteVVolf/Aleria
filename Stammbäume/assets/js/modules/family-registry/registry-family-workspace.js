@@ -53,6 +53,7 @@ export function loadRegistryFamilyWorkspace({ familyId, editing, storage }) {
     family: requestedFamily?.family || usablePersistedFamily,
     familyLibrary,
     latestLocalFamilySource,
+    listLocalDrafts: editing ? localRepository.listDrafts : null,
     projectOriginFamily,
     startEditorServices
   };

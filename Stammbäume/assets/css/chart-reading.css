@@ -12,12 +12,11 @@
   min-width: 2.75rem;
   min-height: 2.75rem;
   padding: 0.45rem 0.7rem;
-  border: 1px solid #a58b61;
-  border-radius: 0.35rem;
-  color: #4e3825;
-  background: linear-gradient(#fff8e8, #ecdbbc);
-  box-shadow: 0 2px 4px #3b281412;
-  font: 600 0.9rem var(--font-body);
+  border: 1px solid var(--paper-500);
+  border-radius: 2px;
+  color: var(--ink-800);
+  background: var(--paper-100);
+  font: 650 0.82rem var(--handbook-ui, sans-serif);
   cursor: pointer;
 }
 
@@ -28,7 +27,8 @@
 
 .chart-reading-tools > button:hover,
 .chart-reading-guide > summary:hover {
-  background: #fff9ec;
+  color: var(--handbook-wine, var(--ink-950));
+  background: var(--paper-50);
 }
 
 .chart-entry-person {
@@ -61,7 +61,7 @@
   margin-top: 0.5rem;
   padding: 1rem;
   border: 1px solid #ac9269;
-  border-radius: 0.4rem;
+  border-radius: 2px;
   color: #4e3825;
   background: #fbf2df;
   box-shadow: 0 10px 30px #3b281430;
@@ -94,14 +94,14 @@
 }
 
 .chart-panel .chart-stage {
-  --family-chart-crossing-gap: #eddfc4;
-  border: 1px solid #aa8d60;
-  border-radius: 0.6rem;
+  --family-chart-crossing-gap: #f3e7cd;
+  border: 1px solid var(--handbook-sepia, #aa8d60);
+  border-radius: 2px;
   background:
-    radial-gradient(ellipse at 50% 35%, #fffaf0db, transparent 75%),
-    radial-gradient(#78522d15 0.7px, transparent 0.8px) 0 0 / 24px 24px,
-    linear-gradient(145deg, #f1e7d3, #e2cba3);
-  box-shadow: inset 0 0 0 4px #fff7e65c, inset 0 0 4rem #7353320d, 0 0.6rem 1.8rem #402a181c;
+    radial-gradient(#78522d12 0.7px, transparent 0.9px) center / 24px 24px,
+    linear-gradient(105deg, #e5d3b238, transparent 14%, transparent 86%, #e5d3b24d),
+    var(--family-chart-crossing-gap);
+  box-shadow: inset 0 0 0 5px #fff7e66b, inset 0 0 0 6px #9c7c5033;
 }
 
 .family-chart-host .aleria-connection-reference {

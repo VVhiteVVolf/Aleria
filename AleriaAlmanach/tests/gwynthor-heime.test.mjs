@@ -20,6 +20,7 @@ test('compact genealogy presentation is explicitly limited to embedded read mode
   for (const [search, expected] of [['?mode=view&embed=1', true], ['?mode=view', false], ['?mode=edit&embed=1', false], ['?mode=view&embed=0', false]]) {
     assert.equal(configureFamilyEmbedView({ documentRef, locationRef: { search } }), expected);
     assert.equal(attrs.get('data-family-embed'), expected);
+    assert.equal(attrs.get('data-family-standalone'), !expected);
   }
 });
 

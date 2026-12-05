@@ -1,6 +1,8 @@
+import { loadDeferredFamilyChartImages } from '../adapters/family-chart-card-images.js';
 import { loadWorkspaceScript } from './workspace-script-loader.js';
 
 const PNG_RENDERER = new URL('../../../vendor/html2canvas/1.4.1/html2canvas.min.js', import.meta.url);
+const PNG_IMAGE_TIMEOUT_MS = 20000;
 
 function safeFileName(value) {
   return String(value || 'stammbaum')
@@ -11,6 +13,29 @@ function safeFileName(value) {
 
 function wait(milliseconds) {
   return new Promise(resolve => globalThis.setTimeout(resolve, milliseconds));
+}
+
+function alignClonedChartLayers(clonedPanel) {
+  const links = clonedPanel.querySelector('svg.main_svg .view');
+  const cards = clonedPanel.querySelector('#htmlSvg .cards_view');
+  // Family Chart drives both layers with one camera, but html2canvas clones
+  // the SVG from computed styles and the cards from inline styles.
+  if (links && cards?.style.transform) links.style.transform = cards.style.transform;
+}
+
+async function prepareClonedChartImages(clonedPanel) {
+  const images = loadDeferredFamilyChartImages(clonedPanel);
+  if (!images.length) return;
+
+  let timeout;
+  try {
+    await Promise.race([
+      Promise.allSettled(images.map(image => image.decode?.())),
+      new Promise(resolve => { timeout = globalThis.setTimeout(resolve, PNG_IMAGE_TIMEOUT_MS); })
+    ]);
+  } finally {
+    globalThis.clearTimeout(timeout);
+  }
 }
 
 export async function exportChartAsPng({
@@ -36,12 +61,14 @@ export async function exportChartAsPng({
     useCORS: true,
     allowTaint: false,
     logging: false,
-    imageTimeout: 20000,
+    imageTimeout: PNG_IMAGE_TIMEOUT_MS,
     removeContainer: true,
     onclone(_clonedDocument, clonedPanel) {
       clonedPanel.classList.add('is-exporting-png');
       const heading = clonedPanel.querySelector('#chart-heading');
       if (heading && title) heading.textContent = title;
+      alignClonedChartLayers(clonedPanel);
+      return prepareClonedChartImages(clonedPanel);
     }
   });
   const blob = await new Promise(resolve => canvas.toBlob(resolve, 'image/png', 1));

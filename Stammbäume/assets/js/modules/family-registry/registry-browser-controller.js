@@ -17,12 +17,15 @@ export function createRegistryBrowser({ root, records, folderDefinitions = [], b
   function expandLocation() {
     selected.path.forEach((_, i) => expanded.add(registryPathKey(selected.path.slice(0, i + 1))));
   }
-  function render() {
-    navigation.innerHTML = renderRegistryNavigation(index, selected.key, expanded);
+  function renderContent() {
     const result = renderRegistryContent(index, selected, search.value);
     content.innerHTML = result.html;
-    count.textContent = String(index.root.totalCount);
     status.textContent = result.status;
+  }
+  function render() {
+    navigation.innerHTML = renderRegistryNavigation(index, selected.key, expanded);
+    count.textContent = String(index.root.totalCount);
+    renderContent();
   }
   function selectLocation(node) {
     selected = node;
@@ -41,7 +44,7 @@ export function createRegistryBrowser({ root, records, folderDefinitions = [], b
     if (!button || !root.contains(button)) return;
     if (button.dataset.action === 'clear-search') {
       search.value = '';
-      render();
+      renderContent();
       search.focus();
       return;
     }
@@ -64,7 +67,7 @@ export function createRegistryBrowser({ root, records, folderDefinitions = [], b
     render();
   }
   root.addEventListener('click', onClick);
-  search.addEventListener('input', render);
+  search.addEventListener('input', renderContent);
   browserWindow.addEventListener('popstate', onPopState);
   expandLocation();
   render();
@@ -77,7 +80,7 @@ export function createRegistryBrowser({ root, records, folderDefinitions = [], b
     },
     destroy() {
       root.removeEventListener('click', onClick);
-      search.removeEventListener('input', render);
+      search.removeEventListener('input', renderContent);
       browserWindow.removeEventListener('popstate', onPopState);
     }
   };

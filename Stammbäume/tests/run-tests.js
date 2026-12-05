@@ -1263,7 +1263,7 @@ import {
 import { FAMILY_TEMPLATE_DEFINITIONS } from '../assets/js/modules/tree-generator/family-template-catalog.js';
 import { createTemplateRandom } from '../assets/js/modules/tree-generator/template-random.js';
 import { createTreeGeneratorDialog } from '../assets/js/ui/tree-generator-dialog.js';
-import { saveFamilyRecordsAtomically } from '../assets/js/services/family-persistence.js';
+import { DRAFTS_STORAGE_KEY, saveFamilyRecordsAtomically } from '../assets/js/services/family-persistence.js';
 import {
   createFamilyChangeSet,
   familyFromRepositoryRecords,
@@ -2789,8 +2789,9 @@ test('liefert die Oberfläche standardmäßig schreibgeschützt und ohne Inline-
   assert.match(html, /id="family-app" data-workspace-mode="view"/);
   assert.match(html, /class="toolbar"[^>]*data-edit-only/);
   assert.match(html, /id="edit-access-dialog"/);
-  assert.equal((html.match(/class="toolbar-icon/g) || []).length, 7);
-  assert.match(html, /assets\/images\/toolbar\/fit-chart\.png/);
+  assert.equal((html.match(/data-action="fit-chart"/g) || []).length, 1);
+  assert.match(html, /<button type="button" data-action="fit-chart">Einpassen<\/button>/);
+  assert.doesNotMatch(html, /data-action="show-default-view"/);
   assert.match(html, /assets\/images\/toolbar\/lineage\.png/);
   assert.match(html, /data-action="open-almanach-characters"/);
   assert.match(html, /id="almanach-character-dialog"/);
@@ -2839,15 +2840,16 @@ test('bündelt seltene Familienwerkzeuge in klar benannten Toolbar-Menüs', asyn
 
   assert.equal((toolbar.match(/data-toolbar-menu/g) || []).length, 4);
   assert.match(toolbar, />Ansicht<\/summary>/);
-  assert.match(toolbar, />Baum bearbeiten<\/summary>/);
+  assert.match(toolbar, />Baum &amp; Personen<\/summary>/);
   assert.match(toolbar, />Familie<\/summary>/);
-  assert.match(toolbar, />Export &amp; Backup<\/summary>/);
-  assert.match(toolbar, /Ausgangsansicht/);
-  assert.match(toolbar, /Unverbundene Person anlegen/);
+  assert.match(toolbar, />Import &amp; Export<\/summary>/);
+  assert.match(toolbar, /Person ohne Beziehung anlegen/);
+  assert.match(toolbar, /data-action="open-local-drafts"/);
+  assert.match(toolbar, /data-action="cloud-reset-origin"/);
   assert.match(toolbar, /Nur auf diesem Gerät/);
   assert.doesNotMatch(toolbar, /href="(?:index|register)\.html"/);
-  assert.match(html, /<a class="button button--quiet" href="index\.html">Startseite<\/a>/);
-  assert.match(html, /<a class="button button--quiet" href="register\.html">Familienregister<\/a>/);
+  assert.match(html, /<a href="index\.html">Stammbäume<\/a>/);
+  assert.match(html, /<a href="register\.html">Familienregister<\/a>/);
   assert.match(html, /assets\/css\/editor-toolbar\.css/);
   assert.match(controller, /closeMenus/);
   assert.match(controller, /event\.key === 'Escape'/);
@@ -31757,6 +31759,19 @@ test('zeigt eine ältere GitHub-Fassung mit neueren Projektkorrekturen zusammeng
   assert.equal(synchronizationSource, 'repository-published-project-reconciliation');
 });
 
+test('zeichnet für eine inhaltlich identische Veröffentlichung keinen zweiten Baum', async () => {
+  const store = createFamilyStore(HOUSE_ARWYDD_FAMILY);
+  let renderCount = 0;
+  store.subscribe(() => { renderCount += 1; });
+  assert.equal(await applyPublishedFamilyPriority({
+    requestedFamilyId: HOUSE_ARWYDD_FAMILY.document.id,
+    initialFamilyId: HOUSE_ARWYDD_FAMILY.document.id,
+    store,
+    cloudRepository: { loadPublished: async () => ({ family: structuredClone(HOUSE_ARWYDD_FAMILY) }) }
+  }), false);
+  assert.equal(renderCount, 0);
+});
+
 test('lässt eine veraltete veröffentlichte Leerakte die neuere Neidr-Ursprungsfassung nicht verdecken', async () => {
   const stalePublishedPlaceholder = createFounderPlaceholderHouseFamily({
     id: 'haus-neidr',
@@ -31897,6 +31912,36 @@ test('speichert lokale Autosave-Entwürfe getrennt nach Familien-ID', () => {
   assert.equal(repository.loadDraft(first.document.id).dirty, true);
   assert.equal(repository.loadDraft(second.document.id).baseRevision, 7);
   assert.equal(repository.loadDraft(second.document.id).dirty, false);
+});
+
+test('Autosave übernimmt neuere Metadaten und andere Entwürfe aus dem zweiten Speicherabruf', () => {
+  const first = createFoundingFamily({ documentTitle: 'Haus Erster Entwurf' });
+  const second = createFoundingFamily({ documentTitle: 'Haus Zweiter Entwurf' });
+  const storage = createMemoryStorage();
+  const firstId = first.document.id;
+  const secondId = second.document.id;
+  storage.setItem(DRAFTS_STORAGE_KEY, JSON.stringify({ [firstId]: { family: first, baseRevision: 7 } }));
+  let reads = 0;
+  const concurrentStorage = {
+    ...storage,
+    getItem(key) {
+      if (key === DRAFTS_STORAGE_KEY && ++reads === 2) {
+        storage.setItem(key, JSON.stringify({
+          [firstId]: { family: first, baseRevision: 8, relatedFamilyIds: [secondId] },
+          [secondId]: { family: second, baseRevision: 4, dirty: true }
+        }));
+      }
+      return storage.getItem(key);
+    }
+  };
+  const repository = createLocalFamilyRepository(concurrentStorage);
+  const latest = { ...first, document: { ...first.document, motto: 'Ein neuer Wahlspruch' } };
+
+  assert.equal(repository.persistCurrent(latest, { dirty: true }), true);
+  assert.deepEqual(repository.loadCurrent(), latest);
+  assert.equal(repository.loadDraft(firstId).baseRevision, 8);
+  assert.deepEqual(repository.loadDraft(firstId).relatedFamilyIds, [secondId]);
+  assert.equal(repository.loadDraft(secondId).baseRevision, 4);
 });
 
 test('liest Gegenfamilien und Beziehungskandidaten aus dem neuesten lokalen Draft', () => {

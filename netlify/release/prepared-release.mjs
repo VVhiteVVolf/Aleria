@@ -3,7 +3,7 @@ import { lstat, open, readFile, readdir, realpath, rename, writeFile, unlink } f
 import path from 'node:path';
 import { BUILD_RECEIPT_PATH } from '../build/site-build-receipt.mjs';
 import { BUILD_RECEIPT_VERSION, MAX_VALIDATION_AGE_MS } from '../build/site-build-plan.mjs';
-import { shouldPublish } from '../build/site-publish.mjs';
+import { readProjectFamilyAssetDigests, shouldPublish } from '../build/site-publish.mjs';
 import { inspectOwnedStage, isFunctionSource } from './snapshot.mjs';
 
 const VERSION = 1;
@@ -102,6 +102,11 @@ export async function readPreparedRelease(root, file, { siteId, commit, runtime,
       if (!shouldPublish(overlay)) throw Error('Invalid generated overlay.');
       publicSources.set(overlay, null);
     }
+    const projectFamilyDigests = new Map((await readProjectFamilyAssetDigests(root, tree)).map(item => [item.file, item]));
+    for (const name of projectFamilyDigests.keys()) {
+      if (!shouldPublish(name) || publicSources.has(name)) throw Error('Invalid generated project family path.');
+      publicSources.set(name, null);
+    }
     const privateSources = new Map(tree.filter(entry => isFunctionSource(entry.file)).map(entry => [entry.file, entry]));
     for (const [name, source] of publicSources) if (/\.(?:js|mjs|json)$/.test(name)) privateSources.set(name, source);
     matchingFiles(await stageFiles(directory), new Set(publicSources.keys()));
@@ -114,7 +119,10 @@ export async function readPreparedRelease(root, file, { siteId, commit, runtime,
     const cache = new Map(), jobs = [];
     const verify = async (base, name, source, publicFile) => {
       const digest = await digestFile(path.join(base, name), cache);
-      if (overlays.includes(name)) {
+      const generatedFamily = projectFamilyDigests.get(name);
+      if (generatedFamily) {
+        if (digest.sha !== generatedFamily.sha || digest.bytes !== generatedFamily.bytes) throw Error('Project family payload differs from the registry.');
+      } else if (overlays.includes(name)) {
         const original = await digestFile(path.join(root, name), cache);
         if (digest.sha !== original.sha) throw Error('Generated overlay changed.');
       } else if (!source || source.object.split(' ')[2] !== digest.git) throw Error('Prepared bytes differ from Git.');

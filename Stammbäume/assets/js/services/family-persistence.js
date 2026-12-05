@@ -4,8 +4,15 @@ const STORAGE_KEY = 'aleria.family-tree.workspace.v2';
 const SAVED_FAMILIES_KEY = 'aleria.family-tree.saved-families.v1';
 export const DRAFTS_STORAGE_KEY = 'aleria.family-tree.local-drafts.v1';
 
+function containsLocalFamilyRecords(serialized) {
+  // Empty collections remain in storage after deleting the last saved item.
+  // Keep the normal recovery path for all non-empty or unknown contents.
+  return Boolean(serialized) && !/^(?:\[\s*\]|\{\s*\})$/.test(serialized.trim());
+}
+
 export function hasLocalFamilyWork(storage = globalThis.localStorage) {
-  return [STORAGE_KEY, SAVED_FAMILIES_KEY, DRAFTS_STORAGE_KEY].some(key => Boolean(storage?.getItem(key)));
+  return Boolean(storage?.getItem(STORAGE_KEY))
+    || [SAVED_FAMILIES_KEY, DRAFTS_STORAGE_KEY].some(key => containsLocalFamilyRecords(storage?.getItem(key)));
 }
 
 export function loadPersistedFamily(storage = globalThis.localStorage) {

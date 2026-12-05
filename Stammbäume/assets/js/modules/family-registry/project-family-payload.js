@@ -2,10 +2,22 @@ import { createIndexedFamilyLinkResolver } from './family-navigation.js';
 
 export const PROJECT_FAMILY_PAYLOAD_PATH = 'assets/data/project-families/v1';
 export const PROJECT_FAMILY_NAVIGATION_ID = 'navigation';
+const FAMILY_ID_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
 async function loadPayload(file, fetchRef) {
   const response = await fetchRef(`${PROJECT_FAMILY_PAYLOAD_PATH}/${file}`);
   return response.ok ? response.json() : null;
+}
+
+export async function loadProjectFamilyRecord(familyId, fetchRef = globalThis.fetch?.bind(globalThis)) {
+  if (!fetchRef || !FAMILY_ID_PATTERN.test(familyId)) return null;
+  try {
+    const record = await loadPayload(`${familyId}.json`, fetchRef);
+    return record?.id === familyId && record.family?.document?.id === familyId
+      && Array.isArray(record.family.persons) ? record : null;
+  } catch {
+    return null;
+  }
 }
 
 /**
@@ -13,14 +25,13 @@ async function loadPayload(file, fetchRef) {
  * servers and older packages can still load the original registry modules.
  */
 export async function loadProjectFamilyPayload(familyId, fetchRef = globalThis.fetch?.bind(globalThis)) {
-  if (!fetchRef || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(familyId)) return null;
+  if (!fetchRef || !FAMILY_ID_PATTERN.test(familyId)) return null;
   try {
     const [record, houseEntries] = await Promise.all([
-      loadPayload(`${familyId}.json`, fetchRef),
+      loadProjectFamilyRecord(familyId, fetchRef),
       loadPayload('houses.json', fetchRef)
     ]);
-    if (record?.id !== familyId || record.family?.document?.id !== familyId
-      || !Array.isArray(record.family.persons) || !Array.isArray(houseEntries)) return null;
+    if (!record || !Array.isArray(houseEntries)) return null;
     const houseIndex = new Map(houseEntries);
     return { family: record.family, resolveHouse: houseId => houseIndex.get(houseId) || null };
   } catch {

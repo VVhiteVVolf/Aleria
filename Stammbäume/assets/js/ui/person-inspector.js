@@ -108,7 +108,7 @@ export function renderPersonInspector(container, graph, personId) {
         ${renderPortrait(person)}
         <div>
           <p class="eyebrow">Personenakte</p>
-          <h2>${escapeHtml(person.name)}</h2>
+          <h2 tabindex="-1">${escapeHtml(person.name)}</h2>
           <p class="inspector-title">${escapeHtml(person.title || house?.name || 'Ohne Titel')}</p>
           <p class="inspector-life">${escapeHtml(formatLifeLine(person))}</p>
           <span class="inspector-role"><span class="person-role-mark" aria-hidden="true"></span>${escapeHtml(role.label)}</span>
@@ -133,11 +133,10 @@ export function renderPersonInspector(container, graph, personId) {
       ${renderTimeJumps(timeJumps)}
 
       <footer class="inspector-actions">
-        <button class="button inspector-primary-action" type="button" data-action="open-relation-actions">⚭ Beziehung modifizieren</button>
+        <button class="button inspector-primary-action" type="button" data-action="open-relation-actions">⚭ Beziehungen und Aktionen</button>
         <button class="button button--quiet" type="button" data-action="open-person-edit">Person bearbeiten</button>
         <button class="button button--quiet" type="button" data-action="open-person-biography">Biographie bearbeiten</button>
         <button class="button button--quiet" type="button" data-action="open-almanach-characters">Almanach-Person zuordnen</button>
-        <button class="button button--danger" type="button" data-action="delete-person">Person löschen</button>
       </footer>
     </article>
   `;

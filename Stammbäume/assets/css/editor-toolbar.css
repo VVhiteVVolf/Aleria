@@ -61,20 +61,23 @@
   border-radius: 0.12rem;
   color: var(--ink-800);
   background: transparent;
-  font-family: var(--font-display);
-  font-size: 0.69rem;
-  font-weight: 700;
-  letter-spacing: 0.035em;
+  font-family: var(--handbook-ui, var(--font-body));
+  font-size: 0.8rem;
+  font-weight: 650;
   text-align: left;
-  white-space: nowrap;
+  white-space: normal;
   cursor: pointer;
 }
 
 .toolbar-menu__item:hover,
 .toolbar-menu__item:focus-visible {
   color: var(--ink-950);
-  outline: 0;
   background: rgba(204, 169, 101, 0.2);
+}
+
+.toolbar-menu__item:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: -2px;
 }
 
 .toolbar-menu__item-description {

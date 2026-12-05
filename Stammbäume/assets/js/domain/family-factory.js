@@ -63,10 +63,10 @@ function founderPerson({ id, name, title, sex, birth, death, houseId, familyRole
   };
 }
 
-export function createEmptyFamily() {
+export function createEmptyFamily(familyId = 'neue-familie') {
   return normalizeFamily({
     document: {
-      id: 'neue-familie',
+      id: familyId,
       title: 'Neue Familie',
       motto: '',
       description: '',

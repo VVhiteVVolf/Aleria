@@ -6,25 +6,32 @@
   <meta name="description" content="Familien und Häuser Alerias nach Gebieten und Rang entdecken">
   <meta name="aleria-firebase-enabled" content="true">
   <title>Aleria · Familienregister</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/base.css">
   <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="../shared/handbook/handbook-foundation.css">
+  <link rel="stylesheet" href="assets/css/handbook-shell.css">
   <link rel="stylesheet" href="assets/css/registry.css">
 </head>
-<body class="registry-body">
+<body class="family-handbook">
+  <header class="handbook-masthead">
+    <div class="handbook-masthead-inner">
+      <a class="handbook-brand" href="../AleriaAlmanach/AleriaAlmanach.html"><span class="handbook-brand-mark" aria-hidden="true"></span>Aleria Almanach</a>
+      <nav class="handbook-nav" aria-label="Stammbaum-Bereiche">
+        <a href="index.html">Stammbäume</a>
+        <a href="register.html" aria-current="page">Familienregister</a>
+      </nav>
+    </div>
+  </header>
   <main class="registry-shell">
     <header class="registry-header">
       <div>
-        <p class="eyebrow">Aleria Almanach · Genealogische Archive</p>
+        <p class="eyebrow">Genealogische Archive</p>
         <h1>Familienregister</h1>
         <p>Dynastien, Häuser und Nebenlinien nach Regionen, Wohnorten und Stammsitzen geordnet.</p>
       </div>
       <div class="registry-header-actions">
-        <a class="button button--quiet" href="index.html">Zur Startseite</a>
-        <a class="button button--quiet" href="../Gallerien/krieger/index.html">Krieger- &amp; Rüstungsgalerie</a>
-        <a class="button" href="Stammbaum.html?mode=view">Stammbaum öffnen</a>
+        <a class="button button--quiet" href="Stammbaum.html?mode=view">Stammbaum öffnen</a>
+        <a class="registry-gallery-link" href="../Gallerien/krieger/index.html">Kriegergalerie</a>
       </div>
     </header>
 
@@ -32,7 +39,7 @@
       <label class="registry-search">
         <span aria-hidden="true">⌕</span>
         <span class="sr-only">Familien suchen</span>
-        <input type="search" id="registry-search" placeholder="Haus, Gebiet oder Rang suchen …" autocomplete="off" aria-controls="registry-content">
+        <input type="search" id="registry-search" placeholder="Haus, Gebiet oder Rang" autocomplete="off" aria-controls="registry-content">
       </label>
       <p><strong id="registry-count">0</strong> Familienakten</p>
     </section>

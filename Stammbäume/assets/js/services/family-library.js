@@ -2,7 +2,7 @@ import {
   FAMILY_REGISTRY,
   getRegisteredFamily,
   RETIRED_FAMILY_IDS
-} from '../data/families.registry.js?v=20261202-gwynthor-v1';
+} from '../modules/family-registry/project-registry-source.js';
 import { normalizeFamily } from '../domain/family-schema.js';
 import { createHouseProfileFromFolderPath } from '../domain/house-profile.js';
 import {
@@ -10,13 +10,8 @@ import {
   assertValidHousePlacement
 } from '../modules/family-registry/house-placement-policy.js';
 import { loadSavedFamilyRecords, saveFamilyRecord } from './family-persistence.js';
-import { createFamilyViewLink } from './family-links.js';
-import {
-  isUntouchedBlankFamily,
-  needsRegisteredFamilyUpgrade,
-  resolveRegisteredFamilyUpgrade
-} from './family-registry-upgrade.js?v=20261104-content-lore-v1';
 import { resolveCanonicalFamilyId } from '../modules/family-registry/family-id-aliases.js';
+import { resolveFamilyRecord } from '../modules/family-registry/family-record-priority.js';
 
 export function normalizeFamilyId(value) {
   return resolveCanonicalFamilyId(value);
@@ -27,45 +22,6 @@ export function parseFolderPath(value) {
     .split(/\s*(?:>|\/|\\)\s*/)
     .map(segment => segment.trim())
     .filter(Boolean);
-}
-
-function resolveFamilyRecord(registered, local) {
-  if (!local) return registered ? { ...registered, source: 'registry' } : null;
-  if (!registered) {
-    return {
-      ...local,
-      link: createFamilyViewLink(local.id)
-    };
-  }
-
-  const registeredHasFamily = (registered.family?.persons || []).length > 0;
-  if (registeredHasFamily && isUntouchedBlankFamily(local)) {
-    return { ...registered, source: 'registry' };
-  }
-
-  const needsUpgrade = needsRegisteredFamilyUpgrade(registered.family, local.family);
-  const upgradedFamily = needsUpgrade
-    ? resolveRegisteredFamilyUpgrade(registered.family, local.family)
-    : local.family;
-  const registryManagedRecordFields = Array.isArray(
-    registered.family?.extensions?.registryManagedRecordFields
-  )
-    ? registered.family.extensions.registryManagedRecordFields
-    : [];
-  const usesRegisteredFolderPath = needsUpgrade
-    && registryManagedRecordFields.includes('folderPath');
-  const usesRegisteredTitle = needsUpgrade
-    && registryManagedRecordFields.includes('title');
-  return {
-    ...local,
-    title: usesRegisteredTitle ? registered.title : local.title,
-    listing: registered.listing,
-    folderPath: usesRegisteredFolderPath ? registered.folderPath : local.folderPath,
-    additionalPlacements: registered.additionalPlacements,
-    family: upgradedFamily,
-    source: needsUpgrade ? 'registry-upgrade' : local.source,
-    link: createFamilyViewLink(local.id)
-  };
 }
 
 export function listFamilyRecords(storage = globalThis.localStorage) {

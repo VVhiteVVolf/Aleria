@@ -17,9 +17,20 @@ export function createEditorToolbarController({ toolbar, documentRef = document 
     if (menu.open) closeMenus(menu);
   }
 
+  function closeMenusAndRestoreFocus() {
+    const activeMenu = menus.find(menu => menu.open && menu.contains(documentRef.activeElement));
+    closeMenus();
+    if (!activeMenu) return false;
+    activeMenu.querySelector('summary')?.focus({ preventScroll: true });
+    return true;
+  }
+
   function onToolbarClick(event) {
     const selectedItem = event.target.closest('.toolbar-menu__panel [data-action], .toolbar-menu__panel a[href]');
-    if (selectedItem) closeMenus();
+    if (!selectedItem) return;
+    // Keep a keyboard return target before a downstream action may open a dialog.
+    if (event.detail === 0) closeMenusAndRestoreFocus();
+    else closeMenus();
   }
 
   function onDocumentPointerDown(event) {
@@ -27,7 +38,9 @@ export function createEditorToolbarController({ toolbar, documentRef = document 
   }
 
   function onDocumentKeydown(event) {
-    if (event.key === 'Escape') closeMenus();
+    if (event.key === 'Escape' && !event.defaultPrevented && closeMenusAndRestoreFocus()) {
+      event.preventDefault();
+    }
   }
 
   function init() {

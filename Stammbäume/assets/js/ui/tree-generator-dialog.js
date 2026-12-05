@@ -49,6 +49,9 @@ export function createTreeGeneratorDialog(documentRef = document) {
       event.preventDefault();
     }
   });
+  form.addEventListener('input', event => {
+    if (event.target.name === 'documentTitle') showProfileIdError();
+  });
 
   function open() {
     resetSessionState();
@@ -92,7 +95,8 @@ export function createTreeGeneratorDialog(documentRef = document) {
       <h3 class="form-section-title">Hausstammdaten</h3>
       <div class="form-grid">
         <label class="field">Hausname
-          <input name="documentTitle" value="${escapeHtml(title)}" required>
+          <input name="documentTitle" value="${escapeHtml(title)}" aria-describedby="tree-generator-id-error" required>
+          <span class="form-error" id="tree-generator-id-error" role="alert" hidden></span>
         </label>
         <label class="field">Wappen (Bild-URL)
           <input name="emblem" value="${escapeHtml(family.document.emblem || '')}">
@@ -151,6 +155,19 @@ export function createTreeGeneratorDialog(documentRef = document) {
     footerEl.innerHTML = `
       <button class="button" type="button" data-action="tree-generator-commit-phase-1">Weiter zu Gründerpaar</button>
     `;
+  }
+
+  function showProfileIdError(message = '') {
+    const error = bodyEl.querySelector('#tree-generator-id-error');
+    const titleInput = form.elements.namedItem('documentTitle');
+    error.textContent = message;
+    error.hidden = !message;
+    if (message) {
+      titleInput.setAttribute('aria-invalid', 'true');
+      titleInput.focus();
+    } else {
+      titleInput.removeAttribute('aria-invalid');
+    }
   }
 
   function renderPhaseTwo(family) {
@@ -563,6 +580,7 @@ export function createTreeGeneratorDialog(documentRef = document) {
     open,
     close,
     renderPhase,
+    showProfileIdError,
     revealTimeJumpFields,
     markAutomaticPreviewStale,
     read,

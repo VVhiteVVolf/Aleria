@@ -18,6 +18,12 @@ export function sameFamily(first, second) {
   return JSON.stringify(first) === JSON.stringify(second);
 }
 
+function mayChangeWorldPersonPortrait(event) {
+  const fields = event.details?.changedFields;
+  return event.type !== 'person-updated' || !Array.isArray(fields)
+    || fields.includes('portrait') || fields.includes('worldPersonId');
+}
+
 export function createFamilySyncController({
   store,
   localRepository,
@@ -540,10 +546,13 @@ export function createFamilySyncController({
     const source = event.details?.source || event.type;
     const changedFamily = state.family;
     const counterpartFamily = event.details?.counterpartFamily;
-    const previousFamily = localRepository.loadDraft?.(changedFamily.document.id)?.family || null;
-    const portraitSyncChanges = !REMOTE_SOURCES.has(source)
+    const comparePortraits = !REMOTE_SOURCES.has(source)
       && !NEW_FAMILY_SOURCES.has(source)
       && typeof relatedFamilySource?.listRecords === 'function'
+      && mayChangeWorldPersonPortrait(event);
+    const needsPreviousFamily = comparePortraits || (counterpartFamily && !event.details?.currentBaseFamily);
+    const previousFamily = needsPreviousFamily ? (localRepository.loadDraft?.(changedFamily.document.id)?.family || null) : null;
+    const portraitSyncChanges = comparePortraits
       ? createWorldPersonPortraitSyncChanges({
         previousFamily,
         currentFamily: changedFamily,

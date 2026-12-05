@@ -1,6 +1,9 @@
 import { houseBiographyDefaultFingerprint } from './house-biography-fingerprint.js';
+import { loadPreparedBiographyReplacements } from '../family-registry/prepared-family-registry.js';
 export { houseBiographyDefaultFingerprint } from './house-biography-fingerprint.js';
-import { HOUSE_BIOGRAPHY_DEFAULT_CATALOG } from './house-biography-default-catalog.js?v=20261104-content-lore-v1';
+
+const prepared = typeof document === 'undefined' ? null : await loadPreparedBiographyReplacements();
+const catalog = prepared ? null : (await import('./house-biography-default-catalog.js?v=20261104-content-lore-v1')).HOUSE_BIOGRAPHY_DEFAULT_CATALOG;
 
 const REPLACED_DEFAULTS = Object.freeze({
   // Draig revision 8: full biography, replaced by the requested short overview.
@@ -17,7 +20,7 @@ export function houseBiographyDefaultUpgrade(registered, local) {
   if (!oldBiography || !newBiography) return {};
   const knownDefaults = [
     ...(REPLACED_DEFAULTS[registered.document.id] || []),
-    ...(HOUSE_BIOGRAPHY_DEFAULT_CATALOG[registered.document.id]?.replacedDefaultFingerprints || []),
+    ...(prepared?.[registered.document.id] || catalog?.[registered.document.id]?.replacedDefaultFingerprints || []),
   ];
   return knownDefaults.includes(houseBiographyDefaultFingerprint(oldBiography))
     ? { houseBiographyModule: newBiography }

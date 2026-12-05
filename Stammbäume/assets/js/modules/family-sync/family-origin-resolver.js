@@ -1,4 +1,4 @@
-import { getRegisteredFamily } from '../../data/families.registry.js?v=20261202-gwynthor-v1';
+import { getRegisteredFamily } from '../family-registry/project-registry-source.js';
 
 export function resolveProjectFamilyOrigin(familyId) {
   return getRegisteredFamily(String(familyId || ''))?.family || null;

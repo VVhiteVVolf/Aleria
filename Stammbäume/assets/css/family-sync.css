@@ -1,13 +1,13 @@
 .cloud-sync-status {
   align-items: center;
   border: 1px solid color-mix(in srgb, var(--gold-500) 34%, transparent);
-  border-radius: 999px;
-  color: var(--paper-100);
+  border-radius: 2px;
+  color: var(--ink-650);
   display: inline-flex;
-  font-size: 0.78rem;
+  font: 600 0.74rem/1.35 var(--handbook-ui, sans-serif);
   gap: 0.45rem;
   padding: 0.42rem 0.72rem;
-  white-space: nowrap;
+  max-width: 100%;
 }
 
 .cloud-sync-status::before {
@@ -15,6 +15,7 @@
   border-radius: 50%;
   box-shadow: 0 0 0 3px rgb(163 154 133 / 14%);
   content: '';
+  flex: 0 0 0.5rem;
   height: 0.5rem;
   width: 0.5rem;
 }
@@ -39,7 +40,7 @@
 
 .cloud-deploy-option {
   align-items: center;
-  color: #d7bc8d;
+  color: var(--ink-650);
   cursor: pointer;
   display: inline-flex;
   font-size: 0.72rem;

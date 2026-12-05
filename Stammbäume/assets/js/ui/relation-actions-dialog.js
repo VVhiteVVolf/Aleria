@@ -196,6 +196,14 @@ export function createRelationActionsDialog(
   let context = null;
   const listAvailableFamilyRecords = () => latestLocalFamilySource?.listRecords() || [];
 
+  function loadAvailableFamilyRecord(familyId) {
+    if (!familyId) return null;
+    if (typeof latestLocalFamilySource?.loadById === 'function') {
+      return latestLocalFamilySource.loadById(familyId);
+    }
+    return listAvailableFamilyRecords().find(record => record.id === familyId) || null;
+  }
+
   function personById(personId) {
     return context?.family.persons.find(person => person.id === personId) || null;
   }
@@ -238,6 +246,9 @@ export function createRelationActionsDialog(
   function renderHero(person) {
     const house = context.family.houses.find(item => item.id === person.houseId);
     const life = [person.birth || '????', person.death || (person.status === 'dead' ? '????' : 'lebend')].join(' – ');
+    const partnership = context.family.partnerships.find(item => (
+      item.id === context.partnershipId && item.participantIds.includes(person.id)
+    ));
     hero.innerHTML = `
       <button class="relation-actions-portrait-button" type="button"
         data-action="relation-action" data-relation-action="change-portrait"
@@ -249,6 +260,11 @@ export function createRelationActionsDialog(
         <p class="eyebrow">Beziehung modifizieren</p>
         <h2>${escapeHtml(person.name)}</h2>
         <p class="relation-actions-life">${escapeHtml(person.title || house?.name || 'Ohne Haus')} · ${escapeHtml(life)}</p>
+        ${partnership ? `
+          <p class="relation-actions-life" data-role="selected-partnership">
+            Im Stammbaum gewählt · ${escapeHtml(partnershipTypeLabel(partnership.type))} mit ${escapeHtml(partnerName(partnership, person.id))}
+          </p>
+        ` : ''}
       </div>
     `;
   }
@@ -477,6 +493,26 @@ export function createRelationActionsDialog(
     populateTargetGuardians();
   }
 
+  function renderPartnershipSelect(name, candidates, personId) {
+    const requestedId = context.partnershipId;
+    const selectedId = requestedId
+      ? candidates.find(partnership => partnership.id === requestedId)?.id || ''
+      : candidates.length === 1 ? candidates[0].id : '';
+    const placeholder = requestedId ? 'Andere Verbindung auswählen' : 'Verbindung auswählen';
+    return `
+      <label class="field">Verbindung
+        <select name="${name}" required>
+          ${selectedId ? '' : `<option value="" disabled selected>${placeholder}</option>`}
+          ${candidates.map(partnership => `
+            <option value="${escapeHtml(partnership.id)}"${partnership.id === selectedId ? ' selected' : ''}>
+              ${escapeHtml(partnershipTypeLabel(partnership.type))} mit ${escapeHtml(partnerName(partnership, personId))} · ${escapeHtml(partnershipStatusLabel(partnership.status))}${partnership.start ? ` seit ${escapeHtml(partnership.start)}` : ''}
+            </option>
+          `).join('')}
+        </select>
+      </label>
+    `;
+  }
+
   function renderPartnershipStep(person, action) {
     const available = availability(person);
     const candidates = action === 'upgrade-engagement'
@@ -491,15 +527,7 @@ export function createRelationActionsDialog(
         : 'Welche Verbindung wird gelöst?';
     step.innerHTML = `
       <p class="relation-step-lead">${prompt}</p>
-      <label class="field">Verbindung
-        <select name="partnershipId">
-          ${candidates.map(partnership => `
-            <option value="${escapeHtml(partnership.id)}">
-              ${escapeHtml(partnershipTypeLabel(partnership.type))} mit ${escapeHtml(partnerName(partnership, person.id))} · ${escapeHtml(partnershipStatusLabel(partnership.status))}${partnership.start ? ` seit ${escapeHtml(partnership.start)}` : ''}
-            </option>
-          `).join('')}
-        </select>
-      </label>
+      ${renderPartnershipSelect('partnershipId', candidates, person.id)}
     `;
   }
 
@@ -518,22 +546,21 @@ export function createRelationActionsDialog(
       : available.removable_parentages;
     step.innerHTML = `
       <p class="relation-step-lead">${isPartnership ? 'Welche Verbindung soll vollständig entfernt werden?' : 'Welche Kind-/Elternverknüpfung soll vollständig entfernt werden?'}</p>
-      <label class="field">Eintrag
-        <select name="removalId">
-          ${candidates.map(record => `
-            <option value="${escapeHtml(record.id)}">
-              ${isPartnership
-                ? `${escapeHtml(partnershipTypeLabel(record.type))} mit ${escapeHtml(partnerName(record, person.id))} · ${escapeHtml(partnershipStatusLabel(record.status))}`
-                : escapeHtml(parentageLabel(record, person))}
-            </option>
-          `).join('')}
-        </select>
-      </label>
+      ${isPartnership ? renderPartnershipSelect('removalId', candidates, person.id) : `
+        <label class="field">Eintrag
+          <select name="removalId">
+            ${candidates.map(record => `
+              <option value="${escapeHtml(record.id)}">${escapeHtml(parentageLabel(record, person))}</option>
+            `).join('')}
+          </select>
+        </label>
+      `}
       ${isPartnership ? `
         <label class="relation-step-checkbox">
-          <input type="checkbox" name="removeUnconnectedPartner" checked>
-          Danach vollständig unverbundene, hinzugefügte Partnerkarte ebenfalls entfernen
+          <input type="checkbox" name="removeUnconnectedPartner">
+          Andere Partnerkarten dieser Verbindung ebenfalls entfernen, falls sie danach unverbunden sind
         </label>
+        <p class="relation-step-note" data-role="mirrored-partnership-removal" hidden>Die gespiegelte Verbindung wird in beiden Familienakten entfernt. Dort nicht mehr verbundene Gegenkopien werden nach den Regeln für gespiegelte Verbindungen bereinigt.</p>
       ` : `
         <label class="relation-step-checkbox">
           <input type="checkbox" name="removeUnconnectedChild">
@@ -542,6 +569,20 @@ export function createRelationActionsDialog(
       `}
       <p class="relation-step-note"><strong>Vollständig entfernen</strong> löscht den Eintrag. Für eine historische Trennung bleibt weiterhin „Verbindung lösen“ zuständig. Die Änderung kann unmittelbar über „Rückgängig“ zurückgenommen werden.</p>
     `;
+    if (isPartnership) syncPartnerRemovalOption();
+  }
+
+  function syncPartnerRemovalOption() {
+    const choice = form.elements.namedItem('removalId');
+    const checkbox = form.elements.namedItem('removeUnconnectedPartner');
+    const notice = step.querySelector('[data-role="mirrored-partnership-removal"]');
+    if (!choice || !checkbox || !notice) return;
+    const partnership = context.family.partnerships.find(item => item.id === choice.value);
+    const mirror = partnership?.extensions?.crossFamilyRelationship;
+    const mirrored = Boolean(mirror?.linkId && mirror.counterpartFamilyId);
+    checkbox.checked = false;
+    checkbox.disabled = !partnership || mirrored;
+    notice.hidden = !mirrored;
   }
 
   function renderGuardianshipRemovalStep(person) {
@@ -567,7 +608,7 @@ export function createRelationActionsDialog(
     const familySelect = form.elements.namedItem('registryFamilyId');
     const personSelect = form.elements.namedItem('registryPersonId');
     if (!familySelect || !personSelect) return;
-    const record = listAvailableFamilyRecords().find(item => item.id === familySelect.value);
+    const record = loadAvailableFamilyRecord(familySelect.value);
     const currentPerson = personById(context?.personId);
     personSelect.replaceChildren();
     const candidates = (record?.family.persons || []).filter(person => (
@@ -595,23 +636,20 @@ export function createRelationActionsDialog(
     const familySelect = form.elements.namedItem('targetFamilyId');
     const guardianSelect = form.elements.namedItem('targetGuardianId');
     if (!familySelect || !guardianSelect) return;
-    const record = listAvailableFamilyRecords().find(item => item.id === familySelect.value);
+    const family = loadAvailableFamilyRecord(familySelect.value)?.family;
     guardianSelect.replaceChildren();
-    (record?.family.persons || []).forEach(person => {
+    (family?.persons || []).forEach(person => {
       guardianSelect.add(new Option(`${person.name}${person.title ? ` · ${person.title}` : ''}`, person.id));
     });
     if (!guardianSelect.options.length) guardianSelect.add(new Option('Keine aufnehmende Person in dieser Akte', ''));
     submitButton.disabled = !guardianSelect.value;
-    populateTargetCoGuardians();
+    populateTargetCoGuardians(family);
   }
 
-  function populateTargetCoGuardians() {
-    const familySelect = form.elements.namedItem('targetFamilyId');
+  function populateTargetCoGuardians(family) {
     const guardianSelect = form.elements.namedItem('targetGuardianId');
     const coGuardianSelect = form.elements.namedItem('targetCoGuardianId');
-    if (!familySelect || !guardianSelect || !coGuardianSelect) return;
-    const record = listAvailableFamilyRecords().find(item => item.id === familySelect.value);
-    const family = record?.family;
+    if (!guardianSelect || !coGuardianSelect) return;
     const guardianId = guardianSelect.value;
     coGuardianSelect.replaceChildren(new Option('— Nur die gewählte Person —', ''));
     if (!family || !guardianId) return;
@@ -626,8 +664,8 @@ export function createRelationActionsDialog(
     if (preferred.length === 1) coGuardianSelect.value = preferred[0].value;
   }
 
-  function open(person, family) {
-    context = { family, personId: person.id };
+  function open(person, family, { partnershipId = '' } = {}) {
+    context = { family, personId: person.id, partnershipId };
     form.reset();
     form.elements.namedItem('personId').value = person.id;
     form.elements.namedItem('relationAction').value = '';
@@ -701,7 +739,11 @@ export function createRelationActionsDialog(
     if (event.target.name === 'partnerPersonId') syncWardCoGuardianAvailability();
     if (event.target.name === 'registryFamilyId') populateRegistryPersons();
     if (event.target.name === 'targetFamilyId') populateTargetGuardians();
-    if (event.target.name === 'targetGuardianId') populateTargetCoGuardians();
+    if (event.target.name === 'removalId') syncPartnerRemovalOption();
+    if (event.target.name === 'targetGuardianId') {
+      const familyId = form.elements.namedItem('targetFamilyId')?.value;
+      populateTargetCoGuardians(loadAvailableFamilyRecord(familyId)?.family);
+    }
   });
 
   return Object.freeze({

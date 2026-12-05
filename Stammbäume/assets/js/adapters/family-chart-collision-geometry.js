@@ -36,15 +36,24 @@ export function rectanglesOverlap(first, second, padding = 8) {
   );
 }
 
-export function shiftedCollisionCount(movingNodes, stationaryNodes, axis, delta) {
+function countShiftedCardCollisions(movingNodes, obstacles, axis, delta) {
   let collisions = 0;
   movingNodes.forEach(movingNode => {
     const movingRectangle = cardRectangle(movingNode, axis, delta);
-    stationaryNodes.forEach(stationaryNode => {
-      if (rectanglesOverlap(movingRectangle, cardRectangle(stationaryNode))) collisions += 1;
-    });
+    if (!movingRectangle) return;
+    for (const obstacle of obstacles) {
+      if (rectanglesOverlap(movingRectangle, obstacle)) collisions += 1;
+    }
   });
   return collisions;
+}
+
+function collectStationaryCardRectangles(nodes) {
+  return Array.from(nodes, node => cardRectangle(node)).filter(Boolean);
+}
+
+export function shiftedCollisionCount(movingNodes, stationaryNodes, axis, delta) {
+  return countShiftedCardCollisions(movingNodes, collectStationaryCardRectangles(stationaryNodes), axis, delta);
 }
 
 export function cardStepForAxis(axis) {
@@ -89,7 +98,8 @@ export function findCollisionFreeGroupShift(
   const movable = [...new Set((movingNodes || []).filter(Boolean))];
   const stationary = [...new Set((stationaryNodes || []).filter(Boolean))];
   if (!movable.length || !stationary.length) return null;
-  if (shiftedCollisionCount(movable, stationary, axis, 0) === 0) return 0;
+  const obstacles = collectStationaryCardRectangles(stationary);
+  if (countShiftedCardCollisions(movable, obstacles, axis, 0) === 0) return 0;
 
   const movingCoordinates = movable
     .map(node => Number(node?.[axis]))
@@ -110,12 +120,12 @@ export function findCollisionFreeGroupShift(
 
   for (let slot = 1; slot <= maximumSlots; slot += 1) {
     const preferredDelta = direction * step * slot;
-    if (shiftedCollisionCount(movable, stationary, axis, preferredDelta) === 0) {
+    if (countShiftedCardCollisions(movable, obstacles, axis, preferredDelta) === 0) {
       return preferredDelta;
     }
     if (allowOpposite) {
       const oppositeDelta = -preferredDelta;
-      if (shiftedCollisionCount(movable, stationary, axis, oppositeDelta) === 0) {
+      if (countShiftedCardCollisions(movable, obstacles, axis, oppositeDelta) === 0) {
         return oppositeDelta;
       }
     }

@@ -25,14 +25,34 @@ import { createFamilyChartSession, toFamilyChartData } from '../assets/js/adapte
 import { loadWorkspaceScript } from '../assets/js/services/workspace-script-loader.js';
 import { exportChartAsPng } from '../assets/js/services/chart-png-export.js';
 
-test('PNG-Export gestaltet nur die Kopie und verwendet den Familiennamen als Überschrift', async () => {
-  const element = { getBoundingClientRect: () => ({ width: 900, height: 600 }) };
+test('PNG-Export lädt zurückgestellte Bilder nur in der Kopie und wartet auf sie', async () => {
+  const liveImage = { dataset: { chartImageSource: 'portrait.webp' } };
+  const element = { images: [liveImage], getBoundingClientRect: () => ({ width: 900, height: 600 }) };
   const heading = { textContent: 'Stammbaum bearbeiten' };
+  const links = { style: { transform: 'matrix(0.9, 0, 0, 0.9, 400, 200)' } };
+  const cards = { style: { transform: 'translate(50px, 30px) scale(0.2)' } };
+  let finishPortrait;
+  const portrait = {
+    dataset: { ...liveImage.dataset },
+    decode() {
+      assert.equal(this.src, 'portrait.webp');
+      return new Promise(resolve => { finishPortrait = resolve; });
+    }
+  };
+  const missingImage = {
+    dataset: { chartImageSource: 'fehlendes-wappen.webp' },
+    decode() { return Promise.reject(new Error('Bild nicht erreichbar')); }
+  };
   const clonedPanel = {
     classList: new Set(),
     querySelector(selector) {
-      assert.equal(selector, '#chart-heading');
-      return heading;
+      return new Map([
+        ['#chart-heading', heading], ['svg.main_svg .view', links], ['#htmlSvg .cards_view', cards]
+      ]).get(selector);
+    },
+    querySelectorAll(selector) {
+      assert.equal(selector, '[data-chart-image-source]');
+      return [portrait, missingImage];
     }
   };
   let downloadedFile;
@@ -48,12 +68,24 @@ test('PNG-Export gestaltet nur die Kopie und verwendet den Familiennamen als Üb
     title: 'Haus Clawdd',
     documentRef,
     runtime: {
-      html2canvas(target, options) {
+      async html2canvas(target, options) {
         assert.equal(target, element);
         assert.equal(options.scale, 4);
-        options.onclone({}, clonedPanel);
+        assert.equal(options.imageTimeout, 20000);
+        let cloneReady = false;
+        const clone = options.onclone({}, clonedPanel).then(() => { cloneReady = true; });
+        await Promise.resolve();
+        assert.equal(cloneReady, false);
+        assert.equal(portrait.src, 'portrait.webp');
+        assert.deepEqual(portrait.dataset, {});
+        assert.equal(missingImage.src, 'fehlendes-wappen.webp');
+        assert.deepEqual(liveImage, { dataset: { chartImageSource: 'portrait.webp' } });
+        finishPortrait();
+        await clone;
+        assert.equal(cloneReady, true);
         assert.equal(clonedPanel.classList.has('is-exporting-png'), true);
         assert.equal(heading.textContent, 'Haus Clawdd');
+        assert.equal(links.style.transform, cards.style.transform);
         return {
           width: 3600,
           height: 2400,
@@ -246,21 +278,40 @@ test('Öffentliche Karten behalten Porträtfläche und Wappenlink bei verzögert
 });
 
 test('Kartenbilder laden bei lesbarer Kartenansicht und sichtbarer Bildfläche', () => {
-  const visible = { dataset: { chartImageSource: 'visible.webp' } };
-  const outside = { dataset: { chartImageSource: 'outside.webp' } };
+  const visible = {
+    dataset: { chartImageSource: 'visible.webp' },
+    getBoundingClientRect: () => ({ left: 40, right: 80, top: 20, bottom: 60 })
+  };
+  let outsideLeft = 240;
+  const outside = {
+    dataset: { chartImageSource: 'outside.webp' },
+    getBoundingClientRect: () => ({ left: outsideLeft, right: outsideLeft + 40, top: 20, bottom: 60 })
+  };
   const images = [visible, outside];
   const observed = new Set();
+  const frames = new Map();
   let scale = 1;
+  let visibleCardWidth = 12;
   let onZoomEnd;
   let deliverIntersections;
   const canvas = { __zoomObj: { on: (event, listener) => { onZoomEnd = listener; } } };
   const container = {
-    querySelector: () => canvas,
+    querySelector: selector => selector === '#f3Canvas' ? canvas : {
+      getBoundingClientRect: () => ({ width: visibleCardWidth })
+    },
     querySelectorAll: () => images.filter(image => image.dataset.chartImageSource),
-    contains: image => images.includes(image)
+    contains: image => images.includes(image),
+    getBoundingClientRect: () => ({ left: 0, right: 200, top: 0, bottom: 100 })
   };
   const runtime = {
     d3: { zoomTransform: () => ({ k: scale }) },
+    performance: { now: () => 0 },
+    requestAnimationFrame(callback) {
+      const handle = frames.size + 1;
+      frames.set(handle, callback);
+      return handle;
+    },
+    cancelAnimationFrame(handle) { frames.delete(handle); },
     IntersectionObserver: class {
       constructor(callback) { deliverIntersections = callback; }
       observe(image) { observed.add(image); }
@@ -278,19 +329,31 @@ test('Kartenbilder laden bei lesbarer Kartenansicht und sichtbarer Bildfläche',
   scale = 0.8;
   onZoomEnd();
   assert.equal(observed.size, 2);
+  deliverIntersections(images.map(target => ({ target, isIntersecting: true })));
+  assert.equal(visible.src, undefined, 'an intersection from the still tiny rendered overview must not load');
+  assert.equal(outside.src, undefined);
+  assert.equal(frames.size, 1);
+
+  visibleCardWidth = 256;
+  const [waitId, retry] = [...frames][0];
+  frames.delete(waitId);
+  retry(120);
   deliverIntersections([
     { target: visible, isIntersecting: true },
-    { target: outside, isIntersecting: false }
+    { target: outside, isIntersecting: true }
   ]);
   assert.equal(visible.src, 'visible.webp');
   assert.equal(visible.dataset.chartImageSource, undefined);
   assert.equal(outside.src, undefined);
   assert.deepEqual([...observed], [outside]);
 
-  scale = 0.08;
-  deliverIntersections([{ target: outside, isIntersecting: true }]);
+  outsideLeft = 190;
   onZoomEnd();
-  assert.equal(outside.src, undefined);
+  deliverIntersections([{ target: outside, isIntersecting: true }]);
+  assert.equal(outside.src, 'outside.webp');
+
+  scale = 0.08;
+  onZoomEnd();
   assert.equal(observed.size, 0);
   loader.destroy();
   assert.equal(onZoomEnd, null);

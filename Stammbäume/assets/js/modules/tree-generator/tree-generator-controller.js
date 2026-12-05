@@ -60,6 +60,7 @@ export function createTreeGeneratorController({
   notify = () => {},
   relationActionsDialog,
   cadetDialog,
+  isProfileIdAvailable = () => true,
   focusPerson = () => {}
 }) {
   const dialog = createTreeGeneratorDialog(documentRef);
@@ -202,6 +203,10 @@ export function createTreeGeneratorController({
     const values = dialog.read('phase-1');
     if (!values.documentTitle) throw new Error('Bitte einen Hausnamen eintragen.');
     const draft = createFamilyProfileDraft(values);
+    if (!isProfileIdAvailable(draft.document.id)) {
+      dialog.showProfileIdError('Die Familien-ID zu diesem Hausnamen ist bereits vergeben oder reserviert. Bitte einen anderen Hausnamen wählen.');
+      return;
+    }
     store.replaceFamily(draft, { source: 'tree-generator-phase-1' });
     renderCurrent();
     notify('Hausstammdaten übernommen.');

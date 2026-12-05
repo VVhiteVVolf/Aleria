@@ -1,6 +1,7 @@
 import { getPersonBiographyModule } from '../modules/person-biography/person-biography-model.js';
 
 const EXCERPT_MAX_LENGTH = 160;
+const EXCERPT_ENTITIES = Object.freeze({ amp: '&', nbsp: ' ', quot: '"', apos: "'", '#39': "'" });
 
 function truncate(text, maxLength) {
   const trimmed = String(text || '').trim();
@@ -8,8 +9,19 @@ function truncate(text, maxLength) {
   return `${trimmed.slice(0, maxLength - 1).trimEnd()}…`;
 }
 
+function visibleExcerptText(value) {
+  return String(value || '')
+    .replace(/<\/?p\s*>|<br\s*\/?\s*>/gi, ' ')
+    .replace(/<\/?(?:strong|em|b|i)\s*>/gi, '')
+    // Unknown tags may wrap hidden or interactive content. End the preview there.
+    .split(/<(?:[!?]|\/?[a-z])/i, 1)[0]
+    .replace(/&(amp|nbsp|quot|apos|#39);/g, (_, entity) => EXCERPT_ENTITIES[entity])
+    .replace(/\s+/gu, ' ')
+    .trim();
+}
+
 function excerptFrom(biographyModule) {
-  const text = biographyModule.biography.biographyText || biographyModule.quote || '';
+  const text = visibleExcerptText(biographyModule.biography.biographyText) || visibleExcerptText(biographyModule.quote);
   return truncate(text, EXCERPT_MAX_LENGTH);
 }
 

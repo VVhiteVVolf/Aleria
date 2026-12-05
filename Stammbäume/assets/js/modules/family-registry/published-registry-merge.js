@@ -1,4 +1,5 @@
 import { normalizeFamilyViewLink } from '../../services/family-links.js';
+import { getRegistryRecordMetadata } from './registry-record-metadata.js';
 
 const HOUSE_KIND_PREFIX = /^(?:haus|house|clan|sept)-+/;
 
@@ -67,20 +68,20 @@ function mergeHouseProfiles(projectProfile = {}, publishedProfile = {}) {
 }
 
 function reviewedRegistryFields(projectRecord, publishedRecord) {
-  const extensions = projectRecord?.family?.extensions || {};
-  const revisions = extensions.registryManagedHouseProfileFieldRevisions || {};
+  const metadata = getRegistryRecordMetadata(projectRecord);
+  const revisions = metadata.managedProfileFieldRevisions || {};
   const publishedRevision = Math.max(0, Number(publishedRecord.sourceRevision || 0));
-  const source = projectRecord?.family?.document?.houseProfile || projectRecord?.houseProfile || {};
-  const profile = Object.fromEntries((extensions.registryManagedHouseProfileFields || [])
+  const source = metadata.houseProfile || projectRecord?.houseProfile || {};
+  const profile = Object.fromEntries((metadata.managedProfileFields || [])
     .filter(field => Number(revisions[field] || 0) > publishedRevision && Object.hasOwn(source, field))
     .map(field => [field, source[field]]));
-  const ownsPath = extensions.registryManagedRecordFields?.includes('folderPath')
+  const ownsPath = metadata.managedRecordFields?.includes('folderPath')
     && Number(revisions.folderPath || 0) > publishedRevision;
-  const projectEmblem = projectRecord?.family?.document?.emblem;
-  const previousEmblems = extensions.registryManagedDocumentFieldPreviousValues?.emblem;
+  const projectEmblem = metadata.emblem;
+  const previousEmblems = metadata.previousEmblems;
   const ownsEmblem = projectEmblem
-    && extensions.registryManagedDocumentFields?.includes('emblem')
-    && Number(extensions.registryManagedDocumentFieldRevisions?.emblem || 0) > publishedRevision
+    && metadata.managedDocumentFields?.includes('emblem')
+    && Number(metadata.managedDocumentFieldRevisions?.emblem || 0) > publishedRevision
     && Array.isArray(previousEmblems)
     && previousEmblems.includes(publishedRecord.emblem);
   return {

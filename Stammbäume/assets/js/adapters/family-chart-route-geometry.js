@@ -19,27 +19,38 @@ function cardRectangle(point, clearance = 0) {
   };
 }
 
-function rangesOverlap(firstStart, firstEnd, secondStart, secondEnd) {
-  const firstMinimum = Math.min(firstStart, firstEnd);
-  const firstMaximum = Math.max(firstStart, firstEnd);
-  const secondMinimum = Math.min(secondStart, secondEnd);
-  const secondMaximum = Math.max(secondStart, secondEnd);
-  return firstMaximum > secondMinimum && secondMaximum > firstMinimum;
+function collectRouteObstacles(cardPositions, excludedCardIds, clearance) {
+  const excludedIds = new Set(excludedCardIds || []);
+  return [...(cardPositions || new Map()).entries()]
+    .filter(([cardId, point]) => !excludedIds.has(cardId) && finitePoint(point))
+    .map(([cardId, point]) => ({ cardId, rectangle: cardRectangle(point, clearance) }));
 }
 
-function segmentIntersectsRectangle(first, second, rectangle) {
-  if (!finitePoint(first) || !finitePoint(second)) return false;
-  if (Math.abs(Number(first.x) - Number(second.x)) < 0.001) {
-    return Number(first.x) > rectangle.left
-      && Number(first.x) < rectangle.right
-      && rangesOverlap(first.y, second.y, rectangle.top, rectangle.bottom);
-  }
-  if (Math.abs(Number(first.y) - Number(second.y)) < 0.001) {
-    return Number(first.y) > rectangle.top
-      && Number(first.y) < rectangle.bottom
-      && rangesOverlap(first.x, second.x, rectangle.left, rectangle.right);
-  }
-  return false;
+function findRouteCardIntersections(routes, obstacles) {
+  const hitIds = new Set();
+  (routes || []).forEach(route => {
+    for (let index = 1; index < (route || []).length; index += 1) {
+      const first = route[index - 1];
+      const second = route[index];
+      const firstX = Number(first?.x), firstY = Number(first?.y);
+      const secondX = Number(second?.x), secondY = Number(second?.y);
+      if (!Number.isFinite(firstX) || !Number.isFinite(firstY)
+        || !Number.isFinite(secondX) || !Number.isFinite(secondY)) continue;
+      const vertical = Math.abs(firstX - secondX) < 0.001;
+      if (!vertical && Math.abs(firstY - secondY) >= 0.001) continue;
+      const coordinate = vertical ? firstX : firstY;
+      const minimum = vertical ? Math.min(firstY, secondY) : Math.min(firstX, secondX);
+      const maximum = vertical ? Math.max(firstY, secondY) : Math.max(firstX, secondX);
+      for (const { cardId, rectangle } of obstacles) {
+        const { left, right, top, bottom } = rectangle;
+        const intersects = vertical
+          ? coordinate > left && coordinate < right && maximum > top && bottom > minimum
+          : coordinate > top && coordinate < bottom && maximum > left && right > minimum;
+        if (intersects) hitIds.add(cardId);
+      }
+    }
+  });
+  return Object.freeze([...hitIds]);
 }
 
 export function countOrthogonalRouteCardIntersections(
@@ -48,25 +59,7 @@ export function countOrthogonalRouteCardIntersections(
   excludedCardIds = [],
   clearance = DEFAULT_ROUTE_CLEARANCE
 ) {
-  const excludedIds = new Set(excludedCardIds || []);
-  const obstacles = [...(cardPositions || new Map()).entries()]
-    .filter(([cardId, point]) => !excludedIds.has(cardId) && finitePoint(point))
-    .map(([cardId, point]) => ({ cardId, rectangle: cardRectangle(point, clearance) }));
-  const hitIds = new Set();
-
-  (routes || []).forEach(route => {
-    for (let index = 1; index < (route || []).length; index += 1) {
-      const first = route[index - 1];
-      const second = route[index];
-      obstacles.forEach(obstacle => {
-        if (segmentIntersectsRectangle(first, second, obstacle.rectangle)) {
-          hitIds.add(obstacle.cardId);
-        }
-      });
-    }
-  });
-
-  return Object.freeze([...hitIds]);
+  return findRouteCardIntersections(routes, collectRouteObstacles(cardPositions, excludedCardIds, clearance));
 }
 
 function candidateRailCoordinates({
@@ -137,14 +130,10 @@ export function selectCollisionAwareRail({
     avoidRailCoordinates,
     parentHalfSize
   });
+  const obstacles = collectRouteObstacles(cardPositions, relatedCardIds, clearance);
   const evaluated = candidates.map(railCoordinate => {
     const routes = buildRoutes(railCoordinate);
-    const hitCardIds = countOrthogonalRouteCardIntersections(
-      routes,
-      cardPositions,
-      relatedCardIds,
-      clearance
-    );
+    const hitCardIds = findRouteCardIntersections(routes, obstacles);
     const nearbyRails = avoidRailCoordinates.filter(coordinate => Math.abs(railCoordinate - coordinate) < clearance - 0.001).length;
     return { railCoordinate, routes, hitCardIds, nearbyRails };
   });
@@ -172,7 +161,8 @@ function orthogonalRouteLength(route) {
 
 /** A bounded local escape when a vertical stem, rather than its rail, is blocked. */
 export function selectCollisionAwareParentageDetour({ first, second, route, cardPositions, relatedCardIds, orientation = 'vertical', clearance = DEFAULT_ROUTE_CLEARANCE }) {
-  if (!countOrthogonalRouteCardIntersections([route], cardPositions, relatedCardIds, clearance).length) return route;
+  const obstacles = collectRouteObstacles(cardPositions, relatedCardIds, clearance);
+  if (!findRouteCardIntersections([route], obstacles).length) return route;
   const generation = orientation === 'horizontal' ? 'x' : 'y';
   const cross = generation === 'x' ? 'y' : 'x';
   const generationHalfSize = generation === 'x' ? FAMILY_CHART_CARD_LAYOUT.width / 2 : FAMILY_CHART_CARD_LAYOUT.height / 2;
@@ -197,7 +187,7 @@ export function selectCollisionAwareParentageDetour({ first, second, route, card
   ])];
   return candidates.map(candidate => ({
     route: candidate,
-    hits: countOrthogonalRouteCardIntersections([candidate], cardPositions, relatedCardIds, clearance).length,
+    hits: findRouteCardIntersections([candidate], obstacles).length,
     length: orthogonalRouteLength(candidate)
   })).sort((a, b) => a.hits - b.hits || a.length - b.length)[0].route;
 }
@@ -237,6 +227,7 @@ export function selectCollisionAwarePartnershipRoute({
   const laneCandidates = preferredSide === 'before'
     ? [['before', beforeLane], ['after', afterLane]]
     : [['after', afterLane], ['before', beforeLane]];
+  const obstacles = collectRouteObstacles(cardPositions, relatedCardIds, clearance);
   const candidates = [
     ...(directRoute.length >= 2 ? [{ kind: 'direct', route: directRoute, preference: 0 }] : []),
     ...laneCandidates.map(([kind, coordinate], index) => ({
@@ -246,12 +237,7 @@ export function selectCollisionAwarePartnershipRoute({
     }))
   ].map(candidate => ({
     ...candidate,
-    hitCardIds: countOrthogonalRouteCardIntersections(
-      [candidate.route],
-      cardPositions,
-      relatedCardIds,
-      clearance
-    ),
+    hitCardIds: findRouteCardIntersections([candidate.route], obstacles),
     length: orthogonalRouteLength(candidate.route)
   }));
 

@@ -14,9 +14,25 @@ function readJson(storage, key, fallback) {
   }
 }
 
+function readDraftStorage(storage) {
+  try {
+    return storage?.getItem(DRAFTS_STORAGE_KEY) || '';
+  } catch {
+    return '';
+  }
+}
+
+function parseDraftStorage(contents) {
+  try {
+    const value = contents ? JSON.parse(contents) : null;
+    return value && typeof value === 'object' && !Array.isArray(value) ? value : {};
+  } catch {
+    return {};
+  }
+}
+
 function readDrafts(storage) {
-  const value = readJson(storage, DRAFTS_STORAGE_KEY, {});
-  return value && typeof value === 'object' && !Array.isArray(value) ? value : {};
+  return parseDraftStorage(readDraftStorage(storage));
 }
 
 function writeDrafts(storage, drafts) {
@@ -75,23 +91,36 @@ function createLegacyDraft(family) {
 }
 
 export function createLocalFamilyRepository(storage = globalThis.localStorage) {
-  function loadDraft(familyId) {
-    const stored = normalizeDraft(readDrafts(storage)[familyId], familyId);
+  function resolveDraft(familyId, drafts) {
+    const stored = normalizeDraft(drafts[familyId], familyId);
     if (stored) return stored;
     const legacyFamily = loadPersistedFamily(storage);
     if (legacyFamily?.document?.id !== familyId) return null;
     return createLegacyDraft(legacyFamily);
   }
 
+  function loadDraft(familyId) {
+    return resolveDraft(familyId, readDrafts(storage));
+  }
+
   function persistDraft(family, options = {}, setAsCurrent = false) {
     const familyId = family?.document?.id;
     if (!familyId) return false;
-    const existing = loadDraft(familyId);
+    const initialContents = readDraftStorage(storage);
+    let drafts = parseDraftStorage(initialContents);
+    let existing = resolveDraft(familyId, drafts);
+    const explicitBase = options.baseFamily ? assertValidFamily(options.baseFamily).family : null;
+    // Keep an update from another tab that arrived while validating this draft.
+    const latestContents = readDraftStorage(storage);
+    if (latestContents !== initialContents) {
+      drafts = parseDraftStorage(latestContents);
+      existing = resolveDraft(familyId, drafts);
+    }
     const record = {
       family,
       baseFamily: options.baseFamily === undefined
         ? (existing?.baseFamily || null)
-        : (options.baseFamily ? assertValidFamily(options.baseFamily).family : null),
+        : explicitBase,
       baseRevision: Math.max(0, Number(options.baseRevision ?? existing?.baseRevision ?? 0)),
       dirty: options.dirty === undefined ? (existing?.dirty === true) : options.dirty === true,
       cloudFamilyId: options.cloudFamilyId === undefined
@@ -105,7 +134,6 @@ export function createLocalFamilyRepository(storage = globalThis.localStorage) {
         : [...new Set((options.relatedFamilyIds || []).map(String).filter(id => id && id !== familyId))],
       updatedAt: new Date().toISOString()
     };
-    const drafts = readDrafts(storage);
     drafts[familyId] = record;
     const draftSaved = writeDrafts(storage, drafts);
     const legacySaved = setAsCurrent ? persistFamily(family, storage) : true;

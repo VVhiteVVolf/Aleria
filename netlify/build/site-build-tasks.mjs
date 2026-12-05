@@ -1045,7 +1045,7 @@ export const SITE_BUILD_TASKS = [
       'AleriaAlmanach/modules/character-health/', 'AleriaAlmanach/modules/biography/',
       'Kontinente/modules/goldmund/goldmund-context.mjs',
       'Stammbäume/vendor/', 'Stammbäume/tests/', 'Stammbäume/tools/',
-      'Stammbäume/Stammbaum.html', 'Stammbäume/index.html',
+      'Stammbäume/Stammbaum.html', 'Stammbäume/index.html', 'Stammbäume/register.html',
       'Stammbäume/package.json', 'Stammbäume/package-lock.json', 'Familien Häuser und Clans/',
       'AleriaAlmanach/package.json', 'AleriaAlmanach/modules/krumme-kanne/krumme-kanne-roster.mjs',
       'AleriaAlmanach/modules/gofrann-schmiede/', 'AleriaAlmanach/modules/letzte-rast/',

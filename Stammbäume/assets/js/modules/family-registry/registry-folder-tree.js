@@ -1,4 +1,5 @@
 import { createHouseProfileFromFolderPath } from '../../domain/house-profile.js';
+import { getRegistryRecordMetadata } from './registry-record-metadata.js';
 
 const FOLDER_ICON_LEVELS = Object.freeze(['kingdom', 'county', 'barony', 'seat']);
 
@@ -18,14 +19,14 @@ function ensureFolderPath(root, path, iconAtLevel = () => '') {
 }
 
 export function getRegistryRecordHouseProfile(record) {
+  const metadata = getRegistryRecordMetadata(record);
   return createHouseProfileFromFolderPath(record.folderPath, {
-    ...(record.houseProfile || record.family?.document.houseProfile),
-    rankId: record.rankId || record.family?.document.houseProfile?.rankId || record.houseProfile?.rankId
+    ...(record.houseProfile || metadata.houseProfile),
+    rankId: record.rankId || metadata.rankId || record.houseProfile?.rankId
   });
 }
 
-function iconForPathLevel(record, levelIndex) {
-  const profile = getRegistryRecordHouseProfile(record);
+function iconForPathLevel(profile, levelIndex) {
   const explicitFolderIcon = profile.folderIcons?.[levelIndex] || '';
   if (explicitFolderIcon) return explicitFolderIcon;
   return profile.regionEmblems[FOLDER_ICON_LEVELS[levelIndex]] || '';
@@ -74,7 +75,8 @@ export function buildRegistryFolderTree(records, folderDefinitions = []) {
       const path = placementRecord.folderPath?.length
         ? placementRecord.folderPath
         : ['Nicht einsortiert'];
-      const node = ensureFolderPath(root, path, levelIndex => iconForPathLevel(placementRecord, levelIndex));
+      const profile = getRegistryRecordHouseProfile(placementRecord);
+      const node = ensureFolderPath(root, path, levelIndex => iconForPathLevel(profile, levelIndex));
       node.records.push(placementRecord);
     });
   });

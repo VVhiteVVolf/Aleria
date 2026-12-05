@@ -57,24 +57,22 @@
   html:not([data-family-embed]) #family-app[data-workspace-mode="view"] .app-header {
     grid-template-columns: minmax(0, 1fr);
     gap: 0.65rem;
-    padding-block: 0.65rem;
+    padding-block: 0.8rem;
+  }
+
+  .workspace-navigation {
+    position: relative;
   }
 
   #family-app[data-workspace-mode="view"] .workspace-navigation {
-    position: relative;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(4rem, 1fr));
     gap: 0.28rem;
   }
 
   #family-app[data-workspace-mode="view"] .workspace-navigation .button {
-    width: 100%;
-    padding-inline: 0.2rem;
-    font-size: 0.65rem;
-    letter-spacing: 0.025em;
+    padding-inline: 0.7rem;
   }
 
-  #family-app[data-workspace-mode="view"] .header-house-details {
+  .header-house-details {
     position: static;
   }
 
@@ -87,7 +85,7 @@
     margin-left: 0;
   }
 
-  #family-app[data-workspace-mode="view"] .header-house-details__panel {
+  .header-house-details__panel {
     right: 0;
     left: 0;
     width: auto;
@@ -133,8 +131,8 @@
   }
 
   .legend {
-    align-items: flex-start;
-    flex-direction: column;
+    /* The chart's Linienhilfe presents the same role colors on small screens. */
+    display: none;
   }
 
   .chart-panel {
@@ -194,6 +192,7 @@
 
   .toolbar,
   .legend,
+  .handbook-masthead,
   .inspector,
   .app-footer {
     display: none;

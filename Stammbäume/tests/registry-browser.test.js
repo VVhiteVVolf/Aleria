@@ -1,5 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { collectProjectFamilyPayloads } from '../tools/build-project-family-payloads.mjs';
 import { createRegistryBrowserIndex, groupRegistryFamilies, registryPathKey, resolveRegistryLocation, searchRegistry } from '../assets/js/modules/family-registry/registry-browser-model.js';
 import { renderRegistryContent, renderRegistryNavigation } from '../assets/js/modules/family-registry/registry-browser-view.js';
 import { FAMILY_REGISTRY } from '../assets/js/data/families.registry.js';
@@ -7,13 +9,16 @@ import { FAMILY_REGISTRY_FOLDERS } from '../assets/js/data/family-registry-folde
 import { listFamilyRecords, loadFamilyById } from '../assets/js/services/family-library.js';
 import { buildProjectFamilyNavigationIndex, createLocalFamilyLinkResolver } from '../assets/js/modules/family-registry/family-navigation.js';
 import { createProjectFamilyLinkResolver } from '../assets/js/modules/family-registry/project-family-payload.js';
+import { loadProjectBrowsingCatalog, loadProjectLandingFacts } from '../assets/js/modules/family-registry/project-browsing-catalog.js';
 import { createLatestLocalFamilySource } from '../assets/js/modules/family-sync/latest-local-family-source.js';
 import { createLocalFamilyRepository } from '../assets/js/modules/family-sync/local-family-repository.js';
-import { DRAFTS_STORAGE_KEY, persistFamily, saveFamilyRecord } from '../assets/js/services/family-persistence.js';
+import { DRAFTS_STORAGE_KEY, hasLocalFamilyWork, persistFamily, saveFamilyRecord } from '../assets/js/services/family-persistence.js';
 import { resolveRegisteredFamilyUpgrade } from '../assets/js/services/family-registry-upgrade.js';
 import { mergePublishedRegistryRecords } from '../assets/js/modules/family-registry/published-registry-merge.js';
 import { normalizeFamily } from '../assets/js/domain/family-schema.js';
 import { getHouseRank, getHouseRankIcon, listHouseRanks } from '../assets/js/domain/house-profile.js';
+import { collectBiographyPreviews } from '../assets/js/services/dashboard-bio-preview.js';
+import { collectGlobalFacts, collectHouseFacts } from '../assets/js/services/dashboard-facts.js';
 
 const record = (id, path, extra = {}) => ({ id, title: `Haus ${id}`, folderPath: path, rankId: 'commoner', ...extra });
 const records = [
@@ -29,6 +34,154 @@ const gwynthorPath = ['Cenyr', 'Celtigerns Wacht', 'Llamreis Ankunft', 'Gwynthor
 const legacyGwynthorPath = [...gwynthorPath.slice(0, -1), 'Bannkreis Gwynthor'];
 const formerValerusPath = [...gwynthorPath.slice(0, -1), 'Bürgerliche', 'Gwynthor'];
 const registeredFamily = id => FAMILY_REGISTRY.find(record => record.id === id);
+const publishedRegistry = new URL('../assets/data/published-families/registry.json', import.meta.url);
+let browsingPayloads;
+
+async function getBrowsingPayloads() {
+  browsingPayloads ||= collectProjectFamilyPayloads().then(files => new Map(files.map(file => [file.file.split('/').at(-1), file.contents])));
+  return browsingPayloads;
+}
+
+test('compact public listing preserves registry output and publication overrides', async () => {
+  const files = await getBrowsingPayloads();
+  const listing = JSON.parse(files.get('listing.json'));
+  const projectRecords = listFamilyRecords(null);
+  const published = JSON.parse(await readFile(publishedRegistry, 'utf8')).families;
+  const full = createRegistryBrowserIndex(mergePublishedRegistryRecords(projectRecords, published), FAMILY_REGISTRY_FOLDERS);
+  const compact = createRegistryBrowserIndex(mergePublishedRegistryRecords(listing.records, published), listing.folderDefinitions);
+
+  assert.equal(listing.records.length, projectRecords.length);
+  assert.deepEqual(listing.registeredIds, FAMILY_REGISTRY.map(record => record.id));
+  assert.ok(listing.records.every(record => !record.family));
+  assert.equal(compact.root.totalCount, full.root.totalCount);
+  assert.deepEqual([...compact.nodes.keys()], [...full.nodes.keys()]);
+  for (const [path, query] of [
+    [[], ''], [gwynthorPath, ''], [['Cenyr', 'Celtigerns Wacht', 'Herrschaft der Gafyr', 'Gwaulwyn'], ''],
+    [[], 'bwach'], [[], 'clawdd'], [[], 'craigddu'], [[], 'Llamreis']
+  ]) {
+    assert.deepEqual(renderRegistryContent(compact, resolveRegistryLocation(compact, path), query),
+      renderRegistryContent(full, resolveRegistryLocation(full, path), query));
+  }
+});
+
+test('landing packaging retains the fact pool and biography previews with one small fact request', async () => {
+  const files = await getBrowsingPayloads();
+  const landing = JSON.parse(files.get('landing.json'));
+  const projectRecords = listFamilyRecords(null);
+  const factFiles = Array.from({ length: landing.factFiles }, (_, index) => JSON.parse(files.get(`landing-facts-${index}.json`)));
+  const sortedFacts = facts => facts.map(fact => JSON.stringify(fact)).sort();
+
+  assert.equal(landing.houses.length, projectRecords.filter(record => record.family.persons.length > 0).length);
+  assert.deepEqual(landing.biographies, collectBiographyPreviews(projectRecords).map(({ quote, quoteBy, ...preview }) => preview));
+  assert.deepEqual(sortedFacts(factFiles.flat()), sortedFacts(projectRecords.flatMap(collectHouseFacts).concat(collectGlobalFacts(projectRecords))));
+  assert.ok(factFiles.every(facts => facts.length <= 250));
+
+  const requests = [];
+  const fetchRef = async url => {
+    requests.push(url);
+    return { ok: true, json: async () => JSON.parse(files.get(url.split('/').at(-1))) };
+  };
+  assert.deepEqual(await loadProjectBrowsingCatalog('landing', { storage: null, fetchRef }), landing);
+  assert.deepEqual(await loadProjectLandingFacts(0, fetchRef), factFiles[0]);
+  assert.deepEqual(requests, ['assets/data/project-families/v1/landing.json', 'assets/data/project-families/v1/landing-facts-0.json']);
+});
+
+test('biography previews keep readable formatting and stop before unknown markup', () => {
+  const person = (id, biographyText, quote = '') => ({
+    id, name: id, extensions: { biographyModule: { quote, biography: { biographyText } } }
+  });
+  const previews = collectBiographyPreviews([{
+    id: 'preview-fixture', title: 'Prüfakte', family: { persons: [
+      person('preview-formatted', '<p><strong>Mara</strong> &amp; Avin.</p><p><em>Zweiter Absatz</em>.</p><span hidden>Verborgen.</span>'),
+      person('preview-hidden', '<p><span hidden>Nicht in der Vorschau</span></p>', 'Öffentliches Zitat.'),
+      person('preview-plain', 'Freitext mit 2 < 4.')
+    ] }
+  }]);
+
+  assert.deepEqual(previews.map(preview => preview.excerpt), ['Mara & Avin. Zweiter Absatz.', 'Öffentliches Zitat.', 'Freitext mit 2 < 4.']);
+});
+
+test('old deployments can still use the full registry with locally saved records', async () => {
+  const records = new Map();
+  const storage = { getItem: key => records.get(key), setItem: (key, value) => records.set(key, value) };
+  records.set(DRAFTS_STORAGE_KEY, '{}');
+  const listing = { records: [], folderDefinitions: [] };
+  assert.deepEqual(await loadProjectBrowsingCatalog('listing', { storage, fetchRef: async () => ({ ok: true, json: async () => listing }) }), listing);
+  assert.equal(await loadProjectBrowsingCatalog('listing', { storage, fetchRef: async () => ({ ok: false }) }), null);
+  assert.equal(await loadProjectBrowsingCatalog('landing', { storage, fetchRef: async () => ({ ok: true, json: async () => ({}) }) }), null);
+
+  const family = normalizeFamily({ document: { id: 'my-local-family', title: 'Meine lokale Familie' } });
+  saveFamilyRecord({ id: family.document.id, title: family.document.title, family }, storage);
+  let fetches = 0;
+  const fetchRef = async () => {
+    fetches += 1;
+    return { ok: false };
+  };
+  assert.equal(await loadProjectBrowsingCatalog('listing', { storage, fetchRef }), null);
+  assert.equal(fetches, 1);
+  assert.equal(await loadProjectBrowsingCatalog('listing', { storage, fetchRef: async () => ({ ok: true, json: async () => listing }) }), null);
+  assert.equal(await loadProjectBrowsingCatalog('landing', { storage, fetchRef }), null);
+  assert.equal(fetches, 1);
+  assert.ok(listFamilyRecords(storage).some(record => record.id === family.document.id));
+});
+
+test('compact registry fetches only visible saved overrides and keeps legacy merge semantics', async () => {
+  const files = await getBrowsingPayloads();
+  const entries = new Map();
+  const storage = { getItem: key => entries.get(key), setItem: (key, value) => entries.set(key, value) };
+  const project = registeredFamily('haus-clawdd');
+  const linked = FAMILY_REGISTRY.find(record => record.listing === 'linked-only');
+  const local = normalizeFamily({ document: { id: 'my-local-family', title: 'Ausgedachtes Prüfhaus' } });
+  const retired = normalizeFamily({ document: { id: 'haus-vael', title: 'Alte Familienakte' } });
+  const old = normalizeFamily({ ...project.family, extensions: { ...project.family.extensions, sourceRevision: 0 } });
+  const oldFolder = [...gwynthorPath, 'Prüfbereich'];
+  saveFamilyRecord({ family: old, id: project.id, title: 'Lokal bearbeitetes Prüfhaus', folderPath: oldFolder }, storage);
+  saveFamilyRecord({ family: linked.family, id: linked.id }, storage);
+  saveFamilyRecord({ family: local, folderPath: oldFolder }, storage);
+  saveFamilyRecord({ family: retired, folderPath: oldFolder }, storage);
+  const initialStorage = [...entries];
+  const requests = [];
+  const fetchRef = async url => {
+    const name = url.split('/').at(-1);
+    requests.push(name);
+    return files.has(name) ? { ok: true, json: async () => JSON.parse(files.get(name)) } : { ok: false };
+  };
+  const listing = await loadProjectBrowsingCatalog('listing', { storage, fetchRef });
+  assert.deepEqual(requests, ['listing.json', `${project.id}.json`]);
+  assert.deepEqual([...entries], initialStorage);
+
+  const full = listFamilyRecords(storage);
+  assert.deepEqual(listing.records.map(record => record.id), full.map(record => record.id));
+  assert.deepEqual(listing.records.find(record => record.id === project.id), full.find(record => record.id === project.id));
+  assert.deepEqual(listing.records.find(record => record.id === local.document.id), full.find(record => record.id === local.document.id));
+  assert.ok(listing.records.every(record => record.id !== linked.id && record.id !== retired.document.id));
+  const published = JSON.parse(await readFile(publishedRegistry, 'utf8')).families;
+  const compact = createRegistryBrowserIndex(mergePublishedRegistryRecords(listing.records, published), listing.folderDefinitions);
+  const combined = createRegistryBrowserIndex(mergePublishedRegistryRecords(full, published), FAMILY_REGISTRY_FOLDERS);
+  for (const [path, query] of [[[], ''], [gwynthorPath, ''], [oldFolder, ''], [[], 'clawdd'], [[], 'Prüfhaus']]) {
+    assert.deepEqual(renderRegistryContent(compact, resolveRegistryLocation(compact, path), query),
+      renderRegistryContent(combined, resolveRegistryLocation(combined, path), query));
+  }
+  const loadWithoutOverride = url => url.endsWith(`${project.id}.json`) ? { ok: false } : fetchRef(url);
+  assert.equal(await loadProjectBrowsingCatalog('listing', { storage, fetchRef: loadWithoutOverride }), null);
+});
+
+test('empty saved collections keep the quick family payload available while real drafts retain priority', () => {
+  const entries = new Map([
+    ['aleria.family-tree.saved-families.v1', '[]'],
+    [DRAFTS_STORAGE_KEY, '{}']
+  ]);
+  const storage = { getItem: key => entries.get(key) ?? null, setItem: (key, value) => entries.set(key, value) };
+  assert.equal(hasLocalFamilyWork(storage), false);
+
+  entries.set(DRAFTS_STORAGE_KEY, '{"draft-family":{"family":{}}}');
+  assert.equal(hasLocalFamilyWork(storage), true);
+  entries.set(DRAFTS_STORAGE_KEY, 'malformed');
+  assert.equal(hasLocalFamilyWork(storage), true);
+  entries.set(DRAFTS_STORAGE_KEY, '{}');
+  persistFamily(normalizeFamily({ document: { id: 'local-family', title: 'Lokaler Entwurf' } }), storage);
+  assert.equal(hasLocalFamilyWork(storage), true);
+});
 
 test('links in packaged charts fetch their navigation index once on demand', async () => {
   const firstOwner = { id: 'haus-clawdd', family: { lineage: { houseId: 'house-gate' } } };

@@ -1,3 +1,9 @@
+/* Load cover artwork only after the standalone workspace has been identified. */
+html:not([data-family-standalone]) .family-workspace {
+  --handbook-paper-art: none;
+  --handbook-signs: none;
+}
+
 /* Only the explicitly embedded reader consumes the iframe's available height. */
 html[data-family-embed],
 html[data-family-embed] body { height: 100%; overflow: hidden; }
@@ -10,10 +16,12 @@ html[data-family-embed] .app-shell {
 }
 
 html[data-family-embed] .app-header { min-height: 0; padding: 0.4rem 0.65rem; }
+html[data-family-embed] .app-header { background: var(--paper-100); }
 html[data-family-embed] .brand-block { gap: 0.55rem; }
 html[data-family-embed] .brand-emblem { width: 2.6rem; height: 2.6rem; }
 html[data-family-embed] .app-header h1 { font-size: 1.1rem; }
 
+html[data-family-embed] .handbook-masthead,
 html[data-family-embed] .header-tools,
 html[data-family-embed] .header-stats,
 html[data-family-embed] .header-house-line,

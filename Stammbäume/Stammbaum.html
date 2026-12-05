@@ -6,17 +6,17 @@
   <meta name="description" content="Navigation und Bearbeitungswerkstatt für die Stammbäume des Aleria Almanachs">
   <meta name="aleria-firebase-enabled" content="true">
   <title>Aleria · Stammbaum</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../shared/handbook/handbook-foundation.css">
   <link rel="stylesheet" href="vendor/family-chart/0.9.0/family-chart.css">
   <link rel="stylesheet" href="assets/css/base.css">
   <link rel="stylesheet" href="assets/css/layout.css">
   <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/handbook-shell.css">
   <link rel="stylesheet" href="assets/css/editor-toolbar.css">
   <link rel="stylesheet" href="assets/css/family-chart-theme.css">
   <link rel="stylesheet" href="assets/css/family-chart-person-frame.css">
   <link rel="stylesheet" href="assets/css/family-sync.css">
+  <link rel="stylesheet" href="assets/css/local-draft-browser.css">
   <link rel="stylesheet" href="assets/css/almanach-bridge.css">
   <link rel="stylesheet" href="../AleriaAlmanach/styles/module-page-biography.css?v=20261102-biography-layout-v4">
   <link rel="stylesheet" href="../AleriaAlmanach/styles/module-page-house.css">
@@ -29,22 +29,33 @@
   <link rel="stylesheet" href="assets/css/tree-generator.css">
   <link rel="stylesheet" href="assets/css/responsive.css">
   <link rel="stylesheet" href="assets/css/chart-reading.css">
-  <link rel="stylesheet" href="assets/css/family-embed.css?v=20261020-heime-v1">
+  <link rel="stylesheet" href="assets/css/family-embed.css?v=20261205-handbuch-v1">
   <script defer src="vendor/d3/7.9.0/d3.min.js"></script>
   <script defer src="vendor/family-chart/0.9.0/family-chart.min.js"></script>
   <script defer src="../AleriaAlmanach/modules/aleria-gpt/aleria-gpt-config.js"></script>
   <script defer src="../AleriaAlmanach/modules/aleria-gpt/aleria-gpt-client.js"></script>
   <script type="module" src="assets/js/app.js?v=20261204-tree-workspace-v2"></script>
 </head>
-<body>
+<body class="family-handbook family-workspace">
   <div class="app-shell" id="family-app" data-workspace-mode="view">
+    <header class="handbook-masthead">
+      <div class="handbook-masthead-inner">
+        <a class="handbook-brand" href="../AleriaAlmanach/AleriaAlmanach.html">
+          <span class="handbook-brand-mark" aria-hidden="true"></span>Aleria Almanach
+        </a>
+        <nav class="handbook-nav" aria-label="Stammbäume">
+          <a href="index.html">Stammbäume</a>
+          <a href="register.html">Familienregister</a>
+        </nav>
+      </div>
+    </header>
     <header class="app-header">
       <div class="brand-block">
         <button class="brand-emblem-button" id="family-emblem-button" type="button" data-action="open-house-biography" aria-label="Clanbeschreibung öffnen">
           <img class="brand-emblem" id="family-emblem" src="assets/images/placeholders/neutral-crest.png" alt="Wappen des Hauses">
         </button>
         <div>
-          <p class="eyebrow" id="workspace-eyebrow">Aleria Almanach · Stammbaum</p>
+          <p class="eyebrow" id="workspace-eyebrow">Familienakte</p>
           <h1 id="family-title">Familienregister</h1>
           <p class="header-house-line" id="family-house-line" hidden></p>
           <div class="header-stats" aria-label="Familie in Zahlen">
@@ -58,9 +69,7 @@
       </div>
 
       <div class="header-tools">
-        <nav class="workspace-navigation" aria-label="Familienarchiv">
-          <a class="button button--quiet" href="index.html">Startseite</a>
-          <a class="button button--quiet" href="register.html" aria-label="Familienregister">Register</a>
+        <div class="workspace-navigation">
           <details class="header-house-details" id="family-house-details" hidden>
             <summary class="button button--quiet">Hausprofil</summary>
             <div class="header-house-details__panel">
@@ -73,7 +82,7 @@
           </details>
           <button class="button" type="button" data-action="request-edit-mode" data-view-only>Bearbeiten</button>
           <a class="button button--quiet" id="view-mode-link" href="?mode=view" target="_blank" rel="noopener" data-edit-only>Ansicht öffnen</a>
-        </nav>
+        </div>
         <div class="workspace-mode-switch" aria-label="Onlinespeicherung" data-edit-only>
           <span class="cloud-sync-status" id="cloud-sync-status" data-phase="local">Nur auf diesem Gerät</span>
           <button class="button" type="button" data-action="cloud-save">Online speichern</button>
@@ -81,7 +90,6 @@
             <input type="checkbox" data-role="skip-netlify-deploy" checked>
             <span>Deploy überspringen</span>
           </label>
-          <button class="button button--quiet" type="button" data-action="cloud-reset-origin" hidden>Zum Ursprung</button>
         </div>
       </div>
     </header>
@@ -99,17 +107,9 @@
       </div>
 
       <div class="toolbar-group" aria-label="Ansicht">
-        <button class="button button--quiet" type="button" data-action="fit-chart">
-          <img class="toolbar-icon" src="assets/images/toolbar/fit-chart.png" alt="" aria-hidden="true">
-          <span>Einpassen</span>
-        </button>
         <details class="toolbar-menu" data-toolbar-menu>
           <summary class="button button--quiet toolbar-menu__trigger">Ansicht</summary>
           <div class="toolbar-menu__panel" aria-label="Ansichtsoptionen">
-            <button class="toolbar-menu__item" type="button" data-action="show-default-view">
-              <img class="toolbar-icon" src="assets/images/toolbar/overview.png" alt="" aria-hidden="true">
-              <span>Ausgangsansicht</span>
-            </button>
             <button class="toolbar-menu__item" type="button" data-action="toggle-orientation">
               <img class="toolbar-icon" src="assets/images/toolbar/orientation.png" alt="" aria-hidden="true">
               <span>Ausrichtung wechseln</span>
@@ -122,10 +122,11 @@
         </details>
       </div>
 
-      <div class="toolbar-group" aria-label="Baum bearbeiten">
+      <div class="toolbar-group" aria-label="Baum und Personen">
         <details class="toolbar-menu" data-toolbar-menu>
-          <summary class="button button--quiet toolbar-menu__trigger">Baum bearbeiten</summary>
-          <div class="toolbar-menu__panel" aria-label="Baum bearbeiten">
+          <summary class="button button--quiet toolbar-menu__trigger">Baum &amp; Personen</summary>
+          <div class="toolbar-menu__panel" aria-label="Baum und Personen bearbeiten">
+            <p class="toolbar-menu__hint">Baumstruktur</p>
             <button class="toolbar-menu__item" type="button" data-action="open-lineage-settings">
               <img class="toolbar-icon" src="assets/images/toolbar/lineage.png" alt="" aria-hidden="true">
               <span>Gründerpaar und Hauswappen</span>
@@ -133,17 +134,19 @@
             <button class="toolbar-menu__item" type="button" data-action="open-cadet-create">＋ Hausverknüpfung</button>
             <button class="toolbar-menu__item" type="button" data-action="open-time-jump-create">＋ Zeitsprung</button>
             <div class="toolbar-menu__divider" role="separator"></div>
-            <p class="toolbar-menu__hint">Spezialfall</p>
-            <button class="toolbar-menu__item" type="button" data-action="open-person-create">Unverbundene Person anlegen</button>
+            <p class="toolbar-menu__hint">Personen</p>
+            <button class="toolbar-menu__item" type="button" data-action="open-person-create">Person ohne Beziehung anlegen</button>
+            <button class="toolbar-menu__item" type="button" data-action="open-almanach-characters">Almanach-Personen übernehmen</button>
           </div>
         </details>
-        <button class="button button--quiet" type="button" data-action="open-almanach-characters">Almanach-Abgleich</button>
       </div>
 
       <div class="toolbar-group" aria-label="Familienakte">
         <details class="toolbar-menu" data-toolbar-menu>
           <summary class="button toolbar-menu__trigger">Familie</summary>
           <div class="toolbar-menu__panel" aria-label="Familienaktionen">
+            <button class="toolbar-menu__item" type="button" data-action="open-local-drafts">Lokale Entwürfe öffnen</button>
+            <div class="toolbar-menu__divider" role="separator"></div>
             <button class="toolbar-menu__item" type="button" data-action="open-house-biography">
               <span class="toolbar-menu__item-description">
                 <strong>Clanbeschreibung bearbeiten</strong>
@@ -168,13 +171,14 @@
             <button class="toolbar-menu__item" type="button" data-action="open-family-save">
               Lokal im Familienregister ablegen
             </button>
+            <button class="toolbar-menu__item" type="button" data-action="cloud-reset-origin" hidden>Projektfassung wiederherstellen</button>
           </div>
         </details>
       </div>
 
       <div class="toolbar-group toolbar-group--end" aria-label="Export und Import">
         <details class="toolbar-menu toolbar-menu--end" data-toolbar-menu>
-          <summary class="button button--quiet toolbar-menu__trigger">Export &amp; Backup</summary>
+          <summary class="button button--quiet toolbar-menu__trigger">Import &amp; Export</summary>
           <div class="toolbar-menu__panel" aria-label="Export und Import">
             <button class="toolbar-menu__item" type="button" data-action="export-png">PNG in hoher Auflösung</button>
             <div class="toolbar-menu__divider" role="separator"></div>
@@ -211,7 +215,7 @@
           <div class="chart-reading-tools" aria-label="Stammbaumansicht">
             <button type="button" data-action="zoom-chart-out" aria-label="Stammbaum verkleinern">−</button>
             <button type="button" data-action="zoom-chart-in" aria-label="Stammbaum vergrößern">+</button>
-            <button type="button" data-action="fit-chart" data-view-only>Einpassen</button>
+            <button type="button" data-action="fit-chart">Einpassen</button>
             <details class="chart-reading-guide">
               <summary>Linienhilfe</summary>
               <div class="chart-reading-guide__panel" id="chart-reading-guide"></div>
@@ -248,7 +252,8 @@
           <input name="documentTitle" required maxlength="120" placeholder="Haus Morgenrot" autocomplete="off">
         </label>
         <label class="field">Familien-ID
-          <input name="documentId" required maxlength="120" pattern="[a-z0-9-]+" placeholder="haus-morgenrot">
+          <input name="documentId" required maxlength="120" pattern="[a-z0-9-]+" placeholder="haus-morgenrot" aria-describedby="new-family-id-error">
+          <span class="form-error" id="new-family-id-error" role="alert" hidden></span>
         </label>
         <label class="field">Hauswort / Motto
           <input name="motto" maxlength="180" placeholder="Im Schatten wächst die Klinge.">
@@ -1038,6 +1043,20 @@
         <button class="button button--quiet" type="button" data-action="close-family-save">Abbrechen</button>
         <button class="button" value="default" type="submit">Im Register speichern</button>
       </footer>
+    </form>
+  </dialog>
+
+  <dialog class="dialog dialog--compact" id="local-drafts-dialog" aria-labelledby="local-drafts-title">
+    <form method="dialog">
+      <header class="dialog-header">
+        <h2 id="local-drafts-title">Lokale Entwürfe</h2>
+        <button class="icon-button" type="submit" aria-label="Lokale Entwürfe schließen" autofocus>×</button>
+      </header>
+      <div class="dialog-body">
+        <p class="local-drafts__intro">Die Werkstatt speichert diese Fassungen automatisch in diesem Browser.</p>
+        <ul class="local-drafts__list" data-local-draft-list role="list" hidden></ul>
+        <p data-local-draft-empty hidden>In diesem Browser sind keine Familienentwürfe gespeichert.</p>
+      </div>
     </form>
   </dialog>
 

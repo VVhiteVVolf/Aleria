@@ -1,12 +1,20 @@
 const FAMILY_WORKSPACE_DOCUMENT = 'Stammbaum.html';
 
-export function createFamilyViewLink(familyId = '', personId = '') {
+function createFamilyWorkspaceLink(familyId, mode, personId = '') {
   const normalizedId = String(familyId || '').trim();
   const query = new URLSearchParams();
   if (normalizedId) query.set('family', normalizedId);
-  query.set('mode', 'view');
+  query.set('mode', mode);
   if (String(personId || '').trim()) query.set('person', String(personId).trim());
   return `${FAMILY_WORKSPACE_DOCUMENT}?${query.toString()}`;
+}
+
+export function createFamilyViewLink(familyId = '', personId = '') {
+  return createFamilyWorkspaceLink(familyId, 'view', personId);
+}
+
+export function createFamilyEditLink(familyId) {
+  return createFamilyWorkspaceLink(familyId, 'edit');
 }
 
 export function normalizeFamilyViewLink(_value, familyId = '') {

@@ -1,12 +1,12 @@
 const viewKey = 'ansicht';
-const handbookView = 'handbuch';
+const classicView = 'klassisch';
 const switchLink = document.querySelector('[data-almanach-design-switch]');
 
 function getDesignDestination() {
   const url = new URL(window.location.href);
-  const handbookActive = url.searchParams.get(viewKey) === handbookView;
-  if (handbookActive) url.searchParams.delete(viewKey);
-  else url.searchParams.set(viewKey, handbookView);
+  const handbookActive = url.searchParams.get(viewKey) !== classicView;
+  if (handbookActive) url.searchParams.set(viewKey, classicView);
+  else url.searchParams.delete(viewKey);
   return { url, handbookActive };
 }
 

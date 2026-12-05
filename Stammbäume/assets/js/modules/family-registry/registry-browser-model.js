@@ -31,7 +31,14 @@ export function createRegistryBrowserIndex(records, folderDefinitions = []) {
   const root = visit(buildRegistryFolderTree(uniqueRecords, folderDefinitions), []);
   const formerLocations = new Map(folderDefinitions.flatMap(({ path, formerPaths = [] }) =>
     formerPaths.map(formerPath => [registryPathKey(formerPath), nodes.get(registryPathKey(path))])));
-  return { root, nodes, families, formerLocations };
+  let searchEntries;
+  return {
+    root, nodes, families, formerLocations,
+    getSearchEntries() {
+      searchEntries ||= buildSearchEntries(nodes, families);
+      return searchEntries;
+    }
+  };
 }
 
 export function resolveRegistryLocation(index, path) {
@@ -45,22 +52,32 @@ export function resolveRegistryLocation(index, path) {
   return index.root;
 }
 
+function buildSearchEntries(nodes, families) {
+  const searchText = values => normalizeSearch(values.join(' '));
+  return {
+    folders: [...nodes.values()].filter(node => node.path.length).map(node => ({
+      entry: node, text: searchText([...node.path, ...node.searchTerms])
+    })),
+    families: [...families.values()].map(entry => ({
+      entry,
+      text: searchText([
+        entry.record.title, entry.record.id,
+        ...entry.placements.flatMap(({ record, node }) => [
+          ...node.path, record.registryPlacement?.title || '',
+          ...getHouseProfileSearchTerms(getRegistryRecordHouseProfile(record))
+        ])
+      ])
+    }))
+  };
+}
+
 export function searchRegistry(index, query) {
   const terms = normalizeSearch(query).trim().split(/\s+/u).filter(Boolean);
   if (!terms.length) return { folders: [], families: [] };
-  const matches = values => {
-    const haystack = normalizeSearch(values.join(' '));
-    return terms.every(term => haystack.includes(term));
-  };
-  const folders = [...index.nodes.values()].filter(node => node.path.length && matches([...node.path, ...node.searchTerms]));
-  const families = [...index.families.values()].filter(entry => matches([
-    entry.record.title, entry.record.id,
-    ...entry.placements.flatMap(({ record, node }) => [
-      ...node.path, record.registryPlacement?.title || '',
-      ...getHouseProfileSearchTerms(getRegistryRecordHouseProfile(record))
-    ])
-  ]));
-  return { folders, families };
+  const { folders, families } = index.getSearchEntries();
+  const hits = entries => entries.filter(({ text }) => terms.every(term => text.includes(term)))
+    .map(({ entry }) => entry);
+  return { folders: hits(folders), families: hits(families) };
 }
 
 export function groupRegistryFamilies(entries) {
