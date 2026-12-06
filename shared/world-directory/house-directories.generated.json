@@ -79,7 +79,7 @@
             "seat": "Llysfaen",
             "liege": "Haus Wyrm",
             "familyId": "haus-jernigan",
-            "emblem": "/Stammbäume/assets/images/placeholders/neutral-crest.png",
+            "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Llysfaen/Jernigan.png",
             "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-jernigan"
           },
           {
@@ -88,7 +88,7 @@
             "seat": "Llysfaen",
             "liege": "Haus Wyrm",
             "familyId": "haus-glyn",
-            "emblem": "/Stammbäume/assets/images/placeholders/neutral-crest.png",
+            "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Llysfaen/Glyn.png",
             "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-glyn"
           },
           {
@@ -97,7 +97,7 @@
             "seat": "Llysfaen",
             "liege": "Haus Wyrm",
             "familyId": "haus-crewe",
-            "emblem": "/Stammbäume/assets/images/placeholders/neutral-crest.png",
+            "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Llysfaen/Crewe.png",
             "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-crewe"
           },
           {
@@ -106,7 +106,7 @@
             "seat": "Llysfaen",
             "liege": "Haus Wyrm",
             "familyId": "haus-talfryn",
-            "emblem": "/Stammbäume/assets/images/placeholders/neutral-crest.png",
+            "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Llysfaen/Talfryn.png",
             "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-talfryn"
           },
           {
@@ -114,8 +114,9 @@
             "rank": "Bürgerlich",
             "seat": "Llysfaen",
             "liege": "Haus Wyrm",
-            "familyId": "",
-            "emblem": ""
+            "familyId": "haus-blevis",
+            "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Llysfaen/Blevis.png",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-blevis"
           },
           {
             "name": "Haus Argall",
@@ -132,17 +133,8 @@
             "seat": "Llysfaen",
             "liege": "Haus Wyrm",
             "familyId": "haus-brogar",
-            "emblem": "/Stammbäume/assets/images/placeholders/neutral-crest.png",
+            "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Llysfaen/Brogar.png",
             "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-brogar"
-          },
-          {
-            "name": "Familie Blevis",
-            "rank": "Bürgerlich",
-            "seat": "Llysfaen",
-            "liege": "Haus Wyrm",
-            "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-blevis",
-            "familyId": "haus-blevis",
-            "emblem": "/Stammbäume/assets/images/placeholders/neutral-crest.png"
           }
         ]
       },
@@ -621,6 +613,15 @@
             "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-aurdden",
             "familyId": "haus-aurdden",
             "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Aurdden/aurdden-emblem.png"
+          },
+          {
+            "name": "Familie Hyfryd",
+            "rank": "Bürgerlich",
+            "seat": "Gwynthor",
+            "liege": "Haus Draig",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-hyfryd",
+            "familyId": "haus-hyfryd",
+            "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/hyfryd.png"
           },
           {
             "name": "Familie Perllan",
@@ -7729,6 +7730,16 @@
             "imageSrc": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Selfaen.png",
             "imageAlt": "Wappen Familie Sêlfaen",
             "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-selfaen"
+          },
+          {
+            "id": "haus-hyfryd",
+            "name": "Familie Hyfryd",
+            "rank": "Bürgerlich",
+            "seat": "Gwynthor",
+            "liege": "Haus Draig",
+            "imageSrc": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/hyfryd.png",
+            "imageAlt": "Wappen Familie Hyfryd",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-hyfryd"
           },
           {
             "id": "glynmor",
