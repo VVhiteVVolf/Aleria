@@ -147,10 +147,19 @@ test('the generated document keeps all records accessible without JavaScript and
 test('Almanach navigation exposes one working faction link in place of the five former tabs', () => {
   let rendered = '';
   const source = readFileSync(new URL('../../AleriaAlmanach/modules/sidebar/sidebar-registers.js', import.meta.url), 'utf8');
+  const nav = { set innerHTML(value) { rendered = value; }, addEventListener() {} };
+  const disclosure = {
+    querySelector(selector) {
+      assert.equal(selector === '[data-almanach-left-registers]' || selector === 'summary', true);
+      return selector === '[data-almanach-left-registers]' ? nav : {};
+    }
+  };
   vm.runInNewContext(source, {
     escapeHtml: value => String(value),
-    document: { querySelector: () => ({ set innerHTML(value) { rendered = value; } }) },
+    document: { querySelector: selector => selector === '[data-almanach-register-disclosure]' ? disclosure : null },
+    window: { matchMedia: () => ({ matches: false, addEventListener() {} }) },
   });
+  assert.equal(disclosure.open, true);
   assert.match(rendered, /href="\.\.\/Fraktionen\/index\.html"/);
   assert.match(rendered, /Fraktionen\.svg/);
   assert.equal((rendered.match(/data-register-key="fraktionen"/g) || []).length, 1);
