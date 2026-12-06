@@ -24,6 +24,7 @@ const bwachFamilyInputs = [
 const gwynthorFamilyInputs = [
   'AleriaAlmanach/modules/gwynthor-heime/',
   'AleriaAlmanach/modules/gwynthor-troetzli/',
+  'AleriaAlmanach/modules/gwynthor-waisenhaus/waisenhaus-history.mjs',
   'AleriaAlmanach/modules/arkaneum/arkaneum-people.mjs',
   'AleriaAlmanach/modules/gwynthor-bathhouse/bathhouse-people.mjs',
   'AleriaAlmanach/modules/kleiner-durst/durst-people.mjs',
