@@ -435,7 +435,7 @@ test('Haus Melyn can be subordinated to Saethwyr in the same draft as an appoint
   const storage = { getItem: key => backing.get(key), setItem: (key, value) => backing.set(key, value) };
   const draft = subordinationDraft({ storage });
   assert.equal(draft.subordinationLiege('saethwyr').id, 'haus-saethwyr');
-  assert(!draft.houseSubordination('haus-melyn').liegeId);
+  assert.equal(draft.houseSubordination('haus-melyn').liegeId, 'haus-draig');
   draft.assign('saethwyr', 'finanzen/leitung', null);
   assert(draft.setHouseSubordination('saethwyr', 'haus-melyn'));
   assert(!draft.setHouseSubordination('saethwyr', 'haus-melyn'));
@@ -446,7 +446,7 @@ test('Haus Melyn can be subordinated to Saethwyr in the same draft as an appoint
   assert.equal(file.houseSubordinations.length, 1);
   assert.equal(change.houseId, 'haus-melyn');
   assert.match(change.houseName, /\bMelyn\b/u);
-  assert(!change.previousLiegeId);
+  assert.equal(change.previousLiegeId, 'haus-draig');
   assert.equal(change.liegeId, 'haus-saethwyr');
   assert.equal(change.liegeName, 'Haus Saethwyr');
   assert.deepEqual(file.houses.saethwyr.houseSubordinations, { 'haus-melyn': 'haus-saethwyr' });
@@ -456,14 +456,14 @@ test('Haus Melyn can be subordinated to Saethwyr in the same draft as an appoint
   assert.deepEqual(restored.houseSubordinations('saethwyr'), [change]);
   assert.equal(restored.serialize(), exported);
   assert(restored.removeHouseSubordination('saethwyr', 'haus-melyn'));
-  assert(!restored.houseSubordination('haus-melyn').liegeId);
+  assert.equal(restored.houseSubordination('haus-melyn').liegeId, 'haus-draig');
   assert(restored.undo());
   assert.equal(restored.serialize(), exported);
   assert(restored.reset('saethwyr'));
-  assert(!restored.houseSubordination('haus-melyn').liegeId);
+  assert.equal(restored.houseSubordination('haus-melyn').liegeId, 'haus-draig');
 
   assert(draft.undo());
-  assert(!draft.houseSubordination('haus-melyn').liegeId);
+  assert.equal(draft.houseSubordination('haus-melyn').liegeId, 'haus-draig');
   assert.equal(draft.positions('saethwyr').get('finanzen/leitung').occupant, null);
 });
 

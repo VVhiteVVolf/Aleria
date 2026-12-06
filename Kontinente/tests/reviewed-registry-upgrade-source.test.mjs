@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import originHouseReview from './support/gwniwr-maerllys-registry-upgrade-source-review-20261108.json' with { type: 'json' };
-import successor from './support/celtigerns-registry-upgrade-source-review-20261204.json' with { type: 'json' };
+import successor from './support/llysfaen-registry-upgrade-source-review-20261206.json' with { type: 'json' };
 import argall from './support/gwynthor-argall-family-review-20261105.json' with { type: 'json' };
 import { assertReviewedArgallSourceFile } from './support/reviewed-registry-upgrade-source.mjs';
 

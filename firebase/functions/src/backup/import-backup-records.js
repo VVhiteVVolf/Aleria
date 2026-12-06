@@ -22,18 +22,18 @@ function clonePayload(value) {
   try {
     const serialized = JSON.stringify(value || {});
     if (Buffer.byteLength(serialized, 'utf8') > MAX_PAYLOAD_BYTES) {
-      fail('invalid-argument', 'Dieser Importabschnitt ist zu groÃŸ.');
+      fail('invalid-argument', 'Dieser Importabschnitt ist zu groß.');
     }
     return JSON.parse(serialized);
   } catch (error) {
     if (error instanceof HttpsError) throw error;
-    fail('invalid-argument', 'Der Import enthÃ¤lt ungÃ¼ltige Daten.');
+    fail('invalid-argument', 'Der Import enthält ungültige Daten.');
   }
 }
 
 function cleanId(value) {
   const id = String(value || '').trim();
-  if (!id || id.includes('/')) fail('invalid-argument', 'Ein Importdatensatz besitzt keine gÃ¼ltige ID.');
+  if (!id || id.includes('/')) fail('invalid-argument', 'Ein Importdatensatz besitzt keine gültige ID.');
   return id.slice(0, 512);
 }
 
@@ -83,7 +83,7 @@ export const importBackupRecords = onCall({
   if (!collectionName) fail('invalid-argument', 'Unbekannte Importart.');
   const records = Array.isArray(payload.records) ? payload.records : [];
   if (!records.length || records.length > MAX_RECORDS) {
-    fail('invalid-argument', `Ein Importabschnitt muss 1 bis ${MAX_RECORDS} DatensÃ¤tze enthalten.`);
+    fail('invalid-argument', `Ein Importabschnitt muss 1 bis ${MAX_RECORDS} Datensätze enthalten.`);
   }
 
   const database = getFirestore();

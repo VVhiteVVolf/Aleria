@@ -6,15 +6,56 @@ import { CENYR_TERRITORY_COMMONER_DEFINITIONS } from '../assets/js/data/cenyr-te
 import { CENYR_TERRITORY_COMMONER_FAMILIES } from '../assets/js/data/cenyr-territory-commoner-families.js';
 import { FAMILY_REGISTRY } from '../assets/js/data/families.registry.js';
 
-test('the ten territorial identities register once without creating people or genealogical claims', () => {
-  assert.equal(CENYR_TERRITORY_COMMONER_FAMILIES.length, 10);
-  assert.equal(new Set(CENYR_TERRITORY_COMMONER_FAMILIES.map(family => family.document.id)).size, 10);
-  for (const family of CENYR_TERRITORY_COMMONER_FAMILIES) {
-    assert.equal(FAMILY_REGISTRY.filter(record => record.id === family.document.id).length, 1, family.document.id);
-    for (const key of ['persons', 'partnerships', 'parentages', 'cadetBranches', 'timeJumps']) assert.deepEqual(family[key], [], `${family.document.id}: ${key}`);
-    assert.equal(family.lineage.founderPartnershipId, '');
-    assert.equal(family.view.focusPersonId, '');
-    assert.equal(family.lineage.crestFrame, 'iron');
+const reviewedLlysfaen = {
+  'haus-jernigan': { crest: 'Jernigan', head: 'bedwyr-jernigan', personMinimum: 47, namedMinimum: 29, jumpYear: '1645' },
+  'haus-glyn': { crest: 'Glyn', head: 'meurig-glyn', personMinimum: 42, namedMinimum: 27, jumpYear: '1647' },
+  'haus-crewe': { crest: 'Crewe', head: 'anwen-crewe', personMinimum: 20, namedMinimum: 12, jumpYear: '1645' },
+  'haus-talfryn': { crest: 'Talfryn', head: 'gareth-talfryn', personMinimum: 38, namedMinimum: 24, jumpYear: '1640' },
+  'haus-blevis': { crest: 'Blevis', head: 'iestin-blevis', personMinimum: 33, namedMinimum: 21, jumpYear: '1640' },
+  'haus-brogar': { crest: 'Brogar', head: 'malwyn-brogar', personMinimum: 36, namedMinimum: 23, jumpYear: '1648' }
+};
+const placeholderIds = ['haus-creithiog', 'haus-swynol', 'haus-tarw', 'haus-tynged'];
+const neutralEmblem = 'assets/images/placeholders/neutral-crest.png';
+const crestRoot = 'assets/images/houses/Llamreis Ankunft/Bürgerliche/Llysfaen';
+const treeRoot = new URL('../', import.meta.url);
+
+test('the ten territorial identities and the four unchanged placeholders register once', () => {
+  const ids = [...Object.keys(reviewedLlysfaen), ...placeholderIds].sort();
+  assert.deepEqual(CENYR_TERRITORY_COMMONER_FAMILIES.map(family => family.document.id).sort(), ids);
+  for (const id of ids) {
+    assert.equal(FAMILY_REGISTRY.filter(record => record.id === id).length, 1, id);
+  }
+  for (const family of CENYR_TERRITORY_COMMONER_FAMILIES.filter(row => placeholderIds.includes(row.document.id))) {
+    const { id } = family.document;
+    for (const key of ['persons', 'partnerships', 'parentages', 'cadetBranches', 'timeJumps']) {
+      assert.deepEqual(family[key], [], id + ': ' + key);
+    }
+    assert.equal(family.extensions.sourceRevision, 1, id);
+    assert.equal(family.extensions.blankFamily, true, id);
+    assert.equal(family.lineage.founderPartnershipId, '', id);
+    assert.equal(family.view.focusPersonId, '', id);
+    assert.equal(family.lineage.crestFrame, 'iron', id);
+  }
+});
+
+test('the six reviewed Llysfaen pedigrees retain source ownership, founders and modern households', () => {
+  for (const [id, review] of Object.entries(reviewedLlysfaen)) {
+    const record = FAMILY_REGISTRY.find(row => row.id === id);
+    const { family } = record;
+    assert.equal(family.document.houseProfile.seat, 'Llysfaen', id);
+    assert.equal(family.extensions.sourceRevision, 9, id);
+    assert.equal(family.extensions.registryManagedEntitySourceRevision, 5, id);
+    assert.equal(family.extensions.blankFamily, false, id);
+    assert.ok(family.persons.length >= review.personMinimum, id + ': total people');
+    assert.ok(family.persons.filter(person => person.name && !person.name.startsWith('Unbekannt')).length >= review.namedMinimum, id + ': named people');
+    assert.equal(family.view.focusPersonId, review.head, id);
+    assert.equal(family.persons.find(person => person.id === review.head)?.status, 'alive', id);
+    const founderPartnership = family.partnerships.find(partnership => partnership.id === family.lineage.founderPartnershipId);
+    assert.equal(founderPartnership?.id, 'marriage-' + id + '-founders', id);
+    assert.equal(founderPartnership.participantIds.length, 2, id);
+    const jump = family.timeJumps.find(row => row.parentPartnershipId === founderPartnership.id);
+    assert.equal(jump?.toYear, review.jumpYear, id);
+    assert.ok(jump.childIds.length > 0 && jump.childIds.every(childId => family.persons.some(person => person.id === childId)), id);
   }
 });
 
@@ -36,12 +77,21 @@ test('place hierarchy follows Llysfaen, Craithglyn and Bragwhislyn while service
   }
 });
 
-test('unknown heraldry remains an existing neutral system symbol rather than an invented coat of arms', () => {
-  const root = new URL('../', import.meta.url);
+test('reviewed Llysfaen heraldry uses six real crests and keeps the neutral symbol for four houses', () => {
   for (const family of CENYR_TERRITORY_COMMONER_FAMILIES) {
-    assert.equal(family.document.emblem, 'assets/images/placeholders/neutral-crest.png');
-    assert.ok(existsSync(new URL(family.document.emblem, root)));
-    assert.deepEqual(family.extensions.heraldry, { status: 'unknown', systemPlaceholder: true });
+    const { id } = family.document;
+    const review = reviewedLlysfaen[id];
+    const expected = review ? crestRoot + '/' + review.crest + '.png' : neutralEmblem;
+    assert.equal(family.document.emblem, expected, id);
+    assert.equal(family.houses.find(house => house.id === family.lineage.houseId)?.emblem, expected, id);
+    assert.ok(existsSync(new URL(expected, treeRoot)), id);
+    assert.deepEqual(family.extensions.heraldry, review
+      ? { status: 'known', systemPlaceholder: false }
+      : { status: 'unknown', systemPlaceholder: true }, id);
+    if (review) {
+      assert.equal(family.extensions.registryManagedDocumentFieldRevisions.emblem, 4, id);
+      assert.equal(family.extensions.registryManagedExtensionFieldRevisions.heraldry, 4, id);
+    }
   }
 });
 
@@ -50,7 +100,7 @@ test('public territorial evidence remains traceable and the external Salach card
   for (const definition of CENYR_TERRITORY_COMMONER_DEFINITIONS) {
     assert.ok(existsSync(new URL(definition.evidence.source, root)), definition.id);
     assert.match(definition.evidence.section, /Bürgerliche Häuser/);
-    assert.equal(definition.emblemStatus, 'unknown-system-placeholder');
+    assert.equal(definition.emblemStatus, reviewedLlysfaen[definition.id] ? 'known' : 'unknown-system-placeholder', definition.id);
   }
   assert.ok(!CENYR_TERRITORY_COMMONER_FAMILIES.some(family => /salach/i.test(family.document.id)));
 });

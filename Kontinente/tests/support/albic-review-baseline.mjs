@@ -26,6 +26,48 @@ import { projectReviewedHouseCorrections } from './reviewed-house-correction-pro
 
 export const reviewHash = value => createHash('sha256').update(JSON.stringify(value)).digest('hex');
 
+const tlawdHyfrydMarriageReview = {
+  beforeSha256: 'ad46b84d776aa392f4ffdf4a98380577ac58c4ecf97a18e128ec674fce08cde1',
+  afterSha256: 'ce5c7012d384067f8bfeaa5d48ce91e60f43bdc89f1cd4e9c72a9b578bbc6893',
+  addedIds: {
+    persons: 'emyr-hyfryd',
+    partnerships: 'marriage-emyr-hyfryd-modlen-tlawd',
+    houses: 'house-hyfryd',
+    cadetBranches: 'married-away-modlen-tlawd-hyfryd'
+  },
+  noteSuffix: ' Autorenentscheidung: Modlen Tlawd heiratet 1697 Emyr Hyfryd und behält ihre belegte Identität sowie ihr Porträt. Ihre Nachkommen stehen ausschließlich bei Hyfryd.'
+};
+
+function restoreTlawdBeforeHyfrydMarriage(record) {
+  const review = tlawdHyfrydMarriageReview;
+  const label = 'haus-tlawd/approved-hyfryd-marriage';
+  assert.equal(reviewHash(record), review.afterSha256, label + '/complete-current');
+  for (const [key, id] of Object.entries(review.addedIds)) {
+    assert.equal(record.family[key].pop()?.id, id, label + '/' + key);
+  }
+  // The marriage wrapper made revision 2 explicit on the retained entities.
+  const priorRevision = 2;
+  for (const key of ['persons', 'partnerships', 'parentages', 'houses', 'cadetBranches', 'timeJumps']) {
+    for (const entity of record.family[key]) {
+      const metadata = entity.extensions;
+      assert.equal(metadata.registryManagedSourceRevision, priorRevision, label + '/' + entity.id);
+      const inheritedFields = Object.fromEntries((metadata.registryManagedFields || []).map(field => [field, priorRevision]));
+      assert.deepEqual(metadata.registryManagedFieldRevisions, inheritedFields, label + '/' + entity.id);
+      delete metadata.registryManagedSourceRevision;
+      delete metadata.registryManagedFieldRevisions;
+      if (key === 'houses') {
+        assert.deepEqual(metadata, {}, label + '/' + entity.id);
+        delete entity.extensions;
+      }
+    }
+  }
+  const { extensions } = record.family;
+  assert.ok(extensions.sourceNote.endsWith(review.noteSuffix), label + '/sourceNote');
+  extensions.sourceNote = extensions.sourceNote.slice(0, -review.noteSuffix.length);
+  assert.equal(reviewHash(record), review.beforeSha256, label + '/complete-predecessor');
+  return record;
+}
+
 export function protectedAlbicFamilies(records, prepare = projectReviewedCenyrSource) {
   return records.map(record => {
     let copy = structuredClone(prepare(record));
@@ -189,6 +231,7 @@ export function protectedAlbicFamilies(records, prepare = projectReviewedCenyrSo
       assert.equal(reviewHash(copy), familyReview.afterSha256, `${record.id}/approved-gwynthor-family`);
       return structuredClone(familyReview.before);
     }
+    if (record.id === 'haus-tlawd') return restoreTlawdBeforeHyfrydMarriage(copy);
     return copy;
   });
 }

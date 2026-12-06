@@ -17,7 +17,7 @@ test('mechanical backup comments become immutable history but not live trusted s
 });
 
 test('ordinary backup comments do not receive mechanical trust flags', () => {
-  const normalized = backupImportInternals.normalizeImportedComment({ text: 'Nur ErzÃ¤hlung.' }, { auth: { uid: 'moderator-1' } }, 'now');
+  const normalized = backupImportInternals.normalizeImportedComment({ text: 'Nur Erzählung.' }, { auth: { uid: 'moderator-1' } }, 'now');
   assert.equal(Object.hasOwn(normalized, 'serverValidatedMechanics'), false);
   assert.equal(Object.hasOwn(normalized, 'importedHistoricalMechanics'), false);
 });

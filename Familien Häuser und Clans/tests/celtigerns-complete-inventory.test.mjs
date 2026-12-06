@@ -48,6 +48,7 @@ const newReleaseHouseIds = new Set([
   ...newCenyrHouseIds, 'haus-maesren', 'haus-selfaen',
   ...newGuardHouseIds, 'haus-aurdden', 'haus-halenrhyd', 'haus-caeffyn', 'haus-ruddgraen', 'glynmor', 'haus-chamois',
   'haus-bwach', 'haus-afelwyn', 'haus-caehelyg', 'haus-cyffiniau', 'haus-gwerfil', 'haus-clawdd', ...serviceFamilyIds,
+  'haus-hyfryd', 'haus-melyn',
 ]);
 
 test('Die bisherigen Hausseiten samt historischer ID-Prüfsumme und die hinzugekommenen Häuser bleiben erreichbar', async () => {

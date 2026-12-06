@@ -1,0 +1,18 @@
+{
+  "schema": "aleria.reviewed-source-successor",
+  "schemaVersion": 1,
+  "path": "Stammbäume/assets/js/services/family-registry-upgrade.js",
+  "scope": "Zwei freigegebene Hunks zu bekannten Vorwerten f?r Ansicht und Abstammungslayout der Llysfaen-Stammb?ume.",
+  "predecessorSha256": "3788fb5ec772784876469b65874b0cb0c0d773205feb0e2d046620a324ff6463",
+  "currentSha256": "1632aa3daaa889305b2eca37b31d5585592ec692dfe512be15bce39d381adc7b",
+  "hunks": [
+    {
+      "after": "    metadataFieldsForUpgrade(registered, localRevision, 'registryManagedViewFields', applyManagedEntityFields),\n    registered.extensions?.registryManagedViewFieldPreviousValues\n  );\n  const managedLineageFields = metadataFieldsForUpgrade(registered, localRevision, 'registryManagedLineageFields', applyManagedEntityFields);\n  const mergedLineage = mergeRegisteredManagedFields(\n    registered.lineage,\n    local.lineage,\n    managedLineageFields,\n    registered.extensions?.registryManagedLineageFieldPreviousValues\n  );",
+      "before": "    metadataFieldsForUpgrade(registered, localRevision, 'registryManagedViewFields', applyManagedEntityFields)\n  );\n  const managedLineageFields = metadataFieldsForUpgrade(registered, localRevision, 'registryManagedLineageFields', applyManagedEntityFields);\n  const mergedLineage = mergeRegisteredManagedFields(\n    registered.lineage,\n    local.lineage,\n    managedLineageFields\n  );"
+    },
+    {
+      "after": "    'registryManagedLineageFields',\n    'registryManagedLineageFieldRevisions',\n    'registryManagedLineageFieldPreviousValues',\n    'registryManagedRecordFields',\n    'registryManagedViewFields',\n    'registryManagedViewFieldRevisions',\n    'registryManagedViewFieldPreviousValues'",
+      "before": "    'registryManagedLineageFields',\n    'registryManagedLineageFieldRevisions',\n    'registryManagedRecordFields',\n    'registryManagedViewFields',\n    'registryManagedViewFieldRevisions'"
+    }
+  ]
+}

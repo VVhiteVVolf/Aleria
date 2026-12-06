@@ -1,0 +1,14 @@
+{
+  "schema": "aleria.reviewed-source-successor",
+  "schemaVersion": 1,
+  "path": "Stammbäume/assets/js/services/family-registry-extension-corrections.js",
+  "scope": "Fehlende Quellwerte bleiben f?r Llysfaens JSON-kompatible Korrektur explizit pr?fbar.",
+  "predecessorSha256": "f620c04ff3dc7c81d0d2d2d98b86394624ce37307d6f332dca1c8a5e737e0651",
+  "currentSha256": "f519be21314af940ccce3b7ed6c65c158683c017cd7c9024067dcde360471a5e",
+  "hunks": [
+    {
+      "before": "    if (correction.previousValues.some(value => JSON.stringify(value) === JSON.stringify(parent[field]))) {",
+      "after": "    const current = parent[field];\n    const previousValues = Array.isArray(correction.previousValues) ? correction.previousValues : [];\n    // Explicitly matching absence keeps the behavior intact in JSON source payloads.\n    const matchesMissing = correction.matchMissing === true && !Object.hasOwn(parent, field);\n    if (matchesMissing || previousValues.some(value => JSON.stringify(value) === JSON.stringify(current))) {"
+    }
+  ]
+}
