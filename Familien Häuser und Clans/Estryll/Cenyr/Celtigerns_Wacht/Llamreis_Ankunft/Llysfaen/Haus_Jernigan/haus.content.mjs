@@ -14,10 +14,11 @@ export const HOUSE_CONTENT = {
   "showMotto": false,
   "registerPage": true,
   "prepared": true,
-  "contentVersion": "20261103-cenyr-editorial-v2",
+  "contentVersion": "20261205-llysfaen-crests",
   "biographyManagedExternally": false,
-  "biographySourceRevision": 3,
+  "biographySourceRevision": 4,
   "biographyPreviousDefaultFingerprints": [
+    "2334:73a7ff3e:524001f0",
     "2460:ca3a022:cbdbb43c"
   ],
   "biographyIntroTitle": "Über das Haus",
@@ -114,7 +115,7 @@ export const HOUSE_CONTENT = {
     "historicalFigures": "Einzelne historische Persönlichkeiten sind bislang nicht näher überliefert."
   },
   "images": {
-    "crest": "../Stammbäume/assets/images/placeholders/neutral-crest.png",
+    "crest": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Llysfaen/Jernigan.png",
     "scene": "Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Llysfaen/Haus_Jernigan/assets/hausdarstellung-2026-11-03.png",
     "sceneAlt": "Bürgerliche Hausdarstellung · Familie Jernigan",
     "banner": "../Stammbäume/assets/images/regions/celtigerns-wacht.png"

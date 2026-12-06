@@ -1,0 +1,211 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--caerthwyn-madog",
+  "slug": "madog",
+  "identity": {
+    "name": "Madog",
+    "aliases": [],
+    "worldPersonId": "caerthwyn-madog"
+  },
+  "classification": {
+    "primary": {
+      "kind": "place",
+      "id": "gestut-caerthwyn",
+      "label": "Gestüt Caerthwyn",
+      "source": "archive-tab"
+    },
+    "familyStatus": "pending",
+    "families": [],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gestut-caerthwyn",
+        "label": "Gestüt Caerthwyn",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gestüt Caerthwyn"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "caerthwyn-madog",
+      "documentIds": [
+        "caerthwyn-madog"
+      ],
+      "documents": [
+        {
+          "documentId": "caerthwyn-madog",
+          "createdAt": "2026-12-05T00:00:00Z",
+          "updatedAt": "2026-12-05T00:00:00Z"
+        }
+      ]
+    },
+    "familyTree": [],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Gestuet Caerthwyn/madog.json",
+    "sourceExportedAt": "2026-12-05T00:00:00Z",
+    "sourceUpdatedAt": "2026-12-05T00:00:00Z",
+    "sourceDocumentIds": [
+      "caerthwyn-madog"
+    ],
+    "contentHash": "a5322c4b6f50023cf6a66b27681e2eb2369eb282e34eedb3c520d63eb299cf94"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "gestuet-caerthwyn"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "caerthwyn-madog",
+        "identity": {
+          "worldPersonId": "caerthwyn-madog"
+        },
+        "genealogy": {
+          "worldPersonId": "caerthwyn-madog",
+          "sex": "male",
+          "sources": []
+        },
+        "name": "Madog",
+        "title": "Schankwirt",
+        "role": "Schankwirt",
+        "gender": "männlich",
+        "status": "active",
+        "archived": false,
+        "fraktion": "Gestüt Caerthwyn",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+        "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+        "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/madog.jpg",
+        "bio": "Madog hat den größten Teil seines Lebens auf dem Gestüt der Caerthwyn gearbeitet. Er hat Ställe gebaut, Pferde geführt, Lasten getragen und Tage erlebt, an denen man abends kaum noch wusste, wie man sich hinsetzt. Heute kann er das körperlich nicht mehr. Doch aufhören war für ihn nie eine Option. Also hat er sich einen anderen Platz gesucht – und ihn gefunden.\n\nMadog ist heute der Schankwirt des gestütseigenen Gasthauses. Kein Wirt aus Berufung, sondern aus Notwendigkeit und Stolz. Er schenkt aus, räumt auf und hört zu. Vor allem hört er zu. Wer das Gestüt kennt, weiß: Wenn man etwas wissen will, geht man nicht zuerst zum Verwalter oder zum Stallmeister. Man setzt sich zu Madog.\n\nEr kennt alle, weiß alles und war überall dabei. Madog ist sozialer Knotenpunkt, Erinnerungsarchiv und moralischer Anker zugleich. Er weiß, wie es früher war, und vergisst dabei nie, wie es heute ist. Sein Humor ist sein Schutzschild – gegen das Alter, gegen Schmerz, gegen Verlust. Er ist ein Witzbold, aber kein Clown. Sein Humor kommt aus Erfahrung, nicht aus Albernheit.\n\nTypisch für Madog ist ein Satz wie: „Ach, DAS Pferd? Das hat deinem Vater schon in die Hand gebissen.“ Er lacht, hebt den Krug und fügt hinzu: „Aber fair war’s.“\n\nMadog lächelt oft. Seine Augen sind wach und verschmitzt. Seine Haltung ist leicht gebeugt, doch seine Präsenz klar. Er ist freundlich, warm und einladend. Er redet gern, wenn man ihn lässt, und übertreibt gelegentlich – „Früher waren die Pferde größer!“ –, doch nie böswillig. Seine Geschichten halten den Hof zusammen, weil sie erinnern, ohne zu verklären.\n\nFür viele ist Madog das Herz des Gasthauses. Und damit, ohne dass er es je so nennen würde, ein Herz des Gestüts selbst. Hier werden Sorgen abgelegt, Siege begossen, Verluste still geteilt. Madog sorgt dafür, dass niemand allein bleibt, der nicht allein sein will.\n\nEr ist der Großvater von Taran, und man erkennt es sofort – in der Art, wie er ihn ansieht, wie er lacht, wie er manchmal schweigt. Madog weiß, dass die Jungen ihren eigenen Weg gehen müssen. Aber solange sie zurückkommen, ist alles gut.\n\nMadog ist nicht mehr stark wie früher.\n\nDoch was er hält, hält er fest.",
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Madog",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Madog"
+            },
+            {
+              "label": "Aufgabe",
+              "value": "Schankwirt"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn"
+            },
+            {
+              "label": "Beziehung",
+              "value": "Großvater von Taran"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/madog.jpg",
+            "biographyTitle": "Schankwirt",
+            "biographyText": "<p>Madog hat den größten Teil seines Lebens auf dem Gestüt der Caerthwyn gearbeitet. Er hat Ställe gebaut, Pferde geführt, Lasten getragen und Tage erlebt, an denen man abends kaum noch wusste, wie man sich hinsetzt. Heute kann er das körperlich nicht mehr. Doch aufhören war für ihn nie eine Option. Also hat er sich einen anderen Platz gesucht – und ihn gefunden.</p><p>Madog ist heute der Schankwirt des gestütseigenen Gasthauses. Kein Wirt aus Berufung, sondern aus Notwendigkeit und Stolz. Er schenkt aus, räumt auf und hört zu. Vor allem hört er zu. Wer das Gestüt kennt, weiß: Wenn man etwas wissen will, geht man nicht zuerst zum Verwalter oder zum Stallmeister. Man setzt sich zu Madog.</p><p>Er kennt alle, weiß alles und war überall dabei. Madog ist sozialer Knotenpunkt, Erinnerungsarchiv und moralischer Anker zugleich. Er weiß, wie es früher war, und vergisst dabei nie, wie es heute ist. Sein Humor ist sein Schutzschild – gegen das Alter, gegen Schmerz, gegen Verlust. Er ist ein Witzbold, aber kein Clown. Sein Humor kommt aus Erfahrung, nicht aus Albernheit.</p><p>Typisch für Madog ist ein Satz wie: „Ach, DAS Pferd? Das hat deinem Vater schon in die Hand gebissen.“ Er lacht, hebt den Krug und fügt hinzu: „Aber fair war’s.“</p><p>Madog lächelt oft. Seine Augen sind wach und verschmitzt. Seine Haltung ist leicht gebeugt, doch seine Präsenz klar. Er ist freundlich, warm und einladend. Er redet gern, wenn man ihn lässt, und übertreibt gelegentlich – „Früher waren die Pferde größer!“ –, doch nie böswillig. Seine Geschichten halten den Hof zusammen, weil sie erinnern, ohne zu verklären.</p><p>Für viele ist Madog das Herz des Gasthauses. Und damit, ohne dass er es je so nennen würde, ein Herz des Gestüts selbst. Hier werden Sorgen abgelegt, Siege begossen, Verluste still geteilt. Madog sorgt dafür, dass niemand allein bleibt, der nicht allein sein will.</p><p>Er ist der Großvater von Taran, und man erkennt es sofort – in der Art, wie er ihn ansieht, wie er lacht, wie er manchmal schweigt. Madog weiß, dass die Jungen ihren eigenen Weg gehen müssen. Aber solange sie zurückkommen, ist alles gut.</p><p>Madog ist nicht mehr stark wie früher.</p><p>Doch was er hält, hält er fest.</p>",
+            "documentsTitle": "Gestüt und Familie",
+            "documents": [
+              {
+                "title": "Gestüt Caerthwyn",
+                "text": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+                "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=gestuet-caerthwyn"
+              }
+            ]
+          }
+        },
+        "createdAt": "2026-12-05T00:00:00Z",
+        "updatedAt": "2026-12-05T00:00:00Z"
+      }
+    ]
+  },
+  "character": {
+    "id": "caerthwyn-madog",
+    "identity": {
+      "worldPersonId": "caerthwyn-madog"
+    },
+    "genealogy": {
+      "worldPersonId": "caerthwyn-madog",
+      "sex": "male",
+      "sources": [],
+      "status": "",
+      "birth": "",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "",
+      "portraitPlaceholder": "",
+      "tags": [],
+      "relationships": {
+        "parents": [],
+        "partners": [],
+        "children": []
+      }
+    },
+    "name": "Madog",
+    "title": "Schankwirt",
+    "role": "Schankwirt",
+    "gender": "männlich",
+    "status": "active",
+    "archived": false,
+    "fraktion": "Gestüt Caerthwyn",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+    "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+    "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/madog.jpg",
+    "bio": "Madog hat den größten Teil seines Lebens auf dem Gestüt der Caerthwyn gearbeitet. Er hat Ställe gebaut, Pferde geführt, Lasten getragen und Tage erlebt, an denen man abends kaum noch wusste, wie man sich hinsetzt. Heute kann er das körperlich nicht mehr. Doch aufhören war für ihn nie eine Option. Also hat er sich einen anderen Platz gesucht – und ihn gefunden.\n\nMadog ist heute der Schankwirt des gestütseigenen Gasthauses. Kein Wirt aus Berufung, sondern aus Notwendigkeit und Stolz. Er schenkt aus, räumt auf und hört zu. Vor allem hört er zu. Wer das Gestüt kennt, weiß: Wenn man etwas wissen will, geht man nicht zuerst zum Verwalter oder zum Stallmeister. Man setzt sich zu Madog.\n\nEr kennt alle, weiß alles und war überall dabei. Madog ist sozialer Knotenpunkt, Erinnerungsarchiv und moralischer Anker zugleich. Er weiß, wie es früher war, und vergisst dabei nie, wie es heute ist. Sein Humor ist sein Schutzschild – gegen das Alter, gegen Schmerz, gegen Verlust. Er ist ein Witzbold, aber kein Clown. Sein Humor kommt aus Erfahrung, nicht aus Albernheit.\n\nTypisch für Madog ist ein Satz wie: „Ach, DAS Pferd? Das hat deinem Vater schon in die Hand gebissen.“ Er lacht, hebt den Krug und fügt hinzu: „Aber fair war’s.“\n\nMadog lächelt oft. Seine Augen sind wach und verschmitzt. Seine Haltung ist leicht gebeugt, doch seine Präsenz klar. Er ist freundlich, warm und einladend. Er redet gern, wenn man ihn lässt, und übertreibt gelegentlich – „Früher waren die Pferde größer!“ –, doch nie böswillig. Seine Geschichten halten den Hof zusammen, weil sie erinnern, ohne zu verklären.\n\nFür viele ist Madog das Herz des Gasthauses. Und damit, ohne dass er es je so nennen würde, ein Herz des Gestüts selbst. Hier werden Sorgen abgelegt, Siege begossen, Verluste still geteilt. Madog sorgt dafür, dass niemand allein bleibt, der nicht allein sein will.\n\nEr ist der Großvater von Taran, und man erkennt es sofort – in der Art, wie er ihn ansieht, wie er lacht, wie er manchmal schweigt. Madog weiß, dass die Jungen ihren eigenen Weg gehen müssen. Aber solange sie zurückkommen, ist alles gut.\n\nMadog ist nicht mehr stark wie früher.\n\nDoch was er hält, hält er fest.",
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Madog",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Madog"
+        },
+        {
+          "label": "Aufgabe",
+          "value": "Schankwirt"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn"
+        },
+        {
+          "label": "Beziehung",
+          "value": "Großvater von Taran"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/madog.jpg",
+        "biographyTitle": "Schankwirt",
+        "biographyText": "<p>Madog hat den größten Teil seines Lebens auf dem Gestüt der Caerthwyn gearbeitet. Er hat Ställe gebaut, Pferde geführt, Lasten getragen und Tage erlebt, an denen man abends kaum noch wusste, wie man sich hinsetzt. Heute kann er das körperlich nicht mehr. Doch aufhören war für ihn nie eine Option. Also hat er sich einen anderen Platz gesucht – und ihn gefunden.</p><p>Madog ist heute der Schankwirt des gestütseigenen Gasthauses. Kein Wirt aus Berufung, sondern aus Notwendigkeit und Stolz. Er schenkt aus, räumt auf und hört zu. Vor allem hört er zu. Wer das Gestüt kennt, weiß: Wenn man etwas wissen will, geht man nicht zuerst zum Verwalter oder zum Stallmeister. Man setzt sich zu Madog.</p><p>Er kennt alle, weiß alles und war überall dabei. Madog ist sozialer Knotenpunkt, Erinnerungsarchiv und moralischer Anker zugleich. Er weiß, wie es früher war, und vergisst dabei nie, wie es heute ist. Sein Humor ist sein Schutzschild – gegen das Alter, gegen Schmerz, gegen Verlust. Er ist ein Witzbold, aber kein Clown. Sein Humor kommt aus Erfahrung, nicht aus Albernheit.</p><p>Typisch für Madog ist ein Satz wie: „Ach, DAS Pferd? Das hat deinem Vater schon in die Hand gebissen.“ Er lacht, hebt den Krug und fügt hinzu: „Aber fair war’s.“</p><p>Madog lächelt oft. Seine Augen sind wach und verschmitzt. Seine Haltung ist leicht gebeugt, doch seine Präsenz klar. Er ist freundlich, warm und einladend. Er redet gern, wenn man ihn lässt, und übertreibt gelegentlich – „Früher waren die Pferde größer!“ –, doch nie böswillig. Seine Geschichten halten den Hof zusammen, weil sie erinnern, ohne zu verklären.</p><p>Für viele ist Madog das Herz des Gasthauses. Und damit, ohne dass er es je so nennen würde, ein Herz des Gestüts selbst. Hier werden Sorgen abgelegt, Siege begossen, Verluste still geteilt. Madog sorgt dafür, dass niemand allein bleibt, der nicht allein sein will.</p><p>Er ist der Großvater von Taran, und man erkennt es sofort – in der Art, wie er ihn ansieht, wie er lacht, wie er manchmal schweigt. Madog weiß, dass die Jungen ihren eigenen Weg gehen müssen. Aber solange sie zurückkommen, ist alles gut.</p><p>Madog ist nicht mehr stark wie früher.</p><p>Doch was er hält, hält er fest.</p>",
+        "documentsTitle": "Gestüt und Familie",
+        "documents": [
+          {
+            "title": "Gestüt Caerthwyn",
+            "text": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+            "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=gestuet-caerthwyn"
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z",
+    "aliases": []
+  }
+}

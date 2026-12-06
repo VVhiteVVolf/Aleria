@@ -111,7 +111,7 @@ window.HAEUSER_DATA = {
   },
   "images": {
     "haus-wappen": {
-      "src": "../Stammbäume/assets/images/placeholders/neutral-crest.png",
+      "src": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Llysfaen/Crewe.png",
       "alt": "Wappen von Familie Crewe",
       "format": "square"
     },

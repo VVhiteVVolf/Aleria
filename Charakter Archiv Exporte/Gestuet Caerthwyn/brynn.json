@@ -1,0 +1,68 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-05T00:00:00Z",
+  "assignedTab": "Gestüt Caerthwyn",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "preserveWorldPersonIdentity": true,
+  "character": {
+    "id": "caerthwyn-brynn",
+    "identity": {
+      "worldPersonId": "caerthwyn-brynn"
+    },
+    "genealogy": {
+      "worldPersonId": "caerthwyn-brynn",
+      "sex": "male",
+      "sources": []
+    },
+    "name": "Brynn",
+    "title": "Stallmeister",
+    "role": "Stallmeister",
+    "gender": "männlich",
+    "status": "active",
+    "archived": false,
+    "fraktion": "Gestüt Caerthwyn",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+    "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+    "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/brynn.jpg",
+    "bio": "Brynn ist länger auf dem Gestüt der Caerthwyn, als viele sich erinnern können. Manche sagen, er sei schon dagewesen, bevor die heutigen Ställe standen – und manchmal wirkt es, als wüsste er auch noch, wo die alten Balken begraben liegen. Er ist der Stallmeister, verantwortlich für Ordnung, Disziplin und das tägliche Funktionieren des Gestüts. Doch diese Titel greifen zu kurz. Brynn ist das Gedächtnis dieses Ortes.\n\nEr steht unter der Familie Caerthwyn, doch in seinem Bereich ist er unangreifbar. Wer mit den Ställen, den Tieren oder den Stallburschen zu tun hat, kommt an Brynn nicht vorbei. Selbst Sath hört ihm zu – nicht aus Pflicht, sondern aus Respekt. Denn Brynn kennt den Hof, die Pferde und die Menschen besser als jeder andere. Er weiß, welches Tier nervös wird, wenn der Wind dreht, welcher Bursche lügt und welcher einfach nur Angst hat.\n\nBrynn steht außerhalb der Familie und doch im Zentrum des Gestüts. Er ist Bindeglied zwischen Generationen, zwischen Arbeitern und Herrschaft, zwischen Vergangenheit und Gegenwart.\n\nDie Beziehungen, die er pflegt, sind tief und alt:\n\nSath ist sein Vorgesetzter und zugleich ein Freund aus vielen Jahren gemeinsamer Verantwortung.\n\nMaelor versteht ihn; sie trinken gern zusammen, schweigend oder lachend, je nach Abend.\n\nMadog ist sein Gegenstück – der Erzähler, der Wirt, sein vielleicht bester Freund.\n\nCadog kennt ihn seit Ewigkeiten. Sie brauchen keine Worte, um sich zu respektiere\n\nDie Jüngeren hat Brynn stets im Blick. Unfug entgeht ihm nicht lange – und wehe dem, der glaubt, er sehe nichts.\n\nDer schwerste Schatten in seinem Leben ist der Tod seines Sohnes, der als Milizsoldat im Krieg gefallen ist. Der Verlust sitzt tief und ist nie ganz verheilt. Seine Schwiegertochter verschwand danach, zurück an die Sonnenküste. Brynn hat ihr nie verziehen. Er sprach schon früher schlecht über die Leute von dort – nun ist aus Misstrauen Bitterkeit geworden.\n\nGeblieben ist Mair, seine Enkelin. Sie lebt bei ihm, streitet sich mit ihm, widerspricht ihm bei jeder Gelegenheit – und ist das Einzige, was er mehr liebt als diesen Hof. Ihre Widerspenstigkeit treibt ihn zur Weißglut, doch niemand würde ihn je davon überzeugen, dass sie nicht sein größter Stolz ist.\n\nBrynn redet nicht gern über Gefühle. Aber wer genau hinsieht, erkennt: Solange er durch die Ställe geht, ist das Gestüt sicher.\n\nUnd wenn er eines Tages nicht mehr da ist, wird man erst begreifen, wie viel er getragen hat.",
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Brynn",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Brynn"
+        },
+        {
+          "label": "Aufgabe",
+          "value": "Stallmeister"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn"
+        },
+        {
+          "label": "Beziehung",
+          "value": "Großvater von Mair"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/brynn.jpg",
+        "biographyTitle": "Stallmeister",
+        "biographyText": "<p>Brynn ist länger auf dem Gestüt der Caerthwyn, als viele sich erinnern können. Manche sagen, er sei schon dagewesen, bevor die heutigen Ställe standen – und manchmal wirkt es, als wüsste er auch noch, wo die alten Balken begraben liegen. Er ist der Stallmeister, verantwortlich für Ordnung, Disziplin und das tägliche Funktionieren des Gestüts. Doch diese Titel greifen zu kurz. Brynn ist das Gedächtnis dieses Ortes.</p><p>Er steht unter der Familie Caerthwyn, doch in seinem Bereich ist er unangreifbar. Wer mit den Ställen, den Tieren oder den Stallburschen zu tun hat, kommt an Brynn nicht vorbei. Selbst Sath hört ihm zu – nicht aus Pflicht, sondern aus Respekt. Denn Brynn kennt den Hof, die Pferde und die Menschen besser als jeder andere. Er weiß, welches Tier nervös wird, wenn der Wind dreht, welcher Bursche lügt und welcher einfach nur Angst hat.</p><p>Brynn steht außerhalb der Familie und doch im Zentrum des Gestüts. Er ist Bindeglied zwischen Generationen, zwischen Arbeitern und Herrschaft, zwischen Vergangenheit und Gegenwart.</p><p>Die Beziehungen, die er pflegt, sind tief und alt:</p><p>Sath ist sein Vorgesetzter und zugleich ein Freund aus vielen Jahren gemeinsamer Verantwortung.</p><p>Maelor versteht ihn; sie trinken gern zusammen, schweigend oder lachend, je nach Abend.</p><p>Madog ist sein Gegenstück – der Erzähler, der Wirt, sein vielleicht bester Freund.</p><p>Cadog kennt ihn seit Ewigkeiten. Sie brauchen keine Worte, um sich zu respektiere</p><p>Die Jüngeren hat Brynn stets im Blick. Unfug entgeht ihm nicht lange – und wehe dem, der glaubt, er sehe nichts.</p><p>Der schwerste Schatten in seinem Leben ist der Tod seines Sohnes, der als Milizsoldat im Krieg gefallen ist. Der Verlust sitzt tief und ist nie ganz verheilt. Seine Schwiegertochter verschwand danach, zurück an die Sonnenküste. Brynn hat ihr nie verziehen. Er sprach schon früher schlecht über die Leute von dort – nun ist aus Misstrauen Bitterkeit geworden.</p><p>Geblieben ist Mair, seine Enkelin. Sie lebt bei ihm, streitet sich mit ihm, widerspricht ihm bei jeder Gelegenheit – und ist das Einzige, was er mehr liebt als diesen Hof. Ihre Widerspenstigkeit treibt ihn zur Weißglut, doch niemand würde ihn je davon überzeugen, dass sie nicht sein größter Stolz ist.</p><p>Brynn redet nicht gern über Gefühle. Aber wer genau hinsieht, erkennt: Solange er durch die Ställe geht, ist das Gestüt sicher.</p><p>Und wenn er eines Tages nicht mehr da ist, wird man erst begreifen, wie viel er getragen hat.</p>",
+        "documentsTitle": "Gestüt und Familie",
+        "documents": [
+          {
+            "title": "Gestüt Caerthwyn",
+            "text": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+            "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=gestuet-caerthwyn"
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z"
+  }
+}

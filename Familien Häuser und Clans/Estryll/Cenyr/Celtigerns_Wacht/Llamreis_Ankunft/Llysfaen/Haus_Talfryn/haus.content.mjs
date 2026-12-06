@@ -14,10 +14,11 @@ export const HOUSE_CONTENT = {
   "showMotto": false,
   "registerPage": true,
   "prepared": true,
-  "contentVersion": "20261103-cenyr-editorial-v2",
+  "contentVersion": "20261205-llysfaen-crests",
   "biographyManagedExternally": false,
-  "biographySourceRevision": 3,
+  "biographySourceRevision": 4,
   "biographyPreviousDefaultFingerprints": [
+    "2326:700797a:b3d011ec",
     "2450:82ac3812:cb6eefa4"
   ],
   "biographyIntroTitle": "Über das Haus",
@@ -114,7 +115,7 @@ export const HOUSE_CONTENT = {
     "historicalFigures": "Einzelne historische Persönlichkeiten sind bislang nicht näher überliefert."
   },
   "images": {
-    "crest": "../Stammbäume/assets/images/placeholders/neutral-crest.png",
+    "crest": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Llysfaen/Talfryn.png",
     "scene": "Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Llysfaen/Haus_Talfryn/assets/hausdarstellung-2026-11-03.png",
     "sceneAlt": "Bürgerliche Hausdarstellung · Familie Talfryn",
     "banner": "../Stammbäume/assets/images/regions/celtigerns-wacht.png"

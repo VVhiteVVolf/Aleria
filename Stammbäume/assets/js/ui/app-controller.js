@@ -1077,14 +1077,14 @@ export function createAppController({
       && !localFamilySource?.loadById(familyId);
   }
 
-  function createEmptyWorkspaceFamily() {
+  function createEmptyWorkspaceFamily(placement) {
     const usedIds = [store.getState().family.document.id];
     let familyId = createRecordId('entwurf', usedIds);
     while (localFamilySource?.loadById(familyId)) {
       usedIds.push(familyId);
       familyId = createRecordId('entwurf', usedIds);
     }
-    return createEmptyFamily(familyId);
+    return createEmptyFamily(familyId, placement);
   }
 
   async function handleAction(actionElement) {
@@ -1354,7 +1354,7 @@ export function createAppController({
         break;
       }
       case 'start-empty-family': {
-        const family = createEmptyWorkspaceFamily();
+        const family = createEmptyWorkspaceFamily(newFamilyDialog.readEmptyFamilyPlacement());
         store.replaceFamily(family, { source: 'new-empty-family' });
         store.selectPerson('');
         const target = new URL(runtime.location.href);
@@ -1375,10 +1375,6 @@ export function createAppController({
         break;
       case 'open-local-drafts':
         localDraftBrowser?.open(state.family.document.id, actionElement);
-        break;
-      case 'export-family':
-        downloadFamilyJson(state.family, documentRef);
-        toast('Stammbaum wurde als JSON exportiert.');
         break;
       case 'export-png': {
         actionElement.disabled = true;
@@ -1402,14 +1398,19 @@ export function createAppController({
         break;
       case 'export-family-bundle': {
         actionElement.disabled = true;
-        toast('Vollständiges Paket wird gepackt …', { duration: 20000 });
+        toast('Stammbaum und Bilder werden gepackt …', { duration: 20000 });
         try {
           const result = await downloadFamilyBundle(state.family, { documentRef, runtime });
-          toast(result.failedCount
-            ? `Paket exportiert · ${result.failedCount} von ${result.imageCount} Bildern konnten nicht mitexportiert werden.`
-            : `Paket exportiert · ${result.imageCount} Bilder enthalten.`, { duration: 6000 });
+          const label = result.packedCount === 1 ? '1 Bild' : `${result.packedCount} Bilder`;
+          const missing = result.failedCount ? ` Für ${result.failedCount} von ${result.imageCount} Bildverweisen war die Quelle nicht verfügbar.` : '';
+          toast(`Stammbaum exportiert · ${label} enthalten.${missing}`, { duration: 6000 });
         } catch (error) {
-          toast(error.message || 'Das Paket konnte nicht erzeugt werden.', { error: true, duration: 5000 });
+          try {
+            downloadFamilyJson(state.family, documentRef);
+            toast(`Stammbaum als JSON exportiert. ${error.message || 'Das Paket konnte nicht erzeugt werden.'}`, { error: true, duration: 8000 });
+          } catch (fallbackError) {
+            toast(fallbackError.message || 'Der Stammbaum konnte nicht exportiert werden.', { error: true, duration: 6000 });
+          }
         } finally {
           actionElement.disabled = false;
         }
@@ -1595,6 +1596,7 @@ export function createAppController({
       title: values.title,
       folderPath: values.folderPath,
       folderIcons: values.folderIcons,
+      knownFolderPath: values.knownFolderPath,
       rankId: values.rankId,
       unclassified: values.unclassified
     }, runtime.localStorage);
@@ -1802,6 +1804,7 @@ export function createAppController({
     personSearch.destroy();
     unsubscribe?.();
     chartSession?.destroy();
+    chartSession = null;
     personBiographyDialog.destroy();
     houseBiographyDialog.destroy();
   }

@@ -22,6 +22,7 @@ import { locateOfficePosts, officePlanPath } from '../../shared/cenyr-administra
 import { settlementDefinition } from '../../shared/cenyr-administration/settlement-government.mjs';
 import { buildSettlementOfficePlans } from '../../shared/cenyr-administration/settlement-plans.mjs';
 import { reviewedStaff } from '../Herrschaftsverwaltung/scripts/celtigerns-wacht-staff.mjs';
+import { prepareTerritorialHouses } from '../Herrschaftsverwaltung/territorial-navigation.mjs';
 
 const roster = JSON.parse(await readFile(new URL('../Herrschaftsverwaltung/roster.generated.json', import.meta.url), 'utf8'));
 const houses = roster.houses.map(house => ({ ...house, plans: buildOfficePlans(house) }));
@@ -32,6 +33,13 @@ const draig = houses.find(house => house.id === 'draig');
 const imogen = saethwyr.offices.finanzen.holder;
 const shadow = saethwyr.offices.spionage.holder;
 const idFor = name => roster.people.find(person => person.name === name)?.id;
+
+const kingdom = JSON.parse(await readFile(new URL('../Herrschaftsverwaltung/kingdom.generated.json', import.meta.url), 'utf8'));
+const territorialHouses = prepareTerritorialHouses(roster.houses, kingdom)
+  .map(house => ({ ...house, plans: buildOfficePlans(house) }));
+const subordinationDraft = options => createAssemblyState(territorialHouses, [...roster.free, ...kingdom.free], {
+  subordinationHouses: kingdom.subordinationHouses, ...options,
+});
 
 test('the workbench and public office plans use the same available portrait', async () => {
   const portraits = [
@@ -422,6 +430,105 @@ test('additional posts and cross-house drafts survive storage, export and valida
   assert.equal(loaded.positions('gafyr').get('spionage/leitung').occupant, idFor('Kelyddon Gafyr'));
 });
 
+test('Haus Melyn can be subordinated to Saethwyr in the same draft as an appointment change', () => {
+  const backing = new Map();
+  const storage = { getItem: key => backing.get(key), setItem: (key, value) => backing.set(key, value) };
+  const draft = subordinationDraft({ storage });
+  assert.equal(draft.subordinationLiege('saethwyr').id, 'haus-saethwyr');
+  assert(!draft.houseSubordination('haus-melyn').liegeId);
+  draft.assign('saethwyr', 'finanzen/leitung', null);
+  assert(draft.setHouseSubordination('saethwyr', 'haus-melyn'));
+  assert(!draft.setHouseSubordination('saethwyr', 'haus-melyn'));
+
+  const exported = draft.serialize();
+  const file = JSON.parse(exported);
+  const [change] = file.houseSubordinations;
+  assert.equal(file.houseSubordinations.length, 1);
+  assert.equal(change.houseId, 'haus-melyn');
+  assert.match(change.houseName, /\bMelyn\b/u);
+  assert(!change.previousLiegeId);
+  assert.equal(change.liegeId, 'haus-saethwyr');
+  assert.equal(change.liegeName, 'Haus Saethwyr');
+  assert.deepEqual(file.houses.saethwyr.houseSubordinations, { 'haus-melyn': 'haus-saethwyr' });
+  assert.equal(file.houses.saethwyr.assignments['finanzen/leitung'], null);
+
+  const restored = subordinationDraft({ storage });
+  assert.deepEqual(restored.houseSubordinations('saethwyr'), [change]);
+  assert.equal(restored.serialize(), exported);
+  assert(restored.removeHouseSubordination('saethwyr', 'haus-melyn'));
+  assert(!restored.houseSubordination('haus-melyn').liegeId);
+  assert(restored.undo());
+  assert.equal(restored.serialize(), exported);
+  assert(restored.reset('saethwyr'));
+  assert(!restored.houseSubordination('haus-melyn').liegeId);
+
+  assert(draft.undo());
+  assert(!draft.houseSubordination('haus-melyn').liegeId);
+  assert.equal(draft.positions('saethwyr').get('finanzen/leitung').occupant, null);
+});
+
+test('partial transfer includes house subordinations for territorial scopes and preserves them on office import', () => {
+  const draft = subordinationDraft();
+  const house = { type: 'house', id: 'saethwyr' };
+  const county = { type: 'county', id: 'celtigerns-wacht' };
+  const office = { type: 'office', id: 'saethwyr', area: 'finanzen' };
+  draft.assign('saethwyr', 'finanzen/leitung', null);
+  draft.setHouseSubordination('saethwyr', 'haus-melyn');
+  draft.setHouseSubordination('gafyr', 'haus-hyfryd');
+
+  const houseFile = draft.serialize(house);
+  assert.deepEqual(JSON.parse(houseFile).houseSubordinations.map(change => change.houseId), ['haus-melyn']);
+  assert.deepEqual(new Set(JSON.parse(draft.serialize(county)).houseSubordinations.map(change => change.houseId)),
+    new Set(['haus-melyn', 'haus-hyfryd']));
+  const officeFile = JSON.parse(draft.serialize(office));
+  assert.equal(officeFile.houseSubordinations, undefined);
+  assert.equal(officeFile.houses.saethwyr.houseSubordinations, undefined);
+
+  const restored = subordinationDraft();
+  restored.setHouseSubordination('gafyr', 'haus-hyfryd');
+  assert(restored.importDraft(houseFile));
+  assert.equal(restored.houseSubordination('haus-melyn').liegeId, 'haus-saethwyr');
+  assert.equal(restored.houseSubordination('haus-hyfryd').liegeId, 'haus-gafyr');
+
+  officeFile.version = 11;
+  delete officeFile.houses.saethwyr.assignments['finanzen/leitung'];
+  assert(restored.importDraft(JSON.stringify(officeFile)));
+  assert.equal(restored.positions('saethwyr').get('finanzen/leitung').occupant, imogen);
+  assert.equal(restored.houseSubordination('haus-melyn').liegeId, 'haus-saethwyr');
+
+  const legacyHouse = JSON.parse(houseFile);
+  legacyHouse.version = 11;
+  delete legacyHouse.houseSubordinations;
+  delete legacyHouse.houses.saethwyr.houseSubordinations;
+  assert(restored.importDraft(JSON.stringify(legacyHouse)));
+  assert.equal(restored.positions('saethwyr').get('finanzen/leitung').occupant, null);
+  assert.equal(restored.houseSubordination('haus-melyn').liegeId, 'haus-saethwyr');
+});
+
+test('house subordinations reject circles and conflicting imports atomically', () => {
+  const draft = subordinationDraft();
+  assert.equal(draft.houseSubordination('haus-saethwyr').liegeId, 'haus-draig');
+  const initial = draft.serialize();
+  assert.throws(() => draft.setHouseSubordination('saethwyr', 'haus-draig'));
+  assert.throws(() => draft.setHouseSubordination('saethwyr', 'haus-saethwyr'));
+  assert.equal(draft.serialize(), initial);
+  assert(!draft.canUndo());
+
+  draft.setHouseSubordination('saethwyr', 'haus-melyn');
+  const original = draft.serialize();
+  const file = JSON.parse(original);
+  file.houses.gafyr.houseSubordinations = { 'haus-melyn': 'haus-gafyr' };
+  assert.throws(() => draft.importDraft(JSON.stringify(file)));
+  assert.equal(draft.serialize(), original);
+
+  assert(draft.setHouseSubordination('gafyr', 'haus-melyn'));
+  assert.equal(draft.houseSubordination('haus-melyn').liegeId, 'haus-gafyr');
+  assert.deepEqual(draft.houseSubordinations('saethwyr'), []);
+  assert(!draft.removeHouseSubordination('saethwyr', 'haus-melyn'));
+  assert(draft.undo());
+  assert.equal(draft.serialize(), original);
+});
+
 test('batches, detached default posts, local reporting and v1 role migrations preserve draft state', () => {
   let serial = 0;
   const draft = createAssemblyState(houses, roster.free, { makeId: () => `setup-${++serial}` });
@@ -478,13 +585,14 @@ test('v4 military drafts keep house appointments and stationing while freeing th
   assert.equal(guard.title, 'Waffenknecht der Hausmacht');
   assert.equal(guard.locality.name, 'Morfaen');
   const currentExport = draft.serialize();
-  assert.equal(JSON.parse(currentExport).version, 11);
+  assert.equal(JSON.parse(currentExport).version, 12);
   draft.importDraft(currentExport);
   assert.equal(draft.serialize(), currentExport);
 });
 
 test('local offices include settlements and documented seats, with previous assignments retained', () => {
-  assert.deepEqual(houses.map(house => house.plans.lehenswarte.slots.length), [5, 5, 5, 7, 13, 13, 15]);
+  assert.deepEqual(houses.map(house => house.plans.lehenswarte.slots.length), [5, 5, 5, 8, 13, 13, 15]);
+  assert.ok(houses.some(house => house.plans.lehenswarte.slots.some(slot => slot.place === 'Tŵr Traethlan')));
   const aberllan = draig.plans.lehenswarte.slots.find(slot => slot.place === 'Aberllan');
   assert.equal(people.get(aberllan.holder).name, 'Lyonnel Garrael');
   const gafyr = houses.find(house => house.id === 'gafyr');

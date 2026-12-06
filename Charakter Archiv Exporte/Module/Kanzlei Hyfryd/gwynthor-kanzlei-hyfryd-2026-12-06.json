@@ -1,0 +1,89 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-06T00:00:00+01:00",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Gwynthor-Stadt",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Gwynthor-Stadt"
+      ]
+    },
+    "entry": {
+      "schemaVersion": 1,
+      "id": "gwynthor-kanzlei-hyfryd",
+      "title": "Kanzlei Hyfryd",
+      "subtitle": "Fürsprache und Vertretung in Gwynthor",
+      "type": "Bürgerliche Kanzlei",
+      "category": "Gwynthor-Stadt",
+      "symbol": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/hyfryd.png",
+      "stamp": "Gwynthor-Stadt",
+      "image": "./assets/gwynthor-kanzlei-hyfryd/cover.webp",
+      "previewImage": "./assets/gwynthor-kanzlei-hyfryd/cover.webp",
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Übersicht",
+          "commentThreadKey": "uebersicht",
+          "image": "./assets/gwynthor-kanzlei-hyfryd/cover.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center 62%",
+          "description": "<p>Die Familie Hyfryd führt in Gwynthor eine eigene Kanzlei. Je nach Zuständigkeit vertritt sie Bürger in Rechtsstreitigkeiten bei Gericht oder am gräflichen Hof.</p><p>In der Kanzlei kann man ein Anliegen schildern, Unterlagen vorlegen und besprechen, ob die Hyfryd die Vertretung übernehmen können.</p><p><a href=\"../Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-hyfryd\">Familienakte Hyfryd</a> · <a href=\"./AleriaAlmanach.html?entry=gwynthor-kanzlei-hyfryd&amp;thread=gwynthor-kanzlei-hyfryd%3A%3Asession%3Aerstgespraech\">Zum Erstgespräch</a></p>",
+          "stats": [
+            [
+              "Ort",
+              "Gwynthor-Stadt"
+            ],
+            [
+              "Tätigkeit",
+              "Fürsprache in Rechtsstreitigkeiten"
+            ],
+            [
+              "Kanzleileitung",
+              "Gwenan Hyfryd"
+            ]
+          ]
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Fürsprache",
+          "commentThreadKey": "fuersprache",
+          "description": "<p>Wer sich in einer Rechtsstreitigkeit vertreten lassen möchte, kann sein Anliegen in der Kanzlei schildern. Bei einer offenen Forderung, einem umstrittenen Vertrag oder einer unklaren Besitzfrage prüfen die Hyfryd, welche Schriftstücke vorliegen, was sich daraus belegen lässt und wer etwas bezeugen kann.</p><p>Übernimmt die Kanzlei die Vertretung, bereitet sie die Eingabe und die Unterlagen vor. Die Hyfryd tragen das Anliegen bei Gericht oder am gräflichen Hof vor, je nachdem, wer für die Sache zuständig ist.</p><p><a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-hyfryd&amp;mode=view&amp;person=gwenan-hyfryd\">Gwenan Hyfryd</a> leitet die Kanzlei als Rechtsgelehrte und prüft die Fälle und Eingaben. Sie lebt mit ihrem Mann Sion Trefran in Gwynthor. <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-hyfryd&amp;mode=view&amp;person=emyr-hyfryd\">Emyr Hyfryd</a> und <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-hyfryd&amp;mode=view&amp;person=rhidian-hyfryd\">Rhidian Hyfryd</a> vertreten Mandanten als Fürsprecher vor Gericht.</p><p><a href=\"./AleriaAlmanach.html?entry=celtigerns-wacht-anhoerung\">Das Offene Gericht in Celtigerns Wacht</a></p>"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Erstgespräch",
+          "commentThreadKey": "erstgespraech",
+          "image": "./assets/gwynthor-kanzlei-hyfryd/cover.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center 52%",
+          "sessionPage": true,
+          "sessionLocation": "Kanzlei Hyfryd · Gwynthor-Stadt",
+          "sessionIntro": "<p>Am Besuchertisch liegen ein Bogen für Notizen und ein Steingewicht, damit die Blätter im Luftzug liegen bleiben. Wer ein Schriftstück mitgebracht hat, kann es neben dem Tintenfass ausbreiten. Zwei Stühle stehen für Besucher bereit.</p><p>Zu Beginn wird gefragt, was geschehen ist, wer am Streit beteiligt ist und was die Partei erreichen möchte. Auch wer noch keine Unterlagen hat, kann sein Anliegen schildern.</p><p>Gwenan Hyfryd kann das Anliegen entgegennehmen und die Unterlagen prüfen. Für die Vorbereitung auf eine Anhörung kann das Gespräch mit Emyr Hyfryd oder Rhidian Hyfryd geführt werden.</p>",
+          "sessionHint": "Ein Anliegen schildern, Unterlagen vorlegen oder um Vertretung bitten.",
+          "sessionEmptyTitle": "Ein freier Stuhl am Besuchertisch",
+          "sessionEmptyText": "Wer ein Anliegen hat, kann das Gespräch beginnen.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        }
+      ]
+    }
+  }
+}

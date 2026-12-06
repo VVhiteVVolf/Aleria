@@ -1,0 +1,118 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-05T00:00:00Z",
+  "assignedTab": "Gestüt Caerthwyn",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "preserveWorldPersonIdentity": true,
+  "character": {
+    "id": "person--haus-caerthwyn--larna-caerthwyn",
+    "identity": {
+      "worldPersonId": "person--haus-caerthwyn--larna-caerthwyn"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-caerthwyn--larna-caerthwyn",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1730",
+      "death": "",
+      "houseId": "house-caerthwyn",
+      "houseName": "Haus Caerthwyn",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-caerthwyn",
+          "personId": "larna-caerthwyn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-05T00:00:00Z",
+          "lastSyncedAt": "2026-12-05T00:00:00Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-caerthwyn&mode=view&person=larna-caerthwyn",
+          "fingerprint": "{\"name\":\"Larna Caerthwyn\",\"title\":\"\",\"birth\":\"1730\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-caerthwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caerthwyn/larna-caerthwyn.jpg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"ffion-caerthwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caerthwyn--ffion-caerthwyn\",\"name\":\"Ffion Caerthwyn\"},{\"personId\":\"heston\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--heston\",\"name\":\"Heston\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "ffion-caerthwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-caerthwyn--ffion-caerthwyn",
+            "name": "Ffion Caerthwyn"
+          },
+          {
+            "personId": "heston",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--heston",
+            "name": "Heston"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "name": "Larna Caerthwyn",
+    "title": "Betreuung der Ponys und Fohlen",
+    "role": "Betreuung der Ponys und Fohlen",
+    "gender": "weiblich",
+    "status": "active",
+    "archived": false,
+    "birth": "1730",
+    "fraktion": "Gestüt Caerthwyn",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+    "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+    "portrait": "/Stammbäume/assets/images/portraits/haus-caerthwyn/larna-caerthwyn.jpg",
+    "bio": "Larna Caerthwyn ist noch jung, doch ihre Art fällt auf. Sie lernt eifrig, ist fleißig, neugierig und aufmerksam – nicht laut, nicht fordernd, sondern mit offenen Augen und ruhiger Konzentration. Larna ist kein Träumerkind. Sie beobachtet, merkt sich Dinge und stellt Fragen zur richtigen Zeit.\n\nAuf dem Gestüt kümmert sie sich um die jungen Ponys und Fohlen. Im Grunde spielt sie mit ihnen, füttert sie, bürstet Fell und Mähnen – doch hinter diesem Spiel steckt Ernsthaftigkeit. Sie erkennt früh, wenn ein Tier unruhig ist, wenn es Hunger hat oder Nähe sucht. Oft ist sie die Erste, die bemerkt, wenn etwas nicht stimmt.\n\nLarna ist damit die jüngste Ernsthafte der Familie. Sie drängt sich nicht vor, sie fordert keine Aufmerksamkeit, aber man übersieht sie nicht lange. Wer genauer hinsieht, erkennt, dass sie mehr aufnimmt, als sie preisgibt. Sie hört Gesprächen zu, merkt sich Abläufe und ahmt nach, was sinnvoll erscheint.\n\nWährend andere Kinder toben oder sich verlieren, bleibt Larna bei den Tieren. Ihre Ruhe überträgt sich auf die Fohlen, und umgekehrt geben sie ihr Sicherheit. Niemand hat ihr gesagt, dass dies wichtig ist – sie hat es selbst verstanden.\n\nLarna wirkt wie jemand, der noch am Anfang steht, aber bereits weiß, wohin er gehört. Und viele auf dem Gestüt sind sich sicher: Aus ihr wird eines Tages mehr als nur eine Helferin. Sie wird eine, die versteht.",
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Larna Caerthwyn",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Larna Caerthwyn"
+        },
+        {
+          "label": "Aufgabe",
+          "value": "Betreuung der Ponys und Fohlen"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn"
+        },
+        {
+          "label": "Beziehung",
+          "value": "Tochter von Ffion"
+        },
+        {
+          "label": "Geburt",
+          "value": "1730"
+        }
+      ],
+      "biography": {
+        "portrait": "/Stammbäume/assets/images/portraits/haus-caerthwyn/larna-caerthwyn.jpg",
+        "biographyTitle": "Betreuung der Ponys und Fohlen",
+        "biographyText": "<p>Larna Caerthwyn ist noch jung, doch ihre Art fällt auf. Sie lernt eifrig, ist fleißig, neugierig und aufmerksam – nicht laut, nicht fordernd, sondern mit offenen Augen und ruhiger Konzentration. Larna ist kein Träumerkind. Sie beobachtet, merkt sich Dinge und stellt Fragen zur richtigen Zeit.</p><p>Auf dem Gestüt kümmert sie sich um die jungen Ponys und Fohlen. Im Grunde spielt sie mit ihnen, füttert sie, bürstet Fell und Mähnen – doch hinter diesem Spiel steckt Ernsthaftigkeit. Sie erkennt früh, wenn ein Tier unruhig ist, wenn es Hunger hat oder Nähe sucht. Oft ist sie die Erste, die bemerkt, wenn etwas nicht stimmt.</p><p>Larna ist damit die jüngste Ernsthafte der Familie. Sie drängt sich nicht vor, sie fordert keine Aufmerksamkeit, aber man übersieht sie nicht lange. Wer genauer hinsieht, erkennt, dass sie mehr aufnimmt, als sie preisgibt. Sie hört Gesprächen zu, merkt sich Abläufe und ahmt nach, was sinnvoll erscheint.</p><p>Während andere Kinder toben oder sich verlieren, bleibt Larna bei den Tieren. Ihre Ruhe überträgt sich auf die Fohlen, und umgekehrt geben sie ihr Sicherheit. Niemand hat ihr gesagt, dass dies wichtig ist – sie hat es selbst verstanden.</p><p>Larna wirkt wie jemand, der noch am Anfang steht, aber bereits weiß, wohin er gehört. Und viele auf dem Gestüt sind sich sicher: Aus ihr wird eines Tages mehr als nur eine Helferin. Sie wird eine, die versteht.</p>",
+        "documentsTitle": "Gestüt und Familie",
+        "documents": [
+          {
+            "title": "Gestüt Caerthwyn",
+            "text": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+            "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=gestuet-caerthwyn"
+          },
+          {
+            "title": "Stammbaum Caerthwyn",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-caerthwyn&mode=view&person=larna-caerthwyn"
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z"
+  }
+}

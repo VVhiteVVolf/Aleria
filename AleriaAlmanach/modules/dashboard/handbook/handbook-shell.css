@@ -204,10 +204,7 @@
 
 [data-almanach-design="handbook"] .almanach-left-register {
   min-height: 2.95rem;
-  grid-template-columns: 1.85rem minmax(0, 1fr);
-  gap: 0.55rem;
   justify-items: start;
-  padding: 0.4rem 0.5rem;
   border-radius: 2px 0 0 2px;
   color: var(--handbook-light-muted);
   text-align: left;
@@ -228,8 +225,6 @@
 }
 
 [data-almanach-design="handbook"] .almanach-left-register img {
-  width: 1.85rem;
-  height: 1.85rem;
   filter: saturate(0.7);
 }
 
@@ -314,6 +309,17 @@
     width: var(--handbook-register-width, var(--handbook-default-register-width));
     flex-basis: var(--handbook-register-width, var(--handbook-default-register-width));
   }
+
+  [data-almanach-design="handbook"] .almanach-left-register {
+    grid-template-columns: 1.85rem minmax(0, 1fr);
+    gap: 0.55rem;
+    padding: 0.4rem 0.5rem;
+  }
+
+  [data-almanach-design="handbook"] .almanach-left-register img {
+    width: 1.85rem;
+    height: 1.85rem;
+  }
 }
 
 @media (min-width: 112rem) {
@@ -326,18 +332,11 @@
 }
 
 @media (max-width: 1100px) {
-  [data-almanach-design="handbook"] .almanach-left-registers { padding: 0.45rem 0.7rem; }
-  [data-almanach-design="handbook"] .almanach-left-register[data-register-compact] {
-    flex: 0 0 auto;
-    min-width: 0;
-    width: auto;
-  }
-  [data-almanach-design="handbook"] .almanach-left-register[data-register-compact] img {
-    width: 1.75rem;
-    height: 1.75rem;
-  }
-  [data-almanach-design="handbook"] .almanach-left-register[data-register-compact] .almanach-left-register-copy small {
-    display: none;
+  [data-almanach-design="handbook"] .almanach-left-register-toggle {
+    font: 700 1rem/1.25 var(--handbook-display);
+    color: var(--handbook-brass);
+    background: var(--handbook-cover-raised);
+    border-color: var(--handbook-rim);
   }
 }
 

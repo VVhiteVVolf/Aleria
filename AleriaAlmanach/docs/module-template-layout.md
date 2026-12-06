@@ -1,8 +1,35 @@
 # Gemeinsames Modullayout
 
-Stand: 2026-09-09
+Die registrierten Vorlagen verwenden die gemeinsame Papier- und Schriftpalette.
+Ihre charakteristischen Karten, Dossiers, Tabellen und Diagramme bleiben
+erhalten. Kapitelreiter stehen sichtbar unter der Hauptnavigation. Zusätzliche
+Aktionen liegen im Menü `…`.
 
-Alle 30 registrierten Vorlagen verwenden die gemeinsame Papier- und Schriftpalette. Ihre charakteristischen Karten, Dossiers, Tabellen und Diagramme bleiben erhalten. Kapitelreiter stehen weiterhin sichtbar unter der Hauptnavigation; zusätzliche Aktionen liegen im Menü `…`.
+## Vorlagen und Vorbilder
+
+Die [Vorlagenregistrierung](../modules/module-editor/module-editor-templates.js)
+legt Seitentypen, Typmarker, Editor-, Vorschau- und Renderer-Anbindungen fest.
+Wähle für eine neue oder überarbeitete Seite den vorhandenen Seitentyp und
+prüfe ein ausgearbeitetes Beispiel in der Leseransicht, in den Editoren und
+in der Datenquelle. Aus dem Beispiel folgen Felder, Navigation und Aktionen.
+Inhalte, Bilder und Bedingungen folgen den Quellen des neuen Auftrags.
+Nenne vor der ersten Änderung je Seitentyp das geöffnete Beispiel, den
+registrierten Renderer und die verwendeten Skills für den Auftrag.
+Den vollständigen Arbeitsablauf beschreiben die [Projektanweisungen](../../AGENTS.md).
+
+| Verwendung | Vorhandene Vorlage und Vorbild |
+| --- | --- |
+| Personal, Rang und Unterstellung | `hierarchy` mit `hierarchyPage`. Die [Gwynthorer Gestüte](../modules/gwynthor-horse-studs/README.md) zeigen echte Reiter, Ebenen und direkte Unterstellungen. |
+| Dienste und Zuchtangebote | `guild-services` mit `guildServicesPage`. Das [Service-Template](../modules/guild-services/README.md) dokumentiert die Felder und die gemeinsame Bearbeitung in beiden Editoren. [Federkiels Dienste](../modules/federkiel-gwynthor/federkiel-services.mjs) zeigen Dienstkarten mit eigenen Icons. |
+| Waren und Pferdeangebote | `goods` für das Warenverzeichnis. `trade-catalog` mit `tradeCatalogPage` für katalogisierte Angebote. Die [Pferdekartenquelle](../modules/trade-catalog/horse-catalog-items.mjs) zeigt die Felder und Aktionen beim Kauf. Für Bestand und Anfragen dieselben geeigneten Güterkartenfelder nutzen und die Aktion nach dem tatsächlichen Angebot wählen. |
+| Szenen und interaktive Spielsitzungen | `scene` für Szenenseiten. `session` mit `sessionPage` für interaktive Spielsitzungen. Der [Tirfelyn-Hof](../modules/tirfelyn-hof/README.md) zeigt Schauplätze, Szenenbilder und fest zugeordnete Kommentarthreads. |
+| Weitere Fachseiten | Die Registry umfasst auch `economy-calculation`, `family-directory`, `newspaper`, `notice-board-embed`, `organization-network`, `rank-directory` und `theatre-program`. Das [Theaterrepertoire](../modules/theatre-program/README.md) dokumentiert einen ausgearbeiteten Beispieltyp. |
+
+Das lokal ausgearbeitete Gestüt Caerthwyn ergänzt die Vorbilder um
+Zuchtberatung, Pflegebestand und Nachzucht mit Kaufanfragen. Wenn es in der
+Arbeitskopie vorhanden ist, unter `AleriaAlmanach/modules/gestuet-caerthwyn/`
+die README und die Quellen `caerthwyn-rosters.mjs`, `caerthwyn-services.mjs`,
+`caerthwyn-horse-goods.mjs` und `caerthwyn-scenes.mjs` heranziehen.
 
 ## Zuständigkeiten
 
@@ -16,18 +43,24 @@ Alle 30 registrierten Vorlagen verwenden die gemeinsame Papier- und Schriftpalet
 
 Die Vorschau rendert in der verfügbaren Breite und Höhe, unter Berücksichtigung der gewählten Modulgröße. Lange Inhalte scrollen innerhalb der Seite und verkleinern nicht mehr den gesamten Text. Schmale Dossiers verwenden natürlichen vertikalen Inhaltsfluss; Turnierbäume und andere breite Diagramme behalten ihre eigenen Scroll- bzw. Verschiebebereiche.
 
-## Behobene Funktionsfehler
+## Verhalten der gemeinsamen Oberfläche
 
 - Sprachzitate und ihre Urheber bleiben beim Einsammeln und Speichern der großen Editorform erhalten; beide Felder sind auch inline bearbeitbar und löschbar.
 - Pfeiltasten zum Wechsel der Alphabetebene wechseln nicht gleichzeitig die Modulseite.
 - Überlappungen und abgeschnittene Inhalte in schmalen Biografie-, Bestiarium-, Quest-, Artefakt-, Rezept-, Kasten- und Kopfgeldansichten sind korrigiert.
 - Turnierfußzeilen und Session-Bedienelemente brechen bei wenig Platz um.
 
-## Überprüfung
+## Prüfung im aktuellen Arbeitsstand
 
-`npm run check:templates` prüft die aktiven Almanach-Assets, 30 Registry-Verträge, 87 Laufzeitabhängigkeiten sowie JSON-Roundtrips, Typmarker und Referenzintegrität für 33 Defaultseiten. Die Skripte laufen im ESM-Projekt; die Prüfung eines inzwischen entfernten Orte-Loaders wurde durch Prüfungen des aktiven Almanach-Einstiegs ersetzt.
+Beginne mit den in der README des betroffenen Moduls dokumentierten
+Buildern im Prüfmodus und nutze die passenden Fachtests des Moduls.
+`npm --prefix AleriaAlmanach run check:templates` prüft vom Projektstamm
+aus die aktiven Almanach-Assets, Registry-Verträge und Laufzeitabhängigkeiten
+sowie JSON-Rundläufe, Typmarker und Referenzintegrität. Am 5. Dezember 2026
+zählte der Asset-Check 38 registrierte Vorlagen und 108 Laufzeitabhängigkeiten.
+Die Prüfausgabe liefert die Zahlen für den jeweiligen Stand der Registry.
 
-Gezielte Regressionstests:
+Gezielte Regressionstests im Ordner `AleriaAlmanach/`
 
 ```sh
 node tests/modal-navigation.test.mjs
@@ -35,6 +68,23 @@ node tests/standard-page-comments.test.mjs
 node tests/language-module-editor.test.mjs
 node tests/module-preview.test.mjs
 ```
+
+Wähle aus den Modulakten die betroffenen Beispielseiten und prüfe sie mit
+dem passenden lokalen Browser-Harness auf Desktop und Mobil. Öffne
+Leseransicht, beide Editoren und Vorschauen, soweit die Änderung diese
+betrifft. Gleiche die sichtbaren Felder, Reiter und Aktionen mit der Vorlage
+ab und prüfe bei Änderungen der Bearbeitung das Speichern, Wiederöffnen
+und den JSON-Rücklauf. Der [Editor-Leitfaden](module-editor-coverage.md)
+beschreibt die Felder und Prüfschritte im Detail. Halte zum Abschluss die
+ausgeführten Befehle und ihre Ergebnisse sowie die tatsächlich geöffneten
+Browserfälle mit Ansichten und Bildschirmgrößen fest. Gib bei Bedarf die
+Prüfbelege und die für die Abnahme noch offenen Prüfungen an.
+
+## Browser- und Prüfnachweis vom 9. September 2026
+
+Der damalige Stand umfasste 30 Registry-Verträge, 87
+Laufzeitabhängigkeiten und 33 Defaultseiten. Die folgenden Browserzahlen
+und Beobachtungen beziehen sich auf diesen Durchlauf.
 
 Lokaler Edge-Durchlauf: 186 Ansichten bei 1440 und 390 Pixeln Fensterbreite. Alle Defaultseiten wurden lesend geprüft; für jede Vorlage zusätzlich die erste Seite in Inline- und Vollvorschau sowie der Datenrücklauf der vollständigen Editorform. Keine JavaScript-Fehler, fehlenden lokalen Ressourcen, erkannten unbeabsichtigten horizontalen Überläufe oder verlorenen bestehenden Defaultwerte. Bildvergleiche ergänzten die Geometrieprüfung.
 

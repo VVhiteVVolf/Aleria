@@ -1,0 +1,211 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--caerthwyn-eira",
+  "slug": "eira",
+  "identity": {
+    "name": "Eira",
+    "aliases": [],
+    "worldPersonId": "caerthwyn-eira"
+  },
+  "classification": {
+    "primary": {
+      "kind": "place",
+      "id": "gestut-caerthwyn",
+      "label": "Gestüt Caerthwyn",
+      "source": "archive-tab"
+    },
+    "familyStatus": "pending",
+    "families": [],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gestut-caerthwyn",
+        "label": "Gestüt Caerthwyn",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gestüt Caerthwyn"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "caerthwyn-eira",
+      "documentIds": [
+        "caerthwyn-eira"
+      ],
+      "documents": [
+        {
+          "documentId": "caerthwyn-eira",
+          "createdAt": "2026-12-05T00:00:00Z",
+          "updatedAt": "2026-12-05T00:00:00Z"
+        }
+      ]
+    },
+    "familyTree": [],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Gestuet Caerthwyn/eira.json",
+    "sourceExportedAt": "2026-12-05T00:00:00Z",
+    "sourceUpdatedAt": "2026-12-05T00:00:00Z",
+    "sourceDocumentIds": [
+      "caerthwyn-eira"
+    ],
+    "contentHash": "489149404930ef84f0c81c2ba6965517b5ccffd8f018793a156bba8717d7f73b"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "gestuet-caerthwyn"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "caerthwyn-eira",
+        "identity": {
+          "worldPersonId": "caerthwyn-eira"
+        },
+        "genealogy": {
+          "worldPersonId": "caerthwyn-eira",
+          "sex": "female",
+          "sources": []
+        },
+        "name": "Eira",
+        "title": "Köchin",
+        "role": "Köchin",
+        "gender": "weiblich",
+        "status": "active",
+        "archived": false,
+        "fraktion": "Gestüt Caerthwyn",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+        "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+        "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/eira.jpg",
+        "bio": "Eira ist keine laute Frau – aber niemand legt sich mit ihr an. Sie gehört seit Jahrzehnten zum Gestüt. Heute arbeitet sie als Köchin im gestütseigenen Gasthaus, doch wer glaubt, sie habe sich zurückgezogen, irrt. Eira hat nur ihren Platz gewechselt.\n\nSie ist warmherzig, aber bestimmt. Praktisch denkend, klar im Wort und aufmerksam im Schweigen. Eira hört mehr zu, als sie spricht – und genau deshalb wissen die meisten Menschen gar nicht, wie viel sie weiß. Wenn jemand hungrig, verletzt oder einfach fertig ist, landet er zuerst bei ihr, nicht bei der Heilerin. Ein Teller, ein Becher, ein Stuhl am Tisch – oft ist das der Anfang von allem.\n\nWenn Eira sagt: „Setz dich.“, dann setzt man sich. Nicht aus Angst, sondern weil man spürt, dass es jetzt genau das Richtige ist. Ihre Präsenz sagt nur eines: „Iss. Ruh dich aus. Morgen geht’s weiter.“\n\nFrüher war Eira Pferdeausbilderin. Sie verstand Tiere, bevor sie Worte dafür hatte. Dieses Wissen trägt sie noch immer in sich, auch wenn ihre Arbeit heute im Haus liegt. Sie erkennt Erschöpfung, bevor jemand sie zugibt, und sieht Sorgen, lange bevor sie ausgesprochen werden.\n\nZu Cadog, ihrem Sohn, pflegt sie ein nüchternes, ehrliches Verhältnis. Sie ist stolz auf ihn, würde das aber niemals so sagen. Stattdessen kommentiert sie sein Amt trocken und mit einem Hauch Spott: „Werkzeug rostet, wenn man’s nicht pflegt – gilt auch für Männer.“\n\nMit Hollie verbindet sie eine tiefe Freundschaft. Die beiden teilen Arbeit, Klatsch und Schweigen gleichermaßen. Sie wissen, wann Worte nötig sind – und wann nicht.\n\nFür die Stallburschen ist Eira eine absolute Respektsperson. Taran hat ein bisschen Angst vor ihr. Celyn hilft ihr ungefragt. Beides weiß sie – und kommentiert es nicht.\n\nMair versorgt sie regelmäßig mit Essen, manchmal wortlos, manchmal mit einem knappen Nicken. Es ist ihre Art, Dank zu zeigen.",
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Eira",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Eira"
+            },
+            {
+              "label": "Aufgabe",
+              "value": "Köchin"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn"
+            },
+            {
+              "label": "Beziehung",
+              "value": "Mutter von Cadog"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/eira.jpg",
+            "biographyTitle": "Köchin",
+            "biographyText": "<p>Eira ist keine laute Frau – aber niemand legt sich mit ihr an. Sie gehört seit Jahrzehnten zum Gestüt. Heute arbeitet sie als Köchin im gestütseigenen Gasthaus, doch wer glaubt, sie habe sich zurückgezogen, irrt. Eira hat nur ihren Platz gewechselt.</p><p>Sie ist warmherzig, aber bestimmt. Praktisch denkend, klar im Wort und aufmerksam im Schweigen. Eira hört mehr zu, als sie spricht – und genau deshalb wissen die meisten Menschen gar nicht, wie viel sie weiß. Wenn jemand hungrig, verletzt oder einfach fertig ist, landet er zuerst bei ihr, nicht bei der Heilerin. Ein Teller, ein Becher, ein Stuhl am Tisch – oft ist das der Anfang von allem.</p><p>Wenn Eira sagt: „Setz dich.“, dann setzt man sich. Nicht aus Angst, sondern weil man spürt, dass es jetzt genau das Richtige ist. Ihre Präsenz sagt nur eines: „Iss. Ruh dich aus. Morgen geht’s weiter.“</p><p>Früher war Eira Pferdeausbilderin. Sie verstand Tiere, bevor sie Worte dafür hatte. Dieses Wissen trägt sie noch immer in sich, auch wenn ihre Arbeit heute im Haus liegt. Sie erkennt Erschöpfung, bevor jemand sie zugibt, und sieht Sorgen, lange bevor sie ausgesprochen werden.</p><p>Zu Cadog, ihrem Sohn, pflegt sie ein nüchternes, ehrliches Verhältnis. Sie ist stolz auf ihn, würde das aber niemals so sagen. Stattdessen kommentiert sie sein Amt trocken und mit einem Hauch Spott: „Werkzeug rostet, wenn man’s nicht pflegt – gilt auch für Männer.“</p><p>Mit Hollie verbindet sie eine tiefe Freundschaft. Die beiden teilen Arbeit, Klatsch und Schweigen gleichermaßen. Sie wissen, wann Worte nötig sind – und wann nicht.</p><p>Für die Stallburschen ist Eira eine absolute Respektsperson. Taran hat ein bisschen Angst vor ihr. Celyn hilft ihr ungefragt. Beides weiß sie – und kommentiert es nicht.</p><p>Mair versorgt sie regelmäßig mit Essen, manchmal wortlos, manchmal mit einem knappen Nicken. Es ist ihre Art, Dank zu zeigen.</p>",
+            "documentsTitle": "Gestüt und Familie",
+            "documents": [
+              {
+                "title": "Gestüt Caerthwyn",
+                "text": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+                "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=gestuet-caerthwyn"
+              }
+            ]
+          }
+        },
+        "createdAt": "2026-12-05T00:00:00Z",
+        "updatedAt": "2026-12-05T00:00:00Z"
+      }
+    ]
+  },
+  "character": {
+    "id": "caerthwyn-eira",
+    "identity": {
+      "worldPersonId": "caerthwyn-eira"
+    },
+    "genealogy": {
+      "worldPersonId": "caerthwyn-eira",
+      "sex": "female",
+      "sources": [],
+      "status": "",
+      "birth": "",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "",
+      "portraitPlaceholder": "",
+      "tags": [],
+      "relationships": {
+        "parents": [],
+        "partners": [],
+        "children": []
+      }
+    },
+    "name": "Eira",
+    "title": "Köchin",
+    "role": "Köchin",
+    "gender": "weiblich",
+    "status": "active",
+    "archived": false,
+    "fraktion": "Gestüt Caerthwyn",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+    "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+    "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/eira.jpg",
+    "bio": "Eira ist keine laute Frau – aber niemand legt sich mit ihr an. Sie gehört seit Jahrzehnten zum Gestüt. Heute arbeitet sie als Köchin im gestütseigenen Gasthaus, doch wer glaubt, sie habe sich zurückgezogen, irrt. Eira hat nur ihren Platz gewechselt.\n\nSie ist warmherzig, aber bestimmt. Praktisch denkend, klar im Wort und aufmerksam im Schweigen. Eira hört mehr zu, als sie spricht – und genau deshalb wissen die meisten Menschen gar nicht, wie viel sie weiß. Wenn jemand hungrig, verletzt oder einfach fertig ist, landet er zuerst bei ihr, nicht bei der Heilerin. Ein Teller, ein Becher, ein Stuhl am Tisch – oft ist das der Anfang von allem.\n\nWenn Eira sagt: „Setz dich.“, dann setzt man sich. Nicht aus Angst, sondern weil man spürt, dass es jetzt genau das Richtige ist. Ihre Präsenz sagt nur eines: „Iss. Ruh dich aus. Morgen geht’s weiter.“\n\nFrüher war Eira Pferdeausbilderin. Sie verstand Tiere, bevor sie Worte dafür hatte. Dieses Wissen trägt sie noch immer in sich, auch wenn ihre Arbeit heute im Haus liegt. Sie erkennt Erschöpfung, bevor jemand sie zugibt, und sieht Sorgen, lange bevor sie ausgesprochen werden.\n\nZu Cadog, ihrem Sohn, pflegt sie ein nüchternes, ehrliches Verhältnis. Sie ist stolz auf ihn, würde das aber niemals so sagen. Stattdessen kommentiert sie sein Amt trocken und mit einem Hauch Spott: „Werkzeug rostet, wenn man’s nicht pflegt – gilt auch für Männer.“\n\nMit Hollie verbindet sie eine tiefe Freundschaft. Die beiden teilen Arbeit, Klatsch und Schweigen gleichermaßen. Sie wissen, wann Worte nötig sind – und wann nicht.\n\nFür die Stallburschen ist Eira eine absolute Respektsperson. Taran hat ein bisschen Angst vor ihr. Celyn hilft ihr ungefragt. Beides weiß sie – und kommentiert es nicht.\n\nMair versorgt sie regelmäßig mit Essen, manchmal wortlos, manchmal mit einem knappen Nicken. Es ist ihre Art, Dank zu zeigen.",
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Eira",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Eira"
+        },
+        {
+          "label": "Aufgabe",
+          "value": "Köchin"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn"
+        },
+        {
+          "label": "Beziehung",
+          "value": "Mutter von Cadog"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/eira.jpg",
+        "biographyTitle": "Köchin",
+        "biographyText": "<p>Eira ist keine laute Frau – aber niemand legt sich mit ihr an. Sie gehört seit Jahrzehnten zum Gestüt. Heute arbeitet sie als Köchin im gestütseigenen Gasthaus, doch wer glaubt, sie habe sich zurückgezogen, irrt. Eira hat nur ihren Platz gewechselt.</p><p>Sie ist warmherzig, aber bestimmt. Praktisch denkend, klar im Wort und aufmerksam im Schweigen. Eira hört mehr zu, als sie spricht – und genau deshalb wissen die meisten Menschen gar nicht, wie viel sie weiß. Wenn jemand hungrig, verletzt oder einfach fertig ist, landet er zuerst bei ihr, nicht bei der Heilerin. Ein Teller, ein Becher, ein Stuhl am Tisch – oft ist das der Anfang von allem.</p><p>Wenn Eira sagt: „Setz dich.“, dann setzt man sich. Nicht aus Angst, sondern weil man spürt, dass es jetzt genau das Richtige ist. Ihre Präsenz sagt nur eines: „Iss. Ruh dich aus. Morgen geht’s weiter.“</p><p>Früher war Eira Pferdeausbilderin. Sie verstand Tiere, bevor sie Worte dafür hatte. Dieses Wissen trägt sie noch immer in sich, auch wenn ihre Arbeit heute im Haus liegt. Sie erkennt Erschöpfung, bevor jemand sie zugibt, und sieht Sorgen, lange bevor sie ausgesprochen werden.</p><p>Zu Cadog, ihrem Sohn, pflegt sie ein nüchternes, ehrliches Verhältnis. Sie ist stolz auf ihn, würde das aber niemals so sagen. Stattdessen kommentiert sie sein Amt trocken und mit einem Hauch Spott: „Werkzeug rostet, wenn man’s nicht pflegt – gilt auch für Männer.“</p><p>Mit Hollie verbindet sie eine tiefe Freundschaft. Die beiden teilen Arbeit, Klatsch und Schweigen gleichermaßen. Sie wissen, wann Worte nötig sind – und wann nicht.</p><p>Für die Stallburschen ist Eira eine absolute Respektsperson. Taran hat ein bisschen Angst vor ihr. Celyn hilft ihr ungefragt. Beides weiß sie – und kommentiert es nicht.</p><p>Mair versorgt sie regelmäßig mit Essen, manchmal wortlos, manchmal mit einem knappen Nicken. Es ist ihre Art, Dank zu zeigen.</p>",
+        "documentsTitle": "Gestüt und Familie",
+        "documents": [
+          {
+            "title": "Gestüt Caerthwyn",
+            "text": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+            "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=gestuet-caerthwyn"
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z",
+    "aliases": []
+  }
+}

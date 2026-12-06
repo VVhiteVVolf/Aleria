@@ -8,6 +8,7 @@ import { createHash } from 'node:crypto';
 export const CHARACTER_DATABASE_SCHEMA_VERSION = 1;
 const CHARACTER_OVERLAY_MARKER = '__aleriaCharacterOverlay';
 const CHARACTER_SNAPSHOT_MARKER = '__aleriaCharacterSnapshot';
+const CHARACTER_SCOPED_IDENTITY = Symbol('scopedCharacterIdentity');
 
 const GROUP_TABS = new Map([
   ['zum roten drachen', 'Zum Roten Drachen'],
@@ -134,7 +135,7 @@ function agesConflict(first, second) {
 function candidateMatchScore(character, candidate) {
   // Explicit world identities also cover people with only a given name.
   // A different known identity must never be replaced by a name match.
-  const identity = text(character.identity?.worldPersonId) || text(character.genealogy?.worldPersonId);
+  const identity = characterWorldPersonId(character);
   const candidateIdentity = text(candidate.worldPersonId);
   if (identity && candidateIdentity) return identity === candidateIdentity ? 1000 : 0;
   const names = characterNameKeys(character);
@@ -357,7 +358,11 @@ function sourcePriority(character) {
   return meaningfulSize(character) * 1_000_000 + Math.floor(updatedAt / 1000);
 }
 
-export function markCharacterDatabaseOverlay(character = {}, { replaceExportedFields = false, mergeCombatTechniques = false, replaceCombatTraits = false, removeTraitAbilityIds = [], removeTraitConditionIds = [] } = {}) {
+function characterWorldPersonId(character) {
+  return text(character.identity?.worldPersonId) || text(character.genealogy?.worldPersonId);
+}
+
+export function markCharacterDatabaseOverlay(character = {}, { replaceExportedFields = false, mergeCombatTechniques = false, replaceCombatTraits = false, removeTraitAbilityIds = [], removeTraitConditionIds = [], preserveWorldPersonIdentity = false } = {}) {
   Object.defineProperty(character, CHARACTER_OVERLAY_MARKER, {
     value: true,
     enumerable: false,
@@ -370,6 +375,11 @@ export function markCharacterDatabaseOverlay(character = {}, { replaceExportedFi
     configurable: false,
     writable: false
   });
+  if (preserveWorldPersonIdentity) {
+    const worldPersonId = characterWorldPersonId(character);
+    if (!text(character.id) || !worldPersonId) throw Error('Geschützter Figurenbeleg benötigt Dokument- und Weltpersonen-ID.');
+    Object.defineProperty(character, CHARACTER_SCOPED_IDENTITY, { value: worldPersonId });
+  }
   if (mergeCombatTechniques) markCharacterTechniqueOverlay(character);
   if (replaceCombatTraits) markCharacterTraitOverlay(character, { removeAbilityIds: removeTraitAbilityIds, removeConditionIds: removeTraitConditionIds });
   return character;
@@ -398,6 +408,14 @@ function fillMissingValues(primary, fallback, path = '') {
 }
 
 function groupArchiveCharacters(characters = []) {
+  // Keep the identity rule even when a newer archive supersedes an overlay's text.
+  const scopedIdentities = new Map(characters.filter(character => character?.[CHARACTER_SCOPED_IDENTITY])
+    .map(character => [text(character.id), character[CHARACTER_SCOPED_IDENTITY]]));
+  const scopedWorldPersonIds = new Set(scopedIdentities.values());
+  const scopedIdentity = character => {
+    const worldPersonId = characterWorldPersonId(character);
+    return scopedIdentities.get(text(character.id)) || (scopedWorldPersonIds.has(worldPersonId) ? worldPersonId : '');
+  };
   characters=currentReviewedMetadataSources(characters);
   // A confirmed rename owns the name of its existing document. Grouping the
   // historical spelling separately would otherwise recreate the old character.
@@ -410,7 +428,12 @@ function groupArchiveCharacters(characters = []) {
   characters.forEach(character => {
     const key = characterIdentityNameKey(renamedDocuments.get(text(character.id)) || character);
     const clusters = byName.get(key) || [];
-    const compatible = clusters.find(cluster => !cluster.some(existing => agesConflict(existing, character)));
+    const scope = scopedIdentity(character);
+    const compatible = clusters.find(cluster => cluster.every(existing => {
+      const existingScope = scopedIdentity(existing);
+      if (!scope && !existingScope) return !agesConflict(existing, character);
+      return scope === existingScope;
+    }));
     if (compatible) compatible.push(character);
     else clusters.push([character]);
     byName.set(key, clusters);

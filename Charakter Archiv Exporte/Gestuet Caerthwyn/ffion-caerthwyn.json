@@ -1,0 +1,141 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-05T00:00:00Z",
+  "assignedTab": "Gestüt Caerthwyn",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "preserveWorldPersonIdentity": true,
+  "character": {
+    "id": "person--haus-caerthwyn--ffion-caerthwyn",
+    "identity": {
+      "worldPersonId": "person--haus-caerthwyn--ffion-caerthwyn"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-caerthwyn--ffion-caerthwyn",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1709",
+      "death": "",
+      "houseId": "house-caerthwyn",
+      "houseName": "Haus Caerthwyn",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-caerthwyn",
+          "personId": "ffion-caerthwyn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-05T00:00:00Z",
+          "lastSyncedAt": "2026-12-05T00:00:00Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-caerthwyn&mode=view&person=ffion-caerthwyn",
+          "fingerprint": "{\"name\":\"Ffion Caerthwyn\",\"title\":\"\",\"birth\":\"1709\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-caerthwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caerthwyn/ffion-caerthwyn.jpg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"sath-caerthwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caerthwyn--sath-caerthwyn\",\"name\":\"Sath Caerthwyn\"},{\"personId\":\"hollie\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--hollie\",\"name\":\"Hollie\"}],\"partners\":[{\"personId\":\"heston\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--heston\",\"name\":\"Heston\"}],\"children\":[{\"personId\":\"larna-caerthwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caerthwyn--larna-caerthwyn\",\"name\":\"Larna Caerthwyn\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "sath-caerthwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-caerthwyn--sath-caerthwyn",
+            "name": "Sath Caerthwyn"
+          },
+          {
+            "personId": "hollie",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--hollie",
+            "name": "Hollie"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "heston",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--heston",
+            "name": "Heston"
+          }
+        ],
+        "children": [
+          {
+            "personId": "larna-caerthwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-caerthwyn--larna-caerthwyn",
+            "name": "Larna Caerthwyn"
+          }
+        ]
+      }
+    },
+    "name": "Ffion Caerthwyn",
+    "title": "Züchterin, Ausbilderin und Buchhalterin",
+    "role": "Züchterin, Ausbilderin und Buchhalterin",
+    "gender": "weiblich",
+    "status": "active",
+    "archived": false,
+    "age": 31,
+    "birth": "1709",
+    "fraktion": "Gestüt Caerthwyn",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+    "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+    "portrait": "/Stammbäume/assets/images/portraits/haus-caerthwyn/ffion-caerthwyn.jpg",
+    "bio": "Ffion Caerthwyn ist einunddreißig Jahre alt und eine Schönheit, die nicht geschniegelt wirkt. Ihre Kleidung ist praktikabel, für Arbeit gemacht, nicht für Eindruck. Staub an den Stiefeln stört sie nicht, und Tinte an den Fingern ebenso wenig. Sie bewegt sich selbstverständlich zwischen Stall und Schreibpult, zwischen Pferd und Pergament.\n\nAuf dem Gestüt ist Ffion vieles zugleich: Züchterin, Pferdeausbilderin und Buchhalterin. Sie kümmert sich um die Zuchtlinien ebenso wie um Zahlen, Absprachen und Verträge. Verhandlungen führt sie ruhig und sachlich, ohne große Gesten, aber mit klarem Blick. Auch die Buchhaltung des Gasthauses liegt in ihren Händen – eine Aufgabe, die sie übernommen hat, weil andere sie nicht erfüllen wollten oder konnten.\n\nIhr rotbraunes Haar trägt sie meist einfach gebunden, ihr Auftreten ist unaufgeregt. Ffion sucht weder Aufmerksamkeit noch Anerkennung. Dennoch sagt man über sie, meist leise und mit Respekt: „Im Stillen hat sie alles im Griff.“ Und daran ist wenig übertrieben.\n\nSie ist präsent, ohne sich aufzudrängen, und zuverlässig, ohne daraus einen Anspruch abzuleiten. Während andere sich über Zuständigkeiten streiten oder Erwartungen nachtrauern, sorgt Ffion dafür, dass Dinge getan werden. Dass Pferde ausgebildet, Bücher geführt und Geschäfte abgeschlossen werden. Ohne Drama, ohne Bitterkeit.\n\nFfion ist kein Mittelpunkt – sie ist das tragende Gerüst. Und wer genau hinsieht, erkennt schnell, dass vieles auf dem Gestüt nur deshalb funktioniert, weil sie da ist.",
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Ffion Caerthwyn",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Ffion Caerthwyn"
+        },
+        {
+          "label": "Aufgabe",
+          "value": "Züchterin, Ausbilderin und Buchhalterin"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn"
+        },
+        {
+          "label": "Beziehung",
+          "value": "Tochter von Sath"
+        },
+        {
+          "label": "Geburt",
+          "value": "1709"
+        },
+        {
+          "label": "Alter",
+          "value": "31 Jahre"
+        }
+      ],
+      "biography": {
+        "portrait": "/Stammbäume/assets/images/portraits/haus-caerthwyn/ffion-caerthwyn.jpg",
+        "biographyTitle": "Züchterin, Ausbilderin und Buchhalterin",
+        "biographyText": "<p>Ffion Caerthwyn ist einunddreißig Jahre alt und eine Schönheit, die nicht geschniegelt wirkt. Ihre Kleidung ist praktikabel, für Arbeit gemacht, nicht für Eindruck. Staub an den Stiefeln stört sie nicht, und Tinte an den Fingern ebenso wenig. Sie bewegt sich selbstverständlich zwischen Stall und Schreibpult, zwischen Pferd und Pergament.</p><p>Auf dem Gestüt ist Ffion vieles zugleich: Züchterin, Pferdeausbilderin und Buchhalterin. Sie kümmert sich um die Zuchtlinien ebenso wie um Zahlen, Absprachen und Verträge. Verhandlungen führt sie ruhig und sachlich, ohne große Gesten, aber mit klarem Blick. Auch die Buchhaltung des Gasthauses liegt in ihren Händen – eine Aufgabe, die sie übernommen hat, weil andere sie nicht erfüllen wollten oder konnten.</p><p>Ihr rotbraunes Haar trägt sie meist einfach gebunden, ihr Auftreten ist unaufgeregt. Ffion sucht weder Aufmerksamkeit noch Anerkennung. Dennoch sagt man über sie, meist leise und mit Respekt: „Im Stillen hat sie alles im Griff.“ Und daran ist wenig übertrieben.</p><p>Sie ist präsent, ohne sich aufzudrängen, und zuverlässig, ohne daraus einen Anspruch abzuleiten. Während andere sich über Zuständigkeiten streiten oder Erwartungen nachtrauern, sorgt Ffion dafür, dass Dinge getan werden. Dass Pferde ausgebildet, Bücher geführt und Geschäfte abgeschlossen werden. Ohne Drama, ohne Bitterkeit.</p><p>Ffion ist kein Mittelpunkt – sie ist das tragende Gerüst. Und wer genau hinsieht, erkennt schnell, dass vieles auf dem Gestüt nur deshalb funktioniert, weil sie da ist.</p>",
+        "documentsTitle": "Gestüt und Familie",
+        "documents": [
+          {
+            "title": "Gestüt Caerthwyn",
+            "text": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+            "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=gestuet-caerthwyn"
+          },
+          {
+            "title": "Stammbaum Caerthwyn",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-caerthwyn&mode=view&person=ffion-caerthwyn"
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z"
+  }
+}

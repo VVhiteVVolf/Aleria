@@ -140,6 +140,8 @@ var AleriaGwynthorGeography = (() => {
   var icon = (id) => `${assets}gwynthor-sidebar-icons/${id}-v1.webp`;
   var klingendeMuenze = "../Fraktionen/assets/emblems/gilden/klingende-muenze.webp";
   var fortuna = "../Fraktionen/assets/emblems/gilden/markt-der-fortuna.webp";
+  var RHOSLYN_DRAIG_HAUS_EMBLEM = `${assets}gwynthor-waisenhaus/hauszeichen-v1.png`;
+  var HYFRYD_KANZLEI_EMBLEM = crest("B\xFCrgerliche/Gwynthor/hyfryd");
   var GWYNTHOR_CITY_ENTRY_ICONS = Object.freeze({
     "die-goldene-fassung": `${assets}goldene-fassung/schild.png`,
     "zum-silberhalm-halenrhyd": `${assets}gwynthor-horse-studs/signs/halenrhyd-schild-v1.png`,
@@ -158,6 +160,8 @@ var AleriaGwynthorGeography = (() => {
     "heim-der-fearnan": `${assets}gwynthor-heime/fearnan/wappen.png`,
     "heim-der-torvik": `${assets}gwynthor-heime/torvik/wappen.png`,
     "heim-der-celynfor": `${assets}gwynthor-heime/celynfor/wappen.png`,
+    "gwynthor-waisenhaus-rhoslyn-draig": RHOSLYN_DRAIG_HAUS_EMBLEM,
+    "gwynthor-kanzlei-hyfryd": HYFRYD_KANZLEI_EMBLEM,
     "coeddu-schmiede": `${assets}coeddu-schmiede/schild.webp`,
     "selfaen-schmiede": `${assets}selfaen-schmiede/ladenschild-v1.webp`,
     "gwynthor-kerzenmacherei-glynmor": `${assets}glynmor/ladenschild-v1.webp`,

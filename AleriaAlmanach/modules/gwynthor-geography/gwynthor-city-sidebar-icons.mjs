@@ -5,6 +5,9 @@ const icon = id => `${assets}gwynthor-sidebar-icons/${id}-v1.webp`;
 const klingendeMuenze = '../Fraktionen/assets/emblems/gilden/klingende-muenze.webp';
 const fortuna = '../Fraktionen/assets/emblems/gilden/markt-der-fortuna.webp';
 
+export const RHOSLYN_DRAIG_HAUS_EMBLEM = `${assets}gwynthor-waisenhaus/hauszeichen-v1.png`;
+export const HYFRYD_KANZLEI_EMBLEM = crest('Bürgerliche/Gwynthor/hyfryd');
+
 export const GWYNTHOR_CITY_ENTRY_ICONS = Object.freeze({
   'die-goldene-fassung': `${assets}goldene-fassung/schild.png`,
   'zum-silberhalm-halenrhyd': `${assets}gwynthor-horse-studs/signs/halenrhyd-schild-v1.png`,
@@ -23,6 +26,8 @@ export const GWYNTHOR_CITY_ENTRY_ICONS = Object.freeze({
   'heim-der-fearnan': `${assets}gwynthor-heime/fearnan/wappen.png`,
   'heim-der-torvik': `${assets}gwynthor-heime/torvik/wappen.png`,
   'heim-der-celynfor': `${assets}gwynthor-heime/celynfor/wappen.png`,
+  'gwynthor-waisenhaus-rhoslyn-draig': RHOSLYN_DRAIG_HAUS_EMBLEM,
+  'gwynthor-kanzlei-hyfryd': HYFRYD_KANZLEI_EMBLEM,
   'coeddu-schmiede': `${assets}coeddu-schmiede/schild.webp`,
   'selfaen-schmiede': `${assets}selfaen-schmiede/ladenschild-v1.webp`,
   'gwynthor-kerzenmacherei-glynmor': `${assets}glynmor/ladenschild-v1.webp`,

@@ -144,13 +144,15 @@ function buildTradeDescriptionLower(item) {
 }
 
 function buildTradePrice(item) {
-  if (item.status === 'unavailable') {
+  const arrangedSale = item.status === 'unavailable' && item.unavailableLabel && (item.priceMin || item.priceMax);
+  if (item.status === 'unavailable' && !arrangedSale) {
     return `<section class="trade-catalog-meta-block trade-catalog-unavailable-status">
       <h4>${escapeHtml(item.priceTitle || 'Verfügbarkeit')}</h4>
-      <strong>Derzeit nicht erhältlich</strong>
+      <strong>${escapeHtml(item.unavailableLabel || 'Derzeit nicht erhältlich')}</strong>
       ${item.priceNote ? `<p>${escapeHtml(item.priceNote)}</p>` : ''}
     </section>`;
   }
+  const arrangedSaleNote = arrangedSale ? `<p class="trade-catalog-sale-status">${escapeHtml(item.unavailableLabel)}</p>` : '';
   if (item.priceOptions?.length) {
     return `<section class="trade-catalog-meta-block trade-catalog-price">
       <h4>${escapeHtml(item.priceTitle || 'Ausschank & Gebinde')}</h4>
@@ -159,6 +161,7 @@ function buildTradePrice(item) {
         <dd>${renderTradeMoney(option.price, item.currencyLabel || item.currencyCode || 'KT') ?? `${escapeHtml(option.price || 'Preis offen')}${option.price ? ` <small>${escapeHtml(item.currencyCode || '')}</small>` : ''}`}</dd></div>`).join('')}
       </dl>
       ${item.priceNote ? `<p>${escapeHtml(item.priceNote)}</p>` : ''}
+      ${arrangedSaleNote}
     </section>`;
   }
   const price = item.priceMin || item.priceMax
@@ -175,6 +178,7 @@ function buildTradePrice(item) {
       ${item.unit ? `<p>${escapeHtml(item.unit)}</p>` : ''}
       ${coinPrice ? '' : `<div class="trade-currency">${buildTradeCatalogSmallIcon(item.currencyIcon, 'trade-currency-icon')}<span>${escapeHtml(item.currencyLabel)}</span></div>`}
       ${item.priceNote ? `<p>${escapeHtml(item.priceNote)}</p>` : ''}
+      ${arrangedSaleNote}
     </section>`;
 }
 
@@ -196,8 +200,10 @@ function buildTradeCatalogItem(item, activeCategory = 'all', itemIndex = 0, sour
       <span class="trade-catalog-planned-status">Noch nicht im Sortiment</span>
     </article>`;
   }
+  const unavailable = item.status === 'unavailable';
+  const unavailableClass = unavailable && !item.unavailableLabel ? ' trade-catalog-unavailable' : '';
   return `
-    <article class="trade-catalog-item${item.status === 'unavailable' ? ' trade-catalog-unavailable' : ''}" style="${escapeHtml(getTradeCatalogImageStyle(item))}" data-trade-category="${escapeHtml(item.category)}" data-trade-search="${escapeHtml(searchText)}" data-catalog-source-kind="trade-catalog" data-catalog-item-id="${escapeHtml(sourceItemId)}" data-catalog-item-index="${itemIndex}"${hiddenAttr}>
+    <article class="trade-catalog-item${unavailableClass}" style="${escapeHtml(getTradeCatalogImageStyle(item))}" data-trade-category="${escapeHtml(item.category)}" data-trade-search="${escapeHtml(searchText)}" data-catalog-source-kind="trade-catalog" data-catalog-item-id="${escapeHtml(sourceItemId)}" data-catalog-item-index="${itemIndex}"${hiddenAttr}>
       <aside class="trade-catalog-visual">
         ${item.badge ? `<div class="trade-catalog-badge">${escapeHtml(item.badge)}</div>` : ''}
         <button type="button" class="trade-catalog-image-wrap trade-item-card-trigger ${escapeHtml(getTradeCatalogImageClasses(item))}" data-action="open-trade-item-card" aria-haspopup="dialog" aria-label="${escapeHtml(`Itemkarte öffnen: ${item.title}`)}" title="Itemkarte öffnen">
@@ -226,7 +232,7 @@ function buildTradeCatalogItem(item, activeCategory = 'all', itemIndex = 0, sour
           ${buildTradeTagList(item.usageTags, 'trade-catalog-use-tags')}
         </section>
         ${buildTradePrice(item)}
-        ${item.status !== 'unavailable' ? '<button type="button" class="catalog-purchase-trigger" data-action="catalog-purchase">Kaufen</button>' : ''}
+        ${!unavailable ? '<button type="button" class="catalog-purchase-trigger" data-action="catalog-purchase">Kaufen</button>' : ''}
         ${item.conditions ? `
         <section class="trade-catalog-meta-block trade-catalog-conditions">
           <h4>${escapeHtml(item.conditionsTitle)}</h4>

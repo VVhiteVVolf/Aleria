@@ -1,51 +1,8 @@
-import { cloneValue } from '../domain/family-schema.js';
 import { parseFamilyJson } from './family-transfer.js';
 import { loadFamilyBundleZipConstructor } from './family-bundle-zip.js';
+import { buildImageRefKey, rewriteFamilyImageRefs } from './family-bundle-image-refs.js';
 
-export function buildImageRefKey(kind, ownerId) {
-  return `${kind}::${ownerId || ''}`;
-}
-
-// Schreibt Bildverweise anhand des im Manifest festgehaltenen strukturierten Keys
-// (kind+ownerId) um. Felder ohne aufgelösten Ersatz bleiben UNVERÄNDERT — ein
-// teilweise fehlgeschlagener Export/Import darf niemals gültige Daten leeren.
-export function rewriteFamilyImageRefs(family, resolvedByKey) {
-  const resolved = resolvedByKey instanceof Map ? resolvedByKey : new Map(Object.entries(resolvedByKey || {}));
-  const next = cloneValue(family);
-  const resolve = (kind, ownerId, current) => {
-    const key = buildImageRefKey(kind, ownerId);
-    return resolved.has(key) ? resolved.get(key) : current;
-  };
-
-  next.document.emblem = resolve('document.emblem', family.document.id, next.document.emblem);
-  const regionEmblems = next.document.houseProfile.regionEmblems;
-  regionEmblems.seat = resolve('houseProfile.regionEmblems.seat', family.document.id, regionEmblems.seat);
-  regionEmblems.barony = resolve('houseProfile.regionEmblems.barony', family.document.id, regionEmblems.barony);
-  regionEmblems.county = resolve('houseProfile.regionEmblems.county', family.document.id, regionEmblems.county);
-  regionEmblems.kingdom = resolve('houseProfile.regionEmblems.kingdom', family.document.id, regionEmblems.kingdom);
-  if (Array.isArray(next.document.houseProfile.folderIcons)) {
-    next.document.houseProfile.folderIcons = next.document.houseProfile.folderIcons.map((current, index) => (
-      resolve(`houseProfile.folderIcons.${index}`, family.document.id, current)
-    ));
-  }
-  next.persons.forEach(person => {
-    person.portrait = resolve('person.portrait', person.id, person.portrait);
-  });
-  next.houses.forEach(house => {
-    house.emblem = resolve('house.emblem', house.id, house.emblem);
-  });
-  next.cadetBranches.forEach(branch => {
-    branch.emblem = resolve('cadetBranch.emblem', branch.id, branch.emblem);
-  });
-  if (next.lineage.originHouse) {
-    next.lineage.originHouse.emblem = resolve(
-      'lineage.originHouse.emblem',
-      family.lineage.originHouse.id,
-      next.lineage.originHouse.emblem
-    );
-  }
-  return next;
-}
+export { buildImageRefKey, rewriteFamilyImageRefs } from './family-bundle-image-refs.js';
 
 // Entpackt family.json + manifest.json + die referenzierten Bilder aus einer zuvor
 // über family-bundle-export.js erzeugten Zip. Fehlt manifest.json (z. B. bei einer
@@ -72,12 +29,15 @@ export async function parseFamilyBundleZip(arrayBuffer, { JSZipCtor } = {}) {
   }
 
   const images = [];
+  const blobsByPath = new Map();
   for (const entry of manifestImages) {
-    if (!entry.zipPath || entry.error) continue;
-    const imageEntry = zip.file(entry.zipPath);
-    if (!imageEntry) continue;
-    const blob = await imageEntry.async('blob');
-    images.push({ ...entry, blob });
+    if (!entry?.zipPath || entry.error) continue;
+    if (!blobsByPath.has(entry.zipPath)) {
+      const imageEntry = zip.file(entry.zipPath);
+      if (!imageEntry) continue;
+      blobsByPath.set(entry.zipPath, await imageEntry.async('blob'));
+    }
+    images.push({ ...entry, blob: blobsByPath.get(entry.zipPath) });
   }
 
   return { family, images };
@@ -87,12 +47,8 @@ function fileNameFromZipPath(zipPath) {
   return String(zipPath || 'image').split('/').pop();
 }
 
-// Importiert eine Bundle-Zip in den Store. Für jedes mitgelieferte Bild wird IMMER
-// ein echter Firebase-Upload versucht, sofern ein assetRepository übergeben wurde —
-// dessen eigene "nicht angemeldet"-Prüfung übernimmt die Auth-Kontrolle, statt sie
-// hier zu duplizieren. Schlägt der Upload fehl (keine Anmeldung, Netzwerk, Kontingent),
-// wird stattdessen eine Session-Blob-URL verwendet und der Nutzer per Toast gewarnt,
-// dass diese Bilder einen Neuladen der Seite nicht überleben.
+// Die Bildablage entscheidet, wie übernommene Bilder gespeichert werden. Scheitert
+// die Ablage, bleibt das Bild über eine Objekt-URL für die laufende Sitzung sichtbar.
 export async function importFamilyBundle({
   file,
   store,
@@ -108,10 +64,16 @@ export async function importFamilyBundle({
   const { family, images } = await parseFamilyBundleZip(arrayBuffer, { JSZipCtor });
 
   const resolvedByKey = new Map();
+  const resolvedByPath = new Map();
   let uploadedCount = 0;
   let sessionOnlyCount = 0;
 
   for (const image of images) {
+    const reference = buildImageRefKey(image.kind, image.ownerId);
+    if (resolvedByPath.has(image.zipPath)) {
+      resolvedByKey.set(reference, resolvedByPath.get(image.zipPath));
+      continue;
+    }
     const imageFile = new File([image.blob], fileNameFromZipPath(image.zipPath), {
       type: image.contentType || image.blob.type || 'image/png'
     });
@@ -130,10 +92,11 @@ export async function importFamilyBundle({
       }
     }
     if (!resolvedUrl) {
-      resolvedUrl = URL.createObjectURL(image.blob);
+      resolvedUrl = (runtime.URL || globalThis.URL).createObjectURL(imageFile);
       sessionOnlyCount += 1;
     }
-    resolvedByKey.set(buildImageRefKey(image.kind, image.ownerId), resolvedUrl);
+    resolvedByPath.set(image.zipPath, resolvedUrl);
+    resolvedByKey.set(reference, resolvedUrl);
   }
 
   const rewritten = rewriteFamilyImageRefs(family, resolvedByKey);

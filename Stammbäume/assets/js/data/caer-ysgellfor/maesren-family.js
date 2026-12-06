@@ -47,12 +47,10 @@ export const MAESREN_FAMILY = createGwynthorRuralFamily({
   continuation: {
     people: [father, mother], partnerships: [parents],
     parentages: createParentages([anwen.id, rhufan.id], parents.participantIds, parents.id, draftRelationship),
-    lineageChildIds: [father.id], alignLineageOrigin: true,
+    lineageChildIds: [father.id],
     sourceNote: 'Ortsauftrag vom 28. November 2026. Die Rollen, Altersangaben und nahen Verwandtschaften von Anwen, Rhufan und Tegan beruhen auf dem Auftrag. Historische Personen und genaue Heirats- und Sterbejahre sind Entwurf.'
   },
   biographyText: '<p>Die Maesren führen einen kleinen Krämerladen an der Hauptstraße. Reisende finden dort schlichten Bedarf für die nächste Etappe. Die nahen Höfe kommen für ihre täglichen Einkäufe.</p>',
   historyText: '<p>Anwen Maesren führt nach dem Tod ihres Mannes den Laden. Ihr Bruder Rhufan kümmert sich um Packen und Lager. Ihre Tochter Tegan steht an der Theke und führt die Warenlisten.</p>',
-  documents: [{ title: 'Familie Maesren · Hausseite', text: 'Der Familienbetrieb und seine Angehörigen.',
-    link: '../Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-maesren' }],
   works: ['Reisebedarf und alltägliche Waren bereithalten.', 'Lieferungen annehmen und die Vorräte zählen.', 'Kleine Einkäufe und vorbestellte Waren ausgeben.']
 });

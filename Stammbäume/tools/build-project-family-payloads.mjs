@@ -8,10 +8,10 @@ import { PROJECT_FAMILY_NAVIGATION_ID, PROJECT_FAMILY_PAYLOAD_PATH } from '../as
 import {
   PROJECT_FAMILY_LANDING_FACTS_PREFIX,
   PROJECT_FAMILY_LANDING_ID,
+  PROJECT_FAMILY_LANDING_VERSION,
   PROJECT_FAMILY_LISTING_ID
 } from '../assets/js/modules/family-registry/project-browsing-catalog.js';
 import { createRegistryListingRecord } from '../assets/js/modules/family-registry/registry-record-metadata.js';
-import { buildLandingCatalog } from '../assets/js/services/landing-catalog-projection.js';
 import { BIOGRAPHY_REPLACEMENTS_ID, EDITOR_REGISTRY_ID } from '../assets/js/modules/family-registry/prepared-family-registry.js';
 import { buildPreparedFamilyRegistry } from './build-prepared-family-registry.mjs';
 
@@ -19,6 +19,7 @@ const REPOSITORY_ROOT = fileURLToPath(new URL('../..', import.meta.url));
 const PAYLOAD_DIRECTORY = `Stammbäume/${PROJECT_FAMILY_PAYLOAD_PATH}`;
 const REGISTRY = 'Stammbäume/assets/js/data/families.registry.js';
 const REGISTRY_FOLDERS = 'Stammbäume/assets/js/data/family-registry-folders.js';
+const LANDING_PROJECTION = 'Stammbäume/assets/js/services/landing-catalog-projection.js';
 const EDITOR_WORKSPACE = 'assets/js/modules/family-registry/registry-family-workspace.js';
 const BIOGRAPHY_CATALOG = 'Stammbäume/assets/js/modules/house-biography/house-biography-default-catalog.js';
 const HOUSES_ID = 'houses';
@@ -39,13 +40,13 @@ async function hasFamilySource(sourceRoot, relative) {
   }
 }
 
-function addLandingCatalog(entries, listed) {
+async function addLandingCatalog(entries, listed, sourceRoot) {
+  const { buildLandingCatalog } = await import(pathToFileURL(path.resolve(sourceRoot, LANDING_PROJECTION)).href);
   const { facts, ...catalog } = buildLandingCatalog(listed);
   const factFiles = Math.ceil(facts.length / LANDING_FACTS_PER_FILE);
   const groups = Array.from({ length: factFiles }, () => []);
-  // Striping keeps each small download distributed across the original pool.
-  facts.forEach((fact, index) => groups[index % factFiles].push(fact));
-  entries.set(PROJECT_FAMILY_LANDING_ID, { ...catalog, factFiles });
+  facts.forEach((fact, index) => groups[Math.floor(index / LANDING_FACTS_PER_FILE)].push(fact));
+  entries.set(PROJECT_FAMILY_LANDING_ID, { ...catalog, version: PROJECT_FAMILY_LANDING_VERSION, factFiles });
   groups.forEach((group, index) => entries.set(`${PROJECT_FAMILY_LANDING_FACTS_PREFIX}${index}`, group));
 }
 
@@ -82,7 +83,7 @@ export async function collectProjectFamilyPayloads(sourceRoot = REPOSITORY_ROOT)
       records: listed.map(createRegistryListingRecord), folderDefinitions, registeredIds: registry.map(record => record.id)
     });
   }
-  if (hasLanding) addLandingCatalog(entries, listed);
+  if (hasLanding) await addLandingCatalog(entries, listed, sourceRoot);
 
   const assets = [...entries].map(([id, value]) => [`${id}.json`, Buffer.from(JSON.stringify(value) + '\n')]);
   if (hasEditor) {

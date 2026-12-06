@@ -1,0 +1,69 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-05T00:00:00Z",
+  "assignedTab": "Gestüt Caerthwyn",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "preserveWorldPersonIdentity": true,
+  "character": {
+    "id": "caerthwyn-celyn",
+    "identity": {
+      "worldPersonId": "caerthwyn-celyn"
+    },
+    "genealogy": {
+      "worldPersonId": "caerthwyn-celyn",
+      "sex": "male",
+      "sources": []
+    },
+    "name": "Celyn",
+    "title": "Stallbursche",
+    "role": "Stallbursche",
+    "gender": "männlich",
+    "status": "active",
+    "archived": false,
+    "age": 19,
+    "fraktion": "Gestüt Caerthwyn",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+    "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+    "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/celyn.jpg",
+    "bio": "Celyn ist neunzehn Jahre alt und längst kein Lehrling mehr. Er arbeitet im Hintergrund, zuverlässig und unscheinbar – und ist doch einer der wichtigsten Pfeiler des Gestüts. Wo Taran Energie und Unruhe mitbringt und Idwal Überblick und Erfahrung, steht Celyn für Stabilität und Verlässlichkeit.\n\nEr ist ruhig, wortkarg und aufmerksam. Celyn spricht nur, wenn es nötig ist. Doch wenn er etwas sagt, hört man zu. Seine Worte sind knapp, sachlich und durchdacht. Er beobachtet mehr, als er handelt, und handelt erst, wenn er sicher ist. Diese Haltung macht ihn zu jemandem, dem man vertraut, ohne viele Fragen zu stellen.\n\nDer Stallmeister schätzt ihn sehr. Reece verlässt sich auf ihn. Hollie sagt über ihn, halb scherzhaft und halb ernst: „Celyn war schon alt, als er jung war.“\n\nCelyn ist derjenige, der nachts noch einmal durch die Ställe geht, wenn andere längst schlafen. Der bemerkt, wenn ein Pferd anders atmet, langsamer frisst oder unruhiger steht als sonst. Er übernimmt Aufgaben, ohne gefragt zu werden, nicht aus Ehrgeiz, sondern weil er weiß, dass sie getan werden müssen.\n\nÄußerlich wirkt Celyn unspektakulär: ein ruhiger, ernster Blick, die Augen oft leicht gesenkt, das Gesicht kantig und ehrlich. Seine Kleidung ist schlicht, dunkel, sauber – nie schlampig, nie auffällig. Er sieht immer bereit aus. Als hätte er die Arbeit bereits im Kopf, bevor sie ausgesprochen wird. Eine kleine alte Narbe an Hand oder Wange zeugt von früher Arbeit oder einem Unfall, über den er nie spricht.\n\nCelyn fällt nicht sofort auf. Doch wenn er fehlt, merkt man es sofort. Etwas gerät aus dem Gleichgewicht, Abläufe werden langsamer, kleine Dinge bleiben liegen. Seine Präsenz ist still, aber tragend.\n\nSie sagt nur eines: „Es läuft. Ich bin da.“\n\nZusammen mit Idwal und Taran bilden die drei Pferdeburschen ein funktionierendes Gefüge: Idwal bringt Erfahrung und Überblick, Taran Energie und Bewegung, Celyn Ruhe und Verlässlichkeit.\n\nGemeinsam machen sie das Gestüt zu dem, was es ist: einen Ort, der lebt – und hält.",
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Celyn",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Celyn"
+        },
+        {
+          "label": "Aufgabe",
+          "value": "Stallbursche"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn"
+        },
+        {
+          "label": "Alter",
+          "value": "19 Jahre"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/celyn.jpg",
+        "biographyTitle": "Stallbursche",
+        "biographyText": "<p>Celyn ist neunzehn Jahre alt und längst kein Lehrling mehr. Er arbeitet im Hintergrund, zuverlässig und unscheinbar – und ist doch einer der wichtigsten Pfeiler des Gestüts. Wo Taran Energie und Unruhe mitbringt und Idwal Überblick und Erfahrung, steht Celyn für Stabilität und Verlässlichkeit.</p><p>Er ist ruhig, wortkarg und aufmerksam. Celyn spricht nur, wenn es nötig ist. Doch wenn er etwas sagt, hört man zu. Seine Worte sind knapp, sachlich und durchdacht. Er beobachtet mehr, als er handelt, und handelt erst, wenn er sicher ist. Diese Haltung macht ihn zu jemandem, dem man vertraut, ohne viele Fragen zu stellen.</p><p>Der Stallmeister schätzt ihn sehr. Reece verlässt sich auf ihn. Hollie sagt über ihn, halb scherzhaft und halb ernst: „Celyn war schon alt, als er jung war.“</p><p>Celyn ist derjenige, der nachts noch einmal durch die Ställe geht, wenn andere längst schlafen. Der bemerkt, wenn ein Pferd anders atmet, langsamer frisst oder unruhiger steht als sonst. Er übernimmt Aufgaben, ohne gefragt zu werden, nicht aus Ehrgeiz, sondern weil er weiß, dass sie getan werden müssen.</p><p>Äußerlich wirkt Celyn unspektakulär: ein ruhiger, ernster Blick, die Augen oft leicht gesenkt, das Gesicht kantig und ehrlich. Seine Kleidung ist schlicht, dunkel, sauber – nie schlampig, nie auffällig. Er sieht immer bereit aus. Als hätte er die Arbeit bereits im Kopf, bevor sie ausgesprochen wird. Eine kleine alte Narbe an Hand oder Wange zeugt von früher Arbeit oder einem Unfall, über den er nie spricht.</p><p>Celyn fällt nicht sofort auf. Doch wenn er fehlt, merkt man es sofort. Etwas gerät aus dem Gleichgewicht, Abläufe werden langsamer, kleine Dinge bleiben liegen. Seine Präsenz ist still, aber tragend.</p><p>Sie sagt nur eines: „Es läuft. Ich bin da.“</p><p>Zusammen mit Idwal und Taran bilden die drei Pferdeburschen ein funktionierendes Gefüge: Idwal bringt Erfahrung und Überblick, Taran Energie und Bewegung, Celyn Ruhe und Verlässlichkeit.</p><p>Gemeinsam machen sie das Gestüt zu dem, was es ist: einen Ort, der lebt – und hält.</p>",
+        "documentsTitle": "Gestüt und Familie",
+        "documents": [
+          {
+            "title": "Gestüt Caerthwyn",
+            "text": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+            "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=gestuet-caerthwyn"
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z"
+  }
+}

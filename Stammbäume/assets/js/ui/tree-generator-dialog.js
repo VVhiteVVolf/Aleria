@@ -92,6 +92,12 @@ export function createTreeGeneratorDialog(documentRef = document) {
     const profile = (family.extensions && family.extensions.generatorProfile) || {};
     const title = family.document.title === 'Neue Familie' ? '' : family.document.title;
     bodyEl.innerHTML = `
+      <div class="form-grid">
+        <label class="field field--wide">Rang / Tier-Level
+          <select name="rankId" id="tree-generator-rank" required></select>
+        </label>
+        <section class="house-placement field--wide" data-tree-generator-placement></section>
+      </div>
       <h3 class="form-section-title">Hausstammdaten</h3>
       <div class="form-grid">
         <label class="field">Hausname
@@ -104,10 +110,6 @@ export function createTreeGeneratorDialog(documentRef = document) {
         <label class="field">Motto
           <input name="motto" value="${escapeHtml(family.document.motto || '')}">
         </label>
-        <label class="field">Rang / Tier-Level
-          <select name="rankId" id="tree-generator-rank" required></select>
-        </label>
-        <section class="house-placement field--wide" data-tree-generator-placement></section>
         <label class="field">Gründungsjahr
           <input name="foundingYear" value="${escapeHtml(profile.foundingYear || '')}" placeholder="????">
         </label>
@@ -155,6 +157,7 @@ export function createTreeGeneratorDialog(documentRef = document) {
     footerEl.innerHTML = `
       <button class="button" type="button" data-action="tree-generator-commit-phase-1">Weiter zu Gründerpaar</button>
     `;
+    rankSelect.focus();
   }
 
   function showProfileIdError(message = '') {

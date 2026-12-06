@@ -1,12 +1,12 @@
 # Modul-Editor-Coverage
 
-Stand: 2026-07-11
-
-Ergänzung 2026-10-17: Das [Theaterrepertoire](../modules/theatre-program/README.md) ergänzt die Vorlagen auf 33. Stücke mit Szenenbildern und bewusst freien Plätzen sind in beiden Editoren über das gemeinsame Zeilenschema bearbeitbar; Hinzufügen über acht Plätze hinaus, Entfernen, Sanitizer-Rundlauf sowie Desktop- und Handy-Scrollen sind am Gwynthorer Theater geprüft.
-
-Ergänzung 2026-09-09: Der [Layout- und Template-Durchlauf](module-template-layout.md) dokumentiert die inzwischen 30 Vorlagen, 33 Defaultseiten, die gemeinsame Gestaltung und die aktuellen Browser- und Regressionstests. Die ältere technische Momentaufnahme unten bleibt als Entwicklungshistorie erhalten.
-
-Ziel: Jede Live-Darstellung eines Modultyps muss im Bearbeitungsmodus deckend und organisch bearbeitbar sein. Sichtbare Felder duerfen nicht nur ueber Rohdaten, JSON, Pipe-Listen oder versteckte Sonderwege erreichbar sein.
+Die Bearbeitung soll alle Daten der Live-Darstellung über passende
+Eingabefelder zugänglich machen. Die
+[Vorlagenregistrierung](../modules/module-editor/module-editor-templates.js)
+zeigt die aktiven Seitentypen. Der
+[Leitfaden zum Modullayout](module-template-layout.md) nennt ausgearbeitete
+Vorlagen und den aktuellen Prüfweg. Die Entwicklungsschritte unten sind
+nach Datum eingeordnet.
 
 ## Leitlinien
 
@@ -16,9 +16,24 @@ Ziel: Jede Live-Darstellung eines Modultyps muss im Bearbeitungsmodus deckend un
 - Fliesstext nutzt den vorhandenen Richtext-Editor mit Toolbar und Live-Vorschau.
 - Keine BBCode-Arbeitsweise als Nutzungsmodell.
 - Rohformate wie `Name | Detail | Bild` werden schrittweise durch strukturierte Eingaben ersetzt.
-- Nach jedem Modultyp: JS-Syntaxcheck, Inline-Handler-Scan, Browser-Smoke fuer Editor, Vorschau, Speichern und Reload.
+- Bei Änderungen an Modulvorlagen Syntax, delegierte Bedienung und den
+  Template-Check prüfen. Für betroffene Ansichten einen passenden
+  Browser-Harness auf Desktop und Mobil nutzen und die dargestellten
+  Ergebnisse tatsächlich ansehen. Bei Änderungen der Bearbeitung auch
+  beide Editorpfade, Vorschau, Speichern, Wiederöffnen und JSON-Rücklauf
+  prüfen. [Projektanweisungen](../../AGENTS.md#neue-module-oder-modulseiten)
 
-## Coverage-Matrix
+## Historische Coverage und Prüfbelege
+
+- **17. Oktober 2026.** Das [Theaterrepertoire](../modules/theatre-program/README.md)
+  erweiterte die damalige Registry auf 33 Vorlagen. Für das Gwynthorer
+  Theater wurden beide Editoren, zusätzliche Plätze, Entfernen, der
+  Sanitizer-Rundlauf sowie Desktop- und Handy-Scrollen geprüft.
+- **9. September 2026.** Der [Layout- und Template-Durchlauf](module-template-layout.md#browser--und-prüfnachweis-vom-9-september-2026)
+  dokumentiert die damaligen 30 Vorlagen, 33 Defaultseiten und den
+  Browser- und Regressionstest dieses Stands.
+
+### Coverage-Matrix vom 11. Juli 2026
 
 | Modultyp | Live-Felder | Inline-Editor-Status | Risiko | Naechster Schritt |
 | --- | --- | --- | --- | --- |
@@ -47,7 +62,7 @@ Ziel: Jede Live-Darstellung eines Modultyps muss im Bearbeitungsmodus deckend un
 | Familie | Stammbaueme, Ebenen, Personen und Verbindungen | grosser und Inline-Editor vorhanden | hoch | Verbindungen und geloeschte Personen absichern |
 | Haus | Hausdaten, Infotabelle, Listen und Beziehungen | schema-basierte Zeilen in grossem und Inline-Editor | mittel | Schema-Roundtrip und visuelle Regression ergaenzen |
 
-## Technische Absicherung 2026-07-11
+### Technische Absicherung vom 11. Juli 2026
 
 - Der Orte-Loader ist mit allen Modul-/Inline-Editor-Skripten, Spezialrenderern und `module-page-*`-Styles des Hauptalmanachs synchronisiert.
 - Die Registry validiert 24 Templates und ihre Editor-/Renderer-Vertraege zur Laufzeit.
@@ -60,9 +75,9 @@ Ziel: Jede Live-Darstellung eines Modultyps muss im Bearbeitungsmodus deckend un
 - Der grosse Modul-Editor speichert ungespeicherte lokale Entwuerfe verzoegert und pro Modul isoliert. Entwuerfe koennen beim erneuten Oeffnen wiederhergestellt werden, verfallen nach sieben Tagen und werden nach erfolgreichem Speichern oder Loeschen entfernt. Szenenkommentar-Module sind davon ausgenommen.
 - Der bestehende Undo-Snapshot gilt neben Import und Templatewechsel jetzt auch fuer alle delegierten `remove-*`-Aktionen des grossen Editors.
 - Der Asset-/Registry-Check gleicht jetzt auch alle Registry-Seitentypen mit dem Inline-Dispatcher ab und prueft die Existenz der aufgerufenen Inline-Builder.
-- Ein Headless-Chrome-Smoke ueber einen lokalen HTTP-Server ist bestanden: HTTP 200, vollstaendiger DOM-Aufbau, Almanach-Titel und Modul-Editor-Overlay vorhanden, keine erkannten Lade-, Reference- oder Syntaxfehler. Eine manuelle visuelle Screenshot-Regression bleibt optional.
+- Der damalige Headless-Chrome-Smoke ueber einen lokalen HTTP-Server ist bestanden: HTTP 200, vollstaendiger DOM-Aufbau, Almanach-Titel und Modul-Editor-Overlay vorhanden, keine erkannten Lade-, Reference- oder Syntaxfehler. Eine manuelle visuelle Screenshot-Regression war bei diesem Durchlauf optional.
 
-## Aktueller Arbeitsabschnitt
+### Damals abgeschlossener Arbeitsabschnitt
 
 1. Allgemeine Bildbreite im grossen Modul-Editor bearbeitbar machen, ohne bestehende Speziallayouts zu ueberschreiben. Erledigt.
 2. Wanted-Zielkarten im grossen Modul-Editor von JSON auf strukturierte Karten umstellen. Erledigt.
@@ -71,7 +86,7 @@ Ziel: Jede Live-Darstellung eines Modultyps muss im Bearbeitungsmodus deckend un
 5. Turnier-Highlights und Preise von einfachen Textareas auf strukturierte Zeilen umstellen. Erledigt.
 6. Bestehende Datenmodelle und Renderer beibehalten. Erledigt.
 
-## Fortschritt
+### Fortschritt von Mai bis Juni 2026
 
 - 2026-05-28: Coverage-Dokument angelegt. Erste Analyse bestaetigt: `artifact` und `recipe` sind die groessten Inline-Editor-Luecken.
 - 2026-05-28: `modules/inline-editor/inline-editor-artifact-recipe.js` angelegt. Artifact und Recipe haben jetzt eigene Inline-Editoren mit strukturierten Feldern und Listen-Karten statt Rohlisten.
@@ -96,12 +111,12 @@ Ziel: Jede Live-Darstellung eines Modultyps muss im Bearbeitungsmodus deckend un
 - 2026-06-03: Gerichtsakte-Inline-Editor eingefuehrt. Browser-Smoke bestaetigt Scalar-Felder, Add/Remove fuer Listen, Draft-Uebernahme und Live-Vorschau.
 - 2026-06-03: Finaler Gerichtsakte-Smoke bestanden. Export/Import erhaelt `courtPage` und alle Court-Listen; Desktop und Mobile rendern lange Akten ohne horizontalen Overflow.
 
-## Naechste fachliche Luecken
+### Damals vorgemerkte Anschlussprüfungen
 
-1. Optional: visuelle Regression der Live-Vorschau pro Template mit Screenshots dokumentieren.
-2. Optional: echte Beispielmodule mit langen Texten/Bildern auf Layoutkanten pruefen.
+1. Visuelle Regression der Live-Vorschau pro Template mit Screenshots dokumentieren.
+2. Echte Beispielmodule mit langen Texten und Bildern auf Layoutkanten prüfen.
 
-## Erledigte Coverage-Schnitte
+### Erledigte Coverage-Schnitte des damaligen Stands
 
 - `artifact`: deckend fuer aktuelle Live-Darstellung.
 - `recipe`: deckend fuer aktuelle Live-Darstellung.

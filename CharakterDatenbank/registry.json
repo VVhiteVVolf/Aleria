@@ -869,6 +869,27 @@
     "Charakter Archiv Exporte/Fleischsammler Argall/maelor-ffionydd.json",
     "Charakter Archiv Exporte/Fleischsammler Argall/perwyn-argall.json",
     "Charakter Archiv Exporte/Fleischsammler Argall/rhydric-argall.json",
+    "Charakter Archiv Exporte/Gestuet Caerthwyn/brinley.json",
+    "Charakter Archiv Exporte/Gestuet Caerthwyn/brychan.json",
+    "Charakter Archiv Exporte/Gestuet Caerthwyn/brynn.json",
+    "Charakter Archiv Exporte/Gestuet Caerthwyn/cadog.json",
+    "Charakter Archiv Exporte/Gestuet Caerthwyn/celyn.json",
+    "Charakter Archiv Exporte/Gestuet Caerthwyn/eira.json",
+    "Charakter Archiv Exporte/Gestuet Caerthwyn/ffion-caerthwyn.json",
+    "Charakter Archiv Exporte/Gestuet Caerthwyn/gwenifer.json",
+    "Charakter Archiv Exporte/Gestuet Caerthwyn/heston.json",
+    "Charakter Archiv Exporte/Gestuet Caerthwyn/hollie.json",
+    "Charakter Archiv Exporte/Gestuet Caerthwyn/idwal.json",
+    "Charakter Archiv Exporte/Gestuet Caerthwyn/ioan-caerthwyn.json",
+    "Charakter Archiv Exporte/Gestuet Caerthwyn/jowna-caerthwyn.json",
+    "Charakter Archiv Exporte/Gestuet Caerthwyn/larna-caerthwyn.json",
+    "Charakter Archiv Exporte/Gestuet Caerthwyn/madog.json",
+    "Charakter Archiv Exporte/Gestuet Caerthwyn/maelor.json",
+    "Charakter Archiv Exporte/Gestuet Caerthwyn/mair.json",
+    "Charakter Archiv Exporte/Gestuet Caerthwyn/reece-caerthwyn.json",
+    "Charakter Archiv Exporte/Gestuet Caerthwyn/rhydderch.json",
+    "Charakter Archiv Exporte/Gestuet Caerthwyn/sath-caerthwyn.json",
+    "Charakter Archiv Exporte/Gestuet Caerthwyn/taran.json",
     "Charakter Archiv Exporte/Glynmor/h0VXEDCGuIvxRxCFGyIa.json",
     "Charakter Archiv Exporte/Glynmor/person--glynmor--person-0040586f.json",
     "Charakter Archiv Exporte/Glynmor/person--glynmor--person-0b1973c0.json",
@@ -1339,8 +1360,8 @@
     "Charakter Archiv Exporte/zitteraale-schlickzahn-2026-10-21.json",
     "Charakter Archiv Exporte/zitteraale-schwarzer-zitteraal-2026-10-21.json"
   ],
-  "sourceExportedAt": "2026-12-05T00:00:00.000Z",
-  "count": 906,
+  "sourceExportedAt": "2026-12-05T00:00:00Z",
+  "count": 927,
   "records": [
     {
       "recordId": "character--kCmUm4WvMZDYetqrSWQ0",
@@ -54309,6 +54330,1143 @@
           }
         }
       }
+    },
+    {
+      "recordId": "character--person--haus-caerthwyn--sath-caerthwyn",
+      "name": "Sath Caerthwyn",
+      "aliases": [],
+      "worldPersonId": "person--haus-caerthwyn--sath-caerthwyn",
+      "firestoreDocumentId": "person--haus-caerthwyn--sath-caerthwyn",
+      "firestoreDocumentIds": [
+        "person--haus-caerthwyn--sath-caerthwyn"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-caerthwyn",
+        "label": "Haus Caerthwyn"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-caerthwyn/sath-caerthwyn--person--haus-caerthwyn--sath-caerthwyn/character.json",
+      "contentHash": "fef6e9faf6881205fdd039dc0f686682492eba85c0b608324fd5dd06972c43b9",
+      "directory": {
+        "sourceHash": "fef6e9faf6881205fdd039dc0f686682492eba85c0b608324fd5dd06972c43b9",
+        "fields": {
+          "name": "Sath Caerthwyn",
+          "title": "Zuchtmeister und Hofvorsteher",
+          "portrait": "/Stammbäume/assets/images/portraits/haus-caerthwyn/sath-caerthwyn.jpg",
+          "aliases": [],
+          "fraktion": "Gestüt Caerthwyn",
+          "role": "Zuchtmeister und Hofvorsteher",
+          "status": "active",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+          "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+          "birth": "1677",
+          "archived": false,
+          "createdAt": "2026-12-05T00:00:00Z",
+          "updatedAt": "2026-12-05T00:00:00Z",
+          "identity": {
+            "worldPersonId": "person--haus-caerthwyn--sath-caerthwyn"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-caerthwyn--sath-caerthwyn",
+            "houseId": "house-caerthwyn",
+            "houseName": "Haus Caerthwyn",
+            "birth": "1677",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-caerthwyn",
+                "personId": "sath-caerthwyn"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-caerthwyn--sath-caerthwyn"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--family-tree--hollie",
+      "name": "Hollie",
+      "aliases": [],
+      "worldPersonId": "person--family-tree--hollie",
+      "firestoreDocumentId": "person--family-tree--hollie",
+      "firestoreDocumentIds": [
+        "person--family-tree--hollie"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-caerthwyn",
+        "label": "Haus Caerthwyn"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-caerthwyn/hollie--person--family-tree--hollie/character.json",
+      "contentHash": "4adf5021890fe68490a283406a373614ce58053823afedab0acaddfb7b065dd3",
+      "directory": {
+        "sourceHash": "4adf5021890fe68490a283406a373614ce58053823afedab0acaddfb7b065dd3",
+        "fields": {
+          "name": "Hollie",
+          "title": "Gasthausbetrieb und Zimmer",
+          "portrait": "/Stammbäume/assets/images/portraits/haus-caerthwyn/hollie.jpg",
+          "aliases": [],
+          "fraktion": "Gestüt Caerthwyn",
+          "role": "Gasthausbetrieb und Zimmer",
+          "status": "active",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+          "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+          "birth": "1680",
+          "archived": false,
+          "createdAt": "2026-12-05T00:00:00Z",
+          "updatedAt": "2026-12-05T00:00:00Z",
+          "identity": {
+            "worldPersonId": "person--family-tree--hollie"
+          },
+          "genealogy": {
+            "worldPersonId": "person--family-tree--hollie",
+            "houseId": "",
+            "houseName": "",
+            "birth": "1680",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-caerthwyn",
+                "personId": "hollie"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--family-tree--hollie"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-caerthwyn--reece-caerthwyn",
+      "name": "Reece Caerthwyn",
+      "aliases": [],
+      "worldPersonId": "person--haus-caerthwyn--reece-caerthwyn",
+      "firestoreDocumentId": "person--haus-caerthwyn--reece-caerthwyn",
+      "firestoreDocumentIds": [
+        "person--haus-caerthwyn--reece-caerthwyn"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-caerthwyn",
+        "label": "Haus Caerthwyn"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-caerthwyn/reece-caerthwyn--person--haus-caerthwyn--reece-caerthwyn/character.json",
+      "contentHash": "2e3a88ee88bac03ecacf5efee95b3d431b952db553895f0f6c7d5c0328bd6558",
+      "directory": {
+        "sourceHash": "2e3a88ee88bac03ecacf5efee95b3d431b952db553895f0f6c7d5c0328bd6558",
+        "fields": {
+          "name": "Reece Caerthwyn",
+          "title": "Stellvertreter und Zuchtplaner",
+          "portrait": "/Stammbäume/assets/images/portraits/haus-caerthwyn/reece-caerthwyn.jpg",
+          "aliases": [],
+          "fraktion": "Gestüt Caerthwyn",
+          "role": "Stellvertreter und Zuchtplaner",
+          "status": "active",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+          "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+          "birth": "1700",
+          "archived": false,
+          "createdAt": "2026-12-05T00:00:00Z",
+          "updatedAt": "2026-12-05T00:00:00Z",
+          "identity": {
+            "worldPersonId": "person--haus-caerthwyn--reece-caerthwyn"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-caerthwyn--reece-caerthwyn",
+            "houseId": "house-caerthwyn",
+            "houseName": "Haus Caerthwyn",
+            "birth": "1700",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-caerthwyn",
+                "personId": "reece-caerthwyn"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-caerthwyn--reece-caerthwyn"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--family-tree--brinley",
+      "name": "Brinley",
+      "aliases": [],
+      "worldPersonId": "person--family-tree--brinley",
+      "firestoreDocumentId": "person--family-tree--brinley",
+      "firestoreDocumentIds": [
+        "person--family-tree--brinley"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-caerthwyn",
+        "label": "Haus Caerthwyn"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-caerthwyn/brinley--person--family-tree--brinley/character.json",
+      "contentHash": "312515aea9971dc5c83874342907e613150b6da55d02150878c65d7d92432125",
+      "directory": {
+        "sourceHash": "312515aea9971dc5c83874342907e613150b6da55d02150878c65d7d92432125",
+        "fields": {
+          "name": "Brinley",
+          "title": "Offizielle Wirtin",
+          "portrait": "/Stammbäume/assets/images/portraits/haus-caerthwyn/brinley.jpg",
+          "aliases": [],
+          "fraktion": "Gestüt Caerthwyn",
+          "role": "Offizielle Wirtin",
+          "status": "active",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+          "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+          "birth": "1703",
+          "archived": false,
+          "createdAt": "2026-12-05T00:00:00Z",
+          "updatedAt": "2026-12-05T00:00:00Z",
+          "identity": {
+            "worldPersonId": "person--family-tree--brinley"
+          },
+          "genealogy": {
+            "worldPersonId": "person--family-tree--brinley",
+            "houseId": "",
+            "houseName": "",
+            "birth": "1703",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-caerthwyn",
+                "personId": "brinley"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--family-tree--brinley"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-caerthwyn--ffion-caerthwyn",
+      "name": "Ffion Caerthwyn",
+      "aliases": [],
+      "worldPersonId": "person--haus-caerthwyn--ffion-caerthwyn",
+      "firestoreDocumentId": "person--haus-caerthwyn--ffion-caerthwyn",
+      "firestoreDocumentIds": [
+        "person--haus-caerthwyn--ffion-caerthwyn"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-caerthwyn",
+        "label": "Haus Caerthwyn"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-caerthwyn/ffion-caerthwyn--person--haus-caerthwyn--ffion-caerthwyn/character.json",
+      "contentHash": "8db609dc6abafcebc3e52ba11c77ae73d3e2efb3fb5a0295ed0371ca5ed51de9",
+      "directory": {
+        "sourceHash": "8db609dc6abafcebc3e52ba11c77ae73d3e2efb3fb5a0295ed0371ca5ed51de9",
+        "fields": {
+          "name": "Ffion Caerthwyn",
+          "title": "Züchterin, Ausbilderin und Buchhalterin",
+          "portrait": "/Stammbäume/assets/images/portraits/haus-caerthwyn/ffion-caerthwyn.jpg",
+          "aliases": [],
+          "fraktion": "Gestüt Caerthwyn",
+          "role": "Züchterin, Ausbilderin und Buchhalterin",
+          "status": "active",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+          "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+          "birth": "1709",
+          "archived": false,
+          "createdAt": "2026-12-05T00:00:00Z",
+          "updatedAt": "2026-12-05T00:00:00Z",
+          "identity": {
+            "worldPersonId": "person--haus-caerthwyn--ffion-caerthwyn"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-caerthwyn--ffion-caerthwyn",
+            "houseId": "house-caerthwyn",
+            "houseName": "Haus Caerthwyn",
+            "birth": "1709",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-caerthwyn",
+                "personId": "ffion-caerthwyn"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-caerthwyn--ffion-caerthwyn"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-caerthwyn--ioan-caerthwyn",
+      "name": "Ioan Caerthwyn",
+      "aliases": [],
+      "worldPersonId": "person--haus-caerthwyn--ioan-caerthwyn",
+      "firestoreDocumentId": "person--haus-caerthwyn--ioan-caerthwyn",
+      "firestoreDocumentIds": [
+        "person--haus-caerthwyn--ioan-caerthwyn"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-caerthwyn",
+        "label": "Haus Caerthwyn"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-caerthwyn/ioan-caerthwyn--person--haus-caerthwyn--ioan-caerthwyn/character.json",
+      "contentHash": "8e62658241b5ffc2320a03d3f79a507e0ec4b0b91f031fac26023da364a8a172",
+      "directory": {
+        "sourceHash": "8e62658241b5ffc2320a03d3f79a507e0ec4b0b91f031fac26023da364a8a172",
+        "fields": {
+          "name": "Ioan Caerthwyn",
+          "title": "Pferdeausbilder und Stallbursche",
+          "portrait": "/Stammbäume/assets/images/portraits/haus-caerthwyn/ioan-caerthwyn.jpg",
+          "aliases": [],
+          "fraktion": "Gestüt Caerthwyn",
+          "role": "Pferdeausbilder und Stallbursche",
+          "status": "active",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+          "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+          "birth": "1719",
+          "archived": false,
+          "createdAt": "2026-12-05T00:00:00Z",
+          "updatedAt": "2026-12-05T00:00:00Z",
+          "identity": {
+            "worldPersonId": "person--haus-caerthwyn--ioan-caerthwyn"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-caerthwyn--ioan-caerthwyn",
+            "houseId": "house-caerthwyn",
+            "houseName": "Haus Caerthwyn",
+            "birth": "1719",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-caerthwyn",
+                "personId": "ioan-caerthwyn"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-caerthwyn--ioan-caerthwyn"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-caerthwyn--jowna-caerthwyn",
+      "name": "Jowna Caerthwyn",
+      "aliases": [],
+      "worldPersonId": "person--haus-caerthwyn--jowna-caerthwyn",
+      "firestoreDocumentId": "person--haus-caerthwyn--jowna-caerthwyn",
+      "firestoreDocumentIds": [
+        "person--haus-caerthwyn--jowna-caerthwyn"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-caerthwyn",
+        "label": "Haus Caerthwyn"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-caerthwyn/jowna-caerthwyn--person--haus-caerthwyn--jowna-caerthwyn/character.json",
+      "contentHash": "5ba68c8257cd2827fc032d56e479f73edbe6debe55430ffa4992edc848f3a9fa",
+      "directory": {
+        "sourceHash": "5ba68c8257cd2827fc032d56e479f73edbe6debe55430ffa4992edc848f3a9fa",
+        "fields": {
+          "name": "Jowna Caerthwyn",
+          "title": "Pferdeausbilderin",
+          "portrait": "/Stammbäume/assets/images/portraits/haus-caerthwyn/jowna-caerthwyn.jpg",
+          "aliases": [],
+          "fraktion": "Gestüt Caerthwyn",
+          "role": "Pferdeausbilderin",
+          "status": "active",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+          "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+          "birth": "1722",
+          "archived": false,
+          "createdAt": "2026-12-05T00:00:00Z",
+          "updatedAt": "2026-12-05T00:00:00Z",
+          "identity": {
+            "worldPersonId": "person--haus-caerthwyn--jowna-caerthwyn"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-caerthwyn--jowna-caerthwyn",
+            "houseId": "house-caerthwyn",
+            "houseName": "Haus Caerthwyn",
+            "birth": "1722",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-caerthwyn",
+                "personId": "jowna-caerthwyn"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-caerthwyn--jowna-caerthwyn"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-caerthwyn--larna-caerthwyn",
+      "name": "Larna Caerthwyn",
+      "aliases": [],
+      "worldPersonId": "person--haus-caerthwyn--larna-caerthwyn",
+      "firestoreDocumentId": "person--haus-caerthwyn--larna-caerthwyn",
+      "firestoreDocumentIds": [
+        "person--haus-caerthwyn--larna-caerthwyn"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-caerthwyn",
+        "label": "Haus Caerthwyn"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-caerthwyn/larna-caerthwyn--person--haus-caerthwyn--larna-caerthwyn/character.json",
+      "contentHash": "89b86b3d047cbeb0361f443082e43063dfbf9fc5e5e0872c861c50edcbcf11c4",
+      "directory": {
+        "sourceHash": "89b86b3d047cbeb0361f443082e43063dfbf9fc5e5e0872c861c50edcbcf11c4",
+        "fields": {
+          "name": "Larna Caerthwyn",
+          "title": "Betreuung der Ponys und Fohlen",
+          "portrait": "/Stammbäume/assets/images/portraits/haus-caerthwyn/larna-caerthwyn.jpg",
+          "aliases": [],
+          "fraktion": "Gestüt Caerthwyn",
+          "role": "Betreuung der Ponys und Fohlen",
+          "status": "active",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+          "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+          "birth": "1730",
+          "archived": false,
+          "createdAt": "2026-12-05T00:00:00Z",
+          "updatedAt": "2026-12-05T00:00:00Z",
+          "identity": {
+            "worldPersonId": "person--haus-caerthwyn--larna-caerthwyn"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-caerthwyn--larna-caerthwyn",
+            "houseId": "house-caerthwyn",
+            "houseName": "Haus Caerthwyn",
+            "birth": "1730",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-caerthwyn",
+                "personId": "larna-caerthwyn"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-caerthwyn--larna-caerthwyn"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--family-tree--heston",
+      "name": "Heston",
+      "aliases": [],
+      "worldPersonId": "person--family-tree--heston",
+      "firestoreDocumentId": "person--family-tree--heston",
+      "firestoreDocumentIds": [
+        "person--family-tree--heston"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-caerthwyn",
+        "label": "Haus Caerthwyn"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-caerthwyn/heston--person--family-tree--heston/character.json",
+      "contentHash": "46d510a3eb3c95fd1e9569fe9ca719b9886ad27324b564d8825d9b144aea8001",
+      "directory": {
+        "sourceHash": "46d510a3eb3c95fd1e9569fe9ca719b9886ad27324b564d8825d9b144aea8001",
+        "fields": {
+          "name": "Heston",
+          "title": "Züchter und Pferdeausbilder",
+          "portrait": "/Stammbäume/assets/images/portraits/haus-caerthwyn/heston.jpg",
+          "aliases": [],
+          "fraktion": "Gestüt Caerthwyn",
+          "role": "Züchter und Pferdeausbilder",
+          "status": "active",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+          "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+          "birth": "1710",
+          "archived": false,
+          "createdAt": "2026-12-05T00:00:00Z",
+          "updatedAt": "2026-12-05T00:00:00Z",
+          "identity": {
+            "worldPersonId": "person--family-tree--heston"
+          },
+          "genealogy": {
+            "worldPersonId": "person--family-tree--heston",
+            "houseId": "",
+            "houseName": "",
+            "birth": "1710",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-caerthwyn",
+                "personId": "heston"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--family-tree--heston"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--caerthwyn-brynn",
+      "name": "Brynn",
+      "aliases": [],
+      "worldPersonId": "caerthwyn-brynn",
+      "firestoreDocumentId": "caerthwyn-brynn",
+      "firestoreDocumentIds": [
+        "caerthwyn-brynn"
+      ],
+      "primary": {
+        "kind": "place",
+        "id": "gestut-caerthwyn",
+        "label": "Gestüt Caerthwyn",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/orte/gestut-caerthwyn/brynn--caerthwyn-brynn/character.json",
+      "contentHash": "b7f6143dd48b4ca08ca4b00dc32a17304ab4ba718d238b27eacd4688efb64381",
+      "directory": {
+        "sourceHash": "b7f6143dd48b4ca08ca4b00dc32a17304ab4ba718d238b27eacd4688efb64381",
+        "fields": {
+          "name": "Brynn",
+          "title": "Stallmeister",
+          "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/brynn.jpg",
+          "aliases": [],
+          "fraktion": "Gestüt Caerthwyn",
+          "role": "Stallmeister",
+          "status": "active",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+          "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+          "archived": false,
+          "createdAt": "2026-12-05T00:00:00Z",
+          "updatedAt": "2026-12-05T00:00:00Z",
+          "identity": {
+            "worldPersonId": "caerthwyn-brynn"
+          },
+          "genealogy": {
+            "worldPersonId": "caerthwyn-brynn",
+            "houseId": "",
+            "houseName": "",
+            "birth": "",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "caerthwyn-brynn"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--caerthwyn-idwal",
+      "name": "Idwal",
+      "aliases": [],
+      "worldPersonId": "caerthwyn-idwal",
+      "firestoreDocumentId": "caerthwyn-idwal",
+      "firestoreDocumentIds": [
+        "caerthwyn-idwal"
+      ],
+      "primary": {
+        "kind": "place",
+        "id": "gestut-caerthwyn",
+        "label": "Gestüt Caerthwyn",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/orte/gestut-caerthwyn/idwal--caerthwyn-idwal/character.json",
+      "contentHash": "bc35c46f8d75c85645b9516e02d29db626642966f7addfefcffb3c594ebb9eff",
+      "directory": {
+        "sourceHash": "bc35c46f8d75c85645b9516e02d29db626642966f7addfefcffb3c594ebb9eff",
+        "fields": {
+          "name": "Idwal",
+          "title": "Stallbursche",
+          "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/idwal.jpg",
+          "aliases": [],
+          "fraktion": "Gestüt Caerthwyn",
+          "role": "Stallbursche",
+          "status": "active",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+          "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+          "archived": false,
+          "createdAt": "2026-12-05T00:00:00Z",
+          "updatedAt": "2026-12-05T00:00:00Z",
+          "identity": {
+            "worldPersonId": "caerthwyn-idwal"
+          },
+          "genealogy": {
+            "worldPersonId": "caerthwyn-idwal",
+            "houseId": "",
+            "houseName": "",
+            "birth": "",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "caerthwyn-idwal"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--caerthwyn-taran",
+      "name": "Taran",
+      "aliases": [],
+      "worldPersonId": "caerthwyn-taran",
+      "firestoreDocumentId": "caerthwyn-taran",
+      "firestoreDocumentIds": [
+        "caerthwyn-taran"
+      ],
+      "primary": {
+        "kind": "place",
+        "id": "gestut-caerthwyn",
+        "label": "Gestüt Caerthwyn",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/orte/gestut-caerthwyn/taran--caerthwyn-taran/character.json",
+      "contentHash": "f252f5195555c987e8e1e1f1498a3d8a021471fbe563c91af01a399598c1ed99",
+      "directory": {
+        "sourceHash": "f252f5195555c987e8e1e1f1498a3d8a021471fbe563c91af01a399598c1ed99",
+        "fields": {
+          "name": "Taran",
+          "title": "Stalllehrling",
+          "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/taran.jpg",
+          "aliases": [],
+          "fraktion": "Gestüt Caerthwyn",
+          "role": "Stalllehrling",
+          "status": "active",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+          "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+          "archived": false,
+          "createdAt": "2026-12-05T00:00:00Z",
+          "updatedAt": "2026-12-05T00:00:00Z",
+          "identity": {
+            "worldPersonId": "caerthwyn-taran"
+          },
+          "genealogy": {
+            "worldPersonId": "caerthwyn-taran",
+            "houseId": "",
+            "houseName": "",
+            "birth": "",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "caerthwyn-taran"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--caerthwyn-celyn",
+      "name": "Celyn",
+      "aliases": [],
+      "worldPersonId": "caerthwyn-celyn",
+      "firestoreDocumentId": "caerthwyn-celyn",
+      "firestoreDocumentIds": [
+        "caerthwyn-celyn"
+      ],
+      "primary": {
+        "kind": "place",
+        "id": "gestut-caerthwyn",
+        "label": "Gestüt Caerthwyn",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/orte/gestut-caerthwyn/celyn--caerthwyn-celyn/character.json",
+      "contentHash": "690c94ad6c2a6299dde4ffcc3f4929a2e9281b155aa36e9b778e0f914605a55a",
+      "directory": {
+        "sourceHash": "690c94ad6c2a6299dde4ffcc3f4929a2e9281b155aa36e9b778e0f914605a55a",
+        "fields": {
+          "name": "Celyn",
+          "title": "Stallbursche",
+          "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/celyn.jpg",
+          "aliases": [],
+          "fraktion": "Gestüt Caerthwyn",
+          "role": "Stallbursche",
+          "status": "active",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+          "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+          "archived": false,
+          "createdAt": "2026-12-05T00:00:00Z",
+          "updatedAt": "2026-12-05T00:00:00Z",
+          "identity": {
+            "worldPersonId": "caerthwyn-celyn"
+          },
+          "genealogy": {
+            "worldPersonId": "caerthwyn-celyn",
+            "houseId": "",
+            "houseName": "",
+            "birth": "",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "caerthwyn-celyn"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--caerthwyn-cadog",
+      "name": "Cadog",
+      "aliases": [],
+      "worldPersonId": "caerthwyn-cadog",
+      "firestoreDocumentId": "caerthwyn-cadog",
+      "firestoreDocumentIds": [
+        "caerthwyn-cadog"
+      ],
+      "primary": {
+        "kind": "place",
+        "id": "gestut-caerthwyn",
+        "label": "Gestüt Caerthwyn",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/orte/gestut-caerthwyn/cadog--caerthwyn-cadog/character.json",
+      "contentHash": "521dcad0918f8e8961656d37da5a767563b6100b1abbf6e63bd80aaf2341301a",
+      "directory": {
+        "sourceHash": "521dcad0918f8e8961656d37da5a767563b6100b1abbf6e63bd80aaf2341301a",
+        "fields": {
+          "name": "Cadog",
+          "title": "Hof- und Gerätemeister",
+          "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/cadog.jpg",
+          "aliases": [],
+          "fraktion": "Gestüt Caerthwyn",
+          "role": "Hof- und Gerätemeister",
+          "status": "active",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+          "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+          "archived": false,
+          "createdAt": "2026-12-05T00:00:00Z",
+          "updatedAt": "2026-12-05T00:00:00Z",
+          "identity": {
+            "worldPersonId": "caerthwyn-cadog"
+          },
+          "genealogy": {
+            "worldPersonId": "caerthwyn-cadog",
+            "houseId": "",
+            "houseName": "",
+            "birth": "",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "caerthwyn-cadog"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--caerthwyn-mair",
+      "name": "Mair",
+      "aliases": [],
+      "worldPersonId": "caerthwyn-mair",
+      "firestoreDocumentId": "caerthwyn-mair",
+      "firestoreDocumentIds": [
+        "caerthwyn-mair"
+      ],
+      "primary": {
+        "kind": "place",
+        "id": "gestut-caerthwyn",
+        "label": "Gestüt Caerthwyn",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/orte/gestut-caerthwyn/mair--caerthwyn-mair/character.json",
+      "contentHash": "d48c51e74cc68722d5817cdc6c66b6571a8bb8b97c345eccd0d0f6ed5e8e1d9b",
+      "directory": {
+        "sourceHash": "d48c51e74cc68722d5817cdc6c66b6571a8bb8b97c345eccd0d0f6ed5e8e1d9b",
+        "fields": {
+          "name": "Mair",
+          "title": "Pferdepflegerin",
+          "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/mair.jpg",
+          "aliases": [],
+          "fraktion": "Gestüt Caerthwyn",
+          "role": "Pferdepflegerin",
+          "status": "active",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+          "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+          "archived": false,
+          "createdAt": "2026-12-05T00:00:00Z",
+          "updatedAt": "2026-12-05T00:00:00Z",
+          "identity": {
+            "worldPersonId": "caerthwyn-mair"
+          },
+          "genealogy": {
+            "worldPersonId": "caerthwyn-mair",
+            "houseId": "",
+            "houseName": "",
+            "birth": "",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "caerthwyn-mair"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--caerthwyn-eira",
+      "name": "Eira",
+      "aliases": [],
+      "worldPersonId": "caerthwyn-eira",
+      "firestoreDocumentId": "caerthwyn-eira",
+      "firestoreDocumentIds": [
+        "caerthwyn-eira"
+      ],
+      "primary": {
+        "kind": "place",
+        "id": "gestut-caerthwyn",
+        "label": "Gestüt Caerthwyn",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/orte/gestut-caerthwyn/eira--caerthwyn-eira/character.json",
+      "contentHash": "489149404930ef84f0c81c2ba6965517b5ccffd8f018793a156bba8717d7f73b",
+      "directory": {
+        "sourceHash": "489149404930ef84f0c81c2ba6965517b5ccffd8f018793a156bba8717d7f73b",
+        "fields": {
+          "name": "Eira",
+          "title": "Köchin",
+          "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/eira.jpg",
+          "aliases": [],
+          "fraktion": "Gestüt Caerthwyn",
+          "role": "Köchin",
+          "status": "active",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+          "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+          "archived": false,
+          "createdAt": "2026-12-05T00:00:00Z",
+          "updatedAt": "2026-12-05T00:00:00Z",
+          "identity": {
+            "worldPersonId": "caerthwyn-eira"
+          },
+          "genealogy": {
+            "worldPersonId": "caerthwyn-eira",
+            "houseId": "",
+            "houseName": "",
+            "birth": "",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "caerthwyn-eira"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--caerthwyn-maelor",
+      "name": "Maelor",
+      "aliases": [],
+      "worldPersonId": "caerthwyn-maelor",
+      "firestoreDocumentId": "caerthwyn-maelor",
+      "firestoreDocumentIds": [
+        "caerthwyn-maelor"
+      ],
+      "primary": {
+        "kind": "place",
+        "id": "gestut-caerthwyn",
+        "label": "Gestüt Caerthwyn",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/orte/gestut-caerthwyn/maelor--caerthwyn-maelor/character.json",
+      "contentHash": "7fae5f2695dd54f2589aed8ab484faa6762da3efa47d54806e4e711b13c71b9d",
+      "directory": {
+        "sourceHash": "7fae5f2695dd54f2589aed8ab484faa6762da3efa47d54806e4e711b13c71b9d",
+        "fields": {
+          "name": "Maelor",
+          "title": "Torhauptmann",
+          "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/maelor.jpg",
+          "aliases": [],
+          "fraktion": "Gestüt Caerthwyn",
+          "role": "Torhauptmann",
+          "status": "active",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+          "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+          "archived": false,
+          "createdAt": "2026-12-05T00:00:00Z",
+          "updatedAt": "2026-12-05T00:00:00Z",
+          "identity": {
+            "worldPersonId": "caerthwyn-maelor"
+          },
+          "genealogy": {
+            "worldPersonId": "caerthwyn-maelor",
+            "houseId": "",
+            "houseName": "",
+            "birth": "",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "caerthwyn-maelor"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--caerthwyn-brychan",
+      "name": "Brychan",
+      "aliases": [],
+      "worldPersonId": "caerthwyn-brychan",
+      "firestoreDocumentId": "caerthwyn-brychan",
+      "firestoreDocumentIds": [
+        "caerthwyn-brychan"
+      ],
+      "primary": {
+        "kind": "place",
+        "id": "gestut-caerthwyn",
+        "label": "Gestüt Caerthwyn",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/orte/gestut-caerthwyn/brychan--caerthwyn-brychan/character.json",
+      "contentHash": "f75b4d0c14bb40345b94ad2b6fd66874f1d16fb14f39f54d7d9ad43aa6efae24",
+      "directory": {
+        "sourceHash": "f75b4d0c14bb40345b94ad2b6fd66874f1d16fb14f39f54d7d9ad43aa6efae24",
+        "fields": {
+          "name": "Brychan",
+          "title": "Wachmann",
+          "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/brychan.jpg",
+          "aliases": [],
+          "fraktion": "Gestüt Caerthwyn",
+          "role": "Wachmann",
+          "status": "active",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+          "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+          "archived": false,
+          "createdAt": "2026-12-05T00:00:00Z",
+          "updatedAt": "2026-12-05T00:00:00Z",
+          "identity": {
+            "worldPersonId": "caerthwyn-brychan"
+          },
+          "genealogy": {
+            "worldPersonId": "caerthwyn-brychan",
+            "houseId": "",
+            "houseName": "",
+            "birth": "",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "caerthwyn-brychan"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--caerthwyn-rhydderch",
+      "name": "Rhydderch",
+      "aliases": [],
+      "worldPersonId": "caerthwyn-rhydderch",
+      "firestoreDocumentId": "caerthwyn-rhydderch",
+      "firestoreDocumentIds": [
+        "caerthwyn-rhydderch"
+      ],
+      "primary": {
+        "kind": "place",
+        "id": "gestut-caerthwyn",
+        "label": "Gestüt Caerthwyn",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/orte/gestut-caerthwyn/rhydderch--caerthwyn-rhydderch/character.json",
+      "contentHash": "d7e621ce079a092bc4dcd0ed7a42ffe31dbbe28174078df17f01e6a0344c8396",
+      "directory": {
+        "sourceHash": "d7e621ce079a092bc4dcd0ed7a42ffe31dbbe28174078df17f01e6a0344c8396",
+        "fields": {
+          "name": "Rhydderch",
+          "title": "Wachmann",
+          "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/rhydderch.jpg",
+          "aliases": [],
+          "fraktion": "Gestüt Caerthwyn",
+          "role": "Wachmann",
+          "status": "active",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+          "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+          "archived": false,
+          "createdAt": "2026-12-05T00:00:00Z",
+          "updatedAt": "2026-12-05T00:00:00Z",
+          "identity": {
+            "worldPersonId": "caerthwyn-rhydderch"
+          },
+          "genealogy": {
+            "worldPersonId": "caerthwyn-rhydderch",
+            "houseId": "",
+            "houseName": "",
+            "birth": "",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "caerthwyn-rhydderch"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--caerthwyn-gwenifer",
+      "name": "Gwenifer",
+      "aliases": [],
+      "worldPersonId": "caerthwyn-gwenifer",
+      "firestoreDocumentId": "caerthwyn-gwenifer",
+      "firestoreDocumentIds": [
+        "caerthwyn-gwenifer"
+      ],
+      "primary": {
+        "kind": "place",
+        "id": "gestut-caerthwyn",
+        "label": "Gestüt Caerthwyn",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/orte/gestut-caerthwyn/gwenifer--caerthwyn-gwenifer/character.json",
+      "contentHash": "ae0b52906d10f312862733ab836ff34d4cc83a509a607a6de4decaa5e8bd292c",
+      "directory": {
+        "sourceHash": "ae0b52906d10f312862733ab836ff34d4cc83a509a607a6de4decaa5e8bd292c",
+        "fields": {
+          "name": "Gwenifer",
+          "title": "Pferdeausbilderin",
+          "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/gwenifer.jpg",
+          "aliases": [],
+          "fraktion": "Gestüt Caerthwyn",
+          "role": "Pferdeausbilderin",
+          "status": "active",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+          "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+          "archived": false,
+          "createdAt": "2026-12-05T00:00:00Z",
+          "updatedAt": "2026-12-05T00:00:00Z",
+          "identity": {
+            "worldPersonId": "caerthwyn-gwenifer"
+          },
+          "genealogy": {
+            "worldPersonId": "caerthwyn-gwenifer",
+            "houseId": "",
+            "houseName": "",
+            "birth": "",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "caerthwyn-gwenifer"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--caerthwyn-madog",
+      "name": "Madog",
+      "aliases": [],
+      "worldPersonId": "caerthwyn-madog",
+      "firestoreDocumentId": "caerthwyn-madog",
+      "firestoreDocumentIds": [
+        "caerthwyn-madog"
+      ],
+      "primary": {
+        "kind": "place",
+        "id": "gestut-caerthwyn",
+        "label": "Gestüt Caerthwyn",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/orte/gestut-caerthwyn/madog--caerthwyn-madog/character.json",
+      "contentHash": "a5322c4b6f50023cf6a66b27681e2eb2369eb282e34eedb3c520d63eb299cf94",
+      "directory": {
+        "sourceHash": "a5322c4b6f50023cf6a66b27681e2eb2369eb282e34eedb3c520d63eb299cf94",
+        "fields": {
+          "name": "Madog",
+          "title": "Schankwirt",
+          "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/madog.jpg",
+          "aliases": [],
+          "fraktion": "Gestüt Caerthwyn",
+          "role": "Schankwirt",
+          "status": "active",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+          "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+          "archived": false,
+          "createdAt": "2026-12-05T00:00:00Z",
+          "updatedAt": "2026-12-05T00:00:00Z",
+          "identity": {
+            "worldPersonId": "caerthwyn-madog"
+          },
+          "genealogy": {
+            "worldPersonId": "caerthwyn-madog",
+            "houseId": "",
+            "houseName": "",
+            "birth": "",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "caerthwyn-madog"
+            ]
+          }
+        }
+      }
     }
   ],
   "directoryVersion": 1,
@@ -54346,7 +55504,8 @@
       "Der Ritter der fernen Küster",
       "Die kleinen Dubglais",
       "Felsenritter der Treue",
-      "Göttliche Eleganz"
+      "Göttliche Eleganz",
+      "Gestüt Caerthwyn"
     ],
     "map": {
       "Idwals Schiffsmannschaft": [
@@ -54941,6 +56100,29 @@
         "person--haus-maerllys--rhys-maerllys",
         "person--haus-gwernant--catrin-gwernant",
         "person--haus-gwernant--efa-gwernant"
+      ],
+      "Gestüt Caerthwyn": [
+        "person--haus-caerthwyn--sath-caerthwyn",
+        "person--family-tree--hollie",
+        "person--haus-caerthwyn--reece-caerthwyn",
+        "person--family-tree--brinley",
+        "person--haus-caerthwyn--ffion-caerthwyn",
+        "person--haus-caerthwyn--ioan-caerthwyn",
+        "person--haus-caerthwyn--jowna-caerthwyn",
+        "person--haus-caerthwyn--larna-caerthwyn",
+        "person--family-tree--heston",
+        "caerthwyn-brynn",
+        "caerthwyn-idwal",
+        "caerthwyn-taran",
+        "caerthwyn-celyn",
+        "caerthwyn-cadog",
+        "caerthwyn-mair",
+        "caerthwyn-eira",
+        "caerthwyn-maelor",
+        "caerthwyn-brychan",
+        "caerthwyn-rhydderch",
+        "caerthwyn-gwenifer",
+        "caerthwyn-madog"
       ]
     },
     "subtabs": {

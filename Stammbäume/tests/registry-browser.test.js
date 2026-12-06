@@ -6,7 +6,7 @@ import { createRegistryBrowserIndex, groupRegistryFamilies, registryPathKey, res
 import { renderRegistryContent, renderRegistryNavigation } from '../assets/js/modules/family-registry/registry-browser-view.js';
 import { FAMILY_REGISTRY } from '../assets/js/data/families.registry.js';
 import { FAMILY_REGISTRY_FOLDERS } from '../assets/js/data/family-registry-folders.js';
-import { listFamilyRecords, loadFamilyById } from '../assets/js/services/family-library.js';
+import { listFamilyRecords, loadFamilyById, saveFamilyToLibrary } from '../assets/js/services/family-library.js';
 import { buildProjectFamilyNavigationIndex, createLocalFamilyLinkResolver } from '../assets/js/modules/family-registry/family-navigation.js';
 import { createProjectFamilyLinkResolver } from '../assets/js/modules/family-registry/project-family-payload.js';
 import { loadProjectBrowsingCatalog, loadProjectLandingFacts } from '../assets/js/modules/family-registry/project-browsing-catalog.js';
@@ -16,9 +16,13 @@ import { DRAFTS_STORAGE_KEY, hasLocalFamilyWork, persistFamily, saveFamilyRecord
 import { resolveRegisteredFamilyUpgrade } from '../assets/js/services/family-registry-upgrade.js';
 import { mergePublishedRegistryRecords } from '../assets/js/modules/family-registry/published-registry-merge.js';
 import { normalizeFamily } from '../assets/js/domain/family-schema.js';
+import { createEmptyFamily, createFamilyProfileDraft, createFoundingFamily } from '../assets/js/domain/family-factory.js';
 import { getHouseRank, getHouseRankIcon, listHouseRanks } from '../assets/js/domain/house-profile.js';
+import { assertValidHousePlacement } from '../assets/js/modules/family-registry/house-placement-policy.js';
 import { collectBiographyPreviews } from '../assets/js/services/dashboard-bio-preview.js';
-import { collectGlobalFacts, collectHouseFacts } from '../assets/js/services/dashboard-facts.js';
+import { collectHouseFacts } from '../assets/js/services/dashboard-facts.js';
+import { getRegistryAdditionDate } from '../assets/js/data/family-registry-additions.js';
+import { FAMILY_TRIVIA, NEW_FAMILY_TRIVIA } from '../assets/js/data/family-trivia.js';
 
 const record = (id, path, extra = {}) => ({ id, title: `Haus ${id}`, folderPath: path, rankId: 'commoner', ...extra });
 const records = [
@@ -42,6 +46,28 @@ async function getBrowsingPayloads() {
   return browsingPayloads;
 }
 
+test('bekannte Registerpfade bleiben in Gründung und Bearbeitung auch ohne Ortswappen vollständig nutzbar', () => {
+  const index = createRegistryBrowserIndex(listFamilyRecords(null), FAMILY_REGISTRY_FOLDERS);
+  const folderPath = ['Cenyr', 'Sonnenküste', 'Löwenberg', 'Caer Llew'];
+  const folderIcons = folderPath.map((_, depth) => index.nodes.get(registryPathKey(folderPath.slice(0, depth + 1))).icon);
+  assert.equal(folderIcons.at(-1), '');
+  const values = { documentTitle: 'Haus Beispiel', rankId: 'knight', folderPath, folderIcons, knownFolderPath: folderPath };
+
+  for (const family of [createFamilyProfileDraft(values), createFoundingFamily(values), createEmptyFamily('testakte', values)]) {
+    assert.deepEqual(family.extensions.registry.folderPath, folderPath);
+    assert.deepEqual(family.document.houseProfile.folderIcons, folderIcons);
+    assert.equal(family.document.houseProfile.seat, 'Caer Llew');
+    assert.equal(family.document.houseProfile.regionEmblems.seat, '');
+    assert.equal(Object.hasOwn(family.extensions.registry, 'knownFolderPath'), false);
+    const saved = saveFamilyToLibrary({ ...values, family, id: family.document.id }, null);
+    assert.deepEqual(saved.family.document.houseProfile.folderIcons, folderIcons);
+  }
+
+  assert.throws(() => assertValidHousePlacement({ ...values, knownFolderPath: [] }), /Icon für „Caer Llew“/);
+  assert.throws(() => assertValidHousePlacement({ ...values, folderPath: [...folderPath, 'Neuer Hof'] }), /Icon für „Neuer Hof“/);
+  assert.throws(() => assertValidHousePlacement({ ...values, folderPath: [...folderPath.slice(0, 3), 'Neuer Sitz'] }), /Icon für „Neuer Sitz“/);
+});
+
 test('compact public listing preserves registry output and publication overrides', async () => {
   const files = await getBrowsingPayloads();
   const listing = JSON.parse(files.get('listing.json'));
@@ -64,7 +90,7 @@ test('compact public listing preserves registry output and publication overrides
   }
 });
 
-test('landing packaging retains the fact pool and biography previews with one small fact request', async () => {
+test('landing packaging serves the complete curated chronicle and biography previews', async () => {
   const files = await getBrowsingPayloads();
   const landing = JSON.parse(files.get('landing.json'));
   const projectRecords = listFamilyRecords(null);
@@ -73,8 +99,26 @@ test('landing packaging retains the fact pool and biography previews with one sm
 
   assert.equal(landing.houses.length, projectRecords.filter(record => record.family.persons.length > 0).length);
   assert.deepEqual(landing.biographies, collectBiographyPreviews(projectRecords).map(({ quote, quoteBy, ...preview }) => preview));
-  assert.deepEqual(sortedFacts(factFiles.flat()), sortedFacts(projectRecords.flatMap(collectHouseFacts).concat(collectGlobalFacts(projectRecords))));
-  assert.ok(factFiles.every(facts => facts.length <= 250));
+  assert.deepEqual(sortedFacts(factFiles.flat()), sortedFacts(projectRecords.flatMap(collectHouseFacts)));
+  assert.ok(NEW_FAMILY_TRIVIA.length >= 100);
+  assert.equal(landing.factFiles, 1);
+  assert.equal(factFiles[0].length, FAMILY_TRIVIA.length);
+  assert.equal(new Set(factFiles[0].map(fact => fact.id)).size, FAMILY_TRIVIA.length);
+  assert.equal(new Set(factFiles[0].map(fact => fact.text)).size, FAMILY_TRIVIA.length);
+  const llysfaenFamilyIds = ['haus-blevis', 'haus-brogar', 'haus-crewe', 'haus-glyn', 'haus-jernigan', 'haus-talfryn'];
+  for (const id of llysfaenFamilyIds) {
+    const preview = landing.houses.find(record => record.id === id);
+    const note = factFiles[0].find(fact => fact.id === `${id}-chronik-01`);
+    assert.equal(getRegistryAdditionDate(id), '2026-12-05');
+    assert.equal(note.houseId, id);
+    assert.equal(preview.blurb, note.text);
+  }
+  assert.equal(getRegistryAdditionDate('haus-hyfryd'), '2026-12-06');
+  assert.equal(getRegistryAdditionDate('haus-melyn'), '2026-12-06');
+  assert.deepEqual(landing.recentFamilies.map(record => record.id), ['haus-hyfryd', 'haus-melyn', ...llysfaenFamilyIds.slice(0, 2)]);
+  for (const record of landing.recentFamilies) {
+    assert.ok(factFiles[0].some(fact => fact.houseId === record.id && fact.text === record.blurb));
+  }
 
   const requests = [];
   const fetchRef = async url => {
@@ -84,6 +128,99 @@ test('landing packaging retains the fact pool and biography previews with one sm
   assert.deepEqual(await loadProjectBrowsingCatalog('landing', { storage: null, fetchRef }), landing);
   assert.deepEqual(await loadProjectLandingFacts(0, fetchRef), factFiles[0]);
   assert.deepEqual(requests, ['assets/data/project-families/v1/landing.json', 'assets/data/project-families/v1/landing-facts-0.json']);
+  assert.equal(await loadProjectBrowsingCatalog('landing', {
+    storage: null,
+    fetchRef: async () => ({ ok: true, json: async () => ({ ...landing, version: 1 }) })
+  }), null);
+});
+
+test('Melyn und Hyfryd teilen Anests Ehe und behalten ältere lokale Bildzuordnungen', () => {
+  const record = id => FAMILY_REGISTRY.find(item => item.id === id);
+  const melyn = record('haus-melyn');
+  const { family: hyfryd } = record('haus-hyfryd');
+  assert.deepEqual(melyn.folderPath, ['Cenyr', 'Celtigerns Wacht', 'Llamreis Ankunft', 'Gwynthor']);
+  const herkunft = melyn.family;
+  const person = (family, id) => family.persons.find(item => item.id === id);
+  const marriageId = 'marriage-tegid-hyfryd-anest-melyn';
+  const marriage = family => family.partnerships.find(item => item.id === marriageId);
+  const outgoing = herkunft.cadetBranches.find(branch => branch.parentPartnershipId === marriageId);
+
+  for (const id of ['anest-melyn', 'tegid-hyfryd']) {
+    assert.equal(person(herkunft, id).worldPersonId, person(hyfryd, id).worldPersonId);
+    assert.equal(person(herkunft, id).portrait, person(hyfryd, id).portrait);
+  }
+  assert.equal(person(herkunft, 'anest-melyn').houseId, 'house-melyn');
+  assert.deepEqual(marriage(herkunft).participantIds, marriage(hyfryd).participantIds);
+  assert.equal(marriage(herkunft).extensions.crossFamilyRelationship.counterpartFamilyId, 'haus-hyfryd');
+  assert.equal(marriage(hyfryd).extensions.crossFamilyRelationship.counterpartFamilyId, 'haus-melyn');
+  assert.equal(outgoing.targetFamilyId, 'haus-hyfryd');
+  assert.equal(outgoing.linkType, 'married-away');
+  assert.deepEqual(hyfryd.parentages.filter(parentage => parentage.partnershipId === marriageId)
+    .map(parentage => parentage.childId), ['meilyr-hyfryd', 'efa-hyfryd']);
+  assert.ok(!herkunft.parentages.some(parentage => parentage.partnershipId === marriageId));
+
+  const old = structuredClone(hyfryd);
+  old.extensions.sourceRevision = 5;
+  const anest = person(old, 'anest-melyn');
+  anest.houseId = '';
+  anest.portrait = 'assets/images/portraits/local-anest.webp';
+  delete marriage(old).extensions.crossFamilyRelationship;
+  old.houses = old.houses.filter(house => house.id !== 'house-melyn');
+  const updated = resolveRegisteredFamilyUpgrade(hyfryd, old);
+  assert.equal(person(updated, anest.id).houseId, 'house-melyn');
+  assert.equal(person(updated, anest.id).portrait, anest.portrait);
+  assert.deepEqual(marriage(updated).extensions.crossFamilyRelationship, marriage(hyfryd).extensions.crossFamilyRelationship);
+});
+
+test('aktualisiert die ältere Melyn-Akte um Maredudds Zweig und bewahrt eigene Porträts', () => {
+  const { family } = FAMILY_REGISTRY.find(record => record.id === 'haus-melyn');
+  const existing = structuredClone(family);
+  existing.extensions.sourceRevision = 1;
+  const ancestor = 'maredudd-melyn';
+  const jump = existing.timeJumps[0];
+  jump.childIds = ['heddwyn-melyn'];
+  existing.extensions.chartAlignLineageOriginOverPersonId = 'heddwyn-melyn';
+  existing.persons = existing.persons.filter(person => person.id !== ancestor);
+  const spouseId = 'unknown-spouse-iorath-melyn';
+  const spouse = existing.persons.find(person => person.id === spouseId);
+  spouse.name = 'Unbekannte Ehefrau';
+  spouse.portrait = '';
+  const customPortrait = 'assets/images/portraits/local-bledri.webp';
+  existing.persons.find(person => person.id === 'bledri-melyn').portrait = customPortrait;
+
+  const updated = resolveRegisteredFamilyUpgrade(family, existing);
+  const person = id => updated.persons.find(item => item.id === id);
+  assert.deepEqual(updated.timeJumps[0].childIds, ['heddwyn-melyn', ancestor]);
+  assert.equal(person(ancestor).title, 'Matrose');
+  assert.ok(updated.parentages.some(parentage => parentage.childId === ancestor
+    && parentage.extensions.timeJumpId === jump.id));
+  assert.equal(person(spouseId).name, 'Rhiannon');
+  assert.equal(person(spouseId).worldPersonId, spouse.worldPersonId);
+  assert.match(person(spouseId).portrait, /-v1\.webp$/);
+  assert.equal(person('bledri-melyn').portrait, customPortrait);
+});
+
+test('Neddwyns Matrosenzweig übernimmt ältere Standards und erhält eigene Spielrollen', () => {
+  const { family } = FAMILY_REGISTRY.find(record => record.id === 'haus-melyn');
+  const saved = structuredClone(family);
+  saved.extensions.sourceRevision = 3;
+  saved.extensions.chartAlignLineageOriginOverPersonId = ['heddwyn-melyn', 'maredudd-melyn'];
+  const person = (source, id) => source.persons.find(item => item.id === id);
+  const neddwyn = person(saved, 'neddwyn-melyn');
+  neddwyn.title = 'Hafentischler';
+  neddwyn.portrait = 'assets/images/portraits/haus-melyn/neddwyn-melyn-v1.webp';
+  const aeddan = person(saved, 'aeddan-melyn');
+  aeddan.title = 'Eigene Spielrolle';
+
+  const current = resolveRegisteredFamilyUpgrade(family, saved);
+  assert.equal(current.extensions.chartAlignLineageOriginOverPersonId, undefined);
+  assert.equal(person(current, neddwyn.id).title, 'Matrose');
+  assert.match(person(current, neddwyn.id).portrait, /neddwyn-melyn-v2\.webp$/);
+  assert.equal(person(current, aeddan.id).title, 'Eigene Spielrolle');
+  assert.deepEqual(current.parentages.filter(parentage => parentage.parentIds.includes(neddwyn.id))
+    .map(parentage => parentage.childId), ['edern-melyn', 'iestyn-melyn']);
+  assert.deepEqual(current.parentages.filter(parentage => parentage.parentIds.includes('edern-melyn'))
+    .map(parentage => parentage.childId), ['rhodri-melyn', 'idwal-melyn']);
 });
 
 test('biography previews keep readable formatting and stop before unknown markup', () => {

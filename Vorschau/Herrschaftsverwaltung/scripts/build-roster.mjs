@@ -27,6 +27,7 @@ import { readAlmanacAppointments } from './almanac-appointments.mjs';
 import { buildKingdomPlanning } from './kingdom-planning.mjs';
 import { createRosterPortraitSources } from './roster-portrait-sources.mjs';
 import { addReviewedAppointments } from './reviewed-appointments.mjs';
+import { buildHouseSubordinationCatalog } from './house-subordination-catalog.mjs';
 
 const root = new URL('../../../', import.meta.url);
 const output = new URL('../roster.generated.json', import.meta.url);
@@ -333,8 +334,11 @@ const kingdom = await buildKingdomPlanning({
   registry, isLiving, ownFamilyMembers, portraitUrl, addFamilyPerson, addNamedMember, otherService: OTHER_SERVICE,
 });
 const additionalPeople = [...people.values()].filter(person => !knownPeople.has(person.id)).sort(byName);
+const subordinationHouses = buildHouseSubordinationCatalog({
+  families, territories, places: placeSources, counties: kingdom.counties, registry,
+});
 const outputs = new Map([[output, serialized], [nativeOutput, native],
-  [kingdomOutput, JSON.stringify({ ...kingdom, people: additionalPeople }, null, 2) + '\n']]);
+  [kingdomOutput, JSON.stringify({ ...kingdom, people: additionalPeople, subordinationHouses }, null, 2) + '\n']]);
 if (process.argv.includes('--check')) {
   for (const [file, contents] of outputs) {
     if (!existsSync(file) || await readFile(file, 'utf8') !== contents) throw new Error(`Veraltete Verwaltungsdaten: ${file.pathname}`);

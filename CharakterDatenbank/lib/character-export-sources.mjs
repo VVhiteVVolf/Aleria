@@ -39,6 +39,7 @@ export async function readCharacterExportOverlays({ workspaceRoot, archiveRoot, 
       }
       const character=markCharacterDatabaseOverlay(exported.character, {
         replaceExportedFields: ['replace-exported-fields','replace-reviewed-metadata-fields'].includes(exported.mergeStrategy),
+        preserveWorldPersonIdentity: exported.preserveWorldPersonIdentity === true,
         mergeCombatTechniques: exported.mergeStrategy === 'merge-combat-techniques',
         replaceCombatTraits: exported.mergeStrategy === 'replace-combat-traits',
         removeTraitAbilityIds: exported.traitReview?.removeAbilityIds || [],

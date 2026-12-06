@@ -47,6 +47,7 @@ export function saveFamilyToLibrary({
   title,
   folderPath,
   folderIcons,
+  knownFolderPath,
   rankId,
   unclassified
 }, storage = globalThis.localStorage) {
@@ -54,7 +55,7 @@ export function saveFamilyToLibrary({
   if (!normalizedId) throw new Error('Die Familie benötigt eine gültige ID.');
   const usesStructuredPlacement = unclassified !== undefined || folderIcons !== undefined;
   const placement = usesStructuredPlacement
-    ? assertValidHousePlacement({ unclassified, folderPath, folderIcons, rankId })
+    ? assertValidHousePlacement({ unclassified, folderPath, folderIcons, rankId, knownFolderPath })
     : null;
   const normalizedFolderPath = placement
     ? [...placement.folderPath]

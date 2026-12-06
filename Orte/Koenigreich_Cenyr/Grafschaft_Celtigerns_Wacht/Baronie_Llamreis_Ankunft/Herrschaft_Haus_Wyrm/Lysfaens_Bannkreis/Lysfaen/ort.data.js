@@ -322,40 +322,40 @@
             "rank": "Bürgerlich",
             "seat": "Llysfaen",
             "liege": "Haus Wyrm",
-            "familyId": "",
-            "emblem": ""
+            "familyId": "haus-jernigan",
+            "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Llysfaen/Jernigan.png"
           },
           {
             "name": "Haus Glyn",
             "rank": "Bürgerlich",
             "seat": "Llysfaen",
             "liege": "Haus Wyrm",
-            "familyId": "",
-            "emblem": ""
+            "familyId": "haus-glyn",
+            "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Llysfaen/Glyn.png"
           },
           {
             "name": "Haus Crewe",
             "rank": "Bürgerlich",
             "seat": "Llysfaen",
             "liege": "Haus Wyrm",
-            "familyId": "",
-            "emblem": ""
+            "familyId": "haus-crewe",
+            "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Llysfaen/Crewe.png"
           },
           {
             "name": "Haus Talfryn",
             "rank": "Bürgerlich",
             "seat": "Llysfaen",
             "liege": "Haus Wyrm",
-            "familyId": "",
-            "emblem": ""
+            "familyId": "haus-talfryn",
+            "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Llysfaen/Talfryn.png"
           },
           {
             "name": "Haus Blevins",
             "rank": "Bürgerlich",
             "seat": "Llysfaen",
             "liege": "Haus Wyrm",
-            "familyId": "",
-            "emblem": ""
+            "familyId": "haus-blevis",
+            "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Llysfaen/Blevis.png"
           },
           {
             "name": "Haus Argall",
@@ -370,8 +370,8 @@
             "rank": "Bürgerlich",
             "seat": "Llysfaen",
             "liege": "Haus Wyrm",
-            "familyId": "",
-            "emblem": ""
+            "familyId": "haus-brogar",
+            "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Llysfaen/Brogar.png"
           }
         ]
       },

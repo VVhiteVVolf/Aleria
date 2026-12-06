@@ -1,0 +1,68 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-05T00:00:00Z",
+  "assignedTab": "Gestüt Caerthwyn",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "preserveWorldPersonIdentity": true,
+  "character": {
+    "id": "caerthwyn-mair",
+    "identity": {
+      "worldPersonId": "caerthwyn-mair"
+    },
+    "genealogy": {
+      "worldPersonId": "caerthwyn-mair",
+      "sex": "female",
+      "sources": []
+    },
+    "name": "Mair",
+    "title": "Pferdepflegerin",
+    "role": "Pferdepflegerin",
+    "gender": "weiblich",
+    "status": "active",
+    "archived": false,
+    "fraktion": "Gestüt Caerthwyn",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+    "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+    "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/mair.jpg",
+    "bio": "Mair ist siebzehn, vielleicht achtzehn Jahre alt, und gehört trotz ihres jungen Alters längst zu den festen Konstanten des Gestüts. Sie ist die Enkelin des Stallmeisters Brynn – und trägt mehr Verantwortung und Vergangenheit mit sich, als man ihr auf den ersten Blick zutraut.\n\nNach dem Tod ihres Vaters, der als Milizsoldat im Krieg gefallen ist, blieb Mair bei ihrem Großvater. Ihre Mutter verließ das Gestüt bald darauf und kehrte an die Sonnenküste zurück. Mair spricht selten über sie. Brynn noch seltener. Was blieb, war ein Haus voller Schweigen, Pflicht und unausgesprochener Bindung – und ein Mädchen, das früh lernen musste, standzuhalten.\n\nMair ist klug, lernt schnell und besitzt ein instinktives Verständnis für Pferde. Sie ist die Assistentin von Sath in allen Fragen der Pflege kranker und geschwächter Tiere. Wo andere zögern oder unsicher werden, bleibt sie ruhig, beobachtet und handelt. Ihre Sturheit zeigt sich weniger in Worten als darin, dass sie nicht weicht, wenn sie von etwas überzeugt ist. Sie weiß, dass sie gut ist – und lässt sich nichts einreden.\n\nIhr Gesicht ist kantig, ihr Blick entschlossen. Sie trägt ihr Haar streng geflochten, nicht aus Eitelkeit, sondern aus Zweckmäßigkeit. Ihre Kleidung ist schlicht, fast jungenhaft praktisch, frei von Zierde. Mair kleidet sich für die Arbeit, nicht für den Blick anderer. Manchmal wird sie deshalb unterschätzt. Ein Fehler, den niemand zweimal macht.\n\nZwischen ihr und Brynn herrscht ein ständiger, rauer Schlagabtausch. Sie streiten oft, scharf und ehrlich. Doch hinter jedem Wort liegt eine tiefe, unausgesprochene Zuneigung. Brynn liebt sie über alles, auch wenn er es nie sagen würde. Mair wiederum respektiert ihn mehr, als sie je zugeben würde. Er ist ihr Maßstab – und ihr sicherer Hafen.\n\nZu Sath blickt sie auf. Er ist Lehrmeister, Vorbild und eine ruhige Autorität, die sie ernst nimmt. Er behandelt sie nicht wie ein Kind, sondern wie jemanden, der Verantwortung trägt. Das ist es, was Mair sucht: Anerkennung durch Können, nicht durch Nachsicht.\n\nMair steht an der Schwelle zwischen Jugend und Erwachsensein. Sie gehört weder ganz zur Familie Caerthwyn noch ganz zu den Arbeitern – und doch ist sie aus dem Gestüt nicht mehr wegzudenken. In ihr vereinen sich Wissen, Widerstandskraft und eine stille Entschlossenheit, die ahnen lässt, dass sie eines Tages mehr sein wird als nur eine Assistentin.\n\nMan sagt, Pferde spüren, wer ihnen zuhört. Bei Mair werden sie ruhig.",
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Mair",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Mair"
+        },
+        {
+          "label": "Aufgabe",
+          "value": "Pferdepflegerin"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn"
+        },
+        {
+          "label": "Beziehung",
+          "value": "Enkelin von Brynn"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/mair.jpg",
+        "biographyTitle": "Pferdepflegerin",
+        "biographyText": "<p>Mair ist siebzehn, vielleicht achtzehn Jahre alt, und gehört trotz ihres jungen Alters längst zu den festen Konstanten des Gestüts. Sie ist die Enkelin des Stallmeisters Brynn – und trägt mehr Verantwortung und Vergangenheit mit sich, als man ihr auf den ersten Blick zutraut.</p><p>Nach dem Tod ihres Vaters, der als Milizsoldat im Krieg gefallen ist, blieb Mair bei ihrem Großvater. Ihre Mutter verließ das Gestüt bald darauf und kehrte an die Sonnenküste zurück. Mair spricht selten über sie. Brynn noch seltener. Was blieb, war ein Haus voller Schweigen, Pflicht und unausgesprochener Bindung – und ein Mädchen, das früh lernen musste, standzuhalten.</p><p>Mair ist klug, lernt schnell und besitzt ein instinktives Verständnis für Pferde. Sie ist die Assistentin von Sath in allen Fragen der Pflege kranker und geschwächter Tiere. Wo andere zögern oder unsicher werden, bleibt sie ruhig, beobachtet und handelt. Ihre Sturheit zeigt sich weniger in Worten als darin, dass sie nicht weicht, wenn sie von etwas überzeugt ist. Sie weiß, dass sie gut ist – und lässt sich nichts einreden.</p><p>Ihr Gesicht ist kantig, ihr Blick entschlossen. Sie trägt ihr Haar streng geflochten, nicht aus Eitelkeit, sondern aus Zweckmäßigkeit. Ihre Kleidung ist schlicht, fast jungenhaft praktisch, frei von Zierde. Mair kleidet sich für die Arbeit, nicht für den Blick anderer. Manchmal wird sie deshalb unterschätzt. Ein Fehler, den niemand zweimal macht.</p><p>Zwischen ihr und Brynn herrscht ein ständiger, rauer Schlagabtausch. Sie streiten oft, scharf und ehrlich. Doch hinter jedem Wort liegt eine tiefe, unausgesprochene Zuneigung. Brynn liebt sie über alles, auch wenn er es nie sagen würde. Mair wiederum respektiert ihn mehr, als sie je zugeben würde. Er ist ihr Maßstab – und ihr sicherer Hafen.</p><p>Zu Sath blickt sie auf. Er ist Lehrmeister, Vorbild und eine ruhige Autorität, die sie ernst nimmt. Er behandelt sie nicht wie ein Kind, sondern wie jemanden, der Verantwortung trägt. Das ist es, was Mair sucht: Anerkennung durch Können, nicht durch Nachsicht.</p><p>Mair steht an der Schwelle zwischen Jugend und Erwachsensein. Sie gehört weder ganz zur Familie Caerthwyn noch ganz zu den Arbeitern – und doch ist sie aus dem Gestüt nicht mehr wegzudenken. In ihr vereinen sich Wissen, Widerstandskraft und eine stille Entschlossenheit, die ahnen lässt, dass sie eines Tages mehr sein wird als nur eine Assistentin.</p><p>Man sagt, Pferde spüren, wer ihnen zuhört. Bei Mair werden sie ruhig.</p>",
+        "documentsTitle": "Gestüt und Familie",
+        "documents": [
+          {
+            "title": "Gestüt Caerthwyn",
+            "text": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+            "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=gestuet-caerthwyn"
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z"
+  }
+}

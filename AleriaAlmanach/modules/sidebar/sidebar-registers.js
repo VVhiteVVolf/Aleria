@@ -18,8 +18,7 @@ const ALMANACH_LEFT_REGISTER_ITEMS = [
     label: 'Vorbereitungen',
     note: 'Entwurfswerkstatt, Länder und Herrschaften',
     icon: 'Vorbereitungen-v2.webp',
-    href: '../Vorschau/index.html',
-    compact: true
+    href: '../Vorschau/index.html'
   },
   {
     key: 'kreaturen',
@@ -34,7 +33,7 @@ const ALMANACH_LEFT_REGISTER_ITEMS = [
   { key: 'quests', label: 'Quests & Abenteuer', icon: 'Quests.svg', note: 'Aufträge, Gruppen und das Abenteuerjournal', href: './quests.html' },
   { key: 'klassen', label: 'Klassen', note: 'Basisklassen und kulturelle Pfade', icon: 'Klassen.png', href: '../Klassenordner/Klassenseite.html' },
   { key: 'kontinente', label: 'Kontinente', note: 'Weltkarte und Reiche', icon: 'Kontinente.png', href: '../Kontinente/index.html' },
-  { key: 'krieger-ruestungen', label: 'Krieger & Rüstungen', note: 'Illustrationen und Hausrüstungen', icon: 'Weltpfade/krieger-ruestungen.png', href: '../Gallerien/krieger/index.html', compact: true },
+  { key: 'krieger-ruestungen', label: 'Krieger & Rüstungen', note: 'Illustrationen und Hausrüstungen', icon: 'Weltpfade/krieger-ruestungen.png', href: '../Gallerien/krieger/index.html' },
   { key: 'markt', label: 'Markt', note: 'Items und Güter', icon: 'Markt.png', action: 'open-item-database' },
   { key: 'charakterbogen-archiv', label: 'Charakterbogen Archiv', note: 'Traits, Zauber, Klassen & mehr', icon: 'Charakterbogen Archiv.png', action: 'open-character-archive' },
   { key: 'religion', label: 'Religion', note: 'Glaubenswelten, Gottheiten und Überlieferungen', icon: 'Religion.png', href: '../Religionen/index.html' },
@@ -55,10 +54,8 @@ function buildAlmanachLeftRegisterContent(item, iconSrc) {
 function buildAlmanachLeftRegisterItem(item) {
   const iconSrc = `../IconOrdner/ReiterIcons/${item.icon}`;
   const content = buildAlmanachLeftRegisterContent(item, iconSrc);
-  const compactAttr = item.archiveTab || item.compact ? ' data-register-compact' : '';
-
   if (item.href) {
-    return `<a class="almanach-left-register active" href="${escapeHtml(item.href)}" title="${escapeHtml(item.label)} öffnen" data-register-key="${escapeHtml(item.key)}"${compactAttr}>
+    return `<a class="almanach-left-register active" href="${escapeHtml(item.href)}" title="${escapeHtml(item.label)} öffnen" data-register-key="${escapeHtml(item.key)}">
     ${content}
   </a>`;
   }
@@ -72,15 +69,33 @@ function buildAlmanachLeftRegisterItem(item) {
     actionAttrs = 'data-character-archive-action="open" title="Charakterbogen Archiv öffnen"';
   }
   const isInteractive = !!(item.action || item.archiveTab);
-  return `<button class="almanach-left-register${isInteractive ? ' active' : ''}" type="button" ${actionAttrs} data-register-key="${escapeHtml(item.key)}"${compactAttr}>
+  return `<button class="almanach-left-register${isInteractive ? ' active' : ''}" type="button" ${actionAttrs} data-register-key="${escapeHtml(item.key)}">
     ${content}
   </button>`;
 }
 
 function renderAlmanachLeftSidebar() {
-  const list = document.querySelector('[data-almanach-left-registers]');
-  if (!list) return;
+  const disclosure = document.querySelector('[data-almanach-register-disclosure]');
+  if (!disclosure) return;
+  const list = disclosure.querySelector('[data-almanach-left-registers]');
+  const summary = disclosure.querySelector('summary');
+  const compact = window.matchMedia('(max-width: 1100px)');
+
   list.innerHTML = ALMANACH_LEFT_REGISTER_ITEMS.map(buildAlmanachLeftRegisterItem).join('');
+
+  function updateLayout({ matches }) {
+    if (matches && list.contains(document.activeElement)) summary.focus();
+    disclosure.open = !matches;
+  }
+
+  updateLayout(compact);
+  compact.addEventListener('change', updateLayout);
+  list.addEventListener('click', event => {
+    if (compact.matches && event.target.closest('[data-archive-register-tab]')) {
+      summary.focus();
+      disclosure.open = false;
+    }
+  });
 }
 
 renderAlmanachLeftSidebar();

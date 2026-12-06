@@ -12,6 +12,7 @@
   <link rel="stylesheet" href="vacancy-search.css">
   <link rel="stylesheet" href="workbench.css">
   <link rel="stylesheet" href="workbench-materials.css">
+  <link rel="stylesheet" href="house-subordination.css">
   <script defer src="../../Kontinente/modules/administration/administration-content.js"></script>
   <script type="module" src="app.mjs"></script>
 </head>
@@ -80,6 +81,16 @@
         </div>
       </details>
         </div>
+        <section class="house-subordination" data-role="house-subordination" aria-label="Hauszuordnungen im Entwurf" hidden>
+          <button type="button" class="house-subordination-open" data-action="open-house-subordination" aria-haspopup="dialog">
+            <img src="../../shared/cenyr-administration/assets/icons/coordination.webp" width="24" height="24" alt="">
+            Häuser unterordnen
+          </button>
+          <div class="house-subordination-plans" data-role="subordination-plans" hidden>
+            <h3 id="planned-subordinations-title">Geplante Unterordnungen</h3>
+            <ul aria-labelledby="planned-subordinations-title"></ul>
+          </div>
+        </section>
         <section class="council" aria-labelledby="council-title" data-role="council"></section>
       </div>
     </div>
@@ -239,6 +250,31 @@
         <button type="button" data-action="close-transfer">Schließen</button>
         <button type="submit" value="import">Importieren</button>
         <button type="submit" class="button-primary" value="export">Exportieren</button>
+      </div>
+    </form>
+  </dialog>
+  <dialog class="office-title-editor house-subordination-editor" data-role="house-subordination-editor" aria-labelledby="house-subordination-title">
+    <form>
+      <h2 id="house-subordination-title">Haus unterordnen</h2>
+      <label>Haus oder Familie suchen <input type="search" name="query" autocomplete="off" autofocus aria-describedby="subordination-search-status"></label>
+      <fieldset class="house-subordination-picker">
+        <legend class="visually-hidden">Unterzuordnendes Haus auswählen</legend>
+        <p id="subordination-search-status" data-role="subordination-search-status" role="status"></p>
+        <ul class="house-subordination-results" data-role="subordination-results"></ul>
+      </fieldset>
+      <div class="house-subordination-summary">
+        <p class="house-subordination-selection" data-role="subordination-selection" hidden></p>
+        <dl class="house-subordination-facts">
+          <div data-role="subordination-details" hidden><dt>Bisheriger Lehnsherr</dt><dd data-role="subordination-current"></dd></div>
+          <div><dt>Neuer Lehnsherr</dt><dd data-role="subordination-target"></dd></div>
+        </dl>
+        <p data-role="subordination-source" hidden>Im Quellenstand <strong></strong></p>
+        <p data-role="subordination-note" role="status" hidden></p>
+      </div>
+      <p class="rename-error" data-role="subordination-error" role="alert"></p>
+      <div class="button-row">
+        <button type="button" data-action="cancel-house-subordination">Abbrechen</button>
+        <button type="submit" class="button-primary" disabled>Zuordnung übernehmen</button>
       </div>
     </form>
   </dialog>

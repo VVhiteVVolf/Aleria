@@ -35,7 +35,7 @@
   <script defer src="vendor/family-chart/0.9.0/family-chart.min.js"></script>
   <script defer src="../AleriaAlmanach/modules/aleria-gpt/aleria-gpt-config.js"></script>
   <script defer src="../AleriaAlmanach/modules/aleria-gpt/aleria-gpt-client.js"></script>
-  <script type="module" src="assets/js/app.js?v=20261205-relationship-matrix-links"></script>
+  <script type="module" src="assets/js/app.js?v=20261205-familien-workflows"></script>
 </head>
 <body class="family-handbook family-workspace">
   <div class="app-shell" id="family-app" data-workspace-mode="view">
@@ -183,13 +183,9 @@
           <div class="toolbar-menu__panel" aria-label="Export und Import">
             <button class="toolbar-menu__item" type="button" data-action="export-png">PNG in hoher Auflösung</button>
             <div class="toolbar-menu__divider" role="separator"></div>
-            <p class="toolbar-menu__hint">Vollständig mit Bildern</p>
-            <button class="toolbar-menu__item" type="button" data-action="export-family-bundle">Paket exportieren (.zip)</button>
-            <button class="toolbar-menu__item" type="button" data-action="trigger-bundle-import">Paket importieren (.zip)</button>
-            <div class="toolbar-menu__divider" role="separator"></div>
-            <p class="toolbar-menu__hint">Rohdaten ohne Bilder</p>
-            <button class="toolbar-menu__item" type="button" data-action="export-family">JSON exportieren</button>
-            <button class="toolbar-menu__item" type="button" data-action="trigger-import">JSON importieren</button>
+            <button class="toolbar-menu__item" type="button" data-action="export-family-bundle">Stammbaum mit Bildern exportieren (.zip)</button>
+            <button class="toolbar-menu__item" type="button" data-action="trigger-bundle-import">Stammbaum importieren (.zip)</button>
+            <button class="toolbar-menu__item" type="button" data-action="trigger-import">Ältere Stammbaumdatei importieren (.json)</button>
           </div>
         </details>
         <input class="sr-only" id="family-import" type="file" accept="application/json,.json">
@@ -248,6 +244,10 @@
         <button class="icon-button" type="button" data-action="close-new-family-dialog" aria-label="Dialog schließen">×</button>
       </header>
       <div class="dialog-body form-grid">
+        <label class="field field--wide">Rang / Tier-Level
+          <select name="rankId" required></select>
+        </label>
+        <section class="house-placement field--wide" data-new-family-placement></section>
         <h3 class="form-section-title field--wide">Haus und Familienakte</h3>
         <label class="field">Name der Familie
           <input name="documentTitle" required maxlength="120" placeholder="Haus Morgenrot" autocomplete="off">
@@ -259,10 +259,6 @@
         <label class="field">Hauswort / Motto
           <input name="motto" maxlength="180" placeholder="Im Schatten wächst die Klinge.">
         </label>
-        <label class="field">Rang / Tier-Level
-          <select name="rankId" required></select>
-        </label>
-        <section class="house-placement field--wide" data-new-family-placement></section>
         <label class="field">Rahmen des Wappens
           <select name="crestFrame"></select>
         </label>

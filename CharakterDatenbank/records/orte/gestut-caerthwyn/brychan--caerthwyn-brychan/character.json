@@ -1,0 +1,221 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--caerthwyn-brychan",
+  "slug": "brychan",
+  "identity": {
+    "name": "Brychan",
+    "aliases": [],
+    "worldPersonId": "caerthwyn-brychan"
+  },
+  "classification": {
+    "primary": {
+      "kind": "place",
+      "id": "gestut-caerthwyn",
+      "label": "Gestüt Caerthwyn",
+      "source": "archive-tab"
+    },
+    "familyStatus": "pending",
+    "families": [],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gestut-caerthwyn",
+        "label": "Gestüt Caerthwyn",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gestüt Caerthwyn"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "caerthwyn-brychan",
+      "documentIds": [
+        "caerthwyn-brychan"
+      ],
+      "documents": [
+        {
+          "documentId": "caerthwyn-brychan",
+          "createdAt": "2026-12-05T00:00:00Z",
+          "updatedAt": "2026-12-05T00:00:00Z"
+        }
+      ]
+    },
+    "familyTree": [],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Gestuet Caerthwyn/brychan.json",
+    "sourceExportedAt": "2026-12-05T00:00:00Z",
+    "sourceUpdatedAt": "2026-12-05T00:00:00Z",
+    "sourceDocumentIds": [
+      "caerthwyn-brychan"
+    ],
+    "contentHash": "f75b4d0c14bb40345b94ad2b6fd66874f1d16fb14f39f54d7d9ad43aa6efae24"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "gestuet-caerthwyn"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "caerthwyn-brychan",
+        "identity": {
+          "worldPersonId": "caerthwyn-brychan"
+        },
+        "genealogy": {
+          "worldPersonId": "caerthwyn-brychan",
+          "sex": "male",
+          "sources": []
+        },
+        "name": "Brychan",
+        "title": "Wachmann",
+        "role": "Wachmann",
+        "gender": "männlich",
+        "status": "active",
+        "archived": false,
+        "age": 25,
+        "fraktion": "Gestüt Caerthwyn",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+        "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+        "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/brychan.jpg",
+        "bio": "Brychan ist fünfundzwanzig Jahre alt und der älteste Sohn von Cadog. Er hat früh Verantwortung übernommen – nicht aus Ehrgeiz, sondern aus Selbstverständlichkeit. Ordnung, Pflicht und Verlässlichkeit sind für ihn keine Werte, über die man spricht, sondern Dinge, die man tut.\n\nAls Wachmann des Gestüts ist Brychan ruhig, aufmerksam und absolut loyal. Er spricht wenig und handelt viel. Seine Worte sind knapp, seine Entscheidungen klar. Wer ihn kennt, weiß: Wenn Brychan etwas übernimmt, wird es erledigt. Ohne Aufhebens, ohne Nachfrage.\n\nDer alte Veteran vertraut ihm Schlüssel an – ein Zeichen großen Respekts. Reece weiß, dass man ruhig schlafen kann, wenn Brychan Nachtwache hat. Brychan sieht mehr, als er zeigt, und hört mehr, als man ihm zutraut. Er ist keiner, der sich in den Vordergrund drängt, doch seine Präsenz wirkt beruhigend auf alle, die den Hof kennen.\n\nSein Wesen ist still und verlässlich. Er lässt sich nicht leicht aus der Ruhe bringen und reagiert selten impulsiv. Wo andere diskutieren oder zögern, entscheidet Brychan sachlich. Er sucht keine Anerkennung und erwartet keine. Dass man sich auf ihn verlässt, genügt ihm vollkommen.\n\nAls Sohn von Cadog trägt er dessen Sinn für Ordnung und Verantwortung in sich, doch ohne die pedantische Schärfe des Vaters. Seine Loyalität gilt dem Gestüt, den Menschen, die dort arbeiten, und dem Auftrag, den er übernommen hat. Für ihn ist Wache sein kein Übergang, sondern eine Aufgabe.\n\nDie Wirkung, die Brychan hinterlässt, lässt sich in einem Satz zusammenfassen:\n\n„Brychan ist da. Mehr muss man nicht wissen.“\n\nIn einem Hof, der von Arbeit, Tieren und Vertrauen lebt, ist das mehr als genug.",
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Brychan",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Brychan"
+            },
+            {
+              "label": "Aufgabe",
+              "value": "Wachmann"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn"
+            },
+            {
+              "label": "Beziehung",
+              "value": "Sohn von Cadog"
+            },
+            {
+              "label": "Alter",
+              "value": "25 Jahre"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/brychan.jpg",
+            "biographyTitle": "Wachmann",
+            "biographyText": "<p>Brychan ist fünfundzwanzig Jahre alt und der älteste Sohn von Cadog. Er hat früh Verantwortung übernommen – nicht aus Ehrgeiz, sondern aus Selbstverständlichkeit. Ordnung, Pflicht und Verlässlichkeit sind für ihn keine Werte, über die man spricht, sondern Dinge, die man tut.</p><p>Als Wachmann des Gestüts ist Brychan ruhig, aufmerksam und absolut loyal. Er spricht wenig und handelt viel. Seine Worte sind knapp, seine Entscheidungen klar. Wer ihn kennt, weiß: Wenn Brychan etwas übernimmt, wird es erledigt. Ohne Aufhebens, ohne Nachfrage.</p><p>Der alte Veteran vertraut ihm Schlüssel an – ein Zeichen großen Respekts. Reece weiß, dass man ruhig schlafen kann, wenn Brychan Nachtwache hat. Brychan sieht mehr, als er zeigt, und hört mehr, als man ihm zutraut. Er ist keiner, der sich in den Vordergrund drängt, doch seine Präsenz wirkt beruhigend auf alle, die den Hof kennen.</p><p>Sein Wesen ist still und verlässlich. Er lässt sich nicht leicht aus der Ruhe bringen und reagiert selten impulsiv. Wo andere diskutieren oder zögern, entscheidet Brychan sachlich. Er sucht keine Anerkennung und erwartet keine. Dass man sich auf ihn verlässt, genügt ihm vollkommen.</p><p>Als Sohn von Cadog trägt er dessen Sinn für Ordnung und Verantwortung in sich, doch ohne die pedantische Schärfe des Vaters. Seine Loyalität gilt dem Gestüt, den Menschen, die dort arbeiten, und dem Auftrag, den er übernommen hat. Für ihn ist Wache sein kein Übergang, sondern eine Aufgabe.</p><p>Die Wirkung, die Brychan hinterlässt, lässt sich in einem Satz zusammenfassen:</p><p>„Brychan ist da. Mehr muss man nicht wissen.“</p><p>In einem Hof, der von Arbeit, Tieren und Vertrauen lebt, ist das mehr als genug.</p>",
+            "documentsTitle": "Gestüt und Familie",
+            "documents": [
+              {
+                "title": "Gestüt Caerthwyn",
+                "text": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+                "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=gestuet-caerthwyn"
+              }
+            ]
+          }
+        },
+        "createdAt": "2026-12-05T00:00:00Z",
+        "updatedAt": "2026-12-05T00:00:00Z"
+      }
+    ]
+  },
+  "character": {
+    "id": "caerthwyn-brychan",
+    "identity": {
+      "worldPersonId": "caerthwyn-brychan"
+    },
+    "genealogy": {
+      "worldPersonId": "caerthwyn-brychan",
+      "sex": "male",
+      "sources": [],
+      "status": "",
+      "birth": "",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "",
+      "portraitPlaceholder": "",
+      "tags": [],
+      "relationships": {
+        "parents": [],
+        "partners": [],
+        "children": []
+      }
+    },
+    "name": "Brychan",
+    "title": "Wachmann",
+    "role": "Wachmann",
+    "gender": "männlich",
+    "status": "active",
+    "archived": false,
+    "age": 25,
+    "fraktion": "Gestüt Caerthwyn",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+    "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+    "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/brychan.jpg",
+    "bio": "Brychan ist fünfundzwanzig Jahre alt und der älteste Sohn von Cadog. Er hat früh Verantwortung übernommen – nicht aus Ehrgeiz, sondern aus Selbstverständlichkeit. Ordnung, Pflicht und Verlässlichkeit sind für ihn keine Werte, über die man spricht, sondern Dinge, die man tut.\n\nAls Wachmann des Gestüts ist Brychan ruhig, aufmerksam und absolut loyal. Er spricht wenig und handelt viel. Seine Worte sind knapp, seine Entscheidungen klar. Wer ihn kennt, weiß: Wenn Brychan etwas übernimmt, wird es erledigt. Ohne Aufhebens, ohne Nachfrage.\n\nDer alte Veteran vertraut ihm Schlüssel an – ein Zeichen großen Respekts. Reece weiß, dass man ruhig schlafen kann, wenn Brychan Nachtwache hat. Brychan sieht mehr, als er zeigt, und hört mehr, als man ihm zutraut. Er ist keiner, der sich in den Vordergrund drängt, doch seine Präsenz wirkt beruhigend auf alle, die den Hof kennen.\n\nSein Wesen ist still und verlässlich. Er lässt sich nicht leicht aus der Ruhe bringen und reagiert selten impulsiv. Wo andere diskutieren oder zögern, entscheidet Brychan sachlich. Er sucht keine Anerkennung und erwartet keine. Dass man sich auf ihn verlässt, genügt ihm vollkommen.\n\nAls Sohn von Cadog trägt er dessen Sinn für Ordnung und Verantwortung in sich, doch ohne die pedantische Schärfe des Vaters. Seine Loyalität gilt dem Gestüt, den Menschen, die dort arbeiten, und dem Auftrag, den er übernommen hat. Für ihn ist Wache sein kein Übergang, sondern eine Aufgabe.\n\nDie Wirkung, die Brychan hinterlässt, lässt sich in einem Satz zusammenfassen:\n\n„Brychan ist da. Mehr muss man nicht wissen.“\n\nIn einem Hof, der von Arbeit, Tieren und Vertrauen lebt, ist das mehr als genug.",
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Brychan",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Brychan"
+        },
+        {
+          "label": "Aufgabe",
+          "value": "Wachmann"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn"
+        },
+        {
+          "label": "Beziehung",
+          "value": "Sohn von Cadog"
+        },
+        {
+          "label": "Alter",
+          "value": "25 Jahre"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/brychan.jpg",
+        "biographyTitle": "Wachmann",
+        "biographyText": "<p>Brychan ist fünfundzwanzig Jahre alt und der älteste Sohn von Cadog. Er hat früh Verantwortung übernommen – nicht aus Ehrgeiz, sondern aus Selbstverständlichkeit. Ordnung, Pflicht und Verlässlichkeit sind für ihn keine Werte, über die man spricht, sondern Dinge, die man tut.</p><p>Als Wachmann des Gestüts ist Brychan ruhig, aufmerksam und absolut loyal. Er spricht wenig und handelt viel. Seine Worte sind knapp, seine Entscheidungen klar. Wer ihn kennt, weiß: Wenn Brychan etwas übernimmt, wird es erledigt. Ohne Aufhebens, ohne Nachfrage.</p><p>Der alte Veteran vertraut ihm Schlüssel an – ein Zeichen großen Respekts. Reece weiß, dass man ruhig schlafen kann, wenn Brychan Nachtwache hat. Brychan sieht mehr, als er zeigt, und hört mehr, als man ihm zutraut. Er ist keiner, der sich in den Vordergrund drängt, doch seine Präsenz wirkt beruhigend auf alle, die den Hof kennen.</p><p>Sein Wesen ist still und verlässlich. Er lässt sich nicht leicht aus der Ruhe bringen und reagiert selten impulsiv. Wo andere diskutieren oder zögern, entscheidet Brychan sachlich. Er sucht keine Anerkennung und erwartet keine. Dass man sich auf ihn verlässt, genügt ihm vollkommen.</p><p>Als Sohn von Cadog trägt er dessen Sinn für Ordnung und Verantwortung in sich, doch ohne die pedantische Schärfe des Vaters. Seine Loyalität gilt dem Gestüt, den Menschen, die dort arbeiten, und dem Auftrag, den er übernommen hat. Für ihn ist Wache sein kein Übergang, sondern eine Aufgabe.</p><p>Die Wirkung, die Brychan hinterlässt, lässt sich in einem Satz zusammenfassen:</p><p>„Brychan ist da. Mehr muss man nicht wissen.“</p><p>In einem Hof, der von Arbeit, Tieren und Vertrauen lebt, ist das mehr als genug.</p>",
+        "documentsTitle": "Gestüt und Familie",
+        "documents": [
+          {
+            "title": "Gestüt Caerthwyn",
+            "text": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+            "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=gestuet-caerthwyn"
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z",
+    "aliases": []
+  }
+}

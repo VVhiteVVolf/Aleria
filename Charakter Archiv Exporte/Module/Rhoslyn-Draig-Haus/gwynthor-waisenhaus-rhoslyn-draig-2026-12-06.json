@@ -1,0 +1,896 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-06T00:00:00+01:00",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Gwynthor-Stadt",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Gwynthor-Stadt"
+      ]
+    },
+    "entry": {
+      "schemaVersion": 1,
+      "id": "gwynthor-waisenhaus-rhoslyn-draig",
+      "title": "Rhoslyn-Draig-Haus",
+      "subtitle": "Waisenhaus am Gwynthorer Hafenrand",
+      "type": "Waisenhaus",
+      "category": "Gwynthor-Stadt · Hafenrand",
+      "icon": "⌂",
+      "symbol": "./assets/gwynthor-waisenhaus/hauszeichen-v1.png",
+      "stamp": "Gwynthor · Hafenrand",
+      "image": "./assets/gwynthor-waisenhaus/cover.webp",
+      "imageWidth": 34,
+      "imageTall": true,
+      "imageFit": "cover",
+      "imagePosition": "center",
+      "previewImage": "./assets/gwynthor-waisenhaus/cover.webp",
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Übersicht",
+          "commentThreadKey": "uebersicht",
+          "image": "./assets/gwynthor-waisenhaus/cover.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "description": "<p>Am Hafenrand von Gwynthor liegt das nach seiner Stifterin benannte Rhoslyn-Draig-Haus. Hier finden Kinder ohne elterliche Fürsorge Unterkunft, einen geregelten Alltag und Vorbereitung auf ein eigenständiges Leben in der Stadt.</p><p>Haus Draig besitzt das Waisenhaus seit seiner Stiftung. Den weltlichen Betrieb tragen seit Langem bürgerliche Familien. Die Kirche unterstützt das Haus. Heute führt Grelod Liebkind den Alltag der Einrichtung.</p><p>Grelod erwartet von jedem Kind Aufgaben, die es seinem Alter und Können nach bewältigen kann. Auf Verlässlichkeit und das, was die Kinder später für ein eigenständiges Leben brauchen, legt sie besonderen Wert.</p>",
+          "stats": [
+            [
+              "Lage",
+              "Gwynthor-Stadt · Hafenrand"
+            ],
+            [
+              "Stifterin",
+              "Rhoslyn Draig"
+            ],
+            [
+              "Eigentümer",
+              "Haus Draig"
+            ],
+            [
+              "Betrieb",
+              "Weltlich mit kirchlicher Unterstützung"
+            ],
+            [
+              "Hausvorsteherin",
+              "Grelod Liebkind"
+            ]
+          ]
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Stiftung und Hausleitung",
+          "commentThreadKey": "stiftung-und-hausleitung",
+          "description": "<p>Das Haus wurde vor der Kindheit Madog Schwarzgurts gegründet. Im Lauf der Jahrhunderte übernahmen verschiedene bürgerliche Familien Verantwortung für das Waisenhaus und seine Schützlinge.</p><div><h3><strong>Die Stiftung von Rhoslyn Draig</strong></h3><p>Rhoslyn Draig stiftete das Gwynthorer Waisenhaus, das bis heute ihren Namen trägt. Rhoslyns Lebensdaten und das genaue Gründungsjahr sind offen.</p><p>Das Haus steht seit seiner Stiftung im Eigentum der Draig. Die laufende Verantwortung vor Ort lag im Lauf der Zeit bei verschiedenen bürgerlichen Familien. Das Waisenhaus wird seit Langem weltlich geführt und von der Kirche unterstützt.</p></div><div><h3><strong>Die Hyfryd und der Wechsel in der Leitung</strong></h3><p>Die Hyfryd sind eine kleine bürgerliche Familie aus Gwynthor. Mehrere ihrer Angehörigen wirken als Rechtsgelehrte oder Fürsprecher. Iorwerth Hyfryd arbeitete sich im Waisenhaus bis zum Amt des Hausvorstehers hoch.</p><p>Grelod Liebkind stammt aus Roriksheim in Aldrimar. Während ihrer Tätigkeit als Grenzgesandte lernte sie Iorwerth 1689 auf dem Gwynthorer Markt kennen. Sie heirateten 1692. Nach Iorwerths Tod 1738 wurde Grelod zur Hausvorsteherin gewählt.</p></div><div><h3><strong>Grelods Grundsatz</strong></h3><p>Mit zweiundneunzig Jahren führt Grelod das Haus nach dem Grundsatz „Hart aber fair“. Sie schont ihre Schützlinge im Alltag wenig, erklärt aber, welche Verantwortung sie ihnen zutraut. Sie will, dass sie sich als tüchtige Erwachsene in der Stadt zurechtfinden und nach dem Auszug nicht auf der Straße landen.</p><p>„Grelod die Liebenswürdige“ ist ein Spottname. Erwachsene erkennen hinter ihrer Strenge die Sorge darum, wie es den Kindern nach ihrer Zeit im Haus ergeht.</p></div><div><h3><strong>Lebenswege aus dem Gwynthorer Waisenheim</strong></h3><p>Die Akten nennen Madog Schwarzgurt, Euddogwy O&#39;Cenyr und Glendower O&#39;Cenyr als frühere Schützlinge des Waisenheims von Gwynthor. Madog arbeitete sich vom Laufburschen zum Lagerverwalter hoch und begründete das Haus Gwregysdu. Euddogwy schlug mit Gwalchgwyns Unterstützung die kirchliche Laufbahn ein und ist heute Kurator und persönlicher Adjutant des Patriarchen.</p><p>Glendower kam mit fünf Jahren durch Gwalchgwyns Vermittlung ins Waisenheim. Mit dreizehn heuerte er als Bootsjunge an. Später trat er in den Dienst des Patriarchen und wurde Paladin.</p></div><ul><li><a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-draig&amp;mode=view&amp;person=rhoslyn-draig\">Rhoslyn Draig im Stammbaum</a></li><li><a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-hyfryd&amp;mode=view\">Familie Hyfryd im Stammbaum</a></li><li><a href=\"./AleriaAlmanach.html?entry=gwynthor-kanzlei-hyfryd\">Kanzlei Hyfryd in Gwynthor</a></li><li><a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-gwregysdu&amp;mode=view&amp;person=madog-schwarzgurt\">Madog Schwarzgurt im Stammbaum</a></li><li><a href=\"./AleriaAlmanach.html?entry=gwynthor-marktplatz\">Gwynthorer Marktplatz</a></li></ul>"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Hausgemeinschaft",
+          "commentThreadKey": "hausgemeinschaft",
+          "hierarchyPage": true,
+          "hierarchy": {
+            "organizationTitle": "Hausordnung und Schützlinge",
+            "eyebrow": "Rhoslyn-Draig-Haus · Gwynthor-Stadt",
+            "subtitle": "Leitung, Unterricht, Waisenpflege und Wege nach dem Auszug",
+            "centerLabel": "Hausordnung und Schützlinge",
+            "emblem": "./assets/gwynthor-waisenhaus/hauszeichen-v1.png",
+            "sideImage": "./assets/gwynthor-waisenhaus/cover.webp",
+            "motto": "Hart aber fair",
+            "description": "<p>Grelod Liebkind führt das Haus. Schreibstube, Lehrstube und Waisenpflege haben eigene Zuständigkeiten und halten sie über den Alltag der Kinder auf dem Laufenden.</p>",
+            "detailsTitle": "Auftrag und Verantwortung",
+            "details": [
+              {
+                "label": "Stiftung",
+                "value": "Rhoslyn Draig"
+              },
+              {
+                "label": "Eigentum",
+                "value": "Haus Draig"
+              },
+              {
+                "label": "Hausvorsteherin",
+                "value": "Grelod Liebkind"
+              },
+              {
+                "label": "Waisenplätze",
+                "value": "10 belegt · 10 frei"
+              }
+            ],
+            "chartTitle": "Die Ordnung des Hauses",
+            "chartIntro": "Die Reiter führen von der Hausleitung bis zu den Schützlingen und ihren weiteren Wegen.",
+            "treeDisplayMode": "tabs",
+            "portraitScale": 72,
+            "cardFontScale": 90,
+            "trees": [
+              {
+                "id": "leitung",
+                "label": "Leitung",
+                "parentTreeId": "",
+                "levels": [
+                  {
+                    "label": "Hausleitung",
+                    "nodes": [
+                      {
+                        "id": "grelod-liebkind",
+                        "title": "Grelod Liebkind",
+                        "subtitle": "Hausvorsteherin · 92 Jahre",
+                        "text": "<p>Die ehemalige Grenzgesandte aus Roriksheim heiratete in die Gwynthorer Familie Hyfryd ein. Nach dem Tod ihres Mannes wurde sie zur Hausvorsteherin gewählt. Ihr Grundsatz lautet „Hart aber fair“. Sie verlangt viel von den Kindern, weil sie möchte, dass sie später auf eigenen Beinen stehen können.</p><p><a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-hyfryd&amp;mode=view&amp;person=grelod-liebkind\">Im Stammbaum ansehen</a></p>",
+                        "portrait": "../AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/grelod-v2.webp"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Stellvertretung im Tagesdienst",
+                    "nodes": [
+                      {
+                        "id": "stellvertretung",
+                        "title": "Stellvertretung der Hausvorsteherin",
+                        "subtitle": "Namentlich offen",
+                        "text": "<p>Hält die Berichte von Schreibstube, Lehrstube und Waisenpflege zusammen und übernimmt die Hausaufsicht während Grelods Abwesenheit.</p>",
+                        "portrait": "./assets/federkiel-gwynthor/roles/silhouette-leitung-v1.webp"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Stifterin und früherer Hausvorsteher",
+                    "nodes": [
+                      {
+                        "id": "rhoslyn-draig",
+                        "title": "Rhoslyn Draig",
+                        "subtitle": "Stifterin und Namensgeberin",
+                        "text": "<p>Rhoslyn ist in einer frühen Generation der Draig überliefert. Ihre Stiftung trägt ihren Namen und steht im Eigentum des Hauses Draig.</p><p><a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-draig&amp;mode=view&amp;person=rhoslyn-draig\">Im Stammbaum ansehen</a></p>",
+                        "portrait": "../Stammb%C3%A4ume/assets/images/portraits/haus-draig/rhoslyn-draig.jpg"
+                      },
+                      {
+                        "id": "iorwerth-hyfryd",
+                        "title": "Iorwerth Hyfryd",
+                        "subtitle": "Verstorbener Hausvorsteher",
+                        "text": "<p>Iorwerth stammte aus einer kleinen Gwynthorer Familie von Rechtsgelehrten und Fürsprechern. Er arbeitete sich im Waisenhaus bis zur Leitung hoch. 1689 lernte er Grelod Liebkind auf dem Gwynthorer Markt kennen. Sie heirateten 1692. Nach seinem Tod 1738 wurde Grelod zu seiner Nachfolgerin gewählt.</p><p><a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-hyfryd&amp;mode=view&amp;person=iorwerth-hyfryd\">Im Stammbaum ansehen</a></p>",
+                        "portrait": "../Stammb%C3%A4ume/assets/images/portraits/haus-hyfryd/iorwerth-hyfryd-v3.webp"
+                      }
+                    ],
+                    "startsGroup": true
+                  }
+                ]
+              },
+              {
+                "id": "verwaltung",
+                "label": "Verwaltung",
+                "parentTreeId": "leitung",
+                "levels": [
+                  {
+                    "label": "Schreibstube und Rechnungsführung",
+                    "nodes": [
+                      {
+                        "id": "hausschreiber",
+                        "title": "Hausschreiber",
+                        "subtitle": "Namentlich offen",
+                        "text": "<p>Führt Aufnahmebuch, Hausrechnungen und Briefverkehr. Aufnahme, Auszug und Lehrvereinbarung erhalten jeweils einen eigenen Eintrag.</p>",
+                        "portrait": "./assets/federkiel-gwynthor/roles/silhouette-schreibdienst-v1.webp"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Unter dem Hausschreiber",
+                    "nodes": [
+                      {
+                        "id": "buchschreiber",
+                        "title": "Schreibgehilfe",
+                        "subtitle": "Namentlich offen",
+                        "text": "<p>Fertigt Abschriften an und ordnet Quittungen zu den Einträgen im Hausbuch.</p>",
+                        "portrait": "./assets/federkiel-gwynthor/roles/silhouette-schreibdienst-v1.webp"
+                      },
+                      {
+                        "id": "vorratswart",
+                        "title": "Vorratswart",
+                        "subtitle": "Namentlich offen",
+                        "text": "<p>Zählt Mehl, Brennholz und Kleidung, prüft Lieferungen und meldet Fehlmengen.</p>",
+                        "portrait": "./assets/federkiel-gwynthor/roles/silhouette-werkdienst-v1.webp"
+                      },
+                      {
+                        "id": "pfortenwart",
+                        "title": "Pfortenwart",
+                        "subtitle": "Namentlich offen",
+                        "text": "<p>Nimmt Besucher und Lieferungen an der Pforte in Empfang und verständigt bei einer Aufnahme die Schreibstube und die Waisenpflege.</p>",
+                        "portrait": "./assets/federkiel-gwynthor/roles/silhouette-werkdienst-v1.webp"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "lehrstube",
+                "label": "Lehrstube",
+                "parentTreeId": "leitung",
+                "levels": [
+                  {
+                    "label": "Lehrordnung",
+                    "nodes": [
+                      {
+                        "id": "schulmeister",
+                        "title": "Schulmeister",
+                        "subtitle": "Namentlich offen",
+                        "text": "<p>Ordnet die Lehrstunden nach Alter und Können und bespricht mit der Hausvorsteherin, wer sich auf eine Lehre vorbereiten kann.</p>",
+                        "portrait": "./assets/federkiel-gwynthor/roles/silhouette-schreibdienst-v1.webp"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Lehrkräfte unter dem Schulmeister",
+                    "nodes": [
+                      {
+                        "id": "lehrkraft-lesetafel",
+                        "title": "Lesemeister",
+                        "subtitle": "Namentlich offen",
+                        "text": "<p>Übt Buchstaben, Vorlesen und das Verstehen kurzer Briefe mit den Jüngeren.</p>",
+                        "portrait": "./assets/federkiel-gwynthor/roles/silhouette-schreibdienst-v1.webp"
+                      },
+                      {
+                        "id": "lehrkraft-schreibtafel",
+                        "title": "Schreibmeister",
+                        "subtitle": "Namentlich offen",
+                        "text": "<p>Übt mit den Kindern Schreiben, Abschriften und kurze eigene Nachrichten.</p>",
+                        "portrait": "./assets/federkiel-gwynthor/roles/silhouette-schreibdienst-v1.webp"
+                      },
+                      {
+                        "id": "lehrkraft-rechentafel",
+                        "title": "Rechenmeister",
+                        "subtitle": "Namentlich offen",
+                        "text": "<p>Lehrt Zählen, Münzen, Maße und einfache Rechnungen mit Steinen und der Schiefertafel.</p>",
+                        "portrait": "./assets/federkiel-gwynthor/roles/silhouette-schreibdienst-v1.webp"
+                      },
+                      {
+                        "id": "lehrkraft-werkbank",
+                        "title": "Werkmeister",
+                        "subtitle": "Namentlich offen",
+                        "text": "<p>Zeigt den älteren Kindern den sorgfältigen Umgang mit Holz, Schnur und einfachen Werkzeugen.</p>",
+                        "portrait": "./assets/federkiel-gwynthor/roles/silhouette-werkdienst-v1.webp"
+                      },
+                      {
+                        "id": "lehrkraft-naehbank",
+                        "title": "Werkmeister",
+                        "subtitle": "Namentlich offen",
+                        "text": "<p>Lehrt an der Nähbank Ausbessern, Säumen und den sparsamen Zuschnitt aus Stoffresten.</p>",
+                        "portrait": "./assets/federkiel-gwynthor/roles/silhouette-werkdienst-v1.webp"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "waisenpflege",
+                "label": "Waisenpflege",
+                "parentTreeId": "leitung",
+                "levels": [
+                  {
+                    "label": "Alltag, Pflege und Aufsicht",
+                    "nodes": [
+                      {
+                        "id": "erste-hauspflege",
+                        "title": "Erste Waisenpflegerin",
+                        "subtitle": "Namentlich offen",
+                        "text": "<p>Stimmt Schlafplätze, Mahlzeiten und Dienste mit der Leitung ab und hält fest, was einzelne Kinder im Alltag brauchen.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-fuersorge-v3.webp"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Stubenpflege am Tag",
+                    "nodes": [
+                      {
+                        "id": "stubenpflege-junge",
+                        "title": "Stubenpflege",
+                        "subtitle": "Namentlich offen",
+                        "text": "<p>Begleitet die Jüngeren beim Ankommen, Essen und Zubettgehen und übt mit ihnen einfache tägliche Verrichtungen.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-fuersorge-v3.webp"
+                      },
+                      {
+                        "id": "stubenpflege-mittlere",
+                        "title": "Stubenpflege",
+                        "subtitle": "Namentlich offen",
+                        "text": "<p>Hält den Tag der mittleren Jahrgänge zusammen und hilft bei Streit und den Aufgaben aus der Lehrstube.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-fuersorge-v3.webp"
+                      },
+                      {
+                        "id": "stubenpflege-aeltere",
+                        "title": "Stubenpflege",
+                        "subtitle": "Namentlich offen",
+                        "text": "<p>Übt mit den Älteren die Verantwortung für eigene Sachen und bereitet mit ihnen Gespräche über den Auszug vor.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-fuersorge-v3.webp"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Nachtdienst, Krankenpflege und Küche",
+                    "nodes": [
+                      {
+                        "id": "nachtpflege",
+                        "title": "Stubenpflege zur Nacht",
+                        "subtitle": "Namentlich offen",
+                        "text": "<p>Bleibt für die Kinder nachts erreichbar und übergibt die Beobachtungen an den Tagesdienst.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-fuersorge-v3.webp"
+                      },
+                      {
+                        "id": "krankenpflege",
+                        "title": "Krankenpflege",
+                        "subtitle": "Namentlich offen",
+                        "text": "<p>Sorgt im Haus für Ruhe und saubere Wäsche, beobachtet Kranke und holt bei Bedarf Hilfe.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-fuersorge-v3.webp"
+                      },
+                      {
+                        "id": "kuechenpflege",
+                        "title": "Küchenmeister",
+                        "subtitle": "Namentlich offen",
+                        "text": "<p>Bereitet die Mahlzeiten zu und meldet besondere Bedürfnisse und fehlende Vorräte an die Hauspflege.</p>",
+                        "portrait": "./assets/federkiel-gwynthor/roles/silhouette-werkdienst-v1.webp"
+                      }
+                    ],
+                    "startsGroup": true
+                  }
+                ]
+              },
+              {
+                "id": "waisenkinder",
+                "label": "Waisenkinder",
+                "parentTreeId": "waisenpflege",
+                "levels": [
+                  {
+                    "label": "Aufgenommene Kinder · 6 bis 10 Jahre",
+                    "nodes": [
+                      {
+                        "id": "waise-helygwen",
+                        "title": "Helygwen",
+                        "subtitle": "6 Jahre",
+                        "text": "<p>Helygwen kam aus einer Familie am Westhafen. Sie braucht morgens etwas Zeit, bis sie sich an den Tisch setzt, und kennt inzwischen jede Stimme im Haus. Wenn jemand aus einem Geschichtenbuch liest, merkt sie sich die Sätze und erzählt sie später mit eigenen Enden.</p>",
+                        "portrait": "./assets/gwynthor-waisenhaus/portraits/helygwen-v2.webp",
+                        "details": [
+                          {
+                            "label": "Alter",
+                            "value": "6 Jahre"
+                          },
+                          {
+                            "label": "Namensform",
+                            "value": "Rheunwaith"
+                          },
+                          {
+                            "label": "Haare",
+                            "value": "Dunkelrot"
+                          },
+                          {
+                            "label": "Augen",
+                            "value": "Graugrün"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "waise-brenan",
+                        "title": "Brenan",
+                        "subtitle": "7 Jahre",
+                        "text": "<p>Brenan brachte vom Kai ein Stück Schwemmholz mit, aus dem er ein kleines Boot schnitzen möchte. In der Lehrstube verliert er beim ersten Fehler schnell die Geduld. Mit Rechensteinen vor sich bleibt er so lange sitzen, bis er seinen Fehler selbst entdeckt.</p>",
+                        "portrait": "./assets/gwynthor-waisenhaus/portraits/brenan-v2.webp",
+                        "details": [
+                          {
+                            "label": "Alter",
+                            "value": "7 Jahre"
+                          },
+                          {
+                            "label": "Namensform",
+                            "value": "Rheunwaith"
+                          },
+                          {
+                            "label": "Haare",
+                            "value": "Kupferorange"
+                          },
+                          {
+                            "label": "Augen",
+                            "value": "Bernstein"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "waise-liv",
+                        "title": "Liv",
+                        "subtitle": "8 Jahre",
+                        "text": "<p>Liv kennt Lieder aus Aldrimar und singt beim Zusammenlegen der Wäsche. Sie liebt laute Reime und kann sich schlecht merken, welcher Ruhetag gerade gilt. Bei Neuankömmlingen findet sie schnell heraus, wer einfach einen Sitzplatz neben sich braucht.</p>",
+                        "portrait": "./assets/gwynthor-waisenhaus/portraits/liv-v2.webp",
+                        "details": [
+                          {
+                            "label": "Alter",
+                            "value": "8 Jahre"
+                          },
+                          {
+                            "label": "Namensform",
+                            "value": "Nordisch"
+                          },
+                          {
+                            "label": "Haare",
+                            "value": "Flachsblond"
+                          },
+                          {
+                            "label": "Augen",
+                            "value": "Blau"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "waise-konrad",
+                        "title": "Konrad",
+                        "subtitle": "9 Jahre",
+                        "text": "<p>Konrad hörte zu Hause Aldingisch und lernt, seine cenyrischen Antworten auch aufzuschreiben. Auf Tafeln zeichnet er Wege vom Hof zum Hafen. Er bemerkt jede neue Tür und möchte später einmal wissen, wer die Pläne für die Brücken zeichnet.</p>",
+                        "portrait": "./assets/gwynthor-waisenhaus/portraits/konrad-v2.webp",
+                        "details": [
+                          {
+                            "label": "Alter",
+                            "value": "9 Jahre"
+                          },
+                          {
+                            "label": "Namensform",
+                            "value": "Lothir · Aldingen"
+                          },
+                          {
+                            "label": "Haare",
+                            "value": "Schwarz"
+                          },
+                          {
+                            "label": "Augen",
+                            "value": "Dunkelbraun"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "waise-rhewena",
+                        "title": "Rhewena",
+                        "subtitle": "10 Jahre",
+                        "text": "<p>Rhewena kann zwei Wollstoffe mit geschlossenen Augen auseinanderhalten. Sie mag kräftige Farben und zieht eine missratene Naht lieber noch einmal auf, als sie unter dem Saum zu verstecken. Beim Vorlesen stockt sie und übt deshalb lieber zu zweit.</p>",
+                        "portrait": "./assets/gwynthor-waisenhaus/portraits/rhewena-v2.webp",
+                        "details": [
+                          {
+                            "label": "Alter",
+                            "value": "10 Jahre"
+                          },
+                          {
+                            "label": "Namensform",
+                            "value": "Rheunwaith"
+                          },
+                          {
+                            "label": "Haare",
+                            "value": "Kastanienbraun"
+                          },
+                          {
+                            "label": "Augen",
+                            "value": "Olivgrün"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Aufgenommene Kinder · 11 bis 15 Jahre",
+                    "nodes": [
+                      {
+                        "id": "waise-maelric",
+                        "title": "Maelric",
+                        "subtitle": "11 Jahre",
+                        "text": "<p>Maelric fragt nach dem Grund für jede Regel und vergisst seine eigene Frage, wenn eine Antwort ihn überrascht. Er rechnet gern Vorräte um und führt eine kleine Liste der Bücher, die gerade verliehen sind. Er träumt von einer Arbeit als Buchbinder.</p>",
+                        "portrait": "./assets/gwynthor-waisenhaus/portraits/maelric-v2.webp",
+                        "details": [
+                          {
+                            "label": "Alter",
+                            "value": "11 Jahre"
+                          },
+                          {
+                            "label": "Namensform",
+                            "value": "Rheunwaith"
+                          },
+                          {
+                            "label": "Haare",
+                            "value": "Rotbraun"
+                          },
+                          {
+                            "label": "Augen",
+                            "value": "Schieferblau"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "waise-leif",
+                        "title": "Leif",
+                        "subtitle": "12 Jahre",
+                        "text": "<p>Leif stammt aus einem aldrimarischen Haushalt am Hafen. Er kennt Tampen und Knoten, mag den festen Boden unter den Füßen und lässt sich zeigen, wie man ein Seil splisst. An der Rechentafel ist er schnell und muss sich daran erinnern, seine Schritte zu erklären.</p>",
+                        "portrait": "./assets/gwynthor-waisenhaus/portraits/leif-v2.webp",
+                        "details": [
+                          {
+                            "label": "Alter",
+                            "value": "12 Jahre"
+                          },
+                          {
+                            "label": "Namensform",
+                            "value": "Nordisch"
+                          },
+                          {
+                            "label": "Haare",
+                            "value": "Sandblond"
+                          },
+                          {
+                            "label": "Augen",
+                            "value": "Grau"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "waise-sairwen",
+                        "title": "Sairwen",
+                        "subtitle": "13 Jahre",
+                        "text": "<p>Sairwen hält in Gesprächen gern erst einmal den Mund und erinnert sich später an den entscheidenden Satz. In der Lehrstube schreibt sie sauber und interessiert sich für die Abschriften der Hausordnung. Sie möchte einmal einen Lehrbrief selbst lesen können, bevor sie ihn annimmt.</p>",
+                        "portrait": "./assets/gwynthor-waisenhaus/portraits/sairwen-v2.webp",
+                        "details": [
+                          {
+                            "label": "Alter",
+                            "value": "13 Jahre"
+                          },
+                          {
+                            "label": "Namensform",
+                            "value": "Rheunwaith"
+                          },
+                          {
+                            "label": "Haare",
+                            "value": "Leuchtend kupferorange"
+                          },
+                          {
+                            "label": "Augen",
+                            "value": "Haselbraun"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "waise-irma",
+                        "title": "Irma",
+                        "subtitle": "14 Jahre",
+                        "text": "<p>Irma erinnert sich an die Stoffballen am Stand ihrer Familie aus Aldingen und erkennt Ausbesserungen auf den ersten Blick. Als Nächstes will sie eine unauffällige Kante säumen lernen. Sie hilft Jüngeren auf Nachfrage und kann freundlich und bestimmt sagen, wenn sie ihre Ruhe braucht.</p>",
+                        "portrait": "./assets/gwynthor-waisenhaus/portraits/irma-v2.webp",
+                        "details": [
+                          {
+                            "label": "Alter",
+                            "value": "14 Jahre"
+                          },
+                          {
+                            "label": "Namensform",
+                            "value": "Lothir · Aldingen"
+                          },
+                          {
+                            "label": "Haare",
+                            "value": "Tiefschwarz"
+                          },
+                          {
+                            "label": "Augen",
+                            "value": "Kühlgrau"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "waise-cyror",
+                        "title": "Cyror",
+                        "subtitle": "15 Jahre",
+                        "text": "<p>Cyror hat ausgediente Hocker schon öfter neu verkeilt und sammelt jetzt Fragen für den Besuch in einer richtigen Werkstatt. Er verrät selten, wenn ihn etwas verunsichert. In der Schreibstube möchte er üben, bei einem Meister nach Aufgabe, Lehrzeit und Unterkunft zu fragen.</p>",
+                        "portrait": "./assets/gwynthor-waisenhaus/portraits/cyror-v2.webp",
+                        "details": [
+                          {
+                            "label": "Alter",
+                            "value": "15 Jahre"
+                          },
+                          {
+                            "label": "Namensform",
+                            "value": "Rheunwaith"
+                          },
+                          {
+                            "label": "Haare",
+                            "value": "Dunkelbraun"
+                          },
+                          {
+                            "label": "Augen",
+                            "value": "Bernsteinbraun"
+                          }
+                        ]
+                      }
+                    ],
+                    "startsGroup": true
+                  },
+                  {
+                    "label": "Freie Plätze",
+                    "nodes": [
+                      {
+                        "id": "freier-waisenplatz-1",
+                        "title": "Freier Schlafplatz",
+                        "subtitle": "Für eine künftige Aufnahme",
+                        "text": "<p>Ein Bett und ein Fach für persönliche Sachen bleiben für ein aufzunehmendes Kind frei.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-waisenkinder-v4.webp"
+                      },
+                      {
+                        "id": "freier-waisenplatz-2",
+                        "title": "Freier Schlafplatz",
+                        "subtitle": "Für eine künftige Aufnahme",
+                        "text": "<p>Ein Bett und ein Fach für persönliche Sachen bleiben für ein aufzunehmendes Kind frei.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-waisenkinder-v4.webp"
+                      },
+                      {
+                        "id": "freier-waisenplatz-3",
+                        "title": "Freier Schlafplatz",
+                        "subtitle": "Für eine künftige Aufnahme",
+                        "text": "<p>Ein Bett und ein Fach für persönliche Sachen bleiben für ein aufzunehmendes Kind frei.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-waisenkinder-v4.webp"
+                      },
+                      {
+                        "id": "freier-waisenplatz-4",
+                        "title": "Freier Schlafplatz",
+                        "subtitle": "Für eine künftige Aufnahme",
+                        "text": "<p>Ein Bett und ein Fach für persönliche Sachen bleiben für ein aufzunehmendes Kind frei.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-waisenkinder-v4.webp"
+                      },
+                      {
+                        "id": "freier-waisenplatz-5",
+                        "title": "Freier Schlafplatz",
+                        "subtitle": "Für eine künftige Aufnahme",
+                        "text": "<p>Ein Bett und ein Fach für persönliche Sachen bleiben für ein aufzunehmendes Kind frei.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-waisenkinder-v4.webp"
+                      }
+                    ],
+                    "startsGroup": true
+                  },
+                  {
+                    "label": "Weitere freie Plätze",
+                    "nodes": [
+                      {
+                        "id": "freier-waisenplatz-6",
+                        "title": "Freier Schlafplatz",
+                        "subtitle": "Für eine künftige Aufnahme",
+                        "text": "<p>Ein Bett und ein Fach für persönliche Sachen bleiben für ein aufzunehmendes Kind frei.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-waisenkinder-v4.webp"
+                      },
+                      {
+                        "id": "freier-waisenplatz-7",
+                        "title": "Freier Schlafplatz",
+                        "subtitle": "Für eine künftige Aufnahme",
+                        "text": "<p>Ein Bett und ein Fach für persönliche Sachen bleiben für ein aufzunehmendes Kind frei.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-waisenkinder-v4.webp"
+                      },
+                      {
+                        "id": "freier-waisenplatz-8",
+                        "title": "Freier Schlafplatz",
+                        "subtitle": "Für eine künftige Aufnahme",
+                        "text": "<p>Ein Bett und ein Fach für persönliche Sachen bleiben für ein aufzunehmendes Kind frei.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-waisenkinder-v4.webp"
+                      },
+                      {
+                        "id": "freier-waisenplatz-9",
+                        "title": "Freier Schlafplatz",
+                        "subtitle": "Für eine künftige Aufnahme",
+                        "text": "<p>Ein Bett und ein Fach für persönliche Sachen bleiben für ein aufzunehmendes Kind frei.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-waisenkinder-v4.webp"
+                      },
+                      {
+                        "id": "freier-waisenplatz-10",
+                        "title": "Freier Schlafplatz",
+                        "subtitle": "Für eine künftige Aufnahme",
+                        "text": "<p>Ein Bett und ein Fach für persönliche Sachen bleiben für ein aufzunehmendes Kind frei.</p>",
+                        "portrait": "./assets/stille-einkehr/hierarchie/silhouette-waisenkinder-v4.webp"
+                      }
+                    ],
+                    "startsGroup": true
+                  }
+                ]
+              },
+              {
+                "id": "abgaenger",
+                "label": "Abgänger",
+                "parentTreeId": "leitung",
+                "levels": [
+                  {
+                    "label": "Vorbereitung auf den Auszug",
+                    "nodes": [
+                      {
+                        "id": "lehrbrief-und-auszug",
+                        "title": "Hüter der Lehrbriefe",
+                        "subtitle": "Namentlich offen",
+                        "text": "<p>Bespricht Ziel, Unterkunft und Gegenleistung mit dem Jugendlichen, vermittelt den Kontakt zur Lehrstelle und hält das Vereinbarte in der Schreibstube fest.</p>",
+                        "portrait": "./assets/federkiel-gwynthor/roles/silhouette-schreibdienst-v1.webp"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Wege in die Stadt",
+                    "nodes": [
+                      {
+                        "id": "werkstattlehre",
+                        "title": "Werkstatt und Handwerk",
+                        "subtitle": "Lehrstelle",
+                        "text": "<p>Ein Besuch bei einer Werkstatt kann vor einem Lehrbrief klären, was dort gelernt wird und wo der Lehrling wohnen kann.</p>",
+                        "portrait": "./assets/federkiel-gwynthor/roles/silhouette-werkdienst-v1.webp"
+                      },
+                      {
+                        "id": "dienst-am-kai",
+                        "title": "Hafen und Lager",
+                        "subtitle": "Dienst oder Lehre",
+                        "text": "<p>Im Hafen kommen beispielsweise Seilerei, Lager, Fracht und Schiffsarbeit infrage. Dienst, Lohn und Unterkunft werden einzeln besprochen.</p>",
+                        "portrait": "./assets/federkiel-gwynthor/roles/silhouette-werkdienst-v1.webp"
+                      },
+                      {
+                        "id": "dienst-in-stuben",
+                        "title": "Schreibstube und Kirche",
+                        "subtitle": "Schreiberdienst oder Ausbildung",
+                        "text": "<p>Wer Freude an Schrift und Rechnung zeigt, kann sich nach weiterer Unterweisung erkundigen. Kirchendienst ist ein eigener Weg.</p>",
+                        "portrait": "./assets/federkiel-gwynthor/roles/silhouette-schreibdienst-v1.webp"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "bekannte-waisen",
+                "label": "Bekannte Waisen",
+                "parentTreeId": "abgaenger",
+                "levels": [
+                  {
+                    "label": "Aus dem früheren Gwynthorer Waisenheim",
+                    "nodes": [
+                      {
+                        "id": "madog-schwarzgurt",
+                        "title": "Madog Schwarzgurt",
+                        "subtitle": "1568–1647 · Gründer des Hauses Gwregysdu",
+                        "text": "<p>Das Waisenheim war Madogs Zuhause in der Kindheit. Er begann als Hafenlaufbursche und stieg zum Lagerverwalter und Stellvertreter Godwyn Doeths auf.</p><p><a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-gwregysdu&amp;mode=view&amp;person=madog-schwarzgurt\">Im Stammbaum ansehen</a></p>",
+                        "portrait": "./assets/federkiel-gwynthor/roles/silhouette-werkdienst-v1.webp"
+                      },
+                      {
+                        "id": "euddogwy-o-cenyr",
+                        "title": "Euddogwy O’Cenyr",
+                        "subtitle": "Kurator und Adjutant des Patriarchen",
+                        "text": "<p>Euddogwy wuchs im Waisenhaus Gwynthors auf. Patriarch Gwalchgwyn öffnete ihm den Weg in den Kirchendienst.</p><p><a href=\"./AleriaAlmanach.html?character=person--gwynthor-formlingssache--euddogwy\">Figurenakte öffnen</a></p>",
+                        "portrait": "./assets/gwynthor-formlingssache/portraits/euddogwy-ocenyr.png"
+                      },
+                      {
+                        "id": "glendower-o-cenyr",
+                        "title": "Glendower O’Cenyr",
+                        "subtitle": "Ehemaliger Bootsjunge · Paladin",
+                        "text": "<p>Gwalchgwyn ließ den Fünfjährigen nach seiner Zeit vor der großen Kathedrale ins Waisenheim bringen. Mit dreizehn heuerte er als Bootsjunge an. Später wurde er Paladin im Stab des Patriarchen.</p><p><a href=\"./AleriaAlmanach.html?character=glendower-o-cenyr\">Figurenakte öffnen</a></p>",
+                        "portrait": "../Kontinente/modules/administration/assets/portraits/glendower-o-cenyr.webp"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kontakte",
+                "label": "Kontakte in Gwynthor",
+                "parentTreeId": "",
+                "levels": [
+                  {
+                    "label": "Mögliche Unterstützung von außerhalb des Hauses",
+                    "nodes": [
+                      {
+                        "id": "gethin-falchdyn",
+                        "title": "Gethin Falchdyn",
+                        "subtitle": "Fürsprecher aus dem Bürgerhaus Falchdyn",
+                        "text": "<p>Gethin hat eine eigene Praxis und vertritt auch mittellose Parteien. Bei einer schwierigen Vormundschaftsfrage oder einem strittigen Lehrbrief könnte das Haus ihn um Rat bitten.</p><p><a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-falchdyn&amp;mode=view&amp;person=gethin-falchdyn\">Bestehende Akte ansehen</a></p>",
+                        "portrait": "./assets/gwynthor-erbstreit/portraits/gethin-falchdyn.png"
+                      },
+                      {
+                        "id": "owain-falchdyn",
+                        "title": "Owain Falchdyn",
+                        "subtitle": "Ausbilder in der Falchdyner Schreiberschule",
+                        "text": "<p>Owain bildet Schreibende aus und verwaltet die Redaktion von Celtigerns Echo. Er könnte einem älteren Kind zeigen, wie ein Schreiber arbeitet, oder mit der Schreiberschule über einen Lehrplatz sprechen.</p><p><a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-falchdyn&amp;mode=view&amp;person=owain-falchdyn\">Bestehende Akte ansehen</a></p>",
+                        "portrait": "../Stammb%C3%A4ume/assets/images/portraits/haus-falchdyn/owain-falchdyn.webp"
+                      },
+                      {
+                        "id": "lliwen-llythfor",
+                        "title": "Lliwen Llythfor",
+                        "subtitle": "Näherin aus einer Gwynthorer Handwerkerfamilie",
+                        "text": "<p>Lliwen verdient mit Änderungen und Ausbesserungen ihren Lebensunterhalt und hilft ihren Eltern. Das Haus könnte ihr kleinere Flickaufträge geben oder mit ihr einen Termin für eine Nähübung vereinbaren.</p><p><a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-llythfor&amp;mode=view&amp;person=lliwen-llythfor\">Bestehende Akte ansehen</a></p>",
+                        "portrait": "../Stammb%C3%A4ume/assets/images/portraits/haus-llythfor/lliwen-llythfor-v1.webp"
+                      },
+                      {
+                        "id": "gwyddno-llythfor",
+                        "title": "Gwyddno Llythfor",
+                        "subtitle": "Schuhflicker im Ruhestand",
+                        "text": "<p>Gwyddno hat die schwere Werkstattarbeit an seinen Sohn Edern abgegeben und hilft gelegentlich noch an der Werkbank. Bei einem Besuch könnte er den Kindern zeigen, wie man eine lose Sohle erkennt und bis zur Reparatur schont.</p><p><a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-llythfor&amp;mode=view&amp;person=gwyddno-llythfor\">Bestehende Akte ansehen</a></p>",
+                        "portrait": "../Stammb%C3%A4ume/assets/images/portraits/haus-llythfor/gwyddno-llythfor-v1.webp"
+                      },
+                      {
+                        "id": "muireann-fearnan",
+                        "title": "Muireann",
+                        "subtitle": "Haushaltsführung im Heim der Fearnan",
+                        "text": "<p>Muireann zieht mit Eoghan zwei Töchter groß, flickt Kleidung und teilt den Fang so ein, dass er für den nächsten Tag reicht. Denkbar wäre eine bezahlte Aushilfe bei den Vorräten an einzelnen Vormittagen, wenn es ihr eigener Haushalt zulässt.</p><p><a href=\"./AleriaAlmanach.html?entry=heim-der-fearnan\">Bestehende Akte ansehen</a></p>",
+                        "portrait": "./assets/gwynthor-heime/fearnan/muireann.png"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "levels": [],
+            "footerNote": "Silhouetten kennzeichnen offene Rollen oder Plätze sowie bekannte Personen ohne eigenes Bild.",
+            "nodeDisplayMode": "avatars",
+            "layoutMode": "vertical"
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Pforte und Hof",
+          "commentThreadKey": "waisenhaus-pforte-hof",
+          "image": "./assets/gwynthor-waisenhaus/cover.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionIntro": "<p>Von der Gasse am Hafenrand führt ein schweres Holztor in den gepflasterten Hof. Unter dem Vordach ist Platz für Lieferungen. Eine Bank steht dort, wo man warten kann, ohne beim Tragen der Säcke im Weg zu sein. Hinter der Tür auf der anderen Seite liegen die Stuben des Hauses.</p><p>Wer etwas abgeben oder mit der Hausvorsteherin sprechen möchte, meldet sich an der Pforte. Für ein erstes Gespräch über die Aufnahme eines Kindes kann man von hier aus in die Schreibstube gehen.</p>",
+          "sessionLocation": "Gwynthor-Stadt · Waisenhaus · Pforte und Hof",
+          "sessionHint": "Um ein erstes Gespräch bitten, eine Lieferung abgeben oder eine Nachricht aus dem Viertel überbringen.",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Ein Klopfen an der Pforte",
+          "sessionEmptyText": "An der Pforte ist Platz für eine Ankunft oder eine kurze Begegnung.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Die Lehrstube",
+          "commentThreadKey": "waisenhaus-lehrstube",
+          "image": "./assets/gwynthor-waisenhaus/scenes/lehrstube-v1.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionIntro": "<p>Unter den Fenstern stehen Bänke und grobe Tische. Die Kinder üben auf Schiefertafeln Buchstaben und rechnen mit kleinen Holzstücken. Am hellen Tisch liegen Stoffreste zum Stopfen und Säumen. Wer länger im Haus ist, kann den Jüngeren einen Handgriff zeigen.</p><p>Geübt wird an Dingen, die im Alltag gebraucht werden. Ein Kind liest einen kurzen Brief, ein anderes zählt Münzen für einen Einkauf ab. Beim Ausbessern darf man eine Naht wieder auftrennen und es noch einmal versuchen.</p>",
+          "sessionLocation": "Gwynthor-Stadt · Waisenhaus · Die Lehrstube",
+          "sessionHint": "Eine Übung anleiten, beim Lesen helfen oder eine einfache Ausbesserung zeigen.",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Eine freie Bank",
+          "sessionEmptyText": "Auf dem Tisch liegen eine Tafel und ein Stück Kreide bereit.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Die Schreibstube",
+          "commentThreadKey": "waisenhaus-schreibstube",
+          "image": "./assets/gwynthor-waisenhaus/scenes/schreibstube-v1.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionIntro": "<p>Die kleine Schreibstube öffnet sich zum Hof. Auf dem Tisch liegen das Hausbuch, ein Tintenfass und ein Stapel gefalteter Briefe. Für vertrauliche Gespräche kann die Tür geschlossen werden. Die Unterlagen zu den Kindern bleiben in der Stube.</p><p>Wer einem älteren Kind einen Lehrplatz anbieten möchte, bespricht hier, was der Alltag am neuen Ort verlangt. Das Haus fragt nach der Arbeit, dem Schlafplatz und danach, wer sich um das Kind kümmert, wenn es krank wird. Auch die Wünsche des Kindes gehören ins Gespräch.</p>",
+          "sessionLocation": "Gwynthor-Stadt · Waisenhaus · Die Schreibstube",
+          "sessionHint": "Eine Aufnahme besprechen, einen Lehrplatz anbieten oder sich nach einer früheren Vermittlung erkundigen.",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Ein Gespräch am Schreibtisch",
+          "sessionEmptyText": "Für ein vertrauliches Gespräch stehen zwei Stühle bereit.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        }
+      ]
+    }
+  }
+}

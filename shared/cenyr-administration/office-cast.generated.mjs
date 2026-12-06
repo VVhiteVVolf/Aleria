@@ -1607,6 +1607,10 @@ export const OFFICE_CAST = {
         {
           "name": "Tŵr Rhewgorn",
           "type": "Turm"
+        },
+        {
+          "name": "Tŵr Traethlan",
+          "type": "Turm"
         }
       ],
       "removedPosts": [

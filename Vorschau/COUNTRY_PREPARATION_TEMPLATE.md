@@ -6,6 +6,11 @@ jeweiligen Länderangaben sind keine austauschbaren Standardinhalte.
 
 ## Verbindliche Referenz
 
+Für Arbeitsanweisungen die aktuelle Vorlage in der Aleria-Arbeitskopie
+verwenden. Der bei der persönlichen Vorlage erhaltene Quellstand dient als
+Strukturbeispiel. Aktive Bildvorgaben, Prompts und Referenzbilder stammen aus
+dem aktuellen Repository.
+
 `Aldingen/index.html` zeigt die freigegebene Gesamtstruktur. Wappen, Karten,
 Ganzkörperfiguren, Namen und Sitzvorgaben bleiben Belege dieses Landes. Die
 Varianten unter `Goldmund`, `Weisenfluh` und `Moinneach` zeigen andere kulturelle
@@ -113,11 +118,14 @@ Nur erzeugen, wenn im Auftrag enthalten. Bestehende passende Darstellungen zuers
 Entwurf; die tatsächliche Klassenseite und aktuelle Nutzererläuterungen bestimmen
 Klasse, Waffen und Rüstung. Verbotene Klassen landesspezifisch ausschließen.
 
-Vor jeder Generierung den passenden Figuren-Preset lesen und den freigegebenen
-Hausritter `AleriaAlmanach/docs/art/character-style/2026-10-24-approved-house-knight.png`
-tatsächlich ansehen und als Stilreferenz mitgeben. Der Ritter bestimmt die matte
-Malweise, vereinfachte Formen, feine Pigmentkörnung und ruhige Haltung; sein Helm,
-seine Farben, Rüstung und sein äußerer Farbdunst sind keine allgemeine Vorlage.
+Vor jeder Generierung die [aktuellen Bildvorgaben](../AleriaAlmanach/tools/authoring/BILDVORGABEN.md)
+und `fantasy-rpg-character` aus den
+[Bildstil-Presets](../AleriaAlmanach/docs/art/image-style-presets.json) lesen.
+Den [freigegebenen Prompt](../AleriaAlmanach/docs/art/character-style/house-figure-approved-20261112.txt)
+für das konkrete Motiv verwenden. Die [Hausfigur vom 12. November](../AleriaAlmanach/docs/art/character-style/2026-11-12-approved-house-figure.png)
+tatsächlich ansehen und als Bildreferenz mitgeben. Sie bestimmt Proportionen,
+Anime-/Comicgesicht, Tuschelinien und matte Aquarelltextur. Die Formensprache
+von Helm, Rüstung und Waffen folgt der Kultur und dem jeweiligen Auftrag.
 
 Ganzkörper im 2:3-Hochformat, höchste Zier bis beide Füße und alle Waffenspitzen im
 Bild. Ruhige glaubhafte Pose, transparente Außenflächen und offene Zwischenräume,

@@ -1536,6 +1536,8 @@ function sanitizeTradeCatalogItems(items = []) {
       id: slugify(item?.id || item?.title || `handelsgut-${index + 1}`, `handelsgut-${index + 1}`),
       category: slugify(item?.category || item?.categoryId || 'tiere', 'tiere'),
       status: ['planned', 'unavailable'].includes(item?.status) ? item.status : 'available',
+      ...(item?.status === 'unavailable' && typeof item.unavailableLabel === 'string' && item.unavailableLabel.trim()
+        ? { unavailableLabel: item.unavailableLabel.trim() } : {}),
       image: String(item?.image || '').trim(),
       imageFormat: sanitizeTradeCatalogImageFormat(item?.imageFormat),
       imageFit: sanitizeTradeCatalogImageFit(item?.imageFit),

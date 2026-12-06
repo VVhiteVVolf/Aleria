@@ -45,7 +45,7 @@ function createResidentHousehold({ slug, surname, roomKey, description, arms, fo
     continuation: {
       people: [father, mother], partnerships: [parents],
       parentages: createParentages([focusPersonId, ...siblings.map(personId)], parents.participantIds, parents.id, { certainty: 'unknown', extensions: draft }),
-      lineageChildIds: [father.id], alignLineageOrigin: true, sourceNote
+      lineageChildIds: [father.id], sourceNote
     },
     biographyText: `<p>${description}</p><p>${arms}</p>`, historyText: `<p>${history}</p>`, works });
   const residents = people.map(({ key, workplace, origin, person }) => ({ ...person, key, familyId, workplace, origin }));

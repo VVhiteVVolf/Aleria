@@ -2719,6 +2719,14 @@
       "title": "Gwynthorer Vorstadt"
     },
     {
+      "id": "gwynthor-waisenhaus-rhoslyn-draig",
+      "title": "Rhoslyn-Draig-Haus"
+    },
+    {
+      "id": "gwynthor-kanzlei-hyfryd",
+      "title": "Kanzlei Hyfryd"
+    },
+    {
       "id": "lothaires-arkaneum",
       "title": "Lothaires Arkaneum"
     },
@@ -2773,6 +2781,10 @@
     {
       "id": "gwynthor-klingende-muenze-interessenbuende",
       "title": "Die fünf Interessenbünde"
+    },
+    {
+      "id": "gestuet-caerthwyn",
+      "title": "Gestüt Caerthwyn"
     },
     {
       "id": "gwynthor-zuberhaus-reine-ratte",
@@ -4633,6 +4645,61 @@
       "moduleId": "gwynthor-vorstadt"
     },
     {
+      "id": "gwynthor-waisenhaus-rhoslyn-draig",
+      "title": "Rhoslyn-Draig-Haus",
+      "moduleId": "gwynthor-waisenhaus-rhoslyn-draig"
+    },
+    {
+      "id": "gwynthor-waisenhaus-rhoslyn-draig::page:uebersicht",
+      "title": "Rhoslyn-Draig-Haus · Übersicht",
+      "moduleId": "gwynthor-waisenhaus-rhoslyn-draig"
+    },
+    {
+      "id": "gwynthor-waisenhaus-rhoslyn-draig::page:stiftung-und-hausleitung",
+      "title": "Rhoslyn-Draig-Haus · Stiftung und Hausleitung",
+      "moduleId": "gwynthor-waisenhaus-rhoslyn-draig"
+    },
+    {
+      "id": "gwynthor-waisenhaus-rhoslyn-draig::page:hausgemeinschaft",
+      "title": "Rhoslyn-Draig-Haus · Hausgemeinschaft",
+      "moduleId": "gwynthor-waisenhaus-rhoslyn-draig"
+    },
+    {
+      "id": "gwynthor-waisenhaus-rhoslyn-draig::session:waisenhaus-pforte-hof",
+      "title": "Rhoslyn-Draig-Haus · Pforte und Hof",
+      "moduleId": "gwynthor-waisenhaus-rhoslyn-draig"
+    },
+    {
+      "id": "gwynthor-waisenhaus-rhoslyn-draig::session:waisenhaus-lehrstube",
+      "title": "Rhoslyn-Draig-Haus · Die Lehrstube",
+      "moduleId": "gwynthor-waisenhaus-rhoslyn-draig"
+    },
+    {
+      "id": "gwynthor-waisenhaus-rhoslyn-draig::session:waisenhaus-schreibstube",
+      "title": "Rhoslyn-Draig-Haus · Die Schreibstube",
+      "moduleId": "gwynthor-waisenhaus-rhoslyn-draig"
+    },
+    {
+      "id": "gwynthor-kanzlei-hyfryd",
+      "title": "Kanzlei Hyfryd",
+      "moduleId": "gwynthor-kanzlei-hyfryd"
+    },
+    {
+      "id": "gwynthor-kanzlei-hyfryd::page:uebersicht",
+      "title": "Kanzlei Hyfryd · Übersicht",
+      "moduleId": "gwynthor-kanzlei-hyfryd"
+    },
+    {
+      "id": "gwynthor-kanzlei-hyfryd::page:fuersprache",
+      "title": "Kanzlei Hyfryd · Fürsprache",
+      "moduleId": "gwynthor-kanzlei-hyfryd"
+    },
+    {
+      "id": "gwynthor-kanzlei-hyfryd::session:erstgespraech",
+      "title": "Kanzlei Hyfryd · Erstgespräch",
+      "moduleId": "gwynthor-kanzlei-hyfryd"
+    },
+    {
       "id": "lothaires-arkaneum",
       "title": "Lothaires Arkaneum",
       "moduleId": "lothaires-arkaneum"
@@ -5176,6 +5243,76 @@
       "id": "gwynthor-klingende-muenze-interessenbuende::page:muenze-familie-aurdden-loer",
       "title": "Die fünf Interessenbünde · Aurdden & Loer · Stein, Gold und Münze",
       "moduleId": "gwynthor-klingende-muenze-interessenbuende"
+    },
+    {
+      "id": "gestuet-caerthwyn",
+      "title": "Gestüt Caerthwyn",
+      "moduleId": "gestuet-caerthwyn"
+    },
+    {
+      "id": "gestuet-caerthwyn::page:ueberblick",
+      "title": "Gestüt Caerthwyn · Hofübersicht",
+      "moduleId": "gestuet-caerthwyn"
+    },
+    {
+      "id": "gestuet-caerthwyn::page:geschichte-lehen",
+      "title": "Gestüt Caerthwyn · Geschichte & Lehen",
+      "moduleId": "gestuet-caerthwyn"
+    },
+    {
+      "id": "gestuet-caerthwyn::page:hofalltag",
+      "title": "Gestüt Caerthwyn · Hof und Alltag",
+      "moduleId": "gestuet-caerthwyn"
+    },
+    {
+      "id": "gestuet-caerthwyn::page:personal",
+      "title": "Gestüt Caerthwyn · Personal",
+      "moduleId": "gestuet-caerthwyn"
+    },
+    {
+      "id": "gestuet-caerthwyn::page:stammbaum",
+      "title": "Gestüt Caerthwyn · Familie Caerthwyn",
+      "moduleId": "gestuet-caerthwyn"
+    },
+    {
+      "id": "gestuet-caerthwyn::page:zucht-angebot",
+      "title": "Gestüt Caerthwyn · Zucht & Angebot",
+      "moduleId": "gestuet-caerthwyn"
+    },
+    {
+      "id": "gestuet-caerthwyn::session:tor",
+      "title": "Gestüt Caerthwyn · Hoftor und Wachhaus",
+      "moduleId": "gestuet-caerthwyn"
+    },
+    {
+      "id": "gestuet-caerthwyn::session:hauptstall",
+      "title": "Gestüt Caerthwyn · Hauptstall",
+      "moduleId": "gestuet-caerthwyn"
+    },
+    {
+      "id": "gestuet-caerthwyn::session:pflegestall",
+      "title": "Gestüt Caerthwyn · Pflegestall",
+      "moduleId": "gestuet-caerthwyn"
+    },
+    {
+      "id": "gestuet-caerthwyn::session:koppel",
+      "title": "Gestüt Caerthwyn · Koppel und Weiden",
+      "moduleId": "gestuet-caerthwyn"
+    },
+    {
+      "id": "gestuet-caerthwyn::session:gasthaus",
+      "title": "Gestüt Caerthwyn · Gasthaus",
+      "moduleId": "gestuet-caerthwyn"
+    },
+    {
+      "id": "gestuet-caerthwyn::session:beschlag",
+      "title": "Gestüt Caerthwyn · Beschlagplatz und Schuppen",
+      "moduleId": "gestuet-caerthwyn"
+    },
+    {
+      "id": "gestuet-caerthwyn::session:kapelle",
+      "title": "Gestüt Caerthwyn · Kapelle und Arbeiterhäuser",
+      "moduleId": "gestuet-caerthwyn"
     },
     {
       "id": "gwynthor-zuberhaus-reine-ratte",
@@ -10184,6 +10321,7 @@
     "AleriaAlmanach/modules/family-tree-embed/family-tree-embed-data.js",
     "AleriaAlmanach/modules/federkiel-gwynthor/federkiel-data.js",
     "AleriaAlmanach/modules/gestiefelte-muschi/muschi-data.js",
+    "AleriaAlmanach/modules/gestuet-caerthwyn/caerthwyn-data.js",
     "AleriaAlmanach/modules/glynmor/glynmor-data.js",
     "AleriaAlmanach/modules/goettliche-eleganz/eleganz-data.js",
     "AleriaAlmanach/modules/gofrann-schmiede/gofrann-data.js",
@@ -10199,11 +10337,13 @@
     "AleriaAlmanach/modules/gwynthor-heime/homes-data.js",
     "AleriaAlmanach/modules/gwynthor-horse-resale/resale-data.js",
     "AleriaAlmanach/modules/gwynthor-horse-studs/stud-data.js",
+    "AleriaAlmanach/modules/gwynthor-kanzlei-hyfryd/kanzlei-data.js",
     "AleriaAlmanach/modules/gwynthor-landfamilien/landfamilien-data.js",
     "AleriaAlmanach/modules/gwynthor-marktplatz/marketplace-data.js",
     "AleriaAlmanach/modules/gwynthor-stadtorte/stadtorte-data.js",
     "AleriaAlmanach/modules/gwynthor-theater/theater-data.js",
     "AleriaAlmanach/modules/gwynthor-underworld/underworld-data.js",
+    "AleriaAlmanach/modules/gwynthor-waisenhaus/waisenhaus-data.js",
     "AleriaAlmanach/modules/house-retinues/house-retinues-data.js",
     "AleriaAlmanach/modules/house-warriors/house-warriors-data.js",
     "AleriaAlmanach/modules/kleiner-durst/durst-data.js",

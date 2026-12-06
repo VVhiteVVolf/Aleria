@@ -35,7 +35,7 @@ export const HOUSE_BIOGRAPHY = {
     ]
   ],
   "house": {
-    "crestImage": "../Stammbäume/assets/images/placeholders/neutral-crest.png",
+    "crestImage": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Llysfaen/Glyn.png",
     "sideWidth": 100,
     "connectionPortraitHeight": 80,
     "connectionTextOffset": 0,
@@ -76,7 +76,7 @@ export const HOUSE_BIOGRAPHY = {
     "documentsTitle": "Mehr über das Haus",
     "documents": [
       {
-        "icon": "../Stammbäume/assets/images/placeholders/neutral-crest.png",
+        "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Llysfaen/Glyn.png",
         "title": "Familie Glyn · vollständige Hausseite",
         "text": "Wappen und bisher bekannte Angaben. Weitere Inhalte folgen.",
         "link": "../Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-glyn"

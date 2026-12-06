@@ -1,0 +1,64 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-05T00:00:00Z",
+  "assignedTab": "Gestüt Caerthwyn",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "preserveWorldPersonIdentity": true,
+  "character": {
+    "id": "caerthwyn-maelor",
+    "identity": {
+      "worldPersonId": "caerthwyn-maelor"
+    },
+    "genealogy": {
+      "worldPersonId": "caerthwyn-maelor",
+      "sex": "male",
+      "sources": []
+    },
+    "name": "Maelor",
+    "title": "Torhauptmann",
+    "role": "Torhauptmann",
+    "gender": "männlich",
+    "status": "active",
+    "archived": false,
+    "fraktion": "Gestüt Caerthwyn",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+    "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+    "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/maelor.jpg",
+    "bio": "Maelor ist der Veteran unter den Wachen und der unangefochtene Boss der Torposten des Gestüts. Er ist ruhig, streng und von einer Pflichtauffassung, die aus anderen Zeiten stammt. Zeiten, in denen Nachlässigkeit Menschenleben kostete. Diese Zeiten haben ihn geprägt – und nie ganz losgelassen.\n\nEr spricht wenig, aber klar. Maelor ist keiner, der schreit. Wenn er die Stimme hebt, ist es ernst. Leichtsinn duldet er nicht, weder bei Fremden noch bei den eigenen Leuten. Ordnung ist für ihn keine Frage von Disziplin, sondern von Sicherheit.\n\nMaelor kennt jede Person auf dem Gestüt, jedes Tor, jede Abkürzung, jeden Weg, der genutzt werden könnte – oder missbraucht. Er merkt sofort, wenn etwas nicht stimmt: ein Blick zu viel, ein falsches Zögern, ein Schritt zur falschen Zeit. Schlaf findet er schlecht. Alte Gewohnheit aus Jahren, in denen Wachsamkeit über Leben und Tod entschied.\n\nAls Torhauptmann teilt er die Schichten ein, entscheidet, wer das Gestüt betreten darf, und übernimmt die Nachtwachen selbst, wenn er keinem anderen traut. Verantwortung gibt er weiter – aber nur, wenn sie getragen werden kann. Die Schlüssel bleiben nicht zufällig bei ihm.\n\nDie jüngeren Wächter respektieren Maelor. Sie haben ein bisschen Angst vor ihm, auch wenn sie es nicht zugeben würden. Und sie lernen von ihm – durch Beobachtung, nicht durch Belehrung. Er korrigiert knapp, manchmal hart, aber immer gerecht.\n\nMaelor ist der Mann, bei dem man unbewusst langsamer wird. Nicht, weil er droht, sondern weil seine Präsenz Grenzen zieht.\n\nSeine Wirkung lässt sich in einem Satz fassen:\n\n„Bis hierher – und keinen Schritt weiter.“\n\nUnd solange Maelor Dienst tut, bleibt das Gestüt ein Ort, den man nicht leichtfertig betritt – und nie unbemerkt verlässt.",
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Maelor",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Maelor"
+        },
+        {
+          "label": "Aufgabe",
+          "value": "Torhauptmann"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/maelor.jpg",
+        "biographyTitle": "Torhauptmann",
+        "biographyText": "<p>Maelor ist der Veteran unter den Wachen und der unangefochtene Boss der Torposten des Gestüts. Er ist ruhig, streng und von einer Pflichtauffassung, die aus anderen Zeiten stammt. Zeiten, in denen Nachlässigkeit Menschenleben kostete. Diese Zeiten haben ihn geprägt – und nie ganz losgelassen.</p><p>Er spricht wenig, aber klar. Maelor ist keiner, der schreit. Wenn er die Stimme hebt, ist es ernst. Leichtsinn duldet er nicht, weder bei Fremden noch bei den eigenen Leuten. Ordnung ist für ihn keine Frage von Disziplin, sondern von Sicherheit.</p><p>Maelor kennt jede Person auf dem Gestüt, jedes Tor, jede Abkürzung, jeden Weg, der genutzt werden könnte – oder missbraucht. Er merkt sofort, wenn etwas nicht stimmt: ein Blick zu viel, ein falsches Zögern, ein Schritt zur falschen Zeit. Schlaf findet er schlecht. Alte Gewohnheit aus Jahren, in denen Wachsamkeit über Leben und Tod entschied.</p><p>Als Torhauptmann teilt er die Schichten ein, entscheidet, wer das Gestüt betreten darf, und übernimmt die Nachtwachen selbst, wenn er keinem anderen traut. Verantwortung gibt er weiter – aber nur, wenn sie getragen werden kann. Die Schlüssel bleiben nicht zufällig bei ihm.</p><p>Die jüngeren Wächter respektieren Maelor. Sie haben ein bisschen Angst vor ihm, auch wenn sie es nicht zugeben würden. Und sie lernen von ihm – durch Beobachtung, nicht durch Belehrung. Er korrigiert knapp, manchmal hart, aber immer gerecht.</p><p>Maelor ist der Mann, bei dem man unbewusst langsamer wird. Nicht, weil er droht, sondern weil seine Präsenz Grenzen zieht.</p><p>Seine Wirkung lässt sich in einem Satz fassen:</p><p>„Bis hierher – und keinen Schritt weiter.“</p><p>Und solange Maelor Dienst tut, bleibt das Gestüt ein Ort, den man nicht leichtfertig betritt – und nie unbemerkt verlässt.</p>",
+        "documentsTitle": "Gestüt und Familie",
+        "documents": [
+          {
+            "title": "Gestüt Caerthwyn",
+            "text": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+            "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=gestuet-caerthwyn"
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z"
+  }
+}

@@ -155,6 +155,7 @@ function buildTradeCatalogItemRows(items = [], mode = 'module') {
           { value: 'unavailable', label: 'Nicht erhältlich (sichtbar, nicht im Warenregister)' },
           { value: 'planned', label: 'Freier Sortimentsplatz (nicht im Warenregister)' }
         ])}
+        ${buildTradeCatalogInput('Anzeigetext bei gesperrtem Direktkauf', 'unavailableLabel', item.unavailableLabel, index, mode)}
         ${buildTradeCatalogInput('Bild', 'image', item.image, index, mode, 'url')}
         ${buildTradeCatalogSelect('Bildformat', 'imageFormat', item.imageFormat, index, mode, [
           { value: 'landscape', label: 'Querformat' },
@@ -412,6 +413,7 @@ function collectTradeCatalogItems(block) {
     subtitle: getTrimmedFormValue(row, '.me-trade-item-subtitle'),
     category: getTrimmedFormValue(row, '.me-trade-item-category'),
     status: getTrimmedFormValue(row, '.me-trade-item-status'),
+    unavailableLabel: getTrimmedFormValue(row, '.me-trade-item-unavailableLabel'),
     image: getTrimmedFormValue(row, '.me-trade-item-image'),
     imageFormat: getTrimmedFormValue(row, '.me-trade-item-imageFormat'),
     imageFit: getTrimmedFormValue(row, '.me-trade-item-imageFit'),

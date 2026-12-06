@@ -5,6 +5,7 @@ import { renderCouncil, renderHouses } from './workbench-view.mjs';
 import { bindVacancyFinder } from './vacancy-search.mjs';
 import { bindPersonOfficeSearch } from './person-office-search.mjs';
 import { bindDraftTransfer, fillTransferChoices, transferChoices } from './draft-transfer-dialog.mjs';
+import { bindHouseSubordination } from './house-subordination-editor.mjs';
 import { ADDITIONAL_COUNCIL_AREAS, CAMRUISGE_AREAS, COURT_AREA, LEHENSWARTE_AREA, REGENCY_AREA } from '../../shared/cenyr-administration/office-icons.mjs';
 import { DEFAULT_COUNTY, officeDestination, prepareTerritorialHouses, territorialGroups } from './territorial-navigation.mjs';
 import { previewUrl } from './preview-url.mjs';
@@ -21,7 +22,10 @@ function mountWorkbench(root, roster, directory, areas) {
   const treeCandidates = new Map(roster.tree.map(candidate => [candidate.id, candidate]));
   const houses = new Map(prepareTerritorialHouses(roster.houses, directory).map(house => [house.id, { ...house, plans: buildOfficePlans(house) }]));
   const groups = new Map(territorialGroups(directory).map(county => [county.id, county]));
-  const state = createAssemblyState([...houses.values()], [...roster.free, ...directory.free], { storage: storageFor(window), treeCandidates, people });
+  const subordinationHouses = directory.subordinationHouses || [];
+  const state = createAssemblyState([...houses.values()], [...roster.free, ...directory.free], {
+    storage: storageFor(window), treeCandidates, people, subordinationHouses,
+  });
   const address = new URL(window.location.href);
   const firstHouse = county => houses.get(groups.get(county)?.scopes[0].id);
   let house = houses.get(officeDestination(address.searchParams).id) ?? firstHouse(address.searchParams.get('grafschaft'))
@@ -38,6 +42,9 @@ function mountWorkbench(root, roster, directory, areas) {
   const personFinder = role('office-search');
   const vacancies = bindVacancyFinder(finder, { houses: [...houses.values()], areas, state, people, counties: [...groups.values()] });
   const officeSearch = bindPersonOfficeSearch(personFinder, { people, state, areas });
+  const subordination = bindHouseSubordination(role('house-subordination'), role('house-subordination-editor'), {
+    houses: subordinationHouses, counties: groups, state, notify, onChange: updateDraftView,
+  });
   let returnToSearch;
 
   function notify(message) {
@@ -49,6 +56,7 @@ function mountWorkbench(root, roster, directory, areas) {
   function render() {
     chooser.querySelectorAll('button').forEach(button => { button.ariaPressed = String(button.dataset.house === house.id); });
     council.innerHTML = renderCouncil(house, areas, state.positions(house.id), people, state);
+    subordination.render(house.id);
     fillTransferChoices(draftScope, transferChoices(house));
     role('persistence').textContent = state.persisted()
       ? 'Entwürfe werden in diesem Browser gespeichert.'
@@ -176,7 +184,11 @@ function mountWorkbench(root, roster, directory, areas) {
         if (state.undo()) { updateDraftView(); notify('Letzte Änderung zurückgenommen.'); }
         break;
       case 'reset':
-        if (state.reset(house.id)) { updateDraftView(); notify(`${house.name} zeigt wieder den Quellenstand.`); }
+        try {
+          if (state.reset(house.id)) { updateDraftView(); notify(`${house.name} zeigt wieder den Quellenstand.`); }
+        } catch (error) {
+          notify(error.message);
+        }
         break;
     }
   });

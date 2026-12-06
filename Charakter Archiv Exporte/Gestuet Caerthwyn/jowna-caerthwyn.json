@@ -1,0 +1,118 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-05T00:00:00Z",
+  "assignedTab": "Gestüt Caerthwyn",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "preserveWorldPersonIdentity": true,
+  "character": {
+    "id": "person--haus-caerthwyn--jowna-caerthwyn",
+    "identity": {
+      "worldPersonId": "person--haus-caerthwyn--jowna-caerthwyn"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-caerthwyn--jowna-caerthwyn",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1722",
+      "death": "",
+      "houseId": "house-caerthwyn",
+      "houseName": "Haus Caerthwyn",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-caerthwyn",
+          "personId": "jowna-caerthwyn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-05T00:00:00Z",
+          "lastSyncedAt": "2026-12-05T00:00:00Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-caerthwyn&mode=view&person=jowna-caerthwyn",
+          "fingerprint": "{\"name\":\"Jowna Caerthwyn\",\"title\":\"\",\"birth\":\"1722\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-caerthwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caerthwyn/jowna-caerthwyn.jpg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"reece-caerthwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caerthwyn--reece-caerthwyn\",\"name\":\"Reece Caerthwyn\"},{\"personId\":\"brinley\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--brinley\",\"name\":\"Brinley\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "reece-caerthwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-caerthwyn--reece-caerthwyn",
+            "name": "Reece Caerthwyn"
+          },
+          {
+            "personId": "brinley",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--brinley",
+            "name": "Brinley"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "name": "Jowna Caerthwyn",
+    "title": "Pferdeausbilderin",
+    "role": "Pferdeausbilderin",
+    "gender": "weiblich",
+    "status": "active",
+    "archived": false,
+    "birth": "1722",
+    "fraktion": "Gestüt Caerthwyn",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+    "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+    "portrait": "/Stammbäume/assets/images/portraits/haus-caerthwyn/jowna-caerthwyn.jpg",
+    "bio": "Jowna Caerthwyn ist überall dort zu finden, wo Arbeit anfällt. Sie packt an, ohne zu fragen, ob es ihre Aufgabe ist, und bleibt selten lange an einem Ort. Tatkräftig, unkompliziert und direkt – Jowna denkt nicht viel darüber nach, ob etwas getan werden sollte. Sie tut es einfach.\n\nSie wirkt lebendig und energiegeladen, niemals geschniegelt oder zurückhaltend. Ihre roten Haare trägt sie meist zusammengebunden, doch einzelne Strähnen lösen sich schnell und fallen ihr ins Gesicht. Sommersprossen ziehen sich über Nase und Wangen, Zeichen von Sonne, Arbeit und Bewegung. Ihre Kleidung ist praktisch, erlaubt ihr aber auch Freiheit – ein Kleidungsstück mit Dekolleté stört sie ebenso wenig wie Schweiß auf der Haut. Für Jowna gehören Körperlichkeit und Arbeit zusammen.\n\nAls Pferdeausbilderin arbeitet sie mit Kraft, Gefühl und Instinkt. Sie lacht mit den Tieren, flucht, wenn etwas schiefgeht, und steht im nächsten Moment wieder im Staub. Jowna ist jemand, der lacht, schwitzt und arbeitet – oft gleichzeitig. Ihre Herzlichkeit ist nicht fein oder zurückhaltend, sondern offen und direkt. Wer ihr begegnet, weiß sofort, woran er ist.\n\nIm Vergleich zu ihrem Bruder Ioan ist Jowna lauter, bewegter, impulsiver. Wo er Ruhe ausstrahlt, bringt sie Schwung. Wo er trägt, treibt sie an. Gemeinsam bilden sie ein starkes Gespann auf dem Gestüt – und man merkt schnell, dass Jowna hier nicht nur hilft, sondern gehört.\n\nJowna ist keine Frau für Salons oder stille Räume. Ihr Platz ist dort, wo Leben ist: zwischen Pferden, Menschen und Arbeit. Und genau dort blüht sie auf.",
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Jowna Caerthwyn",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Jowna Caerthwyn"
+        },
+        {
+          "label": "Aufgabe",
+          "value": "Pferdeausbilderin"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn"
+        },
+        {
+          "label": "Beziehung",
+          "value": "Tochter von Reece"
+        },
+        {
+          "label": "Geburt",
+          "value": "1722"
+        }
+      ],
+      "biography": {
+        "portrait": "/Stammbäume/assets/images/portraits/haus-caerthwyn/jowna-caerthwyn.jpg",
+        "biographyTitle": "Pferdeausbilderin",
+        "biographyText": "<p>Jowna Caerthwyn ist überall dort zu finden, wo Arbeit anfällt. Sie packt an, ohne zu fragen, ob es ihre Aufgabe ist, und bleibt selten lange an einem Ort. Tatkräftig, unkompliziert und direkt – Jowna denkt nicht viel darüber nach, ob etwas getan werden sollte. Sie tut es einfach.</p><p>Sie wirkt lebendig und energiegeladen, niemals geschniegelt oder zurückhaltend. Ihre roten Haare trägt sie meist zusammengebunden, doch einzelne Strähnen lösen sich schnell und fallen ihr ins Gesicht. Sommersprossen ziehen sich über Nase und Wangen, Zeichen von Sonne, Arbeit und Bewegung. Ihre Kleidung ist praktisch, erlaubt ihr aber auch Freiheit – ein Kleidungsstück mit Dekolleté stört sie ebenso wenig wie Schweiß auf der Haut. Für Jowna gehören Körperlichkeit und Arbeit zusammen.</p><p>Als Pferdeausbilderin arbeitet sie mit Kraft, Gefühl und Instinkt. Sie lacht mit den Tieren, flucht, wenn etwas schiefgeht, und steht im nächsten Moment wieder im Staub. Jowna ist jemand, der lacht, schwitzt und arbeitet – oft gleichzeitig. Ihre Herzlichkeit ist nicht fein oder zurückhaltend, sondern offen und direkt. Wer ihr begegnet, weiß sofort, woran er ist.</p><p>Im Vergleich zu ihrem Bruder Ioan ist Jowna lauter, bewegter, impulsiver. Wo er Ruhe ausstrahlt, bringt sie Schwung. Wo er trägt, treibt sie an. Gemeinsam bilden sie ein starkes Gespann auf dem Gestüt – und man merkt schnell, dass Jowna hier nicht nur hilft, sondern gehört.</p><p>Jowna ist keine Frau für Salons oder stille Räume. Ihr Platz ist dort, wo Leben ist: zwischen Pferden, Menschen und Arbeit. Und genau dort blüht sie auf.</p>",
+        "documentsTitle": "Gestüt und Familie",
+        "documents": [
+          {
+            "title": "Gestüt Caerthwyn",
+            "text": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+            "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=gestuet-caerthwyn"
+          },
+          {
+            "title": "Stammbaum Caerthwyn",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-caerthwyn&mode=view&person=jowna-caerthwyn"
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z"
+  }
+}

@@ -238,13 +238,15 @@ export function resolveRegisteredFamilyUpgrade(registeredInput, localInput) {
   const mergedView = mergeRegisteredManagedFields(
     registered.view,
     local.view,
-    metadataFieldsForUpgrade(registered, localRevision, 'registryManagedViewFields', applyManagedEntityFields)
+    metadataFieldsForUpgrade(registered, localRevision, 'registryManagedViewFields', applyManagedEntityFields),
+    registered.extensions?.registryManagedViewFieldPreviousValues
   );
   const managedLineageFields = metadataFieldsForUpgrade(registered, localRevision, 'registryManagedLineageFields', applyManagedEntityFields);
   const mergedLineage = mergeRegisteredManagedFields(
     registered.lineage,
     local.lineage,
-    managedLineageFields
+    managedLineageFields,
+    registered.extensions?.registryManagedLineageFieldPreviousValues
   );
   const mergedExtensions = mergeRegisteredManagedFields(
     registered.extensions,
@@ -262,9 +264,11 @@ export function resolveRegisteredFamilyUpgrade(registeredInput, localInput) {
     'registryManagedHouseProfileFieldRevisions',
     'registryManagedLineageFields',
     'registryManagedLineageFieldRevisions',
+    'registryManagedLineageFieldPreviousValues',
     'registryManagedRecordFields',
     'registryManagedViewFields',
-    'registryManagedViewFieldRevisions'
+    'registryManagedViewFieldRevisions',
+    'registryManagedViewFieldPreviousValues'
   ].flatMap(extensionKey => {
     const fieldNames = registered.extensions?.[extensionKey];
     if (extensionKey === 'registryManagedEntitySourceRevision') {

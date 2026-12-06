@@ -1,0 +1,127 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-05T00:00:00Z",
+  "assignedTab": "Gestüt Caerthwyn",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "preserveWorldPersonIdentity": true,
+  "character": {
+    "id": "person--family-tree--brinley",
+    "identity": {
+      "worldPersonId": "person--family-tree--brinley"
+    },
+    "genealogy": {
+      "worldPersonId": "person--family-tree--brinley",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1703",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "married",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-caerthwyn",
+          "personId": "brinley",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-05T00:00:00Z",
+          "lastSyncedAt": "2026-12-05T00:00:00Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-caerthwyn&mode=view&person=brinley",
+          "fingerprint": "{\"name\":\"Brinley\",\"title\":\"\",\"birth\":\"1703\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caerthwyn/brinley.jpg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"reece-caerthwyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caerthwyn--reece-caerthwyn\",\"name\":\"Reece Caerthwyn\"}],\"children\":[{\"personId\":\"ioan-caerthwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caerthwyn--ioan-caerthwyn\",\"name\":\"Ioan Caerthwyn\"},{\"personId\":\"jowna-caerthwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caerthwyn--jowna-caerthwyn\",\"name\":\"Jowna Caerthwyn\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [],
+        "partners": [
+          {
+            "personId": "reece-caerthwyn",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-caerthwyn--reece-caerthwyn",
+            "name": "Reece Caerthwyn"
+          }
+        ],
+        "children": [
+          {
+            "personId": "ioan-caerthwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-caerthwyn--ioan-caerthwyn",
+            "name": "Ioan Caerthwyn"
+          },
+          {
+            "personId": "jowna-caerthwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-caerthwyn--jowna-caerthwyn",
+            "name": "Jowna Caerthwyn"
+          }
+        ]
+      }
+    },
+    "name": "Brinley",
+    "title": "Offizielle Wirtin",
+    "role": "Offizielle Wirtin",
+    "gender": "weiblich",
+    "status": "active",
+    "archived": false,
+    "birth": "1703",
+    "fraktion": "Gestüt Caerthwyn",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+    "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+    "portrait": "/Stammbäume/assets/images/portraits/haus-caerthwyn/brinley.jpg",
+    "bio": "Brinley Caerthwyn ist offiziell die Wirtin des Gasthauses der Familie, doch diese Rolle erfüllt sie nur dem Namen nach. Die eigentliche Arbeit überlässt sie anderen. Nicht aus Bosheit oder Faulheit, sondern weil ihr diese Welt fremd geblieben ist. Das Gestüt, der Lärm, der Schmutz, die körperliche Arbeit – all das fühlt sich für sie nicht wie ein Ort an, an dem sie hingehört.\n\nSie stammt aus einem gebildeten, städtischen und kultivierten Umfeld. Ordnung, Gespräche, Struktur und gesellschaftliche Formen waren ihr vertraut. Als sie Reece heiratete, hoffte sie, einen Caerthwyn aus Abergwint zu ehelichen – einen Mann mit Nähe zur Stadt, zu Verwaltung, zu einem Leben, das ihren Erwartungen entsprach. Diese Erwartungen haben sich nicht erfüllt.\n\nBrinley lebt nun an einem Ort, der ihr fremd geblieben ist. Sie fühlt sich unterfordert, oft fehlplatziert, manchmal sogar herabgesetzt – nicht, weil man sie schlecht behandelt, sondern weil sie sich selbst in dieser Rolle nicht wiederfindet. Wichtig ist dabei: Brinley ist nicht falsch. Sie ist am falschen Ort.\n\nIm Auftreten ist sie attraktiv, gepflegt und kontrolliert. Sie arbeitet nicht gern körperlich und nimmt nur selten aktiv am Alltag des Gestüts teil. Ihre Art ist eher distanziert, kühl, dabei stets höflich und korrekt. Ihr Lächeln zeigt sie selten – und wenn, dann eher gesellschaftlich als herzlich. Man spürt, dass sie sich nicht als Teil der Arbeit versteht, sondern als jemand, der für ein anderes Leben vorgesehen war.\n\nBrinley ist keine Gegenspielerin, keine Antagonistin. Sie ist eine Frau, deren Hoffnungen sich nicht erfüllt haben, und die nun versucht, mit Würde in einem Leben zu bestehen, das nie das ihre werden sollte. In ihrer Enttäuschung liegt keine Bitterkeit – nur eine leise, beständige Traurigkeit.\n\nUnd genau darin liegt ihre Tragik.",
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Brinley",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Brinley"
+        },
+        {
+          "label": "Aufgabe",
+          "value": "Offizielle Wirtin"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn"
+        },
+        {
+          "label": "Beziehung",
+          "value": "Ehefrau von Reece"
+        },
+        {
+          "label": "Geburt",
+          "value": "1703"
+        }
+      ],
+      "biography": {
+        "portrait": "/Stammbäume/assets/images/portraits/haus-caerthwyn/brinley.jpg",
+        "biographyTitle": "Offizielle Wirtin",
+        "biographyText": "<p>Brinley Caerthwyn ist offiziell die Wirtin des Gasthauses der Familie, doch diese Rolle erfüllt sie nur dem Namen nach. Die eigentliche Arbeit überlässt sie anderen. Nicht aus Bosheit oder Faulheit, sondern weil ihr diese Welt fremd geblieben ist. Das Gestüt, der Lärm, der Schmutz, die körperliche Arbeit – all das fühlt sich für sie nicht wie ein Ort an, an dem sie hingehört.</p><p>Sie stammt aus einem gebildeten, städtischen und kultivierten Umfeld. Ordnung, Gespräche, Struktur und gesellschaftliche Formen waren ihr vertraut. Als sie Reece heiratete, hoffte sie, einen Caerthwyn aus Abergwint zu ehelichen – einen Mann mit Nähe zur Stadt, zu Verwaltung, zu einem Leben, das ihren Erwartungen entsprach. Diese Erwartungen haben sich nicht erfüllt.</p><p>Brinley lebt nun an einem Ort, der ihr fremd geblieben ist. Sie fühlt sich unterfordert, oft fehlplatziert, manchmal sogar herabgesetzt – nicht, weil man sie schlecht behandelt, sondern weil sie sich selbst in dieser Rolle nicht wiederfindet. Wichtig ist dabei: Brinley ist nicht falsch. Sie ist am falschen Ort.</p><p>Im Auftreten ist sie attraktiv, gepflegt und kontrolliert. Sie arbeitet nicht gern körperlich und nimmt nur selten aktiv am Alltag des Gestüts teil. Ihre Art ist eher distanziert, kühl, dabei stets höflich und korrekt. Ihr Lächeln zeigt sie selten – und wenn, dann eher gesellschaftlich als herzlich. Man spürt, dass sie sich nicht als Teil der Arbeit versteht, sondern als jemand, der für ein anderes Leben vorgesehen war.</p><p>Brinley ist keine Gegenspielerin, keine Antagonistin. Sie ist eine Frau, deren Hoffnungen sich nicht erfüllt haben, und die nun versucht, mit Würde in einem Leben zu bestehen, das nie das ihre werden sollte. In ihrer Enttäuschung liegt keine Bitterkeit – nur eine leise, beständige Traurigkeit.</p><p>Und genau darin liegt ihre Tragik.</p>",
+        "documentsTitle": "Gestüt und Familie",
+        "documents": [
+          {
+            "title": "Gestüt Caerthwyn",
+            "text": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+            "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=gestuet-caerthwyn"
+          },
+          {
+            "title": "Stammbaum Caerthwyn",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-caerthwyn&mode=view&person=brinley"
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z"
+  }
+}

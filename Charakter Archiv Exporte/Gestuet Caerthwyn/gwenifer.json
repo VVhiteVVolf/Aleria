@@ -1,0 +1,68 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-05T00:00:00Z",
+  "assignedTab": "Gestüt Caerthwyn",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "preserveWorldPersonIdentity": true,
+  "character": {
+    "id": "caerthwyn-gwenifer",
+    "identity": {
+      "worldPersonId": "caerthwyn-gwenifer"
+    },
+    "genealogy": {
+      "worldPersonId": "caerthwyn-gwenifer",
+      "sex": "female",
+      "sources": []
+    },
+    "name": "Gwenifer",
+    "title": "Pferdeausbilderin",
+    "role": "Pferdeausbilderin",
+    "gender": "weiblich",
+    "status": "active",
+    "archived": false,
+    "fraktion": "Gestüt Caerthwyn",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+    "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+    "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/gwenifer.jpg",
+    "bio": "Gwenifer ist die Frau von Cadog und eine der stillen Autoritäten des Gestüts der Caerthwyn. Sie ist Ausbilderin für junge, schwierige und sensible Pferde – für jene Tiere, die scheu sind, schlechte Erfahrungen gemacht haben oder die „niemand sonst richtig lesen kann“. Wo andere ungeduldig werden, beginnt ihre Arbeit erst.\n\nSie ist keine Abrichterin. Sie arbeitet mit Ruhe, Geduld und einem feinen Gespür für das Wesen eines Tieres. Gwenifer glaubt nicht an Zwang oder Lautstärke. Sie hört zu, beobachtet und wartet ab. Ihre Überzeugung ist schlicht und unumstößlich: „Ein Pferd lügt nicht. Du musst nur zuhören.“\n\nIhr Charakter ist ruhig und konzentriert. Gwenifer spricht wenig, aber immer klar. Sie ist streng, doch niemals hart. Hektik und Geschrei duldet sie nicht – weder bei Menschen noch bei Tieren. Stolz, der einem Pferd schadet, ist ihr fremd. Wenn sie sagt: „Das Pferd ist noch nicht so weit.“, dann wird nicht diskutiert.\n\nIm Gestüt erklärt Gwenifer mehr, als viele ahnen: warum die Pferde der Caerthwyn als zuverlässig gelten, warum sie ruhig bleiben, wo andere nervös werden, und warum selbst schwierige Tiere schließlich Vertrauen fassen. Ihre Arbeit verleiht dem Gestüt handwerkliche Exzellenz und verankert eine Form von Kompetenz, die weder laut noch demonstrativ ist – sondern wirksam.\n\nSath schätzt ihr Urteil und tauscht sich mit ihr auf Augenhöhe aus. Reece hört auf sie, wenn es um Pferde geht, ohne Zögern. Mair hängt oft wortlos in ihrer Nähe, beobachtend, lernend, mehr aufnehmend, als sie je zugibt. Die Stallburschen respektieren Gwenifer – und fürchten sie ein wenig. Nicht, weil sie streng wäre, sondern weil sie nichts übersieht.\n\nMit Cadog verbindet sie eine ruhige, eingespielte Ehe. Worte sind selten nötig. Beide wissen, was der andere tut, und warum es getan werden muss. Auch der Veteran vertraut Gwenifer, besonders wenn es um Transportpferde oder heikle Tiere geht.\n\nGwenifer sucht keine Anerkennung. Doch ohne sie wäre das Gestüt nicht das, was es ist. Ihre Autorität ist leise, ihre Wirkung nachhaltig. Und wer einmal gesehen hat, wie ein verängstigtes Pferd unter ihrer Hand ruhig wird, versteht, warum man ihr Urteil nicht in Frage stellt.",
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Gwenifer",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Gwenifer"
+        },
+        {
+          "label": "Aufgabe",
+          "value": "Pferdeausbilderin"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn"
+        },
+        {
+          "label": "Beziehung",
+          "value": "Ehefrau von Cadog"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/gwenifer.jpg",
+        "biographyTitle": "Pferdeausbilderin",
+        "biographyText": "<p>Gwenifer ist die Frau von Cadog und eine der stillen Autoritäten des Gestüts der Caerthwyn. Sie ist Ausbilderin für junge, schwierige und sensible Pferde – für jene Tiere, die scheu sind, schlechte Erfahrungen gemacht haben oder die „niemand sonst richtig lesen kann“. Wo andere ungeduldig werden, beginnt ihre Arbeit erst.</p><p>Sie ist keine Abrichterin. Sie arbeitet mit Ruhe, Geduld und einem feinen Gespür für das Wesen eines Tieres. Gwenifer glaubt nicht an Zwang oder Lautstärke. Sie hört zu, beobachtet und wartet ab. Ihre Überzeugung ist schlicht und unumstößlich: „Ein Pferd lügt nicht. Du musst nur zuhören.“</p><p>Ihr Charakter ist ruhig und konzentriert. Gwenifer spricht wenig, aber immer klar. Sie ist streng, doch niemals hart. Hektik und Geschrei duldet sie nicht – weder bei Menschen noch bei Tieren. Stolz, der einem Pferd schadet, ist ihr fremd. Wenn sie sagt: „Das Pferd ist noch nicht so weit.“, dann wird nicht diskutiert.</p><p>Im Gestüt erklärt Gwenifer mehr, als viele ahnen: warum die Pferde der Caerthwyn als zuverlässig gelten, warum sie ruhig bleiben, wo andere nervös werden, und warum selbst schwierige Tiere schließlich Vertrauen fassen. Ihre Arbeit verleiht dem Gestüt handwerkliche Exzellenz und verankert eine Form von Kompetenz, die weder laut noch demonstrativ ist – sondern wirksam.</p><p>Sath schätzt ihr Urteil und tauscht sich mit ihr auf Augenhöhe aus. Reece hört auf sie, wenn es um Pferde geht, ohne Zögern. Mair hängt oft wortlos in ihrer Nähe, beobachtend, lernend, mehr aufnehmend, als sie je zugibt. Die Stallburschen respektieren Gwenifer – und fürchten sie ein wenig. Nicht, weil sie streng wäre, sondern weil sie nichts übersieht.</p><p>Mit Cadog verbindet sie eine ruhige, eingespielte Ehe. Worte sind selten nötig. Beide wissen, was der andere tut, und warum es getan werden muss. Auch der Veteran vertraut Gwenifer, besonders wenn es um Transportpferde oder heikle Tiere geht.</p><p>Gwenifer sucht keine Anerkennung. Doch ohne sie wäre das Gestüt nicht das, was es ist. Ihre Autorität ist leise, ihre Wirkung nachhaltig. Und wer einmal gesehen hat, wie ein verängstigtes Pferd unter ihrer Hand ruhig wird, versteht, warum man ihr Urteil nicht in Frage stellt.</p>",
+        "documentsTitle": "Gestüt und Familie",
+        "documents": [
+          {
+            "title": "Gestüt Caerthwyn",
+            "text": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+            "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=gestuet-caerthwyn"
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z"
+  }
+}

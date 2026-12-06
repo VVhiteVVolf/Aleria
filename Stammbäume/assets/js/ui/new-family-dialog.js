@@ -39,7 +39,7 @@ export function createNewFamilyDialog(documentRef = document) {
     form.elements.namedItem('emblem').value = PORTRAIT_PLACEHOLDERS.crest;
     form.elements.namedItem('nextStep').value = 'guided';
     dialog.showModal();
-    titleInput.focus();
+    rankSelect.focus();
   }
 
   function read() {
@@ -68,6 +68,12 @@ export function createNewFamilyDialog(documentRef = document) {
     };
   }
 
+  function readEmptyFamilyPlacement() {
+    const placement = placementFields.read({ validate: false });
+    const hasPlacement = placement.unclassified || placement.folderPath.some(Boolean) || placement.folderIcons.some(Boolean);
+    return hasPlacement ? placementFields.read() : { rankId: placement.rankId };
+  }
+
   titleInput.addEventListener('input', () => {
     if (!idWasEdited) {
       idInput.value = normalizeFamilyId(titleInput.value);
@@ -80,5 +86,5 @@ export function createNewFamilyDialog(documentRef = document) {
     showIdError();
   });
 
-  return Object.freeze({ dialog, form, open, close: () => dialog.close(), read, showIdError });
+  return Object.freeze({ dialog, form, open, close: () => dialog.close(), read, readEmptyFamilyPlacement, showIdError });
 }

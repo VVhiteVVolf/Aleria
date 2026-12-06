@@ -1,0 +1,213 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--caerthwyn-rhydderch",
+  "slug": "rhydderch",
+  "identity": {
+    "name": "Rhydderch",
+    "aliases": [],
+    "worldPersonId": "caerthwyn-rhydderch"
+  },
+  "classification": {
+    "primary": {
+      "kind": "place",
+      "id": "gestut-caerthwyn",
+      "label": "Gestüt Caerthwyn",
+      "source": "archive-tab"
+    },
+    "familyStatus": "pending",
+    "families": [],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gestut-caerthwyn",
+        "label": "Gestüt Caerthwyn",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gestüt Caerthwyn"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "caerthwyn-rhydderch",
+      "documentIds": [
+        "caerthwyn-rhydderch"
+      ],
+      "documents": [
+        {
+          "documentId": "caerthwyn-rhydderch",
+          "createdAt": "2026-12-05T00:00:00Z",
+          "updatedAt": "2026-12-05T00:00:00Z"
+        }
+      ]
+    },
+    "familyTree": [],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Gestuet Caerthwyn/rhydderch.json",
+    "sourceExportedAt": "2026-12-05T00:00:00Z",
+    "sourceUpdatedAt": "2026-12-05T00:00:00Z",
+    "sourceDocumentIds": [
+      "caerthwyn-rhydderch"
+    ],
+    "contentHash": "d7e621ce079a092bc4dcd0ed7a42ffe31dbbe28174078df17f01e6a0344c8396"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "gestuet-caerthwyn"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "caerthwyn-rhydderch",
+        "identity": {
+          "worldPersonId": "caerthwyn-rhydderch"
+        },
+        "genealogy": {
+          "worldPersonId": "caerthwyn-rhydderch",
+          "sex": "male",
+          "sources": []
+        },
+        "name": "Rhydderch",
+        "title": "Wachmann",
+        "role": "Wachmann",
+        "gender": "männlich",
+        "status": "active",
+        "archived": false,
+        "age": 24,
+        "fraktion": "Gestüt Caerthwyn",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+        "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+        "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/rhydderch.jpg",
+        "bio": "Rhydderch, meist nur Rhyd genannt, ist vierundzwanzig Jahre alt und kam nicht aus der Wache zum Gestüt, sondern von der Straße. Früher war er Fuhrknecht und Botenreiter, hat Waren, Nachrichten und Menschen über viele Wege gebracht und dabei mehr gesehen, als ihm lieb ist. Er kennt Gesichter, Stimmen und Stimmungen – und weiß, dass nicht jede Gefahr laut daherkommt.\n\nRhyd ist entspannt im Auftreten, aufmerksam im Inneren und von natürlicher Diplomatie. Er redet gern, aber nie gedankenlos. Sein Blick ist offen, doch wachsam. Er merkt sofort, wenn etwas nicht stimmt: ein falscher Ton, ein nervöser Blick, ein Besucher, der zu viel fragt oder zu wenig sagt. Wo andere misstrauisch werden, bleibt Rhyd freundlich – und genau das macht ihn gefährlich für diejenigen, die etwas verbergen wollen.\n\nHändler mögen ihn. Arbeiter vertrauen ihm. Er kennt Namen, Gesichter und kleine Geschichten, und er vergisst sie nicht. Gerade deshalb setzt Maelor ihn bewusst ein, wenn Besucher kommen. Rhyd ist das freundliche Gesicht der Wache – aber nie das naive.\n\nIm Dienst arbeitet er leise und reibungslos. Er regelt Dinge, bevor sie zu Problemen werden, und klärt Missverständnisse, bevor sie eskalieren. Er braucht keine Autoritätshaltung, um ernst genommen zu werden. Seine Stärke liegt im Umgang mit Menschen, nicht im Drohen.\n\nMaelor zieht die Grenze. Brychan hält sie. Rhyd sorgt dafür, dass man sie versteht.\n\nSeine Wirkung lässt sich schlicht zusammenfassen: „Wenn Rhyd da ist, läuft alles leise und reibungslos.“\n\nUnd oft merkt man erst im Nachhinein, wie viel er verhindert hat, ohne dass es jemand bemerkt hätte.",
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Rhydderch",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Rhydderch"
+            },
+            {
+              "label": "Aufgabe",
+              "value": "Wachmann"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn"
+            },
+            {
+              "label": "Alter",
+              "value": "24 Jahre"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/rhydderch.jpg",
+            "biographyTitle": "Wachmann",
+            "biographyText": "<p>Rhydderch, meist nur Rhyd genannt, ist vierundzwanzig Jahre alt und kam nicht aus der Wache zum Gestüt, sondern von der Straße. Früher war er Fuhrknecht und Botenreiter, hat Waren, Nachrichten und Menschen über viele Wege gebracht und dabei mehr gesehen, als ihm lieb ist. Er kennt Gesichter, Stimmen und Stimmungen – und weiß, dass nicht jede Gefahr laut daherkommt.</p><p>Rhyd ist entspannt im Auftreten, aufmerksam im Inneren und von natürlicher Diplomatie. Er redet gern, aber nie gedankenlos. Sein Blick ist offen, doch wachsam. Er merkt sofort, wenn etwas nicht stimmt: ein falscher Ton, ein nervöser Blick, ein Besucher, der zu viel fragt oder zu wenig sagt. Wo andere misstrauisch werden, bleibt Rhyd freundlich – und genau das macht ihn gefährlich für diejenigen, die etwas verbergen wollen.</p><p>Händler mögen ihn. Arbeiter vertrauen ihm. Er kennt Namen, Gesichter und kleine Geschichten, und er vergisst sie nicht. Gerade deshalb setzt Maelor ihn bewusst ein, wenn Besucher kommen. Rhyd ist das freundliche Gesicht der Wache – aber nie das naive.</p><p>Im Dienst arbeitet er leise und reibungslos. Er regelt Dinge, bevor sie zu Problemen werden, und klärt Missverständnisse, bevor sie eskalieren. Er braucht keine Autoritätshaltung, um ernst genommen zu werden. Seine Stärke liegt im Umgang mit Menschen, nicht im Drohen.</p><p>Maelor zieht die Grenze. Brychan hält sie. Rhyd sorgt dafür, dass man sie versteht.</p><p>Seine Wirkung lässt sich schlicht zusammenfassen: „Wenn Rhyd da ist, läuft alles leise und reibungslos.“</p><p>Und oft merkt man erst im Nachhinein, wie viel er verhindert hat, ohne dass es jemand bemerkt hätte.</p>",
+            "documentsTitle": "Gestüt und Familie",
+            "documents": [
+              {
+                "title": "Gestüt Caerthwyn",
+                "text": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+                "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=gestuet-caerthwyn"
+              }
+            ]
+          }
+        },
+        "createdAt": "2026-12-05T00:00:00Z",
+        "updatedAt": "2026-12-05T00:00:00Z"
+      }
+    ]
+  },
+  "character": {
+    "id": "caerthwyn-rhydderch",
+    "identity": {
+      "worldPersonId": "caerthwyn-rhydderch"
+    },
+    "genealogy": {
+      "worldPersonId": "caerthwyn-rhydderch",
+      "sex": "male",
+      "sources": [],
+      "status": "",
+      "birth": "",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "",
+      "portraitPlaceholder": "",
+      "tags": [],
+      "relationships": {
+        "parents": [],
+        "partners": [],
+        "children": []
+      }
+    },
+    "name": "Rhydderch",
+    "title": "Wachmann",
+    "role": "Wachmann",
+    "gender": "männlich",
+    "status": "active",
+    "archived": false,
+    "age": 24,
+    "fraktion": "Gestüt Caerthwyn",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+    "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+    "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/rhydderch.jpg",
+    "bio": "Rhydderch, meist nur Rhyd genannt, ist vierundzwanzig Jahre alt und kam nicht aus der Wache zum Gestüt, sondern von der Straße. Früher war er Fuhrknecht und Botenreiter, hat Waren, Nachrichten und Menschen über viele Wege gebracht und dabei mehr gesehen, als ihm lieb ist. Er kennt Gesichter, Stimmen und Stimmungen – und weiß, dass nicht jede Gefahr laut daherkommt.\n\nRhyd ist entspannt im Auftreten, aufmerksam im Inneren und von natürlicher Diplomatie. Er redet gern, aber nie gedankenlos. Sein Blick ist offen, doch wachsam. Er merkt sofort, wenn etwas nicht stimmt: ein falscher Ton, ein nervöser Blick, ein Besucher, der zu viel fragt oder zu wenig sagt. Wo andere misstrauisch werden, bleibt Rhyd freundlich – und genau das macht ihn gefährlich für diejenigen, die etwas verbergen wollen.\n\nHändler mögen ihn. Arbeiter vertrauen ihm. Er kennt Namen, Gesichter und kleine Geschichten, und er vergisst sie nicht. Gerade deshalb setzt Maelor ihn bewusst ein, wenn Besucher kommen. Rhyd ist das freundliche Gesicht der Wache – aber nie das naive.\n\nIm Dienst arbeitet er leise und reibungslos. Er regelt Dinge, bevor sie zu Problemen werden, und klärt Missverständnisse, bevor sie eskalieren. Er braucht keine Autoritätshaltung, um ernst genommen zu werden. Seine Stärke liegt im Umgang mit Menschen, nicht im Drohen.\n\nMaelor zieht die Grenze. Brychan hält sie. Rhyd sorgt dafür, dass man sie versteht.\n\nSeine Wirkung lässt sich schlicht zusammenfassen: „Wenn Rhyd da ist, läuft alles leise und reibungslos.“\n\nUnd oft merkt man erst im Nachhinein, wie viel er verhindert hat, ohne dass es jemand bemerkt hätte.",
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Rhydderch",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Rhydderch"
+        },
+        {
+          "label": "Aufgabe",
+          "value": "Wachmann"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn"
+        },
+        {
+          "label": "Alter",
+          "value": "24 Jahre"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/rhydderch.jpg",
+        "biographyTitle": "Wachmann",
+        "biographyText": "<p>Rhydderch, meist nur Rhyd genannt, ist vierundzwanzig Jahre alt und kam nicht aus der Wache zum Gestüt, sondern von der Straße. Früher war er Fuhrknecht und Botenreiter, hat Waren, Nachrichten und Menschen über viele Wege gebracht und dabei mehr gesehen, als ihm lieb ist. Er kennt Gesichter, Stimmen und Stimmungen – und weiß, dass nicht jede Gefahr laut daherkommt.</p><p>Rhyd ist entspannt im Auftreten, aufmerksam im Inneren und von natürlicher Diplomatie. Er redet gern, aber nie gedankenlos. Sein Blick ist offen, doch wachsam. Er merkt sofort, wenn etwas nicht stimmt: ein falscher Ton, ein nervöser Blick, ein Besucher, der zu viel fragt oder zu wenig sagt. Wo andere misstrauisch werden, bleibt Rhyd freundlich – und genau das macht ihn gefährlich für diejenigen, die etwas verbergen wollen.</p><p>Händler mögen ihn. Arbeiter vertrauen ihm. Er kennt Namen, Gesichter und kleine Geschichten, und er vergisst sie nicht. Gerade deshalb setzt Maelor ihn bewusst ein, wenn Besucher kommen. Rhyd ist das freundliche Gesicht der Wache – aber nie das naive.</p><p>Im Dienst arbeitet er leise und reibungslos. Er regelt Dinge, bevor sie zu Problemen werden, und klärt Missverständnisse, bevor sie eskalieren. Er braucht keine Autoritätshaltung, um ernst genommen zu werden. Seine Stärke liegt im Umgang mit Menschen, nicht im Drohen.</p><p>Maelor zieht die Grenze. Brychan hält sie. Rhyd sorgt dafür, dass man sie versteht.</p><p>Seine Wirkung lässt sich schlicht zusammenfassen: „Wenn Rhyd da ist, läuft alles leise und reibungslos.“</p><p>Und oft merkt man erst im Nachhinein, wie viel er verhindert hat, ohne dass es jemand bemerkt hätte.</p>",
+        "documentsTitle": "Gestüt und Familie",
+        "documents": [
+          {
+            "title": "Gestüt Caerthwyn",
+            "text": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+            "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=gestuet-caerthwyn"
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z",
+    "aliases": []
+  }
+}

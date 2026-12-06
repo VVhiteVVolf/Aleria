@@ -17952,5 +17952,1747 @@
       "relationship": "unknown",
       "href": ""
     }
+  ],
+  "subordinationHouses": [
+    {
+      "id": "haus-brathaireann",
+      "name": "Clan Brathaireann",
+      "countyId": "graue-weite"
+    },
+    {
+      "id": "haus-cruithenaech",
+      "name": "Clan Cruithenaech",
+      "countyId": "aehrental"
+    },
+    {
+      "id": "haus-dornach",
+      "name": "Clan Dornach",
+      "countyId": "graue-weite"
+    },
+    {
+      "id": "haus-tonnmharra",
+      "name": "Clan Tonnmharra",
+      "countyId": "graue-weite"
+    },
+    {
+      "id": "haus-fhaire",
+      "name": "Clan Ua Fhàire",
+      "countyId": "weidebucht"
+    },
+    {
+      "id": "haus-ua-fionnghal",
+      "name": "Clan Ua Fíonnghal",
+      "countyId": "tal-der-milane",
+      "liegeId": "haus-gormard"
+    },
+    {
+      "id": "haus-gormard",
+      "name": "Clan Ui Gormárd",
+      "countyId": "tal-der-milane"
+    },
+    {
+      "id": "haus-trisceil",
+      "name": "Clan Ui Trisceil",
+      "countyId": "weidebucht"
+    },
+    {
+      "id": "haus-warthog",
+      "name": "Clan Warthog",
+      "countyId": "aehrental"
+    },
+    {
+      "id": "haus-afelwyn",
+      "name": "Familie Afelwyn",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-gafyr"
+    },
+    {
+      "id": "haus-aurdden",
+      "name": "Familie Aurdden",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-loer"
+    },
+    {
+      "id": "haus-blevis",
+      "name": "Familie Blevis",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-wyrm"
+    },
+    {
+      "id": "haus-brogar",
+      "name": "Familie Brogar",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-wyrm"
+    },
+    {
+      "id": "haus-caeffyn",
+      "name": "Familie Caeffyn",
+      "countyId": "celtigerns-wacht"
+    },
+    {
+      "id": "haus-caehelyg",
+      "name": "Familie Caehelyg",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-caws",
+      "name": "Familie Caws",
+      "countyId": "celtigerns-wacht"
+    },
+    {
+      "id": "haus-celynfor",
+      "name": "Familie Celynfor",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-creithiog",
+      "name": "Familie Creithiog",
+      "countyId": "vortigerns-ruh",
+      "liegeId": "haus-penderyn"
+    },
+    {
+      "id": "haus-crewe",
+      "name": "Familie Crewe",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-wyrm"
+    },
+    {
+      "id": "haus-cyffiniau",
+      "name": "Familie Cyffiniau",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-fearnan",
+      "name": "Familie Fearnan",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-glyn",
+      "name": "Familie Glyn",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-wyrm"
+    },
+    {
+      "id": "glynmor",
+      "name": "Familie Glynmor",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-gofal",
+      "name": "Familie Gofal",
+      "countyId": "celtigerns-wacht"
+    },
+    {
+      "id": "haus-gwerfil",
+      "name": "Familie Gwerfil",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-gafyr"
+    },
+    {
+      "id": "haus-gwernant",
+      "name": "Familie Gwernant",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "gwniwr",
+      "name": "Familie Gwniwr",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-halenrhyd",
+      "name": "Familie Halenrhyd",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-wyrm"
+    },
+    {
+      "id": "haus-hwylbren",
+      "name": "Familie Hwylbren",
+      "countyId": "celtigerns-wacht"
+    },
+    {
+      "id": "haus-hyfryd",
+      "name": "Familie Hyfryd",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-jernigan",
+      "name": "Familie Jernigan",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-wyrm"
+    },
+    {
+      "id": "haus-maesren",
+      "name": "Familie Maesren",
+      "countyId": "celtigerns-wacht"
+    },
+    {
+      "id": "melog",
+      "name": "Familie Melog",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-melyn",
+      "name": "Familie Melyn",
+      "countyId": "celtigerns-wacht"
+    },
+    {
+      "id": "haus-mur",
+      "name": "Familie Mur",
+      "countyId": "celtigerns-wacht"
+    },
+    {
+      "id": "haus-penwaig",
+      "name": "Familie Penwaig",
+      "countyId": "celtigerns-wacht"
+    },
+    {
+      "id": "perllan",
+      "name": "Familie Perllan",
+      "countyId": "celtigerns-wacht"
+    },
+    {
+      "id": "pert",
+      "name": "Familie Pert",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-ruddgraen",
+      "name": "Familie Ruddgraen",
+      "countyId": "celtigerns-wacht"
+    },
+    {
+      "id": "haus-selfaen",
+      "name": "Familie Sêlfaen",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-eneiniog"
+    },
+    {
+      "id": "haus-swynol",
+      "name": "Familie Swynol",
+      "countyId": "vortigerns-ruh",
+      "liegeId": "haus-penderyn"
+    },
+    {
+      "id": "haus-talfryn",
+      "name": "Familie Talfryn",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-wyrm"
+    },
+    {
+      "id": "haus-tarw",
+      "name": "Familie Tarw",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-wyrm"
+    },
+    {
+      "id": "haus-torvik",
+      "name": "Familie Torvik",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-twyllod",
+      "name": "Familie Twyllod",
+      "countyId": "celtigerns-wacht"
+    },
+    {
+      "id": "haus-tynged",
+      "name": "Familie Tynged",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-wyrm"
+    },
+    {
+      "id": "haus-aderyn",
+      "name": "Haus Aderyn O'Penbryn",
+      "countyId": "tal-der-milane",
+      "liegeId": "haus-pendrag"
+    },
+    {
+      "id": "haus-aelgorn",
+      "name": "Haus Aelgorn",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-aelmor",
+      "name": "Haus Aelmor",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-saethwyr"
+    },
+    {
+      "id": "haus-aelryn",
+      "name": "Haus Aelryn",
+      "countyId": "sonnenkueste",
+      "liegeId": "haus-morforwyn"
+    },
+    {
+      "id": "haus-almarch",
+      "name": "Haus Almarch",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-gwefrydd"
+    },
+    {
+      "id": "haus-althin",
+      "name": "Haus Althin",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-gwefrydd"
+    },
+    {
+      "id": "haus-annwyl",
+      "name": "Haus Annwyl",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-gwyvern"
+    },
+    {
+      "id": "haus-ard-follmhar",
+      "name": "Haus Ard Follmhar",
+      "countyId": "klaueninsel"
+    },
+    {
+      "id": "haus-arfordir-aberdail",
+      "name": "Haus Arfordir O'Aberdail",
+      "countyId": "klaueninsel",
+      "liegeId": "haus-blodyn-aberdail"
+    },
+    {
+      "id": "haus-argall",
+      "name": "Haus Argall",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-wyrm"
+    },
+    {
+      "id": "haus-argyllan",
+      "name": "Haus Argyllan",
+      "countyId": "silberinsel",
+      "liegeId": "haus-neidr"
+    },
+    {
+      "id": "haus-arian",
+      "name": "Haus Arian",
+      "countyId": "klaueninsel"
+    },
+    {
+      "id": "haus-aroglyn",
+      "name": "Haus Aroglyn",
+      "countyId": "aehrental",
+      "liegeId": "haus-grawn"
+    },
+    {
+      "id": "haus-arth",
+      "name": "Haus Arth O'Talgarth",
+      "countyId": "klaueninsel"
+    },
+    {
+      "id": "haus-arven",
+      "name": "Haus Arven",
+      "countyId": "silberinsel",
+      "liegeId": "haus-neidr"
+    },
+    {
+      "id": "haus-arwydd",
+      "name": "Haus Arwydd",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-asyn",
+      "name": "Haus Asyn O'Cerrigarth",
+      "countyId": "weidebucht",
+      "liegeId": "haus-wylan"
+    },
+    {
+      "id": "haus-awenor",
+      "name": "Haus Awenor",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-awenydd",
+      "name": "Haus Awenydd",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-baedd",
+      "name": "Haus Baedd O'Eirwyn",
+      "countyId": "aehrental",
+      "liegeId": "haus-grawn"
+    },
+    {
+      "id": "haus-balchder",
+      "name": "Haus Balchder",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-barcud",
+      "name": "Haus Barcud",
+      "countyId": "tal-der-milane",
+      "liegeId": "haus-aderyn"
+    },
+    {
+      "id": "haus-barus",
+      "name": "Haus Barus",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-gwyvern"
+    },
+    {
+      "id": "haus-bekab",
+      "name": "Haus Bekab",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-gwefrydd"
+    },
+    {
+      "id": "haus-bellyn",
+      "name": "Haus Bellyn",
+      "countyId": "sonnenkueste",
+      "liegeId": "haus-illewod"
+    },
+    {
+      "id": "haus-beryn",
+      "name": "Haus Beryn",
+      "countyId": "klaueninsel",
+      "liegeId": "haus-arth"
+    },
+    {
+      "id": "haus-bevan",
+      "name": "Haus Bevan",
+      "countyId": "klaueninsel"
+    },
+    {
+      "id": "haus-blach",
+      "name": "Haus Blach O'Aberon",
+      "countyId": "sonnenkueste",
+      "liegeId": "haus-illewod"
+    },
+    {
+      "id": "haus-blaidd-tredegar",
+      "name": "Haus Blaidd O'Tredegar",
+      "countyId": "graue-weite",
+      "liegeId": "haus-pysgod"
+    },
+    {
+      "id": "haus-bleiddorn",
+      "name": "Haus Bleiddorn",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-blodyn-aberdail",
+      "name": "Haus Blodyn O'Aberdail",
+      "countyId": "klaueninsel",
+      "liegeId": "haus-arth"
+    },
+    {
+      "id": "haus-blodyn-talgarth",
+      "name": "Haus Blodyn O'Talgarth",
+      "countyId": "klaueninsel",
+      "liegeId": "haus-arth"
+    },
+    {
+      "id": "haus-bowen",
+      "name": "Haus Bowen",
+      "countyId": "klaueninsel"
+    },
+    {
+      "id": "haus-bradrhith",
+      "name": "Haus Bradrhith",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-awenydd"
+    },
+    {
+      "id": "haus-braglas",
+      "name": "Haus Braglas",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-brandyddyn",
+      "name": "Haus Brândyddyn",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-brinmarch",
+      "name": "Haus Brinmarch",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-gwefrydd"
+    },
+    {
+      "id": "haus-brithfaen",
+      "name": "Haus Brithfaen",
+      "countyId": "silberinsel",
+      "liegeId": "haus-neidr"
+    },
+    {
+      "id": "haus-brithyll",
+      "name": "Haus Brithyll O'Tredegar",
+      "countyId": "graue-weite",
+      "liegeId": "haus-pysgod"
+    },
+    {
+      "id": "haus-bronnor",
+      "name": "Haus Bronnor",
+      "countyId": "tal-der-milane",
+      "liegeId": "haus-aderyn"
+    },
+    {
+      "id": "haus-bwach",
+      "name": "Haus Bwach",
+      "countyId": "celtigerns-wacht"
+    },
+    {
+      "id": "haus-caelrith",
+      "name": "Haus Caelrith",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-caerfran",
+      "name": "Haus Caerfrán",
+      "countyId": "tal-der-milane",
+      "liegeId": "haus-aderyn"
+    },
+    {
+      "id": "haus-caerlaen",
+      "name": "Haus Caerlaen",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-gwyvern"
+    },
+    {
+      "id": "haus-caerthwyn",
+      "name": "Haus Caerthwyn",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-gwyvern"
+    },
+    {
+      "id": "haus-caerwen",
+      "name": "Haus Caerwen O'Carngol",
+      "countyId": "sonnenkueste",
+      "liegeId": "haus-morforwyn"
+    },
+    {
+      "id": "haus-canwyll",
+      "name": "Haus Canwyll O'Llanvane",
+      "countyId": "silberinsel",
+      "liegeId": "haus-neidr"
+    },
+    {
+      "id": "haus-carwyn",
+      "name": "Haus Carwyn",
+      "countyId": "weidebucht",
+      "liegeId": "haus-wylan"
+    },
+    {
+      "id": "haus-cath",
+      "name": "Haus Cath O'Mathragon",
+      "countyId": "vortigerns-ruh",
+      "liegeId": "haus-pendrag"
+    },
+    {
+      "id": "haus-ceirwyn",
+      "name": "Haus Ceirwyn O'Calon",
+      "countyId": "vortigerns-ruh",
+      "liegeId": "haus-pendrag"
+    },
+    {
+      "id": "haus-cenfig",
+      "name": "Haus Cenfig",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-gwyvern"
+    },
+    {
+      "id": "haus-chamois",
+      "name": "Haus Chamois",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-gafyr"
+    },
+    {
+      "id": "haus-chwedlonol",
+      "name": "Haus Chwedonol",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-saethwyr"
+    },
+    {
+      "id": "haus-ciarog",
+      "name": "Haus Ciaróg O'Caer Diwedd",
+      "countyId": "aehrental",
+      "liegeId": "haus-grawn"
+    },
+    {
+      "id": "haus-clawdd",
+      "name": "Haus Clawdd",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-saethwyr"
+    },
+    {
+      "id": "haus-cledrann",
+      "name": "Haus Cledrann",
+      "countyId": "klaueninsel"
+    },
+    {
+      "id": "haus-cludwyr",
+      "name": "Haus Cludwyr",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-wyrm"
+    },
+    {
+      "id": "haus-cochdon",
+      "name": "Haus Cochdon",
+      "countyId": "celtigerns-wacht"
+    },
+    {
+      "id": "haus-coeddu",
+      "name": "Haus Coeddu",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-coedrudd",
+      "name": "Haus Coedrudd",
+      "countyId": "tal-der-milane",
+      "liegeId": "haus-aderyn"
+    },
+    {
+      "id": "haus-coedvarn",
+      "name": "Haus Coedvarn",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-gwefrydd"
+    },
+    {
+      "id": "haus-coedwig",
+      "name": "Haus Coedwig O'Llanfyn",
+      "countyId": "graue-weite",
+      "liegeId": "haus-pysgod"
+    },
+    {
+      "id": "haus-corant",
+      "name": "Haus Corant",
+      "countyId": "silberinsel",
+      "liegeId": "haus-neidr"
+    },
+    {
+      "id": "haus-corlyn",
+      "name": "Haus Corlyn",
+      "countyId": "weidebucht",
+      "liegeId": "haus-wylan"
+    },
+    {
+      "id": "haus-crafanc",
+      "name": "Haus Crafanc O'Talgarth",
+      "countyId": "klaueninsel",
+      "liegeId": "haus-arth"
+    },
+    {
+      "id": "craigddu",
+      "name": "Haus Craigddu",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-crefyddol",
+      "name": "Haus Crefyddol O'Llanvane",
+      "countyId": "silberinsel",
+      "liegeId": "haus-neidr"
+    },
+    {
+      "id": "haus-creyr",
+      "name": "Haus Créyr O'Esgairmor",
+      "countyId": "weidebucht",
+      "liegeId": "haus-wylan"
+    },
+    {
+      "id": "haus-curiad",
+      "name": "Haus Curiad",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-cwningod",
+      "name": "Haus Cwingod O'Morea",
+      "countyId": "klaueninsel",
+      "liegeId": "haus-arth"
+    },
+    {
+      "id": "haus-cyfrif",
+      "name": "Haus Cyfrif",
+      "countyId": "vortigerns-ruh",
+      "liegeId": "haus-pendrag"
+    },
+    {
+      "id": "haus-cymrath-o-traethlan",
+      "name": "Haus Cymrath O'Traethlan",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-cyrwain",
+      "name": "Haus Cyrwain",
+      "countyId": "sonnenkueste",
+      "liegeId": "haus-illewod"
+    },
+    {
+      "id": "haus-cysgodion",
+      "name": "Haus Cysgodion",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-gwyvern"
+    },
+    {
+      "id": "haus-daran",
+      "name": "Haus Daran",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-gwyvern"
+    },
+    {
+      "id": "haus-ddraenen",
+      "name": "Haus Ddraenen",
+      "countyId": "klaueninsel"
+    },
+    {
+      "id": "haus-delvor",
+      "name": "Haus Delvor",
+      "countyId": "silberinsel",
+      "liegeId": "haus-neidr"
+    },
+    {
+      "id": "haus-derlan",
+      "name": "Haus Derlan",
+      "countyId": "weidebucht",
+      "liegeId": "haus-wylan"
+    },
+    {
+      "id": "haus-deyrn",
+      "name": "Haus Deyrn",
+      "countyId": "weidebucht",
+      "liegeId": "haus-wylan"
+    },
+    {
+      "id": "haus-diafol-talgarth",
+      "name": "Haus Diafol O'Talgarth",
+      "countyId": "klaueninsel",
+      "liegeId": "haus-arth"
+    },
+    {
+      "id": "haus-dianc-aberdail",
+      "name": "Haus Dianc O'Aberdail",
+      "countyId": "klaueninsel",
+      "liegeId": "haus-blodyn-aberdail"
+    },
+    {
+      "id": "haus-dienyddiwr",
+      "name": "Haus Dienyddiwr O'Mathragon",
+      "countyId": "vortigerns-ruh",
+      "liegeId": "haus-pendrag"
+    },
+    {
+      "id": "haus-dinefwr",
+      "name": "Haus Dinefwr O'Cerrigarth",
+      "countyId": "weidebucht",
+      "liegeId": "haus-wylan"
+    },
+    {
+      "id": "haus-donvael",
+      "name": "Haus Donvael",
+      "countyId": "sonnenkueste",
+      "liegeId": "haus-illewod"
+    },
+    {
+      "id": "haus-donwyr",
+      "name": "Haus Donwyr",
+      "countyId": "sonnenkueste",
+      "liegeId": "haus-illewod"
+    },
+    {
+      "id": "haus-draenmelyn",
+      "name": "Haus Draenmelyn",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-draenog",
+      "name": "Haus Draenog O'Llanforwyn",
+      "countyId": "graue-weite",
+      "liegeId": "haus-pysgod"
+    },
+    {
+      "id": "haus-draig",
+      "name": "Haus Draig",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-pendrag"
+    },
+    {
+      "id": "haus-dubhan-gwynthor",
+      "name": "Haus Dubhan",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-dubhdarach",
+      "name": "Haus Dubhdarach",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-durdynn",
+      "name": "Haus Durdynn",
+      "countyId": "tal-der-milane",
+      "liegeId": "haus-aderyn"
+    },
+    {
+      "id": "haus-dyfrgi-caer-cryftlawd",
+      "name": "Haus Dyfrgi O'Caer Cryftlawd",
+      "countyId": "klaueninsel",
+      "liegeId": "haus-cwningod"
+    },
+    {
+      "id": "haus-dyger",
+      "name": "Haus Dyger",
+      "countyId": "klaueninsel",
+      "liegeId": "haus-arth"
+    },
+    {
+      "id": "haus-dyngwn",
+      "name": "Haus Dyngwn O'Mathragon",
+      "countyId": "vortigerns-ruh",
+      "liegeId": "haus-pendrag"
+    },
+    {
+      "id": "haus-edmy",
+      "name": "Haus Edmy",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-gwyvern"
+    },
+    {
+      "id": "haus-eirfael",
+      "name": "Haus Eirfael",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-gwefrydd"
+    },
+    {
+      "id": "haus-eirth",
+      "name": "Haus Eirth O'Caer Glaslyn",
+      "countyId": "klaueninsel",
+      "liegeId": "haus-arth"
+    },
+    {
+      "id": "haus-eneiniog",
+      "name": "Haus Eneiniog",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-saethwyr"
+    },
+    {
+      "id": "haus-eryr",
+      "name": "Haus Eryr O'Penbryn",
+      "countyId": "tal-der-milane",
+      "liegeId": "haus-aderyn"
+    },
+    {
+      "id": "haus-faelcaran",
+      "name": "Haus Faelcaran",
+      "countyId": "silberinsel",
+      "liegeId": "haus-neidr"
+    },
+    {
+      "id": "haus-faelwyn",
+      "name": "Haus Faelwyn",
+      "countyId": "tal-der-milane",
+      "liegeId": "haus-aderyn"
+    },
+    {
+      "id": "haus-falchdyn",
+      "name": "Haus Falchdyn",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-fenor",
+      "name": "Haus Fenor",
+      "countyId": "sonnenkueste",
+      "liegeId": "haus-illewod"
+    },
+    {
+      "id": "haus-ferlan",
+      "name": "Haus Ferlan",
+      "countyId": "silberinsel",
+      "liegeId": "haus-neidr"
+    },
+    {
+      "id": "haus-ffwnarch",
+      "name": "Haus Ffwnarch",
+      "countyId": "tal-der-milane",
+      "liegeId": "haus-aderyn"
+    },
+    {
+      "id": "haus-fontani",
+      "name": "Haus Fontani",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-gaeth",
+      "name": "Haus Gaeth O'Penllyn",
+      "countyId": "tal-der-milane",
+      "liegeId": "haus-aderyn"
+    },
+    {
+      "id": "haus-gafyr",
+      "name": "Haus Gafyr",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-garan",
+      "name": "Haus Garan",
+      "countyId": "weidebucht",
+      "liegeId": "haus-wylan"
+    },
+    {
+      "id": "haus-garrael",
+      "name": "Haus Garrael",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-gelyn",
+      "name": "Haus Gelyn",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-ghorswyn",
+      "name": "Haus Ghorswyn",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-gwefrydd"
+    },
+    {
+      "id": "haus-gofrann",
+      "name": "Haus Gofrann",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-tlawd"
+    },
+    {
+      "id": "haus-gostyn",
+      "name": "Haus Gostyn",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-gafyr"
+    },
+    {
+      "id": "haus-grael",
+      "name": "Haus Grael O'Mathragon",
+      "countyId": "vortigerns-ruh",
+      "liegeId": "haus-pendrag"
+    },
+    {
+      "id": "haus-grawn",
+      "name": "Haus Grawn",
+      "countyId": "aehrental",
+      "liegeId": "haus-pendrag"
+    },
+    {
+      "id": "haus-grianlaoch",
+      "name": "Haus Grianlaoch",
+      "countyId": "sonnenkueste",
+      "liegeId": "haus-illewod"
+    },
+    {
+      "id": "haus-gwaedlyd-tredegar",
+      "name": "Haus Gwaedlyd O'Tredegar",
+      "countyId": "graue-weite",
+      "liegeId": "haus-pysgod"
+    },
+    {
+      "id": "haus-gwaedryn",
+      "name": "Haus Gwaedryn",
+      "countyId": "sonnenkueste",
+      "liegeId": "haus-illewod"
+    },
+    {
+      "id": "haus-gwardin",
+      "name": "Haus Gwardin",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-gwefrydd"
+    },
+    {
+      "id": "haus-gwared",
+      "name": "Haus Gwared",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-arwydd"
+    },
+    {
+      "id": "haus-gwefrydd",
+      "name": "Haus Gwefrydd",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-gwernhelyd",
+      "name": "Haus Gwernhelyd",
+      "countyId": "klaueninsel"
+    },
+    {
+      "id": "haus-gwialen",
+      "name": "Haus Gwialen O'Tredegar",
+      "countyId": "graue-weite",
+      "liegeId": "haus-pysgod"
+    },
+    {
+      "id": "haus-gwregysdu",
+      "name": "Haus Gwregysdu",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-gwylen",
+      "name": "Haus Gwylen",
+      "countyId": "tal-der-milane",
+      "liegeId": "haus-aderyn"
+    },
+    {
+      "id": "haus-gwyliadwr",
+      "name": "Haus Gwyliadwr",
+      "countyId": "tal-der-milane",
+      "liegeId": "haus-aderyn"
+    },
+    {
+      "id": "haus-gwyllach",
+      "name": "Haus Gwyllach",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-gwyllt",
+      "name": "Haus Gwyllt",
+      "countyId": "klaueninsel"
+    },
+    {
+      "id": "haus-gwynrhos",
+      "name": "Haus Gwynrhos",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-gwefrydd"
+    },
+    {
+      "id": "haus-gwyntell",
+      "name": "Haus Gwyntell",
+      "countyId": "tal-der-milane",
+      "liegeId": "haus-aderyn"
+    },
+    {
+      "id": "haus-gwyntog",
+      "name": "Haus Gwyntog",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-gwyvern"
+    },
+    {
+      "id": "haus-gwythiad",
+      "name": "Haus Gwythiad",
+      "countyId": "aehrental",
+      "liegeId": "haus-grawn"
+    },
+    {
+      "id": "haus-gwyvern",
+      "name": "Haus Gwyvern",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-halenwych",
+      "name": "Haus Halenwych",
+      "countyId": "klaueninsel"
+    },
+    {
+      "id": "haus-hamnett",
+      "name": "Haus Hamnett",
+      "countyId": "silberinsel"
+    },
+    {
+      "id": "haus-hebog",
+      "name": "Haus Hebog O'Talwyn",
+      "countyId": "tal-der-milane",
+      "liegeId": "haus-aderyn"
+    },
+    {
+      "id": "haus-helyg",
+      "name": "Haus Helyg",
+      "countyId": "tal-der-milane",
+      "liegeId": "haus-aderyn"
+    },
+    {
+      "id": "haus-hirschhorn",
+      "name": "Haus Hirschhorn",
+      "countyId": "klaueninsel"
+    },
+    {
+      "id": "haus-hwyaden",
+      "name": "Haus Hwyaden O'Trefyddin",
+      "countyId": "weidebucht",
+      "liegeId": "haus-wylan"
+    },
+    {
+      "id": "haus-illewod",
+      "name": "Haus Illewod",
+      "countyId": "sonnenkueste"
+    },
+    {
+      "id": "haus-illwath",
+      "name": "Haus Illwath O'Caer Llew",
+      "countyId": "sonnenkueste",
+      "liegeId": "haus-illewod"
+    },
+    {
+      "id": "haus-illygoden-tredegar",
+      "name": "Haus Illygoden O'Tredegar",
+      "countyId": "graue-weite",
+      "liegeId": "haus-pysgod"
+    },
+    {
+      "id": "haus-illysywen",
+      "name": "Haus Illysywen",
+      "countyId": "celtigerns-wacht"
+    },
+    {
+      "id": "haus-ilyuncu",
+      "name": "Haus Ilyuncu O'Caer Gwennol",
+      "countyId": "tal-der-milane",
+      "liegeId": "haus-aderyn"
+    },
+    {
+      "id": "haus-iorwen",
+      "name": "Haus Iorwen",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-gwefrydd"
+    },
+    {
+      "id": "haus-iwrell",
+      "name": "Haus Iwrell",
+      "countyId": "vortigerns-ruh",
+      "liegeId": "haus-pendrag"
+    },
+    {
+      "id": "haus-kelan",
+      "name": "Haus Kelan",
+      "countyId": "weidebucht",
+      "liegeId": "haus-wylan"
+    },
+    {
+      "id": "haus-llafnfor",
+      "name": "Haus Llafnfor",
+      "countyId": "klaueninsel",
+      "liegeId": "haus-dyfrgi-caer-cryftlawd"
+    },
+    {
+      "id": "haus-llurien",
+      "name": "Haus Llurien",
+      "countyId": "sonnenkueste",
+      "liegeId": "haus-illewod"
+    },
+    {
+      "id": "haus-llwynog",
+      "name": "Haus Llwynog O'Aberon",
+      "countyId": "sonnenkueste",
+      "liegeId": "haus-illewod"
+    },
+    {
+      "id": "haus-llyncar",
+      "name": "Haus Llyncar",
+      "countyId": "silberinsel",
+      "liegeId": "haus-neidr"
+    },
+    {
+      "id": "haus-llythfor",
+      "name": "Haus Llythfor",
+      "countyId": "celtigerns-wacht"
+    },
+    {
+      "id": "haus-loer",
+      "name": "Haus Loer",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-wyrm"
+    },
+    {
+      "id": "haus-loryn",
+      "name": "Haus Loryn",
+      "countyId": "sonnenkueste",
+      "liegeId": "haus-illewod"
+    },
+    {
+      "id": "haus-lyfant-caer-asgwrn",
+      "name": "Haus Lyfant O'Caer Asgwrn",
+      "countyId": "graue-weite",
+      "liegeId": "haus-pysgod"
+    },
+    {
+      "id": "haus-macrell",
+      "name": "Haus Macrell",
+      "countyId": "celtigerns-wacht"
+    },
+    {
+      "id": "haus-madryn",
+      "name": "Haus Madryn",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-arwydd"
+    },
+    {
+      "id": "haus-maerllys",
+      "name": "Haus Maerllys",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-maethan",
+      "name": "Haus Maethan",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-gwefrydd"
+    },
+    {
+      "id": "haus-marchog",
+      "name": "Haus Marchog O'Glyndraith",
+      "countyId": "aehrental",
+      "liegeId": "haus-grawn"
+    },
+    {
+      "id": "haus-maredwyn",
+      "name": "Haus Maredwyn",
+      "countyId": "silberinsel",
+      "liegeId": "haus-neidr"
+    },
+    {
+      "id": "haus-marwolaeth",
+      "name": "Haus Marwolaeth O'Mathragon",
+      "countyId": "vortigerns-ruh",
+      "liegeId": "haus-pendrag"
+    },
+    {
+      "id": "haus-mathgraig",
+      "name": "Haus Mathgraig",
+      "countyId": "klaueninsel"
+    },
+    {
+      "id": "haus-merek",
+      "name": "Haus Merek",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-arwydd"
+    },
+    {
+      "id": "haus-mochdaer",
+      "name": "Haus Mochdaer O'Cerrigarth",
+      "countyId": "weidebucht",
+      "liegeId": "haus-wylan"
+    },
+    {
+      "id": "haus-morcanhuc",
+      "name": "Haus Morcanhuc O'Glyndraith",
+      "countyId": "aehrental",
+      "liegeId": "haus-grawn"
+    },
+    {
+      "id": "haus-morfil",
+      "name": "Haus Morfil O'Talsarn",
+      "countyId": "graue-weite",
+      "liegeId": "haus-pysgod"
+    },
+    {
+      "id": "haus-morforwyn",
+      "name": "Haus Morforwyn O'Carngol",
+      "countyId": "sonnenkueste",
+      "liegeId": "haus-illewod"
+    },
+    {
+      "id": "haus-morfynn",
+      "name": "Haus Morfynn",
+      "countyId": "silberinsel",
+      "liegeId": "haus-neidr"
+    },
+    {
+      "id": "haus-morglan",
+      "name": "Haus Morglan",
+      "countyId": "klaueninsel"
+    },
+    {
+      "id": "haus-morgwynt",
+      "name": "Haus Morgwynt",
+      "countyId": "klaueninsel"
+    },
+    {
+      "id": "haus-morlan",
+      "name": "Haus Morlan",
+      "countyId": "klaueninsel"
+    },
+    {
+      "id": "haus-morthwyll",
+      "name": "Haus Morthwyl O'Caer Morben",
+      "countyId": "klaueninsel",
+      "liegeId": "haus-arth"
+    },
+    {
+      "id": "haus-morveth",
+      "name": "Haus Morveth",
+      "countyId": "celtigerns-wacht"
+    },
+    {
+      "id": "haus-morwyn",
+      "name": "Haus Morwyn",
+      "countyId": "vortigerns-ruh",
+      "liegeId": "haus-pendrag"
+    },
+    {
+      "id": "haus-mwyalchen",
+      "name": "Haus Mwyalchen O'Penbryn",
+      "countyId": "tal-der-milane",
+      "liegeId": "haus-aderyn"
+    },
+    {
+      "id": "haus-myrgath",
+      "name": "Haus Myrgath",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-neddair",
+      "name": "Haus Neddair",
+      "countyId": "sonnenkueste",
+      "liegeId": "haus-illewod"
+    },
+    {
+      "id": "haus-neidr",
+      "name": "Haus Neidr",
+      "countyId": "silberinsel"
+    },
+    {
+      "id": "haus-nerwynn",
+      "name": "Haus Nerwynn O'Carngol",
+      "countyId": "sonnenkueste",
+      "liegeId": "haus-morforwyn"
+    },
+    {
+      "id": "haus-oenfyr",
+      "name": "Haus Oenfyr",
+      "countyId": "vortigerns-ruh",
+      "liegeId": "haus-pendrag"
+    },
+    {
+      "id": "haus-orlen",
+      "name": "Haus Orlen",
+      "countyId": "sonnenkueste",
+      "liegeId": "haus-illewod"
+    },
+    {
+      "id": "haus-parry",
+      "name": "Haus Parry",
+      "countyId": "klaueninsel"
+    },
+    {
+      "id": "haus-pawen",
+      "name": "Haus Pawen O'Talgarth",
+      "countyId": "klaueninsel",
+      "liegeId": "haus-arth"
+    },
+    {
+      "id": "haus-pellan",
+      "name": "Haus Pellan",
+      "countyId": "weidebucht",
+      "liegeId": "haus-wylan"
+    },
+    {
+      "id": "haus-penderyn",
+      "name": "Haus Penderyn O'Mathragon",
+      "countyId": "vortigerns-ruh",
+      "liegeId": "haus-pendrag"
+    },
+    {
+      "id": "haus-pendrag",
+      "name": "Haus Pendrag",
+      "countyId": "vortigerns-ruh"
+    },
+    {
+      "id": "haus-pendrwn",
+      "name": "Haus Pendrwn",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-pengair",
+      "name": "Haus Pengair",
+      "countyId": "vortigerns-ruh",
+      "liegeId": "haus-pendrag"
+    },
+    {
+      "id": "haus-penrudd",
+      "name": "Haus Penrudd",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-penry",
+      "name": "Haus Penry",
+      "countyId": "klaueninsel"
+    },
+    {
+      "id": "haus-penwyn",
+      "name": "Haus Penwyn",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-pergarn",
+      "name": "Haus Pergarn",
+      "countyId": "sonnenkueste",
+      "liegeId": "haus-illewod"
+    },
+    {
+      "id": "haus-pluen",
+      "name": "Haus Pluen",
+      "countyId": "klaueninsel"
+    },
+    {
+      "id": "haus-prys",
+      "name": "Haus Prys",
+      "countyId": "klaueninsel"
+    },
+    {
+      "id": "haus-pwllor",
+      "name": "Haus Pwllor",
+      "countyId": "sonnenkueste",
+      "liegeId": "haus-illewod"
+    },
+    {
+      "id": "haus-pyrth",
+      "name": "Haus Pyrth O'Caer Clwyd",
+      "countyId": "silberinsel",
+      "liegeId": "haus-neidr"
+    },
+    {
+      "id": "haus-pysgod",
+      "name": "Haus Pysgod O'Tredegar",
+      "countyId": "graue-weite"
+    },
+    {
+      "id": "haus-raves",
+      "name": "Haus Raves",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-renvyn",
+      "name": "Haus Renvyn",
+      "countyId": "sonnenkueste",
+      "liegeId": "haus-illewod"
+    },
+    {
+      "id": "haus-rhavaen",
+      "name": "Haus Rhavaen",
+      "countyId": "vortigerns-ruh",
+      "liegeId": "haus-pendrag"
+    },
+    {
+      "id": "haus-rhavorn",
+      "name": "Haus Rhavorn",
+      "countyId": "sonnenkueste",
+      "liegeId": "haus-illewod"
+    },
+    {
+      "id": "haus-rhelian",
+      "name": "Haus Rhelian",
+      "countyId": "sonnenkueste",
+      "liegeId": "haus-morforwyn"
+    },
+    {
+      "id": "haus-rhen",
+      "name": "Haus Rhen",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-gwefrydd"
+    },
+    {
+      "id": "haus-rhenith",
+      "name": "Haus Rhenith",
+      "countyId": "sonnenkueste",
+      "liegeId": "haus-illewod"
+    },
+    {
+      "id": "haus-rhenna",
+      "name": "Haus Rhenna",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-arwydd"
+    },
+    {
+      "id": "haus-rhuddgar",
+      "name": "Haus Rhuddgar",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-gwyvern"
+    },
+    {
+      "id": "haus-rhwyd",
+      "name": "Haus Rhwyd",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-rhyddid",
+      "name": "Haus Rhyddid",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-wyrm"
+    },
+    {
+      "id": "haus-saethwyr",
+      "name": "Haus Saethwyr",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-saith",
+      "name": "Haus Saith O'Llanvane",
+      "countyId": "silberinsel",
+      "liegeId": "haus-neidr"
+    },
+    {
+      "id": "haus-saivor",
+      "name": "Haus Saivor",
+      "countyId": "vortigerns-ruh",
+      "liegeId": "haus-pendrag"
+    },
+    {
+      "id": "haus-selaeth",
+      "name": "Haus Selaeth",
+      "countyId": "silberinsel",
+      "liegeId": "haus-neidr"
+    },
+    {
+      "id": "haus-seldryn",
+      "name": "Haus Seldryn",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-gwyvern"
+    },
+    {
+      "id": "haus-selog",
+      "name": "Haus Selog",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-gwyvern"
+    },
+    {
+      "id": "haus-selwyn",
+      "name": "Haus Sélwyn O'Caer Ebirth",
+      "countyId": "klaueninsel",
+      "liegeId": "haus-arth"
+    },
+    {
+      "id": "haus-serin",
+      "name": "Haus Serin",
+      "countyId": "weidebucht",
+      "liegeId": "haus-wylan"
+    },
+    {
+      "id": "haus-sgrechiwr",
+      "name": "Haus Sgrechiwr",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-sgwarnog",
+      "name": "Haus Sgwarnog O'Aldwynd",
+      "countyId": "aehrental",
+      "liegeId": "haus-grawn"
+    },
+    {
+      "id": "haus-skellor",
+      "name": "Haus Skellor",
+      "countyId": "celtigerns-wacht"
+    },
+    {
+      "id": "haus-sliabh",
+      "name": "Haus Sliabh O'Caer Gwennol",
+      "countyId": "tal-der-milane",
+      "liegeId": "haus-ilyuncu"
+    },
+    {
+      "id": "haus-svathamar",
+      "name": "Haus Svathamar",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-swyll",
+      "name": "Haus Swyll",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-talinvyr",
+      "name": "Haus Talinvyr",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-arwydd"
+    },
+    {
+      "id": "haus-talmeirch",
+      "name": "Haus Talmeirch",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-gwefrydd"
+    },
+    {
+      "id": "haus-tannau",
+      "name": "Haus Tannau",
+      "countyId": "weidebucht",
+      "liegeId": "haus-wylan"
+    },
+    {
+      "id": "haus-taranvyr",
+      "name": "Haus Taranvyr",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-gwyvern"
+    },
+    {
+      "id": "haus-tawelgar",
+      "name": "Haus Tawelgar",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-gwyvern"
+    },
+    {
+      "id": "haus-teyrngarch",
+      "name": "Haus Teyrngarch O'Aberon",
+      "countyId": "sonnenkueste",
+      "liegeId": "haus-illewod"
+    },
+    {
+      "id": "haus-tir-addawol",
+      "name": "Haus Tir Addawol",
+      "countyId": "weidebucht",
+      "liegeId": "haus-wylan"
+    },
+    {
+      "id": "haus-tirwyn",
+      "name": "Haus Tirwyn",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-gwefrydd"
+    },
+    {
+      "id": "haus-tiwna",
+      "name": "Haus Tiwna O'Eiddon",
+      "countyId": "silberinsel",
+      "liegeId": "haus-neidr"
+    },
+    {
+      "id": "haus-tlawd",
+      "name": "Haus Tlawd",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-gafyr"
+    },
+    {
+      "id": "haus-tonnarth",
+      "name": "Haus Tonnarth",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-torawg",
+      "name": "Haus Torawg",
+      "countyId": "klaueninsel"
+    },
+    {
+      "id": "haus-trevoryn",
+      "name": "Haus Trevoryn",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-trydar",
+      "name": "Haus Trydar",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-gwyvern"
+    },
+    {
+      "id": "haus-tylluan",
+      "name": "Haus Tylluan O'Penbryn",
+      "countyId": "tal-der-milane",
+      "liegeId": "haus-aderyn"
+    },
+    {
+      "id": "haus-uffyrn",
+      "name": "Haus Uffyrn",
+      "countyId": "sonnenkueste",
+      "liegeId": "haus-illewod"
+    },
+    {
+      "id": "haus-uldyn",
+      "name": "Haus Uldyn",
+      "countyId": "weidebucht",
+      "liegeId": "haus-wylan"
+    },
+    {
+      "id": "haus-unigol",
+      "name": "Haus Unigol O'Caer Marwor",
+      "countyId": "klaueninsel",
+      "liegeId": "haus-arth"
+    },
+    {
+      "id": "haus-valerus",
+      "name": "Haus Valerus",
+      "countyId": "celtigerns-wacht"
+    },
+    {
+      "id": "haus-vann",
+      "name": "Haus Vann",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-walwrs-caer-deheuol",
+      "name": "Haus Walwrs O'Caer Deheuol",
+      "countyId": "klaueninsel",
+      "liegeId": "haus-arth"
+    },
+    {
+      "id": "haus-wivern",
+      "name": "Haus Wivern O'Coedlyn",
+      "countyId": "graue-weite",
+      "liegeId": "haus-pysgod"
+    },
+    {
+      "id": "haus-wylan",
+      "name": "Haus Wylan O'Cerrigarth",
+      "countyId": "weidebucht"
+    },
+    {
+      "id": "haus-wyrm",
+      "name": "Haus Wyrm",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-yllen",
+      "name": "Haus Yllen",
+      "countyId": "weidebucht",
+      "liegeId": "haus-wylan"
+    },
+    {
+      "id": "haus-ymladd",
+      "name": "Haus Ymladd",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-gwyvern"
+    },
+    {
+      "id": "haus-ynllym",
+      "name": "Haus Ynllym",
+      "countyId": "vortigerns-ruh",
+      "liegeId": "haus-pendrag"
+    },
+    {
+      "id": "haus-ysgrif",
+      "name": "Haus Ysgrif",
+      "countyId": "celtigerns-wacht",
+      "liegeId": "haus-draig"
+    },
+    {
+      "id": "haus-tir-an-muirghin",
+      "name": "Tir An Muirghin",
+      "countyId": "silberinsel"
+    }
   ]
 }

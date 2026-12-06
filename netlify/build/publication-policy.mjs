@@ -1,6 +1,12 @@
 // Authoring sources remain in the source repository. Their public counterparts
 // (crests, previews, production images and explicit original downloads) stay live.
 const SOURCE_ARCHIVE_ROOTS = [
+  'AleriaAlmanach/docs/art/gestuet-caerthwyn-20261205/',
+  'AleriaAlmanach/docs/art/gwynthor-waisenhaus-20261206/',
+  'AleriaAlmanach/docs/art/hyfryd-20261206/',
+  'AleriaAlmanach/docs/art/hyfryd-korrektur-20261206/',
+  'AleriaAlmanach/docs/art/melyn-20261206/',
+  'AleriaAlmanach/modules/gestuet-caerthwyn/sources/',
   'AleriaAlmanach/docs/art/glynmor-20261122/',
   'AleriaAlmanach/docs/art/federkiel-gwynthor-20261122/',
   'AleriaAlmanach/docs/art/federkiel-couriers-20261122/',

@@ -1,9 +1,11 @@
 import {
   assertValidHousePlacement,
   createHousePlacementFromProfile,
+  getKnownFolderDepth,
   normalizeHousePlacement,
   REQUIRED_HOUSE_PLACEMENT_LEVELS
 } from '../modules/family-registry/house-placement-policy.js';
+import { createHousePlacementRegisterPicker } from './house-placement-register-picker.js';
 
 const MINIMUM_LEVEL_COUNT = REQUIRED_HOUSE_PLACEMENT_LEVELS.length;
 
@@ -42,14 +44,20 @@ export function createHousePlacementFields(container, {
 } = {}) {
   if (!container) throw new Error('Der Bereich für die Registereinsortierung fehlt.');
   let levelCount = MINIMUM_LEVEL_COUNT;
+  let knownFolderPath = [];
 
   container.innerHTML = `
-    <div class="house-placement__header">
+    <h4 class="house-placement__title">Registerpfad</h4>
+    <button class="button button--quiet house-placement__browse" type="button" data-house-placement-open-register aria-expanded="false">Zielpfad im Register wählen</button>
+    <div class="house-placement-register" data-house-placement-register hidden>
+      <div class="house-placement-register__levels" data-house-placement-register-levels></div>
+      <p class="house-placement-register__status" data-house-placement-register-status role="status"></p>
+      <button class="button button--quiet" type="button" data-house-placement-use-register disabled>Pfad übernehmen</button>
+    </div>
+    <div class="house-placement__guidance">
       <div>
-        <p class="eyebrow">Systematische Registereinsortierung</p>
-        <h4>Pfad vom Reich bis zur Ortschaft</h4>
-        <p>Maßgeblich ist der Wohnort oder Stammsitz. Dienst- und Lehnsherren werden separat im Hausprofil erfasst. Gwynthors Bannkreis gehört hier zu Gwynthor.</p>
-        <p>Jede Ebene benötigt eine Bezeichnung und ein eigenes Icon. Die nächste Ebene wird erst danach freigeschaltet.</p>
+        <p>Der Pfad richtet sich nach dem Wohnort oder Stammsitz. Gwynthors Bannkreis gehört zu Gwynthor.</p>
+        <p>Die Auswahl übernimmt Namen und vorhandene Icons. Neue Ebenen benötigen eine Bezeichnung und ein Icon.</p>
       </div>
       <label class="checkbox-field house-placement__unclassified">
         <input type="checkbox" name="placementUnclassified" data-house-placement-unclassified>
@@ -63,6 +71,10 @@ export function createHousePlacementFields(container, {
   const levelsElement = container.querySelector('[data-house-placement-levels]');
   const unclassifiedInput = container.querySelector('[data-house-placement-unclassified]');
   const addButton = container.querySelector('[data-house-placement-add]');
+  const registerPicker = createHousePlacementRegisterPicker(container, {
+    getPlacement: () => read({ validate: false }),
+    onSelect: value => setValue(value, value.folderPath)
+  });
 
   function valuesFromRows() {
     const rows = [...container.querySelectorAll('[data-house-placement-level]')];
@@ -86,6 +98,7 @@ export function createHousePlacementFields(container, {
   function updateAvailability() {
     const rows = [...container.querySelectorAll('[data-house-placement-level]')];
     const unclassified = unclassifiedInput.checked;
+    const knownDepth = getKnownFolderDepth(valuesFromRows().folderPath, knownFolderPath);
     let previousComplete = true;
     rows.forEach((row, index) => {
       const pathInput = row.querySelector('[data-house-placement-path]');
@@ -97,8 +110,8 @@ export function createHousePlacementFields(container, {
       iconInput.disabled = !unlocked;
       fileInput.disabled = !unlocked;
       pathInput.required = unlocked;
-      iconInput.required = unlocked;
-      previousComplete = unlocked && Boolean(pathInput.value.trim() && iconInput.value.trim());
+      iconInput.required = unlocked && index >= knownDepth;
+      previousComplete = unlocked && Boolean(pathInput.value.trim() && (!iconInput.required || iconInput.value.trim()));
       if (index >= MINIMUM_LEVEL_COUNT) {
         row.querySelector('[data-house-placement-remove]').disabled = unclassified;
       }
@@ -108,7 +121,9 @@ export function createHousePlacementFields(container, {
     onUpdate(read({ validate: false }));
   }
 
-  function setValue(value = {}) {
+  function setValue(value = {}, registeredPath = []) {
+    registerPicker.close();
+    knownFolderPath = [...registeredPath];
     const placement = normalizeHousePlacement(value);
     levelCount = Math.max(MINIMUM_LEVEL_COUNT, placement.folderPath.length, placement.folderIcons.length);
     renderRows(placement);
@@ -117,7 +132,8 @@ export function createHousePlacementFields(container, {
   }
 
   function setFromProfile(profile = {}, options = {}) {
-    setValue(createHousePlacementFromProfile(profile, options));
+    const placement = createHousePlacementFromProfile(profile, options);
+    setValue(placement, placement.folderPath);
   }
 
   function read({ validate = true } = {}) {
@@ -126,9 +142,11 @@ export function createHousePlacementFields(container, {
       unclassified: unclassifiedInput.checked,
       rankId: rankSelect?.value || 'unknown',
       folderPath: rows.folderPath,
-      folderIcons: rows.folderIcons
+      folderIcons: rows.folderIcons,
+      knownFolderPath
     };
-    return validate ? assertValidHousePlacement(value) : normalizeHousePlacement(value);
+    const placement = validate ? assertValidHousePlacement(value) : normalizeHousePlacement(value);
+    return { ...placement, knownFolderPath };
   }
 
   function addLevel() {
@@ -187,6 +205,7 @@ export function createHousePlacementFields(container, {
     setValue,
     setFromProfile,
     destroy() {
+      registerPicker.destroy();
       container.removeEventListener('input', onInput);
       container.removeEventListener('change', onChange);
       container.removeEventListener('click', onClick);

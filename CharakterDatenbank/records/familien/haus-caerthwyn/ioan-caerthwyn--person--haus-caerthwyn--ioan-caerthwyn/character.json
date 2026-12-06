@@ -1,0 +1,324 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--haus-caerthwyn--ioan-caerthwyn",
+  "slug": "ioan-caerthwyn",
+  "identity": {
+    "name": "Ioan Caerthwyn",
+    "aliases": [],
+    "worldPersonId": "person--haus-caerthwyn--ioan-caerthwyn"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-caerthwyn",
+      "label": "Haus Caerthwyn"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-caerthwyn",
+        "familyTitle": "Haus Caerthwyn",
+        "personId": "ioan-caerthwyn",
+        "worldPersonId": "person--haus-caerthwyn--ioan-caerthwyn",
+        "houseId": "house-caerthwyn",
+        "houseName": "Haus Caerthwyn",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Gwendolyns Ufer",
+          "Abergwint"
+        ],
+        "url": "",
+        "fingerprint": "{\"name\":\"Ioan Caerthwyn\",\"title\":\"\",\"birth\":\"1719\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-caerthwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caerthwyn/ioan-caerthwyn.jpg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"reece-caerthwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caerthwyn--reece-caerthwyn\",\"name\":\"Reece Caerthwyn\"},{\"personId\":\"brinley\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--brinley\",\"name\":\"Brinley\"}],\"partners\":[],\"children\":[]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gestut-caerthwyn",
+        "label": "Gestüt Caerthwyn",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gestüt Caerthwyn"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--haus-caerthwyn--ioan-caerthwyn",
+      "documentIds": [
+        "person--haus-caerthwyn--ioan-caerthwyn"
+      ],
+      "documents": [
+        {
+          "documentId": "person--haus-caerthwyn--ioan-caerthwyn",
+          "createdAt": "2026-12-05T00:00:00Z",
+          "updatedAt": "2026-12-05T00:00:00Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-caerthwyn",
+        "personId": "ioan-caerthwyn",
+        "worldPersonId": "person--haus-caerthwyn--ioan-caerthwyn",
+        "url": ""
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Gestuet Caerthwyn/ioan-caerthwyn.json",
+    "sourceExportedAt": "2026-12-05T00:00:00Z",
+    "sourceUpdatedAt": "2026-12-05T00:00:00Z",
+    "sourceDocumentIds": [
+      "person--haus-caerthwyn--ioan-caerthwyn"
+    ],
+    "contentHash": "8e62658241b5ffc2320a03d3f79a507e0ec4b0b91f031fac26023da364a8a172"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "gestuet-caerthwyn"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "person--haus-caerthwyn--ioan-caerthwyn",
+        "identity": {
+          "worldPersonId": "person--haus-caerthwyn--ioan-caerthwyn"
+        },
+        "genealogy": {
+          "worldPersonId": "person--haus-caerthwyn--ioan-caerthwyn",
+          "sex": "male",
+          "status": "alive",
+          "birth": "1719",
+          "death": "",
+          "houseId": "house-caerthwyn",
+          "houseName": "Haus Caerthwyn",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "sources": [
+            {
+              "familyId": "haus-caerthwyn",
+              "personId": "ioan-caerthwyn",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-12-05T00:00:00Z",
+              "lastSyncedAt": "2026-12-05T00:00:00Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-caerthwyn&mode=view&person=ioan-caerthwyn",
+              "fingerprint": "{\"name\":\"Ioan Caerthwyn\",\"title\":\"\",\"birth\":\"1719\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-caerthwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caerthwyn/ioan-caerthwyn.jpg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"reece-caerthwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caerthwyn--reece-caerthwyn\",\"name\":\"Reece Caerthwyn\"},{\"personId\":\"brinley\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--brinley\",\"name\":\"Brinley\"}],\"partners\":[],\"children\":[]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "reece-caerthwyn",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-caerthwyn--reece-caerthwyn",
+                "name": "Reece Caerthwyn"
+              },
+              {
+                "personId": "brinley",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--family-tree--brinley",
+                "name": "Brinley"
+              }
+            ],
+            "partners": [],
+            "children": []
+          }
+        },
+        "name": "Ioan Caerthwyn",
+        "title": "Pferdeausbilder und Stallbursche",
+        "role": "Pferdeausbilder und Stallbursche",
+        "gender": "männlich",
+        "status": "active",
+        "archived": false,
+        "birth": "1719",
+        "fraktion": "Gestüt Caerthwyn",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+        "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+        "portrait": "/Stammbäume/assets/images/portraits/haus-caerthwyn/ioan-caerthwyn.jpg",
+        "bio": "Ioan Caerthwyn ist ein kräftiger junger Mann, bodenständig und unkompliziert in seinem Wesen. Er ist keiner, der lange über Dinge nachdenkt oder sie zerredet. Wo andere überlegen, handelt er. Verlässlich, ruhig und ohne großes Aufsehen.\n\nAls Pferdeausbilder arbeitet Ioan direkt mit den Tieren. Er hat ein gutes Gespür für ihre Stärken und Grenzen und begegnet ihnen mit Geduld und klarer Führung. Wenn er gerade nicht mit Ausbildung oder Training beschäftigt ist, unterstützt er selbstverständlich die Stallburschen bei ihrer Arbeit. Für ihn gibt es keine Aufgabe, die zu gering wäre – Arbeit ist Arbeit, und sie muss getan werden.\n\nIm Auftreten wirkt Ioan ruhiger als sein Vater Reece, weniger autoritär, direkter in seiner Art. Er braucht keine laute Stimme, um gehört zu werden. Seine Präsenz reicht aus, und seine Verlässlichkeit spricht für sich. Er ist jünger, offener und näher an den Menschen um ihn herum, ohne dabei an Ernsthaftigkeit zu verlieren.\n\nAls Sohn von Reece und Brinley trägt Ioan Züge beider Eltern, ohne ihnen ganz zu gleichen. Von seinem Vater hat er die Bodenständigkeit und die Arbeitsmoral geerbt, von seiner Mutter vielleicht eine gewisse Zurückhaltung im Ausdruck. Doch anders als Brinley fühlt er sich auf dem Gestüt zu Hause. Hier ist sein Platz, hier ist er richtig.\n\nIoan ist kein Anführer im klassischen Sinn, kein Planer und kein Redner. Aber er ist jemand, auf den man sich verlässt, wenn etwas getan werden muss – und genau das macht ihn zu einem wichtigen Teil des Hauses Caerthwyn.",
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Ioan Caerthwyn",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Ioan Caerthwyn"
+            },
+            {
+              "label": "Aufgabe",
+              "value": "Pferdeausbilder und Stallbursche"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn"
+            },
+            {
+              "label": "Beziehung",
+              "value": "Sohn von Reece"
+            },
+            {
+              "label": "Geburt",
+              "value": "1719"
+            }
+          ],
+          "biography": {
+            "portrait": "/Stammbäume/assets/images/portraits/haus-caerthwyn/ioan-caerthwyn.jpg",
+            "biographyTitle": "Pferdeausbilder und Stallbursche",
+            "biographyText": "<p>Ioan Caerthwyn ist ein kräftiger junger Mann, bodenständig und unkompliziert in seinem Wesen. Er ist keiner, der lange über Dinge nachdenkt oder sie zerredet. Wo andere überlegen, handelt er. Verlässlich, ruhig und ohne großes Aufsehen.</p><p>Als Pferdeausbilder arbeitet Ioan direkt mit den Tieren. Er hat ein gutes Gespür für ihre Stärken und Grenzen und begegnet ihnen mit Geduld und klarer Führung. Wenn er gerade nicht mit Ausbildung oder Training beschäftigt ist, unterstützt er selbstverständlich die Stallburschen bei ihrer Arbeit. Für ihn gibt es keine Aufgabe, die zu gering wäre – Arbeit ist Arbeit, und sie muss getan werden.</p><p>Im Auftreten wirkt Ioan ruhiger als sein Vater Reece, weniger autoritär, direkter in seiner Art. Er braucht keine laute Stimme, um gehört zu werden. Seine Präsenz reicht aus, und seine Verlässlichkeit spricht für sich. Er ist jünger, offener und näher an den Menschen um ihn herum, ohne dabei an Ernsthaftigkeit zu verlieren.</p><p>Als Sohn von Reece und Brinley trägt Ioan Züge beider Eltern, ohne ihnen ganz zu gleichen. Von seinem Vater hat er die Bodenständigkeit und die Arbeitsmoral geerbt, von seiner Mutter vielleicht eine gewisse Zurückhaltung im Ausdruck. Doch anders als Brinley fühlt er sich auf dem Gestüt zu Hause. Hier ist sein Platz, hier ist er richtig.</p><p>Ioan ist kein Anführer im klassischen Sinn, kein Planer und kein Redner. Aber er ist jemand, auf den man sich verlässt, wenn etwas getan werden muss – und genau das macht ihn zu einem wichtigen Teil des Hauses Caerthwyn.</p>",
+            "documentsTitle": "Gestüt und Familie",
+            "documents": [
+              {
+                "title": "Gestüt Caerthwyn",
+                "text": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+                "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=gestuet-caerthwyn"
+              },
+              {
+                "title": "Stammbaum Caerthwyn",
+                "link": "../Stammbäume/Stammbaum.html?family=haus-caerthwyn&mode=view&person=ioan-caerthwyn"
+              }
+            ]
+          }
+        },
+        "createdAt": "2026-12-05T00:00:00Z",
+        "updatedAt": "2026-12-05T00:00:00Z"
+      }
+    ]
+  },
+  "character": {
+    "id": "person--haus-caerthwyn--ioan-caerthwyn",
+    "identity": {
+      "worldPersonId": "person--haus-caerthwyn--ioan-caerthwyn"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-caerthwyn--ioan-caerthwyn",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1719",
+      "death": "",
+      "houseId": "house-caerthwyn",
+      "houseName": "Haus Caerthwyn",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-caerthwyn",
+          "personId": "ioan-caerthwyn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-05T00:00:00Z",
+          "lastSyncedAt": "2026-12-05T00:00:00Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-caerthwyn&mode=view&person=ioan-caerthwyn",
+          "fingerprint": "{\"name\":\"Ioan Caerthwyn\",\"title\":\"\",\"birth\":\"1719\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-caerthwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caerthwyn/ioan-caerthwyn.jpg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"reece-caerthwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caerthwyn--reece-caerthwyn\",\"name\":\"Reece Caerthwyn\"},{\"personId\":\"brinley\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--brinley\",\"name\":\"Brinley\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "reece-caerthwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-caerthwyn--reece-caerthwyn",
+            "name": "Reece Caerthwyn"
+          },
+          {
+            "personId": "brinley",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--brinley",
+            "name": "Brinley"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "name": "Ioan Caerthwyn",
+    "title": "Pferdeausbilder und Stallbursche",
+    "role": "Pferdeausbilder und Stallbursche",
+    "gender": "männlich",
+    "status": "active",
+    "archived": false,
+    "birth": "1719",
+    "fraktion": "Gestüt Caerthwyn",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+    "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+    "portrait": "/Stammbäume/assets/images/portraits/haus-caerthwyn/ioan-caerthwyn.jpg",
+    "bio": "Ioan Caerthwyn ist ein kräftiger junger Mann, bodenständig und unkompliziert in seinem Wesen. Er ist keiner, der lange über Dinge nachdenkt oder sie zerredet. Wo andere überlegen, handelt er. Verlässlich, ruhig und ohne großes Aufsehen.\n\nAls Pferdeausbilder arbeitet Ioan direkt mit den Tieren. Er hat ein gutes Gespür für ihre Stärken und Grenzen und begegnet ihnen mit Geduld und klarer Führung. Wenn er gerade nicht mit Ausbildung oder Training beschäftigt ist, unterstützt er selbstverständlich die Stallburschen bei ihrer Arbeit. Für ihn gibt es keine Aufgabe, die zu gering wäre – Arbeit ist Arbeit, und sie muss getan werden.\n\nIm Auftreten wirkt Ioan ruhiger als sein Vater Reece, weniger autoritär, direkter in seiner Art. Er braucht keine laute Stimme, um gehört zu werden. Seine Präsenz reicht aus, und seine Verlässlichkeit spricht für sich. Er ist jünger, offener und näher an den Menschen um ihn herum, ohne dabei an Ernsthaftigkeit zu verlieren.\n\nAls Sohn von Reece und Brinley trägt Ioan Züge beider Eltern, ohne ihnen ganz zu gleichen. Von seinem Vater hat er die Bodenständigkeit und die Arbeitsmoral geerbt, von seiner Mutter vielleicht eine gewisse Zurückhaltung im Ausdruck. Doch anders als Brinley fühlt er sich auf dem Gestüt zu Hause. Hier ist sein Platz, hier ist er richtig.\n\nIoan ist kein Anführer im klassischen Sinn, kein Planer und kein Redner. Aber er ist jemand, auf den man sich verlässt, wenn etwas getan werden muss – und genau das macht ihn zu einem wichtigen Teil des Hauses Caerthwyn.",
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Ioan Caerthwyn",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Ioan Caerthwyn"
+        },
+        {
+          "label": "Aufgabe",
+          "value": "Pferdeausbilder und Stallbursche"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn"
+        },
+        {
+          "label": "Beziehung",
+          "value": "Sohn von Reece"
+        },
+        {
+          "label": "Geburt",
+          "value": "1719"
+        }
+      ],
+      "biography": {
+        "portrait": "/Stammbäume/assets/images/portraits/haus-caerthwyn/ioan-caerthwyn.jpg",
+        "biographyTitle": "Pferdeausbilder und Stallbursche",
+        "biographyText": "<p>Ioan Caerthwyn ist ein kräftiger junger Mann, bodenständig und unkompliziert in seinem Wesen. Er ist keiner, der lange über Dinge nachdenkt oder sie zerredet. Wo andere überlegen, handelt er. Verlässlich, ruhig und ohne großes Aufsehen.</p><p>Als Pferdeausbilder arbeitet Ioan direkt mit den Tieren. Er hat ein gutes Gespür für ihre Stärken und Grenzen und begegnet ihnen mit Geduld und klarer Führung. Wenn er gerade nicht mit Ausbildung oder Training beschäftigt ist, unterstützt er selbstverständlich die Stallburschen bei ihrer Arbeit. Für ihn gibt es keine Aufgabe, die zu gering wäre – Arbeit ist Arbeit, und sie muss getan werden.</p><p>Im Auftreten wirkt Ioan ruhiger als sein Vater Reece, weniger autoritär, direkter in seiner Art. Er braucht keine laute Stimme, um gehört zu werden. Seine Präsenz reicht aus, und seine Verlässlichkeit spricht für sich. Er ist jünger, offener und näher an den Menschen um ihn herum, ohne dabei an Ernsthaftigkeit zu verlieren.</p><p>Als Sohn von Reece und Brinley trägt Ioan Züge beider Eltern, ohne ihnen ganz zu gleichen. Von seinem Vater hat er die Bodenständigkeit und die Arbeitsmoral geerbt, von seiner Mutter vielleicht eine gewisse Zurückhaltung im Ausdruck. Doch anders als Brinley fühlt er sich auf dem Gestüt zu Hause. Hier ist sein Platz, hier ist er richtig.</p><p>Ioan ist kein Anführer im klassischen Sinn, kein Planer und kein Redner. Aber er ist jemand, auf den man sich verlässt, wenn etwas getan werden muss – und genau das macht ihn zu einem wichtigen Teil des Hauses Caerthwyn.</p>",
+        "documentsTitle": "Gestüt und Familie",
+        "documents": [
+          {
+            "title": "Gestüt Caerthwyn",
+            "text": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+            "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=gestuet-caerthwyn"
+          },
+          {
+            "title": "Stammbaum Caerthwyn",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-caerthwyn&mode=view&person=ioan-caerthwyn"
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z",
+    "aliases": []
+  }
+}

@@ -63,7 +63,8 @@ function founderPerson({ id, name, title, sex, birth, death, houseId, familyRole
   };
 }
 
-export function createEmptyFamily(familyId = 'neue-familie') {
+export function createEmptyFamily(familyId = 'neue-familie', values = {}) {
+  const placement = creationPlacement(values);
   return normalizeFamily({
     document: {
       id: familyId,
@@ -71,7 +72,7 @@ export function createEmptyFamily(familyId = 'neue-familie') {
       motto: '',
       description: '',
       emblem: '',
-      houseProfile: normalizeHouseProfile()
+      houseProfile: creationHouseProfile(values, placement)
     },
     persons: [],
     partnerships: [],
@@ -79,6 +80,7 @@ export function createEmptyFamily(familyId = 'neue-familie') {
     houses: [],
     cadetBranches: [],
     timeJumps: [],
+    extensions: registryExtension(placement),
     view: {
       focusPersonId: '',
       orientation: 'vertical',

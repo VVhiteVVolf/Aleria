@@ -93,7 +93,7 @@ export function replaceHouseDraft(current, incoming, areas, plans) {
   const maps = Object.fromEntries(mapFields.map(field => [field, {
     ...takeEntries(current[field], key => !includesField(field, key, keys, areas)), ...part[field],
   }]));
-  return { ...maps, posts: [...outside, ...part.posts],
+  return { ...current, ...maps, posts: [...outside, ...part.posts],
     removed: [...current.removed.filter(key => !keys.has(key)), ...part.removed],
     applicants: [...new Set([...current.applicants, ...part.applicants])],
     assignmentNames: { ...current.assignmentNames, ...part.assignmentNames },

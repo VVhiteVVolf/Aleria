@@ -39,14 +39,21 @@
       <img class="landing-hero-art" src="../AleriaAlmanach/assets/cenyr-play-regions/castell-pendrag/scenes/koenigliches-archiv-v1.webp" width="960" height="1440" alt="">
     </header>
 
-    <section class="landing-spotlight" id="landing-spotlight" aria-live="polite" hidden>
+    <section class="landing-spotlight" id="landing-spotlight" aria-labelledby="landing-spotlight-eyebrow" hidden>
       <div class="landing-spotlight-icon" aria-hidden="true">✦</div>
-      <div class="landing-spotlight-body">
-        <p class="landing-spotlight-eyebrow" id="landing-spotlight-eyebrow">Wusstest du schon?</p>
+      <div class="landing-spotlight-body" aria-live="polite" aria-atomic="true">
+        <h2 class="landing-spotlight-eyebrow" id="landing-spotlight-eyebrow">Aus den Familienchroniken</h2>
         <p class="landing-spotlight-text" id="landing-spotlight-text"></p>
-        <p class="landing-spotlight-source" id="landing-spotlight-source" hidden></p>
+        <p class="landing-spotlight-source"><a id="landing-spotlight-source"></a></p>
       </div>
-      <button class="button button--quiet landing-spotlight-next" type="button" id="landing-spotlight-next">Nächster Fakt →</button>
+      <button class="button button--quiet landing-spotlight-next" type="button" id="landing-spotlight-next">Nächste Notiz →</button>
+    </section>
+
+    <section class="landing-content" id="landing-recent" aria-labelledby="landing-recent-title" hidden>
+      <div class="landing-intro">
+        <h2 id="landing-recent-title">Neue Familienakten</h2>
+      </div>
+      <ol class="landing-recent-grid" role="list"></ol>
     </section>
 
     <section class="landing-content" aria-labelledby="landing-trivia-title">
@@ -70,8 +77,6 @@
     </footer>
   </main>
 
-  <script src="../AleriaAlmanach/modules/aleria-gpt/aleria-gpt-config.js"></script>
-  <script src="../AleriaAlmanach/modules/aleria-gpt/aleria-gpt-client.js"></script>
-  <script type="module" src="assets/js/landing-app.js?v=20261104-content-lore-v1"></script>
+  <script type="module" src="assets/js/landing-app.js?v=20261205-familienchroniken"></script>
 </body>
 </html>

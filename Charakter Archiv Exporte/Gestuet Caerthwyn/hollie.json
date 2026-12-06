@@ -1,0 +1,127 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-05T00:00:00Z",
+  "assignedTab": "Gestüt Caerthwyn",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "preserveWorldPersonIdentity": true,
+  "character": {
+    "id": "person--family-tree--hollie",
+    "identity": {
+      "worldPersonId": "person--family-tree--hollie"
+    },
+    "genealogy": {
+      "worldPersonId": "person--family-tree--hollie",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1680",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "married",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-caerthwyn",
+          "personId": "hollie",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-05T00:00:00Z",
+          "lastSyncedAt": "2026-12-05T00:00:00Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-caerthwyn&mode=view&person=hollie",
+          "fingerprint": "{\"name\":\"Hollie\",\"title\":\"\",\"birth\":\"1680\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caerthwyn/hollie.jpg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"sath-caerthwyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caerthwyn--sath-caerthwyn\",\"name\":\"Sath Caerthwyn\"}],\"children\":[{\"personId\":\"reece-caerthwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caerthwyn--reece-caerthwyn\",\"name\":\"Reece Caerthwyn\"},{\"personId\":\"ffion-caerthwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caerthwyn--ffion-caerthwyn\",\"name\":\"Ffion Caerthwyn\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [],
+        "partners": [
+          {
+            "personId": "sath-caerthwyn",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-caerthwyn--sath-caerthwyn",
+            "name": "Sath Caerthwyn"
+          }
+        ],
+        "children": [
+          {
+            "personId": "reece-caerthwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-caerthwyn--reece-caerthwyn",
+            "name": "Reece Caerthwyn"
+          },
+          {
+            "personId": "ffion-caerthwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-caerthwyn--ffion-caerthwyn",
+            "name": "Ffion Caerthwyn"
+          }
+        ]
+      }
+    },
+    "name": "Hollie",
+    "title": "Gasthausbetrieb und Zimmer",
+    "role": "Gasthausbetrieb und Zimmer",
+    "gender": "weiblich",
+    "status": "active",
+    "archived": false,
+    "birth": "1680",
+    "fraktion": "Gestüt Caerthwyn",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+    "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+    "portrait": "/Stammbäume/assets/images/portraits/haus-caerthwyn/hollie.jpg",
+    "bio": "Hollie Caerthwyn ist die Frau von Sath – und für viele das erste Gesicht, an das sie denken, wenn sie an das Gestüt der Caerthwyn denken. Wo ihr Mann Ordnung, Wissen und Verantwortung verkörpert, ist Hollie Wärme, Beständigkeit und Zuhause.\n\nIn jüngeren Jahren war sie selbst Pferdeausbilderin. Sie verstand Tiere, wusste mit ihrer Ungeduld ebenso umzugehen wie mit ihrer Angst. Auch heute noch ist dieses Wissen in ihr lebendig, doch das Alter hat ihre Aufgaben verändert. Offiziell kümmert sie sich um das Haus, um die Zimmer des gestütseigenen Gasthauses, um Wäsche, Mahlzeiten und all das, was selten erwähnt, aber immer vermisst wird, wenn es fehlt.\n\nIn Wahrheit hilft Hollie überall dort aus, wo sie gebraucht wird. Sie trägt keine Titel und stellt keine Ansprüche. Sie ist einfach da.\n\nIhre Art ist ruhig und freundlich, niemals aufdringlich. Man fühlt sich in ihrer Nähe willkommen, selbst dann, wenn man nichts sagt. Arbeiter, Gäste, Händler oder Boten – viele kommen mit Sorgen, die sie nicht aussprechen wollten, und gehen mit dem Gefühl, dass sie leichter geworden sind. Hollie hört zu, ohne zu drängen, und tröstet, ohne Mitleid.\n\nFür das Gestüt ist sie die emotionale Verankerung. Sie hält es zusammen, nicht durch Befehle, sondern durch Fürsorge. Während Sath nachts bei einem kranken Pferd wacht, sorgt Hollie dafür, dass ein warmes Essen bereitsteht. Während andere weiterziehen, bleibt sie – verlässlich, sanft und unerschütterlich.\n\nMan sagt, dass kein Pferd im Gestüt ruhiger schläft als jenes, dessen Stall Hollie am Abend noch einmal besucht hat. Und kein Mensch fühlt sich verloren, wenn sie ihm mit einem leisen Lächeln bedeutet, dass er bleiben darf.",
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Hollie",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Hollie"
+        },
+        {
+          "label": "Aufgabe",
+          "value": "Gasthausbetrieb und Zimmer"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn"
+        },
+        {
+          "label": "Beziehung",
+          "value": "Ehefrau von Sath"
+        },
+        {
+          "label": "Geburt",
+          "value": "1680"
+        }
+      ],
+      "biography": {
+        "portrait": "/Stammbäume/assets/images/portraits/haus-caerthwyn/hollie.jpg",
+        "biographyTitle": "Gasthausbetrieb und Zimmer",
+        "biographyText": "<p>Hollie Caerthwyn ist die Frau von Sath – und für viele das erste Gesicht, an das sie denken, wenn sie an das Gestüt der Caerthwyn denken. Wo ihr Mann Ordnung, Wissen und Verantwortung verkörpert, ist Hollie Wärme, Beständigkeit und Zuhause.</p><p>In jüngeren Jahren war sie selbst Pferdeausbilderin. Sie verstand Tiere, wusste mit ihrer Ungeduld ebenso umzugehen wie mit ihrer Angst. Auch heute noch ist dieses Wissen in ihr lebendig, doch das Alter hat ihre Aufgaben verändert. Offiziell kümmert sie sich um das Haus, um die Zimmer des gestütseigenen Gasthauses, um Wäsche, Mahlzeiten und all das, was selten erwähnt, aber immer vermisst wird, wenn es fehlt.</p><p>In Wahrheit hilft Hollie überall dort aus, wo sie gebraucht wird. Sie trägt keine Titel und stellt keine Ansprüche. Sie ist einfach da.</p><p>Ihre Art ist ruhig und freundlich, niemals aufdringlich. Man fühlt sich in ihrer Nähe willkommen, selbst dann, wenn man nichts sagt. Arbeiter, Gäste, Händler oder Boten – viele kommen mit Sorgen, die sie nicht aussprechen wollten, und gehen mit dem Gefühl, dass sie leichter geworden sind. Hollie hört zu, ohne zu drängen, und tröstet, ohne Mitleid.</p><p>Für das Gestüt ist sie die emotionale Verankerung. Sie hält es zusammen, nicht durch Befehle, sondern durch Fürsorge. Während Sath nachts bei einem kranken Pferd wacht, sorgt Hollie dafür, dass ein warmes Essen bereitsteht. Während andere weiterziehen, bleibt sie – verlässlich, sanft und unerschütterlich.</p><p>Man sagt, dass kein Pferd im Gestüt ruhiger schläft als jenes, dessen Stall Hollie am Abend noch einmal besucht hat. Und kein Mensch fühlt sich verloren, wenn sie ihm mit einem leisen Lächeln bedeutet, dass er bleiben darf.</p>",
+        "documentsTitle": "Gestüt und Familie",
+        "documents": [
+          {
+            "title": "Gestüt Caerthwyn",
+            "text": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+            "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=gestuet-caerthwyn"
+          },
+          {
+            "title": "Stammbaum Caerthwyn",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-caerthwyn&mode=view&person=hollie"
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z"
+  }
+}

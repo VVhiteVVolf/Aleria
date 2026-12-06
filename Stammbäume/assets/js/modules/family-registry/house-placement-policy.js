@@ -22,6 +22,14 @@ function normalizePath(value) {
   return (Array.isArray(value) ? value : []).map(cleanText);
 }
 
+export function getKnownFolderDepth(folderPath, knownFolderPath) {
+  const path = normalizePath(folderPath);
+  const known = normalizePath(knownFolderPath);
+  let depth = 0;
+  while (path[depth] && path[depth] === known[depth]) depth += 1;
+  return depth;
+}
+
 function trimTrailingEmptyLevels(path, icons) {
   const nextPath = [...path];
   const nextIcons = [...icons];
@@ -75,12 +83,14 @@ export function assertValidHousePlacement(value = {}) {
   if (placement.folderPath.length < REQUIRED_HOUSE_PLACEMENT_LEVELS.length) {
     throw new Error('Der Registerpfad muss vom Reich bis zur Ortschaft vollständig sein.');
   }
+  // Ein bestehender Registerzweig kann amtlich ohne eigenes Icon geführt sein.
+  const knownDepth = getKnownFolderDepth(placement.folderPath, value.knownFolderPath);
   placement.folderPath.forEach((segment, index) => {
     if (!segment) {
       const level = REQUIRED_HOUSE_PLACEMENT_LEVELS[index]?.label || `Pfadstufe ${index + 1}`;
       throw new Error(`Bitte die Pfadstufe „${level}“ ausfüllen.`);
     }
-    if (!placement.folderIcons[index]) {
+    if (index >= knownDepth && !placement.folderIcons[index]) {
       throw new Error(`Bitte ein Icon für „${segment}“ angeben.`);
     }
   });

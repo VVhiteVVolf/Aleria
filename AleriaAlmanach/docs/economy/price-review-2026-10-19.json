@@ -4,11 +4,11 @@
   "moneyUnit": "Kupfertaler",
   "method": "Interne Konsistenzprüfung einer fiktiven Wirtschaft. Vergleichsskala: 24 KT sparsamer Vierpersonenbedarf + 3 KT freie Mittel; 27 KT Hafenlohn bei sechs Diensttagen. Keine historische Preisstatistik.",
   "summary": {
-    "rows": 1689,
+    "rows": 1699,
     "adjusted": 139,
     "retained": 1343,
     "notOffered": 205,
-    "unavailable": 2,
+    "unavailable": 12,
     "eligibleVenues": 27,
     "horseAndLivestockPriceChanges": 0
   },
@@ -345,6 +345,20 @@
       ],
       "eligible": false,
       "reason": "Kalkulation für diesen Ort ausdrücklich zurückgestellt."
+    },
+    {
+      "id": "gestuet-caerthwyn",
+      "title": "Gestüt Caerthwyn",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Gwendolyns Ufer",
+        "Bannkreis Castell Rhewglyn",
+        "Gestüt Caerthwyn"
+      ],
+      "eligible": false,
+      "reason": "Kein konkret erwerbbares Güter- oder Badeangebot."
     },
     {
       "id": "gwynthor-zuberhaus-reine-ratte",
@@ -26896,6 +26910,218 @@
       ],
       "decision": "beibehalten",
       "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
+    },
+    {
+      "source": "Gestüt Caerthwyn",
+      "moduleId": "gestuet-caerthwyn",
+      "pageIndex": 6,
+      "itemIndex": 0,
+      "id": "gullfaxi",
+      "optionIndex": 0,
+      "name": "Gullfaxi",
+      "unit": "1 Pferd",
+      "price": null,
+      "category": "pferde",
+      "status": "unavailable",
+      "before": null,
+      "after": null,
+      "decision": "nicht erhältlich",
+      "reason": "Bewusst nicht erhältlich; kein Absatz in der Kalkulation."
+    },
+    {
+      "source": "Gestüt Caerthwyn",
+      "moduleId": "gestuet-caerthwyn",
+      "pageIndex": 6,
+      "itemIndex": 1,
+      "id": "morgan",
+      "optionIndex": 0,
+      "name": "Morgan",
+      "unit": "1 Pferd",
+      "price": null,
+      "category": "pferde",
+      "status": "unavailable",
+      "before": null,
+      "after": null,
+      "decision": "nicht erhältlich",
+      "reason": "Bewusst nicht erhältlich; kein Absatz in der Kalkulation."
+    },
+    {
+      "source": "Gestüt Caerthwyn",
+      "moduleId": "gestuet-caerthwyn",
+      "pageIndex": 6,
+      "itemIndex": 2,
+      "id": "windric",
+      "optionIndex": 0,
+      "name": "Windric",
+      "unit": "1 Pferd",
+      "price": null,
+      "category": "pferde",
+      "status": "unavailable",
+      "before": null,
+      "after": null,
+      "decision": "nicht erhältlich",
+      "reason": "Bewusst nicht erhältlich; kein Absatz in der Kalkulation."
+    },
+    {
+      "source": "Gestüt Caerthwyn",
+      "moduleId": "gestuet-caerthwyn",
+      "pageIndex": 6,
+      "itemIndex": 3,
+      "id": "milchschnitte",
+      "optionIndex": 0,
+      "name": "Milchschnitte",
+      "unit": "1 Pferd",
+      "price": {
+        "minCopper": 250,
+        "maxCopper": 250
+      },
+      "category": "pferde",
+      "status": "unavailable",
+      "before": null,
+      "after": [
+        250,
+        250
+      ],
+      "decision": "nicht erhältlich",
+      "reason": "Bewusst nicht erhältlich; kein Absatz in der Kalkulation."
+    },
+    {
+      "source": "Gestüt Caerthwyn",
+      "moduleId": "gestuet-caerthwyn",
+      "pageIndex": 7,
+      "itemIndex": 0,
+      "id": "brandlauf",
+      "optionIndex": 0,
+      "name": "Brandlauf",
+      "unit": "1 Pferd",
+      "price": {
+        "minCopper": 35000,
+        "maxCopper": 65000
+      },
+      "category": "pferde",
+      "status": "unavailable",
+      "before": null,
+      "after": [
+        35000,
+        65000
+      ],
+      "decision": "nicht erhältlich",
+      "reason": "Bewusst nicht erhältlich; kein Absatz in der Kalkulation."
+    },
+    {
+      "source": "Gestüt Caerthwyn",
+      "moduleId": "gestuet-caerthwyn",
+      "pageIndex": 7,
+      "itemIndex": 1,
+      "id": "faelon",
+      "optionIndex": 0,
+      "name": "Faelon",
+      "unit": "1 Pferd",
+      "price": {
+        "minCopper": 15000,
+        "maxCopper": 25000
+      },
+      "category": "pferde",
+      "status": "unavailable",
+      "before": null,
+      "after": [
+        15000,
+        25000
+      ],
+      "decision": "nicht erhältlich",
+      "reason": "Bewusst nicht erhältlich; kein Absatz in der Kalkulation."
+    },
+    {
+      "source": "Gestüt Caerthwyn",
+      "moduleId": "gestuet-caerthwyn",
+      "pageIndex": 7,
+      "itemIndex": 2,
+      "id": "tharion",
+      "optionIndex": 0,
+      "name": "Tharion",
+      "unit": "1 Pferd",
+      "price": {
+        "minCopper": 10000,
+        "maxCopper": 15000
+      },
+      "category": "pferde",
+      "status": "unavailable",
+      "before": null,
+      "after": [
+        10000,
+        15000
+      ],
+      "decision": "nicht erhältlich",
+      "reason": "Bewusst nicht erhältlich; kein Absatz in der Kalkulation."
+    },
+    {
+      "source": "Gestüt Caerthwyn",
+      "moduleId": "gestuet-caerthwyn",
+      "pageIndex": 7,
+      "itemIndex": 3,
+      "id": "branneth",
+      "optionIndex": 0,
+      "name": "Branneth",
+      "unit": "1 Pferd",
+      "price": {
+        "minCopper": 8000,
+        "maxCopper": 12000
+      },
+      "category": "pferde",
+      "status": "unavailable",
+      "before": null,
+      "after": [
+        8000,
+        12000
+      ],
+      "decision": "nicht erhältlich",
+      "reason": "Bewusst nicht erhältlich; kein Absatz in der Kalkulation."
+    },
+    {
+      "source": "Gestüt Caerthwyn",
+      "moduleId": "gestuet-caerthwyn",
+      "pageIndex": 7,
+      "itemIndex": 4,
+      "id": "uchel",
+      "optionIndex": 0,
+      "name": "Uchel",
+      "unit": "1 Pferd",
+      "price": {
+        "minCopper": 25000,
+        "maxCopper": 35000
+      },
+      "category": "pferde",
+      "status": "unavailable",
+      "before": null,
+      "after": [
+        25000,
+        35000
+      ],
+      "decision": "nicht erhältlich",
+      "reason": "Bewusst nicht erhältlich; kein Absatz in der Kalkulation."
+    },
+    {
+      "source": "Gestüt Caerthwyn",
+      "moduleId": "gestuet-caerthwyn",
+      "pageIndex": 7,
+      "itemIndex": 5,
+      "id": "kratzer",
+      "optionIndex": 0,
+      "name": "Kratzer",
+      "unit": "1 Pferd",
+      "price": {
+        "minCopper": 200,
+        "maxCopper": 400
+      },
+      "category": "pferde",
+      "status": "unavailable",
+      "before": null,
+      "after": [
+        200,
+        400
+      ],
+      "decision": "nicht erhältlich",
+      "reason": "Bewusst nicht erhältlich; kein Absatz in der Kalkulation."
     },
     {
       "source": "Die Reine Ratte",

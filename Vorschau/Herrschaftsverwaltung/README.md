@@ -13,7 +13,7 @@ Hausämter und Dienstbindungen aus den bestehenden Registern. Am Grafenhof
 werden die Orte seiner direkten Domäne verwendet. Belegte Personen bilden
 den Ausgangsstand. Die Stammbaumsuche startet in der ausgewählten Grafschaft.
 Die Suche nach freien Posten kann über „Gebiet“ auf ganz Cenyr erweitert
-werden. Version 11 speichert den Gesamtentwurf und persönliche Hofdienste. Der Import
+werden. Version 12 speichert auch geplante Hausunterordnungen. Der Import
 einer früheren lokalen Fassung lässt inzwischen angelegte Entwürfe der
 weiteren Herrschaften bestehen.
 
@@ -39,6 +39,13 @@ Direkteinstiege. Die Auswahl umfasst außerdem Draig, Saethwyr, Gafyr und Wyrm.
 Die regulären Rats- und Hofansichten nutzen dieselben Amtspläne. Über
 „Besetzung in der Werkstatt bearbeiten“ gelangt man vom offiziellen Amtsfenster
 direkt zur bearbeitbaren Stelle. Die Vikariate sind vom Patriarchat aus erreichbar.
+
+Der Amtsstand vom 27. November 2026 übernimmt 64 Besetzungen in Saethwyr,
+Gafyr, Wyrm und Draig. Die Spionageleitung der Saethwyr ist frei. Zwei
+freie Zusatzstellen wurden gestrichen. Gespeicherte eigene Einträge zu
+diesen Stellen lassen sich weiter bearbeiten. In Gwaulwyn führt Ruprecht
+von Hochreuth das Lehensamt und Goronvy Caws das Bürgermeisteramt.
+[Quellenabgleich](../../diagnostics/celtigerns-wacht-aemter-20261127/source-inventory.json)
 
 ## Ortsregierungen und Räte
 
@@ -125,6 +132,22 @@ Verwaltung und die Dyarchie von Camruisge verwenden ihre eigenen Einstiege.
   Flottenkommandos aus alten Entwürfen bleiben als übrige Rollen erhalten. Import,
   Zurücksetzen und einzelne Änderungen lassen sich rückgängig machen.
 
+## Häuser unterordnen
+
+In der Werkstatt des künftigen Lehnshauses öffnet „Häuser unterordnen“ die
+Suche. Die Treffer zeigen Haus oder Familie und die zugehörige Grafschaft.
+Beim Öffnen stehen Häuser aus der gewählten Grafschaft zuerst.
+Die Auswahl stellt den bisherigen und den neuen Lehnsherrn gegenüber.
+Nach dem Übernehmen erscheint die Zuordnung unter „Geplante Unterordnungen“
+im browserlokalen Entwurf der gewählten Herrschaft. Eine bereits geplante
+Unterordnung lässt sich einem anderen Lehnshaus zuteilen oder zurücknehmen.
+Die Änderung ist rückgängig zu machen.
+
+Der Gesamtentwurf sowie Grafschafts- und Herrschaftsauszüge enthalten die
+geplanten Zuordnungen zusammen mit den übrigen Änderungen des gewählten
+Bereichs. Der JSON-Abschnitt `houseSubordinations` nennt Haus, bisherigen
+und geplanten Lehnsherrn. Reine Amtsauszüge umfassen die Amtsplanung.
+
 ## Teilentwürfe
 
 Die Auswahl „Entwurfsbereich“ am Kopf der Werkstatt umfasst ganz Cenyr,
@@ -172,8 +195,8 @@ Vorbereitungsseiten verwenden relative Dateipfade.
   prüft Amtsporträts und nutzt verfügbare Bilder derselben Weltpersonenkennung
   aus dem Stammbaum oder Almanach. Archivierte Bildadressen führen zu lokalen
   Webfassungen. Die Originale sind im Bildmanifest des Verwaltungskatalogs belegt.
-  Arawn, Tegyr und Torri sind als Amtsfiguren belegt. Ihre Familienzuordnung
-  bleibt offen.
+  Tegyr und Torri sind als Amtsfiguren belegt. Arawn steht als ehemaliger
+  Schatten in der Bewerberliste der Saethwyr. Ihre Familienzuordnung ist offen.
 - **Grafschaft.** `shared/cenyr-administration/county-reference.mjs` bindet die acht redaktionellen
   Quellen aus `Kontinente/modules/administration/data/celtigerns-*.mjs` ein.
   Der Identitätsabgleich vom 7. November 2026 steht unter
@@ -198,8 +221,8 @@ Vorbereitungsseiten verwenden relative Dateipfade.
   Tiefenwyrm. Unbenannte Almanach-Rollenvorlagen bleiben freie Stellen.
 - **Ritterfürsten.** Module für die Fächer, den persönlichen Vikariatsstab und
   die örtlichen Stellen stehen in `office-plans.mjs`, `vicariate-plan.mjs` und
-  `local-offices.mjs`. Gafyr hat fünf Diakone. Saethwyr und Wyrm haben
-  jeweils vier Diakone, da ihre fünften Orte als Türme geführt werden.
+  `local-offices.mjs`. Gafyr und Saethwyr haben je fünf Diakone. Caer
+  Gwaunhir ist eine Burgsiedlung. Wyrm hat vier Diakone und den Turm Brynmawr.
   Landrichter, Rentmeister und Zellenführer haben einen Sitz je Ort.
   Die Vikariate erhalten einen Dechanten, einen kleinen Schutzdienst mit
   Schwurrittern und Schwurknechten sowie persönliche Büßer unter

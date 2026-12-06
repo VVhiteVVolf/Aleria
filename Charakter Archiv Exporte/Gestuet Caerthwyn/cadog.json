@@ -1,0 +1,68 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-05T00:00:00Z",
+  "assignedTab": "Gestüt Caerthwyn",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "preserveWorldPersonIdentity": true,
+  "character": {
+    "id": "caerthwyn-cadog",
+    "identity": {
+      "worldPersonId": "caerthwyn-cadog"
+    },
+    "genealogy": {
+      "worldPersonId": "caerthwyn-cadog",
+      "sex": "male",
+      "sources": []
+    },
+    "name": "Cadog",
+    "title": "Hof- und Gerätemeister",
+    "role": "Hof- und Gerätemeister",
+    "gender": "männlich",
+    "status": "active",
+    "archived": false,
+    "fraktion": "Gestüt Caerthwyn",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+    "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+    "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/cadog.jpg",
+    "bio": "Cadog ist etwa zweiundfünfzig Jahre alt und der Mann, der dafür sorgt, dass das Gestüt der Caerthwyn nicht nur lebt, sondern funktioniert. Er ist Hof- und Gerätemeister – verantwortlich für Logistik, Futter, Beschlagmaterial, Werkzeuge und alles, was nicht atmet, aber unverzichtbar ist. Wenn etwas repariert, erneuert, umgebaut oder neu errichtet werden muss, landet es bei ihm.\n\nCadog ist schlank, aufrecht und von einer Strenge, die man eher spürt als hört. Sein Haar trägt er streng zurückgebunden, seinen Bart sauber gepflegt. Sein Blick wirkt oft leicht missbilligend, als prüfe er ständig, ob etwas nicht genau so ist, wie es sein sollte. Meist hat er recht.\n\nEr denkt in Abläufen, Vorräten und Haltbarkeit. Er weiß, wann Holz nachgibt, wann Eisen ersetzt werden muss, wann ein Stall zu alt ist und wann ein Umbau unumgänglich wird. Er hält den Betrieb technisch am Laufen – leise, zuverlässig und ohne Aufhebens. Viele bemerken seine Arbeit erst dann, wenn sie fehlt.\n\nCadog ist pedantisch, aber nicht kleinlich. Ordnung ist für ihn kein Selbstzweck, sondern Voraussetzung dafür, dass Menschen und Tiere sicher arbeiten können. Werkzeuge haben ihren Platz, Material seine Frist, Reparaturen ihren Zeitpunkt. Wer nachlässig ist, wird von ihm korrigiert – ohne Zorn, aber ohne Nachsicht.\n\nIm Umgang mit anderen ist Cadog knapp und sachlich. Er redet nicht viel, verschwendet keine Worte und duldet keinen Unsinn. Doch hinter der Strenge steckt Verantwortung. Er trägt das Gestüt auf eine andere Weise als Sath oder Brynn – nicht mit Wissen über Tiere oder Menschen, sondern mit Überblick über das Ganze.\n\nDiejenigen, die ihn lange kennen, wissen: Wenn Cadog fehlt, bricht Chaos aus.\n\nNicht sofort, nicht laut – aber unaufhaltsam.\n\nEr ist kein Mann des Rampenlichts. Doch ohne ihn würde kein Tor halten, kein Stall stehen und kein Wagen rollen. Cadog sorgt dafür, dass alles da ist, wo es sein muss – bevor jemand merkt, dass es gebraucht wird.",
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Cadog",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Cadog"
+        },
+        {
+          "label": "Aufgabe",
+          "value": "Hof- und Gerätemeister"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn"
+        },
+        {
+          "label": "Beziehung",
+          "value": "Ehemann von Gwenifer, Vater von Brychan"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/cadog.jpg",
+        "biographyTitle": "Hof- und Gerätemeister",
+        "biographyText": "<p>Cadog ist etwa zweiundfünfzig Jahre alt und der Mann, der dafür sorgt, dass das Gestüt der Caerthwyn nicht nur lebt, sondern funktioniert. Er ist Hof- und Gerätemeister – verantwortlich für Logistik, Futter, Beschlagmaterial, Werkzeuge und alles, was nicht atmet, aber unverzichtbar ist. Wenn etwas repariert, erneuert, umgebaut oder neu errichtet werden muss, landet es bei ihm.</p><p>Cadog ist schlank, aufrecht und von einer Strenge, die man eher spürt als hört. Sein Haar trägt er streng zurückgebunden, seinen Bart sauber gepflegt. Sein Blick wirkt oft leicht missbilligend, als prüfe er ständig, ob etwas nicht genau so ist, wie es sein sollte. Meist hat er recht.</p><p>Er denkt in Abläufen, Vorräten und Haltbarkeit. Er weiß, wann Holz nachgibt, wann Eisen ersetzt werden muss, wann ein Stall zu alt ist und wann ein Umbau unumgänglich wird. Er hält den Betrieb technisch am Laufen – leise, zuverlässig und ohne Aufhebens. Viele bemerken seine Arbeit erst dann, wenn sie fehlt.</p><p>Cadog ist pedantisch, aber nicht kleinlich. Ordnung ist für ihn kein Selbstzweck, sondern Voraussetzung dafür, dass Menschen und Tiere sicher arbeiten können. Werkzeuge haben ihren Platz, Material seine Frist, Reparaturen ihren Zeitpunkt. Wer nachlässig ist, wird von ihm korrigiert – ohne Zorn, aber ohne Nachsicht.</p><p>Im Umgang mit anderen ist Cadog knapp und sachlich. Er redet nicht viel, verschwendet keine Worte und duldet keinen Unsinn. Doch hinter der Strenge steckt Verantwortung. Er trägt das Gestüt auf eine andere Weise als Sath oder Brynn – nicht mit Wissen über Tiere oder Menschen, sondern mit Überblick über das Ganze.</p><p>Diejenigen, die ihn lange kennen, wissen: Wenn Cadog fehlt, bricht Chaos aus.</p><p>Nicht sofort, nicht laut – aber unaufhaltsam.</p><p>Er ist kein Mann des Rampenlichts. Doch ohne ihn würde kein Tor halten, kein Stall stehen und kein Wagen rollen. Cadog sorgt dafür, dass alles da ist, wo es sein muss – bevor jemand merkt, dass es gebraucht wird.</p>",
+        "documentsTitle": "Gestüt und Familie",
+        "documents": [
+          {
+            "title": "Gestüt Caerthwyn",
+            "text": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+            "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=gestuet-caerthwyn"
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z"
+  }
+}

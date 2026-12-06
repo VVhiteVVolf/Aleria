@@ -72,6 +72,13 @@
   --card-metal: linear-gradient(135deg, #f8dea0, #9a5a36 42%, #e8bc61 70%, #793b30);
 }
 
+.aleria-person-card.frame-legitimized {
+  --card-raster: url('../images/frames/person-b-legitimized-v1.webp');
+  --card-ink: #21160c;
+  --card-muted-ink: #2a1b10;
+  --card-rule: #6a401b;
+}
+
 .aleria-person-card.lineage-mainline,
 .aleria-person-card.lineage-head {
   filter:

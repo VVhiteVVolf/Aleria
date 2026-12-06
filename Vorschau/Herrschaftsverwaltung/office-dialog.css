@@ -45,7 +45,7 @@
 .office-title-editor h2 { font-size: 1.35rem; }
 .office-title-editor p, .office-title-editor label { font-size: .85rem; }
 .office-title-editor p { color: var(--muted); }
-.office-title-editor :is(input, select) {
+.office-title-editor :is(input:not([type="radio"]), select) {
   display: block; width: 100%; min-height: 42px; margin-top: 4px; padding: 6px 8px;
   border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-size: 1rem;
 }

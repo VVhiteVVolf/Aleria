@@ -48,7 +48,7 @@ async function loadWorkspaceData() {
 }
 
 const [{ createAppController }, { projectPayload, registryWorkspace }] = await Promise.all([
-  import('./ui/app-controller.js?v=20261205-relationship-matrix-links'),
+  import('./ui/app-controller.js?v=20261205-familien-workflows'),
   loadWorkspaceData()
 ]);
 const projectOriginFamily = registryWorkspace?.projectOriginFamily || projectPayload?.family;

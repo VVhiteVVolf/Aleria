@@ -4,10 +4,12 @@ import { PROJECT_FAMILY_PAYLOAD_PATH } from './project-family-payload.js';
 export const PROJECT_FAMILY_LISTING_ID = 'listing';
 export const PROJECT_FAMILY_LANDING_ID = 'landing';
 export const PROJECT_FAMILY_LANDING_FACTS_PREFIX = 'landing-facts-';
+export const PROJECT_FAMILY_LANDING_VERSION = 2;
 
 const validators = {
   [PROJECT_FAMILY_LISTING_ID]: catalog => Array.isArray(catalog?.records) && Array.isArray(catalog.folderDefinitions),
-  [PROJECT_FAMILY_LANDING_ID]: catalog => Array.isArray(catalog?.houses)
+  [PROJECT_FAMILY_LANDING_ID]: catalog => catalog?.version === PROJECT_FAMILY_LANDING_VERSION
+    && Array.isArray(catalog.houses) && Array.isArray(catalog.recentFamilies)
     && Number.isSafeInteger(catalog.factFiles) && catalog.factFiles >= 0 && Array.isArray(catalog.biographies)
 };
 
@@ -43,5 +45,6 @@ export async function loadProjectBrowsingCatalog(id, {
 
 export async function loadProjectLandingFacts(index, fetchRef = globalThis.fetch?.bind(globalThis)) {
   if (!fetchRef || !Number.isSafeInteger(index) || index < 0) return null;
-  return loadCatalog(`${PROJECT_FAMILY_LANDING_FACTS_PREFIX}${index}`, fetchRef, Array.isArray);
+  return loadCatalog(`${PROJECT_FAMILY_LANDING_FACTS_PREFIX}${index}`, fetchRef, facts => Array.isArray(facts)
+    && facts.every(fact => fact?.id && fact.text && fact.houseId && fact.houseTitle && !Object.hasOwn(fact, 'flavor')));
 }

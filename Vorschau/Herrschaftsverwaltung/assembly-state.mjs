@@ -9,9 +9,11 @@ import { CAMRUISGE_SCOPE } from '../../shared/cenyr-administration/camruisge-pla
 import { migrateAberllan } from './draft-camruisge.mjs';
 import { courtServiceTitle, indexCourtRetinues, readServiceRecipients, sourceServiceRecipient } from './court-service.mjs';
 import { describeHouseDraft, draftCoverage, importCoverage, projectHouseDraft, replaceHouseDraft } from './draft-transfer.mjs';
+import { createHouseSubordinationPlan } from './draft-house-subordination.mjs';
 
 const SCHEMA = 'aleria.herrschaftsplanung';
-const VERSION = 11;
+const VERSION = 12;
+const SCOPED_VERSION = 11;
 const KINGDOM_VERSION = 10;
 const LOCAL_AUTHORITIES_VERSION = 7;
 const MILITARY_VERSION = 5;
@@ -24,7 +26,7 @@ function readDraft(serialized) {
   try { data = JSON.parse(serialized); }
   catch { throw new Error('Die Datei enthält keinen lesbaren JSON-Entwurf.'); }
   if (data?.schema !== SCHEMA || !Number.isInteger(data.version) || data.version < 1 || data.version > VERSION
-    || !plainObject(data.houses) || (Object.hasOwn(data, 'scope') && (!data.scope || data.version < VERSION))) {
+    || !plainObject(data.houses) || (Object.hasOwn(data, 'scope') && (!data.scope || data.version < SCOPED_VERSION))) {
     throw new Error('Die Datei gehört zu keinem unterstützten Entwurf dieser Verwaltung.');
   }
   return data;
@@ -47,7 +49,10 @@ function validatePost(post, plans) {
     ...(templateId ? { templateId } : {}), ...(site ? { site } : {}) };
 }
 
-export function createAssemblyState(houses, free, { storage, treeCandidates = new Map(), people = new Map(), makeId = () => crypto.randomUUID() } = {}) {
+export function createAssemblyState(houses, free, {
+  storage, treeCandidates = new Map(), people = new Map(), subordinationHouses = [], makeId = () => crypto.randomUUID(),
+} = {}) {
+  const subordinationPlan = createHouseSubordinationPlan(houses, subordinationHouses);
   const scopes = new Map(houses.map(house => {
     const locations = locateOfficePosts(house.plans);
     return [house.id, {
@@ -132,7 +137,7 @@ export function createAssemblyState(houses, free, { storage, treeCandidates = ne
     const inputs = formerlyLocal && scopes.has(CAMRUISGE_SCOPE)
       ? migrateAberllan(data.houses, draft[CAMRUISGE_SCOPE]) : data.houses;
     const assignedFree = new Set();
-    return Object.fromEntries([...scopes].map(([scopeId, scope]) => {
+    const parsed = Object.fromEntries([...scopes].map(([scopeId, scope]) => {
       let input = inputs[scopeId];
       const version = formerlyLocal && scope.regional ? KINGDOM_VERSION : data.version;
       if (input === undefined && formerlyLocal && scope.regional) input = draft[scopeId];
@@ -203,6 +208,7 @@ export function createAssemblyState(houses, free, { storage, treeCandidates = ne
       }
       return [scopeId, source];
     }));
+    return subordinationPlan.restore(parsed, data.version < VERSION ? draft : inputs);
   }
 
   function serialize(selection) {
@@ -214,7 +220,9 @@ export function createAssemblyState(houses, free, { storage, treeCandidates = ne
     const structure = selection && Object.fromEntries([...coverage].map(([id, areas]) => [id,
       describeHouseDraft(scopes.get(id), areas, positions(id), post => post.occupantName || people.get(post.occupant)?.name || post.occupant),
     ]));
-    return JSON.stringify({ schema: SCHEMA, version: VERSION, ...(selection ? { scope: selection, structure } : {}), houses }, null, 2);
+    const houseSubordinations = subordinationPlan.changes(draft, coverage);
+    return JSON.stringify({ schema: SCHEMA, version: VERSION, ...(selection ? { scope: selection, structure } : {}),
+      ...(houseSubordinations.length ? { houseSubordinations } : {}), houses }, null, 2);
   }
 
   function save() {
@@ -244,7 +252,14 @@ export function createAssemblyState(houses, free, { storage, treeCandidates = ne
   const hasDraft = scopeId => draft[scopeId].posts.length > 0 || draft[scopeId].removed.length > 0
     || draft[scopeId].applicants.length > 0 || Object.keys(draft[scopeId].assignments).length > 0
     || Object.keys(draft[scopeId].titles).length > 0 || Object.keys(draft[scopeId].authorities).length > 0
-    || Object.keys(draft[scopeId].serviceRecipients).length > 0;
+    || Object.keys(draft[scopeId].serviceRecipients).length > 0 || Boolean(draft[scopeId].houseSubordinations);
+
+  function changeSubordination(scopeId, houseId, remove) {
+    const next = subordinationPlan.change(draft, scopeId, houseId, remove);
+    if (next === draft) return false;
+    commit(next);
+    return true;
+  }
 
   function addPosts(scopeId, fields, count) {
     if (!Number.isInteger(count) || count < 1 || count > MAX_ROLE_BATCH) {
@@ -272,6 +287,11 @@ export function createAssemblyState(houses, free, { storage, treeCandidates = ne
 
   return {
     positions, appointments, serialize, serviceRecipient,
+    subordinationLiege: subordinationPlan.liegeFor,
+    houseSubordinations: scopeId => subordinationPlan.changes(draft, new Map([[scopeId, null]])),
+    houseSubordination: houseId => subordinationPlan.describe(draft, houseId),
+    setHouseSubordination: (scopeId, houseId) => changeSubordination(scopeId, houseId, false),
+    removeHouseSubordination: (scopeId, houseId) => changeSubordination(scopeId, houseId, true),
     appointedPeople: () => currentAppointments().keys(),
     retinues: () => indexCourtRetinues(currentAppointments(), serviceRecipient),
     serviceRecipientChoices: scopeId => [...scopes.get(scopeId).household].map(id => people.get(id)).filter(Boolean),
@@ -381,7 +401,7 @@ export function createAssemblyState(houses, free, { storage, treeCandidates = ne
       const incoming = data.scope ? data.houses : parse(data);
       const next = { ...draft };
       for (const [id, areas] of coverage) next[id] = replaceHouseDraft(draft[id], incoming[id], areas, scopes.get(id).plans);
-      commit(parse({ version: VERSION, houses: next }));
+      commit(parse({ version: data.scope ? data.version : VERSION, houses: next }));
       return true;
     },
     undo() {
@@ -392,7 +412,7 @@ export function createAssemblyState(houses, free, { storage, treeCandidates = ne
     },
     reset(scopeId) {
       if (!hasDraft(scopeId)) return false;
-      changeHouse(scopeId, emptyHouse());
+      commit(subordinationPlan.validate({ ...draft, [scopeId]: emptyHouse() }));
       return true;
     },
   };

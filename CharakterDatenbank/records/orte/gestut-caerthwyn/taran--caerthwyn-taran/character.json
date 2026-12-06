@@ -1,0 +1,221 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--caerthwyn-taran",
+  "slug": "taran",
+  "identity": {
+    "name": "Taran",
+    "aliases": [],
+    "worldPersonId": "caerthwyn-taran"
+  },
+  "classification": {
+    "primary": {
+      "kind": "place",
+      "id": "gestut-caerthwyn",
+      "label": "Gestüt Caerthwyn",
+      "source": "archive-tab"
+    },
+    "familyStatus": "pending",
+    "families": [],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gestut-caerthwyn",
+        "label": "Gestüt Caerthwyn",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gestüt Caerthwyn"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "caerthwyn-taran",
+      "documentIds": [
+        "caerthwyn-taran"
+      ],
+      "documents": [
+        {
+          "documentId": "caerthwyn-taran",
+          "createdAt": "2026-12-05T00:00:00Z",
+          "updatedAt": "2026-12-05T00:00:00Z"
+        }
+      ]
+    },
+    "familyTree": [],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Gestuet Caerthwyn/taran.json",
+    "sourceExportedAt": "2026-12-05T00:00:00Z",
+    "sourceUpdatedAt": "2026-12-05T00:00:00Z",
+    "sourceDocumentIds": [
+      "caerthwyn-taran"
+    ],
+    "contentHash": "f252f5195555c987e8e1e1f1498a3d8a021471fbe563c91af01a399598c1ed99"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "gestuet-caerthwyn"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "caerthwyn-taran",
+        "identity": {
+          "worldPersonId": "caerthwyn-taran"
+        },
+        "genealogy": {
+          "worldPersonId": "caerthwyn-taran",
+          "sex": "male",
+          "sources": []
+        },
+        "name": "Taran",
+        "title": "Stalllehrling",
+        "role": "Stalllehrling",
+        "gender": "männlich",
+        "status": "active",
+        "archived": false,
+        "age": 16,
+        "fraktion": "Gestüt Caerthwyn",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+        "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+        "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/taran.jpg",
+        "bio": "Taran ist sechzehn Jahre alt und der junge Wilde unter den Pferdeburschen. Er ist Lehrbursche, immer einen Schritt zu schnell, oft zu laut und selten ganz still. Seine Neugier treibt ihn an, sein Wille, sich zu beweisen, bringt ihn regelmäßig in Schwierigkeiten. Stillstand ist für ihn kaum auszuhalten – er wirkt, als stünde er ständig unter Spannung.\n\nSein Blick ist entschlossen, beinahe trotzig, seine Haltung meist leicht nach vorne geneigt, als könne er es kaum erwarten, loszulegen. Abwarten fällt ihm schwer, ebenso das genaue Zuhören. Taran handelt aus dem Bauch heraus, schnell und mit voller Kraft – manchmal schneller, als gut für ihn ist. Seine Energie ist groß, seine Fehleranfälligkeit leider ebenfalls.\n\nVom Wesen her ist Taran ungestüm, neugierig und gelegentlich frech. Er meint es selten böse, doch er denkt nicht immer bis zum Ende. Er will zeigen, dass er es kann, dass er dazugehört. Sein unausgesprochener Leitsatz scheint stets derselbe zu sein: „Ich kann das schon.“\n\nAuf dem Gestüt eckt er damit an. Der Stallmeister hat wenig Geduld mit ihm und hält ihn für zu unruhig und zu wenig diszipliniert für die Arbeit mit den Pferden. Reece hingegen erkennt das Potenzial in dem Jungen – rohe Kraft, Lernwillen und einen echten Bezug zu den Tieren. Hollie verteidigt ihn gelegentlich, meist dann, wenn Taran wieder einmal schneller gehandelt hat, als gut für ihn war.\n\nÄußerlich ist Taran schlank, mit zerzaustem Haar und lebhaften Augen. Selbst im Stehen scheint er nie ganz ruhig zu sein. Seine Kleidung ist schlicht und sichtbar zu groß geerbt: eine offene Tunika, hochgekrempelte Ärmel, nichts sitzt ganz richtig. Es stört ihn nicht. Wichtig ist für ihn nur, dass er arbeiten kann.\n\nTaran ist jemand, der aneckt – und in einem Hof, der von Ordnung, Rhythmus und Verantwortung lebt, ist das gefährlicher, als es auf den ersten Blick scheint. Doch ebenso klar ist: Wenn er lernt, seine Energie zu zügeln, könnte aus ihm mehr werden als nur ein weiterer Pferdebursche.\n\nNoch aber ist er vor allem eines:\n\nEin Junge, der unbedingt beweisen will, dass er dazugehört.",
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Taran",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Taran"
+            },
+            {
+              "label": "Aufgabe",
+              "value": "Stalllehrling"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn"
+            },
+            {
+              "label": "Beziehung",
+              "value": "Enkel von Madog"
+            },
+            {
+              "label": "Alter",
+              "value": "16 Jahre"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/taran.jpg",
+            "biographyTitle": "Stalllehrling",
+            "biographyText": "<p>Taran ist sechzehn Jahre alt und der junge Wilde unter den Pferdeburschen. Er ist Lehrbursche, immer einen Schritt zu schnell, oft zu laut und selten ganz still. Seine Neugier treibt ihn an, sein Wille, sich zu beweisen, bringt ihn regelmäßig in Schwierigkeiten. Stillstand ist für ihn kaum auszuhalten – er wirkt, als stünde er ständig unter Spannung.</p><p>Sein Blick ist entschlossen, beinahe trotzig, seine Haltung meist leicht nach vorne geneigt, als könne er es kaum erwarten, loszulegen. Abwarten fällt ihm schwer, ebenso das genaue Zuhören. Taran handelt aus dem Bauch heraus, schnell und mit voller Kraft – manchmal schneller, als gut für ihn ist. Seine Energie ist groß, seine Fehleranfälligkeit leider ebenfalls.</p><p>Vom Wesen her ist Taran ungestüm, neugierig und gelegentlich frech. Er meint es selten böse, doch er denkt nicht immer bis zum Ende. Er will zeigen, dass er es kann, dass er dazugehört. Sein unausgesprochener Leitsatz scheint stets derselbe zu sein: „Ich kann das schon.“</p><p>Auf dem Gestüt eckt er damit an. Der Stallmeister hat wenig Geduld mit ihm und hält ihn für zu unruhig und zu wenig diszipliniert für die Arbeit mit den Pferden. Reece hingegen erkennt das Potenzial in dem Jungen – rohe Kraft, Lernwillen und einen echten Bezug zu den Tieren. Hollie verteidigt ihn gelegentlich, meist dann, wenn Taran wieder einmal schneller gehandelt hat, als gut für ihn war.</p><p>Äußerlich ist Taran schlank, mit zerzaustem Haar und lebhaften Augen. Selbst im Stehen scheint er nie ganz ruhig zu sein. Seine Kleidung ist schlicht und sichtbar zu groß geerbt: eine offene Tunika, hochgekrempelte Ärmel, nichts sitzt ganz richtig. Es stört ihn nicht. Wichtig ist für ihn nur, dass er arbeiten kann.</p><p>Taran ist jemand, der aneckt – und in einem Hof, der von Ordnung, Rhythmus und Verantwortung lebt, ist das gefährlicher, als es auf den ersten Blick scheint. Doch ebenso klar ist: Wenn er lernt, seine Energie zu zügeln, könnte aus ihm mehr werden als nur ein weiterer Pferdebursche.</p><p>Noch aber ist er vor allem eines:</p><p>Ein Junge, der unbedingt beweisen will, dass er dazugehört.</p>",
+            "documentsTitle": "Gestüt und Familie",
+            "documents": [
+              {
+                "title": "Gestüt Caerthwyn",
+                "text": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+                "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=gestuet-caerthwyn"
+              }
+            ]
+          }
+        },
+        "createdAt": "2026-12-05T00:00:00Z",
+        "updatedAt": "2026-12-05T00:00:00Z"
+      }
+    ]
+  },
+  "character": {
+    "id": "caerthwyn-taran",
+    "identity": {
+      "worldPersonId": "caerthwyn-taran"
+    },
+    "genealogy": {
+      "worldPersonId": "caerthwyn-taran",
+      "sex": "male",
+      "sources": [],
+      "status": "",
+      "birth": "",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "",
+      "portraitPlaceholder": "",
+      "tags": [],
+      "relationships": {
+        "parents": [],
+        "partners": [],
+        "children": []
+      }
+    },
+    "name": "Taran",
+    "title": "Stalllehrling",
+    "role": "Stalllehrling",
+    "gender": "männlich",
+    "status": "active",
+    "archived": false,
+    "age": 16,
+    "fraktion": "Gestüt Caerthwyn",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+    "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+    "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/taran.jpg",
+    "bio": "Taran ist sechzehn Jahre alt und der junge Wilde unter den Pferdeburschen. Er ist Lehrbursche, immer einen Schritt zu schnell, oft zu laut und selten ganz still. Seine Neugier treibt ihn an, sein Wille, sich zu beweisen, bringt ihn regelmäßig in Schwierigkeiten. Stillstand ist für ihn kaum auszuhalten – er wirkt, als stünde er ständig unter Spannung.\n\nSein Blick ist entschlossen, beinahe trotzig, seine Haltung meist leicht nach vorne geneigt, als könne er es kaum erwarten, loszulegen. Abwarten fällt ihm schwer, ebenso das genaue Zuhören. Taran handelt aus dem Bauch heraus, schnell und mit voller Kraft – manchmal schneller, als gut für ihn ist. Seine Energie ist groß, seine Fehleranfälligkeit leider ebenfalls.\n\nVom Wesen her ist Taran ungestüm, neugierig und gelegentlich frech. Er meint es selten böse, doch er denkt nicht immer bis zum Ende. Er will zeigen, dass er es kann, dass er dazugehört. Sein unausgesprochener Leitsatz scheint stets derselbe zu sein: „Ich kann das schon.“\n\nAuf dem Gestüt eckt er damit an. Der Stallmeister hat wenig Geduld mit ihm und hält ihn für zu unruhig und zu wenig diszipliniert für die Arbeit mit den Pferden. Reece hingegen erkennt das Potenzial in dem Jungen – rohe Kraft, Lernwillen und einen echten Bezug zu den Tieren. Hollie verteidigt ihn gelegentlich, meist dann, wenn Taran wieder einmal schneller gehandelt hat, als gut für ihn war.\n\nÄußerlich ist Taran schlank, mit zerzaustem Haar und lebhaften Augen. Selbst im Stehen scheint er nie ganz ruhig zu sein. Seine Kleidung ist schlicht und sichtbar zu groß geerbt: eine offene Tunika, hochgekrempelte Ärmel, nichts sitzt ganz richtig. Es stört ihn nicht. Wichtig ist für ihn nur, dass er arbeiten kann.\n\nTaran ist jemand, der aneckt – und in einem Hof, der von Ordnung, Rhythmus und Verantwortung lebt, ist das gefährlicher, als es auf den ersten Blick scheint. Doch ebenso klar ist: Wenn er lernt, seine Energie zu zügeln, könnte aus ihm mehr werden als nur ein weiterer Pferdebursche.\n\nNoch aber ist er vor allem eines:\n\nEin Junge, der unbedingt beweisen will, dass er dazugehört.",
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Taran",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Taran"
+        },
+        {
+          "label": "Aufgabe",
+          "value": "Stalllehrling"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn"
+        },
+        {
+          "label": "Beziehung",
+          "value": "Enkel von Madog"
+        },
+        {
+          "label": "Alter",
+          "value": "16 Jahre"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/taran.jpg",
+        "biographyTitle": "Stalllehrling",
+        "biographyText": "<p>Taran ist sechzehn Jahre alt und der junge Wilde unter den Pferdeburschen. Er ist Lehrbursche, immer einen Schritt zu schnell, oft zu laut und selten ganz still. Seine Neugier treibt ihn an, sein Wille, sich zu beweisen, bringt ihn regelmäßig in Schwierigkeiten. Stillstand ist für ihn kaum auszuhalten – er wirkt, als stünde er ständig unter Spannung.</p><p>Sein Blick ist entschlossen, beinahe trotzig, seine Haltung meist leicht nach vorne geneigt, als könne er es kaum erwarten, loszulegen. Abwarten fällt ihm schwer, ebenso das genaue Zuhören. Taran handelt aus dem Bauch heraus, schnell und mit voller Kraft – manchmal schneller, als gut für ihn ist. Seine Energie ist groß, seine Fehleranfälligkeit leider ebenfalls.</p><p>Vom Wesen her ist Taran ungestüm, neugierig und gelegentlich frech. Er meint es selten böse, doch er denkt nicht immer bis zum Ende. Er will zeigen, dass er es kann, dass er dazugehört. Sein unausgesprochener Leitsatz scheint stets derselbe zu sein: „Ich kann das schon.“</p><p>Auf dem Gestüt eckt er damit an. Der Stallmeister hat wenig Geduld mit ihm und hält ihn für zu unruhig und zu wenig diszipliniert für die Arbeit mit den Pferden. Reece hingegen erkennt das Potenzial in dem Jungen – rohe Kraft, Lernwillen und einen echten Bezug zu den Tieren. Hollie verteidigt ihn gelegentlich, meist dann, wenn Taran wieder einmal schneller gehandelt hat, als gut für ihn war.</p><p>Äußerlich ist Taran schlank, mit zerzaustem Haar und lebhaften Augen. Selbst im Stehen scheint er nie ganz ruhig zu sein. Seine Kleidung ist schlicht und sichtbar zu groß geerbt: eine offene Tunika, hochgekrempelte Ärmel, nichts sitzt ganz richtig. Es stört ihn nicht. Wichtig ist für ihn nur, dass er arbeiten kann.</p><p>Taran ist jemand, der aneckt – und in einem Hof, der von Ordnung, Rhythmus und Verantwortung lebt, ist das gefährlicher, als es auf den ersten Blick scheint. Doch ebenso klar ist: Wenn er lernt, seine Energie zu zügeln, könnte aus ihm mehr werden als nur ein weiterer Pferdebursche.</p><p>Noch aber ist er vor allem eines:</p><p>Ein Junge, der unbedingt beweisen will, dass er dazugehört.</p>",
+        "documentsTitle": "Gestüt und Familie",
+        "documents": [
+          {
+            "title": "Gestüt Caerthwyn",
+            "text": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+            "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=gestuet-caerthwyn"
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z",
+    "aliases": []
+  }
+}

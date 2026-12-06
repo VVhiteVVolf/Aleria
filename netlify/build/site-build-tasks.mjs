@@ -342,6 +342,28 @@ export const SITE_BUILD_TASKS = [
       testCommand(almanach('gwynthor-stadtorte'), almanach('comments-controls'))]
   },
   {
+    id: 'gwynthor-waisenhaus-kanzlei', label: 'Gwynthor orphanage and law office',
+    inputs: ['AleriaAlmanach/modules/gwynthor-waisenhaus/', 'AleriaAlmanach/modules/gwynthor-kanzlei-hyfryd/',
+      'AleriaAlmanach/assets/gwynthor-waisenhaus/', 'AleriaAlmanach/assets/gwynthor-kanzlei-hyfryd/',
+      'Stammbäume/assets/js/data/house-hyfryd-family.js', 'Stammbäume/assets/js/data/hyfryd-people.js',
+      'AleriaAlmanach/AleriaAlmanach.html', 'AleriaAlmanach/modules/gwynthor-geography/',
+      'AleriaAlmanach/scripts/build-gwynthor-waisenhaus.mjs', 'AleriaAlmanach/scripts/build-gwynthor-kanzlei-hyfryd.mjs',
+      'Charakter Archiv Exporte/Module/Rhoslyn-Draig-Haus/', 'Charakter Archiv Exporte/Module/Kanzlei Hyfryd/'],
+    commands: [['AleriaAlmanach/scripts/build-gwynthor-waisenhaus.mjs', '--check'],
+      ['AleriaAlmanach/scripts/build-gwynthor-kanzlei-hyfryd.mjs', '--check']]
+  },
+  {
+    id: 'gestuet-caerthwyn', label: 'Gestüt Caerthwyn scenes, horse records and archive registration',
+    inputs: ['AleriaAlmanach/modules/gestuet-caerthwyn/', 'AleriaAlmanach/assets/gestuet-caerthwyn/',
+      'AleriaAlmanach/modules/archive/archive-section-registration.mjs', 'AleriaAlmanach/AleriaAlmanach.html',
+      'AleriaAlmanach/scripts/build-gestuet-caerthwyn.mjs', 'AleriaAlmanach/scripts/build-caerthwyn-characters.mjs',
+      'Charakter Archiv Exporte/Module/Gestüt Caerthwyn/', 'Charakter Archiv Exporte/Gestuet Caerthwyn/',
+      'CharakterDatenbank/', 'Stammbäume/assets/js/data/', 'netlify/build/publication-policy.mjs', almanach('gestuet-caerthwyn')],
+    commands: [['AleriaAlmanach/scripts/build-gestuet-caerthwyn.mjs', '--check'],
+      ['AleriaAlmanach/scripts/build-caerthwyn-characters.mjs', '--check'],
+      testCommand(almanach('gestuet-caerthwyn'))]
+  },
+  {
     id: 'honigtoertchen', label: 'Melog bakery, family-linked profiles, goods, icon services and five scenes',
     // Canonical item definitions and character save guards load the shared
     // mechanics graph; include that graph rather than cache a partial check.

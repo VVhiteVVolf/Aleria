@@ -1,0 +1,386 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--haus-caerthwyn--reece-caerthwyn",
+  "slug": "reece-caerthwyn",
+  "identity": {
+    "name": "Reece Caerthwyn",
+    "aliases": [],
+    "worldPersonId": "person--haus-caerthwyn--reece-caerthwyn"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-caerthwyn",
+      "label": "Haus Caerthwyn"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-caerthwyn",
+        "familyTitle": "Haus Caerthwyn",
+        "personId": "reece-caerthwyn",
+        "worldPersonId": "person--haus-caerthwyn--reece-caerthwyn",
+        "houseId": "house-caerthwyn",
+        "houseName": "Haus Caerthwyn",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Gwendolyns Ufer",
+          "Abergwint"
+        ],
+        "url": "",
+        "fingerprint": "{\"name\":\"Reece Caerthwyn\",\"title\":\"\",\"birth\":\"1700\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-caerthwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caerthwyn/reece-caerthwyn.jpg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"sath-caerthwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caerthwyn--sath-caerthwyn\",\"name\":\"Sath Caerthwyn\"},{\"personId\":\"hollie\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--hollie\",\"name\":\"Hollie\"}],\"partners\":[{\"personId\":\"brinley\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--brinley\",\"name\":\"Brinley\"}],\"children\":[{\"personId\":\"ioan-caerthwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caerthwyn--ioan-caerthwyn\",\"name\":\"Ioan Caerthwyn\"},{\"personId\":\"jowna-caerthwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caerthwyn--jowna-caerthwyn\",\"name\":\"Jowna Caerthwyn\"}]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gestut-caerthwyn",
+        "label": "Gestüt Caerthwyn",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gestüt Caerthwyn"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--haus-caerthwyn--reece-caerthwyn",
+      "documentIds": [
+        "person--haus-caerthwyn--reece-caerthwyn"
+      ],
+      "documents": [
+        {
+          "documentId": "person--haus-caerthwyn--reece-caerthwyn",
+          "createdAt": "2026-12-05T00:00:00Z",
+          "updatedAt": "2026-12-05T00:00:00Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-caerthwyn",
+        "personId": "reece-caerthwyn",
+        "worldPersonId": "person--haus-caerthwyn--reece-caerthwyn",
+        "url": ""
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Gestuet Caerthwyn/reece-caerthwyn.json",
+    "sourceExportedAt": "2026-12-05T00:00:00Z",
+    "sourceUpdatedAt": "2026-12-05T00:00:00Z",
+    "sourceDocumentIds": [
+      "person--haus-caerthwyn--reece-caerthwyn"
+    ],
+    "contentHash": "2e3a88ee88bac03ecacf5efee95b3d431b952db553895f0f6c7d5c0328bd6558"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "gestuet-caerthwyn"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "person--haus-caerthwyn--reece-caerthwyn",
+        "identity": {
+          "worldPersonId": "person--haus-caerthwyn--reece-caerthwyn"
+        },
+        "genealogy": {
+          "worldPersonId": "person--haus-caerthwyn--reece-caerthwyn",
+          "sex": "male",
+          "status": "alive",
+          "birth": "1700",
+          "death": "",
+          "houseId": "house-caerthwyn",
+          "houseName": "Haus Caerthwyn",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "sources": [
+            {
+              "familyId": "haus-caerthwyn",
+              "personId": "reece-caerthwyn",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-12-05T00:00:00Z",
+              "lastSyncedAt": "2026-12-05T00:00:00Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-caerthwyn&mode=view&person=reece-caerthwyn",
+              "fingerprint": "{\"name\":\"Reece Caerthwyn\",\"title\":\"\",\"birth\":\"1700\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-caerthwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caerthwyn/reece-caerthwyn.jpg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"sath-caerthwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caerthwyn--sath-caerthwyn\",\"name\":\"Sath Caerthwyn\"},{\"personId\":\"hollie\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--hollie\",\"name\":\"Hollie\"}],\"partners\":[{\"personId\":\"brinley\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--brinley\",\"name\":\"Brinley\"}],\"children\":[{\"personId\":\"ioan-caerthwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caerthwyn--ioan-caerthwyn\",\"name\":\"Ioan Caerthwyn\"},{\"personId\":\"jowna-caerthwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caerthwyn--jowna-caerthwyn\",\"name\":\"Jowna Caerthwyn\"}]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "sath-caerthwyn",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-caerthwyn--sath-caerthwyn",
+                "name": "Sath Caerthwyn"
+              },
+              {
+                "personId": "hollie",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--family-tree--hollie",
+                "name": "Hollie"
+              }
+            ],
+            "partners": [
+              {
+                "personId": "brinley",
+                "type": "marriage",
+                "status": "active",
+                "certainty": "confirmed",
+                "worldPersonId": "person--family-tree--brinley",
+                "name": "Brinley"
+              }
+            ],
+            "children": [
+              {
+                "personId": "ioan-caerthwyn",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-caerthwyn--ioan-caerthwyn",
+                "name": "Ioan Caerthwyn"
+              },
+              {
+                "personId": "jowna-caerthwyn",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-caerthwyn--jowna-caerthwyn",
+                "name": "Jowna Caerthwyn"
+              }
+            ]
+          }
+        },
+        "name": "Reece Caerthwyn",
+        "title": "Stellvertreter und Zuchtplaner",
+        "role": "Stellvertreter und Zuchtplaner",
+        "gender": "männlich",
+        "status": "active",
+        "archived": false,
+        "age": 40,
+        "birth": "1700",
+        "fraktion": "Gestüt Caerthwyn",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+        "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+        "portrait": "/Stammbäume/assets/images/portraits/haus-caerthwyn/reece-caerthwyn.jpg",
+        "bio": "Reece Caerthwyn ist ein Mann von vierzig Jahren, robust gebaut und fest im Leben stehend. Er ist kein Redner und keiner, der Worte verschwendet. Was er sagt, ist knapp, was er tut, hat Gewicht. Respekt erlangt er nicht durch Titel oder Lautstärke, sondern durch Leistung und Verlässlichkeit.\n\nAuf dem Gestüt ist Reece der Vorarbeiter und das Rückgrat des täglichen Betriebs. Er kümmert sich um die alltäglichen Angelegenheiten ebenso wie um die langfristige Planung. Tiere, Abläufe und Personal laufen bei ihm zusammen. Er behält den Überblick über Zuchtlinien, Trainingsstände und Arbeitsverteilung und sorgt dafür, dass jedes Pferd dort eingesetzt wird, wo es hingehört. Die Pferdeausbilder teilt er ein, koordiniert ihre Arbeit und greift ein, wenn etwas aus dem Takt gerät.\n\nIm Umgang wirkt Reece ruhig, aber bestimmt. Er ist direkter als sein Vater, weniger weich, erdiger in seiner Art – doch niemals grob. Seine kräftige Statur und seine Ausdauer spiegeln wider, dass er selbst täglich mit anpackt. Er kennt jedes Tier nicht nur aus den Aufzeichnungen, sondern aus der Arbeit heraus, weiß um Stärken, Schwächen und Grenzen.\n\nReece hält den inneren Betrieb des Gestüts zusammen. Ohne große Gesten, ohne viel Aufsehen. Wo andere planen, sorgt er dafür, dass es funktioniert. Und genau darin liegt seine Stärke: Er ist derjenige, auf den man sich verlässt, wenn der Alltag schwer wird und Ordnung gebraucht wird.",
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Reece Caerthwyn",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Reece Caerthwyn"
+            },
+            {
+              "label": "Aufgabe",
+              "value": "Stellvertreter und Zuchtplaner"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn"
+            },
+            {
+              "label": "Beziehung",
+              "value": "Sohn von Sath"
+            },
+            {
+              "label": "Geburt",
+              "value": "1700"
+            },
+            {
+              "label": "Alter",
+              "value": "40 Jahre"
+            }
+          ],
+          "biography": {
+            "portrait": "/Stammbäume/assets/images/portraits/haus-caerthwyn/reece-caerthwyn.jpg",
+            "biographyTitle": "Stellvertreter und Zuchtplaner",
+            "biographyText": "<p>Reece Caerthwyn ist ein Mann von vierzig Jahren, robust gebaut und fest im Leben stehend. Er ist kein Redner und keiner, der Worte verschwendet. Was er sagt, ist knapp, was er tut, hat Gewicht. Respekt erlangt er nicht durch Titel oder Lautstärke, sondern durch Leistung und Verlässlichkeit.</p><p>Auf dem Gestüt ist Reece der Vorarbeiter und das Rückgrat des täglichen Betriebs. Er kümmert sich um die alltäglichen Angelegenheiten ebenso wie um die langfristige Planung. Tiere, Abläufe und Personal laufen bei ihm zusammen. Er behält den Überblick über Zuchtlinien, Trainingsstände und Arbeitsverteilung und sorgt dafür, dass jedes Pferd dort eingesetzt wird, wo es hingehört. Die Pferdeausbilder teilt er ein, koordiniert ihre Arbeit und greift ein, wenn etwas aus dem Takt gerät.</p><p>Im Umgang wirkt Reece ruhig, aber bestimmt. Er ist direkter als sein Vater, weniger weich, erdiger in seiner Art – doch niemals grob. Seine kräftige Statur und seine Ausdauer spiegeln wider, dass er selbst täglich mit anpackt. Er kennt jedes Tier nicht nur aus den Aufzeichnungen, sondern aus der Arbeit heraus, weiß um Stärken, Schwächen und Grenzen.</p><p>Reece hält den inneren Betrieb des Gestüts zusammen. Ohne große Gesten, ohne viel Aufsehen. Wo andere planen, sorgt er dafür, dass es funktioniert. Und genau darin liegt seine Stärke: Er ist derjenige, auf den man sich verlässt, wenn der Alltag schwer wird und Ordnung gebraucht wird.</p>",
+            "documentsTitle": "Gestüt und Familie",
+            "documents": [
+              {
+                "title": "Gestüt Caerthwyn",
+                "text": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+                "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=gestuet-caerthwyn"
+              },
+              {
+                "title": "Stammbaum Caerthwyn",
+                "link": "../Stammbäume/Stammbaum.html?family=haus-caerthwyn&mode=view&person=reece-caerthwyn"
+              }
+            ]
+          }
+        },
+        "createdAt": "2026-12-05T00:00:00Z",
+        "updatedAt": "2026-12-05T00:00:00Z"
+      }
+    ]
+  },
+  "character": {
+    "id": "person--haus-caerthwyn--reece-caerthwyn",
+    "identity": {
+      "worldPersonId": "person--haus-caerthwyn--reece-caerthwyn"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-caerthwyn--reece-caerthwyn",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1700",
+      "death": "",
+      "houseId": "house-caerthwyn",
+      "houseName": "Haus Caerthwyn",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-caerthwyn",
+          "personId": "reece-caerthwyn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-05T00:00:00Z",
+          "lastSyncedAt": "2026-12-05T00:00:00Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-caerthwyn&mode=view&person=reece-caerthwyn",
+          "fingerprint": "{\"name\":\"Reece Caerthwyn\",\"title\":\"\",\"birth\":\"1700\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-caerthwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caerthwyn/reece-caerthwyn.jpg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"sath-caerthwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caerthwyn--sath-caerthwyn\",\"name\":\"Sath Caerthwyn\"},{\"personId\":\"hollie\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--hollie\",\"name\":\"Hollie\"}],\"partners\":[{\"personId\":\"brinley\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--brinley\",\"name\":\"Brinley\"}],\"children\":[{\"personId\":\"ioan-caerthwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caerthwyn--ioan-caerthwyn\",\"name\":\"Ioan Caerthwyn\"},{\"personId\":\"jowna-caerthwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caerthwyn--jowna-caerthwyn\",\"name\":\"Jowna Caerthwyn\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "sath-caerthwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-caerthwyn--sath-caerthwyn",
+            "name": "Sath Caerthwyn"
+          },
+          {
+            "personId": "hollie",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--hollie",
+            "name": "Hollie"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "brinley",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--brinley",
+            "name": "Brinley"
+          }
+        ],
+        "children": [
+          {
+            "personId": "ioan-caerthwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-caerthwyn--ioan-caerthwyn",
+            "name": "Ioan Caerthwyn"
+          },
+          {
+            "personId": "jowna-caerthwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-caerthwyn--jowna-caerthwyn",
+            "name": "Jowna Caerthwyn"
+          }
+        ]
+      }
+    },
+    "name": "Reece Caerthwyn",
+    "title": "Stellvertreter und Zuchtplaner",
+    "role": "Stellvertreter und Zuchtplaner",
+    "gender": "männlich",
+    "status": "active",
+    "archived": false,
+    "age": 40,
+    "birth": "1700",
+    "fraktion": "Gestüt Caerthwyn",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+    "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+    "portrait": "/Stammbäume/assets/images/portraits/haus-caerthwyn/reece-caerthwyn.jpg",
+    "bio": "Reece Caerthwyn ist ein Mann von vierzig Jahren, robust gebaut und fest im Leben stehend. Er ist kein Redner und keiner, der Worte verschwendet. Was er sagt, ist knapp, was er tut, hat Gewicht. Respekt erlangt er nicht durch Titel oder Lautstärke, sondern durch Leistung und Verlässlichkeit.\n\nAuf dem Gestüt ist Reece der Vorarbeiter und das Rückgrat des täglichen Betriebs. Er kümmert sich um die alltäglichen Angelegenheiten ebenso wie um die langfristige Planung. Tiere, Abläufe und Personal laufen bei ihm zusammen. Er behält den Überblick über Zuchtlinien, Trainingsstände und Arbeitsverteilung und sorgt dafür, dass jedes Pferd dort eingesetzt wird, wo es hingehört. Die Pferdeausbilder teilt er ein, koordiniert ihre Arbeit und greift ein, wenn etwas aus dem Takt gerät.\n\nIm Umgang wirkt Reece ruhig, aber bestimmt. Er ist direkter als sein Vater, weniger weich, erdiger in seiner Art – doch niemals grob. Seine kräftige Statur und seine Ausdauer spiegeln wider, dass er selbst täglich mit anpackt. Er kennt jedes Tier nicht nur aus den Aufzeichnungen, sondern aus der Arbeit heraus, weiß um Stärken, Schwächen und Grenzen.\n\nReece hält den inneren Betrieb des Gestüts zusammen. Ohne große Gesten, ohne viel Aufsehen. Wo andere planen, sorgt er dafür, dass es funktioniert. Und genau darin liegt seine Stärke: Er ist derjenige, auf den man sich verlässt, wenn der Alltag schwer wird und Ordnung gebraucht wird.",
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Reece Caerthwyn",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Reece Caerthwyn"
+        },
+        {
+          "label": "Aufgabe",
+          "value": "Stellvertreter und Zuchtplaner"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn"
+        },
+        {
+          "label": "Beziehung",
+          "value": "Sohn von Sath"
+        },
+        {
+          "label": "Geburt",
+          "value": "1700"
+        },
+        {
+          "label": "Alter",
+          "value": "40 Jahre"
+        }
+      ],
+      "biography": {
+        "portrait": "/Stammbäume/assets/images/portraits/haus-caerthwyn/reece-caerthwyn.jpg",
+        "biographyTitle": "Stellvertreter und Zuchtplaner",
+        "biographyText": "<p>Reece Caerthwyn ist ein Mann von vierzig Jahren, robust gebaut und fest im Leben stehend. Er ist kein Redner und keiner, der Worte verschwendet. Was er sagt, ist knapp, was er tut, hat Gewicht. Respekt erlangt er nicht durch Titel oder Lautstärke, sondern durch Leistung und Verlässlichkeit.</p><p>Auf dem Gestüt ist Reece der Vorarbeiter und das Rückgrat des täglichen Betriebs. Er kümmert sich um die alltäglichen Angelegenheiten ebenso wie um die langfristige Planung. Tiere, Abläufe und Personal laufen bei ihm zusammen. Er behält den Überblick über Zuchtlinien, Trainingsstände und Arbeitsverteilung und sorgt dafür, dass jedes Pferd dort eingesetzt wird, wo es hingehört. Die Pferdeausbilder teilt er ein, koordiniert ihre Arbeit und greift ein, wenn etwas aus dem Takt gerät.</p><p>Im Umgang wirkt Reece ruhig, aber bestimmt. Er ist direkter als sein Vater, weniger weich, erdiger in seiner Art – doch niemals grob. Seine kräftige Statur und seine Ausdauer spiegeln wider, dass er selbst täglich mit anpackt. Er kennt jedes Tier nicht nur aus den Aufzeichnungen, sondern aus der Arbeit heraus, weiß um Stärken, Schwächen und Grenzen.</p><p>Reece hält den inneren Betrieb des Gestüts zusammen. Ohne große Gesten, ohne viel Aufsehen. Wo andere planen, sorgt er dafür, dass es funktioniert. Und genau darin liegt seine Stärke: Er ist derjenige, auf den man sich verlässt, wenn der Alltag schwer wird und Ordnung gebraucht wird.</p>",
+        "documentsTitle": "Gestüt und Familie",
+        "documents": [
+          {
+            "title": "Gestüt Caerthwyn",
+            "text": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+            "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=gestuet-caerthwyn"
+          },
+          {
+            "title": "Stammbaum Caerthwyn",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-caerthwyn&mode=view&person=reece-caerthwyn"
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z",
+    "aliases": []
+  }
+}

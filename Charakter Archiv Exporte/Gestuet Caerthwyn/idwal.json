@@ -1,0 +1,69 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-05T00:00:00Z",
+  "assignedTab": "Gestüt Caerthwyn",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "preserveWorldPersonIdentity": true,
+  "character": {
+    "id": "caerthwyn-idwal",
+    "identity": {
+      "worldPersonId": "caerthwyn-idwal"
+    },
+    "genealogy": {
+      "worldPersonId": "caerthwyn-idwal",
+      "sex": "male",
+      "sources": []
+    },
+    "name": "Idwal",
+    "title": "Stallbursche",
+    "role": "Stallbursche",
+    "gender": "männlich",
+    "status": "active",
+    "archived": false,
+    "age": 24,
+    "fraktion": "Gestüt Caerthwyn",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+    "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+    "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/idwal.jpg",
+    "bio": "Idwal ist vierundzwanzig Jahre alt und stammt aus einem kleinen Dorf unweit des Gestüts. Er kennt diese Arbeit seit seiner Jugend und trägt sie mit einer Selbstverständlichkeit, die Vertrauen schafft. Unter den Pferdeburschen gilt er als der Verlässliche – als derjenige, der den Überblick behält, wenn andere nur ihre eigene Aufgabe sehen.\n\nOffiziell ist Idwal ein Pferdebursche wie die anderen. Inoffiziell jedoch fungiert er als Vorarbeiter unter Brynn. Ist der Stallmeister nicht vor Ort, verteilt Idwal die Arbeit, achtet darauf, dass gemistet, getränkt, gefüttert und gepflegt wird, und sorgt dafür, dass nichts liegen bleibt. Er denkt mit, handelt vorausschauend und greift ein, bevor aus Kleinigkeiten Probleme werden.\n\nSein Wesen ist ruhig und verantwortungsbewusst. Idwal redet nicht viel, stellt aber die richtigen Fragen, wenn etwas unklar ist. Seine Loyalität ist schlicht und unverstellt – nicht dem Titel verpflichtet, sondern der Arbeit selbst und den Menschen, mit denen er sie teilt. Er sucht keine Anerkennung und erwartet keine. Dass man sich auf ihn verlässt, genügt ihm.\n\nÄußerlich ist Idwal kräftig und breit gebaut, mit kurzem braunem Haar und einem leichten Bart oder Dreitagebart. Sein Blick ist ruhig und wach, der eines Menschen, der stets prüft, was als Nächstes zu tun ist. Er trägt dunkle Tuniken in Braun- oder Grüntönen, einen einfachen Ledergürtel und Handschuhe, die Spuren der Arbeit zeigen. Seine Kleidung ist gemacht für den Alltag, nicht für Eindruck.\n\nDie Wirkung, die Idwal hinterlässt, ist klar und unspektakulär. Wer ihn anspricht, erhält selten lange Antworten, aber immer ehrliche. Er ist keiner, der sich vordrängt, und doch fällt sein Fehlen sofort auf.\n\nSeine Haltung lässt sich in einem Satz zusammenfassen: „Sag mir, was getan werden muss.“\n\nWenn man es ihm sagt, kann man sicher sein, dass es erledigt wird.",
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Idwal",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Idwal"
+        },
+        {
+          "label": "Aufgabe",
+          "value": "Stallbursche"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn"
+        },
+        {
+          "label": "Alter",
+          "value": "24 Jahre"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/gestuet-caerthwyn/source-art/portraits/idwal.jpg",
+        "biographyTitle": "Stallbursche",
+        "biographyText": "<p>Idwal ist vierundzwanzig Jahre alt und stammt aus einem kleinen Dorf unweit des Gestüts. Er kennt diese Arbeit seit seiner Jugend und trägt sie mit einer Selbstverständlichkeit, die Vertrauen schafft. Unter den Pferdeburschen gilt er als der Verlässliche – als derjenige, der den Überblick behält, wenn andere nur ihre eigene Aufgabe sehen.</p><p>Offiziell ist Idwal ein Pferdebursche wie die anderen. Inoffiziell jedoch fungiert er als Vorarbeiter unter Brynn. Ist der Stallmeister nicht vor Ort, verteilt Idwal die Arbeit, achtet darauf, dass gemistet, getränkt, gefüttert und gepflegt wird, und sorgt dafür, dass nichts liegen bleibt. Er denkt mit, handelt vorausschauend und greift ein, bevor aus Kleinigkeiten Probleme werden.</p><p>Sein Wesen ist ruhig und verantwortungsbewusst. Idwal redet nicht viel, stellt aber die richtigen Fragen, wenn etwas unklar ist. Seine Loyalität ist schlicht und unverstellt – nicht dem Titel verpflichtet, sondern der Arbeit selbst und den Menschen, mit denen er sie teilt. Er sucht keine Anerkennung und erwartet keine. Dass man sich auf ihn verlässt, genügt ihm.</p><p>Äußerlich ist Idwal kräftig und breit gebaut, mit kurzem braunem Haar und einem leichten Bart oder Dreitagebart. Sein Blick ist ruhig und wach, der eines Menschen, der stets prüft, was als Nächstes zu tun ist. Er trägt dunkle Tuniken in Braun- oder Grüntönen, einen einfachen Ledergürtel und Handschuhe, die Spuren der Arbeit zeigen. Seine Kleidung ist gemacht für den Alltag, nicht für Eindruck.</p><p>Die Wirkung, die Idwal hinterlässt, ist klar und unspektakulär. Wer ihn anspricht, erhält selten lange Antworten, aber immer ehrliche. Er ist keiner, der sich vordrängt, und doch fällt sein Fehlen sofort auf.</p><p>Seine Haltung lässt sich in einem Satz zusammenfassen: „Sag mir, was getan werden muss.“</p><p>Wenn man es ihm sagt, kann man sicher sein, dass es erledigt wird.</p>",
+        "documentsTitle": "Gestüt und Familie",
+        "documents": [
+          {
+            "title": "Gestüt Caerthwyn",
+            "text": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+            "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=gestuet-caerthwyn"
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z"
+  }
+}

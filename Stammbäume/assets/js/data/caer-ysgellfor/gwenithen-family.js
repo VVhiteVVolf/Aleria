@@ -120,7 +120,7 @@ const family = createGwynthorRuralFamily({
   continuation: {
     people: [father], partnerships: [parents],
     parentages: createParentages([sioned.id, rhunedd.id], parents.participantIds, parents.id),
-    lineageChildIds: [aderys.id], alignLineageOrigin: true,
+    lineageChildIds: [aderys.id],
     sourceNote: 'Ortsausbau und Folgeauftrag vom 29. November 2026. Sioned und Rhunedd haben je eine Ehe und Kinder, die in der Ährengarbe mithelfen. Die Namen und Geburtsjahre der Kinder, die Geburtsjahre der Ehepartner, die Heiratsjahre und die Aufgabenverteilung sind Entwurf. Name und Herkunft der Ehepartner sowie die frühen Generationen sind offen. Geburtsjahr des verstorbenen Vaters und sein Heiratsjahr bleiben Entwurf.'
   },
   biographyText: '<p>Die Gwenithen wohnen in der Herberge Zur Ährengarbe am südwestlichen Zugang nach Caer Ysgellfor. Die Geschwister Sioned und Rhunedd betreiben das Haus mit ihren Ehepartnern und Kindern. Ihre Mutter Aderys führt Vorräte und Wäsche.</p>',

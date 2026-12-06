@@ -361,7 +361,7 @@ async function desktop() {
     assert.match(await upperPost(page).innerText(), /Marmaduke Saethwyr/);
     assert.equal(await page.getByRole('heading', { name: 'Die fünf Kriegswarte' }).count(), 1);
     await screenshot(page, 'saethwyr-marschall-1440');
-    assert.equal(await page.getByRole('heading', { name: 'Hauptmann der Wache von Tŵr Gwaunhir', exact: true }).count(), 1);
+    assert.equal(await page.getByRole('heading', { name: 'Hauptmann der Wache von Caer Gwaunhir', exact: true }).count(), 1);
     assert.equal(await page.getByText('Wachtmarschall', { exact: true }).count(), 0);
     const forceList = page.locator('[data-role="military-forces"]');
     await forceList.locator('summary').click();
@@ -371,7 +371,7 @@ async function desktop() {
     await screenshot(page, 'saethwyr-streitkraefte-1440');
     await closeOffice(page);
     await openOffice(page, 'klerus');
-    assert.equal(await page.locator('[data-drop-post^="klerus/diakon-"]').count(), 4);
+    assert.equal(await page.locator('[data-drop-post^="klerus/diakon-"]').count(), 5);
     await page.getByRole('heading', { name: 'Schutzdienst des Vikariats' }).scrollIntoViewIfNeeded();
     await screenshot(page, 'saethwyr-vikariat-1440');
     await addExistingRole(page, 'Schwurritter', 2);
@@ -380,6 +380,9 @@ async function desktop() {
     await closeOffice(page);
     await openOffice(page, 'spionage');
     await checkFilters(page);
+    await search(page).fill('arawn');
+    await candidate(page, 'Arawn').click();
+    await upperPost(page).locator('[data-action="choose-post"]').click();
     await search(page).fill('imogen');
     await dragMouse(page, candidate(page, 'Imogen Saethwyr'), upperPost(page));
     assert.match(await upperPost(page).innerText(), /Imogen Saethwyr/);
@@ -520,7 +523,7 @@ async function mobile(width, height) {
     // Chromium's touch emulation suppresses a tap directly after a CDP drag.
     await page.waitForTimeout(750);
     await page.locator('dialog').getByRole('button', { name: 'Rückgängig', exact: true }).tap();
-    await upperPost(page).getByText('Arawn', { exact: true }).waitFor();
+    await upperPost(page).getByText('Unbesetzt', { exact: true }).waitFor();
     await search(page).fill('imogen');
     await candidate(page, 'Imogen Saethwyr').tap();
     await candidate(page, 'Imogen Saethwyr').and(page.locator('[aria-pressed="true"]')).waitFor();
@@ -983,13 +986,103 @@ async function checkCenyrTerritories(width, height) {
   } finally { await context.close(); }
 }
 
+async function checkHouseSubordinations(width, height) {
+  const { context, page } = await contextAt(width, height, width < 600);
+  report.viewports.push({ width, height });
+  try {
+    await page.goto(serve.origin + pagePath + '?haus=saethwyr');
+    const opener = page.getByRole('button', { name: 'Häuser unterordnen' });
+    const dialog = page.locator('[data-role="house-subordination-editor"]');
+    const query = dialog.getByRole('searchbox', { name: 'Haus oder Familie suchen' });
+    const results = dialog.locator('[data-role="subordination-results"]');
+    const melyn = results.getByRole('radio', { name: /Familie Melyn.*Celtigerns Wacht/u });
+    const confirm = dialog.getByRole('button', { name: 'Zuordnung übernehmen' });
+    const row = page.locator('[data-house-subordination="haus-melyn"]');
+    const chooseMelyn = async () => {
+      await query.fill('Melyn');
+      await melyn.check();
+    };
+
+    await opener.click();
+    assert(await confirm.isDisabled());
+    assert.match(await results.getByRole('radio').first().evaluate(radio => radio.labels[0].textContent), /Celtigerns Wacht/u);
+    await geometry(page);
+    await screenshot(page, `haeuser-unterordnen-treffer-${width}`);
+    await query.fill('KeinPassendesHaus427');
+    await dialog.getByText('Keine passenden Häuser oder Familien gefunden.').waitFor();
+    assert.equal(await results.getByRole('radio').count(), 0);
+    await query.fill('Melyn');
+    const resultIds = await results.getByRole('radio').evaluateAll(radios => radios.map(radio => radio.value));
+    assert.equal(resultIds[0], 'haus-melyn');
+    assert(resultIds.includes('haus-draenmelyn'));
+    await query.press('Enter');
+    assert(await melyn.evaluate(radio => radio === document.activeElement));
+    assert(await dialog.isVisible());
+    assert.equal(await row.count(), 0);
+    await chooseMelyn();
+    assert(await confirm.isEnabled());
+    assert.equal(await row.count(), 0);
+    assert(await dialog.getByText('Bisheriger Lehnsherr', { exact: true }).isVisible());
+    assert(await dialog.getByText('Neuer Lehnsherr', { exact: true }).isVisible());
+    assert.match(await dialog.locator('[data-role="subordination-current"]').innerText(), /keine|ohne/i);
+    assert.equal(await dialog.locator('[data-role="subordination-target"]').innerText(), 'Haus Saethwyr');
+    await geometry(page);
+    await screenshot(page, `haeuser-unterordnen-dialog-${width}`);
+    await page.keyboard.press('Escape');
+    await dialog.waitFor({ state: 'hidden' });
+    assert.equal(await row.count(), 0);
+    assert(await opener.evaluate(button => button === document.activeElement));
+
+    await opener.click();
+    await chooseMelyn();
+    await confirm.click();
+    await dialog.waitFor({ state: 'hidden' });
+    await row.waitFor();
+    assert.match(await row.innerText(), /Melyn/);
+    await row.scrollIntoViewIfNeeded();
+    await geometry(page);
+    await screenshot(page, `haeuser-unterordnen-entwurf-${width}`);
+
+    await page.reload();
+    await row.waitFor();
+    await opener.click();
+    await chooseMelyn();
+    assert(await confirm.isDisabled());
+    assert(await dialog.getByText('Dieses Haus ist hier bereits untergeordnet.').isVisible());
+    await dialog.getByRole('button', { name: 'Abbrechen' }).click();
+    const downloadPromise = page.waitForEvent('download');
+    await page.getByRole('button', { name: 'Entwurf exportieren' }).click();
+    const download = await downloadPromise;
+    const exported = await readFile(await download.path());
+    const data = JSON.parse(exported);
+    assert.deepEqual(data.houses.saethwyr.houseSubordinations, { 'haus-melyn': 'haus-saethwyr' });
+    assert.deepEqual(data.houseSubordinations.map(({ houseName, previousLiegeId, liegeName }) =>
+      [houseName, previousLiegeId, liegeName]), [['Familie Melyn', null, 'Haus Saethwyr']]);
+
+    await row.getByRole('button', { name: 'Zuordnung für Familie Melyn zurücknehmen' }).click();
+    await row.waitFor({ state: 'hidden' });
+    await page.getByRole('button', { name: 'Letzte Änderung rückgängig' }).click();
+    await row.waitFor();
+    await row.getByRole('button', { name: 'Zuordnung für Familie Melyn zurücknehmen' }).click();
+    await page.locator('[data-role="import-file"]').setInputFiles({ name: 'entwurf.json', mimeType: 'application/json', buffer: exported });
+    await page.getByText(/Gesamtentwurf geladen/).waitFor();
+    await row.waitFor();
+    report.checks.push(`Hausunterordnung Melyn → Saethwyr mit direkter Trefferauswahl, Vorschau, Abbruch, Fokus, Reload, Export, Rücknahme und Import bei ${width} px`);
+  } finally { await context.close(); }
+}
+
 try {
   browser = await chromium.launch({
     executablePath: process.env.PLAYWRIGHT_EXECUTABLE || 'C:/Program Files/Google/Chrome/Application/chrome.exe',
     headless: true,
   });
-  for (const [width, height] of [[1440, 940], [390, 844], [320, 700]]) await checkCenyrTerritories(width, height);
-  if (!process.argv.includes('--cenyr')) {
+  const viewports = [[1440, 940], [390, 844], [320, 700]];
+  for (const [width, height] of viewports) await checkHouseSubordinations(width, height);
+  const onlySubordinations = process.argv.includes('--house-subordination');
+  if (!onlySubordinations) {
+    for (const [width, height] of viewports) await checkCenyrTerritories(width, height);
+  }
+  if (!onlySubordinations && !process.argv.includes('--cenyr')) {
     for (const [width, height] of [[1440, 940], [390, 844], [320, 700]]) await checkVacancyFinder(width, height);
     for (const [width, height] of [[1440, 940], [390, 844], [320, 700]]) await checkAppointments(width, height);
     for (const [width, height] of [[1440, 940], [390, 844], [320, 700]]) await checkLocalAuthorities(width, height);

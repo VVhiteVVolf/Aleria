@@ -70,6 +70,8 @@
     color: var(--almanach-green);
   }
 
+  .almanach-left-register-toggle { display: none; }
+
   .almanach-left-registers {
     display: grid;
     gap: 0.48rem;
@@ -211,50 +213,45 @@
       display: none;
     }
 
+    .almanach-left-register-toggle {
+      display: list-item;
+      min-height: 2.75rem;
+      margin: 0.45rem 0.7rem;
+      padding: 0.65rem 0.75rem;
+      font: 600 0.78rem/1.35 'Cinzel', serif;
+      color: var(--almanach-green);
+      background: #fbf8ef;
+      border: 1px solid var(--almanach-line);
+      cursor: pointer;
+    }
+
+    .almanach-left-register-toggle:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: -3px;
+    }
+
     .almanach-left-registers {
-      display: flex;
-      gap: 0.55rem;
-      overflow-x: auto;
-      padding: 0.65rem 1rem;
+      grid-template-columns: repeat(auto-fit, minmax(min(8.5rem, 100%), 1fr));
+      padding: 0 0.7rem 0.65rem;
     }
 
     .almanach-left-register {
-      display: none;
-    }
-
-    .almanach-left-register[data-register-compact] {
-      display: grid;
-      flex: 1 1 13rem;
-      min-width: 12rem;
-      max-width: 20rem;
-      grid-template-columns: 2.7rem minmax(0, 1fr);
-      justify-items: stretch;
-      gap: 0.6rem;
-      padding: 0.42rem 0.55rem;
+      min-height: 2.95rem;
+      grid-template-columns: 1.5rem minmax(0, 1fr);
+      justify-items: start;
+      gap: 0.4rem;
+      padding: 0.4rem 0.35rem;
       text-align: left;
     }
 
-    .almanach-left-register[data-register-compact] img {
-      width: 2.7rem;
-      height: 2.7rem;
+    .almanach-left-register img {
+      width: 1.5rem;
+      height: 1.5rem;
     }
 
-    .almanach-left-register[data-register-compact] .almanach-left-register-copy strong {
+    .almanach-left-register-copy strong {
       max-width: none;
-      font-size: 0.75rem;
-      white-space: normal;
-    }
-
-    .almanach-left-register[data-register-compact] .almanach-left-register-copy small {
-      display: block;
-    }
-
-    .almanach-left-register[data-register-key="vorbereitungen"] {
-      min-width: 13rem;
-    }
-
-    .almanach-left-register[data-register-key="vorbereitungen"] .almanach-left-register-copy strong {
-      font-size: 0.72rem;
+      text-transform: none;
     }
   }
   #main-content {

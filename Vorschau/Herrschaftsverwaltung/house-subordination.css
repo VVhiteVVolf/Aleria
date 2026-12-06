@@ -1,0 +1,92 @@
+.house-subordination { margin-top: 9px; }
+.house-subordination-open {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 12px;
+  border-color: #aa8c57;
+  border-radius: 2px;
+  background: var(--soft-vellum), var(--paper);
+  font-size: .85rem;
+  font-weight: 650;
+}
+.house-subordination-plans {
+  margin: 7px 0 0;
+  padding: 0 10px;
+  border: 1px solid var(--line);
+  background: var(--soft-vellum), var(--paper);
+}
+.house-subordination-plans h3 {
+  margin: 0;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: .9rem;
+}
+.house-subordination-plans ul,
+.house-subordination-results { margin: 0; padding: 0; list-style: none; }
+.house-subordination-plans li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px 12px;
+  padding: 7px 0;
+  font-size: .86rem;
+  overflow-wrap: anywhere;
+}
+.house-subordination-plans li + li { border-top: 1px solid var(--line); }
+.house-subordination-plans small { display: block; color: var(--muted); }
+.house-subordination-plans button { font-size: .79rem; }
+
+.house-subordination-editor { width: min(520px, calc(100% - 24px)); }
+.house-subordination-picker {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.house-subordination-results {
+  max-block-size: min(15rem, 27dvh);
+  margin-block-start: 5px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--panel);
+}
+.house-subordination-results li + li { border-top: 1px solid var(--line); }
+.house-subordination-choice {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 10px;
+  min-block-size: 44px;
+  padding: 5px 10px;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+.house-subordination-choice input { margin: 0; accent-color: var(--accent); }
+.house-subordination-choice small { display: block; color: var(--muted); }
+.house-subordination-choice:hover,
+.house-subordination-choice:has(input:checked) { background: var(--accent-soft); }
+.house-subordination-choice:focus-within { outline: 2px solid var(--accent); outline-offset: -2px; }
+
+.house-subordination-summary {
+  display: grid;
+  gap: 5px;
+  padding: 7px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--panel);
+}
+.house-subordination-editor .house-subordination-selection { color: var(--ink); font-weight: 700; }
+.house-subordination-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr));
+  gap: 5px 12px;
+  margin: 0;
+  font-size: .85rem;
+  overflow-wrap: anywhere;
+}
+.house-subordination-facts dt { color: var(--muted); font-size: .78rem; }
+.house-subordination-facts dd { font-weight: 650; }

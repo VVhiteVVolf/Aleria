@@ -14,7 +14,11 @@ export function correctRegisteredExtensionValue({ mode, registered, local, corre
     for (const key of path.slice(0, -1)) parent = parent?.[key];
     if (!parent || typeof parent !== 'object') continue;
     const field = path.at(-1);
-    if (correction.previousValues.some(value => JSON.stringify(value) === JSON.stringify(parent[field]))) {
+    const current = parent[field];
+    const previousValues = Array.isArray(correction.previousValues) ? correction.previousValues : [];
+    // Explicitly matching absence keeps the behavior intact in JSON source payloads.
+    const matchesMissing = correction.matchMissing === true && !Object.hasOwn(parent, field);
+    if (matchesMissing || previousValues.some(value => JSON.stringify(value) === JSON.stringify(current))) {
       parent[field] = structuredClone(correction.value);
     }
   }

@@ -1,0 +1,336 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--family-tree--heston",
+  "slug": "heston",
+  "identity": {
+    "name": "Heston",
+    "aliases": [],
+    "worldPersonId": "person--family-tree--heston"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-caerthwyn",
+      "label": "Haus Caerthwyn"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-caerthwyn",
+        "familyTitle": "Haus Caerthwyn",
+        "personId": "heston",
+        "worldPersonId": "person--family-tree--heston",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "married",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Gwendolyns Ufer",
+          "Abergwint"
+        ],
+        "url": "",
+        "fingerprint": "{\"name\":\"Heston\",\"title\":\"\",\"birth\":\"1710\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caerthwyn/heston.jpg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"ffion-caerthwyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caerthwyn--ffion-caerthwyn\",\"name\":\"Ffion Caerthwyn\"}],\"children\":[{\"personId\":\"larna-caerthwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caerthwyn--larna-caerthwyn\",\"name\":\"Larna Caerthwyn\"}]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gestut-caerthwyn",
+        "label": "Gestüt Caerthwyn",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gestüt Caerthwyn"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--family-tree--heston",
+      "documentIds": [
+        "person--family-tree--heston"
+      ],
+      "documents": [
+        {
+          "documentId": "person--family-tree--heston",
+          "createdAt": "2026-12-05T00:00:00Z",
+          "updatedAt": "2026-12-05T00:00:00Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-caerthwyn",
+        "personId": "heston",
+        "worldPersonId": "person--family-tree--heston",
+        "url": ""
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Gestuet Caerthwyn/heston.json",
+    "sourceExportedAt": "2026-12-05T00:00:00Z",
+    "sourceUpdatedAt": "2026-12-05T00:00:00Z",
+    "sourceDocumentIds": [
+      "person--family-tree--heston"
+    ],
+    "contentHash": "46d510a3eb3c95fd1e9569fe9ca719b9886ad27324b564d8825d9b144aea8001"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "gestuet-caerthwyn"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "person--family-tree--heston",
+        "identity": {
+          "worldPersonId": "person--family-tree--heston"
+        },
+        "genealogy": {
+          "worldPersonId": "person--family-tree--heston",
+          "sex": "male",
+          "status": "alive",
+          "birth": "1710",
+          "death": "",
+          "houseId": "",
+          "houseName": "",
+          "familyRole": "married",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "sources": [
+            {
+              "familyId": "haus-caerthwyn",
+              "personId": "heston",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-12-05T00:00:00Z",
+              "lastSyncedAt": "2026-12-05T00:00:00Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-caerthwyn&mode=view&person=heston",
+              "fingerprint": "{\"name\":\"Heston\",\"title\":\"\",\"birth\":\"1710\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caerthwyn/heston.jpg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"ffion-caerthwyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caerthwyn--ffion-caerthwyn\",\"name\":\"Ffion Caerthwyn\"}],\"children\":[{\"personId\":\"larna-caerthwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caerthwyn--larna-caerthwyn\",\"name\":\"Larna Caerthwyn\"}]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [],
+            "partners": [
+              {
+                "personId": "ffion-caerthwyn",
+                "type": "marriage",
+                "status": "active",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-caerthwyn--ffion-caerthwyn",
+                "name": "Ffion Caerthwyn"
+              }
+            ],
+            "children": [
+              {
+                "personId": "larna-caerthwyn",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-caerthwyn--larna-caerthwyn",
+                "name": "Larna Caerthwyn"
+              }
+            ]
+          }
+        },
+        "name": "Heston",
+        "title": "Züchter und Pferdeausbilder",
+        "role": "Züchter und Pferdeausbilder",
+        "gender": "männlich",
+        "status": "active",
+        "archived": false,
+        "age": 30,
+        "birth": "1710",
+        "fraktion": "Gestüt Caerthwyn",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+        "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+        "portrait": "/Stammbäume/assets/images/portraits/haus-caerthwyn/heston.jpg",
+        "bio": "Heston ist dreißig Jahre alt und ein Mann weniger Worte. Er spricht nur, wenn es nötig ist – und dann meist einsilbig. Für viele wirkt er mürrisch, verschlossen oder gar abweisend. Er sucht keine Gespräche, erklärt sich nicht und verteidigt seinen Ruf auch nicht. Wer ihn nicht kennt, hält ihn leicht für unfreundlich.\n\nWer ihn kennt, weiß es besser.\n\nHeston ist loyal, zuverlässig und ruhig in seiner Arbeit. Er gehört zu den Menschen, die nicht reden, sondern tun. Seine Ehefrau Ffion weiß das genau: Wenn Heston etwas zusagt, geschieht es. Wenn eine Arbeit ansteht, ist sie meist schon erledigt, bevor jemand ein Wort darüber verliert.\n\nAuf dem Gestüt ist Heston ein Mädchen für alles. Er ist Züchter, bildet Pferde aus und packt überall dort an, wo Hilfe gebraucht wird. Er assistiert dem alten Brynn, ohne viele Fragen zu stellen, und übernimmt Aufgaben, die andere übersehen oder vermeiden.\n\nEr ist kein Verwalter, kein Vorarbeiter und kein Denker – und will es auch nicht sein. Seine Stärke liegt im stillen Handeln.\n\nMan sagt auf dem Gestüt nicht selten: Wenn irgendwo Arbeit wartet, dann hat Heston sie schon erledigt.\n\nEr arbeitet ruhig, gleichmäßig und ohne Hast. Kein Drängen, kein Zögern. Seine Präsenz ist unscheinbar, aber konstant – und genau deshalb unverzichtbar. Dort, wo Ordnung gebraucht wird, ist er bereits gewesen.\n\nHeston sucht keine Anerkennung. Ihm genügt es, dass die Arbeit getan ist – und dass Ffion weiß, wer er ist.",
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Heston",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Heston"
+            },
+            {
+              "label": "Aufgabe",
+              "value": "Züchter und Pferdeausbilder"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn"
+            },
+            {
+              "label": "Beziehung",
+              "value": "Ehemann von Ffion"
+            },
+            {
+              "label": "Geburt",
+              "value": "1710"
+            },
+            {
+              "label": "Alter",
+              "value": "30 Jahre"
+            }
+          ],
+          "biography": {
+            "portrait": "/Stammbäume/assets/images/portraits/haus-caerthwyn/heston.jpg",
+            "biographyTitle": "Züchter und Pferdeausbilder",
+            "biographyText": "<p>Heston ist dreißig Jahre alt und ein Mann weniger Worte. Er spricht nur, wenn es nötig ist – und dann meist einsilbig. Für viele wirkt er mürrisch, verschlossen oder gar abweisend. Er sucht keine Gespräche, erklärt sich nicht und verteidigt seinen Ruf auch nicht. Wer ihn nicht kennt, hält ihn leicht für unfreundlich.</p><p>Wer ihn kennt, weiß es besser.</p><p>Heston ist loyal, zuverlässig und ruhig in seiner Arbeit. Er gehört zu den Menschen, die nicht reden, sondern tun. Seine Ehefrau Ffion weiß das genau: Wenn Heston etwas zusagt, geschieht es. Wenn eine Arbeit ansteht, ist sie meist schon erledigt, bevor jemand ein Wort darüber verliert.</p><p>Auf dem Gestüt ist Heston ein Mädchen für alles. Er ist Züchter, bildet Pferde aus und packt überall dort an, wo Hilfe gebraucht wird. Er assistiert dem alten Brynn, ohne viele Fragen zu stellen, und übernimmt Aufgaben, die andere übersehen oder vermeiden.</p><p>Er ist kein Verwalter, kein Vorarbeiter und kein Denker – und will es auch nicht sein. Seine Stärke liegt im stillen Handeln.</p><p>Man sagt auf dem Gestüt nicht selten: Wenn irgendwo Arbeit wartet, dann hat Heston sie schon erledigt.</p><p>Er arbeitet ruhig, gleichmäßig und ohne Hast. Kein Drängen, kein Zögern. Seine Präsenz ist unscheinbar, aber konstant – und genau deshalb unverzichtbar. Dort, wo Ordnung gebraucht wird, ist er bereits gewesen.</p><p>Heston sucht keine Anerkennung. Ihm genügt es, dass die Arbeit getan ist – und dass Ffion weiß, wer er ist.</p>",
+            "documentsTitle": "Gestüt und Familie",
+            "documents": [
+              {
+                "title": "Gestüt Caerthwyn",
+                "text": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+                "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=gestuet-caerthwyn"
+              },
+              {
+                "title": "Stammbaum Caerthwyn",
+                "link": "../Stammbäume/Stammbaum.html?family=haus-caerthwyn&mode=view&person=heston"
+              }
+            ]
+          }
+        },
+        "createdAt": "2026-12-05T00:00:00Z",
+        "updatedAt": "2026-12-05T00:00:00Z"
+      }
+    ]
+  },
+  "character": {
+    "id": "person--family-tree--heston",
+    "identity": {
+      "worldPersonId": "person--family-tree--heston"
+    },
+    "genealogy": {
+      "worldPersonId": "person--family-tree--heston",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1710",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "married",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-caerthwyn",
+          "personId": "heston",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-05T00:00:00Z",
+          "lastSyncedAt": "2026-12-05T00:00:00Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-caerthwyn&mode=view&person=heston",
+          "fingerprint": "{\"name\":\"Heston\",\"title\":\"\",\"birth\":\"1710\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caerthwyn/heston.jpg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"ffion-caerthwyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caerthwyn--ffion-caerthwyn\",\"name\":\"Ffion Caerthwyn\"}],\"children\":[{\"personId\":\"larna-caerthwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caerthwyn--larna-caerthwyn\",\"name\":\"Larna Caerthwyn\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [],
+        "partners": [
+          {
+            "personId": "ffion-caerthwyn",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-caerthwyn--ffion-caerthwyn",
+            "name": "Ffion Caerthwyn"
+          }
+        ],
+        "children": [
+          {
+            "personId": "larna-caerthwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-caerthwyn--larna-caerthwyn",
+            "name": "Larna Caerthwyn"
+          }
+        ]
+      }
+    },
+    "name": "Heston",
+    "title": "Züchter und Pferdeausbilder",
+    "role": "Züchter und Pferdeausbilder",
+    "gender": "männlich",
+    "status": "active",
+    "archived": false,
+    "age": 30,
+    "birth": "1710",
+    "fraktion": "Gestüt Caerthwyn",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+    "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+    "portrait": "/Stammbäume/assets/images/portraits/haus-caerthwyn/heston.jpg",
+    "bio": "Heston ist dreißig Jahre alt und ein Mann weniger Worte. Er spricht nur, wenn es nötig ist – und dann meist einsilbig. Für viele wirkt er mürrisch, verschlossen oder gar abweisend. Er sucht keine Gespräche, erklärt sich nicht und verteidigt seinen Ruf auch nicht. Wer ihn nicht kennt, hält ihn leicht für unfreundlich.\n\nWer ihn kennt, weiß es besser.\n\nHeston ist loyal, zuverlässig und ruhig in seiner Arbeit. Er gehört zu den Menschen, die nicht reden, sondern tun. Seine Ehefrau Ffion weiß das genau: Wenn Heston etwas zusagt, geschieht es. Wenn eine Arbeit ansteht, ist sie meist schon erledigt, bevor jemand ein Wort darüber verliert.\n\nAuf dem Gestüt ist Heston ein Mädchen für alles. Er ist Züchter, bildet Pferde aus und packt überall dort an, wo Hilfe gebraucht wird. Er assistiert dem alten Brynn, ohne viele Fragen zu stellen, und übernimmt Aufgaben, die andere übersehen oder vermeiden.\n\nEr ist kein Verwalter, kein Vorarbeiter und kein Denker – und will es auch nicht sein. Seine Stärke liegt im stillen Handeln.\n\nMan sagt auf dem Gestüt nicht selten: Wenn irgendwo Arbeit wartet, dann hat Heston sie schon erledigt.\n\nEr arbeitet ruhig, gleichmäßig und ohne Hast. Kein Drängen, kein Zögern. Seine Präsenz ist unscheinbar, aber konstant – und genau deshalb unverzichtbar. Dort, wo Ordnung gebraucht wird, ist er bereits gewesen.\n\nHeston sucht keine Anerkennung. Ihm genügt es, dass die Arbeit getan ist – und dass Ffion weiß, wer er ist.",
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Heston",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Heston"
+        },
+        {
+          "label": "Aufgabe",
+          "value": "Züchter und Pferdeausbilder"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn"
+        },
+        {
+          "label": "Beziehung",
+          "value": "Ehemann von Ffion"
+        },
+        {
+          "label": "Geburt",
+          "value": "1710"
+        },
+        {
+          "label": "Alter",
+          "value": "30 Jahre"
+        }
+      ],
+      "biography": {
+        "portrait": "/Stammbäume/assets/images/portraits/haus-caerthwyn/heston.jpg",
+        "biographyTitle": "Züchter und Pferdeausbilder",
+        "biographyText": "<p>Heston ist dreißig Jahre alt und ein Mann weniger Worte. Er spricht nur, wenn es nötig ist – und dann meist einsilbig. Für viele wirkt er mürrisch, verschlossen oder gar abweisend. Er sucht keine Gespräche, erklärt sich nicht und verteidigt seinen Ruf auch nicht. Wer ihn nicht kennt, hält ihn leicht für unfreundlich.</p><p>Wer ihn kennt, weiß es besser.</p><p>Heston ist loyal, zuverlässig und ruhig in seiner Arbeit. Er gehört zu den Menschen, die nicht reden, sondern tun. Seine Ehefrau Ffion weiß das genau: Wenn Heston etwas zusagt, geschieht es. Wenn eine Arbeit ansteht, ist sie meist schon erledigt, bevor jemand ein Wort darüber verliert.</p><p>Auf dem Gestüt ist Heston ein Mädchen für alles. Er ist Züchter, bildet Pferde aus und packt überall dort an, wo Hilfe gebraucht wird. Er assistiert dem alten Brynn, ohne viele Fragen zu stellen, und übernimmt Aufgaben, die andere übersehen oder vermeiden.</p><p>Er ist kein Verwalter, kein Vorarbeiter und kein Denker – und will es auch nicht sein. Seine Stärke liegt im stillen Handeln.</p><p>Man sagt auf dem Gestüt nicht selten: Wenn irgendwo Arbeit wartet, dann hat Heston sie schon erledigt.</p><p>Er arbeitet ruhig, gleichmäßig und ohne Hast. Kein Drängen, kein Zögern. Seine Präsenz ist unscheinbar, aber konstant – und genau deshalb unverzichtbar. Dort, wo Ordnung gebraucht wird, ist er bereits gewesen.</p><p>Heston sucht keine Anerkennung. Ihm genügt es, dass die Arbeit getan ist – und dass Ffion weiß, wer er ist.</p>",
+        "documentsTitle": "Gestüt und Familie",
+        "documents": [
+          {
+            "title": "Gestüt Caerthwyn",
+            "text": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+            "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=gestuet-caerthwyn"
+          },
+          {
+            "title": "Stammbaum Caerthwyn",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-caerthwyn&mode=view&person=heston"
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z",
+    "aliases": []
+  }
+}

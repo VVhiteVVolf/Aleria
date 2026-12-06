@@ -25,6 +25,13 @@ export function sanitizeBiographyImageSource(source) {
     if (value.length > MAX_DATA_IMAGE_LENGTH || !DATA_IMAGE_PATTERN.test(value)) return '';
     return value.replace(/\s+/g, '');
   }
+  if (/^blob:https?:\/\//i.test(value)) {
+    try {
+      return new URL(value).origin === globalThis.location?.origin ? value : '';
+    } catch {
+      return '';
+    }
+  }
   if (/^https?:\/\//i.test(value)) return isSafeHttpUrl(value) ? value : '';
   return isSafeRelativeUrl(value) ? value : '';
 }

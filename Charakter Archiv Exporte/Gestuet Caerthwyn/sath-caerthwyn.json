@@ -1,0 +1,149 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-05T00:00:00Z",
+  "assignedTab": "Gestüt Caerthwyn",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "preserveWorldPersonIdentity": true,
+  "character": {
+    "id": "person--haus-caerthwyn--sath-caerthwyn",
+    "identity": {
+      "worldPersonId": "person--haus-caerthwyn--sath-caerthwyn"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-caerthwyn--sath-caerthwyn",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1677",
+      "death": "",
+      "houseId": "house-caerthwyn",
+      "houseName": "Haus Caerthwyn",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-caerthwyn",
+          "personId": "sath-caerthwyn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-05T00:00:00Z",
+          "lastSyncedAt": "2026-12-05T00:00:00Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-caerthwyn&mode=view&person=sath-caerthwyn",
+          "fingerprint": "{\"name\":\"Sath Caerthwyn\",\"title\":\"Leiter des Caerthwyn-Gestüts\",\"birth\":\"1677\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-caerthwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-caerthwyn/sath-caerthwyn.jpg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"sadwyn-caerthwyn\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--haus-caerthwyn--sadwyn-caerthwyn\",\"name\":\"Sadwyn Caerthwyn\"},{\"personId\":\"mervynne-spouse-caerthwyn\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"probable\",\"worldPersonId\":\"person--family-tree--mervynne-spouse-caerthwyn\",\"name\":\"Mervynne\"}],\"partners\":[{\"personId\":\"hollie\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--hollie\",\"name\":\"Hollie\"}],\"children\":[{\"personId\":\"reece-caerthwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caerthwyn--reece-caerthwyn\",\"name\":\"Reece Caerthwyn\"},{\"personId\":\"ffion-caerthwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-caerthwyn--ffion-caerthwyn\",\"name\":\"Ffion Caerthwyn\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "sadwyn-caerthwyn",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "probable",
+            "worldPersonId": "person--haus-caerthwyn--sadwyn-caerthwyn",
+            "name": "Sadwyn Caerthwyn"
+          },
+          {
+            "personId": "mervynne-spouse-caerthwyn",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "probable",
+            "worldPersonId": "person--family-tree--mervynne-spouse-caerthwyn",
+            "name": "Mervynne"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "hollie",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--hollie",
+            "name": "Hollie"
+          }
+        ],
+        "children": [
+          {
+            "personId": "reece-caerthwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-caerthwyn--reece-caerthwyn",
+            "name": "Reece Caerthwyn"
+          },
+          {
+            "personId": "ffion-caerthwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-caerthwyn--ffion-caerthwyn",
+            "name": "Ffion Caerthwyn"
+          }
+        ]
+      }
+    },
+    "name": "Sath Caerthwyn",
+    "title": "Zuchtmeister und Hofvorsteher",
+    "role": "Zuchtmeister und Hofvorsteher",
+    "gender": "männlich",
+    "status": "active",
+    "archived": false,
+    "age": 63,
+    "birth": "1677",
+    "fraktion": "Gestüt Caerthwyn",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Gwendolyns Ufer > Bannkreis Castell Rhewglyn > Gestüt Caerthwyn",
+    "currentLocation": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+    "portrait": "/Stammbäume/assets/images/portraits/haus-caerthwyn/sath-caerthwyn.jpg",
+    "bio": "Sath Caerthwyn ist dreiundsechzig Jahre alt und das stille Rückgrat des familieneigenen Gestüts. Wo andere Autorität durch Worte oder Titel ausüben, geschieht sie bei Sath durch Präsenz. Er ist die letzte Instanz in allen Fragen von Zucht, Kauf und Verkauf – nicht, weil er es verlangt, sondern weil niemand daran zweifelt, dass sein Urteil richtig ist.\n\nNach außen trägt er die Würde und Ordnung eines Verwalters, doch sein Herz gehört den Tieren. Besonders jenen, die nicht mehr glänzen: den lahmenden, den verängstigten, den versehrten Pferden. Die gesunden Tiere überlässt er bereitwillig anderen – seine Aufmerksamkeit zieht es unweigerlich zu denen, die leiden. An einem kranken oder verletzten Pferd kann Sath nicht vorbeigehen. Er sieht es. Immer.\n\nSeine Art ist ruhig und geduldig, fast beharrlich. Er spricht wenig, beobachtet viel und hört noch mehr zu – Menschen wie Tieren. In der Pflege und Heilung besitzt er ein Wissen, das nicht aus Büchern stammt, sondern aus Jahrzehnten der Erfahrung, aus Fehlern, aus Nächten im Stall und aus stillen Erfolgen, die kaum jemand bemerkt. Ein Pferd, das unter seinen Händen wieder frisst, gilt ihm mehr als jedes Lob.\n\nSath kleidet sich ordentlich, dem Rang entsprechend, doch ohne die förmliche Strenge seines Bruders. Seine Kleidung ist praktisch, gepflegt, unaufdringlich – so wie er selbst. Man findet ihn ebenso oft im Stall wie auf der Weide, kniend im Stroh oder leise neben einem Tier stehend, das andere längst aufgegeben hätten.\n\nFür die Familie Caerthwyn ist Sath mehr als ein Verwalter. Er ist Gewissen, Wissensträger und Hüter eines stillen Versprechens: Solange er da ist, wird kein Tier vergessen, kein Leiden übersehen und keine Verantwortung abgeschoben.",
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Sath Caerthwyn",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Sath Caerthwyn"
+        },
+        {
+          "label": "Aufgabe",
+          "value": "Zuchtmeister und Hofvorsteher"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn"
+        },
+        {
+          "label": "Beziehung",
+          "value": "Großvater"
+        },
+        {
+          "label": "Geburt",
+          "value": "1677"
+        },
+        {
+          "label": "Alter",
+          "value": "63 Jahre"
+        }
+      ],
+      "biography": {
+        "portrait": "/Stammbäume/assets/images/portraits/haus-caerthwyn/sath-caerthwyn.jpg",
+        "biographyTitle": "Zuchtmeister und Hofvorsteher",
+        "biographyText": "<p>Sath Caerthwyn ist dreiundsechzig Jahre alt und das stille Rückgrat des familieneigenen Gestüts. Wo andere Autorität durch Worte oder Titel ausüben, geschieht sie bei Sath durch Präsenz. Er ist die letzte Instanz in allen Fragen von Zucht, Kauf und Verkauf – nicht, weil er es verlangt, sondern weil niemand daran zweifelt, dass sein Urteil richtig ist.</p><p>Nach außen trägt er die Würde und Ordnung eines Verwalters, doch sein Herz gehört den Tieren. Besonders jenen, die nicht mehr glänzen: den lahmenden, den verängstigten, den versehrten Pferden. Die gesunden Tiere überlässt er bereitwillig anderen – seine Aufmerksamkeit zieht es unweigerlich zu denen, die leiden. An einem kranken oder verletzten Pferd kann Sath nicht vorbeigehen. Er sieht es. Immer.</p><p>Seine Art ist ruhig und geduldig, fast beharrlich. Er spricht wenig, beobachtet viel und hört noch mehr zu – Menschen wie Tieren. In der Pflege und Heilung besitzt er ein Wissen, das nicht aus Büchern stammt, sondern aus Jahrzehnten der Erfahrung, aus Fehlern, aus Nächten im Stall und aus stillen Erfolgen, die kaum jemand bemerkt. Ein Pferd, das unter seinen Händen wieder frisst, gilt ihm mehr als jedes Lob.</p><p>Sath kleidet sich ordentlich, dem Rang entsprechend, doch ohne die förmliche Strenge seines Bruders. Seine Kleidung ist praktisch, gepflegt, unaufdringlich – so wie er selbst. Man findet ihn ebenso oft im Stall wie auf der Weide, kniend im Stroh oder leise neben einem Tier stehend, das andere längst aufgegeben hätten.</p><p>Für die Familie Caerthwyn ist Sath mehr als ein Verwalter. Er ist Gewissen, Wissensträger und Hüter eines stillen Versprechens: Solange er da ist, wird kein Tier vergessen, kein Leiden übersehen und keine Verantwortung abgeschoben.</p>",
+        "documentsTitle": "Gestüt und Familie",
+        "documents": [
+          {
+            "title": "Gestüt Caerthwyn",
+            "text": "Gestüt Caerthwyn · Bannkreis von Castell Rhewglyn",
+            "link": "../AleriaAlmanach/AleriaAlmanach.html?entry=gestuet-caerthwyn"
+          },
+          {
+            "title": "Stammbaum Caerthwyn",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-caerthwyn&mode=view&person=sath-caerthwyn"
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z"
+  }
+}
