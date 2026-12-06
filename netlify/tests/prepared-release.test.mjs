@@ -29,15 +29,24 @@ async function fixture(t, { families } = {}) {
     const data = path.join(root, 'Stammbäume/assets/js/data');
     const workspace = path.join(root, 'Stammbäume/assets/js/modules/family-registry');
     const biographies = path.join(root, 'Stammbäume/assets/js/modules/house-biography');
+    const services = path.join(root, 'Stammbäume/assets/js/services');
     await mkdir(data, { recursive: true });
     await mkdir(workspace, { recursive: true });
     await mkdir(biographies, { recursive: true });
+    await mkdir(services, { recursive: true });
     await writeFile(path.join(root, 'Stammbäume/Stammbaum.html'), 'family chart\n');
     await writeFile(path.join(root, 'Stammbäume/index.html'), 'family landing\n');
     await writeFile(path.join(root, 'Stammbäume/register.html'), 'family register\n');
     await writeFile(path.join(root, 'Stammbäume/package.json'), '{"type":"module"}\n');
     await writeFile(path.join(data, 'families.registry.js'), 'export const FAMILY_REGISTRY = ' + JSON.stringify(families) + ';\n');
     await writeFile(path.join(data, 'family-registry-folders.js'), 'export const FAMILY_REGISTRY_FOLDERS = [];\n');
+    await writeFile(path.join(services, 'landing-catalog-projection.js'), `
+      export function buildLandingCatalog(records) {
+        return { houses: [], biographies: [], recentFamilies: [], facts: records.map(record => ({
+          houseId: record.id, houseTitle: record.title, text: record.family.document.description
+        })) };
+      }
+    `);
     await writeFile(path.join(workspace, 'registry-family-workspace.js'), 'export {};\n');
     await writeFile(path.join(biographies, 'house-biography-default-catalog.js'),
       'export const HOUSE_BIOGRAPHY_DEFAULT_CATALOG = { "haus-test": { replacedDefaultFingerprints: ["36:abcd:ef01"] } };\n');
