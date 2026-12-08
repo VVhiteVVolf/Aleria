@@ -1,0 +1,131 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-08T12:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/madryn-llethwyn.json",
+  "source": {
+    "familyId": "haus-llethwyn",
+    "personId": "madryn-llethwyn"
+  },
+  "character": {
+    "name": "Madryn Llethwyn",
+    "title": "Auftragsbuch",
+    "fraktion": "Haus Llethwyn",
+    "role": "Auftragsbuch",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Zu den Drei Saiten · Gwynthor-Stadt",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "Madryn Llethwyn gehört zur Familie und ist in den Szenen des Betriebs anzutreffen.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-08T12:00:00.000Z",
+    "updatedAt": "2026-12-08T12:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/madryn-llethwyn-v1.webp",
+    "emotes": [],
+    "emotesOverride": false,
+    "imageSetSchemaVersion": 0,
+    "imageSets": [],
+    "activeImageSetId": "",
+    "imageSetsOverride": false,
+    "inventory": null,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Madryn Llethwyn",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Madryn Llethwyn"
+        },
+        {
+          "label": "Geburtsjahr",
+          "value": "1714"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Auftragsbuch"
+        },
+        {
+          "label": "Ort",
+          "value": "Zu den Drei Saiten · Gwynthor-Stadt"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/madryn-llethwyn-v1.webp",
+        "biographyTitle": "Auftragsbuch",
+        "biographyText": "Madryn Llethwyn gehört zur Familie und ist in den Szenen des Betriebs anzutreffen.",
+        "documentsTitle": "Familie und Ort",
+        "documents": [
+          {
+            "title": "Haus Llethwyn",
+            "text": "Eintrag im Stammbaum.",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view&person=madryn-llethwyn"
+          },
+          {
+            "title": "Zu den Drei Saiten",
+            "text": "Ort im Almanach.",
+            "link": "./AleriaAlmanach.html?entry=llethwyn-drei-saiten"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--haus-llethwyn--madryn-llethwyn"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-llethwyn--madryn-llethwyn",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1714",
+      "death": "",
+      "houseId": "house-llethwyn",
+      "houseName": "Haus Llethwyn",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-llethwyn",
+          "personId": "madryn-llethwyn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-08T12:00:00.000Z",
+          "lastSyncedAt": "2026-12-08T12:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view&person=madryn-llethwyn",
+          "fingerprint": "{\"name\":\"Madryn Llethwyn\",\"title\":\"\",\"birth\":\"1714\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-llethwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-llethwyn/madryn-llethwyn-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"anarawd-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--anarawd-llethwyn\",\"name\":\"Anarawd Llethwyn\"},{\"personId\":\"partner-anarawd-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-anarawd-llethwyn\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "anarawd-llethwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-llethwyn--anarawd-llethwyn",
+            "name": "Anarawd Llethwyn"
+          },
+          {
+            "personId": "partner-anarawd-llethwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-llethwyn--partner-anarawd-llethwyn",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--haus-llethwyn--madryn-llethwyn",
+    "age": 26
+  }
+}

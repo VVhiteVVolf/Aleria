@@ -1,0 +1,1386 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-08T12:00:00.000Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "entry": {
+      "id": "llethwyn-bunte-stube",
+      "title": "Bunte Stube",
+      "type": "Spielzeugmacherei",
+      "subtitle": "Spielzeug, Spielfiguren und Spiele · Haus Llethwyn",
+      "category": "Gwynthor-Stadt · Geschäfte",
+      "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-toys/scenes/aussenansicht.webp",
+      "previewImage": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-toys/scenes/aussenansicht.webp",
+      "symbol": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-toys/branding/schild.webp",
+      "stamp": "GWYNTHOR · HAUS LLETHWYN",
+      "schemaVersion": 1,
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [
+        "person--haus-llethwyn--elidyr-llethwyn",
+        "person--haus-llethwyn--partner-elidyr-llethwyn"
+      ],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "commentThreadKey": "llethwyn-bunte-stube-ueberblick",
+          "pageTitle": "Bunte Stube",
+          "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-toys/scenes/aussenansicht.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "stats": [
+            [
+              "Ort",
+              "Gwynthor-Stadt"
+            ],
+            [
+              "Inhaber",
+              "Elidyr Llethwyn"
+            ],
+            [
+              "Gewerbe",
+              "Stoffspielzeug, Schnitzwaren, Zinnfiguren und Spiele"
+            ],
+            [
+              "Haus",
+              "Llethwyn"
+            ]
+          ],
+          "description": "<p>Stofftiere hängen in einer Reihe über der Fensterbank. Darunter stehen bemalte Holzpferde und ein kleiner Gwynthorer Wachttrupp aus Zinn mit Eisenhüten und Wappenschilden. In der <strong>Bunten Stube</strong> kann man eine einzelne Spielfigur kaufen, ein Spiel aussuchen oder bei Elidyr Llethwyn ein Geschenk bestellen.</p><p>Hinter dem Verkaufsraum liegen Schnitzbank, Zinnwerkstatt und Nähstube. Elidyr führt den Betrieb. Seine Ehepartnerin kümmert sich um Stoffarbeiten, Kasse und Aufträge. Wenn ein Spiel oder ein Figurensatz unvollständig geworden ist, bringen viele Stammkunden die übrigen Teile mit.</p><p><a href=\"./AleriaAlmanach.html?entry=llethwyn-bunte-stube&amp;thread=llethwyn-bunte-stube%3A%3Asession%3Allethwyn-bunte-stube-laden\">Zum Verkaufsraum</a></p>"
+        },
+        {
+          "schemaVersion": 1,
+          "commentThreadKey": "llethwyn-bunte-stube-ladenbio",
+          "pageTitle": "Haus und Werkstatt",
+          "guildPage": true,
+          "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-toys/portraits/ladenbio.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "contain",
+          "imagePosition": "center",
+          "stats": [
+            [
+              "Ort",
+              "Gwynthor-Stadt"
+            ],
+            [
+              "Inhaber",
+              "Elidyr Llethwyn"
+            ],
+            [
+              "Gewerbe",
+              "Stoffspielzeug, Schnitzwaren, Zinnfiguren und Spiele"
+            ],
+            [
+              "Haus",
+              "Llethwyn"
+            ]
+          ],
+          "guild": {
+            "crestImage": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-toys/branding/schild.webp",
+            "portraitFormat": "portrait",
+            "sideWidth": 100,
+            "biographyTitle": "Stoff, Holz und Zinn unter einem Dach",
+            "biographyText": "<p>Elidyr teilt den Laden nach Werkstoffen. Am Fenster entstehen hölzerne Figuren und Kreisel, in der Zinnwerkstatt kleine Wachttrupps, an der Nähbank Stofftiere und Puppen.</p><p>Die Familie hält einfache Spielsachen in Reichweite. Für eine bestimmte Farbe, eine kleine Serie oder ein neues Kleid für eine alte Puppe nimmt die Theke einen Auftrag an.</p>",
+            "historyTitle": "Elidyrs Werkstatt",
+            "historyText": "<p>Unter den drei fortgeführten Linien der Llethwyn erhielt Elidyrs Zweig mit der Bunten Stube eine eigene Werkstatt. Die Instrumentenmacherei seines Bruders Anarawd und die Arbeit von Serens Künstlerzweig bilden die übrigen Standbeine der Familie.</p>",
+            "abilitiesTitle": "Die Handschrift des Hauses",
+            "abilities": [
+              {
+                "title": "Sorgfalt",
+                "detail": "Puppenkleider und Tierohren werden vor der Ausgabe auf lose Nähte geprüft.",
+                "icon": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-toys/traits/sorgfalt.webp"
+              },
+              {
+                "title": "Freude an Farbe",
+                "detail": "Bemalte Figuren eines Satzes erkennt man an den wiederkehrenden Farben.",
+                "icon": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-toys/traits/farbe.webp"
+              },
+              {
+                "title": "Spielwert",
+                "detail": "Ein Kreisel soll gut laufen, ein Spiel vollständig sein und ein Stofftier in kleine Hände passen.",
+                "icon": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-toys/traits/spielwert.webp"
+              }
+            ],
+            "worksTitle": "Was hier angeboten wird",
+            "works": [
+              "Spielzeug und Spiele in kleinen Serien.",
+              "Puppen, Farbaufträge und Figurensätze nach Absprache.",
+              "Ausbesserungen und passende Ersatzteile für liebgewonnene Stücke."
+            ],
+            "connectionsTitle": "Verbindungen",
+            "connections": [
+              {
+                "name": "Anarawd Llethwyn",
+                "detail": "Elidyrs Bruder · führt Zu den Drei Saiten",
+                "image": "../Stammbäume/assets/images/portraits/haus-llethwyn/anarawd-llethwyn-v1.webp",
+                "imageFormat": "portrait"
+              },
+              {
+                "name": "Seren Llethwyn",
+                "detail": "Elidyrs Schwester · Künstlerzweig der Llethwyn",
+                "image": "../Stammbäume/assets/images/portraits/haus-llethwyn/seren-llethwyn-v1.webp",
+                "imageFormat": "portrait"
+              }
+            ],
+            "documentsTitle": "Akten und Orte",
+            "documents": [
+              {
+                "title": "Haus Llethwyn",
+                "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Llethwyn/llethwyn-wappen-v1.png",
+                "text": "Der Stammbaum der bürgerlichen Familie aus Gwynthor.",
+                "link": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view"
+              },
+              {
+                "title": "Zu den Drei Saiten",
+                "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Llethwyn/llethwyn-wappen-v1.png",
+                "text": "Instrumente, Klangproben und Reparaturen bei Anarawd und Lleucu.",
+                "link": "./AleriaAlmanach.html?entry=llethwyn-drei-saiten"
+              }
+            ]
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "commentThreadKey": "llethwyn-bunte-stube-elidyr",
+          "pageTitle": "Elidyr Llethwyn",
+          "biographyPage": true,
+          "image": "../Stammbäume/assets/images/portraits/haus-llethwyn/elidyr-llethwyn-v1.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "contain",
+          "imagePosition": "center",
+          "stats": [
+            [
+              "Geboren",
+              "1698"
+            ],
+            [
+              "Tätigkeit",
+              "Inhaber · Spielzeugmacherei"
+            ],
+            [
+              "Werkstatt",
+              "Bunte Stube"
+            ]
+          ],
+          "biography": {
+            "crestImage": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Llethwyn/llethwyn-wappen-v1.png",
+            "portraitFormat": "portrait",
+            "biographyTitle": "Elidyr Llethwyn",
+            "biographyText": "<p>Elidyr Llethwyn leitet die Bunte Stube und arbeitet am Schnitz- und Bemaltisch. Bei einer neuen Bestellung fragt er, wer damit spielen soll. Häufig holt er daraufhin ein Beispiel aus einer Schublade, damit die Kundschaft Größe und Farben in den Händen beurteilen kann.</p><p>Er ist der jüngere Bruder von Anarawd und Seren. Sein Zweig hat sich auf Spielsachen aus Holz, Zinn und Stoff spezialisiert. Seine Ehepartnerin erfasst die Wünsche der Kundschaft und betreut die Nähstube. Nia und Teleri gehören zu ihrem Haushalt.</p>",
+            "historyTitle": "Eine Werkstatt für Spielsachen",
+            "historyText": "<p>Elidyr führt seinen Laden als eigenen Betrieb der Llethwyn. Er prüft die Serien vor der Ausgabe und nimmt sich für schwierige Ausbesserungen persönlich Zeit.</p>",
+            "abilitiesTitle": "Seine Art",
+            "abilities": [
+              {
+                "title": "Sorgfältig",
+                "detail": "Prüft Farbe, Nähte und fehlende Teile vor jeder Übergabe.",
+                "icon": "../IconOrdner/Big Traits/Trait_diligent.png"
+              },
+              {
+                "title": "Geduldig",
+                "detail": "Lässt Kinder die Farben selbst aussuchen, wenn das Stück für sie bestimmt ist.",
+                "icon": "../IconOrdner/Big Traits/Trait_patient.png"
+              },
+              {
+                "title": "Geradeheraus",
+                "detail": "Sagt früh, ob er ein altes Spielzeug wieder verwendbar machen kann.",
+                "icon": "../IconOrdner/Big Traits/Trait_honest.png"
+              }
+            ],
+            "worksTitle": "Seine Aufgaben",
+            "works": [
+              "Holzfiguren und Spiele für das laufende Sortiment.",
+              "Aufträge für Puppen und individuell bemalte Sets.",
+              "Abnahme und Reparaturplanung für alle Werkstoffe."
+            ],
+            "connectionsTitle": "Familie und Werkstatt",
+            "connections": [
+              {
+                "name": "Anarawd Llethwyn",
+                "detail": "Elidyrs Bruder · führt Zu den Drei Saiten",
+                "image": "../Stammbäume/assets/images/portraits/haus-llethwyn/anarawd-llethwyn-v1.webp",
+                "imageFormat": "portrait"
+              },
+              {
+                "name": "Seren Llethwyn",
+                "detail": "Elidyrs Schwester · Künstlerzweig der Llethwyn",
+                "image": "../Stammbäume/assets/images/portraits/haus-llethwyn/seren-llethwyn-v1.webp",
+                "imageFormat": "portrait"
+              }
+            ],
+            "documentsTitle": "Akten und Orte",
+            "documents": [
+              {
+                "title": "Haus Llethwyn",
+                "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Llethwyn/llethwyn-wappen-v1.png",
+                "text": "Der Stammbaum der bürgerlichen Familie aus Gwynthor.",
+                "link": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view"
+              },
+              {
+                "title": "Zu den Drei Saiten",
+                "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Llethwyn/llethwyn-wappen-v1.png",
+                "text": "Instrumente, Klangproben und Reparaturen bei Anarawd und Lleucu.",
+                "link": "./AleriaAlmanach.html?entry=llethwyn-drei-saiten"
+              }
+            ]
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "commentThreadKey": "llethwyn-bunte-stube-betriebsordnung",
+          "pageTitle": "Betriebsordnung",
+          "hierarchyPage": true,
+          "hierarchy": {
+            "organizationTitle": "Bunte Stube",
+            "eyebrow": "Gwynthor · Celtigerns Wacht",
+            "subtitle": "Stoffspielzeug, Schnitzwaren, Zinnfiguren und Spiele",
+            "centerLabel": "Bunte Stube",
+            "emblem": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-toys/branding/schild.webp",
+            "sideImage": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-toys/scenes/laden.webp",
+            "motto": "Familienwerkstatt in Gwynthor",
+            "description": "<p>Hinter dem Verkaufsraum liegen Schnitzbank, Zinnwerkstatt und Nähstube. Elidyr führt den Betrieb. Seine Ehepartnerin kümmert sich um Stoffarbeiten, Kasse und Aufträge. Wenn ein Spiel oder ein Figurensatz unvollständig geworden ist, bringen viele Stammkunden die übrigen Teile mit.</p>",
+            "detailsTitle": "Auftrag und Verantwortung",
+            "details": [
+              {
+                "label": "Inhaber",
+                "value": "Elidyr Llethwyn"
+              },
+              {
+                "label": "Handwerk",
+                "value": "Stoffspielzeug, Schnitzwaren, Zinnfiguren und Spiele"
+              },
+              {
+                "label": "Ort",
+                "value": "Gwynthor-Stadt"
+              }
+            ],
+            "chartTitle": "Betriebsordnung",
+            "chartIntro": "Die Reiter führen die jeweils zuständigen Arbeitsplätze. Silhouetten mit „Offen“ kennzeichnen die noch unbesetzten Stellen.",
+            "treeDisplayMode": "tabs",
+            "portraitScale": 72,
+            "cardFontScale": 90,
+            "trees": [
+              {
+                "id": "leitung",
+                "label": "Führung",
+                "parentTreeId": "",
+                "levels": [
+                  {
+                    "label": "Inhaberschaft",
+                    "nodes": [
+                      {
+                        "id": "llethwyn-bunte-stube-inhaber",
+                        "title": "Inhaber",
+                        "subtitle": "Elidyr Llethwyn",
+                        "text": "<p>Elidyr entscheidet über Sortiment, größere Aufträge und Freigabe zur Ausgabe.</p>",
+                        "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/elidyr-llethwyn-v1.webp"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "auftragsbuch",
+                "label": "Auftragsbuch",
+                "parentTreeId": "leitung",
+                "levels": [
+                  {
+                    "label": "Annahme und Kasse",
+                    "nodes": [
+                      {
+                        "id": "llethwyn-bunte-stube-buch-und-kasse",
+                        "title": "Auftragsbuch und Kasse",
+                        "subtitle": "Elidyrs Ehepartnerin",
+                        "text": "<p>Erfasst Wünsche und Abholtermine und führt die Kasse.</p>",
+                        "portrait": ""
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Schreiben und Abholbelege",
+                    "nodes": [
+                      {
+                        "id": "llethwyn-bunte-stube-schreibplatz",
+                        "title": "Schreib- und Abholplatz",
+                        "subtitle": "Offen",
+                        "text": "<p>Bereitet Namenszettel und Abholbelege vor.</p>",
+                        "portrait": ""
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "werkstatt",
+                "label": "Werkstatt",
+                "parentTreeId": "leitung",
+                "levels": [
+                  {
+                    "label": "Arbeitsbereiche",
+                    "nodes": [
+                      {
+                        "id": "llethwyn-bunte-stube-holz-und-farbe",
+                        "title": "Holz und Bemalung",
+                        "subtitle": "Elidyr Llethwyn",
+                        "text": "<p>Elidyr gibt Schnitzwaren und bemalte Serien frei.</p>",
+                        "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/elidyr-llethwyn-v1.webp"
+                      },
+                      {
+                        "id": "llethwyn-bunte-stube-zinnfiguren",
+                        "title": "Zinnfiguren",
+                        "subtitle": "Offen",
+                        "text": "<p>Verantwortet die Zusammenstellung der Zinnserien und die Nacharbeit einzelner Figuren.</p>",
+                        "portrait": ""
+                      },
+                      {
+                        "id": "llethwyn-bunte-stube-textilien",
+                        "title": "Textilien",
+                        "subtitle": "Elidyrs Ehepartnerin",
+                        "text": "<p>Leitet Stoffarbeiten und nimmt Puppenkleider vor der Ausgabe ab.</p>",
+                        "portrait": ""
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Hilfsplätze",
+                    "nodes": [
+                      {
+                        "id": "llethwyn-bunte-stube-schnitzhilfe-a",
+                        "title": "Schnitzhilfe",
+                        "subtitle": "Offen",
+                        "text": "<p>Unterstützt Elidyr bei schlichten Holzfiguren und Kreiseln.</p>",
+                        "portrait": ""
+                      },
+                      {
+                        "id": "llethwyn-bunte-stube-schnitzhilfe-b",
+                        "title": "Schnitzhilfe",
+                        "subtitle": "Offen",
+                        "text": "<p>Bereitet hölzerne Teile zur Kontrolle und Bemalung vor.</p>",
+                        "portrait": ""
+                      },
+                      {
+                        "id": "llethwyn-bunte-stube-malhilfe-a",
+                        "title": "Malhilfe",
+                        "subtitle": "Offen",
+                        "text": "<p>Malt einfache Farbflächen nach dem Muster des Satzes.</p>",
+                        "portrait": ""
+                      },
+                      {
+                        "id": "llethwyn-bunte-stube-malhilfe-b",
+                        "title": "Malhilfe",
+                        "subtitle": "Offen",
+                        "text": "<p>Vergleicht fertige Farbvarianten und bessert Stellen nach.</p>",
+                        "portrait": ""
+                      },
+                      {
+                        "id": "llethwyn-bunte-stube-zinnhilfe",
+                        "title": "Zinnhilfe",
+                        "subtitle": "Offen",
+                        "text": "<p>Sortiert Figuren und prüft die Stückzahl eines Satzes.</p>",
+                        "portrait": ""
+                      },
+                      {
+                        "id": "llethwyn-bunte-stube-naehhilfe",
+                        "title": "Nähhilfe",
+                        "subtitle": "Offen",
+                        "text": "<p>Hilft beim Zuschnitt und bei einfachen Stoffarbeiten.</p>",
+                        "portrait": ""
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "verkauf",
+                "label": "Verkauf",
+                "parentTreeId": "leitung",
+                "levels": [
+                  {
+                    "label": "Theke",
+                    "nodes": [
+                      {
+                        "id": "llethwyn-bunte-stube-beratung",
+                        "title": "Beratung und Ausgabe",
+                        "subtitle": "Elidyrs Ehepartnerin",
+                        "text": "<p>Zeigt Beispiele und händigt fertige Bestellungen aus.</p>",
+                        "portrait": ""
+                      },
+                      {
+                        "id": "llethwyn-bunte-stube-zweite-theke",
+                        "title": "Zweite Beratung",
+                        "subtitle": "Offen",
+                        "text": "<p>Hilft in Stoßzeiten an der Theke.</p>",
+                        "portrait": ""
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "lager",
+                "label": "Lager",
+                "parentTreeId": "leitung",
+                "levels": [
+                  {
+                    "label": "Sortiment und Material",
+                    "nodes": [
+                      {
+                        "id": "llethwyn-bunte-stube-verpackung",
+                        "title": "Verpackung",
+                        "subtitle": "Offen",
+                        "text": "<p>Hält fertige Sets zur Ausgabe zusammen.</p>",
+                        "portrait": ""
+                      },
+                      {
+                        "id": "llethwyn-bunte-stube-vorrat",
+                        "title": "Vorrat",
+                        "subtitle": "Offen",
+                        "text": "<p>Zählt Spiele, Figuren, Stoffe und Materialien.</p>",
+                        "portrait": ""
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "levels": [
+              {
+                "label": "Inhaberschaft",
+                "nodes": [
+                  {
+                    "id": "llethwyn-bunte-stube-inhaber",
+                    "title": "Inhaber",
+                    "subtitle": "Elidyr Llethwyn",
+                    "text": "<p>Elidyr entscheidet über Sortiment, größere Aufträge und Freigabe zur Ausgabe.</p>",
+                    "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/elidyr-llethwyn-v1.webp"
+                  }
+                ]
+              }
+            ],
+            "nodeDisplayMode": "avatars"
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "commentThreadKey": "llethwyn-bunte-stube-sortiment",
+          "pageTitle": "Spielzeug und Spiele",
+          "tradeCatalogPage": true,
+          "tradeCatalog": {
+            "headerIcon": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-toys/branding/schild.webp",
+            "title": "Güterregister",
+            "subtitle": "Spielzeug und Spiele · Bunte Stube",
+            "categories": [
+              {
+                "id": "stoff",
+                "label": "Stofftiere und Puppen"
+              },
+              {
+                "id": "holz",
+                "label": "Schnitzwaren"
+              },
+              {
+                "id": "zinn",
+                "label": "Zinnfiguren"
+              },
+              {
+                "id": "spiele",
+                "label": "Spiele"
+              }
+            ],
+            "allLabel": "Alle Waren",
+            "filterLabel": "Spielzeug und Spiele",
+            "searchPlaceholder": "Im Sortiment suchen …",
+            "noteTitle": "Am Tresen direkt zum Spiel",
+            "noteText": "Stofftiere, Figuren und Spiele werden einzeln oder als gekennzeichnete Sätze ausgegeben. Einfache Waren folgen den vorhandenen Handelseinheiten.",
+            "items": [
+              {
+                "status": "available",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 270,
+                "descriptionTitle": "Ausführung",
+                "featuresTitle": "Verkaufseinheit",
+                "usageTitle": "Verwendung",
+                "originTitle": "Werkstatt",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Übergabe",
+                "priceMin": "13",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "llethwyn-bunte-stube:stoffhase",
+                "canonicalKey": "llethwyn-bunte-stube:stoffhase",
+                "definitionKind": "shared",
+                "definitionCategory": "sonstiges",
+                "unit": "1 Stofftier",
+                "attributes": [],
+                "tags": [],
+                "title": "Stoffhase",
+                "category": "stoff",
+                "badge": "Ladenware",
+                "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-toys/items/stoffhase.webp",
+                "description": "<p>Ein weicher Hase mit langen Stoffohren und kleinen gestickten Augen.</p>",
+                "origin": "Bunte Stube · Gwynthor-Stadt",
+                "usageTags": [
+                  "Stofftiere und Puppen"
+                ],
+                "features": [
+                  {
+                    "text": "1 Stofftier"
+                  }
+                ],
+                "priceNote": "Der Preis gilt für die angegebene Verkaufseinheit.",
+                "conditions": "Aus dem laufenden Sortiment. Besondere Ausführungen werden am Tresen vereinbart."
+              },
+              {
+                "status": "available",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 270,
+                "descriptionTitle": "Ausführung",
+                "featuresTitle": "Verkaufseinheit",
+                "usageTitle": "Verwendung",
+                "originTitle": "Werkstatt",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Übergabe",
+                "priceMin": "15",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "llethwyn-bunte-stube:stoffbaer",
+                "canonicalKey": "llethwyn-bunte-stube:stoffbaer",
+                "definitionKind": "shared",
+                "definitionCategory": "sonstiges",
+                "unit": "1 Stofftier",
+                "attributes": [],
+                "tags": [],
+                "title": "Stoffbär",
+                "category": "stoff",
+                "badge": "Ladenware",
+                "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-toys/items/stoffbaer.webp",
+                "description": "<p>Ein gedrungener Stoffbär mit rundem Bauch und dunkel vernähten Pfoten.</p>",
+                "origin": "Bunte Stube · Gwynthor-Stadt",
+                "usageTags": [
+                  "Stofftiere und Puppen"
+                ],
+                "features": [
+                  {
+                    "text": "1 Stofftier"
+                  }
+                ],
+                "priceNote": "Der Preis gilt für die angegebene Verkaufseinheit.",
+                "conditions": "Aus dem laufenden Sortiment. Besondere Ausführungen werden am Tresen vereinbart."
+              },
+              {
+                "status": "available",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 270,
+                "descriptionTitle": "Ausführung",
+                "featuresTitle": "Verkaufseinheit",
+                "usageTitle": "Verwendung",
+                "originTitle": "Werkstatt",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Übergabe",
+                "priceMin": "18",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "llethwyn-bunte-stube:stoffpuppe",
+                "canonicalKey": "llethwyn-bunte-stube:stoffpuppe",
+                "definitionKind": "shared",
+                "definitionCategory": "sonstiges",
+                "unit": "1 Puppe mit Kleid",
+                "attributes": [],
+                "tags": [],
+                "title": "Stoffpuppe mit Kleid",
+                "category": "stoff",
+                "badge": "Ladenware",
+                "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-toys/items/stoffpuppe.webp",
+                "description": "<p>Eine genähte Puppe mit abnehmbarem Stoffkleid und eingefasstem Saum.</p>",
+                "origin": "Bunte Stube · Gwynthor-Stadt",
+                "usageTags": [
+                  "Stofftiere und Puppen"
+                ],
+                "features": [
+                  {
+                    "text": "1 Puppe mit Kleid"
+                  }
+                ],
+                "priceNote": "Der Preis gilt für die angegebene Verkaufseinheit.",
+                "conditions": "Aus dem laufenden Sortiment. Besondere Ausführungen werden am Tresen vereinbart."
+              },
+              {
+                "status": "available",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 270,
+                "descriptionTitle": "Ausführung",
+                "featuresTitle": "Verkaufseinheit",
+                "usageTitle": "Verwendung",
+                "originTitle": "Werkstatt",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Übergabe",
+                "priceMin": "7",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "llethwyn-bunte-stube:tuchpuppe",
+                "canonicalKey": "llethwyn-bunte-stube:tuchpuppe",
+                "definitionKind": "shared",
+                "definitionCategory": "sonstiges",
+                "unit": "1 Puppe",
+                "attributes": [],
+                "tags": [],
+                "title": "Einfache Tuchpuppe",
+                "category": "stoff",
+                "badge": "Ladenware",
+                "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-toys/items/tuchpuppe.webp",
+                "description": "<p>Eine kleine Puppe aus gebundenem Leinen für eine Reise oder einen Nachmittag im Hof.</p>",
+                "origin": "Bunte Stube · Gwynthor-Stadt",
+                "usageTags": [
+                  "Stofftiere und Puppen"
+                ],
+                "features": [
+                  {
+                    "text": "1 Puppe"
+                  }
+                ],
+                "priceNote": "Der Preis gilt für die angegebene Verkaufseinheit.",
+                "conditions": "Aus dem laufenden Sortiment. Besondere Ausführungen werden am Tresen vereinbart."
+              },
+              {
+                "status": "available",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 270,
+                "descriptionTitle": "Ausführung",
+                "featuresTitle": "Verkaufseinheit",
+                "usageTitle": "Verwendung",
+                "originTitle": "Werkstatt",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Übergabe",
+                "priceMin": "5",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "llethwyn-bunte-stube-holzfigur",
+                "canonicalKey": "standard:gemischtwarenhandler:holzfigur",
+                "category": "holz",
+                "title": "Holzfigur (klein)",
+                "subtitle": "Dekoration",
+                "unit": "1 Figur",
+                "image": "/AleriaAlmanach/assets/pendrwn-general-store/goods/holzfigur.png",
+                "attributes": [
+                  {
+                    "label": "Nutzen",
+                    "value": 2
+                  },
+                  {
+                    "label": "Haltbarkeit",
+                    "value": 6
+                  },
+                  {
+                    "label": "Tragbarkeit",
+                    "value": 8
+                  },
+                  {
+                    "label": "Alltag",
+                    "value": 7
+                  },
+                  {
+                    "label": "Reise",
+                    "value": 4
+                  },
+                  {
+                    "label": "Preiswert",
+                    "value": 6
+                  }
+                ],
+                "tags": [
+                  "Figur",
+                  "Holz",
+                  "Andenken"
+                ],
+                "features": [
+                  {
+                    "text": "1 Figur"
+                  }
+                ],
+                "description": "<p>Eine kleine geschnitzte Figur aus dem allgemeinen Handelssortiment.</p>",
+                "badge": "Standardsortiment",
+                "origin": "Bunte Stube · Gwynthor-Stadt",
+                "usageTags": [
+                  "Schnitzwaren"
+                ],
+                "priceNote": "Der Preis gilt für die angegebene Verkaufseinheit.",
+                "conditions": "Aus dem laufenden Sortiment. Besondere Ausführungen werden am Tresen vereinbart."
+              },
+              {
+                "status": "available",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 270,
+                "descriptionTitle": "Ausführung",
+                "featuresTitle": "Verkaufseinheit",
+                "usageTitle": "Verwendung",
+                "originTitle": "Werkstatt",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Übergabe",
+                "priceMin": "11",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "llethwyn-bunte-stube:holzpferd",
+                "canonicalKey": "llethwyn-bunte-stube:holzpferd",
+                "definitionKind": "shared",
+                "definitionCategory": "sonstiges",
+                "unit": "1 Figur",
+                "attributes": [],
+                "tags": [],
+                "title": "Holzpferd",
+                "category": "holz",
+                "badge": "Ladenware",
+                "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-toys/items/holzpferd.webp",
+                "description": "<p>Ein geschnitztes Pferd mit breitem Stand und schlicht gemalter Decke.</p>",
+                "origin": "Bunte Stube · Gwynthor-Stadt",
+                "usageTags": [
+                  "Schnitzwaren"
+                ],
+                "features": [
+                  {
+                    "text": "1 Figur"
+                  }
+                ],
+                "priceNote": "Der Preis gilt für die angegebene Verkaufseinheit.",
+                "conditions": "Aus dem laufenden Sortiment. Besondere Ausführungen werden am Tresen vereinbart."
+              },
+              {
+                "status": "available",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 270,
+                "descriptionTitle": "Ausführung",
+                "featuresTitle": "Verkaufseinheit",
+                "usageTitle": "Verwendung",
+                "originTitle": "Werkstatt",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Übergabe",
+                "priceMin": "16",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "llethwyn-bunte-stube:tierpaar",
+                "canonicalKey": "llethwyn-bunte-stube:tierpaar",
+                "definitionKind": "shared",
+                "definitionCategory": "sonstiges",
+                "unit": "1 Satz mit 2 Figuren",
+                "attributes": [],
+                "tags": [],
+                "title": "Bemaltes Tierpaar",
+                "category": "holz",
+                "badge": "Ladenware",
+                "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-toys/items/tierpaar.webp",
+                "description": "<p>Zwei handbemalte kleine Holztiere für freies Spiel oder als Geschenk.</p>",
+                "origin": "Bunte Stube · Gwynthor-Stadt",
+                "usageTags": [
+                  "Schnitzwaren"
+                ],
+                "features": [
+                  {
+                    "text": "1 Satz mit 2 Figuren"
+                  }
+                ],
+                "priceNote": "Der Preis gilt für die angegebene Verkaufseinheit.",
+                "conditions": "Aus dem laufenden Sortiment. Besondere Ausführungen werden am Tresen vereinbart."
+              },
+              {
+                "status": "available",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 270,
+                "descriptionTitle": "Ausführung",
+                "featuresTitle": "Verkaufseinheit",
+                "usageTitle": "Verwendung",
+                "originTitle": "Werkstatt",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Übergabe",
+                "priceMin": "6",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "llethwyn-bunte-stube:kreisel",
+                "canonicalKey": "llethwyn-bunte-stube:kreisel",
+                "definitionKind": "shared",
+                "definitionCategory": "sonstiges",
+                "unit": "1 Stück",
+                "attributes": [],
+                "tags": [],
+                "title": "Kreisel",
+                "category": "holz",
+                "badge": "Ladenware",
+                "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-toys/items/kreisel.webp",
+                "description": "<p>Ein schlichter Holzkreisel mit zwei farbigen Ringen auf der Oberseite.</p>",
+                "origin": "Bunte Stube · Gwynthor-Stadt",
+                "usageTags": [
+                  "Schnitzwaren"
+                ],
+                "features": [
+                  {
+                    "text": "1 Stück"
+                  }
+                ],
+                "priceNote": "Der Preis gilt für die angegebene Verkaufseinheit.",
+                "conditions": "Aus dem laufenden Sortiment. Besondere Ausführungen werden am Tresen vereinbart."
+              },
+              {
+                "status": "available",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 270,
+                "descriptionTitle": "Ausführung",
+                "featuresTitle": "Verkaufseinheit",
+                "usageTitle": "Verwendung",
+                "originTitle": "Werkstatt",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Übergabe",
+                "priceMin": "21",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "llethwyn-bunte-stube:holzbaukloetze",
+                "canonicalKey": "llethwyn-bunte-stube:holzbaukloetze",
+                "definitionKind": "shared",
+                "definitionCategory": "sonstiges",
+                "unit": "1 Satz mit 12 Klötzen",
+                "attributes": [],
+                "tags": [],
+                "title": "Holzbauklötze",
+                "category": "holz",
+                "badge": "Ladenware",
+                "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-toys/items/holzbaukloetze.webp",
+                "description": "<p>Zwölf einfache Klötze in verschiedenen Formen im Leinenbeutel.</p>",
+                "origin": "Bunte Stube · Gwynthor-Stadt",
+                "usageTags": [
+                  "Schnitzwaren"
+                ],
+                "features": [
+                  {
+                    "text": "1 Satz mit 12 Klötzen"
+                  }
+                ],
+                "priceNote": "Der Preis gilt für die angegebene Verkaufseinheit.",
+                "conditions": "Aus dem laufenden Sortiment. Besondere Ausführungen werden am Tresen vereinbart."
+              },
+              {
+                "status": "available",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 270,
+                "descriptionTitle": "Ausführung",
+                "featuresTitle": "Verkaufseinheit",
+                "usageTitle": "Verwendung",
+                "originTitle": "Werkstatt",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Übergabe",
+                "priceMin": "8",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "llethwyn-bunte-stube:zinnsoldat",
+                "canonicalKey": "llethwyn-bunte-stube:zinnsoldat",
+                "definitionKind": "shared",
+                "definitionCategory": "sonstiges",
+                "unit": "1 Figur",
+                "attributes": [],
+                "tags": [],
+                "title": "Cenyrischer Zinnsoldat",
+                "category": "zinn",
+                "badge": "Ladenware",
+                "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-toys/items/zinnsoldat.webp",
+                "description": "<p>Ein winziger Gwynthorer Stadtwächter mit Eisenhut, angedeutetem Kettenhemd und kleinem Wappenschild auf seinem eigenen Standfuß.</p>",
+                "origin": "Bunte Stube · Gwynthor-Stadt",
+                "usageTags": [
+                  "Zinnfiguren"
+                ],
+                "features": [
+                  {
+                    "text": "1 Figur"
+                  }
+                ],
+                "priceNote": "Der Preis gilt für die angegebene Verkaufseinheit.",
+                "conditions": "Aus dem laufenden Sortiment. Besondere Ausführungen werden am Tresen vereinbart."
+              },
+              {
+                "status": "available",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 270,
+                "descriptionTitle": "Ausführung",
+                "featuresTitle": "Verkaufseinheit",
+                "usageTitle": "Verwendung",
+                "originTitle": "Werkstatt",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Übergabe",
+                "priceMin": "32",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "llethwyn-bunte-stube:wachttrupp",
+                "canonicalKey": "llethwyn-bunte-stube:wachttrupp",
+                "definitionKind": "shared",
+                "definitionCategory": "sonstiges",
+                "unit": "1 Satz mit 5 Figuren",
+                "attributes": [],
+                "tags": [],
+                "title": "Cenyrischer Wachttrupp aus Zinn",
+                "category": "zinn",
+                "badge": "Ladenware",
+                "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-toys/items/wachttrupp.webp",
+                "description": "<p>Fünf Spielfiguren in einer schlichten Schachtel. Zwei Stadtwächter mit Eisenhüten, zwei Waffenknechte in Kettenhemden und ein Ritter zu Fuß mit Wappenschild bilden den Trupp.</p>",
+                "origin": "Bunte Stube · Gwynthor-Stadt",
+                "usageTags": [
+                  "Zinnfiguren"
+                ],
+                "features": [
+                  {
+                    "text": "1 Satz mit 5 Figuren"
+                  }
+                ],
+                "priceNote": "Der Preis gilt für die angegebene Verkaufseinheit.",
+                "conditions": "Aus dem laufenden Sortiment. Besondere Ausführungen werden am Tresen vereinbart."
+              },
+              {
+                "status": "available",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 270,
+                "descriptionTitle": "Ausführung",
+                "featuresTitle": "Verkaufseinheit",
+                "usageTitle": "Verwendung",
+                "originTitle": "Werkstatt",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Übergabe",
+                "priceMin": "14",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "llethwyn-bunte-stube:zinnreiter",
+                "canonicalKey": "llethwyn-bunte-stube:zinnreiter",
+                "definitionKind": "shared",
+                "definitionCategory": "sonstiges",
+                "unit": "1 Figur",
+                "attributes": [],
+                "tags": [],
+                "title": "Cenyrischer Zinnritter zu Pferd",
+                "category": "zinn",
+                "badge": "Ladenware",
+                "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-toys/items/zinnreiter.webp",
+                "description": "<p>Ein kleiner cenyrischer Ritter auf seinem Pferd, mit Helm, Schild und gemalter Schabracke auf einer breiten Grundplatte.</p>",
+                "origin": "Bunte Stube · Gwynthor-Stadt",
+                "usageTags": [
+                  "Zinnfiguren"
+                ],
+                "features": [
+                  {
+                    "text": "1 Figur"
+                  }
+                ],
+                "priceNote": "Der Preis gilt für die angegebene Verkaufseinheit.",
+                "conditions": "Aus dem laufenden Sortiment. Besondere Ausführungen werden am Tresen vereinbart."
+              },
+              {
+                "status": "available",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 270,
+                "descriptionTitle": "Ausführung",
+                "featuresTitle": "Verkaufseinheit",
+                "usageTitle": "Verwendung",
+                "originTitle": "Werkstatt",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Übergabe",
+                "priceMin": "3",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "llethwyn-bunte-stube-holzspielwuerfel",
+                "canonicalKey": "standard:gemischtwarenhandler:holzspielwuerfel",
+                "category": "spiele",
+                "title": "Holzspielwürfel",
+                "subtitle": "Freizeit",
+                "unit": "1 Set",
+                "image": "/AleriaAlmanach/assets/pendrwn-general-store/goods/holzspielwuerfel.png",
+                "attributes": [
+                  {
+                    "label": "Nutzen",
+                    "value": 3
+                  },
+                  {
+                    "label": "Haltbarkeit",
+                    "value": 6
+                  },
+                  {
+                    "label": "Tragbarkeit",
+                    "value": 9
+                  },
+                  {
+                    "label": "Alltag",
+                    "value": 8
+                  },
+                  {
+                    "label": "Reise",
+                    "value": 5
+                  },
+                  {
+                    "label": "Preiswert",
+                    "value": 9
+                  }
+                ],
+                "tags": [
+                  "Spiel",
+                  "Würfel",
+                  "Freizeit"
+                ],
+                "features": [
+                  {
+                    "text": "1 Set"
+                  }
+                ],
+                "description": "<p>Handgeschnitzte Würfel aus dem allgemeinen Handelssortiment.</p>",
+                "badge": "Standardsortiment",
+                "origin": "Bunte Stube · Gwynthor-Stadt",
+                "usageTags": [
+                  "Spiele"
+                ],
+                "priceNote": "Der Preis gilt für die angegebene Verkaufseinheit.",
+                "conditions": "Aus dem laufenden Sortiment. Besondere Ausführungen werden am Tresen vereinbart."
+              },
+              {
+                "status": "available",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 270,
+                "descriptionTitle": "Ausführung",
+                "featuresTitle": "Verkaufseinheit",
+                "usageTitle": "Verwendung",
+                "originTitle": "Werkstatt",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Übergabe",
+                "priceMin": "25",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "llethwyn-bunte-stube:muehlespiel",
+                "canonicalKey": "llethwyn-bunte-stube:muehlespiel",
+                "definitionKind": "shared",
+                "definitionCategory": "sonstiges",
+                "unit": "1 Brett mit 18 Spielsteinen",
+                "attributes": [],
+                "tags": [],
+                "title": "Mühlespiel",
+                "category": "spiele",
+                "badge": "Ladenware",
+                "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-toys/items/muehlespiel.webp",
+                "description": "<p>Ein Holzbrett mit eingeritztem Spielfeld und je neun hellen und dunklen Steinen.</p>",
+                "origin": "Bunte Stube · Gwynthor-Stadt",
+                "usageTags": [
+                  "Spiele"
+                ],
+                "features": [
+                  {
+                    "text": "1 Brett mit 18 Spielsteinen"
+                  }
+                ],
+                "priceNote": "Der Preis gilt für die angegebene Verkaufseinheit.",
+                "conditions": "Aus dem laufenden Sortiment. Besondere Ausführungen werden am Tresen vereinbart."
+              },
+              {
+                "status": "available",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 270,
+                "descriptionTitle": "Ausführung",
+                "featuresTitle": "Verkaufseinheit",
+                "usageTitle": "Verwendung",
+                "originTitle": "Werkstatt",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Übergabe",
+                "priceMin": "9",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "llethwyn-bunte-stube:spielsteine",
+                "canonicalKey": "llethwyn-bunte-stube:spielsteine",
+                "definitionKind": "shared",
+                "definitionCategory": "sonstiges",
+                "unit": "1 Beutel mit 18 Steinen",
+                "attributes": [],
+                "tags": [],
+                "title": "Beutel Spielsteine",
+                "category": "spiele",
+                "badge": "Ladenware",
+                "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-toys/items/spielsteine.webp",
+                "description": "<p>Schlichte flache Spielsteine in zwei Farben zum Ergänzen vorhandener Spiele.</p>",
+                "origin": "Bunte Stube · Gwynthor-Stadt",
+                "usageTags": [
+                  "Spiele"
+                ],
+                "features": [
+                  {
+                    "text": "1 Beutel mit 18 Steinen"
+                  }
+                ],
+                "priceNote": "Der Preis gilt für die angegebene Verkaufseinheit.",
+                "conditions": "Aus dem laufenden Sortiment. Besondere Ausführungen werden am Tresen vereinbart."
+              }
+            ]
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "commentThreadKey": "llethwyn-bunte-stube-dienste",
+          "pageTitle": "Dienste",
+          "guildServicesPage": true,
+          "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-toys/scenes/laden.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "guildServices": {
+            "title": "Anfertigungen und Ausbesserungen",
+            "introduction": "<p>Wünsche zu Stoff, Farbe oder Zusammenstellung werden im Laden aufgenommen. Elidyr entscheidet nach dem Gespräch oder nach Sichtung, welche Arbeit er übernehmen kann.</p><p><a href=\"./AleriaAlmanach.html?entry=llethwyn-bunte-stube&amp;thread=llethwyn-bunte-stube%3A%3Asession%3Allethwyn-bunte-stube-laden\">Zum Verkaufstisch</a></p>",
+            "process": "<p>Die Theke notiert Umfang und Wünsche, legt eine Vorlage oder das mitgebrachte Stück zum Auftrag und vereinbart mit der Werkstatt Preis und Abholtermin.</p>",
+            "conditions": "<p>Maßstücke, besondere Stoffe und ältere Spielzeuge erhalten einen eigenen Kostenvoranschlag. Bei fehlenden Figuren helfen ein Muster oder die übrigen Teile des Satzes.</p>",
+            "services": [
+              {
+                "title": "Wunschpuppe",
+                "icon": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-toys/services/wunschpuppe.webp",
+                "description": "<p>Eine Stoffpuppe mit ausgesuchtem Kleid und nach Vereinbarung mit einem Namenszeichen.</p>",
+                "clients": "Familien und Geschenkekäufer",
+                "scope": "Eine Puppe mit vereinbarter Ausstattung.",
+                "terms": "Stoff, Ausführung und Termin am Tresen."
+              },
+              {
+                "title": "Bemaltes Figurenset nach Auftrag",
+                "icon": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-toys/services/figurenset.webp",
+                "description": "<p>Elidyr stimmt Farben und Zusammenstellung anhand eines Musters ab und gibt den vollständigen Satz zur Abholung frei.</p>",
+                "clients": "Familien und Spielrunden",
+                "scope": "Ein Satz aus Holz oder Zinn.",
+                "terms": "Preis nach Figurenanzahl und Aufwand."
+              },
+              {
+                "title": "Reparatur oder fehlende Spielfigur",
+                "icon": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-toys/services/reparatur.webp",
+                "description": "<p>Aufgegangene Nähte, gelöste Holzteile und fehlende Spielfiguren werden nach Sichtung passend ausgebessert oder ergänzt.</p>",
+                "clients": "Besitzer vorhandener Spielzeuge und Spiele",
+                "scope": "Ein Spielzeug oder ein fehlendes Teil.",
+                "terms": "Vorlage oder Gegenstück mitbringen."
+              }
+            ]
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "commentThreadKey": "llethwyn-bunte-stube-laden",
+          "pageTitle": "Verkaufsraum",
+          "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-toys/scenes/laden.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "person--haus-llethwyn--elidyr-llethwyn",
+            "person--haus-llethwyn--partner-elidyr-llethwyn"
+          ],
+          "sessionLocation": "Bunte Stube · Verkaufsraum",
+          "sessionIntro": "<p>Stofftiere sitzen auf der niedrigen Bank. Auf dem Tresen steht ein kleiner Gwynthorer Wachttrupp aus Zinn. Elidyr legt eine Holzfigur daneben und fragt den nächsten Besucher nach dem Anlass. Die Theke nimmt Bestellungen und Reparaturen an.</p>",
+          "sessionHint": "Eine Geschenksuche, ein Einkauf oder ein neuer Auftrag beginnt hier.",
+          "sessionEmptyTitle": "Verkaufsraum",
+          "sessionEmptyText": "Hier kann eine neue Szene beginnen.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "commentThreadKey": "llethwyn-bunte-stube-bemaltisch",
+          "pageTitle": "Schnitz- und Bemaltisch",
+          "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-toys/scenes/bemaltisch.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "person--haus-llethwyn--elidyr-llethwyn"
+          ],
+          "sessionLocation": "Bunte Stube · Schnitz- und Bemaltisch",
+          "sessionIntro": "<p>Neben zwei Pinselbechern steht ein trockenes Tierpaar aus Holz. Elidyr gleicht die Farben mit einer Probefigur ab. Eine Kundin soll ihren bemalten Satz heute abholen.</p>",
+          "sessionHint": "Zeigt einen Abholzettel oder bringt einen Farbwunsch mit.",
+          "sessionEmptyTitle": "Schnitz- und Bemaltisch",
+          "sessionEmptyText": "Hier kann eine neue Szene beginnen.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "commentThreadKey": "llethwyn-bunte-stube-zinnwerkstatt",
+          "pageTitle": "Zinnwerkstatt",
+          "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-toys/scenes/zinnwerkstatt.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "person--haus-llethwyn--elidyr-llethwyn"
+          ],
+          "sessionLocation": "Bunte Stube · Zinnwerkstatt",
+          "sessionIntro": "<p>Drei cenyrische Zinnfiguren stehen auf dem Arbeitstisch. Das Fensterlicht fällt auf ihre bemalten Schilde und die kleinen Standfüße. In den Schachteln dahinter liegen die übrigen Figuren und ein verpackter Ritter zu Pferd. Elidyr hebt eine Miniatur ans Fenster und prüft ihren Sockel.</p>",
+          "sessionHint": "Ein Satz wird gesichtet oder eine einzelne Figur gesucht.",
+          "sessionEmptyTitle": "Zinnwerkstatt",
+          "sessionEmptyText": "Hier kann eine neue Szene beginnen.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "commentThreadKey": "llethwyn-bunte-stube-naehstube",
+          "pageTitle": "Nähstube",
+          "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-toys/scenes/naehstube.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "person--haus-llethwyn--partner-elidyr-llethwyn"
+          ],
+          "sessionLocation": "Bunte Stube · Nähstube",
+          "sessionIntro": "<p>Ein Stoffhase wartet neben zwei sorgfältig gefalteten Puppenkleidern. Hinter der Bank liegen Muster in kleinen Körben aus. Elidyrs Ehepartnerin zieht ein Tuch zur Ansicht hervor.</p>",
+          "sessionHint": "Für ein Puppenkleid oder ein Stofftier lässt sich hier ein Stoff aussuchen.",
+          "sessionEmptyTitle": "Nähstube",
+          "sessionEmptyText": "Hier kann eine neue Szene beginnen.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "commentThreadKey": "llethwyn-bunte-stube-warenkammer",
+          "pageTitle": "Warenkammer",
+          "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-toys/scenes/warenkammer.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "person--haus-llethwyn--elidyr-llethwyn",
+            "person--haus-llethwyn--partner-elidyr-llethwyn"
+          ],
+          "sessionLocation": "Bunte Stube · Warenkammer",
+          "sessionIntro": "<p>In niedrigen Regalen stehen Schachteln mit Würfeln, Spielsteinen und Figuren. Auf der Verpackungsbank liegt ein geöffnetes Mühlespiel. Vor der Abgabe wird der Inhalt durchgezählt.</p>",
+          "sessionHint": "Die Vollständigkeit eines Satzes oder ein Ersatzteil lässt sich hier klären.",
+          "sessionEmptyTitle": "Warenkammer",
+          "sessionEmptyText": "Hier kann eine neue Szene beginnen.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        }
+      ]
+    },
+    "section": {
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Gwynthor-Stadt"
+      ],
+      "key": "Gwynthor-Stadt"
+    }
+  }
+}

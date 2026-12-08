@@ -1,0 +1,181 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-08T12:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/anarawd-llethwyn.json",
+  "source": {
+    "familyId": "haus-llethwyn",
+    "personId": "anarawd-llethwyn"
+  },
+  "character": {
+    "name": "Anarawd Llethwyn",
+    "title": "Inhaber der Drei Saiten",
+    "fraktion": "Haus Llethwyn",
+    "role": "Inhaber der Drei Saiten",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Zu den Drei Saiten · Gwynthor-Stadt",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "Anarawd führt die Instrumentenmacherei Zu den Drei Saiten. Er bespricht Anfertigungen und Reparaturen und hält den fachlichen Austausch mit den Sgrechiwr in Lynthor.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-08T12:00:00.000Z",
+    "updatedAt": "2026-12-08T12:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/anarawd-llethwyn-v1.webp",
+    "emotes": [],
+    "emotesOverride": false,
+    "imageSetSchemaVersion": 0,
+    "imageSets": [],
+    "activeImageSetId": "",
+    "imageSetsOverride": false,
+    "inventory": null,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Anarawd Llethwyn",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Anarawd Llethwyn"
+        },
+        {
+          "label": "Geburtsjahr",
+          "value": "1685"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Inhaber der Drei Saiten"
+        },
+        {
+          "label": "Ort",
+          "value": "Zu den Drei Saiten · Gwynthor-Stadt"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/anarawd-llethwyn-v1.webp",
+        "biographyTitle": "Inhaber der Drei Saiten",
+        "biographyText": "Anarawd führt die Instrumentenmacherei Zu den Drei Saiten. Er bespricht Anfertigungen und Reparaturen und hält den fachlichen Austausch mit den Sgrechiwr in Lynthor.",
+        "documentsTitle": "Familie und Ort",
+        "documents": [
+          {
+            "title": "Haus Llethwyn",
+            "text": "Eintrag im Stammbaum.",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view&person=anarawd-llethwyn"
+          },
+          {
+            "title": "Zu den Drei Saiten",
+            "text": "Ort im Almanach.",
+            "link": "./AleriaAlmanach.html?entry=llethwyn-drei-saiten"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--haus-llethwyn--anarawd-llethwyn"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-llethwyn--anarawd-llethwyn",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1685",
+      "death": "",
+      "houseId": "house-llethwyn",
+      "houseName": "Haus Llethwyn",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-llethwyn",
+          "personId": "anarawd-llethwyn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-08T12:00:00.000Z",
+          "lastSyncedAt": "2026-12-08T12:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view&person=anarawd-llethwyn",
+          "fingerprint": "{\"name\":\"Anarawd Llethwyn\",\"title\":\"\",\"birth\":\"1685\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-llethwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-llethwyn/anarawd-llethwyn-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"iorwerin-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--iorwerin-llethwyn\",\"name\":\"Iorwerin Llethwyn\"},{\"personId\":\"partner-iorwerin-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-iorwerin-llethwyn\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-anarawd-llethwyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-anarawd-llethwyn\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"lleucu-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--lleucu-llethwyn\",\"name\":\"Lleucu Llethwyn\"},{\"personId\":\"madryn-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--madryn-llethwyn\",\"name\":\"Madryn Llethwyn\"},{\"personId\":\"ithel-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--ithel-llethwyn\",\"name\":\"Ithel Llethwyn\"},{\"personId\":\"ioan-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--ioan-llethwyn\",\"name\":\"Ioan Llethwyn\"},{\"personId\":\"delyth-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--delyth-llethwyn\",\"name\":\"Delyth Llethwyn\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "iorwerin-llethwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-llethwyn--iorwerin-llethwyn",
+            "name": "Iorwerin Llethwyn"
+          },
+          {
+            "personId": "partner-iorwerin-llethwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-llethwyn--partner-iorwerin-llethwyn",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-anarawd-llethwyn",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-llethwyn--partner-anarawd-llethwyn",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "lleucu-llethwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-llethwyn--lleucu-llethwyn",
+            "name": "Lleucu Llethwyn"
+          },
+          {
+            "personId": "madryn-llethwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-llethwyn--madryn-llethwyn",
+            "name": "Madryn Llethwyn"
+          },
+          {
+            "personId": "ithel-llethwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-llethwyn--ithel-llethwyn",
+            "name": "Ithel Llethwyn"
+          },
+          {
+            "personId": "ioan-llethwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-llethwyn--ioan-llethwyn",
+            "name": "Ioan Llethwyn"
+          },
+          {
+            "personId": "delyth-llethwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-llethwyn--delyth-llethwyn",
+            "name": "Delyth Llethwyn"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-llethwyn--anarawd-llethwyn",
+    "age": 55
+  }
+}

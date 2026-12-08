@@ -1,0 +1,359 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--haus-llethwyn--tegwen-llethwyn",
+  "slug": "tegwen-llethwyn",
+  "identity": {
+    "name": "Tegwen Llethwyn",
+    "aliases": [],
+    "worldPersonId": "person--haus-llethwyn--tegwen-llethwyn"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-llethwyn",
+      "label": "Haus Llethwyn"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-llethwyn",
+        "familyTitle": "Haus Llethwyn",
+        "personId": "tegwen-llethwyn",
+        "worldPersonId": "person--haus-llethwyn--tegwen-llethwyn",
+        "houseId": "house-llethwyn",
+        "houseName": "Haus Llethwyn",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "",
+        "fingerprint": "{\"name\":\"Tegwen Llethwyn\",\"title\":\"\",\"birth\":\"1713\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-llethwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-llethwyn/tegwen-llethwyn-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"seren-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--seren-llethwyn\",\"name\":\"Seren Llethwyn\"},{\"personId\":\"partner-seren-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-seren-llethwyn\",\"name\":\"Unbekannter Partner\"}],\"partners\":[{\"personId\":\"partner-tegwen-llethwyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-tegwen-llethwyn\",\"name\":\"Unbekannter Partner\"}],\"children\":[]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--haus-llethwyn--tegwen-llethwyn",
+      "documentIds": [
+        "person--haus-llethwyn--tegwen-llethwyn"
+      ],
+      "documents": [
+        {
+          "documentId": "person--haus-llethwyn--tegwen-llethwyn",
+          "createdAt": "2026-12-08T12:00:00.000Z",
+          "updatedAt": "2026-12-08T12:00:00.000Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-llethwyn",
+        "personId": "tegwen-llethwyn",
+        "worldPersonId": "person--haus-llethwyn--tegwen-llethwyn",
+        "url": ""
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/tegwen-llethwyn.json",
+    "sourceExportedAt": "2026-12-08T12:00:00.000Z",
+    "sourceUpdatedAt": "2026-12-08T12:00:00.000Z",
+    "sourceDocumentIds": [
+      "person--haus-llethwyn--tegwen-llethwyn"
+    ],
+    "contentHash": "9c6e5a9785dbacd473310f26cc1998e034ee7fe00e2725ec6627d34634b3b7a4"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "gwynthor-handwerksfamilien"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "name": "Tegwen Llethwyn",
+        "title": "Lyrik und Vortrag",
+        "fraktion": "Haus Llethwyn",
+        "role": "Lyrik und Vortrag",
+        "status": "active",
+        "relevance": "",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+        "currentLocation": "Zu den Drei Saiten · Gwynthor-Stadt",
+        "origin": "",
+        "plotNode": "",
+        "profileLink": "",
+        "playerOwner": "",
+        "bio": "Tegwen schreibt lyrische Texte und arbeitet an deren Vortrag. Gelegentlich probt sie mit Seren in der Anspielstube ihres Onkels Anarawd.",
+        "aliases": [],
+        "archived": false,
+        "createdAt": "2026-12-08T12:00:00.000Z",
+        "updatedAt": "2026-12-08T12:00:00.000Z",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/tegwen-llethwyn-v1.webp",
+        "emotes": [],
+        "emotesOverride": false,
+        "imageSetSchemaVersion": 0,
+        "imageSets": [],
+        "activeImageSetId": "",
+        "imageSetsOverride": false,
+        "inventory": null,
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Tegwen Llethwyn",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Tegwen Llethwyn"
+            },
+            {
+              "label": "Geburtsjahr",
+              "value": "1713"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Lyrik und Vortrag"
+            },
+            {
+              "label": "Ort",
+              "value": "Zu den Drei Saiten · Gwynthor-Stadt"
+            }
+          ],
+          "biography": {
+            "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/tegwen-llethwyn-v1.webp",
+            "biographyTitle": "Lyrik und Vortrag",
+            "biographyText": "Tegwen schreibt lyrische Texte und arbeitet an deren Vortrag. Gelegentlich probt sie mit Seren in der Anspielstube ihres Onkels Anarawd.",
+            "documentsTitle": "Familie und Ort",
+            "documents": [
+              {
+                "title": "Haus Llethwyn",
+                "text": "Eintrag im Stammbaum.",
+                "link": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view&person=tegwen-llethwyn"
+              },
+              {
+                "title": "Zu den Drei Saiten",
+                "text": "Ort im Almanach.",
+                "link": "./AleriaAlmanach.html?entry=llethwyn-drei-saiten"
+              }
+            ]
+          }
+        },
+        "identity": {
+          "worldPersonId": "person--haus-llethwyn--tegwen-llethwyn"
+        },
+        "genealogy": {
+          "worldPersonId": "person--haus-llethwyn--tegwen-llethwyn",
+          "sex": "female",
+          "status": "alive",
+          "birth": "1713",
+          "death": "",
+          "houseId": "house-llethwyn",
+          "houseName": "Haus Llethwyn",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "sources": [
+            {
+              "familyId": "haus-llethwyn",
+              "personId": "tegwen-llethwyn",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-12-08T12:00:00.000Z",
+              "lastSyncedAt": "2026-12-08T12:00:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view&person=tegwen-llethwyn",
+              "fingerprint": "{\"name\":\"Tegwen Llethwyn\",\"title\":\"\",\"birth\":\"1713\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-llethwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-llethwyn/tegwen-llethwyn-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"seren-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--seren-llethwyn\",\"name\":\"Seren Llethwyn\"},{\"personId\":\"partner-seren-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-seren-llethwyn\",\"name\":\"Unbekannter Partner\"}],\"partners\":[{\"personId\":\"partner-tegwen-llethwyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-tegwen-llethwyn\",\"name\":\"Unbekannter Partner\"}],\"children\":[]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "seren-llethwyn",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-llethwyn--seren-llethwyn",
+                "name": "Seren Llethwyn"
+              },
+              {
+                "personId": "partner-seren-llethwyn",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-llethwyn--partner-seren-llethwyn",
+                "name": "Unbekannter Partner"
+              }
+            ],
+            "partners": [
+              {
+                "personId": "partner-tegwen-llethwyn",
+                "type": "marriage",
+                "status": "active",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-llethwyn--partner-tegwen-llethwyn",
+                "name": "Unbekannter Partner"
+              }
+            ],
+            "children": []
+          }
+        },
+        "id": "person--haus-llethwyn--tegwen-llethwyn",
+        "age": 27
+      }
+    ]
+  },
+  "character": {
+    "name": "Tegwen Llethwyn",
+    "title": "Lyrik und Vortrag",
+    "fraktion": "Haus Llethwyn",
+    "role": "Lyrik und Vortrag",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Zu den Drei Saiten · Gwynthor-Stadt",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "Tegwen schreibt lyrische Texte und arbeitet an deren Vortrag. Gelegentlich probt sie mit Seren in der Anspielstube ihres Onkels Anarawd.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-08T12:00:00.000Z",
+    "updatedAt": "2026-12-08T12:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/tegwen-llethwyn-v1.webp",
+    "emotes": [],
+    "emotesOverride": false,
+    "imageSetSchemaVersion": 0,
+    "imageSets": [],
+    "activeImageSetId": "",
+    "imageSetsOverride": false,
+    "inventory": null,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Tegwen Llethwyn",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Tegwen Llethwyn"
+        },
+        {
+          "label": "Geburtsjahr",
+          "value": "1713"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Lyrik und Vortrag"
+        },
+        {
+          "label": "Ort",
+          "value": "Zu den Drei Saiten · Gwynthor-Stadt"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/tegwen-llethwyn-v1.webp",
+        "biographyTitle": "Lyrik und Vortrag",
+        "biographyText": "Tegwen schreibt lyrische Texte und arbeitet an deren Vortrag. Gelegentlich probt sie mit Seren in der Anspielstube ihres Onkels Anarawd.",
+        "documentsTitle": "Familie und Ort",
+        "documents": [
+          {
+            "title": "Haus Llethwyn",
+            "text": "Eintrag im Stammbaum.",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view&person=tegwen-llethwyn"
+          },
+          {
+            "title": "Zu den Drei Saiten",
+            "text": "Ort im Almanach.",
+            "link": "./AleriaAlmanach.html?entry=llethwyn-drei-saiten"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--haus-llethwyn--tegwen-llethwyn"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-llethwyn--tegwen-llethwyn",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1713",
+      "death": "",
+      "houseId": "house-llethwyn",
+      "houseName": "Haus Llethwyn",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-llethwyn",
+          "personId": "tegwen-llethwyn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-08T12:00:00.000Z",
+          "lastSyncedAt": "2026-12-08T12:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view&person=tegwen-llethwyn",
+          "fingerprint": "{\"name\":\"Tegwen Llethwyn\",\"title\":\"\",\"birth\":\"1713\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-llethwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-llethwyn/tegwen-llethwyn-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"seren-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--seren-llethwyn\",\"name\":\"Seren Llethwyn\"},{\"personId\":\"partner-seren-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-seren-llethwyn\",\"name\":\"Unbekannter Partner\"}],\"partners\":[{\"personId\":\"partner-tegwen-llethwyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-tegwen-llethwyn\",\"name\":\"Unbekannter Partner\"}],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "seren-llethwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-llethwyn--seren-llethwyn",
+            "name": "Seren Llethwyn"
+          },
+          {
+            "personId": "partner-seren-llethwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-llethwyn--partner-seren-llethwyn",
+            "name": "Unbekannter Partner"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-tegwen-llethwyn",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-llethwyn--partner-tegwen-llethwyn",
+            "name": "Unbekannter Partner"
+          }
+        ],
+        "children": []
+      }
+    },
+    "id": "person--haus-llethwyn--tegwen-llethwyn",
+    "age": 27
+  }
+}

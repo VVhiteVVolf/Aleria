@@ -1,0 +1,139 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-08T12:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/partner-elidyr-llethwyn.json",
+  "source": {
+    "familyId": "haus-llethwyn",
+    "personId": "partner-elidyr-llethwyn"
+  },
+  "character": {
+    "name": "Elidyrs Ehepartnerin",
+    "title": "Nähstube und Auftragsannahme",
+    "fraktion": "",
+    "role": "Nähstube und Auftragsannahme",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Bunte Stube · Gwynthor-Stadt",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "Elidyrs Ehepartnerin gehört zur Familie und ist in den Szenen des Betriebs anzutreffen.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-08T12:00:00.000Z",
+    "updatedAt": "2026-12-08T12:00:00.000Z",
+    "portrait": null,
+    "emotes": [],
+    "emotesOverride": false,
+    "imageSetSchemaVersion": 0,
+    "imageSets": [],
+    "activeImageSetId": "",
+    "imageSetsOverride": false,
+    "inventory": null,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Elidyrs Ehepartnerin",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Elidyrs Ehepartnerin"
+        },
+        {
+          "label": "Geburtsjahr",
+          "value": "1697"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Nähstube und Auftragsannahme"
+        },
+        {
+          "label": "Ort",
+          "value": "Bunte Stube · Gwynthor-Stadt"
+        }
+      ],
+      "biography": {
+        "biographyTitle": "Nähstube und Auftragsannahme",
+        "biographyText": "Elidyrs Ehepartnerin gehört zur Familie und ist in den Szenen des Betriebs anzutreffen.",
+        "documentsTitle": "Familie und Ort",
+        "documents": [
+          {
+            "title": "Haus Llethwyn",
+            "text": "Eintrag im Stammbaum.",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view&person=partner-elidyr-llethwyn"
+          },
+          {
+            "title": "Bunte Stube",
+            "text": "Ort im Almanach.",
+            "link": "./AleriaAlmanach.html?entry=llethwyn-bunte-stube"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--haus-llethwyn--partner-elidyr-llethwyn"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-llethwyn--partner-elidyr-llethwyn",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1697",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "married",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-llethwyn",
+          "personId": "partner-elidyr-llethwyn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-08T12:00:00.000Z",
+          "lastSyncedAt": "2026-12-08T12:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view&person=partner-elidyr-llethwyn",
+          "fingerprint": "{\"name\":\"Unbekannte Partnerin\",\"title\":\"\",\"birth\":\"1697\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"\",\"portrait\":\"\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"elidyr-llethwyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--elidyr-llethwyn\",\"name\":\"Elidyr Llethwyn\"}],\"children\":[{\"personId\":\"nia-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--nia-llethwyn\",\"name\":\"Nia Llethwyn\"},{\"personId\":\"teleri-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--teleri-llethwyn\",\"name\":\"Teleri Llethwyn\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [],
+        "partners": [
+          {
+            "personId": "elidyr-llethwyn",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-llethwyn--elidyr-llethwyn",
+            "name": "Elidyr Llethwyn"
+          }
+        ],
+        "children": [
+          {
+            "personId": "nia-llethwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-llethwyn--nia-llethwyn",
+            "name": "Nia Llethwyn"
+          },
+          {
+            "personId": "teleri-llethwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-llethwyn--teleri-llethwyn",
+            "name": "Teleri Llethwyn"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-llethwyn--partner-elidyr-llethwyn",
+    "age": 43
+  }
+}

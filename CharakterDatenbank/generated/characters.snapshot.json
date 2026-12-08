@@ -965,6 +965,27 @@
     "Charakter Archiv Exporte/Gwynthor Unterwelt/neria-veyr.json",
     "Charakter Archiv Exporte/Gwynthor Unterwelt/runa-vell.json",
     "Charakter Archiv Exporte/Gwynthor Unterwelt/sveja-lind.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/anarawd-llethwyn.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/bedwyr-glynnaer.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/branoc-glynnaer.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/cadwyn-glynnaer.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/eirwen-glynnaer.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/elgan-glynnaer.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/elidyr-llethwyn.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/goron-glynnaer.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/gwennan-glynnaer.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/ioan-llethwyn.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/lleucu-llethwyn.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/madryn-llethwyn.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/mared-glynnaer.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/partner-branoc-glynnaer.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/partner-cadwyn-glynnaer.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/partner-elidyr-llethwyn.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/rheon-glynnaer.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/rhydan-glynnaer.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/seren-llethwyn.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/tegwen-llethwyn.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/ynyran-glynnaer.json",
     "Charakter Archiv Exporte/Gwynthorer Landfamilien/helfaen/cadwgan-helfaen.json",
     "Charakter Archiv Exporte/Gwynthorer Landfamilien/helfaen/cerys-helfaen.json",
     "Charakter Archiv Exporte/Gwynthorer Landfamilien/helfaen/dilys-spouse-helfaen.json",
@@ -1360,7 +1381,7 @@
     "Charakter Archiv Exporte/zitteraale-schlickzahn-2026-10-21.json",
     "Charakter Archiv Exporte/zitteraale-schwarzer-zitteraal-2026-10-21.json"
   ],
-  "sourceExportedAt": "2026-12-05T00:00:00Z",
+  "sourceExportedAt": "2026-12-08T12:00:00.000Z",
   "characters": [
     {
       "id": "kCmUm4WvMZDYetqrSWQ0",
@@ -368125,6 +368146,3829 @@
         },
         "authoredFeature": "gestuet-caerthwyn"
       }
+    },
+    {
+      "name": "Anarawd Llethwyn",
+      "title": "Inhaber der Drei Saiten",
+      "fraktion": "Haus Llethwyn",
+      "role": "Inhaber der Drei Saiten",
+      "status": "active",
+      "relevance": "",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "currentLocation": "Zu den Drei Saiten · Gwynthor-Stadt",
+      "origin": "",
+      "plotNode": "",
+      "profileLink": "",
+      "playerOwner": "",
+      "bio": "Anarawd führt die Instrumentenmacherei Zu den Drei Saiten. Er bespricht Anfertigungen und Reparaturen und hält den fachlichen Austausch mit den Sgrechiwr in Lynthor.",
+      "aliases": [],
+      "archived": false,
+      "createdAt": "2026-12-08T12:00:00.000Z",
+      "updatedAt": "2026-12-08T12:00:00.000Z",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/anarawd-llethwyn-v1.webp",
+      "emotes": [],
+      "emotesOverride": false,
+      "imageSetSchemaVersion": 0,
+      "imageSets": [],
+      "activeImageSetId": "",
+      "imageSetsOverride": false,
+      "inventory": null,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Anarawd Llethwyn",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Anarawd Llethwyn"
+          },
+          {
+            "label": "Geburtsjahr",
+            "value": "1685"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Inhaber der Drei Saiten"
+          },
+          {
+            "label": "Ort",
+            "value": "Zu den Drei Saiten · Gwynthor-Stadt"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/anarawd-llethwyn-v1.webp",
+          "biographyTitle": "Inhaber der Drei Saiten",
+          "biographyText": "Anarawd führt die Instrumentenmacherei Zu den Drei Saiten. Er bespricht Anfertigungen und Reparaturen und hält den fachlichen Austausch mit den Sgrechiwr in Lynthor.",
+          "documentsTitle": "Familie und Ort",
+          "documents": [
+            {
+              "title": "Haus Llethwyn",
+              "text": "Eintrag im Stammbaum.",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view&person=anarawd-llethwyn"
+            },
+            {
+              "title": "Zu den Drei Saiten",
+              "text": "Ort im Almanach.",
+              "link": "./AleriaAlmanach.html?entry=llethwyn-drei-saiten"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--haus-llethwyn--anarawd-llethwyn"
+      },
+      "genealogy": {
+        "worldPersonId": "person--haus-llethwyn--anarawd-llethwyn",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1685",
+        "death": "",
+        "houseId": "house-llethwyn",
+        "houseName": "Haus Llethwyn",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-llethwyn",
+            "personId": "anarawd-llethwyn",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-08T12:00:00.000Z",
+            "lastSyncedAt": "2026-12-08T12:00:00.000Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view&person=anarawd-llethwyn",
+            "fingerprint": "{\"name\":\"Anarawd Llethwyn\",\"title\":\"\",\"birth\":\"1685\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-llethwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-llethwyn/anarawd-llethwyn-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"iorwerin-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--iorwerin-llethwyn\",\"name\":\"Iorwerin Llethwyn\"},{\"personId\":\"partner-iorwerin-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-iorwerin-llethwyn\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-anarawd-llethwyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-anarawd-llethwyn\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"lleucu-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--lleucu-llethwyn\",\"name\":\"Lleucu Llethwyn\"},{\"personId\":\"madryn-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--madryn-llethwyn\",\"name\":\"Madryn Llethwyn\"},{\"personId\":\"ithel-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--ithel-llethwyn\",\"name\":\"Ithel Llethwyn\"},{\"personId\":\"ioan-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--ioan-llethwyn\",\"name\":\"Ioan Llethwyn\"},{\"personId\":\"delyth-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--delyth-llethwyn\",\"name\":\"Delyth Llethwyn\"}]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "iorwerin-llethwyn",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-llethwyn--iorwerin-llethwyn",
+              "name": "Iorwerin Llethwyn"
+            },
+            {
+              "personId": "partner-iorwerin-llethwyn",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-llethwyn--partner-iorwerin-llethwyn",
+              "name": "Unbekannte Partnerin"
+            }
+          ],
+          "partners": [
+            {
+              "personId": "partner-anarawd-llethwyn",
+              "type": "marriage",
+              "status": "active",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-llethwyn--partner-anarawd-llethwyn",
+              "name": "Unbekannte Partnerin"
+            }
+          ],
+          "children": [
+            {
+              "personId": "lleucu-llethwyn",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-llethwyn--lleucu-llethwyn",
+              "name": "Lleucu Llethwyn"
+            },
+            {
+              "personId": "madryn-llethwyn",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-llethwyn--madryn-llethwyn",
+              "name": "Madryn Llethwyn"
+            },
+            {
+              "personId": "ithel-llethwyn",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-llethwyn--ithel-llethwyn",
+              "name": "Ithel Llethwyn"
+            },
+            {
+              "personId": "ioan-llethwyn",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-llethwyn--ioan-llethwyn",
+              "name": "Ioan Llethwyn"
+            },
+            {
+              "personId": "delyth-llethwyn",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-llethwyn--delyth-llethwyn",
+              "name": "Delyth Llethwyn"
+            }
+          ]
+        }
+      },
+      "id": "person--haus-llethwyn--anarawd-llethwyn",
+      "age": 55,
+      "localRecord": {
+        "recordId": "character--person--haus-llethwyn--anarawd-llethwyn",
+        "path": "records/familien/haus-llethwyn/anarawd-llethwyn--person--haus-llethwyn--anarawd-llethwyn/character.json",
+        "schemaVersion": 1,
+        "contentHash": "c18922e981972e9d7ce911b95ef3ad60ff4353c2e262c3248e29cb62ff9dd82d",
+        "firestoreDocumentIds": [
+          "person--haus-llethwyn--anarawd-llethwyn"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-llethwyn",
+            "label": "Haus Llethwyn"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-llethwyn",
+              "familyTitle": "Haus Llethwyn",
+              "personId": "anarawd-llethwyn",
+              "worldPersonId": "person--haus-llethwyn--anarawd-llethwyn",
+              "houseId": "house-llethwyn",
+              "houseName": "Haus Llethwyn",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "",
+              "fingerprint": "{\"name\":\"Anarawd Llethwyn\",\"title\":\"\",\"birth\":\"1685\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-llethwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-llethwyn/anarawd-llethwyn-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"iorwerin-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--iorwerin-llethwyn\",\"name\":\"Iorwerin Llethwyn\"},{\"personId\":\"partner-iorwerin-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-iorwerin-llethwyn\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-anarawd-llethwyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-anarawd-llethwyn\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"lleucu-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--lleucu-llethwyn\",\"name\":\"Lleucu Llethwyn\"},{\"personId\":\"madryn-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--madryn-llethwyn\",\"name\":\"Madryn Llethwyn\"},{\"personId\":\"ithel-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--ithel-llethwyn\",\"name\":\"Ithel Llethwyn\"},{\"personId\":\"ioan-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--ioan-llethwyn\",\"name\":\"Ioan Llethwyn\"},{\"personId\":\"delyth-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--delyth-llethwyn\",\"name\":\"Delyth Llethwyn\"}]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-handwerksfamilien"
+      }
+    },
+    {
+      "name": "Bedwyr Glynnaer",
+      "title": "Bogengeselle",
+      "fraktion": "Haus Glynnaer",
+      "role": "Bogengeselle",
+      "status": "active",
+      "relevance": "",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "currentLocation": "Zur Grünen Sehne · Gwynthor-Stadt",
+      "origin": "",
+      "plotNode": "",
+      "profileLink": "",
+      "playerOwner": "",
+      "bio": "Bedwyr Glynnaer gehört zur Familie und ist in den Szenen des Betriebs anzutreffen.",
+      "aliases": [],
+      "archived": false,
+      "createdAt": "2026-12-08T12:00:00.000Z",
+      "updatedAt": "2026-12-08T12:00:00.000Z",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-glynnaer/bedwyr-glynnaer-v3.webp",
+      "emotes": [],
+      "emotesOverride": false,
+      "imageSetSchemaVersion": 0,
+      "imageSets": [],
+      "activeImageSetId": "",
+      "imageSetsOverride": false,
+      "inventory": null,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Bedwyr Glynnaer",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Bedwyr Glynnaer"
+          },
+          {
+            "label": "Geburtsjahr",
+            "value": "1716"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Bogengeselle"
+          },
+          {
+            "label": "Ort",
+            "value": "Zur Grünen Sehne · Gwynthor-Stadt"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-glynnaer/bedwyr-glynnaer-v3.webp",
+          "biographyTitle": "Bogengeselle",
+          "biographyText": "Bedwyr Glynnaer gehört zur Familie und ist in den Szenen des Betriebs anzutreffen.",
+          "documentsTitle": "Familie und Ort",
+          "documents": [
+            {
+              "title": "Haus Glynnaer",
+              "text": "Eintrag im Stammbaum.",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-glynnaer&mode=view&person=bedwyr-glynnaer"
+            },
+            {
+              "title": "Zur Grünen Sehne",
+              "text": "Ort im Almanach.",
+              "link": "./AleriaAlmanach.html?entry=glynnaer-gruene-sehne"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--haus-glynnaer--bedwyr-glynnaer"
+      },
+      "genealogy": {
+        "worldPersonId": "person--haus-glynnaer--bedwyr-glynnaer",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1716",
+        "death": "",
+        "houseId": "house-glynnaer",
+        "houseName": "Haus Glynnaer",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-glynnaer",
+            "personId": "bedwyr-glynnaer",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-08T12:00:00.000Z",
+            "lastSyncedAt": "2026-12-08T12:00:00.000Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-glynnaer&mode=view&person=bedwyr-glynnaer",
+            "fingerprint": "{\"name\":\"Bedwyr Glynnaer\",\"title\":\"\",\"birth\":\"1716\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-glynnaer\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-glynnaer/bedwyr-glynnaer-v3.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"cadwyn-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--cadwyn-glynnaer\",\"name\":\"Cadwyn Glynnaer\"},{\"personId\":\"partner-cadwyn-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--partner-cadwyn-glynnaer\",\"name\":\"Unbekannte Ehepartnerin\"}],\"partners\":[],\"children\":[]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "cadwyn-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--cadwyn-glynnaer",
+              "name": "Cadwyn Glynnaer"
+            },
+            {
+              "personId": "partner-cadwyn-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--partner-cadwyn-glynnaer",
+              "name": "Unbekannte Ehepartnerin"
+            }
+          ],
+          "partners": [],
+          "children": []
+        }
+      },
+      "id": "person--haus-glynnaer--bedwyr-glynnaer",
+      "age": 24,
+      "localRecord": {
+        "recordId": "character--person--haus-glynnaer--bedwyr-glynnaer",
+        "path": "records/familien/haus-glynnaer/bedwyr-glynnaer--person--haus-glynnaer--bedwyr-glynnaer/character.json",
+        "schemaVersion": 1,
+        "contentHash": "915e249131bf7355a2f488b3bcbc919b8afd95cc108fa324f602d0ab89374390",
+        "firestoreDocumentIds": [
+          "person--haus-glynnaer--bedwyr-glynnaer"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-glynnaer",
+            "label": "Haus Glynnaer"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-glynnaer",
+              "familyTitle": "Haus Glynnaer",
+              "personId": "bedwyr-glynnaer",
+              "worldPersonId": "person--haus-glynnaer--bedwyr-glynnaer",
+              "houseId": "house-glynnaer",
+              "houseName": "Haus Glynnaer",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "",
+              "fingerprint": "{\"name\":\"Bedwyr Glynnaer\",\"title\":\"\",\"birth\":\"1716\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-glynnaer\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-glynnaer/bedwyr-glynnaer-v3.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"cadwyn-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--cadwyn-glynnaer\",\"name\":\"Cadwyn Glynnaer\"},{\"personId\":\"partner-cadwyn-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--partner-cadwyn-glynnaer\",\"name\":\"Unbekannte Ehepartnerin\"}],\"partners\":[],\"children\":[]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-handwerksfamilien"
+      }
+    },
+    {
+      "name": "Branoc Glynnaer",
+      "title": "Leitung der Pfeilwerkstatt",
+      "fraktion": "Haus Glynnaer",
+      "role": "Leitung der Pfeilwerkstatt",
+      "status": "active",
+      "relevance": "",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "currentLocation": "Zur Grünen Sehne · Gwynthor-Stadt",
+      "origin": "",
+      "plotNode": "",
+      "profileLink": "",
+      "playerOwner": "",
+      "bio": "Branoc führt die Pfeilwerkstatt der Grünen Sehne und vertritt seinen Bruder Cadwyn bei der gemeinsamen Auftragsannahme.",
+      "aliases": [],
+      "archived": false,
+      "createdAt": "2026-12-08T12:00:00.000Z",
+      "updatedAt": "2026-12-08T12:00:00.000Z",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-glynnaer/branoc-glynnaer-v1.webp",
+      "emotes": [],
+      "emotesOverride": false,
+      "imageSetSchemaVersion": 0,
+      "imageSets": [],
+      "activeImageSetId": "",
+      "imageSetsOverride": false,
+      "inventory": null,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Branoc Glynnaer",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Branoc Glynnaer"
+          },
+          {
+            "label": "Geburtsjahr",
+            "value": "1687"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Leitung der Pfeilwerkstatt"
+          },
+          {
+            "label": "Ort",
+            "value": "Zur Grünen Sehne · Gwynthor-Stadt"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-glynnaer/branoc-glynnaer-v1.webp",
+          "biographyTitle": "Leitung der Pfeilwerkstatt",
+          "biographyText": "Branoc führt die Pfeilwerkstatt der Grünen Sehne und vertritt seinen Bruder Cadwyn bei der gemeinsamen Auftragsannahme.",
+          "documentsTitle": "Familie und Ort",
+          "documents": [
+            {
+              "title": "Haus Glynnaer",
+              "text": "Eintrag im Stammbaum.",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-glynnaer&mode=view&person=branoc-glynnaer"
+            },
+            {
+              "title": "Zur Grünen Sehne",
+              "text": "Ort im Almanach.",
+              "link": "./AleriaAlmanach.html?entry=glynnaer-gruene-sehne"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--haus-glynnaer--branoc-glynnaer"
+      },
+      "genealogy": {
+        "worldPersonId": "person--haus-glynnaer--branoc-glynnaer",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1687",
+        "death": "",
+        "houseId": "house-glynnaer",
+        "houseName": "Haus Glynnaer",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-glynnaer",
+            "personId": "branoc-glynnaer",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-08T12:00:00.000Z",
+            "lastSyncedAt": "2026-12-08T12:00:00.000Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-glynnaer&mode=view&person=branoc-glynnaer",
+            "fingerprint": "{\"name\":\"Branoc Glynnaer\",\"title\":\"\",\"birth\":\"1687\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-glynnaer\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-glynnaer/branoc-glynnaer-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"ceredan-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--ceredan-glynnaer\",\"name\":\"Ceredan Glynnaer\"},{\"personId\":\"partner-ceredan-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--partner-ceredan-glynnaer\",\"name\":\"Unbekannte Ehepartnerin\"}],\"partners\":[{\"personId\":\"partner-branoc-glynnaer\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--partner-branoc-glynnaer\",\"name\":\"Unbekannte Ehepartnerin\"}],\"children\":[{\"personId\":\"goron-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--goron-glynnaer\",\"name\":\"Goron Glynnaer\"},{\"personId\":\"gwalwen-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--gwalwen-glynnaer\",\"name\":\"Gwalwen Glynnaer\"},{\"personId\":\"ynyran-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--ynyran-glynnaer\",\"name\":\"Ynyran Glynnaer\"}]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "ceredan-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--ceredan-glynnaer",
+              "name": "Ceredan Glynnaer"
+            },
+            {
+              "personId": "partner-ceredan-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--partner-ceredan-glynnaer",
+              "name": "Unbekannte Ehepartnerin"
+            }
+          ],
+          "partners": [
+            {
+              "personId": "partner-branoc-glynnaer",
+              "type": "marriage",
+              "status": "active",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--partner-branoc-glynnaer",
+              "name": "Unbekannte Ehepartnerin"
+            }
+          ],
+          "children": [
+            {
+              "personId": "goron-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--goron-glynnaer",
+              "name": "Goron Glynnaer"
+            },
+            {
+              "personId": "gwalwen-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--gwalwen-glynnaer",
+              "name": "Gwalwen Glynnaer"
+            },
+            {
+              "personId": "ynyran-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--ynyran-glynnaer",
+              "name": "Ynyran Glynnaer"
+            }
+          ]
+        }
+      },
+      "id": "person--haus-glynnaer--branoc-glynnaer",
+      "age": 53,
+      "localRecord": {
+        "recordId": "character--person--haus-glynnaer--branoc-glynnaer",
+        "path": "records/familien/haus-glynnaer/branoc-glynnaer--person--haus-glynnaer--branoc-glynnaer/character.json",
+        "schemaVersion": 1,
+        "contentHash": "790ca9552ff1c0c9bf4730d8e2de29bb7a93a9e04c7ad15587d58ee302dc366c",
+        "firestoreDocumentIds": [
+          "person--haus-glynnaer--branoc-glynnaer"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-glynnaer",
+            "label": "Haus Glynnaer"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-glynnaer",
+              "familyTitle": "Haus Glynnaer",
+              "personId": "branoc-glynnaer",
+              "worldPersonId": "person--haus-glynnaer--branoc-glynnaer",
+              "houseId": "house-glynnaer",
+              "houseName": "Haus Glynnaer",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "",
+              "fingerprint": "{\"name\":\"Branoc Glynnaer\",\"title\":\"\",\"birth\":\"1687\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-glynnaer\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-glynnaer/branoc-glynnaer-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"ceredan-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--ceredan-glynnaer\",\"name\":\"Ceredan Glynnaer\"},{\"personId\":\"partner-ceredan-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--partner-ceredan-glynnaer\",\"name\":\"Unbekannte Ehepartnerin\"}],\"partners\":[{\"personId\":\"partner-branoc-glynnaer\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--partner-branoc-glynnaer\",\"name\":\"Unbekannte Ehepartnerin\"}],\"children\":[{\"personId\":\"goron-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--goron-glynnaer\",\"name\":\"Goron Glynnaer\"},{\"personId\":\"gwalwen-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--gwalwen-glynnaer\",\"name\":\"Gwalwen Glynnaer\"},{\"personId\":\"ynyran-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--ynyran-glynnaer\",\"name\":\"Ynyran Glynnaer\"}]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-handwerksfamilien"
+      }
+    },
+    {
+      "name": "Cadwyn Glynnaer",
+      "title": "Inhaber der Grünen Sehne",
+      "fraktion": "Haus Glynnaer",
+      "role": "Inhaber der Grünen Sehne",
+      "status": "active",
+      "relevance": "",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "currentLocation": "Zur Grünen Sehne · Gwynthor-Stadt",
+      "origin": "",
+      "plotNode": "",
+      "profileLink": "",
+      "playerOwner": "",
+      "bio": "Cadwyn führt die Grüne Sehne mit seinem Bruder Branoc. Er verantwortet die Bogenwerkstatt, nimmt besondere Aufträge an und prüft die Stücke vor der Übergabe.",
+      "aliases": [],
+      "archived": false,
+      "createdAt": "2026-12-08T12:00:00.000Z",
+      "updatedAt": "2026-12-08T12:00:00.000Z",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-glynnaer/cadwyn-glynnaer-v2.webp",
+      "emotes": [],
+      "emotesOverride": false,
+      "imageSetSchemaVersion": 0,
+      "imageSets": [],
+      "activeImageSetId": "",
+      "imageSetsOverride": false,
+      "inventory": null,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Cadwyn Glynnaer",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Cadwyn Glynnaer"
+          },
+          {
+            "label": "Geburtsjahr",
+            "value": "1684"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Inhaber der Grünen Sehne"
+          },
+          {
+            "label": "Ort",
+            "value": "Zur Grünen Sehne · Gwynthor-Stadt"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-glynnaer/cadwyn-glynnaer-v2.webp",
+          "biographyTitle": "Inhaber der Grünen Sehne",
+          "biographyText": "Cadwyn führt die Grüne Sehne mit seinem Bruder Branoc. Er verantwortet die Bogenwerkstatt, nimmt besondere Aufträge an und prüft die Stücke vor der Übergabe.",
+          "documentsTitle": "Familie und Ort",
+          "documents": [
+            {
+              "title": "Haus Glynnaer",
+              "text": "Eintrag im Stammbaum.",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-glynnaer&mode=view&person=cadwyn-glynnaer"
+            },
+            {
+              "title": "Zur Grünen Sehne",
+              "text": "Ort im Almanach.",
+              "link": "./AleriaAlmanach.html?entry=glynnaer-gruene-sehne"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--haus-glynnaer--cadwyn-glynnaer"
+      },
+      "genealogy": {
+        "worldPersonId": "person--haus-glynnaer--cadwyn-glynnaer",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1684",
+        "death": "",
+        "houseId": "house-glynnaer",
+        "houseName": "Haus Glynnaer",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-glynnaer",
+            "personId": "cadwyn-glynnaer",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-08T12:00:00.000Z",
+            "lastSyncedAt": "2026-12-08T12:00:00.000Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-glynnaer&mode=view&person=cadwyn-glynnaer",
+            "fingerprint": "{\"name\":\"Cadwyn Glynnaer\",\"title\":\"\",\"birth\":\"1684\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-glynnaer\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-glynnaer/cadwyn-glynnaer-v2.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"ceredan-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--ceredan-glynnaer\",\"name\":\"Ceredan Glynnaer\"},{\"personId\":\"partner-ceredan-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--partner-ceredan-glynnaer\",\"name\":\"Unbekannte Ehepartnerin\"}],\"partners\":[{\"personId\":\"partner-cadwyn-glynnaer\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--partner-cadwyn-glynnaer\",\"name\":\"Unbekannte Ehepartnerin\"}],\"children\":[{\"personId\":\"eirwen-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--eirwen-glynnaer\",\"name\":\"Eirwen Glynnaer\"},{\"personId\":\"roswen-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--roswen-glynnaer\",\"name\":\"Roswen Glynnaer\"},{\"personId\":\"bedwyr-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--bedwyr-glynnaer\",\"name\":\"Bedwyr Glynnaer\"},{\"personId\":\"rhydan-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--rhydan-glynnaer\",\"name\":\"Rhydan Glynnaer\"},{\"personId\":\"mared-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--mared-glynnaer\",\"name\":\"Mared Glynnaer\"}]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "ceredan-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--ceredan-glynnaer",
+              "name": "Ceredan Glynnaer"
+            },
+            {
+              "personId": "partner-ceredan-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--partner-ceredan-glynnaer",
+              "name": "Unbekannte Ehepartnerin"
+            }
+          ],
+          "partners": [
+            {
+              "personId": "partner-cadwyn-glynnaer",
+              "type": "marriage",
+              "status": "active",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--partner-cadwyn-glynnaer",
+              "name": "Unbekannte Ehepartnerin"
+            }
+          ],
+          "children": [
+            {
+              "personId": "eirwen-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--eirwen-glynnaer",
+              "name": "Eirwen Glynnaer"
+            },
+            {
+              "personId": "roswen-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--roswen-glynnaer",
+              "name": "Roswen Glynnaer"
+            },
+            {
+              "personId": "bedwyr-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--bedwyr-glynnaer",
+              "name": "Bedwyr Glynnaer"
+            },
+            {
+              "personId": "rhydan-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--rhydan-glynnaer",
+              "name": "Rhydan Glynnaer"
+            },
+            {
+              "personId": "mared-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--mared-glynnaer",
+              "name": "Mared Glynnaer"
+            }
+          ]
+        }
+      },
+      "id": "person--haus-glynnaer--cadwyn-glynnaer",
+      "age": 56,
+      "localRecord": {
+        "recordId": "character--person--haus-glynnaer--cadwyn-glynnaer",
+        "path": "records/familien/haus-glynnaer/cadwyn-glynnaer--person--haus-glynnaer--cadwyn-glynnaer/character.json",
+        "schemaVersion": 1,
+        "contentHash": "83c25dbd03026e731eebfbe18e458b1288619f08ccd09d92f984dee053ecbcad",
+        "firestoreDocumentIds": [
+          "person--haus-glynnaer--cadwyn-glynnaer"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-glynnaer",
+            "label": "Haus Glynnaer"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-glynnaer",
+              "familyTitle": "Haus Glynnaer",
+              "personId": "cadwyn-glynnaer",
+              "worldPersonId": "person--haus-glynnaer--cadwyn-glynnaer",
+              "houseId": "house-glynnaer",
+              "houseName": "Haus Glynnaer",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "",
+              "fingerprint": "{\"name\":\"Cadwyn Glynnaer\",\"title\":\"\",\"birth\":\"1684\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-glynnaer\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-glynnaer/cadwyn-glynnaer-v2.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"ceredan-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--ceredan-glynnaer\",\"name\":\"Ceredan Glynnaer\"},{\"personId\":\"partner-ceredan-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--partner-ceredan-glynnaer\",\"name\":\"Unbekannte Ehepartnerin\"}],\"partners\":[{\"personId\":\"partner-cadwyn-glynnaer\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--partner-cadwyn-glynnaer\",\"name\":\"Unbekannte Ehepartnerin\"}],\"children\":[{\"personId\":\"eirwen-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--eirwen-glynnaer\",\"name\":\"Eirwen Glynnaer\"},{\"personId\":\"roswen-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--roswen-glynnaer\",\"name\":\"Roswen Glynnaer\"},{\"personId\":\"bedwyr-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--bedwyr-glynnaer\",\"name\":\"Bedwyr Glynnaer\"},{\"personId\":\"rhydan-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--rhydan-glynnaer\",\"name\":\"Rhydan Glynnaer\"},{\"personId\":\"mared-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--mared-glynnaer\",\"name\":\"Mared Glynnaer\"}]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-handwerksfamilien"
+      }
+    },
+    {
+      "name": "Eirwen Glynnaer",
+      "title": "Leitung der Ladentheke",
+      "fraktion": "Haus Glynnaer",
+      "role": "Leitung der Ladentheke",
+      "status": "active",
+      "relevance": "",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "currentLocation": "Zur Grünen Sehne · Gwynthor-Stadt",
+      "origin": "",
+      "plotNode": "",
+      "profileLink": "",
+      "playerOwner": "",
+      "bio": "Eirwen Glynnaer gehört zur Familie und ist in den Szenen des Betriebs anzutreffen.",
+      "aliases": [],
+      "archived": false,
+      "createdAt": "2026-12-08T12:00:00.000Z",
+      "updatedAt": "2026-12-08T12:00:00.000Z",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-glynnaer/eirwen-glynnaer-v1.webp",
+      "emotes": [],
+      "emotesOverride": false,
+      "imageSetSchemaVersion": 0,
+      "imageSets": [],
+      "activeImageSetId": "",
+      "imageSetsOverride": false,
+      "inventory": null,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Eirwen Glynnaer",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Eirwen Glynnaer"
+          },
+          {
+            "label": "Geburtsjahr",
+            "value": "1711"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Leitung der Ladentheke"
+          },
+          {
+            "label": "Ort",
+            "value": "Zur Grünen Sehne · Gwynthor-Stadt"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-glynnaer/eirwen-glynnaer-v1.webp",
+          "biographyTitle": "Leitung der Ladentheke",
+          "biographyText": "Eirwen Glynnaer gehört zur Familie und ist in den Szenen des Betriebs anzutreffen.",
+          "documentsTitle": "Familie und Ort",
+          "documents": [
+            {
+              "title": "Haus Glynnaer",
+              "text": "Eintrag im Stammbaum.",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-glynnaer&mode=view&person=eirwen-glynnaer"
+            },
+            {
+              "title": "Zur Grünen Sehne",
+              "text": "Ort im Almanach.",
+              "link": "./AleriaAlmanach.html?entry=glynnaer-gruene-sehne"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--haus-glynnaer--eirwen-glynnaer"
+      },
+      "genealogy": {
+        "worldPersonId": "person--haus-glynnaer--eirwen-glynnaer",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1711",
+        "death": "",
+        "houseId": "house-glynnaer",
+        "houseName": "Haus Glynnaer",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-glynnaer",
+            "personId": "eirwen-glynnaer",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-08T12:00:00.000Z",
+            "lastSyncedAt": "2026-12-08T12:00:00.000Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-glynnaer&mode=view&person=eirwen-glynnaer",
+            "fingerprint": "{\"name\":\"Eirwen Glynnaer\",\"title\":\"\",\"birth\":\"1711\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-glynnaer\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-glynnaer/eirwen-glynnaer-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"cadwyn-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--cadwyn-glynnaer\",\"name\":\"Cadwyn Glynnaer\"},{\"personId\":\"partner-cadwyn-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--partner-cadwyn-glynnaer\",\"name\":\"Unbekannte Ehepartnerin\"}],\"partners\":[],\"children\":[]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "cadwyn-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--cadwyn-glynnaer",
+              "name": "Cadwyn Glynnaer"
+            },
+            {
+              "personId": "partner-cadwyn-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--partner-cadwyn-glynnaer",
+              "name": "Unbekannte Ehepartnerin"
+            }
+          ],
+          "partners": [],
+          "children": []
+        }
+      },
+      "id": "person--haus-glynnaer--eirwen-glynnaer",
+      "age": 29,
+      "localRecord": {
+        "recordId": "character--person--haus-glynnaer--eirwen-glynnaer",
+        "path": "records/familien/haus-glynnaer/eirwen-glynnaer--person--haus-glynnaer--eirwen-glynnaer/character.json",
+        "schemaVersion": 1,
+        "contentHash": "fbd52e2a169df1e2adb848d830fb37956d3368da7afca0cc41664f072ff11ac7",
+        "firestoreDocumentIds": [
+          "person--haus-glynnaer--eirwen-glynnaer"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-glynnaer",
+            "label": "Haus Glynnaer"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-glynnaer",
+              "familyTitle": "Haus Glynnaer",
+              "personId": "eirwen-glynnaer",
+              "worldPersonId": "person--haus-glynnaer--eirwen-glynnaer",
+              "houseId": "house-glynnaer",
+              "houseName": "Haus Glynnaer",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "",
+              "fingerprint": "{\"name\":\"Eirwen Glynnaer\",\"title\":\"\",\"birth\":\"1711\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-glynnaer\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-glynnaer/eirwen-glynnaer-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"cadwyn-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--cadwyn-glynnaer\",\"name\":\"Cadwyn Glynnaer\"},{\"personId\":\"partner-cadwyn-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--partner-cadwyn-glynnaer\",\"name\":\"Unbekannte Ehepartnerin\"}],\"partners\":[],\"children\":[]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-handwerksfamilien"
+      }
+    },
+    {
+      "name": "Elgan Glynnaer",
+      "title": "Leitung des Holzhofs",
+      "fraktion": "Haus Glynnaer",
+      "role": "Leitung des Holzhofs",
+      "status": "active",
+      "relevance": "",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "currentLocation": "Holzhof am Eschenrain · Bannkreis Gwynthor",
+      "origin": "",
+      "plotNode": "",
+      "profileLink": "",
+      "playerOwner": "",
+      "bio": "Elgan führt den Holzhof am Eschenrain. Er plant die Lieferungen für die Grüne Sehne und nimmt eigene Holzarbeiten an.",
+      "aliases": [],
+      "archived": false,
+      "createdAt": "2026-12-08T12:00:00.000Z",
+      "updatedAt": "2026-12-08T12:00:00.000Z",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-glynnaer/elgan-glynnaer-v1.webp",
+      "emotes": [],
+      "emotesOverride": false,
+      "imageSetSchemaVersion": 0,
+      "imageSets": [],
+      "activeImageSetId": "",
+      "imageSetsOverride": false,
+      "inventory": null,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Elgan Glynnaer",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Elgan Glynnaer"
+          },
+          {
+            "label": "Geburtsjahr",
+            "value": "1693"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Leitung des Holzhofs"
+          },
+          {
+            "label": "Ort",
+            "value": "Holzhof am Eschenrain · Bannkreis Gwynthor"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-glynnaer/elgan-glynnaer-v1.webp",
+          "biographyTitle": "Leitung des Holzhofs",
+          "biographyText": "Elgan führt den Holzhof am Eschenrain. Er plant die Lieferungen für die Grüne Sehne und nimmt eigene Holzarbeiten an.",
+          "documentsTitle": "Familie und Ort",
+          "documents": [
+            {
+              "title": "Haus Glynnaer",
+              "text": "Eintrag im Stammbaum.",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-glynnaer&mode=view&person=elgan-glynnaer"
+            },
+            {
+              "title": "Holzhof am Eschenrain",
+              "text": "Ort im Almanach.",
+              "link": "./AleriaAlmanach.html?entry=glynnaer-holzhof-eschenrain"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--haus-glynnaer--elgan-glynnaer"
+      },
+      "genealogy": {
+        "worldPersonId": "person--haus-glynnaer--elgan-glynnaer",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1693",
+        "death": "",
+        "houseId": "house-glynnaer",
+        "houseName": "Haus Glynnaer",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-glynnaer",
+            "personId": "elgan-glynnaer",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-08T12:00:00.000Z",
+            "lastSyncedAt": "2026-12-08T12:00:00.000Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-glynnaer&mode=view&person=elgan-glynnaer",
+            "fingerprint": "{\"name\":\"Elgan Glynnaer\",\"title\":\"\",\"birth\":\"1693\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-glynnaer\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-glynnaer/elgan-glynnaer-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"ceredan-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--ceredan-glynnaer\",\"name\":\"Ceredan Glynnaer\"},{\"personId\":\"partner-ceredan-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--partner-ceredan-glynnaer\",\"name\":\"Unbekannte Ehepartnerin\"}],\"partners\":[{\"personId\":\"partner-elgan-glynnaer\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--partner-elgan-glynnaer\",\"name\":\"Unbekannte Ehepartnerin\"}],\"children\":[{\"personId\":\"gwennan-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--gwennan-glynnaer\",\"name\":\"Gwennan Glynnaer\"},{\"personId\":\"myrwen-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--myrwen-glynnaer\",\"name\":\"Myrwen Glynnaer\"},{\"personId\":\"arthen-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--arthen-glynnaer\",\"name\":\"Arthen Glynnaer\"},{\"personId\":\"cynfrid-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--cynfrid-glynnaer\",\"name\":\"Cynfrid Glynnaer\"}]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "ceredan-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--ceredan-glynnaer",
+              "name": "Ceredan Glynnaer"
+            },
+            {
+              "personId": "partner-ceredan-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--partner-ceredan-glynnaer",
+              "name": "Unbekannte Ehepartnerin"
+            }
+          ],
+          "partners": [
+            {
+              "personId": "partner-elgan-glynnaer",
+              "type": "marriage",
+              "status": "active",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--partner-elgan-glynnaer",
+              "name": "Unbekannte Ehepartnerin"
+            }
+          ],
+          "children": [
+            {
+              "personId": "gwennan-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--gwennan-glynnaer",
+              "name": "Gwennan Glynnaer"
+            },
+            {
+              "personId": "myrwen-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--myrwen-glynnaer",
+              "name": "Myrwen Glynnaer"
+            },
+            {
+              "personId": "arthen-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--arthen-glynnaer",
+              "name": "Arthen Glynnaer"
+            },
+            {
+              "personId": "cynfrid-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--cynfrid-glynnaer",
+              "name": "Cynfrid Glynnaer"
+            }
+          ]
+        }
+      },
+      "id": "person--haus-glynnaer--elgan-glynnaer",
+      "age": 47,
+      "localRecord": {
+        "recordId": "character--person--haus-glynnaer--elgan-glynnaer",
+        "path": "records/familien/haus-glynnaer/elgan-glynnaer--person--haus-glynnaer--elgan-glynnaer/character.json",
+        "schemaVersion": 1,
+        "contentHash": "3752c2f492f2e174f901967466f76f00fb18a9d6dc3364cc519f8e421ac7c4f1",
+        "firestoreDocumentIds": [
+          "person--haus-glynnaer--elgan-glynnaer"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-glynnaer",
+            "label": "Haus Glynnaer"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-glynnaer",
+              "familyTitle": "Haus Glynnaer",
+              "personId": "elgan-glynnaer",
+              "worldPersonId": "person--haus-glynnaer--elgan-glynnaer",
+              "houseId": "house-glynnaer",
+              "houseName": "Haus Glynnaer",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "",
+              "fingerprint": "{\"name\":\"Elgan Glynnaer\",\"title\":\"\",\"birth\":\"1693\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-glynnaer\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-glynnaer/elgan-glynnaer-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"ceredan-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--ceredan-glynnaer\",\"name\":\"Ceredan Glynnaer\"},{\"personId\":\"partner-ceredan-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--partner-ceredan-glynnaer\",\"name\":\"Unbekannte Ehepartnerin\"}],\"partners\":[{\"personId\":\"partner-elgan-glynnaer\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--partner-elgan-glynnaer\",\"name\":\"Unbekannte Ehepartnerin\"}],\"children\":[{\"personId\":\"gwennan-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--gwennan-glynnaer\",\"name\":\"Gwennan Glynnaer\"},{\"personId\":\"myrwen-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--myrwen-glynnaer\",\"name\":\"Myrwen Glynnaer\"},{\"personId\":\"arthen-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--arthen-glynnaer\",\"name\":\"Arthen Glynnaer\"},{\"personId\":\"cynfrid-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--cynfrid-glynnaer\",\"name\":\"Cynfrid Glynnaer\"}]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-handwerksfamilien"
+      }
+    },
+    {
+      "name": "Elidyr Llethwyn",
+      "title": "Inhaber der Bunten Stube",
+      "fraktion": "Haus Llethwyn",
+      "role": "Inhaber der Bunten Stube",
+      "status": "active",
+      "relevance": "",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "currentLocation": "Bunte Stube · Gwynthor-Stadt",
+      "origin": "",
+      "plotNode": "",
+      "profileLink": "",
+      "playerOwner": "",
+      "bio": "Elidyr führt die Bunte Stube. Er nimmt Aufträge für Puppen und Figurensätze an und prüft Spielsachen vor der Übergabe.",
+      "aliases": [],
+      "archived": false,
+      "createdAt": "2026-12-08T12:00:00.000Z",
+      "updatedAt": "2026-12-08T12:00:00.000Z",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/elidyr-llethwyn-v1.webp",
+      "emotes": [],
+      "emotesOverride": false,
+      "imageSetSchemaVersion": 0,
+      "imageSets": [],
+      "activeImageSetId": "",
+      "imageSetsOverride": false,
+      "inventory": null,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Elidyr Llethwyn",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Elidyr Llethwyn"
+          },
+          {
+            "label": "Geburtsjahr",
+            "value": "1698"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Inhaber der Bunten Stube"
+          },
+          {
+            "label": "Ort",
+            "value": "Bunte Stube · Gwynthor-Stadt"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/elidyr-llethwyn-v1.webp",
+          "biographyTitle": "Inhaber der Bunten Stube",
+          "biographyText": "Elidyr führt die Bunte Stube. Er nimmt Aufträge für Puppen und Figurensätze an und prüft Spielsachen vor der Übergabe.",
+          "documentsTitle": "Familie und Ort",
+          "documents": [
+            {
+              "title": "Haus Llethwyn",
+              "text": "Eintrag im Stammbaum.",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view&person=elidyr-llethwyn"
+            },
+            {
+              "title": "Bunte Stube",
+              "text": "Ort im Almanach.",
+              "link": "./AleriaAlmanach.html?entry=llethwyn-bunte-stube"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--haus-llethwyn--elidyr-llethwyn"
+      },
+      "genealogy": {
+        "worldPersonId": "person--haus-llethwyn--elidyr-llethwyn",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1698",
+        "death": "",
+        "houseId": "house-llethwyn",
+        "houseName": "Haus Llethwyn",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-llethwyn",
+            "personId": "elidyr-llethwyn",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-08T12:00:00.000Z",
+            "lastSyncedAt": "2026-12-08T12:00:00.000Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view&person=elidyr-llethwyn",
+            "fingerprint": "{\"name\":\"Elidyr Llethwyn\",\"title\":\"\",\"birth\":\"1698\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-llethwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-llethwyn/elidyr-llethwyn-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"iorwerin-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--iorwerin-llethwyn\",\"name\":\"Iorwerin Llethwyn\"},{\"personId\":\"partner-iorwerin-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-iorwerin-llethwyn\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-elidyr-llethwyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-elidyr-llethwyn\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"nia-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--nia-llethwyn\",\"name\":\"Nia Llethwyn\"},{\"personId\":\"teleri-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--teleri-llethwyn\",\"name\":\"Teleri Llethwyn\"}]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "iorwerin-llethwyn",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-llethwyn--iorwerin-llethwyn",
+              "name": "Iorwerin Llethwyn"
+            },
+            {
+              "personId": "partner-iorwerin-llethwyn",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-llethwyn--partner-iorwerin-llethwyn",
+              "name": "Unbekannte Partnerin"
+            }
+          ],
+          "partners": [
+            {
+              "personId": "partner-elidyr-llethwyn",
+              "type": "marriage",
+              "status": "active",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-llethwyn--partner-elidyr-llethwyn",
+              "name": "Unbekannte Partnerin"
+            }
+          ],
+          "children": [
+            {
+              "personId": "nia-llethwyn",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-llethwyn--nia-llethwyn",
+              "name": "Nia Llethwyn"
+            },
+            {
+              "personId": "teleri-llethwyn",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-llethwyn--teleri-llethwyn",
+              "name": "Teleri Llethwyn"
+            }
+          ]
+        }
+      },
+      "id": "person--haus-llethwyn--elidyr-llethwyn",
+      "age": 42,
+      "localRecord": {
+        "recordId": "character--person--haus-llethwyn--elidyr-llethwyn",
+        "path": "records/familien/haus-llethwyn/elidyr-llethwyn--person--haus-llethwyn--elidyr-llethwyn/character.json",
+        "schemaVersion": 1,
+        "contentHash": "d5af033c958bedcb6b34fac04f5942fc73005020833e943b83b6acb222f2823a",
+        "firestoreDocumentIds": [
+          "person--haus-llethwyn--elidyr-llethwyn"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-llethwyn",
+            "label": "Haus Llethwyn"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-llethwyn",
+              "familyTitle": "Haus Llethwyn",
+              "personId": "elidyr-llethwyn",
+              "worldPersonId": "person--haus-llethwyn--elidyr-llethwyn",
+              "houseId": "house-llethwyn",
+              "houseName": "Haus Llethwyn",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "",
+              "fingerprint": "{\"name\":\"Elidyr Llethwyn\",\"title\":\"\",\"birth\":\"1698\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-llethwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-llethwyn/elidyr-llethwyn-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"iorwerin-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--iorwerin-llethwyn\",\"name\":\"Iorwerin Llethwyn\"},{\"personId\":\"partner-iorwerin-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-iorwerin-llethwyn\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-elidyr-llethwyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-elidyr-llethwyn\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"nia-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--nia-llethwyn\",\"name\":\"Nia Llethwyn\"},{\"personId\":\"teleri-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--teleri-llethwyn\",\"name\":\"Teleri Llethwyn\"}]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-handwerksfamilien"
+      }
+    },
+    {
+      "name": "Goron Glynnaer",
+      "title": "Pfeilgeselle und Ausgabe",
+      "fraktion": "Haus Glynnaer",
+      "role": "Pfeilgeselle und Ausgabe",
+      "status": "active",
+      "relevance": "",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "currentLocation": "Zur Grünen Sehne · Gwynthor-Stadt",
+      "origin": "",
+      "plotNode": "",
+      "profileLink": "",
+      "playerOwner": "",
+      "bio": "Goron Glynnaer gehört zur Familie und ist in den Szenen des Betriebs anzutreffen.",
+      "aliases": [],
+      "archived": false,
+      "createdAt": "2026-12-08T12:00:00.000Z",
+      "updatedAt": "2026-12-08T12:00:00.000Z",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-glynnaer/goron-glynnaer-v1.webp",
+      "emotes": [],
+      "emotesOverride": false,
+      "imageSetSchemaVersion": 0,
+      "imageSets": [],
+      "activeImageSetId": "",
+      "imageSetsOverride": false,
+      "inventory": null,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Goron Glynnaer",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Goron Glynnaer"
+          },
+          {
+            "label": "Geburtsjahr",
+            "value": "1714"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Pfeilgeselle und Ausgabe"
+          },
+          {
+            "label": "Ort",
+            "value": "Zur Grünen Sehne · Gwynthor-Stadt"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-glynnaer/goron-glynnaer-v1.webp",
+          "biographyTitle": "Pfeilgeselle und Ausgabe",
+          "biographyText": "Goron Glynnaer gehört zur Familie und ist in den Szenen des Betriebs anzutreffen.",
+          "documentsTitle": "Familie und Ort",
+          "documents": [
+            {
+              "title": "Haus Glynnaer",
+              "text": "Eintrag im Stammbaum.",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-glynnaer&mode=view&person=goron-glynnaer"
+            },
+            {
+              "title": "Zur Grünen Sehne",
+              "text": "Ort im Almanach.",
+              "link": "./AleriaAlmanach.html?entry=glynnaer-gruene-sehne"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--haus-glynnaer--goron-glynnaer"
+      },
+      "genealogy": {
+        "worldPersonId": "person--haus-glynnaer--goron-glynnaer",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1714",
+        "death": "",
+        "houseId": "house-glynnaer",
+        "houseName": "Haus Glynnaer",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-glynnaer",
+            "personId": "goron-glynnaer",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-08T12:00:00.000Z",
+            "lastSyncedAt": "2026-12-08T12:00:00.000Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-glynnaer&mode=view&person=goron-glynnaer",
+            "fingerprint": "{\"name\":\"Goron Glynnaer\",\"title\":\"\",\"birth\":\"1714\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-glynnaer\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-glynnaer/goron-glynnaer-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"branoc-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--branoc-glynnaer\",\"name\":\"Branoc Glynnaer\"},{\"personId\":\"partner-branoc-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--partner-branoc-glynnaer\",\"name\":\"Unbekannte Ehepartnerin\"}],\"partners\":[],\"children\":[]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "branoc-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--branoc-glynnaer",
+              "name": "Branoc Glynnaer"
+            },
+            {
+              "personId": "partner-branoc-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--partner-branoc-glynnaer",
+              "name": "Unbekannte Ehepartnerin"
+            }
+          ],
+          "partners": [],
+          "children": []
+        }
+      },
+      "id": "person--haus-glynnaer--goron-glynnaer",
+      "age": 26,
+      "localRecord": {
+        "recordId": "character--person--haus-glynnaer--goron-glynnaer",
+        "path": "records/familien/haus-glynnaer/goron-glynnaer--person--haus-glynnaer--goron-glynnaer/character.json",
+        "schemaVersion": 1,
+        "contentHash": "fdf2789357b5893b4b8722a0f126fc983a66124b2fd7757802d00c17f33ffc26",
+        "firestoreDocumentIds": [
+          "person--haus-glynnaer--goron-glynnaer"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-glynnaer",
+            "label": "Haus Glynnaer"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-glynnaer",
+              "familyTitle": "Haus Glynnaer",
+              "personId": "goron-glynnaer",
+              "worldPersonId": "person--haus-glynnaer--goron-glynnaer",
+              "houseId": "house-glynnaer",
+              "houseName": "Haus Glynnaer",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "",
+              "fingerprint": "{\"name\":\"Goron Glynnaer\",\"title\":\"\",\"birth\":\"1714\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-glynnaer\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-glynnaer/goron-glynnaer-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"branoc-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--branoc-glynnaer\",\"name\":\"Branoc Glynnaer\"},{\"personId\":\"partner-branoc-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--partner-branoc-glynnaer\",\"name\":\"Unbekannte Ehepartnerin\"}],\"partners\":[],\"children\":[]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-handwerksfamilien"
+      }
+    },
+    {
+      "name": "Gwennan Glynnaer",
+      "title": "Lagerbuch und Ausgabe",
+      "fraktion": "Haus Glynnaer",
+      "role": "Lagerbuch und Ausgabe",
+      "status": "active",
+      "relevance": "",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "currentLocation": "Holzhof am Eschenrain · Bannkreis Gwynthor",
+      "origin": "",
+      "plotNode": "",
+      "profileLink": "",
+      "playerOwner": "",
+      "bio": "Gwennan hält das Lagerbuch am Eschenrain und gleicht gekennzeichnete Bündel mit der Ausgabeliste für Gwynthor ab.",
+      "aliases": [],
+      "archived": false,
+      "createdAt": "2026-12-08T12:00:00.000Z",
+      "updatedAt": "2026-12-08T12:00:00.000Z",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-glynnaer/gwennan-glynnaer-v1.webp",
+      "emotes": [],
+      "emotesOverride": false,
+      "imageSetSchemaVersion": 0,
+      "imageSets": [],
+      "activeImageSetId": "",
+      "imageSetsOverride": false,
+      "inventory": null,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Gwennan Glynnaer",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Gwennan Glynnaer"
+          },
+          {
+            "label": "Geburtsjahr",
+            "value": "1722"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Lagerbuch und Ausgabe"
+          },
+          {
+            "label": "Ort",
+            "value": "Holzhof am Eschenrain · Bannkreis Gwynthor"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-glynnaer/gwennan-glynnaer-v1.webp",
+          "biographyTitle": "Lagerbuch und Ausgabe",
+          "biographyText": "Gwennan hält das Lagerbuch am Eschenrain und gleicht gekennzeichnete Bündel mit der Ausgabeliste für Gwynthor ab.",
+          "documentsTitle": "Familie und Ort",
+          "documents": [
+            {
+              "title": "Haus Glynnaer",
+              "text": "Eintrag im Stammbaum.",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-glynnaer&mode=view&person=gwennan-glynnaer"
+            },
+            {
+              "title": "Holzhof am Eschenrain",
+              "text": "Ort im Almanach.",
+              "link": "./AleriaAlmanach.html?entry=glynnaer-holzhof-eschenrain"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--haus-glynnaer--gwennan-glynnaer"
+      },
+      "genealogy": {
+        "worldPersonId": "person--haus-glynnaer--gwennan-glynnaer",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1722",
+        "death": "",
+        "houseId": "house-glynnaer",
+        "houseName": "Haus Glynnaer",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-glynnaer",
+            "personId": "gwennan-glynnaer",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-08T12:00:00.000Z",
+            "lastSyncedAt": "2026-12-08T12:00:00.000Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-glynnaer&mode=view&person=gwennan-glynnaer",
+            "fingerprint": "{\"name\":\"Gwennan Glynnaer\",\"title\":\"\",\"birth\":\"1722\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-glynnaer\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-glynnaer/gwennan-glynnaer-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"elgan-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--elgan-glynnaer\",\"name\":\"Elgan Glynnaer\"},{\"personId\":\"partner-elgan-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--partner-elgan-glynnaer\",\"name\":\"Unbekannte Ehepartnerin\"}],\"partners\":[],\"children\":[]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "elgan-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--elgan-glynnaer",
+              "name": "Elgan Glynnaer"
+            },
+            {
+              "personId": "partner-elgan-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--partner-elgan-glynnaer",
+              "name": "Unbekannte Ehepartnerin"
+            }
+          ],
+          "partners": [],
+          "children": []
+        }
+      },
+      "id": "person--haus-glynnaer--gwennan-glynnaer",
+      "age": 18,
+      "localRecord": {
+        "recordId": "character--person--haus-glynnaer--gwennan-glynnaer",
+        "path": "records/familien/haus-glynnaer/gwennan-glynnaer--person--haus-glynnaer--gwennan-glynnaer/character.json",
+        "schemaVersion": 1,
+        "contentHash": "9dea0ebfdc9ce7deb2bb21f8455d1257c12a614104f441604e3909067a8a37ef",
+        "firestoreDocumentIds": [
+          "person--haus-glynnaer--gwennan-glynnaer"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-glynnaer",
+            "label": "Haus Glynnaer"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-glynnaer",
+              "familyTitle": "Haus Glynnaer",
+              "personId": "gwennan-glynnaer",
+              "worldPersonId": "person--haus-glynnaer--gwennan-glynnaer",
+              "houseId": "house-glynnaer",
+              "houseName": "Haus Glynnaer",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "",
+              "fingerprint": "{\"name\":\"Gwennan Glynnaer\",\"title\":\"\",\"birth\":\"1722\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-glynnaer\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-glynnaer/gwennan-glynnaer-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"elgan-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--elgan-glynnaer\",\"name\":\"Elgan Glynnaer\"},{\"personId\":\"partner-elgan-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--partner-elgan-glynnaer\",\"name\":\"Unbekannte Ehepartnerin\"}],\"partners\":[],\"children\":[]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-handwerksfamilien"
+      }
+    },
+    {
+      "name": "Ioan Llethwyn",
+      "title": "Lehrling im Instrumentenbau",
+      "fraktion": "Haus Llethwyn",
+      "role": "Lehrling im Instrumentenbau",
+      "status": "active",
+      "relevance": "",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "currentLocation": "Zu den Drei Saiten · Gwynthor-Stadt",
+      "origin": "",
+      "plotNode": "",
+      "profileLink": "",
+      "playerOwner": "",
+      "bio": "Ioan Llethwyn gehört zur Familie und ist in den Szenen des Betriebs anzutreffen.",
+      "aliases": [],
+      "archived": false,
+      "createdAt": "2026-12-08T12:00:00.000Z",
+      "updatedAt": "2026-12-08T12:00:00.000Z",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/ioan-llethwyn-v1.webp",
+      "emotes": [],
+      "emotesOverride": false,
+      "imageSetSchemaVersion": 0,
+      "imageSets": [],
+      "activeImageSetId": "",
+      "imageSetsOverride": false,
+      "inventory": null,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Ioan Llethwyn",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Ioan Llethwyn"
+          },
+          {
+            "label": "Geburtsjahr",
+            "value": "1720"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Lehrling im Instrumentenbau"
+          },
+          {
+            "label": "Ort",
+            "value": "Zu den Drei Saiten · Gwynthor-Stadt"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/ioan-llethwyn-v1.webp",
+          "biographyTitle": "Lehrling im Instrumentenbau",
+          "biographyText": "Ioan Llethwyn gehört zur Familie und ist in den Szenen des Betriebs anzutreffen.",
+          "documentsTitle": "Familie und Ort",
+          "documents": [
+            {
+              "title": "Haus Llethwyn",
+              "text": "Eintrag im Stammbaum.",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view&person=ioan-llethwyn"
+            },
+            {
+              "title": "Zu den Drei Saiten",
+              "text": "Ort im Almanach.",
+              "link": "./AleriaAlmanach.html?entry=llethwyn-drei-saiten"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--haus-llethwyn--ioan-llethwyn"
+      },
+      "genealogy": {
+        "worldPersonId": "person--haus-llethwyn--ioan-llethwyn",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1720",
+        "death": "",
+        "houseId": "house-llethwyn",
+        "houseName": "Haus Llethwyn",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-llethwyn",
+            "personId": "ioan-llethwyn",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-08T12:00:00.000Z",
+            "lastSyncedAt": "2026-12-08T12:00:00.000Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view&person=ioan-llethwyn",
+            "fingerprint": "{\"name\":\"Ioan Llethwyn\",\"title\":\"\",\"birth\":\"1720\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-llethwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-llethwyn/ioan-llethwyn-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"anarawd-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--anarawd-llethwyn\",\"name\":\"Anarawd Llethwyn\"},{\"personId\":\"partner-anarawd-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-anarawd-llethwyn\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[],\"children\":[]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "anarawd-llethwyn",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-llethwyn--anarawd-llethwyn",
+              "name": "Anarawd Llethwyn"
+            },
+            {
+              "personId": "partner-anarawd-llethwyn",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-llethwyn--partner-anarawd-llethwyn",
+              "name": "Unbekannte Partnerin"
+            }
+          ],
+          "partners": [],
+          "children": []
+        }
+      },
+      "id": "person--haus-llethwyn--ioan-llethwyn",
+      "age": 20,
+      "localRecord": {
+        "recordId": "character--person--haus-llethwyn--ioan-llethwyn",
+        "path": "records/familien/haus-llethwyn/ioan-llethwyn--person--haus-llethwyn--ioan-llethwyn/character.json",
+        "schemaVersion": 1,
+        "contentHash": "f840f3a6ddb8cf0df4dc66763181b0602ae3714abe76c07be29e0d7d02ec0c4b",
+        "firestoreDocumentIds": [
+          "person--haus-llethwyn--ioan-llethwyn"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-llethwyn",
+            "label": "Haus Llethwyn"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-llethwyn",
+              "familyTitle": "Haus Llethwyn",
+              "personId": "ioan-llethwyn",
+              "worldPersonId": "person--haus-llethwyn--ioan-llethwyn",
+              "houseId": "house-llethwyn",
+              "houseName": "Haus Llethwyn",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "",
+              "fingerprint": "{\"name\":\"Ioan Llethwyn\",\"title\":\"\",\"birth\":\"1720\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-llethwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-llethwyn/ioan-llethwyn-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"anarawd-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--anarawd-llethwyn\",\"name\":\"Anarawd Llethwyn\"},{\"personId\":\"partner-anarawd-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-anarawd-llethwyn\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[],\"children\":[]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-handwerksfamilien"
+      }
+    },
+    {
+      "name": "Lleucu Llethwyn",
+      "title": "Werkstattleitung und Auftragsabnahme",
+      "fraktion": "Haus Llethwyn",
+      "role": "Werkstattleitung und Auftragsabnahme",
+      "status": "active",
+      "relevance": "",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "currentLocation": "Zu den Drei Saiten · Gwynthor-Stadt",
+      "origin": "",
+      "plotNode": "",
+      "profileLink": "",
+      "playerOwner": "",
+      "bio": "Lleucu Llethwyn gehört zur Familie und ist in den Szenen des Betriebs anzutreffen.",
+      "aliases": [],
+      "archived": false,
+      "createdAt": "2026-12-08T12:00:00.000Z",
+      "updatedAt": "2026-12-08T12:00:00.000Z",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/lleucu-llethwyn-v3.webp",
+      "emotes": [],
+      "emotesOverride": false,
+      "imageSetSchemaVersion": 0,
+      "imageSets": [],
+      "activeImageSetId": "",
+      "imageSetsOverride": false,
+      "inventory": null,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Lleucu Llethwyn",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Lleucu Llethwyn"
+          },
+          {
+            "label": "Geburtsjahr",
+            "value": "1712"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Werkstattleitung und Auftragsabnahme"
+          },
+          {
+            "label": "Ort",
+            "value": "Zu den Drei Saiten · Gwynthor-Stadt"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/lleucu-llethwyn-v3.webp",
+          "biographyTitle": "Werkstattleitung und Auftragsabnahme",
+          "biographyText": "Lleucu Llethwyn gehört zur Familie und ist in den Szenen des Betriebs anzutreffen.",
+          "documentsTitle": "Familie und Ort",
+          "documents": [
+            {
+              "title": "Haus Llethwyn",
+              "text": "Eintrag im Stammbaum.",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view&person=lleucu-llethwyn"
+            },
+            {
+              "title": "Zu den Drei Saiten",
+              "text": "Ort im Almanach.",
+              "link": "./AleriaAlmanach.html?entry=llethwyn-drei-saiten"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--haus-llethwyn--lleucu-llethwyn"
+      },
+      "genealogy": {
+        "worldPersonId": "person--haus-llethwyn--lleucu-llethwyn",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1712",
+        "death": "",
+        "houseId": "house-llethwyn",
+        "houseName": "Haus Llethwyn",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-llethwyn",
+            "personId": "lleucu-llethwyn",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-08T12:00:00.000Z",
+            "lastSyncedAt": "2026-12-08T12:00:00.000Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view&person=lleucu-llethwyn",
+            "fingerprint": "{\"name\":\"Lleucu Llethwyn\",\"title\":\"\",\"birth\":\"1712\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-llethwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-llethwyn/lleucu-llethwyn-v3.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"anarawd-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--anarawd-llethwyn\",\"name\":\"Anarawd Llethwyn\"},{\"personId\":\"partner-anarawd-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-anarawd-llethwyn\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-lleucu-llethwyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-lleucu-llethwyn\",\"name\":\"Unbekannter Partner\"}],\"children\":[{\"personId\":\"emrys-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--emrys-llethwyn\",\"name\":\"Emrys Llethwyn\"}]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "anarawd-llethwyn",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-llethwyn--anarawd-llethwyn",
+              "name": "Anarawd Llethwyn"
+            },
+            {
+              "personId": "partner-anarawd-llethwyn",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-llethwyn--partner-anarawd-llethwyn",
+              "name": "Unbekannte Partnerin"
+            }
+          ],
+          "partners": [
+            {
+              "personId": "partner-lleucu-llethwyn",
+              "type": "marriage",
+              "status": "active",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-llethwyn--partner-lleucu-llethwyn",
+              "name": "Unbekannter Partner"
+            }
+          ],
+          "children": [
+            {
+              "personId": "emrys-llethwyn",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-llethwyn--emrys-llethwyn",
+              "name": "Emrys Llethwyn"
+            }
+          ]
+        }
+      },
+      "id": "person--haus-llethwyn--lleucu-llethwyn",
+      "age": 28,
+      "localRecord": {
+        "recordId": "character--person--haus-llethwyn--lleucu-llethwyn",
+        "path": "records/familien/haus-llethwyn/lleucu-llethwyn--person--haus-llethwyn--lleucu-llethwyn/character.json",
+        "schemaVersion": 1,
+        "contentHash": "c09923e08c356e6873134517819849b79dc0a3cf64b0e7610b71e9743fb314c1",
+        "firestoreDocumentIds": [
+          "person--haus-llethwyn--lleucu-llethwyn"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-llethwyn",
+            "label": "Haus Llethwyn"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-llethwyn",
+              "familyTitle": "Haus Llethwyn",
+              "personId": "lleucu-llethwyn",
+              "worldPersonId": "person--haus-llethwyn--lleucu-llethwyn",
+              "houseId": "house-llethwyn",
+              "houseName": "Haus Llethwyn",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "",
+              "fingerprint": "{\"name\":\"Lleucu Llethwyn\",\"title\":\"\",\"birth\":\"1712\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-llethwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-llethwyn/lleucu-llethwyn-v3.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"anarawd-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--anarawd-llethwyn\",\"name\":\"Anarawd Llethwyn\"},{\"personId\":\"partner-anarawd-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-anarawd-llethwyn\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-lleucu-llethwyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-lleucu-llethwyn\",\"name\":\"Unbekannter Partner\"}],\"children\":[{\"personId\":\"emrys-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--emrys-llethwyn\",\"name\":\"Emrys Llethwyn\"}]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-handwerksfamilien"
+      }
+    },
+    {
+      "name": "Madryn Llethwyn",
+      "title": "Auftragsbuch",
+      "fraktion": "Haus Llethwyn",
+      "role": "Auftragsbuch",
+      "status": "active",
+      "relevance": "",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "currentLocation": "Zu den Drei Saiten · Gwynthor-Stadt",
+      "origin": "",
+      "plotNode": "",
+      "profileLink": "",
+      "playerOwner": "",
+      "bio": "Madryn Llethwyn gehört zur Familie und ist in den Szenen des Betriebs anzutreffen.",
+      "aliases": [],
+      "archived": false,
+      "createdAt": "2026-12-08T12:00:00.000Z",
+      "updatedAt": "2026-12-08T12:00:00.000Z",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/madryn-llethwyn-v1.webp",
+      "emotes": [],
+      "emotesOverride": false,
+      "imageSetSchemaVersion": 0,
+      "imageSets": [],
+      "activeImageSetId": "",
+      "imageSetsOverride": false,
+      "inventory": null,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Madryn Llethwyn",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Madryn Llethwyn"
+          },
+          {
+            "label": "Geburtsjahr",
+            "value": "1714"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Auftragsbuch"
+          },
+          {
+            "label": "Ort",
+            "value": "Zu den Drei Saiten · Gwynthor-Stadt"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/madryn-llethwyn-v1.webp",
+          "biographyTitle": "Auftragsbuch",
+          "biographyText": "Madryn Llethwyn gehört zur Familie und ist in den Szenen des Betriebs anzutreffen.",
+          "documentsTitle": "Familie und Ort",
+          "documents": [
+            {
+              "title": "Haus Llethwyn",
+              "text": "Eintrag im Stammbaum.",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view&person=madryn-llethwyn"
+            },
+            {
+              "title": "Zu den Drei Saiten",
+              "text": "Ort im Almanach.",
+              "link": "./AleriaAlmanach.html?entry=llethwyn-drei-saiten"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--haus-llethwyn--madryn-llethwyn"
+      },
+      "genealogy": {
+        "worldPersonId": "person--haus-llethwyn--madryn-llethwyn",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1714",
+        "death": "",
+        "houseId": "house-llethwyn",
+        "houseName": "Haus Llethwyn",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-llethwyn",
+            "personId": "madryn-llethwyn",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-08T12:00:00.000Z",
+            "lastSyncedAt": "2026-12-08T12:00:00.000Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view&person=madryn-llethwyn",
+            "fingerprint": "{\"name\":\"Madryn Llethwyn\",\"title\":\"\",\"birth\":\"1714\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-llethwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-llethwyn/madryn-llethwyn-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"anarawd-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--anarawd-llethwyn\",\"name\":\"Anarawd Llethwyn\"},{\"personId\":\"partner-anarawd-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-anarawd-llethwyn\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[],\"children\":[]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "anarawd-llethwyn",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-llethwyn--anarawd-llethwyn",
+              "name": "Anarawd Llethwyn"
+            },
+            {
+              "personId": "partner-anarawd-llethwyn",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-llethwyn--partner-anarawd-llethwyn",
+              "name": "Unbekannte Partnerin"
+            }
+          ],
+          "partners": [],
+          "children": []
+        }
+      },
+      "id": "person--haus-llethwyn--madryn-llethwyn",
+      "age": 26,
+      "localRecord": {
+        "recordId": "character--person--haus-llethwyn--madryn-llethwyn",
+        "path": "records/familien/haus-llethwyn/madryn-llethwyn--person--haus-llethwyn--madryn-llethwyn/character.json",
+        "schemaVersion": 1,
+        "contentHash": "672db24eba70c9448262845400f6667317c79b3647e941a5a3a6bc6964bf5d62",
+        "firestoreDocumentIds": [
+          "person--haus-llethwyn--madryn-llethwyn"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-llethwyn",
+            "label": "Haus Llethwyn"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-llethwyn",
+              "familyTitle": "Haus Llethwyn",
+              "personId": "madryn-llethwyn",
+              "worldPersonId": "person--haus-llethwyn--madryn-llethwyn",
+              "houseId": "house-llethwyn",
+              "houseName": "Haus Llethwyn",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "",
+              "fingerprint": "{\"name\":\"Madryn Llethwyn\",\"title\":\"\",\"birth\":\"1714\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-llethwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-llethwyn/madryn-llethwyn-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"anarawd-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--anarawd-llethwyn\",\"name\":\"Anarawd Llethwyn\"},{\"personId\":\"partner-anarawd-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-anarawd-llethwyn\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[],\"children\":[]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-handwerksfamilien"
+      }
+    },
+    {
+      "name": "Mared Glynnaer",
+      "title": "Lehrplatz in der Bogenwerkstatt",
+      "fraktion": "Haus Glynnaer",
+      "role": "Lehrplatz in der Bogenwerkstatt",
+      "status": "active",
+      "relevance": "",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "currentLocation": "Zur Grünen Sehne · Gwynthor-Stadt",
+      "origin": "",
+      "plotNode": "",
+      "profileLink": "",
+      "playerOwner": "",
+      "bio": "Mared Glynnaer gehört zur Familie und ist in den Szenen des Betriebs anzutreffen.",
+      "aliases": [],
+      "archived": false,
+      "createdAt": "2026-12-08T12:00:00.000Z",
+      "updatedAt": "2026-12-08T12:00:00.000Z",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-glynnaer/mared-glynnaer-v1.webp",
+      "emotes": [],
+      "emotesOverride": false,
+      "imageSetSchemaVersion": 0,
+      "imageSets": [],
+      "activeImageSetId": "",
+      "imageSetsOverride": false,
+      "inventory": null,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Mared Glynnaer",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Mared Glynnaer"
+          },
+          {
+            "label": "Geburtsjahr",
+            "value": "1724"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Lehrplatz in der Bogenwerkstatt"
+          },
+          {
+            "label": "Ort",
+            "value": "Zur Grünen Sehne · Gwynthor-Stadt"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-glynnaer/mared-glynnaer-v1.webp",
+          "biographyTitle": "Lehrplatz in der Bogenwerkstatt",
+          "biographyText": "Mared Glynnaer gehört zur Familie und ist in den Szenen des Betriebs anzutreffen.",
+          "documentsTitle": "Familie und Ort",
+          "documents": [
+            {
+              "title": "Haus Glynnaer",
+              "text": "Eintrag im Stammbaum.",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-glynnaer&mode=view&person=mared-glynnaer"
+            },
+            {
+              "title": "Zur Grünen Sehne",
+              "text": "Ort im Almanach.",
+              "link": "./AleriaAlmanach.html?entry=glynnaer-gruene-sehne"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--haus-glynnaer--mared-glynnaer"
+      },
+      "genealogy": {
+        "worldPersonId": "person--haus-glynnaer--mared-glynnaer",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1724",
+        "death": "",
+        "houseId": "house-glynnaer",
+        "houseName": "Haus Glynnaer",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-glynnaer",
+            "personId": "mared-glynnaer",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-08T12:00:00.000Z",
+            "lastSyncedAt": "2026-12-08T12:00:00.000Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-glynnaer&mode=view&person=mared-glynnaer",
+            "fingerprint": "{\"name\":\"Mared Glynnaer\",\"title\":\"\",\"birth\":\"1724\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-glynnaer\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-glynnaer/mared-glynnaer-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"cadwyn-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--cadwyn-glynnaer\",\"name\":\"Cadwyn Glynnaer\"},{\"personId\":\"partner-cadwyn-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--partner-cadwyn-glynnaer\",\"name\":\"Unbekannte Ehepartnerin\"}],\"partners\":[],\"children\":[]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "cadwyn-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--cadwyn-glynnaer",
+              "name": "Cadwyn Glynnaer"
+            },
+            {
+              "personId": "partner-cadwyn-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--partner-cadwyn-glynnaer",
+              "name": "Unbekannte Ehepartnerin"
+            }
+          ],
+          "partners": [],
+          "children": []
+        }
+      },
+      "id": "person--haus-glynnaer--mared-glynnaer",
+      "age": 16,
+      "localRecord": {
+        "recordId": "character--person--haus-glynnaer--mared-glynnaer",
+        "path": "records/familien/haus-glynnaer/mared-glynnaer--person--haus-glynnaer--mared-glynnaer/character.json",
+        "schemaVersion": 1,
+        "contentHash": "ed3c607a69ea49c5681299256dbc4d9ec8d3c4caf8c1a1095ab903ebd0bb9dc1",
+        "firestoreDocumentIds": [
+          "person--haus-glynnaer--mared-glynnaer"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-glynnaer",
+            "label": "Haus Glynnaer"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-glynnaer",
+              "familyTitle": "Haus Glynnaer",
+              "personId": "mared-glynnaer",
+              "worldPersonId": "person--haus-glynnaer--mared-glynnaer",
+              "houseId": "house-glynnaer",
+              "houseName": "Haus Glynnaer",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "",
+              "fingerprint": "{\"name\":\"Mared Glynnaer\",\"title\":\"\",\"birth\":\"1724\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-glynnaer\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-glynnaer/mared-glynnaer-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"cadwyn-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--cadwyn-glynnaer\",\"name\":\"Cadwyn Glynnaer\"},{\"personId\":\"partner-cadwyn-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--partner-cadwyn-glynnaer\",\"name\":\"Unbekannte Ehepartnerin\"}],\"partners\":[],\"children\":[]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-handwerksfamilien"
+      }
+    },
+    {
+      "name": "Branocs Ehepartnerin",
+      "title": "Auftragsbuch und Ladendienst",
+      "fraktion": "",
+      "role": "Auftragsbuch und Ladendienst",
+      "status": "active",
+      "relevance": "",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "currentLocation": "Zur Grünen Sehne · Gwynthor-Stadt",
+      "origin": "",
+      "plotNode": "",
+      "profileLink": "",
+      "playerOwner": "",
+      "bio": "Branocs Ehepartnerin gehört zur Familie und ist in den Szenen des Betriebs anzutreffen.",
+      "aliases": [],
+      "archived": false,
+      "createdAt": "2026-12-08T12:00:00.000Z",
+      "updatedAt": "2026-12-08T12:00:00.000Z",
+      "portrait": null,
+      "emotes": [],
+      "emotesOverride": false,
+      "imageSetSchemaVersion": 0,
+      "imageSets": [],
+      "activeImageSetId": "",
+      "imageSetsOverride": false,
+      "inventory": null,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Branocs Ehepartnerin",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Branocs Ehepartnerin"
+          },
+          {
+            "label": "Geburtsjahr",
+            "value": "1687"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Auftragsbuch und Ladendienst"
+          },
+          {
+            "label": "Ort",
+            "value": "Zur Grünen Sehne · Gwynthor-Stadt"
+          }
+        ],
+        "biography": {
+          "biographyTitle": "Auftragsbuch und Ladendienst",
+          "biographyText": "Branocs Ehepartnerin gehört zur Familie und ist in den Szenen des Betriebs anzutreffen.",
+          "documentsTitle": "Familie und Ort",
+          "documents": [
+            {
+              "title": "Haus Glynnaer",
+              "text": "Eintrag im Stammbaum.",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-glynnaer&mode=view&person=partner-branoc-glynnaer"
+            },
+            {
+              "title": "Zur Grünen Sehne",
+              "text": "Ort im Almanach.",
+              "link": "./AleriaAlmanach.html?entry=glynnaer-gruene-sehne"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--haus-glynnaer--partner-branoc-glynnaer"
+      },
+      "genealogy": {
+        "worldPersonId": "person--haus-glynnaer--partner-branoc-glynnaer",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1687",
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "married",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-glynnaer",
+            "personId": "partner-branoc-glynnaer",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-08T12:00:00.000Z",
+            "lastSyncedAt": "2026-12-08T12:00:00.000Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-glynnaer&mode=view&person=partner-branoc-glynnaer",
+            "fingerprint": "{\"name\":\"Unbekannte Ehepartnerin\",\"title\":\"\",\"birth\":\"1687\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"\",\"portrait\":\"\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"branoc-glynnaer\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--branoc-glynnaer\",\"name\":\"Branoc Glynnaer\"}],\"children\":[{\"personId\":\"goron-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--goron-glynnaer\",\"name\":\"Goron Glynnaer\"},{\"personId\":\"gwalwen-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--gwalwen-glynnaer\",\"name\":\"Gwalwen Glynnaer\"},{\"personId\":\"ynyran-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--ynyran-glynnaer\",\"name\":\"Ynyran Glynnaer\"}]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [],
+          "partners": [
+            {
+              "personId": "branoc-glynnaer",
+              "type": "marriage",
+              "status": "active",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--branoc-glynnaer",
+              "name": "Branoc Glynnaer"
+            }
+          ],
+          "children": [
+            {
+              "personId": "goron-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--goron-glynnaer",
+              "name": "Goron Glynnaer"
+            },
+            {
+              "personId": "gwalwen-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--gwalwen-glynnaer",
+              "name": "Gwalwen Glynnaer"
+            },
+            {
+              "personId": "ynyran-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--ynyran-glynnaer",
+              "name": "Ynyran Glynnaer"
+            }
+          ]
+        }
+      },
+      "id": "person--haus-glynnaer--partner-branoc-glynnaer",
+      "age": 53,
+      "localRecord": {
+        "recordId": "character--person--haus-glynnaer--partner-branoc-glynnaer",
+        "path": "records/familien/haus-glynnaer/branocs-ehepartnerin--person--haus-glynnaer--partner-branoc-glynnaer/character.json",
+        "schemaVersion": 1,
+        "contentHash": "83aea9764634f6a16c72ee133ba5e84f424abc16b4f9f519872d5670584a1274",
+        "firestoreDocumentIds": [
+          "person--haus-glynnaer--partner-branoc-glynnaer"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-glynnaer",
+            "label": "Haus Glynnaer"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-glynnaer",
+              "familyTitle": "Haus Glynnaer",
+              "personId": "partner-branoc-glynnaer",
+              "worldPersonId": "person--haus-glynnaer--partner-branoc-glynnaer",
+              "houseId": "",
+              "houseName": "",
+              "familyRole": "married",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "",
+              "fingerprint": "{\"name\":\"Unbekannte Ehepartnerin\",\"title\":\"\",\"birth\":\"1687\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"\",\"portrait\":\"\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"branoc-glynnaer\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--branoc-glynnaer\",\"name\":\"Branoc Glynnaer\"}],\"children\":[{\"personId\":\"goron-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--goron-glynnaer\",\"name\":\"Goron Glynnaer\"},{\"personId\":\"gwalwen-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--gwalwen-glynnaer\",\"name\":\"Gwalwen Glynnaer\"},{\"personId\":\"ynyran-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--ynyran-glynnaer\",\"name\":\"Ynyran Glynnaer\"}]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-handwerksfamilien"
+      }
+    },
+    {
+      "name": "Cadwyns Ehepartnerin",
+      "title": "Kontor und Kasse",
+      "fraktion": "",
+      "role": "Kontor und Kasse",
+      "status": "active",
+      "relevance": "",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "currentLocation": "Zur Grünen Sehne · Gwynthor-Stadt",
+      "origin": "",
+      "plotNode": "",
+      "profileLink": "",
+      "playerOwner": "",
+      "bio": "Cadwyns Ehepartnerin gehört zur Familie und ist in den Szenen des Betriebs anzutreffen.",
+      "aliases": [],
+      "archived": false,
+      "createdAt": "2026-12-08T12:00:00.000Z",
+      "updatedAt": "2026-12-08T12:00:00.000Z",
+      "portrait": null,
+      "emotes": [],
+      "emotesOverride": false,
+      "imageSetSchemaVersion": 0,
+      "imageSets": [],
+      "activeImageSetId": "",
+      "imageSetsOverride": false,
+      "inventory": null,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Cadwyns Ehepartnerin",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Cadwyns Ehepartnerin"
+          },
+          {
+            "label": "Geburtsjahr",
+            "value": "1683"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Kontor und Kasse"
+          },
+          {
+            "label": "Ort",
+            "value": "Zur Grünen Sehne · Gwynthor-Stadt"
+          }
+        ],
+        "biography": {
+          "biographyTitle": "Kontor und Kasse",
+          "biographyText": "Cadwyns Ehepartnerin gehört zur Familie und ist in den Szenen des Betriebs anzutreffen.",
+          "documentsTitle": "Familie und Ort",
+          "documents": [
+            {
+              "title": "Haus Glynnaer",
+              "text": "Eintrag im Stammbaum.",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-glynnaer&mode=view&person=partner-cadwyn-glynnaer"
+            },
+            {
+              "title": "Zur Grünen Sehne",
+              "text": "Ort im Almanach.",
+              "link": "./AleriaAlmanach.html?entry=glynnaer-gruene-sehne"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--haus-glynnaer--partner-cadwyn-glynnaer"
+      },
+      "genealogy": {
+        "worldPersonId": "person--haus-glynnaer--partner-cadwyn-glynnaer",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1683",
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "married",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-glynnaer",
+            "personId": "partner-cadwyn-glynnaer",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-08T12:00:00.000Z",
+            "lastSyncedAt": "2026-12-08T12:00:00.000Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-glynnaer&mode=view&person=partner-cadwyn-glynnaer",
+            "fingerprint": "{\"name\":\"Unbekannte Ehepartnerin\",\"title\":\"\",\"birth\":\"1683\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"\",\"portrait\":\"\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"cadwyn-glynnaer\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--cadwyn-glynnaer\",\"name\":\"Cadwyn Glynnaer\"}],\"children\":[{\"personId\":\"eirwen-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--eirwen-glynnaer\",\"name\":\"Eirwen Glynnaer\"},{\"personId\":\"roswen-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--roswen-glynnaer\",\"name\":\"Roswen Glynnaer\"},{\"personId\":\"bedwyr-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--bedwyr-glynnaer\",\"name\":\"Bedwyr Glynnaer\"},{\"personId\":\"rhydan-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--rhydan-glynnaer\",\"name\":\"Rhydan Glynnaer\"},{\"personId\":\"mared-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--mared-glynnaer\",\"name\":\"Mared Glynnaer\"}]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [],
+          "partners": [
+            {
+              "personId": "cadwyn-glynnaer",
+              "type": "marriage",
+              "status": "active",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--cadwyn-glynnaer",
+              "name": "Cadwyn Glynnaer"
+            }
+          ],
+          "children": [
+            {
+              "personId": "eirwen-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--eirwen-glynnaer",
+              "name": "Eirwen Glynnaer"
+            },
+            {
+              "personId": "roswen-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--roswen-glynnaer",
+              "name": "Roswen Glynnaer"
+            },
+            {
+              "personId": "bedwyr-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--bedwyr-glynnaer",
+              "name": "Bedwyr Glynnaer"
+            },
+            {
+              "personId": "rhydan-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--rhydan-glynnaer",
+              "name": "Rhydan Glynnaer"
+            },
+            {
+              "personId": "mared-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--mared-glynnaer",
+              "name": "Mared Glynnaer"
+            }
+          ]
+        }
+      },
+      "id": "person--haus-glynnaer--partner-cadwyn-glynnaer",
+      "age": 57,
+      "localRecord": {
+        "recordId": "character--person--haus-glynnaer--partner-cadwyn-glynnaer",
+        "path": "records/familien/haus-glynnaer/cadwyns-ehepartnerin--person--haus-glynnaer--partner-cadwyn-glynnaer/character.json",
+        "schemaVersion": 1,
+        "contentHash": "d8a626412bc9ed0978d8d5180001ce36243400b0da39f80f2e07785d8e9eea9d",
+        "firestoreDocumentIds": [
+          "person--haus-glynnaer--partner-cadwyn-glynnaer"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-glynnaer",
+            "label": "Haus Glynnaer"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-glynnaer",
+              "familyTitle": "Haus Glynnaer",
+              "personId": "partner-cadwyn-glynnaer",
+              "worldPersonId": "person--haus-glynnaer--partner-cadwyn-glynnaer",
+              "houseId": "",
+              "houseName": "",
+              "familyRole": "married",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "",
+              "fingerprint": "{\"name\":\"Unbekannte Ehepartnerin\",\"title\":\"\",\"birth\":\"1683\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"\",\"portrait\":\"\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"cadwyn-glynnaer\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--cadwyn-glynnaer\",\"name\":\"Cadwyn Glynnaer\"}],\"children\":[{\"personId\":\"eirwen-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--eirwen-glynnaer\",\"name\":\"Eirwen Glynnaer\"},{\"personId\":\"roswen-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--roswen-glynnaer\",\"name\":\"Roswen Glynnaer\"},{\"personId\":\"bedwyr-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--bedwyr-glynnaer\",\"name\":\"Bedwyr Glynnaer\"},{\"personId\":\"rhydan-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--rhydan-glynnaer\",\"name\":\"Rhydan Glynnaer\"},{\"personId\":\"mared-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--mared-glynnaer\",\"name\":\"Mared Glynnaer\"}]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-handwerksfamilien"
+      }
+    },
+    {
+      "name": "Elidyrs Ehepartnerin",
+      "title": "Nähstube und Auftragsannahme",
+      "fraktion": "",
+      "role": "Nähstube und Auftragsannahme",
+      "status": "active",
+      "relevance": "",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "currentLocation": "Bunte Stube · Gwynthor-Stadt",
+      "origin": "",
+      "plotNode": "",
+      "profileLink": "",
+      "playerOwner": "",
+      "bio": "Elidyrs Ehepartnerin gehört zur Familie und ist in den Szenen des Betriebs anzutreffen.",
+      "aliases": [],
+      "archived": false,
+      "createdAt": "2026-12-08T12:00:00.000Z",
+      "updatedAt": "2026-12-08T12:00:00.000Z",
+      "portrait": null,
+      "emotes": [],
+      "emotesOverride": false,
+      "imageSetSchemaVersion": 0,
+      "imageSets": [],
+      "activeImageSetId": "",
+      "imageSetsOverride": false,
+      "inventory": null,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Elidyrs Ehepartnerin",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Elidyrs Ehepartnerin"
+          },
+          {
+            "label": "Geburtsjahr",
+            "value": "1697"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Nähstube und Auftragsannahme"
+          },
+          {
+            "label": "Ort",
+            "value": "Bunte Stube · Gwynthor-Stadt"
+          }
+        ],
+        "biography": {
+          "biographyTitle": "Nähstube und Auftragsannahme",
+          "biographyText": "Elidyrs Ehepartnerin gehört zur Familie und ist in den Szenen des Betriebs anzutreffen.",
+          "documentsTitle": "Familie und Ort",
+          "documents": [
+            {
+              "title": "Haus Llethwyn",
+              "text": "Eintrag im Stammbaum.",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view&person=partner-elidyr-llethwyn"
+            },
+            {
+              "title": "Bunte Stube",
+              "text": "Ort im Almanach.",
+              "link": "./AleriaAlmanach.html?entry=llethwyn-bunte-stube"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--haus-llethwyn--partner-elidyr-llethwyn"
+      },
+      "genealogy": {
+        "worldPersonId": "person--haus-llethwyn--partner-elidyr-llethwyn",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1697",
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "married",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-llethwyn",
+            "personId": "partner-elidyr-llethwyn",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-08T12:00:00.000Z",
+            "lastSyncedAt": "2026-12-08T12:00:00.000Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view&person=partner-elidyr-llethwyn",
+            "fingerprint": "{\"name\":\"Unbekannte Partnerin\",\"title\":\"\",\"birth\":\"1697\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"\",\"portrait\":\"\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"elidyr-llethwyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--elidyr-llethwyn\",\"name\":\"Elidyr Llethwyn\"}],\"children\":[{\"personId\":\"nia-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--nia-llethwyn\",\"name\":\"Nia Llethwyn\"},{\"personId\":\"teleri-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--teleri-llethwyn\",\"name\":\"Teleri Llethwyn\"}]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [],
+          "partners": [
+            {
+              "personId": "elidyr-llethwyn",
+              "type": "marriage",
+              "status": "active",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-llethwyn--elidyr-llethwyn",
+              "name": "Elidyr Llethwyn"
+            }
+          ],
+          "children": [
+            {
+              "personId": "nia-llethwyn",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-llethwyn--nia-llethwyn",
+              "name": "Nia Llethwyn"
+            },
+            {
+              "personId": "teleri-llethwyn",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-llethwyn--teleri-llethwyn",
+              "name": "Teleri Llethwyn"
+            }
+          ]
+        }
+      },
+      "id": "person--haus-llethwyn--partner-elidyr-llethwyn",
+      "age": 43,
+      "localRecord": {
+        "recordId": "character--person--haus-llethwyn--partner-elidyr-llethwyn",
+        "path": "records/familien/haus-llethwyn/elidyrs-ehepartnerin--person--haus-llethwyn--partner-elidyr-llethwyn/character.json",
+        "schemaVersion": 1,
+        "contentHash": "d02bf4f09dd148c7ac4d067d1fea064ff78ff48f3de4f1e4da70cac1e94cbb9f",
+        "firestoreDocumentIds": [
+          "person--haus-llethwyn--partner-elidyr-llethwyn"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-llethwyn",
+            "label": "Haus Llethwyn"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-llethwyn",
+              "familyTitle": "Haus Llethwyn",
+              "personId": "partner-elidyr-llethwyn",
+              "worldPersonId": "person--haus-llethwyn--partner-elidyr-llethwyn",
+              "houseId": "",
+              "houseName": "",
+              "familyRole": "married",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "",
+              "fingerprint": "{\"name\":\"Unbekannte Partnerin\",\"title\":\"\",\"birth\":\"1697\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"\",\"portrait\":\"\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"elidyr-llethwyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--elidyr-llethwyn\",\"name\":\"Elidyr Llethwyn\"}],\"children\":[{\"personId\":\"nia-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--nia-llethwyn\",\"name\":\"Nia Llethwyn\"},{\"personId\":\"teleri-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--teleri-llethwyn\",\"name\":\"Teleri Llethwyn\"}]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-handwerksfamilien"
+      }
+    },
+    {
+      "name": "Rheon Glynnaer",
+      "title": "Leitung von Jagdhaus und Falkenhof",
+      "fraktion": "Haus Glynnaer",
+      "role": "Leitung von Jagdhaus und Falkenhof",
+      "status": "active",
+      "relevance": "",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "currentLocation": "Jagdhaus am Stillen Horst · Bannkreis Gwynthor",
+      "origin": "",
+      "plotNode": "",
+      "profileLink": "",
+      "playerOwner": "",
+      "bio": "Rheon betreut das Jagdhaus und den Falkenhof am Stillen Horst. Er kennt die Wege am Revier und empfängt die Besucher des Hauses.",
+      "aliases": [],
+      "archived": false,
+      "createdAt": "2026-12-08T12:00:00.000Z",
+      "updatedAt": "2026-12-08T12:00:00.000Z",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-glynnaer/rheon-glynnaer-v1.webp",
+      "emotes": [],
+      "emotesOverride": false,
+      "imageSetSchemaVersion": 0,
+      "imageSets": [],
+      "activeImageSetId": "",
+      "imageSetsOverride": false,
+      "inventory": null,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Rheon Glynnaer",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Rheon Glynnaer"
+          },
+          {
+            "label": "Geburtsjahr",
+            "value": "1698"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Leitung von Jagdhaus und Falkenhof"
+          },
+          {
+            "label": "Ort",
+            "value": "Jagdhaus am Stillen Horst · Bannkreis Gwynthor"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-glynnaer/rheon-glynnaer-v1.webp",
+          "biographyTitle": "Leitung von Jagdhaus und Falkenhof",
+          "biographyText": "Rheon betreut das Jagdhaus und den Falkenhof am Stillen Horst. Er kennt die Wege am Revier und empfängt die Besucher des Hauses.",
+          "documentsTitle": "Familie und Ort",
+          "documents": [
+            {
+              "title": "Haus Glynnaer",
+              "text": "Eintrag im Stammbaum.",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-glynnaer&mode=view&person=rheon-glynnaer"
+            },
+            {
+              "title": "Jagdhaus am Stillen Horst",
+              "text": "Ort im Almanach.",
+              "link": "./AleriaAlmanach.html?entry=glynnaer-jagdhaus-stiller-horst"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--haus-glynnaer--rheon-glynnaer"
+      },
+      "genealogy": {
+        "worldPersonId": "person--haus-glynnaer--rheon-glynnaer",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1698",
+        "death": "",
+        "houseId": "house-glynnaer",
+        "houseName": "Haus Glynnaer",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-glynnaer",
+            "personId": "rheon-glynnaer",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-08T12:00:00.000Z",
+            "lastSyncedAt": "2026-12-08T12:00:00.000Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-glynnaer&mode=view&person=rheon-glynnaer",
+            "fingerprint": "{\"name\":\"Rheon Glynnaer\",\"title\":\"\",\"birth\":\"1698\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-glynnaer\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-glynnaer/rheon-glynnaer-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"ceredan-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--ceredan-glynnaer\",\"name\":\"Ceredan Glynnaer\"},{\"personId\":\"partner-ceredan-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--partner-ceredan-glynnaer\",\"name\":\"Unbekannte Ehepartnerin\"}],\"partners\":[{\"personId\":\"partner-rheon-glynnaer\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--partner-rheon-glynnaer\",\"name\":\"Unbekannte Ehepartnerin\"}],\"children\":[{\"personId\":\"menna-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--menna-glynnaer\",\"name\":\"Menna Glynnaer\"}]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "ceredan-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--ceredan-glynnaer",
+              "name": "Ceredan Glynnaer"
+            },
+            {
+              "personId": "partner-ceredan-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--partner-ceredan-glynnaer",
+              "name": "Unbekannte Ehepartnerin"
+            }
+          ],
+          "partners": [
+            {
+              "personId": "partner-rheon-glynnaer",
+              "type": "marriage",
+              "status": "active",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--partner-rheon-glynnaer",
+              "name": "Unbekannte Ehepartnerin"
+            }
+          ],
+          "children": [
+            {
+              "personId": "menna-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--menna-glynnaer",
+              "name": "Menna Glynnaer"
+            }
+          ]
+        }
+      },
+      "id": "person--haus-glynnaer--rheon-glynnaer",
+      "age": 42,
+      "localRecord": {
+        "recordId": "character--person--haus-glynnaer--rheon-glynnaer",
+        "path": "records/familien/haus-glynnaer/rheon-glynnaer--person--haus-glynnaer--rheon-glynnaer/character.json",
+        "schemaVersion": 1,
+        "contentHash": "d688f51cb373961eaea3ea3a7f46b9c644f478ee48f2094d9a9920dc6339c1c5",
+        "firestoreDocumentIds": [
+          "person--haus-glynnaer--rheon-glynnaer"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-glynnaer",
+            "label": "Haus Glynnaer"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-glynnaer",
+              "familyTitle": "Haus Glynnaer",
+              "personId": "rheon-glynnaer",
+              "worldPersonId": "person--haus-glynnaer--rheon-glynnaer",
+              "houseId": "house-glynnaer",
+              "houseName": "Haus Glynnaer",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "",
+              "fingerprint": "{\"name\":\"Rheon Glynnaer\",\"title\":\"\",\"birth\":\"1698\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-glynnaer\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-glynnaer/rheon-glynnaer-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"ceredan-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--ceredan-glynnaer\",\"name\":\"Ceredan Glynnaer\"},{\"personId\":\"partner-ceredan-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--partner-ceredan-glynnaer\",\"name\":\"Unbekannte Ehepartnerin\"}],\"partners\":[{\"personId\":\"partner-rheon-glynnaer\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--partner-rheon-glynnaer\",\"name\":\"Unbekannte Ehepartnerin\"}],\"children\":[{\"personId\":\"menna-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--menna-glynnaer\",\"name\":\"Menna Glynnaer\"}]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-handwerksfamilien"
+      }
+    },
+    {
+      "name": "Rhydan Glynnaer",
+      "title": "Lager und Lieferhof",
+      "fraktion": "Haus Glynnaer",
+      "role": "Lager und Lieferhof",
+      "status": "active",
+      "relevance": "",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "currentLocation": "Zur Grünen Sehne · Gwynthor-Stadt",
+      "origin": "",
+      "plotNode": "",
+      "profileLink": "",
+      "playerOwner": "",
+      "bio": "Rhydan Glynnaer gehört zur Familie und ist in den Szenen des Betriebs anzutreffen.",
+      "aliases": [],
+      "archived": false,
+      "createdAt": "2026-12-08T12:00:00.000Z",
+      "updatedAt": "2026-12-08T12:00:00.000Z",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-glynnaer/rhydan-glynnaer-v1.webp",
+      "emotes": [],
+      "emotesOverride": false,
+      "imageSetSchemaVersion": 0,
+      "imageSets": [],
+      "activeImageSetId": "",
+      "imageSetsOverride": false,
+      "inventory": null,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Rhydan Glynnaer",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Rhydan Glynnaer"
+          },
+          {
+            "label": "Geburtsjahr",
+            "value": "1719"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Lager und Lieferhof"
+          },
+          {
+            "label": "Ort",
+            "value": "Zur Grünen Sehne · Gwynthor-Stadt"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-glynnaer/rhydan-glynnaer-v1.webp",
+          "biographyTitle": "Lager und Lieferhof",
+          "biographyText": "Rhydan Glynnaer gehört zur Familie und ist in den Szenen des Betriebs anzutreffen.",
+          "documentsTitle": "Familie und Ort",
+          "documents": [
+            {
+              "title": "Haus Glynnaer",
+              "text": "Eintrag im Stammbaum.",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-glynnaer&mode=view&person=rhydan-glynnaer"
+            },
+            {
+              "title": "Zur Grünen Sehne",
+              "text": "Ort im Almanach.",
+              "link": "./AleriaAlmanach.html?entry=glynnaer-gruene-sehne"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--haus-glynnaer--rhydan-glynnaer"
+      },
+      "genealogy": {
+        "worldPersonId": "person--haus-glynnaer--rhydan-glynnaer",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1719",
+        "death": "",
+        "houseId": "house-glynnaer",
+        "houseName": "Haus Glynnaer",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-glynnaer",
+            "personId": "rhydan-glynnaer",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-08T12:00:00.000Z",
+            "lastSyncedAt": "2026-12-08T12:00:00.000Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-glynnaer&mode=view&person=rhydan-glynnaer",
+            "fingerprint": "{\"name\":\"Rhydan Glynnaer\",\"title\":\"\",\"birth\":\"1719\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-glynnaer\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-glynnaer/rhydan-glynnaer-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"cadwyn-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--cadwyn-glynnaer\",\"name\":\"Cadwyn Glynnaer\"},{\"personId\":\"partner-cadwyn-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--partner-cadwyn-glynnaer\",\"name\":\"Unbekannte Ehepartnerin\"}],\"partners\":[],\"children\":[]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "cadwyn-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--cadwyn-glynnaer",
+              "name": "Cadwyn Glynnaer"
+            },
+            {
+              "personId": "partner-cadwyn-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--partner-cadwyn-glynnaer",
+              "name": "Unbekannte Ehepartnerin"
+            }
+          ],
+          "partners": [],
+          "children": []
+        }
+      },
+      "id": "person--haus-glynnaer--rhydan-glynnaer",
+      "age": 21,
+      "localRecord": {
+        "recordId": "character--person--haus-glynnaer--rhydan-glynnaer",
+        "path": "records/familien/haus-glynnaer/rhydan-glynnaer--person--haus-glynnaer--rhydan-glynnaer/character.json",
+        "schemaVersion": 1,
+        "contentHash": "8807b31cd1965c8fc502e8aaafa6d4cff8610a24f12f7f2edd682147b8b6e177",
+        "firestoreDocumentIds": [
+          "person--haus-glynnaer--rhydan-glynnaer"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-glynnaer",
+            "label": "Haus Glynnaer"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-glynnaer",
+              "familyTitle": "Haus Glynnaer",
+              "personId": "rhydan-glynnaer",
+              "worldPersonId": "person--haus-glynnaer--rhydan-glynnaer",
+              "houseId": "house-glynnaer",
+              "houseName": "Haus Glynnaer",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "",
+              "fingerprint": "{\"name\":\"Rhydan Glynnaer\",\"title\":\"\",\"birth\":\"1719\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-glynnaer\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-glynnaer/rhydan-glynnaer-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"cadwyn-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--cadwyn-glynnaer\",\"name\":\"Cadwyn Glynnaer\"},{\"personId\":\"partner-cadwyn-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--partner-cadwyn-glynnaer\",\"name\":\"Unbekannte Ehepartnerin\"}],\"partners\":[],\"children\":[]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-handwerksfamilien"
+      }
+    },
+    {
+      "name": "Seren Llethwyn",
+      "title": "Bardin und Schauspielerin",
+      "fraktion": "Haus Llethwyn",
+      "role": "Bardin und Schauspielerin",
+      "status": "active",
+      "relevance": "",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "currentLocation": "Zu den Drei Saiten · Gwynthor-Stadt",
+      "origin": "",
+      "plotNode": "",
+      "profileLink": "",
+      "playerOwner": "",
+      "bio": "Seren tritt mit Liedern und auf der Bühne auf. In der Anspielstube der Drei Saiten probt sie Stücke und bringt Erfahrungen aus dem Künstlerzweig der Llethwyn ein.",
+      "aliases": [],
+      "archived": false,
+      "createdAt": "2026-12-08T12:00:00.000Z",
+      "updatedAt": "2026-12-08T12:00:00.000Z",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/seren-llethwyn-v1.webp",
+      "emotes": [],
+      "emotesOverride": false,
+      "imageSetSchemaVersion": 0,
+      "imageSets": [],
+      "activeImageSetId": "",
+      "imageSetsOverride": false,
+      "inventory": null,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Seren Llethwyn",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Seren Llethwyn"
+          },
+          {
+            "label": "Geburtsjahr",
+            "value": "1686"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Bardin und Schauspielerin"
+          },
+          {
+            "label": "Ort",
+            "value": "Zu den Drei Saiten · Gwynthor-Stadt"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/seren-llethwyn-v1.webp",
+          "biographyTitle": "Bardin und Schauspielerin",
+          "biographyText": "Seren tritt mit Liedern und auf der Bühne auf. In der Anspielstube der Drei Saiten probt sie Stücke und bringt Erfahrungen aus dem Künstlerzweig der Llethwyn ein.",
+          "documentsTitle": "Familie und Ort",
+          "documents": [
+            {
+              "title": "Haus Llethwyn",
+              "text": "Eintrag im Stammbaum.",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view&person=seren-llethwyn"
+            },
+            {
+              "title": "Zu den Drei Saiten",
+              "text": "Ort im Almanach.",
+              "link": "./AleriaAlmanach.html?entry=llethwyn-drei-saiten"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--haus-llethwyn--seren-llethwyn"
+      },
+      "genealogy": {
+        "worldPersonId": "person--haus-llethwyn--seren-llethwyn",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1686",
+        "death": "",
+        "houseId": "house-llethwyn",
+        "houseName": "Haus Llethwyn",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-llethwyn",
+            "personId": "seren-llethwyn",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-08T12:00:00.000Z",
+            "lastSyncedAt": "2026-12-08T12:00:00.000Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view&person=seren-llethwyn",
+            "fingerprint": "{\"name\":\"Seren Llethwyn\",\"title\":\"\",\"birth\":\"1686\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-llethwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-llethwyn/seren-llethwyn-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"iorwerin-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--iorwerin-llethwyn\",\"name\":\"Iorwerin Llethwyn\"},{\"personId\":\"partner-iorwerin-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-iorwerin-llethwyn\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-seren-llethwyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-seren-llethwyn\",\"name\":\"Unbekannter Partner\"}],\"children\":[{\"personId\":\"tegwen-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--tegwen-llethwyn\",\"name\":\"Tegwen Llethwyn\"},{\"personId\":\"aled-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--aled-llethwyn\",\"name\":\"Aled Llethwyn\"},{\"personId\":\"cynan-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--cynan-llethwyn\",\"name\":\"Cynan Llethwyn\"}]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "iorwerin-llethwyn",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-llethwyn--iorwerin-llethwyn",
+              "name": "Iorwerin Llethwyn"
+            },
+            {
+              "personId": "partner-iorwerin-llethwyn",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-llethwyn--partner-iorwerin-llethwyn",
+              "name": "Unbekannte Partnerin"
+            }
+          ],
+          "partners": [
+            {
+              "personId": "partner-seren-llethwyn",
+              "type": "marriage",
+              "status": "active",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-llethwyn--partner-seren-llethwyn",
+              "name": "Unbekannter Partner"
+            }
+          ],
+          "children": [
+            {
+              "personId": "tegwen-llethwyn",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-llethwyn--tegwen-llethwyn",
+              "name": "Tegwen Llethwyn"
+            },
+            {
+              "personId": "aled-llethwyn",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-llethwyn--aled-llethwyn",
+              "name": "Aled Llethwyn"
+            },
+            {
+              "personId": "cynan-llethwyn",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-llethwyn--cynan-llethwyn",
+              "name": "Cynan Llethwyn"
+            }
+          ]
+        }
+      },
+      "id": "person--haus-llethwyn--seren-llethwyn",
+      "age": 54,
+      "localRecord": {
+        "recordId": "character--person--haus-llethwyn--seren-llethwyn",
+        "path": "records/familien/haus-llethwyn/seren-llethwyn--person--haus-llethwyn--seren-llethwyn/character.json",
+        "schemaVersion": 1,
+        "contentHash": "c05dcca7509255493cab10e2bb86ac9fd2024b49d0cdfa412b14849852e5865d",
+        "firestoreDocumentIds": [
+          "person--haus-llethwyn--seren-llethwyn"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-llethwyn",
+            "label": "Haus Llethwyn"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-llethwyn",
+              "familyTitle": "Haus Llethwyn",
+              "personId": "seren-llethwyn",
+              "worldPersonId": "person--haus-llethwyn--seren-llethwyn",
+              "houseId": "house-llethwyn",
+              "houseName": "Haus Llethwyn",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "",
+              "fingerprint": "{\"name\":\"Seren Llethwyn\",\"title\":\"\",\"birth\":\"1686\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-llethwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-llethwyn/seren-llethwyn-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"iorwerin-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--iorwerin-llethwyn\",\"name\":\"Iorwerin Llethwyn\"},{\"personId\":\"partner-iorwerin-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-iorwerin-llethwyn\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-seren-llethwyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-seren-llethwyn\",\"name\":\"Unbekannter Partner\"}],\"children\":[{\"personId\":\"tegwen-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--tegwen-llethwyn\",\"name\":\"Tegwen Llethwyn\"},{\"personId\":\"aled-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--aled-llethwyn\",\"name\":\"Aled Llethwyn\"},{\"personId\":\"cynan-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--cynan-llethwyn\",\"name\":\"Cynan Llethwyn\"}]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-handwerksfamilien"
+      }
+    },
+    {
+      "name": "Tegwen Llethwyn",
+      "title": "Lyrik und Vortrag",
+      "fraktion": "Haus Llethwyn",
+      "role": "Lyrik und Vortrag",
+      "status": "active",
+      "relevance": "",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "currentLocation": "Zu den Drei Saiten · Gwynthor-Stadt",
+      "origin": "",
+      "plotNode": "",
+      "profileLink": "",
+      "playerOwner": "",
+      "bio": "Tegwen schreibt lyrische Texte und arbeitet an deren Vortrag. Gelegentlich probt sie mit Seren in der Anspielstube ihres Onkels Anarawd.",
+      "aliases": [],
+      "archived": false,
+      "createdAt": "2026-12-08T12:00:00.000Z",
+      "updatedAt": "2026-12-08T12:00:00.000Z",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/tegwen-llethwyn-v1.webp",
+      "emotes": [],
+      "emotesOverride": false,
+      "imageSetSchemaVersion": 0,
+      "imageSets": [],
+      "activeImageSetId": "",
+      "imageSetsOverride": false,
+      "inventory": null,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Tegwen Llethwyn",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Tegwen Llethwyn"
+          },
+          {
+            "label": "Geburtsjahr",
+            "value": "1713"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Lyrik und Vortrag"
+          },
+          {
+            "label": "Ort",
+            "value": "Zu den Drei Saiten · Gwynthor-Stadt"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/tegwen-llethwyn-v1.webp",
+          "biographyTitle": "Lyrik und Vortrag",
+          "biographyText": "Tegwen schreibt lyrische Texte und arbeitet an deren Vortrag. Gelegentlich probt sie mit Seren in der Anspielstube ihres Onkels Anarawd.",
+          "documentsTitle": "Familie und Ort",
+          "documents": [
+            {
+              "title": "Haus Llethwyn",
+              "text": "Eintrag im Stammbaum.",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view&person=tegwen-llethwyn"
+            },
+            {
+              "title": "Zu den Drei Saiten",
+              "text": "Ort im Almanach.",
+              "link": "./AleriaAlmanach.html?entry=llethwyn-drei-saiten"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--haus-llethwyn--tegwen-llethwyn"
+      },
+      "genealogy": {
+        "worldPersonId": "person--haus-llethwyn--tegwen-llethwyn",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1713",
+        "death": "",
+        "houseId": "house-llethwyn",
+        "houseName": "Haus Llethwyn",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-llethwyn",
+            "personId": "tegwen-llethwyn",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-08T12:00:00.000Z",
+            "lastSyncedAt": "2026-12-08T12:00:00.000Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view&person=tegwen-llethwyn",
+            "fingerprint": "{\"name\":\"Tegwen Llethwyn\",\"title\":\"\",\"birth\":\"1713\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-llethwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-llethwyn/tegwen-llethwyn-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"seren-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--seren-llethwyn\",\"name\":\"Seren Llethwyn\"},{\"personId\":\"partner-seren-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-seren-llethwyn\",\"name\":\"Unbekannter Partner\"}],\"partners\":[{\"personId\":\"partner-tegwen-llethwyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-tegwen-llethwyn\",\"name\":\"Unbekannter Partner\"}],\"children\":[]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "seren-llethwyn",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-llethwyn--seren-llethwyn",
+              "name": "Seren Llethwyn"
+            },
+            {
+              "personId": "partner-seren-llethwyn",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-llethwyn--partner-seren-llethwyn",
+              "name": "Unbekannter Partner"
+            }
+          ],
+          "partners": [
+            {
+              "personId": "partner-tegwen-llethwyn",
+              "type": "marriage",
+              "status": "active",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-llethwyn--partner-tegwen-llethwyn",
+              "name": "Unbekannter Partner"
+            }
+          ],
+          "children": []
+        }
+      },
+      "id": "person--haus-llethwyn--tegwen-llethwyn",
+      "age": 27,
+      "localRecord": {
+        "recordId": "character--person--haus-llethwyn--tegwen-llethwyn",
+        "path": "records/familien/haus-llethwyn/tegwen-llethwyn--person--haus-llethwyn--tegwen-llethwyn/character.json",
+        "schemaVersion": 1,
+        "contentHash": "9c6e5a9785dbacd473310f26cc1998e034ee7fe00e2725ec6627d34634b3b7a4",
+        "firestoreDocumentIds": [
+          "person--haus-llethwyn--tegwen-llethwyn"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-llethwyn",
+            "label": "Haus Llethwyn"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-llethwyn",
+              "familyTitle": "Haus Llethwyn",
+              "personId": "tegwen-llethwyn",
+              "worldPersonId": "person--haus-llethwyn--tegwen-llethwyn",
+              "houseId": "house-llethwyn",
+              "houseName": "Haus Llethwyn",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "",
+              "fingerprint": "{\"name\":\"Tegwen Llethwyn\",\"title\":\"\",\"birth\":\"1713\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-llethwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-llethwyn/tegwen-llethwyn-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"seren-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--seren-llethwyn\",\"name\":\"Seren Llethwyn\"},{\"personId\":\"partner-seren-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-seren-llethwyn\",\"name\":\"Unbekannter Partner\"}],\"partners\":[{\"personId\":\"partner-tegwen-llethwyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-tegwen-llethwyn\",\"name\":\"Unbekannter Partner\"}],\"children\":[]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-handwerksfamilien"
+      }
+    },
+    {
+      "name": "Ynyran Glynnaer",
+      "title": "Lehrplatz in der Pfeilwerkstatt",
+      "fraktion": "Haus Glynnaer",
+      "role": "Lehrplatz in der Pfeilwerkstatt",
+      "status": "active",
+      "relevance": "",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "currentLocation": "Zur Grünen Sehne · Gwynthor-Stadt",
+      "origin": "",
+      "plotNode": "",
+      "profileLink": "",
+      "playerOwner": "",
+      "bio": "Ynyran Glynnaer gehört zur Familie und ist in den Szenen des Betriebs anzutreffen.",
+      "aliases": [],
+      "archived": false,
+      "createdAt": "2026-12-08T12:00:00.000Z",
+      "updatedAt": "2026-12-08T12:00:00.000Z",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-glynnaer/ynyran-glynnaer-v1.webp",
+      "emotes": [],
+      "emotesOverride": false,
+      "imageSetSchemaVersion": 0,
+      "imageSets": [],
+      "activeImageSetId": "",
+      "imageSetsOverride": false,
+      "inventory": null,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Ynyran Glynnaer",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Ynyran Glynnaer"
+          },
+          {
+            "label": "Geburtsjahr",
+            "value": "1723"
+          },
+          {
+            "label": "Tätigkeit",
+            "value": "Lehrplatz in der Pfeilwerkstatt"
+          },
+          {
+            "label": "Ort",
+            "value": "Zur Grünen Sehne · Gwynthor-Stadt"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-glynnaer/ynyran-glynnaer-v1.webp",
+          "biographyTitle": "Lehrplatz in der Pfeilwerkstatt",
+          "biographyText": "Ynyran Glynnaer gehört zur Familie und ist in den Szenen des Betriebs anzutreffen.",
+          "documentsTitle": "Familie und Ort",
+          "documents": [
+            {
+              "title": "Haus Glynnaer",
+              "text": "Eintrag im Stammbaum.",
+              "link": "../Stammbäume/Stammbaum.html?family=haus-glynnaer&mode=view&person=ynyran-glynnaer"
+            },
+            {
+              "title": "Zur Grünen Sehne",
+              "text": "Ort im Almanach.",
+              "link": "./AleriaAlmanach.html?entry=glynnaer-gruene-sehne"
+            }
+          ]
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--haus-glynnaer--ynyran-glynnaer"
+      },
+      "genealogy": {
+        "worldPersonId": "person--haus-glynnaer--ynyran-glynnaer",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1723",
+        "death": "",
+        "houseId": "house-glynnaer",
+        "houseName": "Haus Glynnaer",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-glynnaer",
+            "personId": "ynyran-glynnaer",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-08T12:00:00.000Z",
+            "lastSyncedAt": "2026-12-08T12:00:00.000Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-glynnaer&mode=view&person=ynyran-glynnaer",
+            "fingerprint": "{\"name\":\"Ynyran Glynnaer\",\"title\":\"\",\"birth\":\"1723\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-glynnaer\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-glynnaer/ynyran-glynnaer-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"branoc-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--branoc-glynnaer\",\"name\":\"Branoc Glynnaer\"},{\"personId\":\"partner-branoc-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--partner-branoc-glynnaer\",\"name\":\"Unbekannte Ehepartnerin\"}],\"partners\":[],\"children\":[]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "branoc-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--branoc-glynnaer",
+              "name": "Branoc Glynnaer"
+            },
+            {
+              "personId": "partner-branoc-glynnaer",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-glynnaer--partner-branoc-glynnaer",
+              "name": "Unbekannte Ehepartnerin"
+            }
+          ],
+          "partners": [],
+          "children": []
+        }
+      },
+      "id": "person--haus-glynnaer--ynyran-glynnaer",
+      "age": 17,
+      "localRecord": {
+        "recordId": "character--person--haus-glynnaer--ynyran-glynnaer",
+        "path": "records/familien/haus-glynnaer/ynyran-glynnaer--person--haus-glynnaer--ynyran-glynnaer/character.json",
+        "schemaVersion": 1,
+        "contentHash": "db9d715af3b26b4d51de3b51507be72368d103477d797bef1f563e6757c87832",
+        "firestoreDocumentIds": [
+          "person--haus-glynnaer--ynyran-glynnaer"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-glynnaer",
+            "label": "Haus Glynnaer"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-glynnaer",
+              "familyTitle": "Haus Glynnaer",
+              "personId": "ynyran-glynnaer",
+              "worldPersonId": "person--haus-glynnaer--ynyran-glynnaer",
+              "houseId": "house-glynnaer",
+              "houseName": "Haus Glynnaer",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "",
+              "fingerprint": "{\"name\":\"Ynyran Glynnaer\",\"title\":\"\",\"birth\":\"1723\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-glynnaer\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-glynnaer/ynyran-glynnaer-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"branoc-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--branoc-glynnaer\",\"name\":\"Branoc Glynnaer\"},{\"personId\":\"partner-branoc-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--partner-branoc-glynnaer\",\"name\":\"Unbekannte Ehepartnerin\"}],\"partners\":[],\"children\":[]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-handwerksfamilien"
+      }
     }
   ],
   "charTabs": {
@@ -368595,7 +372439,28 @@
         "person--haus-selfaen--eurig-selfaen",
         "person--haus-selfaen--eirfyd-selfaen",
         "person--haus-selfaen--morys-selfaen",
-        "person--celtigerns-wacht--gwenydd-anghof"
+        "person--celtigerns-wacht--gwenydd-anghof",
+        "person--haus-llethwyn--anarawd-llethwyn",
+        "person--haus-glynnaer--bedwyr-glynnaer",
+        "person--haus-glynnaer--branoc-glynnaer",
+        "person--haus-glynnaer--cadwyn-glynnaer",
+        "person--haus-glynnaer--eirwen-glynnaer",
+        "person--haus-glynnaer--elgan-glynnaer",
+        "person--haus-llethwyn--elidyr-llethwyn",
+        "person--haus-glynnaer--goron-glynnaer",
+        "person--haus-glynnaer--gwennan-glynnaer",
+        "person--haus-llethwyn--ioan-llethwyn",
+        "person--haus-llethwyn--lleucu-llethwyn",
+        "person--haus-llethwyn--madryn-llethwyn",
+        "person--haus-glynnaer--mared-glynnaer",
+        "person--haus-glynnaer--partner-branoc-glynnaer",
+        "person--haus-glynnaer--partner-cadwyn-glynnaer",
+        "person--haus-llethwyn--partner-elidyr-llethwyn",
+        "person--haus-glynnaer--rheon-glynnaer",
+        "person--haus-glynnaer--rhydan-glynnaer",
+        "person--haus-llethwyn--seren-llethwyn",
+        "person--haus-llethwyn--tegwen-llethwyn",
+        "person--haus-glynnaer--ynyran-glynnaer"
       ],
       "Dun Athar": [
         "2bCru7S3YGrzjFnYpnN9",

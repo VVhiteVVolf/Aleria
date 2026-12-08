@@ -965,6 +965,27 @@
     "Charakter Archiv Exporte/Gwynthor Unterwelt/neria-veyr.json",
     "Charakter Archiv Exporte/Gwynthor Unterwelt/runa-vell.json",
     "Charakter Archiv Exporte/Gwynthor Unterwelt/sveja-lind.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/anarawd-llethwyn.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/bedwyr-glynnaer.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/branoc-glynnaer.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/cadwyn-glynnaer.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/eirwen-glynnaer.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/elgan-glynnaer.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/elidyr-llethwyn.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/goron-glynnaer.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/gwennan-glynnaer.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/ioan-llethwyn.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/lleucu-llethwyn.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/madryn-llethwyn.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/mared-glynnaer.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/partner-branoc-glynnaer.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/partner-cadwyn-glynnaer.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/partner-elidyr-llethwyn.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/rheon-glynnaer.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/rhydan-glynnaer.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/seren-llethwyn.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/tegwen-llethwyn.json",
+    "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/ynyran-glynnaer.json",
     "Charakter Archiv Exporte/Gwynthorer Landfamilien/helfaen/cadwgan-helfaen.json",
     "Charakter Archiv Exporte/Gwynthorer Landfamilien/helfaen/cerys-helfaen.json",
     "Charakter Archiv Exporte/Gwynthorer Landfamilien/helfaen/dilys-spouse-helfaen.json",
@@ -1360,8 +1381,8 @@
     "Charakter Archiv Exporte/zitteraale-schlickzahn-2026-10-21.json",
     "Charakter Archiv Exporte/zitteraale-schwarzer-zitteraal-2026-10-21.json"
   ],
-  "sourceExportedAt": "2026-12-05T00:00:00Z",
-  "count": 927,
+  "sourceExportedAt": "2026-12-08T12:00:00.000Z",
+  "count": 948,
   "records": [
     {
       "recordId": "character--kCmUm4WvMZDYetqrSWQ0",
@@ -55467,6 +55488,1266 @@
           }
         }
       }
+    },
+    {
+      "recordId": "character--person--haus-llethwyn--anarawd-llethwyn",
+      "name": "Anarawd Llethwyn",
+      "aliases": [],
+      "worldPersonId": "person--haus-llethwyn--anarawd-llethwyn",
+      "firestoreDocumentId": "person--haus-llethwyn--anarawd-llethwyn",
+      "firestoreDocumentIds": [
+        "person--haus-llethwyn--anarawd-llethwyn"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-llethwyn",
+        "label": "Haus Llethwyn"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-llethwyn/anarawd-llethwyn--person--haus-llethwyn--anarawd-llethwyn/character.json",
+      "contentHash": "c18922e981972e9d7ce911b95ef3ad60ff4353c2e262c3248e29cb62ff9dd82d",
+      "directory": {
+        "sourceHash": "c18922e981972e9d7ce911b95ef3ad60ff4353c2e262c3248e29cb62ff9dd82d",
+        "fields": {
+          "name": "Anarawd Llethwyn",
+          "title": "Inhaber der Drei Saiten",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/anarawd-llethwyn-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Llethwyn",
+          "role": "Inhaber der Drei Saiten",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zu den Drei Saiten · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-08T12:00:00.000Z",
+          "updatedAt": "2026-12-08T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-llethwyn--anarawd-llethwyn"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-llethwyn--anarawd-llethwyn",
+            "houseId": "house-llethwyn",
+            "houseName": "Haus Llethwyn",
+            "birth": "1685",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-llethwyn",
+                "personId": "anarawd-llethwyn"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-llethwyn--anarawd-llethwyn"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-glynnaer--bedwyr-glynnaer",
+      "name": "Bedwyr Glynnaer",
+      "aliases": [],
+      "worldPersonId": "person--haus-glynnaer--bedwyr-glynnaer",
+      "firestoreDocumentId": "person--haus-glynnaer--bedwyr-glynnaer",
+      "firestoreDocumentIds": [
+        "person--haus-glynnaer--bedwyr-glynnaer"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-glynnaer",
+        "label": "Haus Glynnaer"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-glynnaer/bedwyr-glynnaer--person--haus-glynnaer--bedwyr-glynnaer/character.json",
+      "contentHash": "915e249131bf7355a2f488b3bcbc919b8afd95cc108fa324f602d0ab89374390",
+      "directory": {
+        "sourceHash": "915e249131bf7355a2f488b3bcbc919b8afd95cc108fa324f602d0ab89374390",
+        "fields": {
+          "name": "Bedwyr Glynnaer",
+          "title": "Bogengeselle",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-glynnaer/bedwyr-glynnaer-v3.webp",
+          "aliases": [],
+          "fraktion": "Haus Glynnaer",
+          "role": "Bogengeselle",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zur Grünen Sehne · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-08T12:00:00.000Z",
+          "updatedAt": "2026-12-08T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-glynnaer--bedwyr-glynnaer"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-glynnaer--bedwyr-glynnaer",
+            "houseId": "house-glynnaer",
+            "houseName": "Haus Glynnaer",
+            "birth": "1716",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-glynnaer",
+                "personId": "bedwyr-glynnaer"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-glynnaer--bedwyr-glynnaer"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-glynnaer--branoc-glynnaer",
+      "name": "Branoc Glynnaer",
+      "aliases": [],
+      "worldPersonId": "person--haus-glynnaer--branoc-glynnaer",
+      "firestoreDocumentId": "person--haus-glynnaer--branoc-glynnaer",
+      "firestoreDocumentIds": [
+        "person--haus-glynnaer--branoc-glynnaer"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-glynnaer",
+        "label": "Haus Glynnaer"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-glynnaer/branoc-glynnaer--person--haus-glynnaer--branoc-glynnaer/character.json",
+      "contentHash": "790ca9552ff1c0c9bf4730d8e2de29bb7a93a9e04c7ad15587d58ee302dc366c",
+      "directory": {
+        "sourceHash": "790ca9552ff1c0c9bf4730d8e2de29bb7a93a9e04c7ad15587d58ee302dc366c",
+        "fields": {
+          "name": "Branoc Glynnaer",
+          "title": "Leitung der Pfeilwerkstatt",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-glynnaer/branoc-glynnaer-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Glynnaer",
+          "role": "Leitung der Pfeilwerkstatt",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zur Grünen Sehne · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-08T12:00:00.000Z",
+          "updatedAt": "2026-12-08T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-glynnaer--branoc-glynnaer"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-glynnaer--branoc-glynnaer",
+            "houseId": "house-glynnaer",
+            "houseName": "Haus Glynnaer",
+            "birth": "1687",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-glynnaer",
+                "personId": "branoc-glynnaer"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-glynnaer--branoc-glynnaer"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-glynnaer--cadwyn-glynnaer",
+      "name": "Cadwyn Glynnaer",
+      "aliases": [],
+      "worldPersonId": "person--haus-glynnaer--cadwyn-glynnaer",
+      "firestoreDocumentId": "person--haus-glynnaer--cadwyn-glynnaer",
+      "firestoreDocumentIds": [
+        "person--haus-glynnaer--cadwyn-glynnaer"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-glynnaer",
+        "label": "Haus Glynnaer"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-glynnaer/cadwyn-glynnaer--person--haus-glynnaer--cadwyn-glynnaer/character.json",
+      "contentHash": "83c25dbd03026e731eebfbe18e458b1288619f08ccd09d92f984dee053ecbcad",
+      "directory": {
+        "sourceHash": "83c25dbd03026e731eebfbe18e458b1288619f08ccd09d92f984dee053ecbcad",
+        "fields": {
+          "name": "Cadwyn Glynnaer",
+          "title": "Inhaber der Grünen Sehne",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-glynnaer/cadwyn-glynnaer-v2.webp",
+          "aliases": [],
+          "fraktion": "Haus Glynnaer",
+          "role": "Inhaber der Grünen Sehne",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zur Grünen Sehne · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-08T12:00:00.000Z",
+          "updatedAt": "2026-12-08T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-glynnaer--cadwyn-glynnaer"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-glynnaer--cadwyn-glynnaer",
+            "houseId": "house-glynnaer",
+            "houseName": "Haus Glynnaer",
+            "birth": "1684",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-glynnaer",
+                "personId": "cadwyn-glynnaer"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-glynnaer--cadwyn-glynnaer"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-glynnaer--eirwen-glynnaer",
+      "name": "Eirwen Glynnaer",
+      "aliases": [],
+      "worldPersonId": "person--haus-glynnaer--eirwen-glynnaer",
+      "firestoreDocumentId": "person--haus-glynnaer--eirwen-glynnaer",
+      "firestoreDocumentIds": [
+        "person--haus-glynnaer--eirwen-glynnaer"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-glynnaer",
+        "label": "Haus Glynnaer"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-glynnaer/eirwen-glynnaer--person--haus-glynnaer--eirwen-glynnaer/character.json",
+      "contentHash": "fbd52e2a169df1e2adb848d830fb37956d3368da7afca0cc41664f072ff11ac7",
+      "directory": {
+        "sourceHash": "fbd52e2a169df1e2adb848d830fb37956d3368da7afca0cc41664f072ff11ac7",
+        "fields": {
+          "name": "Eirwen Glynnaer",
+          "title": "Leitung der Ladentheke",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-glynnaer/eirwen-glynnaer-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Glynnaer",
+          "role": "Leitung der Ladentheke",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zur Grünen Sehne · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-08T12:00:00.000Z",
+          "updatedAt": "2026-12-08T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-glynnaer--eirwen-glynnaer"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-glynnaer--eirwen-glynnaer",
+            "houseId": "house-glynnaer",
+            "houseName": "Haus Glynnaer",
+            "birth": "1711",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-glynnaer",
+                "personId": "eirwen-glynnaer"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-glynnaer--eirwen-glynnaer"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-glynnaer--elgan-glynnaer",
+      "name": "Elgan Glynnaer",
+      "aliases": [],
+      "worldPersonId": "person--haus-glynnaer--elgan-glynnaer",
+      "firestoreDocumentId": "person--haus-glynnaer--elgan-glynnaer",
+      "firestoreDocumentIds": [
+        "person--haus-glynnaer--elgan-glynnaer"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-glynnaer",
+        "label": "Haus Glynnaer"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-glynnaer/elgan-glynnaer--person--haus-glynnaer--elgan-glynnaer/character.json",
+      "contentHash": "3752c2f492f2e174f901967466f76f00fb18a9d6dc3364cc519f8e421ac7c4f1",
+      "directory": {
+        "sourceHash": "3752c2f492f2e174f901967466f76f00fb18a9d6dc3364cc519f8e421ac7c4f1",
+        "fields": {
+          "name": "Elgan Glynnaer",
+          "title": "Leitung des Holzhofs",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-glynnaer/elgan-glynnaer-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Glynnaer",
+          "role": "Leitung des Holzhofs",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Holzhof am Eschenrain · Bannkreis Gwynthor",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-08T12:00:00.000Z",
+          "updatedAt": "2026-12-08T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-glynnaer--elgan-glynnaer"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-glynnaer--elgan-glynnaer",
+            "houseId": "house-glynnaer",
+            "houseName": "Haus Glynnaer",
+            "birth": "1693",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-glynnaer",
+                "personId": "elgan-glynnaer"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-glynnaer--elgan-glynnaer"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-llethwyn--elidyr-llethwyn",
+      "name": "Elidyr Llethwyn",
+      "aliases": [],
+      "worldPersonId": "person--haus-llethwyn--elidyr-llethwyn",
+      "firestoreDocumentId": "person--haus-llethwyn--elidyr-llethwyn",
+      "firestoreDocumentIds": [
+        "person--haus-llethwyn--elidyr-llethwyn"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-llethwyn",
+        "label": "Haus Llethwyn"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-llethwyn/elidyr-llethwyn--person--haus-llethwyn--elidyr-llethwyn/character.json",
+      "contentHash": "d5af033c958bedcb6b34fac04f5942fc73005020833e943b83b6acb222f2823a",
+      "directory": {
+        "sourceHash": "d5af033c958bedcb6b34fac04f5942fc73005020833e943b83b6acb222f2823a",
+        "fields": {
+          "name": "Elidyr Llethwyn",
+          "title": "Inhaber der Bunten Stube",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/elidyr-llethwyn-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Llethwyn",
+          "role": "Inhaber der Bunten Stube",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Bunte Stube · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-08T12:00:00.000Z",
+          "updatedAt": "2026-12-08T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-llethwyn--elidyr-llethwyn"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-llethwyn--elidyr-llethwyn",
+            "houseId": "house-llethwyn",
+            "houseName": "Haus Llethwyn",
+            "birth": "1698",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-llethwyn",
+                "personId": "elidyr-llethwyn"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-llethwyn--elidyr-llethwyn"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-glynnaer--goron-glynnaer",
+      "name": "Goron Glynnaer",
+      "aliases": [],
+      "worldPersonId": "person--haus-glynnaer--goron-glynnaer",
+      "firestoreDocumentId": "person--haus-glynnaer--goron-glynnaer",
+      "firestoreDocumentIds": [
+        "person--haus-glynnaer--goron-glynnaer"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-glynnaer",
+        "label": "Haus Glynnaer"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-glynnaer/goron-glynnaer--person--haus-glynnaer--goron-glynnaer/character.json",
+      "contentHash": "fdf2789357b5893b4b8722a0f126fc983a66124b2fd7757802d00c17f33ffc26",
+      "directory": {
+        "sourceHash": "fdf2789357b5893b4b8722a0f126fc983a66124b2fd7757802d00c17f33ffc26",
+        "fields": {
+          "name": "Goron Glynnaer",
+          "title": "Pfeilgeselle und Ausgabe",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-glynnaer/goron-glynnaer-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Glynnaer",
+          "role": "Pfeilgeselle und Ausgabe",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zur Grünen Sehne · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-08T12:00:00.000Z",
+          "updatedAt": "2026-12-08T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-glynnaer--goron-glynnaer"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-glynnaer--goron-glynnaer",
+            "houseId": "house-glynnaer",
+            "houseName": "Haus Glynnaer",
+            "birth": "1714",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-glynnaer",
+                "personId": "goron-glynnaer"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-glynnaer--goron-glynnaer"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-glynnaer--gwennan-glynnaer",
+      "name": "Gwennan Glynnaer",
+      "aliases": [],
+      "worldPersonId": "person--haus-glynnaer--gwennan-glynnaer",
+      "firestoreDocumentId": "person--haus-glynnaer--gwennan-glynnaer",
+      "firestoreDocumentIds": [
+        "person--haus-glynnaer--gwennan-glynnaer"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-glynnaer",
+        "label": "Haus Glynnaer"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-glynnaer/gwennan-glynnaer--person--haus-glynnaer--gwennan-glynnaer/character.json",
+      "contentHash": "9dea0ebfdc9ce7deb2bb21f8455d1257c12a614104f441604e3909067a8a37ef",
+      "directory": {
+        "sourceHash": "9dea0ebfdc9ce7deb2bb21f8455d1257c12a614104f441604e3909067a8a37ef",
+        "fields": {
+          "name": "Gwennan Glynnaer",
+          "title": "Lagerbuch und Ausgabe",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-glynnaer/gwennan-glynnaer-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Glynnaer",
+          "role": "Lagerbuch und Ausgabe",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Holzhof am Eschenrain · Bannkreis Gwynthor",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-08T12:00:00.000Z",
+          "updatedAt": "2026-12-08T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-glynnaer--gwennan-glynnaer"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-glynnaer--gwennan-glynnaer",
+            "houseId": "house-glynnaer",
+            "houseName": "Haus Glynnaer",
+            "birth": "1722",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-glynnaer",
+                "personId": "gwennan-glynnaer"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-glynnaer--gwennan-glynnaer"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-llethwyn--ioan-llethwyn",
+      "name": "Ioan Llethwyn",
+      "aliases": [],
+      "worldPersonId": "person--haus-llethwyn--ioan-llethwyn",
+      "firestoreDocumentId": "person--haus-llethwyn--ioan-llethwyn",
+      "firestoreDocumentIds": [
+        "person--haus-llethwyn--ioan-llethwyn"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-llethwyn",
+        "label": "Haus Llethwyn"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-llethwyn/ioan-llethwyn--person--haus-llethwyn--ioan-llethwyn/character.json",
+      "contentHash": "f840f3a6ddb8cf0df4dc66763181b0602ae3714abe76c07be29e0d7d02ec0c4b",
+      "directory": {
+        "sourceHash": "f840f3a6ddb8cf0df4dc66763181b0602ae3714abe76c07be29e0d7d02ec0c4b",
+        "fields": {
+          "name": "Ioan Llethwyn",
+          "title": "Lehrling im Instrumentenbau",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/ioan-llethwyn-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Llethwyn",
+          "role": "Lehrling im Instrumentenbau",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zu den Drei Saiten · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-08T12:00:00.000Z",
+          "updatedAt": "2026-12-08T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-llethwyn--ioan-llethwyn"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-llethwyn--ioan-llethwyn",
+            "houseId": "house-llethwyn",
+            "houseName": "Haus Llethwyn",
+            "birth": "1720",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-llethwyn",
+                "personId": "ioan-llethwyn"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-llethwyn--ioan-llethwyn"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-llethwyn--lleucu-llethwyn",
+      "name": "Lleucu Llethwyn",
+      "aliases": [],
+      "worldPersonId": "person--haus-llethwyn--lleucu-llethwyn",
+      "firestoreDocumentId": "person--haus-llethwyn--lleucu-llethwyn",
+      "firestoreDocumentIds": [
+        "person--haus-llethwyn--lleucu-llethwyn"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-llethwyn",
+        "label": "Haus Llethwyn"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-llethwyn/lleucu-llethwyn--person--haus-llethwyn--lleucu-llethwyn/character.json",
+      "contentHash": "c09923e08c356e6873134517819849b79dc0a3cf64b0e7610b71e9743fb314c1",
+      "directory": {
+        "sourceHash": "c09923e08c356e6873134517819849b79dc0a3cf64b0e7610b71e9743fb314c1",
+        "fields": {
+          "name": "Lleucu Llethwyn",
+          "title": "Werkstattleitung und Auftragsabnahme",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/lleucu-llethwyn-v3.webp",
+          "aliases": [],
+          "fraktion": "Haus Llethwyn",
+          "role": "Werkstattleitung und Auftragsabnahme",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zu den Drei Saiten · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-08T12:00:00.000Z",
+          "updatedAt": "2026-12-08T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-llethwyn--lleucu-llethwyn"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-llethwyn--lleucu-llethwyn",
+            "houseId": "house-llethwyn",
+            "houseName": "Haus Llethwyn",
+            "birth": "1712",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-llethwyn",
+                "personId": "lleucu-llethwyn"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-llethwyn--lleucu-llethwyn"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-llethwyn--madryn-llethwyn",
+      "name": "Madryn Llethwyn",
+      "aliases": [],
+      "worldPersonId": "person--haus-llethwyn--madryn-llethwyn",
+      "firestoreDocumentId": "person--haus-llethwyn--madryn-llethwyn",
+      "firestoreDocumentIds": [
+        "person--haus-llethwyn--madryn-llethwyn"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-llethwyn",
+        "label": "Haus Llethwyn"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-llethwyn/madryn-llethwyn--person--haus-llethwyn--madryn-llethwyn/character.json",
+      "contentHash": "672db24eba70c9448262845400f6667317c79b3647e941a5a3a6bc6964bf5d62",
+      "directory": {
+        "sourceHash": "672db24eba70c9448262845400f6667317c79b3647e941a5a3a6bc6964bf5d62",
+        "fields": {
+          "name": "Madryn Llethwyn",
+          "title": "Auftragsbuch",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/madryn-llethwyn-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Llethwyn",
+          "role": "Auftragsbuch",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zu den Drei Saiten · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-08T12:00:00.000Z",
+          "updatedAt": "2026-12-08T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-llethwyn--madryn-llethwyn"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-llethwyn--madryn-llethwyn",
+            "houseId": "house-llethwyn",
+            "houseName": "Haus Llethwyn",
+            "birth": "1714",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-llethwyn",
+                "personId": "madryn-llethwyn"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-llethwyn--madryn-llethwyn"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-glynnaer--mared-glynnaer",
+      "name": "Mared Glynnaer",
+      "aliases": [],
+      "worldPersonId": "person--haus-glynnaer--mared-glynnaer",
+      "firestoreDocumentId": "person--haus-glynnaer--mared-glynnaer",
+      "firestoreDocumentIds": [
+        "person--haus-glynnaer--mared-glynnaer"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-glynnaer",
+        "label": "Haus Glynnaer"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-glynnaer/mared-glynnaer--person--haus-glynnaer--mared-glynnaer/character.json",
+      "contentHash": "ed3c607a69ea49c5681299256dbc4d9ec8d3c4caf8c1a1095ab903ebd0bb9dc1",
+      "directory": {
+        "sourceHash": "ed3c607a69ea49c5681299256dbc4d9ec8d3c4caf8c1a1095ab903ebd0bb9dc1",
+        "fields": {
+          "name": "Mared Glynnaer",
+          "title": "Lehrplatz in der Bogenwerkstatt",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-glynnaer/mared-glynnaer-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Glynnaer",
+          "role": "Lehrplatz in der Bogenwerkstatt",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zur Grünen Sehne · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-08T12:00:00.000Z",
+          "updatedAt": "2026-12-08T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-glynnaer--mared-glynnaer"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-glynnaer--mared-glynnaer",
+            "houseId": "house-glynnaer",
+            "houseName": "Haus Glynnaer",
+            "birth": "1724",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-glynnaer",
+                "personId": "mared-glynnaer"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-glynnaer--mared-glynnaer"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-glynnaer--partner-branoc-glynnaer",
+      "name": "Branocs Ehepartnerin",
+      "aliases": [],
+      "worldPersonId": "person--haus-glynnaer--partner-branoc-glynnaer",
+      "firestoreDocumentId": "person--haus-glynnaer--partner-branoc-glynnaer",
+      "firestoreDocumentIds": [
+        "person--haus-glynnaer--partner-branoc-glynnaer"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-glynnaer",
+        "label": "Haus Glynnaer"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-glynnaer/branocs-ehepartnerin--person--haus-glynnaer--partner-branoc-glynnaer/character.json",
+      "contentHash": "83aea9764634f6a16c72ee133ba5e84f424abc16b4f9f519872d5670584a1274",
+      "directory": {
+        "sourceHash": "83aea9764634f6a16c72ee133ba5e84f424abc16b4f9f519872d5670584a1274",
+        "fields": {
+          "name": "Branocs Ehepartnerin",
+          "title": "Auftragsbuch und Ladendienst",
+          "portrait": null,
+          "aliases": [],
+          "fraktion": "",
+          "role": "Auftragsbuch und Ladendienst",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zur Grünen Sehne · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-08T12:00:00.000Z",
+          "updatedAt": "2026-12-08T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-glynnaer--partner-branoc-glynnaer"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-glynnaer--partner-branoc-glynnaer",
+            "houseId": "",
+            "houseName": "",
+            "birth": "1687",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-glynnaer",
+                "personId": "partner-branoc-glynnaer"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-glynnaer--partner-branoc-glynnaer"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-glynnaer--partner-cadwyn-glynnaer",
+      "name": "Cadwyns Ehepartnerin",
+      "aliases": [],
+      "worldPersonId": "person--haus-glynnaer--partner-cadwyn-glynnaer",
+      "firestoreDocumentId": "person--haus-glynnaer--partner-cadwyn-glynnaer",
+      "firestoreDocumentIds": [
+        "person--haus-glynnaer--partner-cadwyn-glynnaer"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-glynnaer",
+        "label": "Haus Glynnaer"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-glynnaer/cadwyns-ehepartnerin--person--haus-glynnaer--partner-cadwyn-glynnaer/character.json",
+      "contentHash": "d8a626412bc9ed0978d8d5180001ce36243400b0da39f80f2e07785d8e9eea9d",
+      "directory": {
+        "sourceHash": "d8a626412bc9ed0978d8d5180001ce36243400b0da39f80f2e07785d8e9eea9d",
+        "fields": {
+          "name": "Cadwyns Ehepartnerin",
+          "title": "Kontor und Kasse",
+          "portrait": null,
+          "aliases": [],
+          "fraktion": "",
+          "role": "Kontor und Kasse",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zur Grünen Sehne · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-08T12:00:00.000Z",
+          "updatedAt": "2026-12-08T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-glynnaer--partner-cadwyn-glynnaer"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-glynnaer--partner-cadwyn-glynnaer",
+            "houseId": "",
+            "houseName": "",
+            "birth": "1683",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-glynnaer",
+                "personId": "partner-cadwyn-glynnaer"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-glynnaer--partner-cadwyn-glynnaer"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-llethwyn--partner-elidyr-llethwyn",
+      "name": "Elidyrs Ehepartnerin",
+      "aliases": [],
+      "worldPersonId": "person--haus-llethwyn--partner-elidyr-llethwyn",
+      "firestoreDocumentId": "person--haus-llethwyn--partner-elidyr-llethwyn",
+      "firestoreDocumentIds": [
+        "person--haus-llethwyn--partner-elidyr-llethwyn"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-llethwyn",
+        "label": "Haus Llethwyn"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-llethwyn/elidyrs-ehepartnerin--person--haus-llethwyn--partner-elidyr-llethwyn/character.json",
+      "contentHash": "d02bf4f09dd148c7ac4d067d1fea064ff78ff48f3de4f1e4da70cac1e94cbb9f",
+      "directory": {
+        "sourceHash": "d02bf4f09dd148c7ac4d067d1fea064ff78ff48f3de4f1e4da70cac1e94cbb9f",
+        "fields": {
+          "name": "Elidyrs Ehepartnerin",
+          "title": "Nähstube und Auftragsannahme",
+          "portrait": null,
+          "aliases": [],
+          "fraktion": "",
+          "role": "Nähstube und Auftragsannahme",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Bunte Stube · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-08T12:00:00.000Z",
+          "updatedAt": "2026-12-08T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-llethwyn--partner-elidyr-llethwyn"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-llethwyn--partner-elidyr-llethwyn",
+            "houseId": "",
+            "houseName": "",
+            "birth": "1697",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-llethwyn",
+                "personId": "partner-elidyr-llethwyn"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-llethwyn--partner-elidyr-llethwyn"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-glynnaer--rheon-glynnaer",
+      "name": "Rheon Glynnaer",
+      "aliases": [],
+      "worldPersonId": "person--haus-glynnaer--rheon-glynnaer",
+      "firestoreDocumentId": "person--haus-glynnaer--rheon-glynnaer",
+      "firestoreDocumentIds": [
+        "person--haus-glynnaer--rheon-glynnaer"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-glynnaer",
+        "label": "Haus Glynnaer"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-glynnaer/rheon-glynnaer--person--haus-glynnaer--rheon-glynnaer/character.json",
+      "contentHash": "d688f51cb373961eaea3ea3a7f46b9c644f478ee48f2094d9a9920dc6339c1c5",
+      "directory": {
+        "sourceHash": "d688f51cb373961eaea3ea3a7f46b9c644f478ee48f2094d9a9920dc6339c1c5",
+        "fields": {
+          "name": "Rheon Glynnaer",
+          "title": "Leitung von Jagdhaus und Falkenhof",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-glynnaer/rheon-glynnaer-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Glynnaer",
+          "role": "Leitung von Jagdhaus und Falkenhof",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Jagdhaus am Stillen Horst · Bannkreis Gwynthor",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-08T12:00:00.000Z",
+          "updatedAt": "2026-12-08T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-glynnaer--rheon-glynnaer"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-glynnaer--rheon-glynnaer",
+            "houseId": "house-glynnaer",
+            "houseName": "Haus Glynnaer",
+            "birth": "1698",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-glynnaer",
+                "personId": "rheon-glynnaer"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-glynnaer--rheon-glynnaer"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-glynnaer--rhydan-glynnaer",
+      "name": "Rhydan Glynnaer",
+      "aliases": [],
+      "worldPersonId": "person--haus-glynnaer--rhydan-glynnaer",
+      "firestoreDocumentId": "person--haus-glynnaer--rhydan-glynnaer",
+      "firestoreDocumentIds": [
+        "person--haus-glynnaer--rhydan-glynnaer"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-glynnaer",
+        "label": "Haus Glynnaer"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-glynnaer/rhydan-glynnaer--person--haus-glynnaer--rhydan-glynnaer/character.json",
+      "contentHash": "8807b31cd1965c8fc502e8aaafa6d4cff8610a24f12f7f2edd682147b8b6e177",
+      "directory": {
+        "sourceHash": "8807b31cd1965c8fc502e8aaafa6d4cff8610a24f12f7f2edd682147b8b6e177",
+        "fields": {
+          "name": "Rhydan Glynnaer",
+          "title": "Lager und Lieferhof",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-glynnaer/rhydan-glynnaer-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Glynnaer",
+          "role": "Lager und Lieferhof",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zur Grünen Sehne · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-08T12:00:00.000Z",
+          "updatedAt": "2026-12-08T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-glynnaer--rhydan-glynnaer"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-glynnaer--rhydan-glynnaer",
+            "houseId": "house-glynnaer",
+            "houseName": "Haus Glynnaer",
+            "birth": "1719",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-glynnaer",
+                "personId": "rhydan-glynnaer"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-glynnaer--rhydan-glynnaer"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-llethwyn--seren-llethwyn",
+      "name": "Seren Llethwyn",
+      "aliases": [],
+      "worldPersonId": "person--haus-llethwyn--seren-llethwyn",
+      "firestoreDocumentId": "person--haus-llethwyn--seren-llethwyn",
+      "firestoreDocumentIds": [
+        "person--haus-llethwyn--seren-llethwyn"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-llethwyn",
+        "label": "Haus Llethwyn"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-llethwyn/seren-llethwyn--person--haus-llethwyn--seren-llethwyn/character.json",
+      "contentHash": "c05dcca7509255493cab10e2bb86ac9fd2024b49d0cdfa412b14849852e5865d",
+      "directory": {
+        "sourceHash": "c05dcca7509255493cab10e2bb86ac9fd2024b49d0cdfa412b14849852e5865d",
+        "fields": {
+          "name": "Seren Llethwyn",
+          "title": "Bardin und Schauspielerin",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/seren-llethwyn-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Llethwyn",
+          "role": "Bardin und Schauspielerin",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zu den Drei Saiten · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-08T12:00:00.000Z",
+          "updatedAt": "2026-12-08T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-llethwyn--seren-llethwyn"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-llethwyn--seren-llethwyn",
+            "houseId": "house-llethwyn",
+            "houseName": "Haus Llethwyn",
+            "birth": "1686",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-llethwyn",
+                "personId": "seren-llethwyn"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-llethwyn--seren-llethwyn"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-llethwyn--tegwen-llethwyn",
+      "name": "Tegwen Llethwyn",
+      "aliases": [],
+      "worldPersonId": "person--haus-llethwyn--tegwen-llethwyn",
+      "firestoreDocumentId": "person--haus-llethwyn--tegwen-llethwyn",
+      "firestoreDocumentIds": [
+        "person--haus-llethwyn--tegwen-llethwyn"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-llethwyn",
+        "label": "Haus Llethwyn"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-llethwyn/tegwen-llethwyn--person--haus-llethwyn--tegwen-llethwyn/character.json",
+      "contentHash": "9c6e5a9785dbacd473310f26cc1998e034ee7fe00e2725ec6627d34634b3b7a4",
+      "directory": {
+        "sourceHash": "9c6e5a9785dbacd473310f26cc1998e034ee7fe00e2725ec6627d34634b3b7a4",
+        "fields": {
+          "name": "Tegwen Llethwyn",
+          "title": "Lyrik und Vortrag",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/tegwen-llethwyn-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Llethwyn",
+          "role": "Lyrik und Vortrag",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zu den Drei Saiten · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-08T12:00:00.000Z",
+          "updatedAt": "2026-12-08T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-llethwyn--tegwen-llethwyn"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-llethwyn--tegwen-llethwyn",
+            "houseId": "house-llethwyn",
+            "houseName": "Haus Llethwyn",
+            "birth": "1713",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-llethwyn",
+                "personId": "tegwen-llethwyn"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-llethwyn--tegwen-llethwyn"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-glynnaer--ynyran-glynnaer",
+      "name": "Ynyran Glynnaer",
+      "aliases": [],
+      "worldPersonId": "person--haus-glynnaer--ynyran-glynnaer",
+      "firestoreDocumentId": "person--haus-glynnaer--ynyran-glynnaer",
+      "firestoreDocumentIds": [
+        "person--haus-glynnaer--ynyran-glynnaer"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-glynnaer",
+        "label": "Haus Glynnaer"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-glynnaer/ynyran-glynnaer--person--haus-glynnaer--ynyran-glynnaer/character.json",
+      "contentHash": "db9d715af3b26b4d51de3b51507be72368d103477d797bef1f563e6757c87832",
+      "directory": {
+        "sourceHash": "db9d715af3b26b4d51de3b51507be72368d103477d797bef1f563e6757c87832",
+        "fields": {
+          "name": "Ynyran Glynnaer",
+          "title": "Lehrplatz in der Pfeilwerkstatt",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-glynnaer/ynyran-glynnaer-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Glynnaer",
+          "role": "Lehrplatz in der Pfeilwerkstatt",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zur Grünen Sehne · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-08T12:00:00.000Z",
+          "updatedAt": "2026-12-08T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-glynnaer--ynyran-glynnaer"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-glynnaer--ynyran-glynnaer",
+            "houseId": "house-glynnaer",
+            "houseName": "Haus Glynnaer",
+            "birth": "1723",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-glynnaer",
+                "personId": "ynyran-glynnaer"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-glynnaer--ynyran-glynnaer"
+            ]
+          }
+        }
+      }
     }
   ],
   "directoryVersion": 1,
@@ -55938,7 +57219,28 @@
         "person--haus-selfaen--eurig-selfaen",
         "person--haus-selfaen--eirfyd-selfaen",
         "person--haus-selfaen--morys-selfaen",
-        "person--celtigerns-wacht--gwenydd-anghof"
+        "person--celtigerns-wacht--gwenydd-anghof",
+        "person--haus-llethwyn--anarawd-llethwyn",
+        "person--haus-glynnaer--bedwyr-glynnaer",
+        "person--haus-glynnaer--branoc-glynnaer",
+        "person--haus-glynnaer--cadwyn-glynnaer",
+        "person--haus-glynnaer--eirwen-glynnaer",
+        "person--haus-glynnaer--elgan-glynnaer",
+        "person--haus-llethwyn--elidyr-llethwyn",
+        "person--haus-glynnaer--goron-glynnaer",
+        "person--haus-glynnaer--gwennan-glynnaer",
+        "person--haus-llethwyn--ioan-llethwyn",
+        "person--haus-llethwyn--lleucu-llethwyn",
+        "person--haus-llethwyn--madryn-llethwyn",
+        "person--haus-glynnaer--mared-glynnaer",
+        "person--haus-glynnaer--partner-branoc-glynnaer",
+        "person--haus-glynnaer--partner-cadwyn-glynnaer",
+        "person--haus-llethwyn--partner-elidyr-llethwyn",
+        "person--haus-glynnaer--rheon-glynnaer",
+        "person--haus-glynnaer--rhydan-glynnaer",
+        "person--haus-llethwyn--seren-llethwyn",
+        "person--haus-llethwyn--tegwen-llethwyn",
+        "person--haus-glynnaer--ynyran-glynnaer"
       ],
       "Dun Athar": [
         "2bCru7S3YGrzjFnYpnN9",

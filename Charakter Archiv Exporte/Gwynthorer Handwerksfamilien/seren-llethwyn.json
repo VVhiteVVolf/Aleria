@@ -1,0 +1,165 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-08T12:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/seren-llethwyn.json",
+  "source": {
+    "familyId": "haus-llethwyn",
+    "personId": "seren-llethwyn"
+  },
+  "character": {
+    "name": "Seren Llethwyn",
+    "title": "Bardin und Schauspielerin",
+    "fraktion": "Haus Llethwyn",
+    "role": "Bardin und Schauspielerin",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Zu den Drei Saiten · Gwynthor-Stadt",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "Seren tritt mit Liedern und auf der Bühne auf. In der Anspielstube der Drei Saiten probt sie Stücke und bringt Erfahrungen aus dem Künstlerzweig der Llethwyn ein.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-08T12:00:00.000Z",
+    "updatedAt": "2026-12-08T12:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/seren-llethwyn-v1.webp",
+    "emotes": [],
+    "emotesOverride": false,
+    "imageSetSchemaVersion": 0,
+    "imageSets": [],
+    "activeImageSetId": "",
+    "imageSetsOverride": false,
+    "inventory": null,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Seren Llethwyn",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Seren Llethwyn"
+        },
+        {
+          "label": "Geburtsjahr",
+          "value": "1686"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Bardin und Schauspielerin"
+        },
+        {
+          "label": "Ort",
+          "value": "Zu den Drei Saiten · Gwynthor-Stadt"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/seren-llethwyn-v1.webp",
+        "biographyTitle": "Bardin und Schauspielerin",
+        "biographyText": "Seren tritt mit Liedern und auf der Bühne auf. In der Anspielstube der Drei Saiten probt sie Stücke und bringt Erfahrungen aus dem Künstlerzweig der Llethwyn ein.",
+        "documentsTitle": "Familie und Ort",
+        "documents": [
+          {
+            "title": "Haus Llethwyn",
+            "text": "Eintrag im Stammbaum.",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view&person=seren-llethwyn"
+          },
+          {
+            "title": "Zu den Drei Saiten",
+            "text": "Ort im Almanach.",
+            "link": "./AleriaAlmanach.html?entry=llethwyn-drei-saiten"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--haus-llethwyn--seren-llethwyn"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-llethwyn--seren-llethwyn",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1686",
+      "death": "",
+      "houseId": "house-llethwyn",
+      "houseName": "Haus Llethwyn",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-llethwyn",
+          "personId": "seren-llethwyn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-08T12:00:00.000Z",
+          "lastSyncedAt": "2026-12-08T12:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view&person=seren-llethwyn",
+          "fingerprint": "{\"name\":\"Seren Llethwyn\",\"title\":\"\",\"birth\":\"1686\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-llethwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-llethwyn/seren-llethwyn-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"iorwerin-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--iorwerin-llethwyn\",\"name\":\"Iorwerin Llethwyn\"},{\"personId\":\"partner-iorwerin-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-iorwerin-llethwyn\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-seren-llethwyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-seren-llethwyn\",\"name\":\"Unbekannter Partner\"}],\"children\":[{\"personId\":\"tegwen-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--tegwen-llethwyn\",\"name\":\"Tegwen Llethwyn\"},{\"personId\":\"aled-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--aled-llethwyn\",\"name\":\"Aled Llethwyn\"},{\"personId\":\"cynan-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--cynan-llethwyn\",\"name\":\"Cynan Llethwyn\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "iorwerin-llethwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-llethwyn--iorwerin-llethwyn",
+            "name": "Iorwerin Llethwyn"
+          },
+          {
+            "personId": "partner-iorwerin-llethwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-llethwyn--partner-iorwerin-llethwyn",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-seren-llethwyn",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-llethwyn--partner-seren-llethwyn",
+            "name": "Unbekannter Partner"
+          }
+        ],
+        "children": [
+          {
+            "personId": "tegwen-llethwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-llethwyn--tegwen-llethwyn",
+            "name": "Tegwen Llethwyn"
+          },
+          {
+            "personId": "aled-llethwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-llethwyn--aled-llethwyn",
+            "name": "Aled Llethwyn"
+          },
+          {
+            "personId": "cynan-llethwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-llethwyn--cynan-llethwyn",
+            "name": "Cynan Llethwyn"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-llethwyn--seren-llethwyn",
+    "age": 54
+  }
+}

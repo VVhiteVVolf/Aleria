@@ -1,0 +1,134 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-08T12:00:00.000Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "entry": {
+      "id": "glynnaer-jagdhaus-stiller-horst",
+      "title": "Jagdhaus am Stillen Horst",
+      "type": "Jagdstätte",
+      "subtitle": "Jagdstube und Falkenhof der Glynnaer",
+      "category": "Bannkreis Gwynthor",
+      "stamp": "GLYNNAER · BANNKREIS GWYNTHOR",
+      "symbol": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Glynnaer/glynnaer-wappen-v1.png",
+      "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/glynnaer-jagdhaus/scenes/jagdstube.webp",
+      "previewImage": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/glynnaer-jagdhaus/scenes/jagdstube.webp",
+      "schemaVersion": 1,
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [
+        "person--haus-glynnaer--rheon-glynnaer"
+      ],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Jagdstube",
+          "commentThreadKey": "glynnaer-stiller-horst-jagdstube",
+          "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/glynnaer-jagdhaus/scenes/jagdstube.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "person--haus-glynnaer--rheon-glynnaer"
+          ],
+          "sessionCastDetails": [
+            {
+              "schemaVersion": 1,
+              "id": "person--haus-glynnaer--rheon-glynnaer",
+              "role": "Leitung von Jagdhaus und Falkenhof"
+            }
+          ],
+          "sessionIntro": "<p>Die Jagdstube liegt hinter einer niedrigen Schwelle. Auf der Bank trocknen Mäntel, und über dem Tisch hängt eine schlichte Wegskizze. Rheon Glynnaer hat an einem Abzweig nahe dem Bach eine frische Markierung gesetzt.</p><p>Ein Gast fragt, warum der Waldweg dort gesperrt ist. Rheon schenkt ihm ein und fragt, von welcher Seite er gekommen ist. Am Tisch ist noch Platz für jemanden, der den Abzweig heute gesehen hat.</p><p><a href=\"../Karten/karte.html?map=cenyr-celtigerns-wacht-llamrais-ankunft-gwynthor-bannkreis&amp;pin=gwynthor-marking-073\">Ort auf der Bannkreiskarte</a> · <a href=\"./AleriaAlmanach.html?entry=glynnaer-gruene-sehne\">Zur Grünen Sehne</a> · <a href=\"../Stammbäume/Stammbaum.html?family=haus-glynnaer&amp;mode=view\">Familie Glynnaer</a></p>",
+          "sessionHint": "Nach dem gesperrten Waldweg fragen.",
+          "sessionLocation": "Jagdhaus am Stillen Horst · Jagdstube",
+          "sessionEmptyTitle": "Jagdstube",
+          "sessionEmptyText": "Der erste Beitrag eröffnet die Szene.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Falkenhof",
+          "commentThreadKey": "glynnaer-stiller-horst-falkenhof",
+          "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/glynnaer-jagdhaus/scenes/falkenhof.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "person--haus-glynnaer--rheon-glynnaer"
+          ],
+          "sessionCastDetails": [
+            {
+              "schemaVersion": 1,
+              "id": "person--haus-glynnaer--rheon-glynnaer",
+              "role": "Betreuung der Falknerei"
+            }
+          ],
+          "sessionIntro": "<p>Der Hof hinter dem Haus ist von einer niedrigen Mauer eingefasst. Unter dem Dach bleibt es still, bis ein Vogel auf seiner Sitzstange die Flügel ausbreitet. Rheon Glynnaer bittet die Ankommenden, am Tor kurz stehen zu bleiben.</p><p>Vom Hofrand aus stellt Rheon die Falknerei vor. Wer sich für die Vögel interessiert, kann fragen, wie der Alltag am Stillen Horst aussieht und welche Begegnungen sich für einen weiteren Besuch anbieten.</p><p><a href=\"../Karten/karte.html?map=cenyr-celtigerns-wacht-llamrais-ankunft-gwynthor-bannkreis&amp;pin=gwynthor-marking-073\">Ort auf der Bannkreiskarte</a> · <a href=\"./AleriaAlmanach.html?entry=glynnaer-gruene-sehne\">Zur Grünen Sehne</a> · <a href=\"../Stammbäume/Stammbaum.html?family=haus-glynnaer&amp;mode=view\">Familie Glynnaer</a></p>",
+          "sessionHint": "Rheon und die Vögel am Falkenhof kennenlernen.",
+          "sessionLocation": "Jagdhaus am Stillen Horst · Falkenhof",
+          "sessionEmptyTitle": "Falkenhof",
+          "sessionEmptyText": "Der erste Beitrag eröffnet die Szene.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Waldrand",
+          "commentThreadKey": "glynnaer-stiller-horst-waldrand",
+          "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/glynnaer-jagdhaus/scenes/waldrand.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "person--haus-glynnaer--rheon-glynnaer"
+          ],
+          "sessionCastDetails": [
+            {
+              "schemaVersion": 1,
+              "id": "person--haus-glynnaer--rheon-glynnaer",
+              "role": "Ansprechpartner am Jagdhaus"
+            }
+          ],
+          "sessionIntro": "<p>Hinter der letzten Wiesenbiegung wird der Weg schmal. An der Grenze zum Wald bieten ein flacher Stein und eine abgestellte Laterne einen weithin sichtbaren Treffpunkt. Von hier sieht man die Rauchfahne des Jagdhauses über den Bäumen.</p><p>Rheon Glynnaer hat den Waldrand für eine Verabredung am Eingang zum Revier vorgeschlagen. Wer hier angekommen ist, kann warten, nach dem Jagdhaus fragen oder Nachricht für die nächste Gruppe hinterlassen.</p><p><a href=\"../Karten/karte.html?map=cenyr-celtigerns-wacht-llamrais-ankunft-gwynthor-bannkreis&amp;pin=gwynthor-marking-073\">Ort auf der Bannkreiskarte</a> · <a href=\"./AleriaAlmanach.html?entry=glynnaer-gruene-sehne\">Zur Grünen Sehne</a> · <a href=\"../Stammbäume/Stammbaum.html?family=haus-glynnaer&amp;mode=view\">Familie Glynnaer</a></p>",
+          "sessionHint": "Eine Begegnung am Zugang zum Revier beginnen.",
+          "sessionLocation": "Jagdhaus am Stillen Horst · Waldrand",
+          "sessionEmptyTitle": "Waldrand",
+          "sessionEmptyText": "Der erste Beitrag eröffnet die Szene.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        }
+      ]
+    },
+    "section": {
+      "tab": "Völker & Kulturen",
+      "key": "Jagdhaus am Stillen Horst",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Jagdhaus am Stillen Horst"
+      ],
+      "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Glynnaer/glynnaer-wappen-v1.png"
+    }
+  }
+}

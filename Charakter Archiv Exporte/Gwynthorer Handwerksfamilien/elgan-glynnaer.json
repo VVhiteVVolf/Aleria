@@ -1,0 +1,173 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-08T12:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/elgan-glynnaer.json",
+  "source": {
+    "familyId": "haus-glynnaer",
+    "personId": "elgan-glynnaer"
+  },
+  "character": {
+    "name": "Elgan Glynnaer",
+    "title": "Leitung des Holzhofs",
+    "fraktion": "Haus Glynnaer",
+    "role": "Leitung des Holzhofs",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Holzhof am Eschenrain · Bannkreis Gwynthor",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "Elgan führt den Holzhof am Eschenrain. Er plant die Lieferungen für die Grüne Sehne und nimmt eigene Holzarbeiten an.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-08T12:00:00.000Z",
+    "updatedAt": "2026-12-08T12:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-glynnaer/elgan-glynnaer-v1.webp",
+    "emotes": [],
+    "emotesOverride": false,
+    "imageSetSchemaVersion": 0,
+    "imageSets": [],
+    "activeImageSetId": "",
+    "imageSetsOverride": false,
+    "inventory": null,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Elgan Glynnaer",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Elgan Glynnaer"
+        },
+        {
+          "label": "Geburtsjahr",
+          "value": "1693"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Leitung des Holzhofs"
+        },
+        {
+          "label": "Ort",
+          "value": "Holzhof am Eschenrain · Bannkreis Gwynthor"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-glynnaer/elgan-glynnaer-v1.webp",
+        "biographyTitle": "Leitung des Holzhofs",
+        "biographyText": "Elgan führt den Holzhof am Eschenrain. Er plant die Lieferungen für die Grüne Sehne und nimmt eigene Holzarbeiten an.",
+        "documentsTitle": "Familie und Ort",
+        "documents": [
+          {
+            "title": "Haus Glynnaer",
+            "text": "Eintrag im Stammbaum.",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-glynnaer&mode=view&person=elgan-glynnaer"
+          },
+          {
+            "title": "Holzhof am Eschenrain",
+            "text": "Ort im Almanach.",
+            "link": "./AleriaAlmanach.html?entry=glynnaer-holzhof-eschenrain"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--haus-glynnaer--elgan-glynnaer"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-glynnaer--elgan-glynnaer",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1693",
+      "death": "",
+      "houseId": "house-glynnaer",
+      "houseName": "Haus Glynnaer",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-glynnaer",
+          "personId": "elgan-glynnaer",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-08T12:00:00.000Z",
+          "lastSyncedAt": "2026-12-08T12:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-glynnaer&mode=view&person=elgan-glynnaer",
+          "fingerprint": "{\"name\":\"Elgan Glynnaer\",\"title\":\"\",\"birth\":\"1693\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-glynnaer\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-glynnaer/elgan-glynnaer-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"ceredan-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--ceredan-glynnaer\",\"name\":\"Ceredan Glynnaer\"},{\"personId\":\"partner-ceredan-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--partner-ceredan-glynnaer\",\"name\":\"Unbekannte Ehepartnerin\"}],\"partners\":[{\"personId\":\"partner-elgan-glynnaer\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--partner-elgan-glynnaer\",\"name\":\"Unbekannte Ehepartnerin\"}],\"children\":[{\"personId\":\"gwennan-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--gwennan-glynnaer\",\"name\":\"Gwennan Glynnaer\"},{\"personId\":\"myrwen-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--myrwen-glynnaer\",\"name\":\"Myrwen Glynnaer\"},{\"personId\":\"arthen-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--arthen-glynnaer\",\"name\":\"Arthen Glynnaer\"},{\"personId\":\"cynfrid-glynnaer\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-glynnaer--cynfrid-glynnaer\",\"name\":\"Cynfrid Glynnaer\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "ceredan-glynnaer",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-glynnaer--ceredan-glynnaer",
+            "name": "Ceredan Glynnaer"
+          },
+          {
+            "personId": "partner-ceredan-glynnaer",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-glynnaer--partner-ceredan-glynnaer",
+            "name": "Unbekannte Ehepartnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-elgan-glynnaer",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-glynnaer--partner-elgan-glynnaer",
+            "name": "Unbekannte Ehepartnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "gwennan-glynnaer",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-glynnaer--gwennan-glynnaer",
+            "name": "Gwennan Glynnaer"
+          },
+          {
+            "personId": "myrwen-glynnaer",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-glynnaer--myrwen-glynnaer",
+            "name": "Myrwen Glynnaer"
+          },
+          {
+            "personId": "arthen-glynnaer",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-glynnaer--arthen-glynnaer",
+            "name": "Arthen Glynnaer"
+          },
+          {
+            "personId": "cynfrid-glynnaer",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-glynnaer--cynfrid-glynnaer",
+            "name": "Cynfrid Glynnaer"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-glynnaer--elgan-glynnaer",
+    "age": 47
+  }
+}

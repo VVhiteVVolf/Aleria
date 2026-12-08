@@ -143,6 +143,9 @@ function isHouseSourceArchive(file) {
 
 export function isAuthoringArchive(file) {
   return file.startsWith('diagnostics/')
+    || file.startsWith('Stammbäume/docs/art/barbas/')
+    || file.startsWith('Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/')
+    || file.startsWith('Charakter Archiv Exporte/Module/Gwynthorer Handwerksfamilien/')
     || file === 'shared/world-directory/source-reader.mjs'
     || file === 'shared/world-directory/build-house-directories.mjs'
     || file === 'shared/world-directory/house-placement.mjs'

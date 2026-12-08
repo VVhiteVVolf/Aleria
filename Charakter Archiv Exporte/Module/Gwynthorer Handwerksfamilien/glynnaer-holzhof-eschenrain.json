@@ -1,0 +1,110 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-08T12:00:00.000Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "entry": {
+      "id": "glynnaer-holzhof-eschenrain",
+      "title": "Holzhof am Eschenrain",
+      "type": "Holzhof",
+      "subtitle": "Holzlager und Auftragsarbeiten der Glynnaer",
+      "category": "Bannkreis Gwynthor",
+      "stamp": "GLYNNAER · BANNKREIS GWYNTHOR",
+      "symbol": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Glynnaer/glynnaer-wappen-v1.png",
+      "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/glynnaer-holzhof/scenes/lagerplatz.webp",
+      "previewImage": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/glynnaer-holzhof/scenes/lagerplatz.webp",
+      "schemaVersion": 1,
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [
+        "person--haus-glynnaer--elgan-glynnaer",
+        "person--haus-glynnaer--gwennan-glynnaer"
+      ],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Lagerplatz",
+          "commentThreadKey": "glynnaer-eschenrain-lagerplatz",
+          "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/glynnaer-holzhof/scenes/lagerplatz.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "person--haus-glynnaer--elgan-glynnaer",
+            "person--haus-glynnaer--gwennan-glynnaer"
+          ],
+          "sessionCastDetails": [
+            {
+              "schemaVersion": 1,
+              "id": "person--haus-glynnaer--elgan-glynnaer",
+              "role": "Leitung des Holzhofs"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "person--haus-glynnaer--gwennan-glynnaer",
+              "role": "Lagerbuch und Ausgabe"
+            }
+          ],
+          "sessionIntro": "<p>Am Eschenrain duftet das nasse Laub. Unter dem offenen Dach liegen die gekennzeichneten Bündel für Gwynthor. Ein Karren wartet an der trockenen Seite des Platzes. Gwennan Glynnaer hält das Lagerbuch aufgeschlagen und lässt Elgan die Marken nennen.</p><p>Die Liste für die Grüne Sehne stimmt fast. Ein Bündel trägt einen anderen Vermerk. Elgan bittet den angekommenden Besucher, den Lieferschein vorzulesen, bevor die Ladung den Hof verlässt.</p><p><a href=\"../Karten/karte.html?map=cenyr-celtigerns-wacht-llamrais-ankunft-gwynthor-bannkreis&amp;pin=gwynthor-marking-079\">Ort auf der Bannkreiskarte</a> · <a href=\"./AleriaAlmanach.html?entry=glynnaer-gruene-sehne\">Zur Grünen Sehne</a> · <a href=\"../Stammbäume/Stammbaum.html?family=haus-glynnaer&amp;mode=view\">Familie Glynnaer</a></p>",
+          "sessionHint": "Die Lieferung für Gwynthor gemeinsam abgleichen.",
+          "sessionLocation": "Holzhof am Eschenrain · Lagerplatz",
+          "sessionEmptyTitle": "Lagerplatz",
+          "sessionEmptyText": "Der erste Beitrag eröffnet die Szene.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Arbeitsschuppen",
+          "commentThreadKey": "glynnaer-eschenrain-arbeitsschuppen",
+          "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/glynnaer-holzhof/scenes/arbeitsschuppen.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "person--haus-glynnaer--elgan-glynnaer"
+          ],
+          "sessionCastDetails": [
+            {
+              "schemaVersion": 1,
+              "id": "person--haus-glynnaer--elgan-glynnaer",
+              "role": "Annahme von Holzarbeiten"
+            }
+          ],
+          "sessionIntro": "<p>Im niedrigen Schuppen trocknen schlichte Gerätestiele und Brettstücke. Elgan Glynnaer räumt den vorderen Tisch frei, damit ein neues Stück oder ein altes Muster darauf Platz hat.</p><p>In einer Spalte des Auftragsbuchs bleibt Platz für den neuen Auftrag. Elgan möchte wissen, wofür das Stück gedacht ist und bis wann es wieder mitgenommen werden soll.</p><p><a href=\"../Karten/karte.html?map=cenyr-celtigerns-wacht-llamrais-ankunft-gwynthor-bannkreis&amp;pin=gwynthor-marking-079\">Ort auf der Bannkreiskarte</a> · <a href=\"./AleriaAlmanach.html?entry=glynnaer-gruene-sehne\">Zur Grünen Sehne</a> · <a href=\"../Stammbäume/Stammbaum.html?family=haus-glynnaer&amp;mode=view\">Familie Glynnaer</a></p>",
+          "sessionHint": "Einen Holzauftrag oder eine Ausbesserung besprechen.",
+          "sessionLocation": "Holzhof am Eschenrain · Arbeitsschuppen",
+          "sessionEmptyTitle": "Arbeitsschuppen",
+          "sessionEmptyText": "Der erste Beitrag eröffnet die Szene.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        }
+      ]
+    },
+    "section": {
+      "tab": "Völker & Kulturen",
+      "key": "Holzhof am Eschenrain",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Holzhof am Eschenrain"
+      ],
+      "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Glynnaer/glynnaer-wappen-v1.png"
+    }
+  }
+}

@@ -1,0 +1,393 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--haus-llethwyn--elidyr-llethwyn",
+  "slug": "elidyr-llethwyn",
+  "identity": {
+    "name": "Elidyr Llethwyn",
+    "aliases": [],
+    "worldPersonId": "person--haus-llethwyn--elidyr-llethwyn"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-llethwyn",
+      "label": "Haus Llethwyn"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-llethwyn",
+        "familyTitle": "Haus Llethwyn",
+        "personId": "elidyr-llethwyn",
+        "worldPersonId": "person--haus-llethwyn--elidyr-llethwyn",
+        "houseId": "house-llethwyn",
+        "houseName": "Haus Llethwyn",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "",
+        "fingerprint": "{\"name\":\"Elidyr Llethwyn\",\"title\":\"\",\"birth\":\"1698\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-llethwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-llethwyn/elidyr-llethwyn-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"iorwerin-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--iorwerin-llethwyn\",\"name\":\"Iorwerin Llethwyn\"},{\"personId\":\"partner-iorwerin-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-iorwerin-llethwyn\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-elidyr-llethwyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-elidyr-llethwyn\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"nia-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--nia-llethwyn\",\"name\":\"Nia Llethwyn\"},{\"personId\":\"teleri-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--teleri-llethwyn\",\"name\":\"Teleri Llethwyn\"}]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--haus-llethwyn--elidyr-llethwyn",
+      "documentIds": [
+        "person--haus-llethwyn--elidyr-llethwyn"
+      ],
+      "documents": [
+        {
+          "documentId": "person--haus-llethwyn--elidyr-llethwyn",
+          "createdAt": "2026-12-08T12:00:00.000Z",
+          "updatedAt": "2026-12-08T12:00:00.000Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-llethwyn",
+        "personId": "elidyr-llethwyn",
+        "worldPersonId": "person--haus-llethwyn--elidyr-llethwyn",
+        "url": ""
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/elidyr-llethwyn.json",
+    "sourceExportedAt": "2026-12-08T12:00:00.000Z",
+    "sourceUpdatedAt": "2026-12-08T12:00:00.000Z",
+    "sourceDocumentIds": [
+      "person--haus-llethwyn--elidyr-llethwyn"
+    ],
+    "contentHash": "d5af033c958bedcb6b34fac04f5942fc73005020833e943b83b6acb222f2823a"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "gwynthor-handwerksfamilien"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "name": "Elidyr Llethwyn",
+        "title": "Inhaber der Bunten Stube",
+        "fraktion": "Haus Llethwyn",
+        "role": "Inhaber der Bunten Stube",
+        "status": "active",
+        "relevance": "",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+        "currentLocation": "Bunte Stube · Gwynthor-Stadt",
+        "origin": "",
+        "plotNode": "",
+        "profileLink": "",
+        "playerOwner": "",
+        "bio": "Elidyr führt die Bunte Stube. Er nimmt Aufträge für Puppen und Figurensätze an und prüft Spielsachen vor der Übergabe.",
+        "aliases": [],
+        "archived": false,
+        "createdAt": "2026-12-08T12:00:00.000Z",
+        "updatedAt": "2026-12-08T12:00:00.000Z",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/elidyr-llethwyn-v1.webp",
+        "emotes": [],
+        "emotesOverride": false,
+        "imageSetSchemaVersion": 0,
+        "imageSets": [],
+        "activeImageSetId": "",
+        "imageSetsOverride": false,
+        "inventory": null,
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Elidyr Llethwyn",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Elidyr Llethwyn"
+            },
+            {
+              "label": "Geburtsjahr",
+              "value": "1698"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Inhaber der Bunten Stube"
+            },
+            {
+              "label": "Ort",
+              "value": "Bunte Stube · Gwynthor-Stadt"
+            }
+          ],
+          "biography": {
+            "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/elidyr-llethwyn-v1.webp",
+            "biographyTitle": "Inhaber der Bunten Stube",
+            "biographyText": "Elidyr führt die Bunte Stube. Er nimmt Aufträge für Puppen und Figurensätze an und prüft Spielsachen vor der Übergabe.",
+            "documentsTitle": "Familie und Ort",
+            "documents": [
+              {
+                "title": "Haus Llethwyn",
+                "text": "Eintrag im Stammbaum.",
+                "link": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view&person=elidyr-llethwyn"
+              },
+              {
+                "title": "Bunte Stube",
+                "text": "Ort im Almanach.",
+                "link": "./AleriaAlmanach.html?entry=llethwyn-bunte-stube"
+              }
+            ]
+          }
+        },
+        "identity": {
+          "worldPersonId": "person--haus-llethwyn--elidyr-llethwyn"
+        },
+        "genealogy": {
+          "worldPersonId": "person--haus-llethwyn--elidyr-llethwyn",
+          "sex": "male",
+          "status": "alive",
+          "birth": "1698",
+          "death": "",
+          "houseId": "house-llethwyn",
+          "houseName": "Haus Llethwyn",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "sources": [
+            {
+              "familyId": "haus-llethwyn",
+              "personId": "elidyr-llethwyn",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-12-08T12:00:00.000Z",
+              "lastSyncedAt": "2026-12-08T12:00:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view&person=elidyr-llethwyn",
+              "fingerprint": "{\"name\":\"Elidyr Llethwyn\",\"title\":\"\",\"birth\":\"1698\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-llethwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-llethwyn/elidyr-llethwyn-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"iorwerin-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--iorwerin-llethwyn\",\"name\":\"Iorwerin Llethwyn\"},{\"personId\":\"partner-iorwerin-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-iorwerin-llethwyn\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-elidyr-llethwyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-elidyr-llethwyn\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"nia-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--nia-llethwyn\",\"name\":\"Nia Llethwyn\"},{\"personId\":\"teleri-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--teleri-llethwyn\",\"name\":\"Teleri Llethwyn\"}]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "iorwerin-llethwyn",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-llethwyn--iorwerin-llethwyn",
+                "name": "Iorwerin Llethwyn"
+              },
+              {
+                "personId": "partner-iorwerin-llethwyn",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-llethwyn--partner-iorwerin-llethwyn",
+                "name": "Unbekannte Partnerin"
+              }
+            ],
+            "partners": [
+              {
+                "personId": "partner-elidyr-llethwyn",
+                "type": "marriage",
+                "status": "active",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-llethwyn--partner-elidyr-llethwyn",
+                "name": "Unbekannte Partnerin"
+              }
+            ],
+            "children": [
+              {
+                "personId": "nia-llethwyn",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-llethwyn--nia-llethwyn",
+                "name": "Nia Llethwyn"
+              },
+              {
+                "personId": "teleri-llethwyn",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-llethwyn--teleri-llethwyn",
+                "name": "Teleri Llethwyn"
+              }
+            ]
+          }
+        },
+        "id": "person--haus-llethwyn--elidyr-llethwyn",
+        "age": 42
+      }
+    ]
+  },
+  "character": {
+    "name": "Elidyr Llethwyn",
+    "title": "Inhaber der Bunten Stube",
+    "fraktion": "Haus Llethwyn",
+    "role": "Inhaber der Bunten Stube",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Bunte Stube · Gwynthor-Stadt",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "Elidyr führt die Bunte Stube. Er nimmt Aufträge für Puppen und Figurensätze an und prüft Spielsachen vor der Übergabe.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-08T12:00:00.000Z",
+    "updatedAt": "2026-12-08T12:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/elidyr-llethwyn-v1.webp",
+    "emotes": [],
+    "emotesOverride": false,
+    "imageSetSchemaVersion": 0,
+    "imageSets": [],
+    "activeImageSetId": "",
+    "imageSetsOverride": false,
+    "inventory": null,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Elidyr Llethwyn",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Elidyr Llethwyn"
+        },
+        {
+          "label": "Geburtsjahr",
+          "value": "1698"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Inhaber der Bunten Stube"
+        },
+        {
+          "label": "Ort",
+          "value": "Bunte Stube · Gwynthor-Stadt"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/elidyr-llethwyn-v1.webp",
+        "biographyTitle": "Inhaber der Bunten Stube",
+        "biographyText": "Elidyr führt die Bunte Stube. Er nimmt Aufträge für Puppen und Figurensätze an und prüft Spielsachen vor der Übergabe.",
+        "documentsTitle": "Familie und Ort",
+        "documents": [
+          {
+            "title": "Haus Llethwyn",
+            "text": "Eintrag im Stammbaum.",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view&person=elidyr-llethwyn"
+          },
+          {
+            "title": "Bunte Stube",
+            "text": "Ort im Almanach.",
+            "link": "./AleriaAlmanach.html?entry=llethwyn-bunte-stube"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--haus-llethwyn--elidyr-llethwyn"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-llethwyn--elidyr-llethwyn",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1698",
+      "death": "",
+      "houseId": "house-llethwyn",
+      "houseName": "Haus Llethwyn",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-llethwyn",
+          "personId": "elidyr-llethwyn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-08T12:00:00.000Z",
+          "lastSyncedAt": "2026-12-08T12:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view&person=elidyr-llethwyn",
+          "fingerprint": "{\"name\":\"Elidyr Llethwyn\",\"title\":\"\",\"birth\":\"1698\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-llethwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-llethwyn/elidyr-llethwyn-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"iorwerin-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--iorwerin-llethwyn\",\"name\":\"Iorwerin Llethwyn\"},{\"personId\":\"partner-iorwerin-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-iorwerin-llethwyn\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-elidyr-llethwyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-elidyr-llethwyn\",\"name\":\"Unbekannte Partnerin\"}],\"children\":[{\"personId\":\"nia-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--nia-llethwyn\",\"name\":\"Nia Llethwyn\"},{\"personId\":\"teleri-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--teleri-llethwyn\",\"name\":\"Teleri Llethwyn\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "iorwerin-llethwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-llethwyn--iorwerin-llethwyn",
+            "name": "Iorwerin Llethwyn"
+          },
+          {
+            "personId": "partner-iorwerin-llethwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-llethwyn--partner-iorwerin-llethwyn",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-elidyr-llethwyn",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-llethwyn--partner-elidyr-llethwyn",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "children": [
+          {
+            "personId": "nia-llethwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-llethwyn--nia-llethwyn",
+            "name": "Nia Llethwyn"
+          },
+          {
+            "personId": "teleri-llethwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-llethwyn--teleri-llethwyn",
+            "name": "Teleri Llethwyn"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-llethwyn--elidyr-llethwyn",
+    "age": 42
+  }
+}

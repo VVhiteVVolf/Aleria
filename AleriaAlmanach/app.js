@@ -10,7 +10,9 @@ async function startAlmanachPage() {
   }
 }
 
-if (document.readyState === 'loading') {
+// Deferred scripts run while the document is interactive. The archive's
+// renderers are available once all deferred scripts have executed.
+if (document.readyState !== 'complete') {
   document.addEventListener('DOMContentLoaded', startAlmanachPage, { once: true });
 } else {
   startAlmanachPage();

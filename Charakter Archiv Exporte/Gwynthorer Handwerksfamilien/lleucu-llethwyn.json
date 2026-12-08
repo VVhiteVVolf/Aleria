@@ -1,0 +1,149 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-08T12:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/lleucu-llethwyn.json",
+  "source": {
+    "familyId": "haus-llethwyn",
+    "personId": "lleucu-llethwyn"
+  },
+  "character": {
+    "name": "Lleucu Llethwyn",
+    "title": "Werkstattleitung und Auftragsabnahme",
+    "fraktion": "Haus Llethwyn",
+    "role": "Werkstattleitung und Auftragsabnahme",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Zu den Drei Saiten · Gwynthor-Stadt",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "Lleucu Llethwyn gehört zur Familie und ist in den Szenen des Betriebs anzutreffen.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-08T12:00:00.000Z",
+    "updatedAt": "2026-12-08T12:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/lleucu-llethwyn-v3.webp",
+    "emotes": [],
+    "emotesOverride": false,
+    "imageSetSchemaVersion": 0,
+    "imageSets": [],
+    "activeImageSetId": "",
+    "imageSetsOverride": false,
+    "inventory": null,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Lleucu Llethwyn",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Lleucu Llethwyn"
+        },
+        {
+          "label": "Geburtsjahr",
+          "value": "1712"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Werkstattleitung und Auftragsabnahme"
+        },
+        {
+          "label": "Ort",
+          "value": "Zu den Drei Saiten · Gwynthor-Stadt"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/lleucu-llethwyn-v3.webp",
+        "biographyTitle": "Werkstattleitung und Auftragsabnahme",
+        "biographyText": "Lleucu Llethwyn gehört zur Familie und ist in den Szenen des Betriebs anzutreffen.",
+        "documentsTitle": "Familie und Ort",
+        "documents": [
+          {
+            "title": "Haus Llethwyn",
+            "text": "Eintrag im Stammbaum.",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view&person=lleucu-llethwyn"
+          },
+          {
+            "title": "Zu den Drei Saiten",
+            "text": "Ort im Almanach.",
+            "link": "./AleriaAlmanach.html?entry=llethwyn-drei-saiten"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--haus-llethwyn--lleucu-llethwyn"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-llethwyn--lleucu-llethwyn",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1712",
+      "death": "",
+      "houseId": "house-llethwyn",
+      "houseName": "Haus Llethwyn",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-llethwyn",
+          "personId": "lleucu-llethwyn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-08T12:00:00.000Z",
+          "lastSyncedAt": "2026-12-08T12:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view&person=lleucu-llethwyn",
+          "fingerprint": "{\"name\":\"Lleucu Llethwyn\",\"title\":\"\",\"birth\":\"1712\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-llethwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-llethwyn/lleucu-llethwyn-v3.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"anarawd-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--anarawd-llethwyn\",\"name\":\"Anarawd Llethwyn\"},{\"personId\":\"partner-anarawd-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-anarawd-llethwyn\",\"name\":\"Unbekannte Partnerin\"}],\"partners\":[{\"personId\":\"partner-lleucu-llethwyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--partner-lleucu-llethwyn\",\"name\":\"Unbekannter Partner\"}],\"children\":[{\"personId\":\"emrys-llethwyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-llethwyn--emrys-llethwyn\",\"name\":\"Emrys Llethwyn\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "anarawd-llethwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-llethwyn--anarawd-llethwyn",
+            "name": "Anarawd Llethwyn"
+          },
+          {
+            "personId": "partner-anarawd-llethwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-llethwyn--partner-anarawd-llethwyn",
+            "name": "Unbekannte Partnerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-lleucu-llethwyn",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-llethwyn--partner-lleucu-llethwyn",
+            "name": "Unbekannter Partner"
+          }
+        ],
+        "children": [
+          {
+            "personId": "emrys-llethwyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-llethwyn--emrys-llethwyn",
+            "name": "Emrys Llethwyn"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-llethwyn--lleucu-llethwyn",
+    "age": 28
+  }
+}

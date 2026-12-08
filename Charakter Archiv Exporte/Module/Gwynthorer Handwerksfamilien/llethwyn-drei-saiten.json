@@ -1,0 +1,1559 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-08T12:00:00.000Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "entry": {
+      "id": "llethwyn-drei-saiten",
+      "title": "Zu den Drei Saiten",
+      "type": "Instrumentenmacherei",
+      "subtitle": "Instrumente, Klangproben und Reparaturen · Haus Llethwyn",
+      "category": "Gwynthor-Stadt · Geschäfte",
+      "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/scenes/aussenansicht.webp",
+      "previewImage": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/scenes/aussenansicht.webp",
+      "symbol": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/branding/schild.webp",
+      "stamp": "GWYNTHOR · HAUS LLETHWYN",
+      "schemaVersion": 1,
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [
+        "person--haus-llethwyn--anarawd-llethwyn",
+        "person--haus-llethwyn--lleucu-llethwyn",
+        "person--haus-llethwyn--ioan-llethwyn",
+        "person--haus-llethwyn--madryn-llethwyn",
+        "person--haus-llethwyn--seren-llethwyn",
+        "person--haus-llethwyn--tegwen-llethwyn"
+      ],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "commentThreadKey": "llethwyn-drei-saiten-ueberblick",
+          "pageTitle": "Zu den Drei Saiten",
+          "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/scenes/aussenansicht.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "stats": [
+            [
+              "Ort",
+              "Gwynthor-Stadt"
+            ],
+            [
+              "Inhaber",
+              "Anarawd Llethwyn"
+            ],
+            [
+              "Gewerbe",
+              "Streich-, Zupf-, Blas- und Schlaginstrumente"
+            ],
+            [
+              "Haus",
+              "Llethwyn"
+            ]
+          ],
+          "description": "<p>Ein Lautenschild hängt über der schmalen Front. Drinnen stehen Flöten, Geigen und Lauten bereit. Wer ein Instrument zur Reparatur bringt oder ein neues Stück anspielen will, wendet sich an Anarawd Llethwyn oder seine Tochter Lleucu.</p><p>Die Werkstatt liegt hinter dem Laden. In der ruhigen Anspielstube prüft Lleucu die fertigen Stücke. Die Llethwyn halten Kontakt zur Instrumentenwerkstatt der Sgrechiwr in Lynthor. Gerallt Sgrechiwr nimmt dort Anfragen zu Lieferungen und Arbeiten entgegen, die sich zwischen beiden Werkstätten abstimmen lassen.</p><p><a href=\"./AleriaAlmanach.html?entry=llethwyn-drei-saiten&amp;thread=llethwyn-drei-saiten%3A%3Asession%3Allethwyn-drei-saiten-verkaufsraum\">Zum Verkaufsraum</a></p>"
+        },
+        {
+          "schemaVersion": 1,
+          "commentThreadKey": "llethwyn-drei-saiten-ladenbio",
+          "pageTitle": "Haus und Werkstatt",
+          "guildPage": true,
+          "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/portraits/ladenbio.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "contain",
+          "imagePosition": "center",
+          "stats": [
+            [
+              "Ort",
+              "Gwynthor-Stadt"
+            ],
+            [
+              "Inhaber",
+              "Anarawd Llethwyn"
+            ],
+            [
+              "Gewerbe",
+              "Streich-, Zupf-, Blas- und Schlaginstrumente"
+            ],
+            [
+              "Haus",
+              "Llethwyn"
+            ]
+          ],
+          "guild": {
+            "crestImage": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/branding/schild.webp",
+            "portraitFormat": "portrait",
+            "sideWidth": 100,
+            "biographyTitle": "Der Klang muss sich im Raum bewähren",
+            "biographyText": "<p>Anarawd führt den Betrieb und stimmt anspruchsvolle Bestellungen ab. Lleucu leitet Werkstatt und Auftragsabnahme. Die gewöhnlichen Instrumente stehen im Laden bereit, vier ausgesuchte Schaustücke erhalten eigene Warenkarten.</p><p>Seren und Tegwen gehören zum Künstlerzweig der Llethwyn. Bei einer Probe in der Anspielstube treffen Werkstatt und Bühnenpraxis zusammen. Für mögliche Gwynthorer Gastspiele ist das Haus mit dem örtlichen Theater in Kontakt.</p>",
+            "historyTitle": "Werkbänke in Gwynthor, Kontakte nach Lynthor",
+            "historyText": "<p>Anarawds Hauptlinie führt die Instrumentenmacherei in Gwynthor. Die Sgrechiwr besitzen eine eigene Instrumentenwerkstatt in Lynthor. Die Verbindung beider Häuser erleichtert die Abstimmung von Lieferungen und Sonderaufträgen.</p>",
+            "abilitiesTitle": "Die Handschrift des Hauses",
+            "abilities": [
+              {
+                "title": "Sorgfältige Auswahl",
+                "detail": "Jedes Instrument erhält eine Prüfung der Einfassung und des Oberflächenzustands vor der Übergabe.",
+                "icon": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/traits/rosette.webp"
+              },
+              {
+                "title": "Gehör für den Klang",
+                "detail": "Lleucu spielt neue und reparierte Stücke in der ruhigen Stube an.",
+                "icon": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/traits/klang.webp"
+              },
+              {
+                "title": "Verlässliche Übergabe",
+                "detail": "Im Auftrag stehen Stück, Zubehör, Preis und Abholzeit nebeneinander.",
+                "icon": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/traits/uebergabe.webp"
+              }
+            ],
+            "worksTitle": "Was hier angeboten wird",
+            "works": [
+              "Neue Instrumente und ausgewählte Schaustücke.",
+              "Klangproben, Stimmung und Ausbesserung vorhandener Instrumente.",
+              "Anfertigungen und Übergaben für Spielleute, Haushalte und Bühnen."
+            ],
+            "connectionsTitle": "Verbindungen",
+            "connections": [
+              {
+                "name": "Lleucu Llethwyn",
+                "detail": "Anarawds Tochter · Werkstattleitung und Abnahme",
+                "image": "../Stammbäume/assets/images/portraits/haus-llethwyn/lleucu-llethwyn-v3.webp",
+                "imageFormat": "portrait"
+              },
+              {
+                "name": "Seren Llethwyn",
+                "detail": "Anarawds Schwester · Probe und Bühnenarbeit",
+                "image": "../Stammbäume/assets/images/portraits/haus-llethwyn/seren-llethwyn-v1.webp",
+                "imageFormat": "portrait"
+              },
+              {
+                "name": "Tegwen Llethwyn",
+                "detail": "Serens Tochter · Stimme und Probe beim Künstlerzweig",
+                "image": "../Stammbäume/assets/images/portraits/haus-llethwyn/tegwen-llethwyn-v1.webp",
+                "imageFormat": "portrait"
+              },
+              {
+                "name": "Gerallt Sgrechiwr",
+                "detail": "Ansprechpartner der Lynthorer Werkstatt",
+                "image": "../Stammbäume/assets/images/houses/Llamreis Ankunft/haus-sgrechiwr.png",
+                "imageFormat": "square"
+              },
+              {
+                "name": "Elenid Awenfryn",
+                "detail": "Intendanz des Gwynthorer Theaters · Kontakt für mögliche Gastspiele",
+                "image": "",
+                "imageFormat": "portrait"
+              }
+            ],
+            "documentsTitle": "Akten und Orte",
+            "documents": [
+              {
+                "title": "Haus Llethwyn",
+                "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Llethwyn/llethwyn-wappen-v1.png",
+                "text": "Der Stammbaum der bürgerlichen Familie aus Gwynthor.",
+                "link": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view"
+              },
+              {
+                "title": "Haus Sgrechiwr",
+                "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/haus-sgrechiwr.png",
+                "text": "Familie von Gerallt Sgrechiwr, dem Ansprechpartner für Aufträge in Lynthor.",
+                "link": "../Stammbäume/Stammbaum.html?family=haus-sgrechiwr&mode=view"
+              },
+              {
+                "title": "Bunte Stube",
+                "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Llethwyn/llethwyn-wappen-v1.png",
+                "text": "Elidyrs Spielzeugladen in Gwynthor.",
+                "link": "./AleriaAlmanach.html?entry=llethwyn-bunte-stube"
+              },
+              {
+                "title": "Gwynthorer Theater",
+                "text": "Elenid Awenfryns Bühne und möglicher Gastspielkontakt.",
+                "link": "./AleriaAlmanach.html?entry=gwynthorer-theater"
+              }
+            ]
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "commentThreadKey": "llethwyn-drei-saiten-anarawd",
+          "pageTitle": "Anarawd Llethwyn",
+          "biographyPage": true,
+          "image": "../Stammbäume/assets/images/portraits/haus-llethwyn/anarawd-llethwyn-v1.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "contain",
+          "imagePosition": "center",
+          "stats": [
+            [
+              "Geboren",
+              "1685"
+            ],
+            [
+              "Tätigkeit",
+              "Inhaber · Instrumentenmacherei"
+            ],
+            [
+              "Werkstatt",
+              "Zu den Drei Saiten"
+            ]
+          ],
+          "biography": {
+            "crestImage": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Llethwyn/llethwyn-wappen-v1.png",
+            "portraitFormat": "portrait",
+            "biographyTitle": "Anarawd Llethwyn",
+            "biographyText": "<p>Anarawd Llethwyn nimmt sich bei einem Auftrag zuerst Zeit für den Klang, den jemand sucht. Ein Instrument für eine laute Stube und eines für einen kleinen Kreis beurteilt er nach verschiedenen Maßstäben. Vor einer größeren Arbeit schreibt er auf, was tatsächlich vereinbart wurde.</p><p>Er ist der ältere Bruder von Seren und Elidyr. Lleucu leitet die tägliche Werkstattarbeit, während Anarawd im Kontor auch die Verbindung nach Lynthor hält. Gerallt Sgrechiwr ist sein Ansprechpartner, wenn eine Lieferung oder ein Auftrag zwischen den beiden Werkstätten abgestimmt werden soll.</p>",
+            "historyTitle": "Anarawds Hauptlinie",
+            "historyText": "<p>Unter den drei fortgeführten Linien der Llethwyn führt Anarawds Haushalt die Instrumentenmacherei. Seine Tochter Lleucu verantwortet die Abnahme der Stücke, Ioan hat einen Lehrplatz.</p>",
+            "abilitiesTitle": "Seine Art",
+            "abilities": [
+              {
+                "title": "Geduldig",
+                "detail": "Lässt die Kundschaft Instrumente in Ruhe gegeneinander hören.",
+                "icon": "../IconOrdner/Big Traits/Trait_patient.png"
+              },
+              {
+                "title": "Sorgfältig",
+                "detail": "Vergleicht bei einer Abholung Stück, Auftrag und Zubehör.",
+                "icon": "../IconOrdner/Big Traits/Trait_diligent.png"
+              },
+              {
+                "title": "Verbindlich",
+                "detail": "Hält Sonderwünsche und Folgekosten im Auftragsbuch fest.",
+                "icon": "../IconOrdner/Big Traits/Trait_honest.png"
+              }
+            ],
+            "worksTitle": "Seine Aufgaben",
+            "works": [
+              "Sonderaufträge abstimmen und fertige Schaustücke auswählen.",
+              "Mit Lleucu über Ankäufe und Ausbesserungen entscheiden.",
+              "Lieferungen und Anfragen mit Gerallt Sgrechiwr in Lynthor koordinieren."
+            ],
+            "connectionsTitle": "Familie und Werkstatt",
+            "connections": [
+              {
+                "name": "Lleucu Llethwyn",
+                "detail": "Anarawds Tochter · Werkstattleitung und Abnahme",
+                "image": "../Stammbäume/assets/images/portraits/haus-llethwyn/lleucu-llethwyn-v3.webp",
+                "imageFormat": "portrait"
+              },
+              {
+                "name": "Seren Llethwyn",
+                "detail": "Anarawds Schwester · Probe und Bühnenarbeit",
+                "image": "../Stammbäume/assets/images/portraits/haus-llethwyn/seren-llethwyn-v1.webp",
+                "imageFormat": "portrait"
+              },
+              {
+                "name": "Tegwen Llethwyn",
+                "detail": "Serens Tochter · Stimme und Probe beim Künstlerzweig",
+                "image": "../Stammbäume/assets/images/portraits/haus-llethwyn/tegwen-llethwyn-v1.webp",
+                "imageFormat": "portrait"
+              },
+              {
+                "name": "Gerallt Sgrechiwr",
+                "detail": "Ansprechpartner der Lynthorer Werkstatt",
+                "image": "../Stammbäume/assets/images/houses/Llamreis Ankunft/haus-sgrechiwr.png",
+                "imageFormat": "square"
+              },
+              {
+                "name": "Elenid Awenfryn",
+                "detail": "Intendanz des Gwynthorer Theaters · Kontakt für mögliche Gastspiele",
+                "image": "",
+                "imageFormat": "portrait"
+              }
+            ],
+            "documentsTitle": "Akten und Orte",
+            "documents": [
+              {
+                "title": "Haus Llethwyn",
+                "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Llethwyn/llethwyn-wappen-v1.png",
+                "text": "Der Stammbaum der bürgerlichen Familie aus Gwynthor.",
+                "link": "../Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view"
+              },
+              {
+                "title": "Haus Sgrechiwr",
+                "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/haus-sgrechiwr.png",
+                "text": "Familie von Gerallt Sgrechiwr, dem Ansprechpartner für Aufträge in Lynthor.",
+                "link": "../Stammbäume/Stammbaum.html?family=haus-sgrechiwr&mode=view"
+              },
+              {
+                "title": "Bunte Stube",
+                "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Llethwyn/llethwyn-wappen-v1.png",
+                "text": "Elidyrs Spielzeugladen in Gwynthor.",
+                "link": "./AleriaAlmanach.html?entry=llethwyn-bunte-stube"
+              },
+              {
+                "title": "Gwynthorer Theater",
+                "text": "Elenid Awenfryns Bühne und möglicher Gastspielkontakt.",
+                "link": "./AleriaAlmanach.html?entry=gwynthorer-theater"
+              }
+            ]
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "commentThreadKey": "llethwyn-drei-saiten-betriebsordnung",
+          "pageTitle": "Betriebsordnung",
+          "hierarchyPage": true,
+          "hierarchy": {
+            "organizationTitle": "Zu den Drei Saiten",
+            "eyebrow": "Gwynthor · Celtigerns Wacht",
+            "subtitle": "Streich-, Zupf-, Blas- und Schlaginstrumente",
+            "centerLabel": "Zu den Drei Saiten",
+            "emblem": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/branding/schild.webp",
+            "sideImage": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/scenes/verkaufsraum.webp",
+            "motto": "Familienwerkstatt in Gwynthor",
+            "description": "<p>Die Werkstatt liegt hinter dem Laden. In der ruhigen Anspielstube prüft Lleucu die fertigen Stücke. Die Llethwyn halten Kontakt zur Instrumentenwerkstatt der Sgrechiwr in Lynthor. Gerallt Sgrechiwr nimmt dort Anfragen zu Lieferungen und Arbeiten entgegen, die sich zwischen beiden Werkstätten abstimmen lassen.</p>",
+            "detailsTitle": "Auftrag und Verantwortung",
+            "details": [
+              {
+                "label": "Inhaber",
+                "value": "Anarawd Llethwyn"
+              },
+              {
+                "label": "Handwerk",
+                "value": "Streich-, Zupf-, Blas- und Schlaginstrumente"
+              },
+              {
+                "label": "Ort",
+                "value": "Gwynthor-Stadt"
+              }
+            ],
+            "chartTitle": "Betriebsordnung",
+            "chartIntro": "Die Reiter führen die jeweils zuständigen Arbeitsplätze. Silhouetten mit „Offen“ kennzeichnen die noch unbesetzten Stellen.",
+            "treeDisplayMode": "tabs",
+            "portraitScale": 72,
+            "cardFontScale": 90,
+            "trees": [
+              {
+                "id": "leitung",
+                "label": "Führung",
+                "parentTreeId": "",
+                "levels": [
+                  {
+                    "label": "Inhaberschaft und Werkstattleitung",
+                    "nodes": [
+                      {
+                        "id": "llethwyn-drei-saiten-inhaber",
+                        "title": "Inhaber",
+                        "subtitle": "Anarawd Llethwyn",
+                        "text": "<p>Anarawd führt den Betrieb und zeichnet größere Aufträge ab.</p>",
+                        "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/anarawd-llethwyn-v1.webp"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Werkstattleitung und Abnahme",
+                    "nodes": [
+                      {
+                        "id": "llethwyn-drei-saiten-werkstattleitung",
+                        "title": "Werkstattleitung",
+                        "subtitle": "Lleucu Llethwyn",
+                        "text": "<p>Lleucu teilt Arbeiten ein, leitet Klangproben und gibt Stücke zur Abholung frei.</p>",
+                        "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/lleucu-llethwyn-v3.webp"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "bestellbuch",
+                "label": "Bestellbuch",
+                "parentTreeId": "leitung",
+                "levels": [
+                  {
+                    "label": "Aufträge und Lynthor",
+                    "nodes": [
+                      {
+                        "id": "llethwyn-drei-saiten-bestellbuch",
+                        "title": "Bestellbuch",
+                        "subtitle": "Madryn Llethwyn",
+                        "text": "<p>Madryn hält Preis, Zubehör und Abholtermin fest und legt Anarawd die Lynthorer Bestellungen vor.</p>",
+                        "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/madryn-llethwyn-v1.webp"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "werkstatt",
+                "label": "Werkstatt",
+                "parentTreeId": "leitung",
+                "levels": [
+                  {
+                    "label": "Fachbereiche",
+                    "nodes": [
+                      {
+                        "id": "llethwyn-drei-saiten-saiteninstrumente",
+                        "title": "Saiteninstrumente",
+                        "subtitle": "Offen",
+                        "text": "<p>Betreut Streich- und Zupfinstrumente nach den Vorgaben der Werkstattleitung.</p>",
+                        "portrait": ""
+                      },
+                      {
+                        "id": "llethwyn-drei-saiten-blasinstrumente",
+                        "title": "Blasinstrumente",
+                        "subtitle": "Offen",
+                        "text": "<p>Prüft Flöten und bereitet sie zur Klangprobe vor.</p>",
+                        "portrait": ""
+                      },
+                      {
+                        "id": "llethwyn-drei-saiten-schlaginstrumente",
+                        "title": "Schlaginstrumente",
+                        "subtitle": "Offen",
+                        "text": "<p>Betreut Hand- und Rahmentrommeln, hält Bauteile und Aufträge zusammen.</p>",
+                        "portrait": ""
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Lehrplätze",
+                    "nodes": [
+                      {
+                        "id": "llethwyn-drei-saiten-lehrling-ioan",
+                        "title": "Lehrling",
+                        "subtitle": "Ioan Llethwyn",
+                        "text": "<p>Ioan arbeitet unter Lleucus Anleitung.</p>",
+                        "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/ioan-llethwyn-v1.webp"
+                      },
+                      {
+                        "id": "llethwyn-drei-saiten-lehrling-a",
+                        "title": "Lehrling",
+                        "subtitle": "Offen",
+                        "text": "<p>Hilft im Arbeitsbereich der Saiteninstrumente.</p>",
+                        "portrait": ""
+                      },
+                      {
+                        "id": "llethwyn-drei-saiten-lehrling-b",
+                        "title": "Lehrling",
+                        "subtitle": "Offen",
+                        "text": "<p>Hilft in den Arbeitsbereichen für Flöten und Trommeln.</p>",
+                        "portrait": ""
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "laden",
+                "label": "Laden und Anspielstube",
+                "parentTreeId": "leitung",
+                "levels": [
+                  {
+                    "label": "Beratung und Ausgabe",
+                    "nodes": [
+                      {
+                        "id": "llethwyn-drei-saiten-ladenberatung",
+                        "title": "Ladenberatung",
+                        "subtitle": "Offen",
+                        "text": "<p>Erklärt Sortiment und Verkaufseinheiten und verweist zur Probe.</p>",
+                        "portrait": ""
+                      },
+                      {
+                        "id": "llethwyn-drei-saiten-ausgabe",
+                        "title": "Ausgabe",
+                        "subtitle": "Offen",
+                        "text": "<p>Hält die Abholung am Tresen im Buch fest.</p>",
+                        "portrait": ""
+                      },
+                      {
+                        "id": "llethwyn-drei-saiten-anspielung",
+                        "title": "Klangprobe",
+                        "subtitle": "Lleucu Llethwyn",
+                        "text": "<p>Lleucu probiert Instrumente mit der Kundschaft aus.</p>",
+                        "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/lleucu-llethwyn-v3.webp"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "lager",
+                "label": "Lager und Übergabe",
+                "parentTreeId": "leitung",
+                "levels": [
+                  {
+                    "label": "Vorrat und Abholung",
+                    "nodes": [
+                      {
+                        "id": "llethwyn-drei-saiten-material",
+                        "title": "Vorratsplatz",
+                        "subtitle": "Offen",
+                        "text": "<p>Führt Buch über Instrumente, Saiten, Futterale und Etuis.</p>",
+                        "portrait": ""
+                      },
+                      {
+                        "id": "llethwyn-drei-saiten-abholung",
+                        "title": "Abholplatz",
+                        "subtitle": "Offen",
+                        "text": "<p>Ordnet fertige Instrumente und Zubehör den Übergabezetteln zu.</p>",
+                        "portrait": ""
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "levels": [
+              {
+                "label": "Inhaberschaft und Werkstattleitung",
+                "nodes": [
+                  {
+                    "id": "llethwyn-drei-saiten-inhaber",
+                    "title": "Inhaber",
+                    "subtitle": "Anarawd Llethwyn",
+                    "text": "<p>Anarawd führt den Betrieb und zeichnet größere Aufträge ab.</p>",
+                    "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/anarawd-llethwyn-v1.webp"
+                  }
+                ]
+              },
+              {
+                "label": "Werkstattleitung und Abnahme",
+                "nodes": [
+                  {
+                    "id": "llethwyn-drei-saiten-werkstattleitung",
+                    "title": "Werkstattleitung",
+                    "subtitle": "Lleucu Llethwyn",
+                    "text": "<p>Lleucu teilt Arbeiten ein, leitet Klangproben und gibt Stücke zur Abholung frei.</p>",
+                    "portrait": "../Stammbäume/assets/images/portraits/haus-llethwyn/lleucu-llethwyn-v3.webp"
+                  }
+                ]
+              }
+            ],
+            "nodeDisplayMode": "avatars"
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "commentThreadKey": "llethwyn-drei-saiten-sortiment",
+          "pageTitle": "Instrumente und Zubehör",
+          "tradeCatalogPage": true,
+          "tradeCatalog": {
+            "headerIcon": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/branding/schild.webp",
+            "title": "Güterregister",
+            "subtitle": "Instrumente und Zubehör · Zu den Drei Saiten",
+            "categories": [
+              {
+                "id": "streich",
+                "label": "Streichinstrumente"
+              },
+              {
+                "id": "zupf",
+                "label": "Zupfinstrumente"
+              },
+              {
+                "id": "blas",
+                "label": "Blasinstrumente"
+              },
+              {
+                "id": "schlag",
+                "label": "Schlaginstrumente"
+              },
+              {
+                "id": "zubehoer",
+                "label": "Zubehör"
+              }
+            ],
+            "allLabel": "Alle Waren",
+            "filterLabel": "Instrumente und Zubehör",
+            "searchPlaceholder": "Im Sortiment suchen …",
+            "noteTitle": "Vor der Ausgabe anspielen",
+            "noteText": "Die Werkstatt bietet gängige Instrumente und passendes Zubehör an. Die Anspielstube ist für Klangproben eingerichtet.",
+            "items": [
+              {
+                "status": "available",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 270,
+                "descriptionTitle": "Ausführung",
+                "featuresTitle": "Verkaufseinheit",
+                "usageTitle": "Verwendung",
+                "originTitle": "Werkstatt",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Übergabe",
+                "priceMin": "108",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "llethwyn-drei-saiten:spielgeige",
+                "canonicalKey": "llethwyn-drei-saiten:spielgeige",
+                "definitionKind": "shared",
+                "definitionCategory": "sonstiges",
+                "unit": "1 Instrument",
+                "attributes": [],
+                "tags": [],
+                "title": "Kleine Spielgeige",
+                "category": "streich",
+                "badge": "Ladenware",
+                "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/items/spielgeige.webp",
+                "description": "<p>Eine einfache Geige mit hellem Korpus für Musik in kleinen Stuben und zum Üben.</p>",
+                "origin": "Zu den Drei Saiten · Gwynthor-Stadt",
+                "usageTags": [
+                  "Streichinstrumente"
+                ],
+                "features": [
+                  {
+                    "text": "1 Instrument"
+                  }
+                ],
+                "priceNote": "Der Preis gilt für die angegebene Verkaufseinheit.",
+                "conditions": "Aus dem laufenden Sortiment. Besondere Ausführungen werden am Tresen vereinbart."
+              },
+              {
+                "status": "available",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 270,
+                "descriptionTitle": "Ausführung",
+                "featuresTitle": "Verkaufseinheit",
+                "usageTitle": "Verwendung",
+                "originTitle": "Werkstatt",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Übergabe",
+                "priceMin": "238",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "llethwyn-drei-saiten:konzertvioline",
+                "canonicalKey": "llethwyn-drei-saiten:konzertvioline",
+                "definitionKind": "shared",
+                "definitionCategory": "sonstiges",
+                "unit": "1 Instrument",
+                "attributes": [],
+                "tags": [],
+                "title": "Konzertvioline",
+                "category": "streich",
+                "badge": "Ladenware",
+                "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/items/konzertvioline.webp",
+                "description": "<p>Eine sorgfältig ausgeführte Violine mit rotbrauner Oberfläche und klarer, tragender Stimme.</p>",
+                "origin": "Zu den Drei Saiten · Gwynthor-Stadt",
+                "usageTags": [
+                  "Streichinstrumente"
+                ],
+                "features": [
+                  {
+                    "text": "1 Instrument"
+                  }
+                ],
+                "priceNote": "Der Preis gilt für die angegebene Verkaufseinheit.",
+                "conditions": "Aus dem laufenden Sortiment. Besondere Ausführungen werden am Tresen vereinbart."
+              },
+              {
+                "status": "available",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 270,
+                "descriptionTitle": "Ausführung",
+                "featuresTitle": "Verkaufseinheit",
+                "usageTitle": "Verwendung",
+                "originTitle": "Werkstatt",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Übergabe",
+                "priceMin": "152",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "llethwyn-drei-saiten:reibelaute",
+                "canonicalKey": "llethwyn-drei-saiten:reibelaute",
+                "definitionKind": "shared",
+                "definitionCategory": "sonstiges",
+                "unit": "1 Instrument",
+                "attributes": [],
+                "tags": [],
+                "title": "Reibelaute",
+                "category": "streich",
+                "badge": "Ladenware",
+                "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/items/reibelaute.webp",
+                "description": "<p>Eine schmale Reibelaute mit dunklem Hals und einem vollen, leicht rauen Klang.</p>",
+                "origin": "Zu den Drei Saiten · Gwynthor-Stadt",
+                "usageTags": [
+                  "Streichinstrumente"
+                ],
+                "features": [
+                  {
+                    "text": "1 Instrument"
+                  }
+                ],
+                "priceNote": "Der Preis gilt für die angegebene Verkaufseinheit.",
+                "conditions": "Aus dem laufenden Sortiment. Besondere Ausführungen werden am Tresen vereinbart."
+              },
+              {
+                "status": "available",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 270,
+                "descriptionTitle": "Ausführung",
+                "featuresTitle": "Verkaufseinheit",
+                "usageTitle": "Verwendung",
+                "originTitle": "Werkstatt",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Übergabe",
+                "priceMin": "124",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "llethwyn-drei-saiten:reiselaute",
+                "canonicalKey": "llethwyn-drei-saiten:reiselaute",
+                "definitionKind": "shared",
+                "definitionCategory": "sonstiges",
+                "unit": "1 Instrument",
+                "attributes": [],
+                "tags": [],
+                "title": "Reiselaute",
+                "category": "zupf",
+                "badge": "Ladenware",
+                "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/items/reiselaute.webp",
+                "description": "<p>Eine kleinere Laute für unterwegs mit schlichtem Hals und rundem Klang für leise Gesänge.</p>",
+                "origin": "Zu den Drei Saiten · Gwynthor-Stadt",
+                "usageTags": [
+                  "Zupfinstrumente"
+                ],
+                "features": [
+                  {
+                    "text": "1 Instrument"
+                  }
+                ],
+                "priceNote": "Der Preis gilt für die angegebene Verkaufseinheit.",
+                "conditions": "Aus dem laufenden Sortiment. Besondere Ausführungen werden am Tresen vereinbart."
+              },
+              {
+                "status": "available",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 270,
+                "descriptionTitle": "Ausführung",
+                "featuresTitle": "Verkaufseinheit",
+                "usageTitle": "Verwendung",
+                "originTitle": "Werkstatt",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Übergabe",
+                "priceMin": "206",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "llethwyn-drei-saiten:schwanenhalslaute",
+                "canonicalKey": "llethwyn-drei-saiten:schwanenhalslaute",
+                "definitionKind": "shared",
+                "definitionCategory": "sonstiges",
+                "unit": "1 Instrument",
+                "attributes": [],
+                "tags": [],
+                "title": "Schwanenhalslaute",
+                "category": "zupf",
+                "badge": "Ladenware",
+                "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/items/schwanenhalslaute.webp",
+                "description": "<p>Eine größere Laute mit gebogenem Halsabschluss und reicheren tiefen Tönen.</p>",
+                "origin": "Zu den Drei Saiten · Gwynthor-Stadt",
+                "usageTags": [
+                  "Zupfinstrumente"
+                ],
+                "features": [
+                  {
+                    "text": "1 Instrument"
+                  }
+                ],
+                "priceNote": "Der Preis gilt für die angegebene Verkaufseinheit.",
+                "conditions": "Aus dem laufenden Sortiment. Besondere Ausführungen werden am Tresen vereinbart."
+              },
+              {
+                "status": "available",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 270,
+                "descriptionTitle": "Ausführung",
+                "featuresTitle": "Verkaufseinheit",
+                "usageTitle": "Verwendung",
+                "originTitle": "Werkstatt",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Übergabe",
+                "priceMin": "216",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "llethwyn-drei-saiten:handharfe",
+                "canonicalKey": "llethwyn-drei-saiten:handharfe",
+                "definitionKind": "shared",
+                "definitionCategory": "sonstiges",
+                "unit": "1 Instrument",
+                "attributes": [],
+                "tags": [],
+                "title": "Handharfe",
+                "category": "zupf",
+                "badge": "Ladenware",
+                "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/items/handharfe.webp",
+                "description": "<p>Eine tragbare Harfe mit hellem Rahmen und deutlichen oberen Tönen.</p>",
+                "origin": "Zu den Drei Saiten · Gwynthor-Stadt",
+                "usageTags": [
+                  "Zupfinstrumente"
+                ],
+                "features": [
+                  {
+                    "text": "1 Instrument"
+                  }
+                ],
+                "priceNote": "Der Preis gilt für die angegebene Verkaufseinheit.",
+                "conditions": "Aus dem laufenden Sortiment. Besondere Ausführungen werden am Tresen vereinbart."
+              },
+              {
+                "status": "available",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 270,
+                "descriptionTitle": "Ausführung",
+                "featuresTitle": "Verkaufseinheit",
+                "usageTitle": "Verwendung",
+                "originTitle": "Werkstatt",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Übergabe",
+                "priceMin": "28",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "llethwyn-drei-saiten:holzfloete",
+                "canonicalKey": "llethwyn-drei-saiten:holzfloete",
+                "definitionKind": "shared",
+                "definitionCategory": "sonstiges",
+                "unit": "1 Instrument",
+                "attributes": [],
+                "tags": [],
+                "title": "Holzflöte",
+                "category": "blas",
+                "badge": "Ladenware",
+                "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/items/holzfloete.webp",
+                "description": "<p>Eine glatte, schlichte Holzflöte mit weichem Ton für kleine Räume.</p>",
+                "origin": "Zu den Drei Saiten · Gwynthor-Stadt",
+                "usageTags": [
+                  "Blasinstrumente"
+                ],
+                "features": [
+                  {
+                    "text": "1 Instrument"
+                  }
+                ],
+                "priceNote": "Der Preis gilt für die angegebene Verkaufseinheit.",
+                "conditions": "Aus dem laufenden Sortiment. Besondere Ausführungen werden am Tresen vereinbart."
+              },
+              {
+                "status": "available",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 270,
+                "descriptionTitle": "Ausführung",
+                "featuresTitle": "Verkaufseinheit",
+                "usageTitle": "Verwendung",
+                "originTitle": "Werkstatt",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Übergabe",
+                "priceMin": "64",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "llethwyn-drei-saiten:doppelfloete",
+                "canonicalKey": "llethwyn-drei-saiten:doppelfloete",
+                "definitionKind": "shared",
+                "definitionCategory": "sonstiges",
+                "unit": "1 Instrument",
+                "attributes": [],
+                "tags": [],
+                "title": "Doppelflöte",
+                "category": "blas",
+                "badge": "Ladenware",
+                "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/items/doppelfloete.webp",
+                "description": "<p>Zwei Flötenstimmen in einem Stück für ruhige Begleitungen und Spielstücke.</p>",
+                "origin": "Zu den Drei Saiten · Gwynthor-Stadt",
+                "usageTags": [
+                  "Blasinstrumente"
+                ],
+                "features": [
+                  {
+                    "text": "1 Instrument"
+                  }
+                ],
+                "priceNote": "Der Preis gilt für die angegebene Verkaufseinheit.",
+                "conditions": "Aus dem laufenden Sortiment. Besondere Ausführungen werden am Tresen vereinbart."
+              },
+              {
+                "status": "available",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 270,
+                "descriptionTitle": "Ausführung",
+                "featuresTitle": "Verkaufseinheit",
+                "usageTitle": "Verwendung",
+                "originTitle": "Werkstatt",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Übergabe",
+                "priceMin": "54",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "llethwyn-drei-saiten:handtrommel",
+                "canonicalKey": "llethwyn-drei-saiten:handtrommel",
+                "definitionKind": "shared",
+                "definitionCategory": "sonstiges",
+                "unit": "1 Instrument",
+                "attributes": [],
+                "tags": [],
+                "title": "Handtrommel",
+                "category": "schlag",
+                "badge": "Ladenware",
+                "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/items/handtrommel.webp",
+                "description": "<p>Eine runde Handtrommel mit kräftiger Mitte für Tanz, Reise und Feste.</p>",
+                "origin": "Zu den Drei Saiten · Gwynthor-Stadt",
+                "usageTags": [
+                  "Schlaginstrumente"
+                ],
+                "features": [
+                  {
+                    "text": "1 Instrument"
+                  }
+                ],
+                "priceNote": "Der Preis gilt für die angegebene Verkaufseinheit.",
+                "conditions": "Aus dem laufenden Sortiment. Besondere Ausführungen werden am Tresen vereinbart."
+              },
+              {
+                "status": "available",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 270,
+                "descriptionTitle": "Ausführung",
+                "featuresTitle": "Verkaufseinheit",
+                "usageTitle": "Verwendung",
+                "originTitle": "Werkstatt",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Übergabe",
+                "priceMin": "42",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "llethwyn-drei-saiten:rahmentrommel",
+                "canonicalKey": "llethwyn-drei-saiten:rahmentrommel",
+                "definitionKind": "shared",
+                "definitionCategory": "sonstiges",
+                "unit": "1 Instrument",
+                "attributes": [],
+                "tags": [],
+                "title": "Rahmentrommel",
+                "category": "schlag",
+                "badge": "Ladenware",
+                "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/items/rahmentrommel.webp",
+                "description": "<p>Eine flache Trommel mit einfachem Holzreif, die sich leicht tragen lässt.</p>",
+                "origin": "Zu den Drei Saiten · Gwynthor-Stadt",
+                "usageTags": [
+                  "Schlaginstrumente"
+                ],
+                "features": [
+                  {
+                    "text": "1 Instrument"
+                  }
+                ],
+                "priceNote": "Der Preis gilt für die angegebene Verkaufseinheit.",
+                "conditions": "Aus dem laufenden Sortiment. Besondere Ausführungen werden am Tresen vereinbart."
+              },
+              {
+                "status": "available",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 270,
+                "descriptionTitle": "Ausführung",
+                "featuresTitle": "Verkaufseinheit",
+                "usageTitle": "Verwendung",
+                "originTitle": "Werkstatt",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Übergabe",
+                "priceMin": "12",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "llethwyn-drei-saiten:saitensatz",
+                "canonicalKey": "llethwyn-drei-saiten:saitensatz",
+                "definitionKind": "shared",
+                "definitionCategory": "sonstiges",
+                "unit": "1 passender Satz",
+                "attributes": [],
+                "tags": [],
+                "title": "Saitensatz",
+                "category": "zubehoer",
+                "badge": "Ladenware",
+                "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/items/saitensatz.webp",
+                "description": "<p>Ersatzsaiten. Die Werkstatt wählt den Satz passend zur Instrumentengruppe aus.</p>",
+                "origin": "Zu den Drei Saiten · Gwynthor-Stadt",
+                "usageTags": [
+                  "Zubehör"
+                ],
+                "features": [
+                  {
+                    "text": "1 passender Satz"
+                  }
+                ],
+                "priceNote": "Der Preis gilt für die angegebene Verkaufseinheit.",
+                "conditions": "Aus dem laufenden Sortiment. Besondere Ausführungen werden am Tresen vereinbart."
+              },
+              {
+                "status": "available",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 270,
+                "descriptionTitle": "Ausführung",
+                "featuresTitle": "Verkaufseinheit",
+                "usageTitle": "Verwendung",
+                "originTitle": "Werkstatt",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Übergabe",
+                "priceMin": "31",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "llethwyn-drei-saiten:geigenbogen",
+                "canonicalKey": "llethwyn-drei-saiten:geigenbogen",
+                "definitionKind": "shared",
+                "definitionCategory": "sonstiges",
+                "unit": "1 Stück",
+                "attributes": [],
+                "tags": [],
+                "title": "Geigenbogen",
+                "category": "zubehoer",
+                "badge": "Ladenware",
+                "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/items/geigenbogen.webp",
+                "description": "<p>Ein schlichter Ersatzbogen für Geige oder Violine.</p>",
+                "origin": "Zu den Drei Saiten · Gwynthor-Stadt",
+                "usageTags": [
+                  "Zubehör"
+                ],
+                "features": [
+                  {
+                    "text": "1 Stück"
+                  }
+                ],
+                "priceNote": "Der Preis gilt für die angegebene Verkaufseinheit.",
+                "conditions": "Aus dem laufenden Sortiment. Besondere Ausführungen werden am Tresen vereinbart."
+              },
+              {
+                "status": "available",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 270,
+                "descriptionTitle": "Ausführung",
+                "featuresTitle": "Verkaufseinheit",
+                "usageTitle": "Verwendung",
+                "originTitle": "Werkstatt",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Übergabe",
+                "priceMin": "18",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "llethwyn-drei-saiten:futteral",
+                "canonicalKey": "llethwyn-drei-saiten:futteral",
+                "definitionKind": "shared",
+                "definitionCategory": "sonstiges",
+                "unit": "1 Stück",
+                "attributes": [],
+                "tags": [],
+                "title": "Futteral",
+                "category": "zubehoer",
+                "badge": "Ladenware",
+                "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/items/futteral.webp",
+                "description": "<p>Eine weiche ausgepolsterte Hülle. Die passende Form wird vor der Ausgabe gewählt.</p>",
+                "origin": "Zu den Drei Saiten · Gwynthor-Stadt",
+                "usageTags": [
+                  "Zubehör"
+                ],
+                "features": [
+                  {
+                    "text": "1 Stück"
+                  }
+                ],
+                "priceNote": "Der Preis gilt für die angegebene Verkaufseinheit.",
+                "conditions": "Aus dem laufenden Sortiment. Besondere Ausführungen werden am Tresen vereinbart."
+              },
+              {
+                "status": "available",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 270,
+                "descriptionTitle": "Ausführung",
+                "featuresTitle": "Verkaufseinheit",
+                "usageTitle": "Verwendung",
+                "originTitle": "Werkstatt",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Übergabe",
+                "priceMin": "37",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "llethwyn-drei-saiten:etui",
+                "canonicalKey": "llethwyn-drei-saiten:etui",
+                "definitionKind": "shared",
+                "definitionCategory": "sonstiges",
+                "unit": "1 Stück",
+                "attributes": [],
+                "tags": [],
+                "title": "Etui",
+                "category": "zubehoer",
+                "badge": "Ladenware",
+                "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/items/etui.webp",
+                "description": "<p>Ein festes ausgekleidetes Etui für ein kleines Instrument nebst Zubehör.</p>",
+                "origin": "Zu den Drei Saiten · Gwynthor-Stadt",
+                "usageTags": [
+                  "Zubehör"
+                ],
+                "features": [
+                  {
+                    "text": "1 Stück"
+                  }
+                ],
+                "priceNote": "Der Preis gilt für die angegebene Verkaufseinheit.",
+                "conditions": "Aus dem laufenden Sortiment. Besondere Ausführungen werden am Tresen vereinbart."
+              }
+            ]
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "commentThreadKey": "llethwyn-drei-saiten-schaustuecke",
+          "pageTitle": "Vier Schaustücke",
+          "tradeCatalogPage": true,
+          "tradeCatalog": {
+            "headerIcon": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/branding/schild.webp",
+            "title": "Güterregister",
+            "subtitle": "Vier Schaustücke · Zu den Drei Saiten",
+            "categories": [
+              {
+                "id": "schaustuecke",
+                "label": "Schaustücke"
+              }
+            ],
+            "allLabel": "Alle Waren",
+            "filterLabel": "Vier Schaustücke",
+            "searchPlaceholder": "Im Sortiment suchen …",
+            "noteTitle": "Vier einzelne Stücke",
+            "noteText": "Die Werkstatt gibt jedes Stück nach einer Klangprobe und Sichtung aus. Ausführung und Klang bestimmen die Preisstufe.",
+            "items": [
+              {
+                "status": "available",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 270,
+                "descriptionTitle": "Ausführung",
+                "featuresTitle": "Verkaufseinheit",
+                "usageTitle": "Verwendung",
+                "originTitle": "Werkstatt",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Übergabe",
+                "priceMin": "478",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "llethwyn-drei-saiten:rosette-von-lynthor",
+                "canonicalKey": "llethwyn-drei-saiten:rosette-von-lynthor",
+                "definitionKind": "unique",
+                "definitionCategory": "sonstiges",
+                "unit": "1 Zierlaute",
+                "attributes": [],
+                "tags": [],
+                "title": "Rosette von Lynthor",
+                "category": "schaustuecke",
+                "badge": "Schaustück · einmalig",
+                "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/items/rosette-von-lynthor.webp",
+                "description": "<p>Eine Laute mit geschnittener Rosette, hellem eingelegtem Rand und warmer Stimme. Der Name erinnert an die Werkstattverbindung nach Lynthor.</p>",
+                "origin": "Zu den Drei Saiten · Gwynthor-Stadt",
+                "usageTags": [
+                  "Schaustücke"
+                ],
+                "features": [
+                  {
+                    "text": "1 Zierlaute"
+                  }
+                ],
+                "priceNote": "Der Preis gilt für die angegebene Verkaufseinheit.",
+                "conditions": "Ein Exemplar. Kauf und Übergabe nach der Sichtung."
+              },
+              {
+                "status": "available",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 270,
+                "descriptionTitle": "Ausführung",
+                "featuresTitle": "Verkaufseinheit",
+                "usageTitle": "Verwendung",
+                "originTitle": "Werkstatt",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Übergabe",
+                "priceMin": "525",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "llethwyn-drei-saiten:seidenabend",
+                "canonicalKey": "llethwyn-drei-saiten:seidenabend",
+                "definitionKind": "unique",
+                "definitionCategory": "sonstiges",
+                "unit": "1 Konzertvioline",
+                "attributes": [],
+                "tags": [],
+                "title": "Seidenabend",
+                "category": "schaustuecke",
+                "badge": "Schaustück · einmalig",
+                "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/items/seidenabend.webp",
+                "description": "<p>Eine rotbraune Konzertvioline mit fein eingelegter Randzeichnung und tragendem Ton.</p>",
+                "origin": "Zu den Drei Saiten · Gwynthor-Stadt",
+                "usageTags": [
+                  "Schaustücke"
+                ],
+                "features": [
+                  {
+                    "text": "1 Konzertvioline"
+                  }
+                ],
+                "priceNote": "Der Preis gilt für die angegebene Verkaufseinheit.",
+                "conditions": "Ein Exemplar. Kauf und Übergabe nach der Sichtung."
+              },
+              {
+                "status": "available",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 270,
+                "descriptionTitle": "Ausführung",
+                "featuresTitle": "Verkaufseinheit",
+                "usageTitle": "Verwendung",
+                "originTitle": "Werkstatt",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Übergabe",
+                "priceMin": "552",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "llethwyn-drei-saiten:vier-morgen",
+                "canonicalKey": "llethwyn-drei-saiten:vier-morgen",
+                "definitionKind": "unique",
+                "definitionCategory": "sonstiges",
+                "unit": "1 Handharfe",
+                "attributes": [],
+                "tags": [],
+                "title": "Vier Morgen",
+                "category": "schaustuecke",
+                "badge": "Schaustück · einmalig",
+                "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/items/vier-morgen.webp",
+                "description": "<p>Eine kleine Harfe mit vier Blattmotiven am Rahmen. Die oberen Töne setzen hell und klar ein.</p>",
+                "origin": "Zu den Drei Saiten · Gwynthor-Stadt",
+                "usageTags": [
+                  "Schaustücke"
+                ],
+                "features": [
+                  {
+                    "text": "1 Handharfe"
+                  }
+                ],
+                "priceNote": "Der Preis gilt für die angegebene Verkaufseinheit.",
+                "conditions": "Ein Exemplar. Kauf und Übergabe nach der Sichtung."
+              },
+              {
+                "status": "available",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 270,
+                "descriptionTitle": "Ausführung",
+                "featuresTitle": "Verkaufseinheit",
+                "usageTitle": "Verwendung",
+                "originTitle": "Werkstatt",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Übergabe",
+                "priceMin": "146",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "llethwyn-drei-saiten:wasserstimme",
+                "canonicalKey": "llethwyn-drei-saiten:wasserstimme",
+                "definitionKind": "unique",
+                "definitionCategory": "sonstiges",
+                "unit": "1 Zierflöte",
+                "attributes": [],
+                "tags": [],
+                "title": "Wasserstimme",
+                "category": "schaustuecke",
+                "badge": "Schaustück · einmalig",
+                "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/items/wasserstimme.webp",
+                "description": "<p>Dunkle Zierflöte mit silberfarbenen Linien und einem feinen Wellenmotiv. Ihr Ton ist weich und ruhig.</p>",
+                "origin": "Zu den Drei Saiten · Gwynthor-Stadt",
+                "usageTags": [
+                  "Schaustücke"
+                ],
+                "features": [
+                  {
+                    "text": "1 Zierflöte"
+                  }
+                ],
+                "priceNote": "Der Preis gilt für die angegebene Verkaufseinheit.",
+                "conditions": "Ein Exemplar. Kauf und Übergabe nach der Sichtung."
+              }
+            ]
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "commentThreadKey": "llethwyn-drei-saiten-dienste",
+          "pageTitle": "Dienste",
+          "guildServicesPage": true,
+          "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/scenes/verkaufsraum.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "guildServices": {
+            "title": "Klang, Arbeit und Übergabe",
+            "introduction": "<p>Die Theke nimmt Instrumente und Wünsche auf. Klangproben finden in der Anspielstube statt. Lleucu und Anarawd entscheiden nach einer Sichtung, welche Arbeiten sich in der eigenen Werkstatt erledigen lassen.</p><p><a href=\"./AleriaAlmanach.html?entry=llethwyn-drei-saiten&amp;thread=llethwyn-drei-saiten%3A%3Asession%3Allethwyn-drei-saiten-verkaufsraum\">Zur Auftragsannahme</a></p>",
+            "process": "<p>Die Theke erfasst das Anliegen und vereinbart mit der Werkstatt einen Termin. Preis, Zubehör und Übergabe werden vor Auftragsbeginn besprochen.</p>",
+            "conditions": "<p>Maßstücke, aufwendige Reparaturen und Bühnenaufträge erhalten ein eigenes Angebot. Für die spätere Abholung ist der Auftragszettel mitzubringen.</p>",
+            "services": [
+              {
+                "title": "Stimmen und Klangprobe",
+                "icon": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/services/klangprobe.webp",
+                "description": "<p>Lleucu prüft den Klang und spielt das Stück in der ruhigen Anspielstube an.</p>",
+                "clients": "Spielleute und Instrumentenbesitzer",
+                "scope": "Ein Instrument mit kurzer Übergabeprobe.",
+                "terms": "Termin am Tresen vereinbaren."
+              },
+              {
+                "title": "Reparatur und Ausbesserung",
+                "icon": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/services/reparatur.webp",
+                "description": "<p>Die Werkstatt prüft ein mitgebrachtes Instrument und nennt danach Umfang und Kosten.</p>",
+                "clients": "Besitzer beschädigter Instrumente",
+                "scope": "Ein Instrument zur Sichtung.",
+                "terms": "Befund vor Preis und Termin."
+              },
+              {
+                "title": "Maßanfertigung",
+                "icon": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/services/massanfertigung.webp",
+                "description": "<p>Anarawd bespricht Instrument, Ausstattung und Ausführung. Lleucu übernimmt die Abnahme.</p>",
+                "clients": "Musiker, Haushalte und Bühnen",
+                "scope": "Ein Stück nach vereinbarter Ausführung.",
+                "terms": "Auftrag und Abholtermin werden im Kontor festgehalten."
+              },
+              {
+                "title": "Übergabe für einen Bühnenauftrag",
+                "icon": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/services/buehnenuebergabe.webp",
+                "description": "<p>Instrument, Futteral und vereinbartes Zubehör werden gemeinsam kontrolliert und zur Abholung bereitgelegt.</p>",
+                "clients": "Bühnen und Spielgruppen",
+                "scope": "Ein vereinbarter Auftrag mit Zubehör.",
+                "terms": "Stückliste und Übergabezeit am Tresen abstimmen."
+              }
+            ]
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "commentThreadKey": "llethwyn-drei-saiten-verkaufsraum",
+          "pageTitle": "Verkaufsraum",
+          "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/scenes/verkaufsraum.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "person--haus-llethwyn--anarawd-llethwyn",
+            "person--haus-llethwyn--lleucu-llethwyn"
+          ],
+          "sessionLocation": "Zu den Drei Saiten · Verkaufsraum",
+          "sessionIntro": "<p>Neben zwei hölzernen Flöten liegt ein neues Saitenbündel auf dem Tresen. Anarawd räumt eine freie Stelle beiseite, noch bevor der Besucher das beschädigte Instrument aus der Hülle nimmt. Hier werden Käufe, Klangproben und Reparaturen aufgenommen.</p>",
+          "sessionHint": "Ein Instrument ansehen, eine Reparatur anfragen oder einen Termin vereinbaren.",
+          "sessionEmptyTitle": "Verkaufsraum",
+          "sessionEmptyText": "Hier kann eine neue Szene beginnen.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "commentThreadKey": "llethwyn-drei-saiten-werkstatt",
+          "pageTitle": "Werkstatt",
+          "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/scenes/werkstatt.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "person--haus-llethwyn--lleucu-llethwyn",
+            "person--haus-llethwyn--ioan-llethwyn"
+          ],
+          "sessionLocation": "Zu den Drei Saiten · Werkstatt",
+          "sessionIntro": "<p>Lleucu prüft ein fertiges Instrument im Seitenlicht. Ioan legt sein Werkzeug weg, als ein Besucher in der Tür erscheint. Zwei Aufträge sind zur Abnahme bereit und einer wartet noch auf das Zubehör.</p>",
+          "sessionHint": "Eine Reparatur besprechen oder ein fertiges Instrument mit Lleucu prüfen.",
+          "sessionEmptyTitle": "Werkstatt",
+          "sessionEmptyText": "Hier kann eine neue Szene beginnen.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "commentThreadKey": "llethwyn-drei-saiten-kontor",
+          "pageTitle": "Kontor",
+          "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/scenes/kontor.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "person--haus-llethwyn--anarawd-llethwyn",
+            "person--haus-llethwyn--madryn-llethwyn"
+          ],
+          "sessionLocation": "Zu den Drei Saiten · Kontor",
+          "sessionIntro": "<p>Auf Anarawds Tisch liegen ein Saitenmuster, ein offener Brief aus Lynthor und eine kurze Liste bestellter Stücke. Madryn setzt neben einen Auftrag das Zeichen für die nächste Lieferung.</p>",
+          "sessionHint": "Über eine Lieferung, ein Angebot oder einen Übergabetermin sprechen.",
+          "sessionEmptyTitle": "Kontor",
+          "sessionEmptyText": "Hier kann eine neue Szene beginnen.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "commentThreadKey": "llethwyn-drei-saiten-anspielstube",
+          "pageTitle": "Anspielstube",
+          "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/scenes/anspielstube.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "person--haus-llethwyn--lleucu-llethwyn",
+            "person--haus-llethwyn--seren-llethwyn",
+            "person--haus-llethwyn--tegwen-llethwyn"
+          ],
+          "sessionLocation": "Zu den Drei Saiten · Anspielstube",
+          "sessionIntro": "<p>Zwei Bänke und ein einfacher Notenständer lassen in der Stube Platz für eine kleine Probe. Seren stimmt sich mit Tegwen über den Einsatz ab. Lleucu bringt ein Instrument vorbei, dessen Klang sie in dem ruhigen Raum hören möchte.</p>",
+          "sessionHint": "Eine Klangprobe miterleben oder mit Seren über einen Bühnenauftritt sprechen.",
+          "sessionEmptyTitle": "Anspielstube",
+          "sessionEmptyText": "Hier kann eine neue Szene beginnen.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "commentThreadKey": "llethwyn-drei-saiten-abhollager",
+          "pageTitle": "Abhollager",
+          "image": "/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/scenes/abhollager.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "person--haus-llethwyn--lleucu-llethwyn",
+            "person--haus-llethwyn--madryn-llethwyn"
+          ],
+          "sessionLocation": "Zu den Drei Saiten · Abhollager",
+          "sessionIntro": "<p>Mehrere Futterale stehen einzeln an der Wand. Lleucu vergleicht den Abholzettel mit dem Zubehör auf der gepolsterten Bank und öffnet das Etui für die letzte Sichtung.</p>",
+          "sessionHint": "Ein verpacktes Stück mit Auftragszettel abholen.",
+          "sessionEmptyTitle": "Abhollager",
+          "sessionEmptyText": "Hier kann eine neue Szene beginnen.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        }
+      ]
+    },
+    "section": {
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Gwynthor-Stadt"
+      ],
+      "key": "Gwynthor-Stadt"
+    }
+  }
+}
