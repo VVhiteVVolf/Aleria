@@ -28,6 +28,11 @@ export const REVISED_FAMILY_TRIVIA = [
 ];
 
 export const NEW_FAMILY_TRIVIA = [
+  { id: 'angor-chronik-01', houseId: 'angor', text: 'Huw Saethwyr ernannte Kynwrig Angor zunächst zum Hauptmann von Caer Gwaunhir. Später übertrug er ihm dort das Amt des Lehenswarts auf Lebenszeit.' },
+  { id: 'gorwel-1-chronik-01', houseId: 'gorwel-1', text: 'Die Gorwel betreiben in Morfaen eine Seefahrtschule. Dort lernen auch junge Angehörige der Saethwyr, auf See zu navigieren.' },
+  { id: 'tymestl-chronik-01', houseId: 'tymestl', text: 'Am befestigten Stammsitz der Tymestl bei Morfaen liegen ein eigener Hafen und eine kleine Werft. Dort baut und repariert die Familie Schiffe.' },
+  { id: 'haus-glynnaer-chronik-01', houseId: 'haus-glynnaer', text: 'Vier Kinder Ceredans führen die Familie Glynnaer in eigenen Linien fort. Neryssas Heirat ist als Wegheirat verzeichnet.' },
+  { id: 'haus-llethwyn-chronik-01', houseId: 'haus-llethwyn', text: 'Die drei fortgeführten Linien der Llethwyn gehen auf Anarawd, Seren und Elidyr zurück. Sie sind Kinder Iorwerins.' },
   { id: 'haus-hyfryd-chronik-01', houseId: 'haus-hyfryd', text: 'Grelod Liebkind lernte Iorwerth Hyfryd 1689 auf dem Gwynthorer Markt kennen. Nach seinem Tod wurde sie zur Vorsteherin des Rhoslyn-Draig-Hauses gewählt.' },
   { id: 'haus-melyn-chronik-01', houseId: 'haus-melyn', text: 'Iorath Melyn reiste am 9. Lichtkehr 1740 mit dem Söldner Raban nach Llysfaen, um dort Schriftstücke abzugeben. Am Folgetag bestätigten beide die sichere Rückkehr.' },
   { id: "haus-aderyn-chronik-01", houseId: "haus-aderyn", text: "Penbryn begann als Außenposten im Gebirge. Für die Aderyn ist die Pflege der Rotmilane bis heute eine Kunst, die ebenso zur Erziehung gehört wie Bogen und Schwert." },

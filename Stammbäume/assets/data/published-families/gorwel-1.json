@@ -1,31 +1,31 @@
 {
   "schemaVersion": 1,
   "familyId": "gorwel-1",
-  "revision": 1,
-  "updatedAt": "2026-12-08T20:14:46.228Z",
+  "revision": 2,
+  "updatedAt": "2026-12-08T20:44:37.948Z",
   "family": {
     "schema": "aleria.family-tree",
     "schemaVersion": 1,
     "document": {
       "id": "gorwel-1",
-      "title": "Gorwel 1",
+      "title": "Haus Gorwel",
       "motto": "„Hinter jedem Horizont liegt ein neuer.“",
-      "description": "",
-      "emblem": "blob:https://imgur.com/a92f265a-3043-40dd-817b-149e5a86018c",
+      "description": "Ritterhaus aus der Hafensiedlung Morfaen. Die Gorwel dienen Haus Saethwyr und unterhalten eine Seefahrtschule.",
+      "emblem": "assets/images/houses/Llamreis Ankunft/Haus_Gorwel/gorwel-wappen-v1.png",
       "houseProfile": {
         "rankId": "knight",
-        "seat": "",
-        "barony": "",
-        "county": "",
-        "kingdom": "",
+        "seat": "Morfaen",
+        "barony": "Llamreis Ankunft",
+        "county": "Celtigerns Wacht",
+        "kingdom": "Cenyr",
         "secondarySeats": [],
-        "liegeHouseId": "",
-        "liegeHouseName": "",
+        "liegeHouseId": "haus-saethwyr",
+        "liegeHouseName": "Haus Saethwyr",
         "regionEmblems": {
-          "seat": "",
-          "barony": "",
-          "county": "",
-          "kingdom": ""
+          "seat": "assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Morfaen.png",
+          "barony": "assets/images/regions/llamreis-ankunft.png",
+          "county": "assets/images/regions/celtigerns-wacht.png",
+          "kingdom": "assets/images/regions/koenigreich-cenyr.png"
         }
       }
     },
@@ -73,28 +73,50 @@
       {
         "id": "person-aca464b6",
         "worldPersonId": "person--gorwel-1--person-aca464b6",
-        "name": "??",
+        "name": "Abaelric Gorwel",
         "title": "",
         "sex": "male",
         "status": "dead",
         "birth": "1648",
         "death": "1720",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-gorwel/person-aca464b6-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-gorwel-1",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist eine redaktionelle Ergänzung aus dem Rheunwaith-Namensarchiv.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "notes": 2,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-57623e1e",
         "worldPersonId": "person--gorwel-1--person-57623e1e",
-        "name": "??",
+        "name": "unbekannter Ehepartner",
         "title": "",
         "sex": "unknown",
-        "status": "alive",
+        "status": "dead",
         "birth": "1650",
         "death": "1739",
         "portrait": "",
@@ -104,7 +126,24 @@
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "status": [
+              "alive"
+            ],
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFields": [
+            "status",
+            "name"
+          ],
+          "registryManagedFieldRevisions": {
+            "status": 1,
+            "name": 2
+          }
+        }
       },
       {
         "id": "person-3d6dd3f6",
@@ -115,91 +154,192 @@
         "status": "alive",
         "birth": "1669",
         "death": "",
-        "portrait": "blob:https://imgur.com/ebe8a912-ed95-4a2e-bf6d-672947314e58",
+        "portrait": "",
         "portraitPlaceholder": "auto",
         "houseId": "house-gorwel-1",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              "",
+              "blob:https://imgur.com/ebe8a912-ed95-4a2e-bf6d-672947314e58"
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-e47fa561",
         "worldPersonId": "person--gorwel-1--person-e47fa561",
-        "name": "??",
+        "name": "Gweneth Gorwel",
         "title": "",
         "sex": "female",
         "status": "alive",
         "birth": "1671",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-gorwel/person-e47fa561-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-gorwel-1",
         "familyRole": "core",
         "lineageRole": "mainline",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist eine redaktionelle Ergänzung aus dem Rheunwaith-Namensarchiv.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "notes": 2,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-0324723b",
         "worldPersonId": "person--gorwel-1--person-0324723b",
-        "name": "??",
+        "name": "Dyrwyn Gorwel",
         "title": "Ritter / Hofmeister Haus Saethwyr?",
         "sex": "male",
         "status": "alive",
         "birth": "1674",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-gorwel/person-0324723b-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-gorwel-1",
         "familyRole": "core",
         "lineageRole": "mainline",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist eine redaktionelle Ergänzung aus dem Rheunwaith-Namensarchiv.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "notes": 2,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-6c558b4b",
         "worldPersonId": "person--gorwel-1--person-6c558b4b",
-        "name": "??",
+        "name": "Rhewena Gorwel",
         "title": "",
         "sex": "female",
         "status": "alive",
         "birth": "1677",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-gorwel/person-6c558b4b-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-gorwel-1",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist eine redaktionelle Ergänzung aus dem Rheunwaith-Namensarchiv.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "notes": 2,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-0a4d9052",
         "worldPersonId": "person--gorwel-1--person-0a4d9052",
-        "name": "??",
+        "name": "Gwaedyr Gorwel",
         "title": "Ritter",
         "sex": "male",
         "status": "alive",
         "birth": "1679",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-gorwel/person-0a4d9052-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-gorwel-1",
         "familyRole": "core",
         "lineageRole": "mainline",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist eine redaktionelle Ergänzung aus dem Rheunwaith-Namensarchiv.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "notes": 2,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-88b934f2",
         "worldPersonId": "person--gorwel-1--person-88b934f2",
-        "name": "??",
+        "name": "unbekannter Ehepartner",
         "title": "",
         "sex": "female",
         "status": "alive",
@@ -212,12 +352,24 @@
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2
+          }
+        }
       },
       {
         "id": "person-5cf9ab4b",
         "worldPersonId": "person--gorwel-1--person-5cf9ab4b",
-        "name": "??",
+        "name": "unbekannter Ehepartner",
         "title": "",
         "sex": "male",
         "status": "alive",
@@ -230,12 +382,24 @@
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2
+          }
+        }
       },
       {
         "id": "person-c5a7dc2a",
         "worldPersonId": "person--gorwel-1--person-c5a7dc2a",
-        "name": "??",
+        "name": "unbekannter Ehepartner",
         "title": "",
         "sex": "female",
         "status": "alive",
@@ -248,12 +412,24 @@
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2
+          }
+        }
       },
       {
         "id": "person-e8745d7e",
         "worldPersonId": "person--gorwel-1--person-e8745d7e",
-        "name": "??",
+        "name": "unbekannter Ehepartner",
         "title": "",
         "sex": "male",
         "status": "alive",
@@ -266,12 +442,24 @@
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2
+          }
+        }
       },
       {
         "id": "person-68ee9f4a",
         "worldPersonId": "person--gorwel-1--person-68ee9f4a",
-        "name": "??",
+        "name": "unbekannter Ehepartner",
         "title": "",
         "sex": "female",
         "status": "alive",
@@ -284,25 +472,59 @@
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2
+          }
+        }
       },
       {
         "id": "person-8886a40f",
         "worldPersonId": "person--gorwel-1--person-8886a40f",
-        "name": "??",
+        "name": "Thalwen Gorwel",
         "title": "",
         "sex": "female",
         "status": "alive",
         "birth": "1692",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-gorwel/person-8886a40f-v2.webp",
         "portraitPlaceholder": "auto",
         "houseId": "",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist eine redaktionelle Ergänzung aus dem Rheunwaith-Namensarchiv.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "notes": 2,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-8423c6e1",
@@ -313,127 +535,272 @@
         "status": "alive",
         "birth": "1695",
         "death": "",
-        "portrait": "https://i.imgur.com/93x5DZD.jpeg",
+        "portrait": "assets/images/portraits/haus-gorwel/person-8423c6e1-v1.jpg",
         "portraitPlaceholder": "auto",
         "houseId": "",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              "",
+              "https://i.imgur.com/93x5DZD.jpeg"
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-f1f8127e",
         "worldPersonId": "person--gorwel-1--person-f1f8127e",
-        "name": "??",
+        "name": "Neddor Gorwel",
         "title": "",
         "sex": "male",
         "status": "alive",
         "birth": "1700",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-gorwel/person-f1f8127e-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-gorwel-1",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist eine redaktionelle Ergänzung aus dem Rheunwaith-Namensarchiv.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "notes": 2,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-62356452",
         "worldPersonId": "person--gorwel-1--person-62356452",
-        "name": "??",
+        "name": "Saithar Gorwel",
         "title": "",
         "sex": "male",
         "status": "alive",
         "birth": "1696",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-gorwel/person-62356452-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-gorwel-1",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist eine redaktionelle Ergänzung aus dem Rheunwaith-Namensarchiv.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "notes": 2,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-98f34213",
         "worldPersonId": "person--gorwel-1--person-98f34213",
-        "name": "??",
+        "name": "Nerella Gorwel",
         "title": "",
         "sex": "female",
         "status": "alive",
         "birth": "1698",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-gorwel/person-98f34213-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist eine redaktionelle Ergänzung aus dem Rheunwaith-Namensarchiv.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "notes": 2,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-57648c99",
         "worldPersonId": "person--gorwel-1--person-57648c99",
-        "name": "??",
+        "name": "Ellar Gorwel",
         "title": "",
         "sex": "male",
         "status": "alive",
         "birth": "1702",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-gorwel/person-57648c99-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-gorwel-1",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist eine redaktionelle Ergänzung aus dem Rheunwaith-Namensarchiv.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "notes": 2,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-e1a4c4c9",
         "worldPersonId": "person--gorwel-1--person-e1a4c4c9",
-        "name": "??",
+        "name": "Thalyr Gorwel",
         "title": "",
         "sex": "male",
         "status": "alive",
         "birth": "1702",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-gorwel/person-e1a4c4c9-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-gorwel-1",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist eine redaktionelle Ergänzung aus dem Rheunwaith-Namensarchiv.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "notes": 2,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-efb5450c",
         "worldPersonId": "person--gorwel-1--person-efb5450c",
-        "name": "??",
+        "name": "Cyria Gorwel",
         "title": "",
         "sex": "female",
         "status": "alive",
         "birth": "1706",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-gorwel/person-efb5450c-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist eine redaktionelle Ergänzung aus dem Rheunwaith-Namensarchiv.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "notes": 2,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-04a3d3c6",
         "worldPersonId": "person--gorwel-1--person-04a3d3c6",
-        "name": "??",
+        "name": "unbekannter Ehepartner",
         "title": "??",
         "sex": "male",
         "status": "alive",
@@ -446,12 +813,24 @@
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2
+          }
+        }
       },
       {
         "id": "person-8e371c92",
         "worldPersonId": "person--gorwel-1--person-8e371c92",
-        "name": "??",
+        "name": "unbekannter Ehepartner",
         "title": "",
         "sex": "female",
         "status": "alive",
@@ -464,12 +843,24 @@
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2
+          }
+        }
       },
       {
         "id": "person-2345fc17",
         "worldPersonId": "person--gorwel-1--person-2345fc17",
-        "name": "??",
+        "name": "unbekannter Ehepartner",
         "title": "",
         "sex": "female",
         "status": "alive",
@@ -482,12 +873,24 @@
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2
+          }
+        }
       },
       {
         "id": "person-4f2fb71e",
         "worldPersonId": "person--gorwel-1--person-4f2fb71e",
-        "name": "??",
+        "name": "unbekannter Ehepartner",
         "title": "",
         "sex": "female",
         "status": "alive",
@@ -500,12 +903,24 @@
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2
+          }
+        }
       },
       {
         "id": "person-3cfd5871",
         "worldPersonId": "person--gorwel-1--person-3cfd5871",
-        "name": "??",
+        "name": "unbekannter Ehepartner",
         "title": "",
         "sex": "male",
         "status": "alive",
@@ -518,12 +933,24 @@
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2
+          }
+        }
       },
       {
         "id": "person-98da0f15",
         "worldPersonId": "person--gorwel-1--person-98da0f15",
-        "name": "??",
+        "name": "unbekannter Ehepartner",
         "title": "",
         "sex": "female",
         "status": "alive",
@@ -536,12 +963,24 @@
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2
+          }
+        }
       },
       {
         "id": "person-55fe96e9",
         "worldPersonId": "person--gorwel-1--person-55fe96e9",
-        "name": "??",
+        "name": "unbekannter Ehepartner",
         "title": "",
         "sex": "female",
         "status": "alive",
@@ -554,12 +993,24 @@
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2
+          }
+        }
       },
       {
         "id": "person-cced3426",
         "worldPersonId": "person--gorwel-1--person-cced3426",
-        "name": "??",
+        "name": "unbekannter Ehepartner",
         "title": "",
         "sex": "male",
         "status": "alive",
@@ -572,7 +1023,19 @@
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2
+          }
+        }
       },
       {
         "id": "person-8487aaa7",
@@ -583,212 +1046,467 @@
         "status": "alive",
         "birth": "1720",
         "death": "",
-        "portrait": "https://i.imgur.com/zKJZQgD.jpeg",
+        "portrait": "assets/images/portraits/haus-gorwel/person-8487aaa7-v1.jpg",
         "portraitPlaceholder": "auto",
         "houseId": "house-gorwel-1",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              "",
+              "https://i.imgur.com/zKJZQgD.jpeg"
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-5eb0c134",
         "worldPersonId": "person--gorwel-1--person-5eb0c134",
-        "name": "??",
+        "name": "Brenwyn Gorwel",
         "title": "",
         "sex": "male",
         "status": "alive",
         "birth": "1723",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-gorwel/person-5eb0c134-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-gorwel-1",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist eine redaktionelle Ergänzung aus dem Rheunwaith-Namensarchiv.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "notes": 2,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-6abf9bc3",
         "worldPersonId": "person--gorwel-1--person-6abf9bc3",
-        "name": "??",
+        "name": "Gwenia Gorwel",
         "title": "",
         "sex": "female",
         "status": "alive",
         "birth": "1724",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-gorwel/person-6abf9bc3-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist eine redaktionelle Ergänzung aus dem Rheunwaith-Namensarchiv.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "notes": 2,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-174bb14b",
         "worldPersonId": "person--gorwel-1--person-174bb14b",
-        "name": "??",
+        "name": "Lleiryn Gorwel",
         "title": "",
         "sex": "female",
         "status": "alive",
         "birth": "1726",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-gorwel/person-174bb14b-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-gorwel-1",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist eine redaktionelle Ergänzung aus dem Rheunwaith-Namensarchiv.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "notes": 2,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-57b1c058",
         "worldPersonId": "person--gorwel-1--person-57b1c058",
-        "name": "??",
+        "name": "Kyrban Gorwel",
         "title": "",
         "sex": "male",
         "status": "alive",
         "birth": "1729",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-gorwel/person-57b1c058-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-gorwel-1",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist eine redaktionelle Ergänzung aus dem Rheunwaith-Namensarchiv.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "notes": 2,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-3833480a",
         "worldPersonId": "person--gorwel-1--person-3833480a",
-        "name": "??",
+        "name": "Iwran Gorwel",
         "title": "Ritter",
         "sex": "male",
         "status": "alive",
         "birth": "1722",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-gorwel/person-3833480a-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-gorwel-1",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist eine redaktionelle Ergänzung aus dem Rheunwaith-Namensarchiv.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "notes": 2,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-8153ba2e",
         "worldPersonId": "person--gorwel-1--person-8153ba2e",
-        "name": "??",
+        "name": "Helygena Gorwel",
         "title": "",
         "sex": "female",
         "status": "alive",
         "birth": "1725",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-gorwel/person-8153ba2e-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-gorwel-1",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist eine redaktionelle Ergänzung aus dem Rheunwaith-Namensarchiv.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "notes": 2,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-cead4556",
         "worldPersonId": "person--gorwel-1--person-cead4556",
-        "name": "??",
+        "name": "Avelys Gorwel",
         "title": "",
         "sex": "female",
         "status": "alive",
         "birth": "1724",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-gorwel/person-cead4556-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-gorwel-1",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist eine redaktionelle Ergänzung aus dem Rheunwaith-Namensarchiv.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "notes": 2,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-1291ba31",
         "worldPersonId": "person--gorwel-1--person-1291ba31",
-        "name": "??",
+        "name": "Lleuen Gorwel",
         "title": "",
         "sex": "male",
         "status": "alive",
         "birth": "1727",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-gorwel/person-1291ba31-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-gorwel-1",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist eine redaktionelle Ergänzung aus dem Rheunwaith-Namensarchiv.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "notes": 2,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-0e436219",
         "worldPersonId": "person--gorwel-1--person-0e436219",
-        "name": "??",
+        "name": "Uwchyr Gorwel",
         "title": "",
         "sex": "male",
         "status": "alive",
         "birth": "1726",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-gorwel/person-0e436219-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-gorwel-1",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist eine redaktionelle Ergänzung aus dem Rheunwaith-Namensarchiv.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "notes": 2,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-fa53eca2",
         "worldPersonId": "person--gorwel-1--person-fa53eca2",
-        "name": "??",
+        "name": "Uffyra Gorwel",
         "title": "",
         "sex": "female",
         "status": "alive",
         "birth": "1732",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-gorwel/person-fa53eca2-v2.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-gorwel-1",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist eine redaktionelle Ergänzung aus dem Rheunwaith-Namensarchiv.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "notes": 2,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-0975d2c6",
         "worldPersonId": "person--gorwel-1--person-0975d2c6",
-        "name": "??",
+        "name": "Perian Gorwel",
         "title": "",
         "sex": "male",
         "status": "alive",
         "birth": "1730",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-gorwel/person-0975d2c6-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-gorwel-1",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist eine redaktionelle Ergänzung aus dem Rheunwaith-Namensarchiv.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 2,
+            "notes": 2,
+            "portrait": 1
+          }
+        }
       }
     ],
     "partnerships": [
@@ -1416,13 +2134,168 @@
     "houses": [
       {
         "id": "house-gorwel-1",
-        "name": "Gorwel 1",
+        "name": "Haus Gorwel",
         "motto": "„Hinter jedem Horizont liegt ein neuer.“",
-        "emblem": "blob:https://imgur.com/a92f265a-3043-40dd-817b-149e5a86018c",
+        "emblem": "assets/images/houses/Llamreis Ankunft/Haus_Gorwel/gorwel-wappen-v1.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "Gorwel 1"
+            ],
+            "emblem": [
+              "blob:https://imgur.com/a92f265a-3043-40dd-817b-149e5a86018c",
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "emblem"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 1,
+            "emblem": 1
+          }
+        }
+      },
+      {
+        "id": "house-unbekannt-person-e47fa561",
+        "name": "Unbekanntes Haus",
+        "motto": "",
+        "emblem": "",
+        "status": "active"
+      },
+      {
+        "id": "house-unbekannt-person-6c558b4b",
+        "name": "Unbekanntes Haus",
+        "motto": "",
+        "emblem": "",
+        "status": "active"
+      },
+      {
+        "id": "house-unbekannt-person-8886a40f",
+        "name": "Unbekanntes Haus",
+        "motto": "",
+        "emblem": "",
+        "status": "active"
+      },
+      {
+        "id": "house-unbekannt-person-98f34213",
+        "name": "Unbekanntes Haus",
+        "motto": "",
+        "emblem": "",
+        "status": "active"
+      },
+      {
+        "id": "house-unbekannt-person-efb5450c",
+        "name": "Unbekanntes Haus",
+        "motto": "",
+        "emblem": "",
         "status": "active"
       }
     ],
-    "cadetBranches": [],
+    "cadetBranches": [
+      {
+        "id": "wegverheiratet-person-e47fa561",
+        "name": "Unbekanntes Haus",
+        "subtitle": "Wegverheiratet",
+        "linkType": "married-away",
+        "parentPartnershipId": "partnership-b5c2675b",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-unbekannt-person-e47fa561",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "iron",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-unbekannt",
+        "notes": "Die Ehe ist in der Stammbaumquelle erfasst. Der Name des Zielhauses ist offen.",
+        "extensions": {
+          "chartAlignBelowPartnership": true
+        }
+      },
+      {
+        "id": "wegverheiratet-person-6c558b4b",
+        "name": "Unbekanntes Haus",
+        "subtitle": "Wegverheiratet",
+        "linkType": "married-away",
+        "parentPartnershipId": "partnership-b51edfde",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-unbekannt-person-6c558b4b",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "iron",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-unbekannt",
+        "notes": "Die Ehe ist in der Stammbaumquelle erfasst. Der Name des Zielhauses ist offen.",
+        "extensions": {
+          "chartAlignBelowPartnership": true
+        }
+      },
+      {
+        "id": "wegverheiratet-person-8886a40f",
+        "name": "Unbekanntes Haus",
+        "subtitle": "Wegverheiratet",
+        "linkType": "married-away",
+        "parentPartnershipId": "partnership-e3c562cf",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-unbekannt-person-8886a40f",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "iron",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-unbekannt",
+        "notes": "Die Ehe ist in der Stammbaumquelle erfasst. Der Name des Zielhauses ist offen.",
+        "extensions": {
+          "chartAlignBelowPartnership": true
+        }
+      },
+      {
+        "id": "wegverheiratet-person-98f34213",
+        "name": "Unbekanntes Haus",
+        "subtitle": "Wegverheiratet",
+        "linkType": "married-away",
+        "parentPartnershipId": "partnership-485c2556",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-unbekannt-person-98f34213",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "iron",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-unbekannt",
+        "notes": "Die Ehe ist in der Stammbaumquelle erfasst. Der Name des Zielhauses ist offen.",
+        "extensions": {
+          "chartAlignBelowPartnership": true
+        }
+      },
+      {
+        "id": "wegverheiratet-person-efb5450c",
+        "name": "Unbekanntes Haus",
+        "subtitle": "Wegverheiratet",
+        "linkType": "married-away",
+        "parentPartnershipId": "partnership-884c40ed",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-unbekannt-person-efb5450c",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "iron",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-unbekannt",
+        "notes": "Die Ehe ist in der Stammbaumquelle erfasst. Der Name des Zielhauses ist offen.",
+        "extensions": {
+          "chartAlignBelowPartnership": true
+        }
+      }
+    ],
     "timeJumps": [
       {
         "id": "time-jump-81270a7f",
@@ -1443,9 +2316,9 @@
     "lineage": {
       "founderPartnershipId": "marriage-gorwel-1-founders",
       "houseId": "house-gorwel-1",
-      "crestSubtitle": "",
+      "crestSubtitle": "Ritterhaus · Morfaen",
       "crestEmblemScale": 0.86,
-      "crestFrame": "gold",
+      "crestFrame": "silver",
       "crestFrameScale": 1,
       "timeGap": {
         "enabled": false,
@@ -1502,9 +2375,89 @@
       "showSiblings": true
     },
     "extensions": {
+      "blankFamily": false,
+      "sourceRevision": 2,
+      "registryManagedEntitySourceRevision": 0,
+      "sourceDocumentId": "gorwel-1",
+      "registryManagedDocumentFields": [
+        "title",
+        "description",
+        "emblem"
+      ],
+      "registryManagedDocumentFieldRevisions": {
+        "title": 1,
+        "description": 1,
+        "emblem": 1
+      },
+      "registryManagedDocumentFieldPreviousValues": {
+        "title": [
+          "Gorwel 1"
+        ],
+        "description": [
+          ""
+        ],
+        "emblem": [
+          "",
+          "blob:https://imgur.com/a92f265a-3043-40dd-817b-149e5a86018c"
+        ]
+      },
+      "registryManagedHouseProfileFields": [
+        "rankId",
+        "seat",
+        "barony",
+        "county",
+        "kingdom",
+        "liegeHouseId",
+        "liegeHouseName",
+        "regionEmblems"
+      ],
+      "registryManagedRecordFields": [
+        "folderPath"
+      ],
+      "registryManagedLineageFields": [
+        "crestSubtitle",
+        "crestFrame"
+      ],
+      "registryManagedLineageFieldRevisions": {
+        "crestSubtitle": 1,
+        "crestFrame": 1
+      },
+      "registryManagedLineageFieldPreviousValues": {
+        "crestSubtitle": [
+          ""
+        ],
+        "crestFrame": [
+          "gold"
+        ]
+      },
+      "registryManagedExtensionFields": [
+        "registry",
+        "sourceDocumentId",
+        "blankFamily",
+        "sourceNote"
+      ],
       "registry": {
-        "folderPath": [],
-        "unclassified": true
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Morfaen"
+        ],
+        "folderIcons": [
+          "assets/images/regions/koenigreich-cenyr.png",
+          "assets/images/regions/celtigerns-wacht.png",
+          "assets/images/regions/llamreis-ankunft.png",
+          "assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Morfaen.png"
+        ],
+        "unclassified": false
+      },
+      "registryTombstones": {
+        "persons": [
+          "person-c0d459d4"
+        ],
+        "partnerships": [
+          "partnership-d29adffc"
+        ]
       },
       "generatorProfile": {
         "origin": "Morfaen",
@@ -1516,13 +2469,156 @@
         "houseColors": "",
         "specialTraits": ""
       },
-      "registryTombstones": {
-        "partnerships": [
-          "partnership-d29adffc"
+      "sourceNote": "Die Vorlage enthält ein namenloses Gründerpaar und einen undatierten Zeitsprung. 23 Kernmitglieder erhalten redaktionell gewählte Rheunwaith-Vornamen; 14 eingeheiratete Personen bleiben namenlos. Fünf Ehen von Frauen der Blutlinie enden in der Darstellung am Knoten „Unbekanntes Haus“. Das Todesjahr 1739 hat Vorrang vor dem abweichenden Lebensstatus. Das Hofmeisteramt und die Identität Arians bleiben offen. Rang, Sitz und Lehnsherr folgen dem ausgearbeiteten Haustext.",
+      "registryManagedHouseProfileFieldRevisions": {
+        "rankId": 2,
+        "seat": 2,
+        "barony": 2,
+        "county": 2,
+        "kingdom": 2,
+        "liegeHouseId": 2,
+        "liegeHouseName": 2,
+        "regionEmblems": 2
+      },
+      "registryManagedExtensionFieldRevisions": {
+        "registry": 2,
+        "sourceDocumentId": 2,
+        "blankFamily": 2,
+        "sourceNote": 2
+      },
+      "registryManagedViewFieldRevisions": {},
+      "houseBiographyModule": {
+        "schema": "aleria.house-module",
+        "schemaVersion": 1,
+        "pageTitle": "Haus Gorwel",
+        "housePage": true,
+        "image": "../Stammbäume/assets/images/portraits/haus-gorwel/person-8487aaa7-v1.jpg",
+        "imageWidth": 38,
+        "imageSquare": false,
+        "imageTall": true,
+        "description": "Haus Gorwel ist ein Ritterhaus aus der Hafensiedlung Morfaen und Vasall des Hauses Saethwyr. Seine Angehörigen betreiben dort eine Seefahrtschule und übernehmen seit Generationen Aufgaben in der Navigation, der Flottenversorgung und im Hafenwesen.",
+        "quote": "Hinter jedem Horizont liegt ein neuer.",
+        "quoteBy": "",
+        "commentSequence": [],
+        "stats": [
+          [
+            "Voller Name",
+            "Haus Gorwel"
+          ],
+          [
+            "Rang",
+            "Ritterherr"
+          ],
+          [
+            "Stammsitz",
+            "Morfaen"
+          ],
+          [
+            "Grafschaft",
+            "Celtigerns Wacht"
+          ],
+          [
+            "Lehnsherr",
+            "Haus Saethwyr"
+          ],
+          [
+            "Ursprung",
+            "Morfaen"
+          ]
         ],
-        "persons": [
-          "person-c0d459d4"
-        ]
+        "house": {
+          "crestImage": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Haus_Gorwel/gorwel-wappen-v1.png",
+          "sideWidth": 100,
+          "connectionPortraitHeight": 80,
+          "connectionTextOffset": 0,
+          "biographyTitle": "Die Gorwel in Morfaen",
+          "biographyText": "Haus Gorwel ist ein Ritterhaus aus der Hafensiedlung Morfaen und Vasall des Hauses Saethwyr. Seine Angehörigen betreiben dort eine Seefahrtschule und übernehmen seit Generationen Aufgaben in der Navigation, der Flottenversorgung und im Hafenwesen.",
+          "abilitiesTitle": "Einfluss und Aufgaben",
+          "abilities": [],
+          "historyTitle": "Drei Jahrhunderte im Dienst der Saethwyr",
+          "historyText": "Die Gorwel stehen seit rund dreihundert Jahren im Dienst der Saethwyr. Ihren Stammsitz in Morfaen haben sie über diese Zeit behalten. Die Namen des Gründerpaars und das genaue Gründungsjahr sind offen. Ein Zeitsprung im Stammbaum markiert die Lücke in der älteren Überlieferung.",
+          "worksTitle": "Prägende Ereignisse",
+          "works": [],
+          "extraSections": [
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Werte und Stellung",
+              "text": "Bildung, Weitsicht und gewissenhafte Vorbereitung prägen das Ansehen der Familie. Gwyddno ist als Ritterherr belegt."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Traditionen und Hausleben",
+              "text": "In ihrer Seefahrtschule unterrichten die Gorwel nautische Fächer. Auch junge Angehörige der Saethwyr werden dort ausgebildet."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Besitz und Lebensgrundlage",
+              "text": "Die Schule und ein Laden für Perlen, Muscheln und Schmuck sichern das Einkommen am Stammsitz in Morfaen."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Verbindungen",
+              "text": "Haus Saethwyr ist der Lehnsherr. Die Gorwel stellen traditionell den Hauptmann von Morfaen. Gelegentlich übernimmt Haus Tymestl das Amt."
+            }
+          ],
+          "triviaTitle": "Besonderheiten",
+          "trivia": [
+            "Eine helle Windrose steht über der aufgehenden Sonne und drei Wellen auf dunkelblaugrünem Grund. Ein silberner Flechtring umgibt das runde Wappen."
+          ],
+          "quotesTitle": "Hausmotto",
+          "quotes": [],
+          "connectionsTitle": "Verbündete und Kadettenhäuser",
+          "connections": [
+            {
+              "name": "Haus Saethwyr",
+              "detail": "Lehnsherr der Gorwel",
+              "image": "../Stammbäume/assets/images/houses/Llamreis Ankunft/haus-saethwyr.png",
+              "imageFormat": "square"
+            },
+            {
+              "name": "Haus Tymestl",
+              "detail": "Zusammenarbeit in Morfaen",
+              "image": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Haus_Tymestl/tymestl-wappen-v1.png",
+              "imageFormat": "square"
+            }
+          ],
+          "documentsTitle": "Mehr über das Haus",
+          "documents": [
+            {
+              "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Haus_Gorwel/gorwel-wappen-v1.png",
+              "title": "Haus Gorwel · vollständige Hausseite",
+              "text": "Chronik, Besitz, Wappen und Hof mit verlinkten Portraits.",
+              "link": "../Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=gorwel-1"
+            },
+            {
+              "title": "Morfaen",
+              "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Morfaen.png",
+              "text": "Hafensiedlung und Stammsitz der Gorwel.",
+              "link": "../Karten/karte.html?map=cenyr-celtigerns-wacht&pin=mmfmwdec3k5q"
+            },
+            {
+              "title": "Haus Saethwyr",
+              "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/haus-saethwyr.png",
+              "text": "Lehnsherr der Gorwel.",
+              "link": "../Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-saethwyr"
+            },
+            {
+              "title": "Haus Tymestl",
+              "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Haus_Tymestl/tymestl-wappen-v1.png",
+              "text": "Benachbartes Ritterhaus in Morfaen.",
+              "link": "../Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=tymestl"
+            }
+          ],
+          "footer": ""
+        }
+      },
+      "registryUpgrade": {
+        "fromRevision": 0,
+        "toRevision": 2
       }
     }
   }

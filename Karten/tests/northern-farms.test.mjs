@@ -7,6 +7,7 @@ import {projectChamoisOriginalPin} from './support/chamois-estate-pin-history.mj
 import { projectCaerYsgellforOriginalPin } from './support/caer-ysgellfor-pin-history.mjs';
 import {projectTirfelynOriginalPins} from './support/tirfelyn-hof-pin-history.mjs';
 import {projectPriorHalenrhydCover} from './support/halenrhyd-pin-history.mjs';
+import {projectGwynthorWorkshopOriginalPins} from './support/gwynthor-workshops-pin-history.mjs';
 import { getRegisteredFamily } from '../../Stammbäume/assets/js/data/families.registry.js';
 import { NORTHERN_FARMS } from '../../shared/gwynthor-northern-farms/northern-farms.mjs';
 const read=path=>JSON.parse(readFileSync(new URL('../'+path,import.meta.url),'utf8'));
@@ -22,7 +23,8 @@ test('Caehelyg replaces one unnamed farm while the other 169 entries remain inta
  assert.deepEqual({...farm,title:original.title,text:original.text,table:original.table},original);
  const changed=farm.table.filter((field,index)=>field.v!==original.table[index].v);
  assert.deepEqual(changed.map(field=>field.k),['Name','Typ','Bewirtschaftung']);
- const beforeNewFamilies = projectNorthernFarmOriginalPins(projectCaerYsgellforOriginalPin(gwynthor.state.pins));
+ const beforeWorkshops = projectGwynthorWorkshopOriginalPins(gwynthor.state.pins);
+ const beforeNewFamilies = projectNorthernFarmOriginalPins(projectCaerYsgellforOriginalPin(beforeWorkshops));
  const priorToChamois = projectTirfelynOriginalPins(projectChamoisOriginalPin(projectPriorHalenrhydCover(beforeNewFamilies)))
   .map(pin => pin.id !== 'gwynthor-marking-157' ? pin : {
    ...pin,

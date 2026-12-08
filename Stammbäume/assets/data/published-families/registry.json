@@ -4,30 +4,34 @@
     {
       "id": "angor",
       "familyId": "angor",
-      "title": "Angor",
+      "title": "Haus Angor",
       "motto": "„Wir halten, wenn alles andere weicht.“",
-      "emblem": "https://i.imgur.com/1D4XxGb.png",
-      "folderPath": [],
+      "emblem": "assets/images/houses/Llamreis Ankunft/Haus_Angor/angor-wappen-v1.png",
+      "folderPath": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Caer Gwaunhir"
+      ],
       "houseProfile": {
         "rankId": "commoner",
-        "seat": "",
-        "barony": "",
-        "county": "",
-        "kingdom": "",
+        "seat": "Caer Gwaunhir",
+        "barony": "Llamreis Ankunft",
+        "county": "Celtigerns Wacht",
+        "kingdom": "Cenyr",
         "secondarySeats": [],
-        "liegeHouseId": "",
-        "liegeHouseName": "",
+        "liegeHouseId": "haus-saethwyr",
+        "liegeHouseName": "Haus Saethwyr",
         "regionEmblems": {
-          "seat": "",
-          "barony": "",
-          "county": "",
-          "kingdom": ""
+          "seat": "assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Tŵr Gwaunhir.png",
+          "barony": "assets/images/regions/llamreis-ankunft.png",
+          "county": "assets/images/regions/celtigerns-wacht.png",
+          "kingdom": "assets/images/regions/koenigreich-cenyr.png"
         }
       },
       "personCount": 9,
-      "sourceRevision": 0,
-      "revision": 1,
-      "updatedAt": "2026-12-08T20:28:36.930Z",
+      "revision": 2,
+      "updatedAt": "2026-12-08T20:44:37.948Z",
       "link": "Stammbaum.html?family=angor&mode=view",
       "source": "github"
     },
@@ -1340,30 +1344,34 @@
     {
       "id": "gorwel-1",
       "familyId": "gorwel-1",
-      "title": "Gorwel 1",
+      "title": "Haus Gorwel",
       "motto": "„Hinter jedem Horizont liegt ein neuer.“",
-      "emblem": "blob:https://imgur.com/a92f265a-3043-40dd-817b-149e5a86018c",
-      "folderPath": [],
+      "emblem": "assets/images/houses/Llamreis Ankunft/Haus_Gorwel/gorwel-wappen-v1.png",
+      "folderPath": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Morfaen"
+      ],
       "houseProfile": {
         "rankId": "knight",
-        "seat": "",
-        "barony": "",
-        "county": "",
-        "kingdom": "",
+        "seat": "Morfaen",
+        "barony": "Llamreis Ankunft",
+        "county": "Celtigerns Wacht",
+        "kingdom": "Cenyr",
         "secondarySeats": [],
-        "liegeHouseId": "",
-        "liegeHouseName": "",
+        "liegeHouseId": "haus-saethwyr",
+        "liegeHouseName": "Haus Saethwyr",
         "regionEmblems": {
-          "seat": "",
-          "barony": "",
-          "county": "",
-          "kingdom": ""
+          "seat": "assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Morfaen.png",
+          "barony": "assets/images/regions/llamreis-ankunft.png",
+          "county": "assets/images/regions/celtigerns-wacht.png",
+          "kingdom": "assets/images/regions/koenigreich-cenyr.png"
         }
       },
       "personCount": 42,
-      "sourceRevision": 0,
-      "revision": 1,
-      "updatedAt": "2026-12-08T20:14:46.228Z",
+      "revision": 2,
+      "updatedAt": "2026-12-08T20:44:37.948Z",
       "link": "Stammbaum.html?family=gorwel-1&mode=view",
       "source": "github"
     },
@@ -4174,30 +4182,36 @@
     {
       "id": "tymestl",
       "familyId": "tymestl",
-      "title": "Tymestl",
+      "title": "Haus Tymestl",
       "motto": "„Wir fürchten den Sturm nicht. Wir sind der Sturm.“",
-      "emblem": "https://i.imgur.com/h3cpNRi.jpeg",
-      "folderPath": [],
+      "emblem": "assets/images/houses/Llamreis Ankunft/Haus_Tymestl/tymestl-wappen-v1.png",
+      "folderPath": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Morfaen"
+      ],
       "houseProfile": {
         "rankId": "knight",
-        "seat": "",
-        "barony": "",
-        "county": "",
-        "kingdom": "",
-        "secondarySeats": [],
-        "liegeHouseId": "",
-        "liegeHouseName": "",
+        "seat": "Morfaen",
+        "barony": "Llamreis Ankunft",
+        "county": "Celtigerns Wacht",
+        "kingdom": "Cenyr",
+        "secondarySeats": [
+          "Gwynthor"
+        ],
+        "liegeHouseId": "haus-saethwyr",
+        "liegeHouseName": "Haus Saethwyr",
         "regionEmblems": {
-          "seat": "",
-          "barony": "",
-          "county": "",
-          "kingdom": ""
+          "seat": "assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Morfaen.png",
+          "barony": "assets/images/regions/llamreis-ankunft.png",
+          "county": "assets/images/regions/celtigerns-wacht.png",
+          "kingdom": "assets/images/regions/koenigreich-cenyr.png"
         }
       },
       "personCount": 33,
-      "sourceRevision": 0,
-      "revision": 1,
-      "updatedAt": "2026-12-08T19:43:16.450Z",
+      "revision": 2,
+      "updatedAt": "2026-12-08T20:44:37.948Z",
       "link": "Stammbaum.html?family=tymestl&mode=view",
       "source": "github"
     }

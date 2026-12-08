@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import { getRegisteredFamily } from '../../Stammbäume/assets/js/data/families.registry.js';
 import { NORTHERN_FARMS } from '../../shared/gwynthor-northern-farms/northern-farms.mjs';
+import { buildGlynnaerPlaces } from '../../AleriaAlmanach/modules/gwynthor-handwerksfamilien/glynnaer-places.mjs';
 
 const directory = new URL('../Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/', import.meta.url);
 const read = file => JSON.parse(readFileSync(new URL(file, directory), 'utf8'));
@@ -25,6 +26,26 @@ test('corrected source symbols retain unique IDs and their reviewed locations', 
   }
   assert.ok(review.corrections.some(correction => correction.categoryId === 'location-koehlerei'));
   assert.ok(review.corrections.some(correction => correction.categoryId === 'location-hexenhuette'));
+});
+
+test('the two Glynnaer workplaces link their existing map pins to every scene and back', () => {
+  const mapId = 'cenyr-celtigerns-wacht-llamrais-ankunft-gwynthor-bannkreis';
+  const archive = '/AleriaAlmanach/AleriaAlmanach.html';
+  const [holzhof, jagdhaus] = buildGlynnaerPlaces(() => '');
+  for (const [module, markerId, category] of [
+    [holzhof, 'gwynthor-marking-079', 'location-holzfaellerlager'],
+    [jagdhaus, 'gwynthor-marking-073', 'location-jagdhaus']
+  ]) {
+    const place = pin(markerId);
+    assert.equal(place.title, module.title);
+    assert.equal(place.cat, category);
+    assert.equal(place.secret, false);
+    for (const page of module.pages) {
+      const thread = encodeURIComponent(`${module.id}::session:${page.commentThreadKey}`);
+      assert.ok(place.text.includes(`[URL=${archive}?entry=${module.id}&thread=${thread}]${page.pageTitle}[/URL]`));
+      assert.ok(page.sessionIntro.includes(`karte.html?map=${mapId}&amp;pin=${markerId}`));
+    }
+  }
 });
 
 test('known house crests and allegiance chains follow existing family records', () => {

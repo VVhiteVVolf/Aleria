@@ -16,6 +16,8 @@ export const CELTIGERNS_WACHT_REGION_EMBLEMS = Object.freeze({
     Gwaulwyn: 'assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Gwaulwyn.png',
     Lynthor: 'assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Lynthor.png',
     Llysfaen: 'assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Llysfaen.png',
+    'Caer Gwaunhir': 'assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Tŵr Gwaunhir.png',
+    Morfaen: 'assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Morfaen.png',
     // Antike, längst verfallene Sitze der Crannath-Clans tragen dasselbe Ruinen-Icon.
     Lycath: 'assets/images/regions/AntikeIcon.png',
     'Antikes Gwynthor': 'assets/images/regions/AntikeIcon.png'

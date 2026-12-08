@@ -2751,6 +2751,18 @@
       "title": "Kirchenschmiede Sêlfaen"
     },
     {
+      "id": "glynnaer-gruene-sehne",
+      "title": "Zur Grünen Sehne"
+    },
+    {
+      "id": "llethwyn-bunte-stube",
+      "title": "Bunte Stube"
+    },
+    {
+      "id": "llethwyn-drei-saiten",
+      "title": "Zu den Drei Saiten"
+    },
+    {
       "id": "gwynthor-kerzenmacherei-glynmor",
       "title": "Kerzenmacherei Glynmor"
     },
@@ -3313,6 +3325,14 @@
     {
       "id": "gwynthor-federkiel-lager",
       "title": "Das Postlager"
+    },
+    {
+      "id": "glynnaer-holzhof-eschenrain",
+      "title": "Holzhof am Eschenrain"
+    },
+    {
+      "id": "glynnaer-jagdhaus-stiller-horst",
+      "title": "Jagdhaus am Stillen Horst"
     },
     {
       "id": "schwarzbote-gwynthor",
@@ -4893,6 +4913,166 @@
       "id": "selfaen-schmiede::session:selfaen-ordensarbeit",
       "title": "Kirchenschmiede Sêlfaen · Feinschmiedebank für Kirchenaufträge",
       "moduleId": "selfaen-schmiede"
+    },
+    {
+      "id": "glynnaer-gruene-sehne",
+      "title": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne"
+    },
+    {
+      "id": "glynnaer-gruene-sehne::page:glynnaer-sehne-uebersicht",
+      "title": "Zur Grünen Sehne · Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne"
+    },
+    {
+      "id": "glynnaer-gruene-sehne::page:glynnaer-sehne-ladenbio",
+      "title": "Zur Grünen Sehne · Die Grüne Sehne · Laden und Werkstatt",
+      "moduleId": "glynnaer-gruene-sehne"
+    },
+    {
+      "id": "glynnaer-gruene-sehne::page:glynnaer-sehne-betriebsordnung",
+      "title": "Zur Grünen Sehne · Betriebsordnung",
+      "moduleId": "glynnaer-gruene-sehne"
+    },
+    {
+      "id": "glynnaer-gruene-sehne::page:glynnaer-sehne-dienstleistungen",
+      "title": "Zur Grünen Sehne · Dienstleistungen",
+      "moduleId": "glynnaer-gruene-sehne"
+    },
+    {
+      "id": "glynnaer-gruene-sehne::session:glynnaer-sehne-verkauf",
+      "title": "Zur Grünen Sehne · Verkaufsraum",
+      "moduleId": "glynnaer-gruene-sehne"
+    },
+    {
+      "id": "glynnaer-gruene-sehne::session:glynnaer-sehne-bogenwerkstatt",
+      "title": "Zur Grünen Sehne · Bogenwerkstatt",
+      "moduleId": "glynnaer-gruene-sehne"
+    },
+    {
+      "id": "glynnaer-gruene-sehne::session:glynnaer-sehne-pfeilwerkstatt",
+      "title": "Zur Grünen Sehne · Pfeilwerkstatt",
+      "moduleId": "glynnaer-gruene-sehne"
+    },
+    {
+      "id": "glynnaer-gruene-sehne::session:glynnaer-sehne-kontor",
+      "title": "Zur Grünen Sehne · Kontor",
+      "moduleId": "glynnaer-gruene-sehne"
+    },
+    {
+      "id": "glynnaer-gruene-sehne::session:glynnaer-sehne-lager",
+      "title": "Zur Grünen Sehne · Trockenlager",
+      "moduleId": "glynnaer-gruene-sehne"
+    },
+    {
+      "id": "glynnaer-gruene-sehne::session:glynnaer-sehne-lieferhof",
+      "title": "Zur Grünen Sehne · Lieferhof",
+      "moduleId": "glynnaer-gruene-sehne"
+    },
+    {
+      "id": "glynnaer-gruene-sehne::session:glynnaer-sehne-wohnstube",
+      "title": "Zur Grünen Sehne · Wohnstube",
+      "moduleId": "glynnaer-gruene-sehne"
+    },
+    {
+      "id": "llethwyn-bunte-stube",
+      "title": "Bunte Stube",
+      "moduleId": "llethwyn-bunte-stube"
+    },
+    {
+      "id": "llethwyn-bunte-stube::page:llethwyn-bunte-stube-ueberblick",
+      "title": "Bunte Stube · Bunte Stube",
+      "moduleId": "llethwyn-bunte-stube"
+    },
+    {
+      "id": "llethwyn-bunte-stube::page:llethwyn-bunte-stube-ladenbio",
+      "title": "Bunte Stube · Haus und Werkstatt",
+      "moduleId": "llethwyn-bunte-stube"
+    },
+    {
+      "id": "llethwyn-bunte-stube::page:llethwyn-bunte-stube-betriebsordnung",
+      "title": "Bunte Stube · Betriebsordnung",
+      "moduleId": "llethwyn-bunte-stube"
+    },
+    {
+      "id": "llethwyn-bunte-stube::page:llethwyn-bunte-stube-dienste",
+      "title": "Bunte Stube · Dienste",
+      "moduleId": "llethwyn-bunte-stube"
+    },
+    {
+      "id": "llethwyn-bunte-stube::session:llethwyn-bunte-stube-laden",
+      "title": "Bunte Stube · Verkaufsraum",
+      "moduleId": "llethwyn-bunte-stube"
+    },
+    {
+      "id": "llethwyn-bunte-stube::session:llethwyn-bunte-stube-bemaltisch",
+      "title": "Bunte Stube · Schnitz- und Bemaltisch",
+      "moduleId": "llethwyn-bunte-stube"
+    },
+    {
+      "id": "llethwyn-bunte-stube::session:llethwyn-bunte-stube-zinnwerkstatt",
+      "title": "Bunte Stube · Zinnwerkstatt",
+      "moduleId": "llethwyn-bunte-stube"
+    },
+    {
+      "id": "llethwyn-bunte-stube::session:llethwyn-bunte-stube-naehstube",
+      "title": "Bunte Stube · Nähstube",
+      "moduleId": "llethwyn-bunte-stube"
+    },
+    {
+      "id": "llethwyn-bunte-stube::session:llethwyn-bunte-stube-warenkammer",
+      "title": "Bunte Stube · Warenkammer",
+      "moduleId": "llethwyn-bunte-stube"
+    },
+    {
+      "id": "llethwyn-drei-saiten",
+      "title": "Zu den Drei Saiten",
+      "moduleId": "llethwyn-drei-saiten"
+    },
+    {
+      "id": "llethwyn-drei-saiten::page:llethwyn-drei-saiten-ueberblick",
+      "title": "Zu den Drei Saiten · Zu den Drei Saiten",
+      "moduleId": "llethwyn-drei-saiten"
+    },
+    {
+      "id": "llethwyn-drei-saiten::page:llethwyn-drei-saiten-ladenbio",
+      "title": "Zu den Drei Saiten · Haus und Werkstatt",
+      "moduleId": "llethwyn-drei-saiten"
+    },
+    {
+      "id": "llethwyn-drei-saiten::page:llethwyn-drei-saiten-betriebsordnung",
+      "title": "Zu den Drei Saiten · Betriebsordnung",
+      "moduleId": "llethwyn-drei-saiten"
+    },
+    {
+      "id": "llethwyn-drei-saiten::page:llethwyn-drei-saiten-dienste",
+      "title": "Zu den Drei Saiten · Dienste",
+      "moduleId": "llethwyn-drei-saiten"
+    },
+    {
+      "id": "llethwyn-drei-saiten::session:llethwyn-drei-saiten-verkaufsraum",
+      "title": "Zu den Drei Saiten · Verkaufsraum",
+      "moduleId": "llethwyn-drei-saiten"
+    },
+    {
+      "id": "llethwyn-drei-saiten::session:llethwyn-drei-saiten-werkstatt",
+      "title": "Zu den Drei Saiten · Werkstatt",
+      "moduleId": "llethwyn-drei-saiten"
+    },
+    {
+      "id": "llethwyn-drei-saiten::session:llethwyn-drei-saiten-kontor",
+      "title": "Zu den Drei Saiten · Kontor",
+      "moduleId": "llethwyn-drei-saiten"
+    },
+    {
+      "id": "llethwyn-drei-saiten::session:llethwyn-drei-saiten-anspielstube",
+      "title": "Zu den Drei Saiten · Anspielstube",
+      "moduleId": "llethwyn-drei-saiten"
+    },
+    {
+      "id": "llethwyn-drei-saiten::session:llethwyn-drei-saiten-abhollager",
+      "title": "Zu den Drei Saiten · Abhollager",
+      "moduleId": "llethwyn-drei-saiten"
     },
     {
       "id": "gwynthor-kerzenmacherei-glynmor",
@@ -8335,6 +8515,41 @@
       "moduleId": "gwynthor-federkiel-lager"
     },
     {
+      "id": "glynnaer-holzhof-eschenrain",
+      "title": "Holzhof am Eschenrain",
+      "moduleId": "glynnaer-holzhof-eschenrain"
+    },
+    {
+      "id": "glynnaer-holzhof-eschenrain::session:glynnaer-eschenrain-lagerplatz",
+      "title": "Holzhof am Eschenrain · Lagerplatz",
+      "moduleId": "glynnaer-holzhof-eschenrain"
+    },
+    {
+      "id": "glynnaer-holzhof-eschenrain::session:glynnaer-eschenrain-arbeitsschuppen",
+      "title": "Holzhof am Eschenrain · Arbeitsschuppen",
+      "moduleId": "glynnaer-holzhof-eschenrain"
+    },
+    {
+      "id": "glynnaer-jagdhaus-stiller-horst",
+      "title": "Jagdhaus am Stillen Horst",
+      "moduleId": "glynnaer-jagdhaus-stiller-horst"
+    },
+    {
+      "id": "glynnaer-jagdhaus-stiller-horst::session:glynnaer-stiller-horst-jagdstube",
+      "title": "Jagdhaus am Stillen Horst · Jagdstube",
+      "moduleId": "glynnaer-jagdhaus-stiller-horst"
+    },
+    {
+      "id": "glynnaer-jagdhaus-stiller-horst::session:glynnaer-stiller-horst-falkenhof",
+      "title": "Jagdhaus am Stillen Horst · Falkenhof",
+      "moduleId": "glynnaer-jagdhaus-stiller-horst"
+    },
+    {
+      "id": "glynnaer-jagdhaus-stiller-horst::session:glynnaer-stiller-horst-waldrand",
+      "title": "Jagdhaus am Stillen Horst · Waldrand",
+      "moduleId": "glynnaer-jagdhaus-stiller-horst"
+    },
+    {
       "id": "schwarzbote-gwynthor",
       "title": "Der Schwarzbote – Gwynthor",
       "moduleId": "schwarzbote-gwynthor"
@@ -10334,6 +10549,7 @@
     "AleriaAlmanach/modules/gwynthor-bathhouse/bathhouse-data.js",
     "AleriaAlmanach/modules/gwynthor-castles/castle-data.js",
     "AleriaAlmanach/modules/gwynthor-cathedral/cathedral-data.js",
+    "AleriaAlmanach/modules/gwynthor-handwerksfamilien/handwerksfamilien-data.js",
     "AleriaAlmanach/modules/gwynthor-heime/homes-data.js",
     "AleriaAlmanach/modules/gwynthor-horse-resale/resale-data.js",
     "AleriaAlmanach/modules/gwynthor-horse-studs/stud-data.js",

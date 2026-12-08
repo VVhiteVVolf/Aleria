@@ -25,11 +25,7 @@ import {
   normalizeGenerationParams,
   prepareGeneratedChild
 } from './generation-policy.js';
-import {
-  automaticTemplateOptionsSignature,
-  generateAutomaticFamilyTemplate,
-  normalizeAutomaticTemplateOptions
-} from './automatic-family-template.js';
+import { createStructureWizardController } from './structure-wizard-controller.js';
 import { listLineagePartnerships } from '../relationships/lineage-partnership-policy.js';
 
 const PARAMS_STORAGE_KEY = 'tree-generator-params-v1';
@@ -61,6 +57,8 @@ export function createTreeGeneratorController({
   relationActionsDialog,
   cadetDialog,
   isProfileIdAvailable = () => true,
+  isNewProfileIdAvailable = isProfileIdAvailable,
+  onNewFamily = () => {},
   focusPerson = () => {}
 }) {
   const dialog = createTreeGeneratorDialog(documentRef);
@@ -71,35 +69,24 @@ export function createTreeGeneratorController({
   let currentGenerationDepth = null;
   let focusedContinuation = null;
   let generationMode = '';
-  let automaticOptions = null;
-  let automaticPreview = null;
-  let automaticPreviewSignature = '';
-  let automaticPreviewStale = false;
-  let automaticRerollCount = 0;
+  const structure = createStructureWizardController({
+    dialog,
+    view: dialog.structureView,
+    store,
+    isProfileIdAvailable: isNewProfileIdAvailable,
+    notify,
+    onApply(generatedFamily, { isNew }) {
+      // Eine Vorlage entspricht genau einem lokalen Speicher- und Verlaufsschritt.
+      const source = isNew ? 'new-founding-family' : 'tree-generator-automatic-template';
+      store.replaceFamily(generatedFamily, { source });
+      store.selectPerson(generatedFamily.view.focusPersonId);
+      if (isNew) onNewFamily();
+    }
+  });
 
-  function defaultAutomaticOptions() {
-    const family = currentFamily();
-    return normalizeAutomaticTemplateOptions({
-      templateId: 'balanced',
-      generationCount: 4,
-      seed: `${family.document.id || 'familie'}-vorlage`,
-      params: {
-        ...params,
-        autoGenerateNames: true,
-        autoCalculateBirth: true,
-        autoCalculateDeath: true
-      },
-      timeJump: { enabled: false, years: 25 }
-    });
-  }
-
-  function resetAutomaticState() {
+  function resetGenerationMode() {
     generationMode = '';
-    automaticOptions = null;
-    automaticPreview = null;
-    automaticPreviewSignature = '';
-    automaticPreviewStale = false;
-    automaticRerollCount = 0;
+    structure.reset();
   }
 
   function phaseFor(family) {
@@ -121,12 +108,7 @@ export function createTreeGeneratorController({
     if (phaseInfo.phase === 4 && currentGenerationDepth === null) {
       currentGenerationDepth = phaseInfo.generationIndex;
     }
-    dialog.renderPhase(phaseInfo, family, params, {
-      mode: generationMode,
-      options: automaticOptions,
-      preview: automaticPreview,
-      previewStale: automaticPreviewStale
-    });
+    dialog.renderPhase(phaseInfo, family, params, generationMode);
     return phaseInfo;
   }
 
@@ -134,9 +116,12 @@ export function createTreeGeneratorController({
     skipTimeJumpOffer = false;
     currentGenerationDepth = null;
     focusedContinuation = null;
-    resetAutomaticState();
-    if (options.mode === 'automatic' || options.mode === 'guided') generationMode = options.mode;
-    if (generationMode === 'automatic') automaticOptions = defaultAutomaticOptions();
+    resetGenerationMode();
+    if (options.mode === 'guided') generationMode = 'guided';
+    if (options.mode === 'automatic' && phaseFor(currentFamily()).phase === 3) {
+      openStructure({ existingBase: currentFamily() });
+      return;
+    }
     dialog.open();
     renderCurrent();
   }
@@ -145,7 +130,7 @@ export function createTreeGeneratorController({
     skipTimeJumpOffer = true;
     currentGenerationDepth = null;
     focusedContinuation = { partnershipId };
-    resetAutomaticState();
+    resetGenerationMode();
     dialog.open();
     renderCurrent();
   }
@@ -154,49 +139,28 @@ export function createTreeGeneratorController({
     skipTimeJumpOffer = true;
     currentGenerationDepth = null;
     focusedContinuation = { timeJumpId };
-    resetAutomaticState();
+    resetGenerationMode();
     dialog.open();
     renderCurrent();
   }
 
   function close() {
     dialog.close();
-    resetAutomaticState();
+    resetGenerationMode();
   }
 
-  store.subscribe((state, event) => {
-    if (dialog.dialog.open && event.affectsFamily) renderCurrent();
+  dialog.dialog.addEventListener('close', () => {
+    if (!dialog.dialog.open) resetGenerationMode();
   });
 
-  function isAutomaticOptionField(target) {
-    const name = String(target?.name || '');
-    return name.startsWith('automatic') || name.startsWith('param-');
-  }
+  store.subscribe((state, event) => {
+    if (!dialog.dialog.open || !event.affectsFamily) return;
+    if (structure.isActive()) structure.handleFamilyChange();
+    else renderCurrent();
+  });
 
-  function invalidateAutomaticPreview() {
-    if (!automaticPreview) return false;
-    automaticPreview = null;
-    automaticPreviewSignature = '';
-    automaticPreviewStale = true;
-    dialog.markAutomaticPreviewStale();
-    return true;
-  }
-
-  function captureAutomaticOptionsFromForm(event) {
-    if (generationMode !== 'automatic' || !isAutomaticOptionField(event.target)) return;
-    automaticOptions = normalizeAutomaticTemplateOptions(readAutomaticOptions());
-    invalidateAutomaticPreview();
-  }
-
-  // Parameteränderungen werden ohne Re-Rendering übernommen, damit bereits
-  // ausgefüllte Personenfelder beim Konfigurieren der Generation erhalten bleiben.
-  // Im Automatikmodus entwertet jede sichtbare Änderung eine vorhandene Vorschau.
-  dialog.form.addEventListener('input', captureAutomaticOptionsFromForm);
   dialog.form.addEventListener('change', event => {
-    if (String(event.target.name || '').startsWith('param-') && generationMode !== 'automatic') {
-      readParams({ render: false });
-    }
-    captureAutomaticOptionsFromForm(event);
+    if (event.target.name?.startsWith('param-')) readParams({ render: false });
   });
 
   function commitPhaseOne() {
@@ -222,94 +186,27 @@ export function createTreeGeneratorController({
     notify('Gründerpaar angelegt.');
   }
 
+  function openStructure({ existingBase = null } = {}) {
+    resetGenerationMode();
+    dialog.open();
+    structure.open({
+      existingBase,
+      returnToGuided: renderCurrent
+    });
+  }
+
   function selectGenerationMode(mode) {
-    if (!['guided', 'automatic'].includes(mode)) {
-      throw new Error('Diese Generator-Betriebsart ist unbekannt.');
-    }
-    generationMode = mode;
-    automaticPreview = null;
-    automaticPreviewSignature = '';
-    automaticPreviewStale = false;
-    automaticRerollCount = 0;
     if (mode === 'automatic') {
-      params = {
-        ...normalizeGenerationParams({
-          ...params,
-          autoGenerateNames: true,
-          autoCalculateBirth: true,
-          autoCalculateDeath: true
-        })
-      };
-      saveStoredParams(runtime, params);
-      automaticOptions = defaultAutomaticOptions();
-    } else {
-      automaticOptions = null;
+      openStructure({ existingBase: currentFamily() });
+      return;
     }
+    generationMode = 'guided';
     renderCurrent();
   }
 
   function backToModeChoice() {
-    resetAutomaticState();
+    resetGenerationMode();
     renderCurrent();
-  }
-
-  function readAutomaticOptions() {
-    params = {
-      ...normalizeGenerationParams({
-        ...params,
-        ...dialog.read('params'),
-        // Geburtsjahre sind im Automatikmodus fachlich zwingend. Das Feld wird
-        // deshalb dort nicht als abschaltbare Option dargestellt.
-        autoCalculateBirth: true
-      })
-    };
-    saveStoredParams(runtime, params);
-    const values = dialog.read('automatic-template');
-    return {
-      ...values,
-      seed: values.seed || `${currentFamily().document.id || 'familie'}-vorlage`,
-      params
-    };
-  }
-
-  function previewAutomaticTemplate(options = {}) {
-    if (generationMode !== 'automatic') throw new Error('Bitte zuerst die automatische Vorlage auswählen.');
-    const values = readAutomaticOptions();
-    if (options.reroll === true) {
-      automaticRerollCount += 1;
-      values.seed = `${values.seed}-neu-${automaticRerollCount}`;
-    }
-    automaticOptions = normalizeAutomaticTemplateOptions(values);
-    automaticPreview = generateAutomaticFamilyTemplate(currentFamily(), automaticOptions);
-    automaticPreviewSignature = automaticTemplateOptionsSignature(automaticOptions);
-    automaticPreviewStale = false;
-    renderCurrent();
-    notify(`Vorschau „${automaticPreview.summary.templateLabel}“ wurde erzeugt.`);
-    return automaticPreview;
-  }
-
-  function acceptAutomaticTemplate() {
-    if (automaticPreviewStale) {
-      throw new Error('Die Optionen wurden geändert. Bitte die Vorschau aktualisieren, bevor du sie übernimmst.');
-    }
-    if (!automaticPreview) throw new Error('Bitte zuerst eine Vorschau erzeugen.');
-    const visibleOptions = normalizeAutomaticTemplateOptions(readAutomaticOptions());
-    if (automaticTemplateOptionsSignature(visibleOptions) !== automaticPreviewSignature) {
-      automaticOptions = visibleOptions;
-      invalidateAutomaticPreview();
-      throw new Error('Die Optionen wurden geändert. Bitte die Vorschau aktualisieren, bevor du sie übernimmst.');
-    }
-    const generatedFamily = automaticPreview.family;
-    automaticPreview = null;
-    automaticPreviewSignature = '';
-    automaticPreviewStale = false;
-    automaticOptions = null;
-    generationMode = '';
-    currentGenerationDepth = null;
-    // Die vollständige Vorlage bildet genau eine lokale Undo-/Autosave-Grenze.
-    store.replaceFamily(generatedFamily, { source: 'tree-generator-automatic-template' });
-    notify('Automatische Familienvorlage wurde übernommen.');
-    return generatedFamily;
   }
 
   function skipTimeJump() {
@@ -524,8 +421,11 @@ export function createTreeGeneratorController({
     commitPhaseTwo,
     selectGenerationMode,
     backToModeChoice,
-    previewAutomaticTemplate,
-    acceptAutomaticTemplate,
+    openStructure,
+    nextStructureStep: structure.next,
+    previousStructureStep: structure.back,
+    previewAutomaticTemplate: structure.preview,
+    acceptAutomaticTemplate: structure.accept,
     skipTimeJump,
     revealTimeJumpFields,
     commitTimeJump,

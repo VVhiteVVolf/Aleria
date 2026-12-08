@@ -44,6 +44,20 @@
         imageSrc: `${houseRoot}/Ritterliche/Macrell/macrell-emblem-v2.png`,
         rank: "Einfache Ritterfamilie",
       }),
+      data.family("Tymestl", {
+        familyId: "tymestl", housePage: "kleinehaeuser.html",
+        imageSrc: `${houseRoot}/Haus_Tymestl/tymestl-wappen-v1.png`,
+        seat: "Bei Morfaen",
+        liege: "Haus Saethwyr",
+        rank: "Ritterhaus",
+      }),
+      data.family("Gorwel", {
+        familyId: "gorwel-1", housePage: "kleinehaeuser.html",
+        imageSrc: `${houseRoot}/Haus_Gorwel/gorwel-wappen-v1.png`,
+        seat: "Morfaen",
+        liege: "Haus Saethwyr",
+        rank: "Ritterhaus",
+      }),
     ]),
     data.familySection("Bürgerliche Familien", [
       data.family("Penwaig", {
@@ -55,6 +69,13 @@
         familyId: "haus-hwylbren", housePage: "kleinehaeuser.html",
         imageSrc: `${houseRoot}/Bürgerliche/Gwynthor/Hwylbren/hwylbren-emblem-v2.png`,
         rank: "Bürgerliche Familie",
+      }),
+      data.family("Angor", {
+        familyId: "angor", housePage: "kleinehaeuser.html",
+        imageSrc: `${houseRoot}/Haus_Angor/angor-wappen-v1.png`,
+        seat: "Caer Gwaunhir",
+        liege: "Haus Saethwyr",
+        rank: "Bürgerliches Haus",
       }),
     ]),
   ]);
@@ -103,7 +124,11 @@
 
   const vassalGroups = Object.freeze([
     data.personGroup("Vasallen und Amtsträger", [
-      data.person("Lehenswart", "...", { seat: "Caer Gwaunhir" }),
+      data.person("Lehenswart auf Lebenszeit", "Kynwrig Angor", {
+        imageSrc: `${portraitRoot}/haus-angor/person-14a9a7cd-v1.jpg`,
+        familyId: "angor",
+        seat: "Caer Gwaunhir",
+      }),
       data.person("Vasall", "...", { seat: "Morfaen" }),
       data.person("Lehenswartin", "Morgaine Chwedonol", {
         imageSrc: `${portraitRoot}/haus-chwedlonol/morgaine-chwedlonol.jpg`,

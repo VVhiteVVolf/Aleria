@@ -1,0 +1,1236 @@
+{
+  "schema": "aleria.family-tree",
+  "schemaVersion": 1,
+  "document": {
+    "id": "tymestl",
+    "title": "Tymestl",
+    "motto": "„Wir fürchten den Sturm nicht. Wir sind der Sturm.“",
+    "description": "",
+    "emblem": "https://i.imgur.com/h3cpNRi.jpeg",
+    "houseProfile": {
+      "rankId": "knight",
+      "seat": "",
+      "barony": "",
+      "county": "",
+      "kingdom": "",
+      "secondarySeats": [],
+      "liegeHouseId": "",
+      "liegeHouseName": "",
+      "regionEmblems": {
+        "seat": "",
+        "barony": "",
+        "county": "",
+        "kingdom": ""
+      }
+    }
+  },
+  "persons": [
+    {
+      "id": "tymestl-gruender",
+      "worldPersonId": "person--tymestl--tymestl-gruender",
+      "name": "Unbekannter Gründer",
+      "title": "Gründer des Hauses",
+      "sex": "male",
+      "status": "alive",
+      "birth": "",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-tymestl",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [
+        "Gründerfamilie"
+      ],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "tymestl-gruenderin",
+      "worldPersonId": "person--tymestl--tymestl-gruenderin",
+      "name": "Unbekannte Gründerin",
+      "title": "Gründerin des Hauses",
+      "sex": "female",
+      "status": "alive",
+      "birth": "",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-tymestl",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [
+        "Gründerfamilie"
+      ],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-68f33c0f",
+      "worldPersonId": "person--tymestl--person-68f33c0f",
+      "name": "Rhydian",
+      "title": "Ritterherr",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1668",
+      "death": "",
+      "portrait": "https://i.imgur.com/QKF0PCA.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-tymestl",
+      "familyRole": "core",
+      "lineageRole": "head",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-dcc56b29",
+      "worldPersonId": "person--tymestl--person-dcc56b29",
+      "name": "??",
+      "title": "",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1672",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "male",
+      "houseId": "house-tymestl",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-75d7d02d",
+      "worldPersonId": "person--tymestl--person-75d7d02d",
+      "name": "??",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1672",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-df5b9dda",
+      "worldPersonId": "person--tymestl--person-df5b9dda",
+      "name": "??",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1676",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-c684c01a",
+      "worldPersonId": "person--tymestl--person-c684c01a",
+      "name": "Gwilym",
+      "title": "Ritter",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1692",
+      "death": "",
+      "portrait": "https://i.imgur.com/XOayRKj.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-tymestl",
+      "familyRole": "core",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-30cc8b7c",
+      "worldPersonId": "person--tymestl--person-30cc8b7c",
+      "name": "??",
+      "title": "",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1695",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-tymestl",
+      "familyRole": "core",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-eefb5163",
+      "worldPersonId": "person--tymestl--person-eefb5163",
+      "name": "??",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1698",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-tymestl",
+      "familyRole": "core",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-dcd16510",
+      "worldPersonId": "person--tymestl--person-dcd16510",
+      "name": "??",
+      "title": "Ritter",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1701",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "core",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-c28f3887",
+      "worldPersonId": "person--tymestl--person-c28f3887",
+      "name": "??",
+      "title": "",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1695",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-tymestl",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-17cb0c5d",
+      "worldPersonId": "person--tymestl--person-17cb0c5d",
+      "name": "??",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1699",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-tymestl",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-6f2d47b2",
+      "worldPersonId": "person--tymestl--person-6f2d47b2",
+      "name": "??",
+      "title": "",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1703",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-tymestl",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-93d916d5",
+      "worldPersonId": "person--tymestl--person-93d916d5",
+      "name": "??",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1695",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-ef94d676",
+      "worldPersonId": "person--tymestl--person-ef94d676",
+      "name": "??",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1698",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "married",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-3496e98c",
+      "worldPersonId": "person--tymestl--person-3496e98c",
+      "name": "??",
+      "title": "",
+      "sex": "male",
+      "status": "alive",
+      "birth": "",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-a3d48e52",
+      "worldPersonId": "person--tymestl--person-a3d48e52",
+      "name": "??",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1705",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-d2731cc3",
+      "worldPersonId": "person--tymestl--person-d2731cc3",
+      "name": "??",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1707",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-b08e670b",
+      "worldPersonId": "person--tymestl--person-b08e670b",
+      "name": "??",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1699",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-833721c9",
+      "worldPersonId": "person--tymestl--person-833721c9",
+      "name": "??",
+      "title": "",
+      "sex": "male",
+      "status": "alive",
+      "birth": "",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-3aaa2301",
+      "worldPersonId": "person--tymestl--person-3aaa2301",
+      "name": "??",
+      "title": "Ritter",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1716",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-tymestl",
+      "familyRole": "core",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-57920827",
+      "worldPersonId": "person--tymestl--person-57920827",
+      "name": "??",
+      "title": "Ritterin",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1718",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-tymestl",
+      "familyRole": "core",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-a0ba4c7d",
+      "worldPersonId": "person--tymestl--person-a0ba4c7d",
+      "name": "Gethin",
+      "title": "Ritter / Schiff Arian Saethwyr",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1720",
+      "death": "",
+      "portrait": "https://i.imgur.com/KqfU8cv.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-ee66a99e",
+      "worldPersonId": "person--tymestl--person-ee66a99e",
+      "name": "??",
+      "title": "Knappe",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1723",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-tymestl",
+      "familyRole": "core",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-12f77786",
+      "worldPersonId": "person--tymestl--person-12f77786",
+      "name": "??",
+      "title": "Knappe",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1724",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-tymestl",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-2c9ddf13",
+      "worldPersonId": "person--tymestl--person-2c9ddf13",
+      "name": "??",
+      "title": "Knappin",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1723",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-tymestl",
+      "familyRole": "core",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-1129ba4b",
+      "worldPersonId": "person--tymestl--person-1129ba4b",
+      "name": "??",
+      "title": "Knappe",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1726",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-tymestl",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-4124dda9",
+      "worldPersonId": "person--tymestl--person-4124dda9",
+      "name": "??",
+      "title": "Page",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1730",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "child",
+      "houseId": "house-tymestl",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-1f0ebd4d",
+      "worldPersonId": "person--tymestl--person-1f0ebd4d",
+      "name": "??",
+      "title": "Ritter",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1720",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-tymestl",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-bd988dce",
+      "worldPersonId": "person--tymestl--person-bd988dce",
+      "name": "??",
+      "title": "Ritter",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1722",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-tymestl",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-7f76b02e",
+      "worldPersonId": "person--tymestl--person-7f76b02e",
+      "name": "??",
+      "title": "Knappe",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1726",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-tymestl",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-a0c0815d",
+      "worldPersonId": "person--tymestl--person-a0c0815d",
+      "name": "??",
+      "title": "Page",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1729",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-tymestl",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-4ad96921",
+      "worldPersonId": "person--tymestl--person-4ad96921",
+      "name": "??",
+      "title": "??",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1733",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "child",
+      "houseId": "house-tymestl",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    }
+  ],
+  "partnerships": [
+    {
+      "id": "marriage-tymestl-founders",
+      "participantIds": [
+        "tymestl-gruender",
+        "tymestl-gruenderin"
+      ],
+      "type": "marriage",
+      "status": "active",
+      "start": "",
+      "end": "",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "Gründerehe des Hauses.",
+      "extensions": {}
+    },
+    {
+      "id": "partnership-68f0718c",
+      "participantIds": [
+        "person-68f33c0f",
+        "person-75d7d02d"
+      ],
+      "type": "marriage",
+      "status": "active",
+      "start": "",
+      "end": "",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "partnership-ee418d86",
+      "participantIds": [
+        "person-dcc56b29",
+        "person-df5b9dda"
+      ],
+      "type": "marriage",
+      "status": "active",
+      "start": "",
+      "end": "",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "partnership-caa86ae5",
+      "participantIds": [
+        "person-c684c01a",
+        "person-93d916d5"
+      ],
+      "type": "marriage",
+      "status": "active",
+      "start": "",
+      "end": "",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "partnership-624e53aa",
+      "participantIds": [
+        "person-30cc8b7c",
+        "person-ef94d676"
+      ],
+      "type": "marriage",
+      "status": "active",
+      "start": "",
+      "end": "",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "partnership-584a5100",
+      "participantIds": [
+        "person-eefb5163",
+        "person-3496e98c"
+      ],
+      "type": "marriage",
+      "status": "active",
+      "start": "",
+      "end": "",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "partnership-424b5890",
+      "participantIds": [
+        "person-dcd16510",
+        "person-a3d48e52"
+      ],
+      "type": "marriage",
+      "status": "active",
+      "start": "",
+      "end": "",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "partnership-9ddf3b6f",
+      "participantIds": [
+        "person-6f2d47b2",
+        "person-d2731cc3"
+      ],
+      "type": "marriage",
+      "status": "active",
+      "start": "",
+      "end": "",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "partnership-2eb80645",
+      "participantIds": [
+        "person-c28f3887",
+        "person-b08e670b"
+      ],
+      "type": "marriage",
+      "status": "active",
+      "start": "",
+      "end": "",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "partnership-dac6266f",
+      "participantIds": [
+        "person-17cb0c5d",
+        "person-833721c9"
+      ],
+      "type": "marriage",
+      "status": "active",
+      "start": "",
+      "end": "",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    }
+  ],
+  "parentages": [
+    {
+      "id": "parentage-a55cda63",
+      "childId": "person-68f33c0f",
+      "parentIds": [
+        "tymestl-gruender",
+        "tymestl-gruenderin"
+      ],
+      "partnershipId": "marriage-tymestl-founders",
+      "type": "claimed",
+      "legitimacy": "unknown",
+      "certainty": "probable",
+      "visibility": "public",
+      "notes": "Nach einem Zeitsprung wieder belegte Linie.",
+      "extensions": {
+        "timeJumpId": "time-jump-6f13962a",
+        "timeJumpCreated": true
+      }
+    },
+    {
+      "id": "parentage-7025080c",
+      "childId": "person-dcc56b29",
+      "parentIds": [
+        "tymestl-gruender",
+        "tymestl-gruenderin"
+      ],
+      "partnershipId": "marriage-tymestl-founders",
+      "type": "claimed",
+      "legitimacy": "unknown",
+      "certainty": "probable",
+      "visibility": "public",
+      "notes": "Nach einem Zeitsprung wieder belegte Linie.",
+      "extensions": {
+        "timeJumpId": "time-jump-6f13962a",
+        "timeJumpCreated": true
+      }
+    },
+    {
+      "id": "parentage-2fc539dc",
+      "childId": "person-c684c01a",
+      "parentIds": [
+        "person-68f33c0f",
+        "person-75d7d02d"
+      ],
+      "partnershipId": "partnership-68f0718c",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-2dc2362d",
+      "childId": "person-30cc8b7c",
+      "parentIds": [
+        "person-68f33c0f",
+        "person-75d7d02d"
+      ],
+      "partnershipId": "partnership-68f0718c",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-f802754e",
+      "childId": "person-eefb5163",
+      "parentIds": [
+        "person-68f33c0f",
+        "person-75d7d02d"
+      ],
+      "partnershipId": "partnership-68f0718c",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-64bdad92",
+      "childId": "person-dcd16510",
+      "parentIds": [
+        "person-68f33c0f",
+        "person-75d7d02d"
+      ],
+      "partnershipId": "partnership-68f0718c",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-a3b3017f",
+      "childId": "person-c28f3887",
+      "parentIds": [
+        "person-dcc56b29",
+        "person-df5b9dda"
+      ],
+      "partnershipId": "partnership-ee418d86",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-8d2da278",
+      "childId": "person-17cb0c5d",
+      "parentIds": [
+        "person-dcc56b29",
+        "person-df5b9dda"
+      ],
+      "partnershipId": "partnership-ee418d86",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-878b77f6",
+      "childId": "person-6f2d47b2",
+      "parentIds": [
+        "person-dcc56b29",
+        "person-df5b9dda"
+      ],
+      "partnershipId": "partnership-ee418d86",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-85a05415",
+      "childId": "person-3aaa2301",
+      "parentIds": [
+        "person-c684c01a",
+        "person-93d916d5"
+      ],
+      "partnershipId": "partnership-caa86ae5",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-20811130",
+      "childId": "person-57920827",
+      "parentIds": [
+        "person-c684c01a",
+        "person-93d916d5"
+      ],
+      "partnershipId": "partnership-caa86ae5",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-3691b820",
+      "childId": "person-a0ba4c7d",
+      "parentIds": [
+        "person-c684c01a",
+        "person-93d916d5"
+      ],
+      "partnershipId": "partnership-caa86ae5",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-aef115f7",
+      "childId": "person-ee66a99e",
+      "parentIds": [
+        "person-30cc8b7c",
+        "person-ef94d676"
+      ],
+      "partnershipId": "partnership-624e53aa",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-a2320aad",
+      "childId": "person-12f77786",
+      "parentIds": [
+        "person-30cc8b7c",
+        "person-ef94d676"
+      ],
+      "partnershipId": "partnership-624e53aa",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-794dfc71",
+      "childId": "person-2c9ddf13",
+      "parentIds": [
+        "person-dcd16510",
+        "person-a3d48e52"
+      ],
+      "partnershipId": "partnership-424b5890",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-3c8f929b",
+      "childId": "person-1129ba4b",
+      "parentIds": [
+        "person-dcd16510",
+        "person-a3d48e52"
+      ],
+      "partnershipId": "partnership-424b5890",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-e025f78e",
+      "childId": "person-4124dda9",
+      "parentIds": [
+        "person-dcd16510",
+        "person-a3d48e52"
+      ],
+      "partnershipId": "partnership-424b5890",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-fc4e9b90",
+      "childId": "person-1f0ebd4d",
+      "parentIds": [
+        "person-c28f3887",
+        "person-b08e670b"
+      ],
+      "partnershipId": "partnership-2eb80645",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-b1fb9275",
+      "childId": "person-bd988dce",
+      "parentIds": [
+        "person-c28f3887",
+        "person-b08e670b"
+      ],
+      "partnershipId": "partnership-2eb80645",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-faf9cab7",
+      "childId": "person-7f76b02e",
+      "parentIds": [
+        "person-6f2d47b2",
+        "person-d2731cc3"
+      ],
+      "partnershipId": "partnership-9ddf3b6f",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-8d22d5e0",
+      "childId": "person-a0c0815d",
+      "parentIds": [
+        "person-6f2d47b2",
+        "person-d2731cc3"
+      ],
+      "partnershipId": "partnership-9ddf3b6f",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-f9fcca3b",
+      "childId": "person-4ad96921",
+      "parentIds": [
+        "person-6f2d47b2",
+        "person-d2731cc3"
+      ],
+      "partnershipId": "partnership-9ddf3b6f",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    }
+  ],
+  "houses": [
+    {
+      "id": "house-tymestl",
+      "name": "Tymestl",
+      "motto": "„Wir fürchten den Sturm nicht. Wir sind der Sturm.“",
+      "emblem": "https://i.imgur.com/h3cpNRi.jpeg",
+      "status": "active"
+    }
+  ],
+  "cadetBranches": [],
+  "timeJumps": [
+    {
+      "id": "time-jump-6f13962a",
+      "parentPartnershipId": "marriage-tymestl-founders",
+      "sharedParentPartnershipIds": [],
+      "parentPersonId": "",
+      "childIds": [
+        "person-68f33c0f",
+        "person-dcc56b29"
+      ],
+      "years": 0,
+      "fromYear": "",
+      "toYear": "",
+      "label": "",
+      "notes": "",
+      "extensions": {}
+    }
+  ],
+  "lineage": {
+    "founderPartnershipId": "marriage-tymestl-founders",
+    "houseId": "house-tymestl",
+    "crestSubtitle": "",
+    "crestEmblemScale": 0.86,
+    "crestFrame": "gold",
+    "crestFrameScale": 1,
+    "timeGap": {
+      "enabled": false,
+      "years": 0,
+      "fromYear": "",
+      "toYear": "",
+      "label": ""
+    },
+    "originHouse": {
+      "enabled": false,
+      "id": "lineage-origin-house",
+      "houseId": "",
+      "name": "Ursprungshaus",
+      "subtitle": "",
+      "emblem": "",
+      "emblemScale": 0.86,
+      "crestFrame": "gold",
+      "frameScale": 1,
+      "childIds": [],
+      "targetFamilyId": "",
+      "notes": "",
+      "timeGap": {
+        "enabled": false,
+        "years": 0,
+        "fromYear": "",
+        "toYear": "",
+        "label": ""
+      }
+    }
+  },
+  "presentation": {
+    "relationshipColors": {
+      "marriage": "#326c4a",
+      "engagement": "#b88b37",
+      "union": "#8e2724",
+      "affair": "#704485",
+      "concubinage": "#704485",
+      "political": "#9d7d48",
+      "forced": "#c7a974",
+      "biological": "#8e2724",
+      "adoptive": "#2f75a8",
+      "foster": "#2f75a8",
+      "step": "#7eb4d7",
+      "magical": "#704485",
+      "claimed": "#62615e"
+    }
+  },
+  "view": {
+    "focusPersonId": "tymestl-gruender",
+    "orientation": "vertical",
+    "ancestorDepth": 8,
+    "descendantDepth": 8,
+    "limitGenerations": false,
+    "showSiblings": true
+  },
+  "extensions": {
+    "registry": {
+      "folderPath": [],
+      "unclassified": true
+    },
+    "generatorProfile": {
+      "origin": "",
+      "culture": "",
+      "religion": "",
+      "governance": "",
+      "foundingYear": "",
+      "founderHouseName": "",
+      "houseColors": "",
+      "specialTraits": ""
+    },
+    "registryTombstones": {
+      "persons": [
+        "person-1d07607f",
+        "person-96dada56",
+        "person-8180f28d"
+      ],
+      "parentages": [
+        "parentage-37480ddc",
+        "parentage-7e171c4d"
+      ],
+      "partnerships": [
+        "partnership-2dfcbb7c"
+      ]
+    }
+  }
+}

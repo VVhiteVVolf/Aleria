@@ -1,31 +1,31 @@
 {
   "schemaVersion": 1,
   "familyId": "angor",
-  "revision": 1,
-  "updatedAt": "2026-12-08T20:28:36.930Z",
+  "revision": 2,
+  "updatedAt": "2026-12-08T20:44:37.948Z",
   "family": {
     "schema": "aleria.family-tree",
     "schemaVersion": 1,
     "document": {
       "id": "angor",
-      "title": "Angor",
+      "title": "Haus Angor",
       "motto": "„Wir halten, wenn alles andere weicht.“",
-      "description": "",
-      "emblem": "https://i.imgur.com/1D4XxGb.png",
+      "description": "Bürgerliches Haus aus Gwynthor im Dienst der Saethwyr. Sein Oberhaupt ist Lehenswart von Caer Gwaunhir auf Lebenszeit.",
+      "emblem": "assets/images/houses/Llamreis Ankunft/Haus_Angor/angor-wappen-v1.png",
       "houseProfile": {
         "rankId": "commoner",
-        "seat": "",
-        "barony": "",
-        "county": "",
-        "kingdom": "",
+        "seat": "Caer Gwaunhir",
+        "barony": "Llamreis Ankunft",
+        "county": "Celtigerns Wacht",
+        "kingdom": "Cenyr",
         "secondarySeats": [],
-        "liegeHouseId": "",
-        "liegeHouseName": "",
+        "liegeHouseId": "haus-saethwyr",
+        "liegeHouseName": "Haus Saethwyr",
         "regionEmblems": {
-          "seat": "",
-          "barony": "",
-          "county": "",
-          "kingdom": ""
+          "seat": "assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Tŵr Gwaunhir.png",
+          "barony": "assets/images/regions/llamreis-ankunft.png",
+          "county": "assets/images/regions/celtigerns-wacht.png",
+          "kingdom": "assets/images/regions/koenigreich-cenyr.png"
         }
       }
     },
@@ -74,24 +74,46 @@
         "id": "person-14a9a7cd",
         "worldPersonId": "person--angor--person-14a9a7cd",
         "name": "Kynwrig",
-        "title": "",
+        "title": "Lehenswart von Caer Gwaunhir",
         "sex": "male",
         "status": "alive",
         "birth": "1665",
         "death": "",
-        "portrait": "https://i.imgur.com/pPbG9gs.jpeg",
+        "portrait": "assets/images/portraits/haus-angor/person-14a9a7cd-v1.jpg",
         "portraitPlaceholder": "auto",
         "houseId": "house-angor",
         "familyRole": "core",
         "lineageRole": "head",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Huw Saethwyr ernannte Kynwrig zunächst zum Hauptmann von Caer Gwaunhir und später zum Lehenswart auf Lebenszeit.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "title": [
+              ""
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              "https://i.imgur.com/pPbG9gs.jpeg"
+            ]
+          },
+          "registryManagedFields": [
+            "title",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "title": 1,
+            "notes": 1,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-c8bf455a",
         "worldPersonId": "person--angor--person-c8bf455a",
-        "name": "??",
+        "name": "unbekannter Ehepartner",
         "title": "",
         "sex": "female",
         "status": "alive",
@@ -104,7 +126,19 @@
         "lineageRole": "mainline",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 1
+          }
+        }
       },
       {
         "id": "person-8ddf06d0",
@@ -112,17 +146,39 @@
         "name": "Kynan",
         "title": "Ritter",
         "sex": "male",
-        "status": "alive",
+        "status": "dead",
         "birth": "1692",
         "death": "",
-        "portrait": "https://i.imgur.com/moN95JI.jpeg",
+        "portrait": "assets/images/portraits/haus-angor/person-8ddf06d0-v1.jpg",
         "portraitPlaceholder": "auto",
         "houseId": "house-angor",
         "familyRole": "core",
         "lineageRole": "mainline",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Im Krieg gegen Ceitheach gefallen. Das Todesjahr ist offen.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "status": [
+              "alive"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              "https://i.imgur.com/moN95JI.jpeg"
+            ]
+          },
+          "registryManagedFields": [
+            "status",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "status": 1,
+            "notes": 1,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-a5fe0e74",
@@ -130,17 +186,39 @@
         "name": "Maelgon",
         "title": "Waffenknecht / Steuermann",
         "sex": "male",
-        "status": "alive",
+        "status": "dead",
         "birth": "1696",
         "death": "",
-        "portrait": "https://i.imgur.com/Qm1iTqD.jpeg",
+        "portrait": "assets/images/portraits/haus-angor/person-a5fe0e74-v1.jpg",
         "portraitPlaceholder": "auto",
         "houseId": "house-angor",
         "familyRole": "core",
         "lineageRole": "mainline",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Im Krieg gegen Ceitheach gefallen. Das Todesjahr ist offen. Der Stammbaum nennt Maelgon als Waffenknecht und Steuermann. Die Hausbeschreibung führt die Anrede Sir.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "status": [
+              "alive"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              "https://i.imgur.com/Qm1iTqD.jpeg"
+            ]
+          },
+          "registryManagedFields": [
+            "status",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "status": 1,
+            "notes": 1,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-dc9580ae",
@@ -148,22 +226,44 @@
         "name": "Keredig",
         "title": "Ritter",
         "sex": "male",
-        "status": "alive",
+        "status": "dead",
         "birth": "1700",
         "death": "",
-        "portrait": "https://i.imgur.com/47R66ll.jpeg",
+        "portrait": "assets/images/portraits/haus-angor/person-dc9580ae-v1.jpg",
         "portraitPlaceholder": "auto",
         "houseId": "house-angor",
         "familyRole": "core",
         "lineageRole": "mainline",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Im Krieg gegen Ceitheach gefallen. Das Todesjahr ist offen.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "status": [
+              "alive"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              "https://i.imgur.com/47R66ll.jpeg"
+            ]
+          },
+          "registryManagedFields": [
+            "status",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "status": 1,
+            "notes": 1,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-9597158d",
         "worldPersonId": "person--angor--person-9597158d",
-        "name": "??",
+        "name": "unbekannter Ehepartner",
         "title": "??",
         "sex": "female",
         "status": "alive",
@@ -176,7 +276,19 @@
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 1
+          }
+        }
       },
       {
         "id": "person-0b23a242",
@@ -187,14 +299,26 @@
         "status": "alive",
         "birth": "1718",
         "death": "",
-        "portrait": "https://i.imgur.com/PqB4BSa.jpeg",
+        "portrait": "assets/images/portraits/haus-angor/person-0b23a242-v1.jpg",
         "portraitPlaceholder": "auto",
         "houseId": "house-angor",
         "familyRole": "core",
         "lineageRole": "mainline",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              "https://i.imgur.com/PqB4BSa.jpeg"
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 1
+          }
+        }
       }
     ],
     "partnerships": [
@@ -332,8 +456,21 @@
         "id": "house-angor",
         "name": "Angor",
         "motto": "„Wir halten, wenn alles andere weicht.“",
-        "emblem": "https://i.imgur.com/1D4XxGb.png",
-        "status": "active"
+        "emblem": "assets/images/houses/Llamreis Ankunft/Haus_Angor/angor-wappen-v1.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "emblem": [
+              "https://i.imgur.com/1D4XxGb.png"
+            ]
+          },
+          "registryManagedFields": [
+            "emblem"
+          ],
+          "registryManagedFieldRevisions": {
+            "emblem": 1
+          }
+        }
       }
     ],
     "cadetBranches": [],
@@ -417,8 +554,13 @@
     },
     "extensions": {
       "registry": {
-        "folderPath": [],
-        "unclassified": true
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Caer Gwaunhir"
+        ],
+        "unclassified": false
       },
       "generatorProfile": {
         "origin": "",
@@ -429,6 +571,196 @@
         "founderHouseName": "",
         "houseColors": "",
         "specialTraits": ""
+      },
+      "sourceRevision": 1,
+      "registryManagedEntitySourceRevision": 0,
+      "sourceInventory": "assets/data/family-sources/cenyr/angor.json",
+      "sourceNote": "Geburtsjahre, Verwandtschaft und Kennungen folgen dem Stammbaumexport und seiner gleichlautenden veröffentlichten Revision 1. Die ausgearbeitete Hausbeschreibung belegt den heutigen Wohnsitz, Kynwrigs Amt auf Lebenszeit und den Tod seiner drei Söhne im Krieg gegen Ceitheach. Ihre Todesjahre bleiben offen. Maelgons Stammbaumtitel und die Anrede als Sir im Hausartikel sind verschieden überliefert.",
+      "registryManagedDocumentFields": [
+        "title",
+        "description",
+        "emblem"
+      ],
+      "registryManagedDocumentFieldRevisions": {
+        "title": 1,
+        "description": 1,
+        "emblem": 1
+      },
+      "registryManagedDocumentFieldPreviousValues": {
+        "title": [
+          "Angor"
+        ],
+        "description": [
+          ""
+        ],
+        "emblem": [
+          "https://i.imgur.com/1D4XxGb.png",
+          "https://i.imgur.com/U42WxhD.png",
+          ""
+        ]
+      },
+      "registryManagedHouseProfileFields": [
+        "seat",
+        "barony",
+        "county",
+        "kingdom",
+        "liegeHouseId",
+        "liegeHouseName",
+        "regionEmblems"
+      ],
+      "registryManagedHouseProfileFieldRevisions": {
+        "seat": 1,
+        "barony": 1,
+        "county": 1,
+        "kingdom": 1,
+        "liegeHouseId": 1,
+        "liegeHouseName": 1,
+        "regionEmblems": 1
+      },
+      "registryManagedExtensionFields": [
+        "registry",
+        "sourceInventory",
+        "sourceNote"
+      ],
+      "registryManagedExtensionFieldRevisions": {
+        "registry": 1,
+        "sourceInventory": 1,
+        "sourceNote": 1
+      },
+      "registryManagedRecordFields": [
+        "title",
+        "folderPath"
+      ],
+      "registryManagedViewFieldRevisions": {},
+      "registryManagedLineageFieldRevisions": {},
+      "houseBiographyModule": {
+        "schema": "aleria.house-module",
+        "schemaVersion": 1,
+        "pageTitle": "Haus Angor",
+        "housePage": true,
+        "image": "../Stammbäume/assets/images/portraits/haus-angor/person-14a9a7cd-v1.jpg",
+        "imageWidth": 38,
+        "imageSquare": false,
+        "imageTall": true,
+        "description": "Haus Angor ist ein bürgerliches Haus aus Gwynthor. Seit rund 900 Jahren stellen die Angor Seeleute und Waffenknechte für Haus Saethwyr. Heute lebt Sir Kynwrig Angor mit seiner Enkelin Kreirwy in Caer Gwaunhir, wo er das Amt des Lehenswarts auf Lebenszeit ausübt.",
+        "quote": "Wir halten, wenn alles andere weicht.",
+        "quoteBy": "",
+        "commentSequence": [],
+        "stats": [
+          [
+            "Voller Name",
+            "Haus Angor"
+          ],
+          [
+            "Rang",
+            "Bürgerliches Haus"
+          ],
+          [
+            "Stammsitz",
+            "Caer Gwaunhir"
+          ],
+          [
+            "Grafschaft",
+            "Celtigerns Wacht"
+          ],
+          [
+            "Oberhaupt",
+            "Kynwrig Angor"
+          ],
+          [
+            "Lehnsherr",
+            "Haus Saethwyr"
+          ],
+          [
+            "Ursprung",
+            "Gwynthor"
+          ]
+        ],
+        "house": {
+          "crestImage": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Haus_Angor/angor-wappen-v1.png",
+          "sideWidth": 100,
+          "connectionPortraitHeight": 80,
+          "connectionTextOffset": 0,
+          "biographyTitle": "Die Angor in Caer Gwaunhir",
+          "biographyText": "Haus Angor ist ein bürgerliches Haus aus Gwynthor. Seit rund 900 Jahren stellen die Angor Seeleute und Waffenknechte für Haus Saethwyr. Heute lebt Sir Kynwrig Angor mit seiner Enkelin Kreirwy in Caer Gwaunhir, wo er das Amt des Lehenswarts auf Lebenszeit ausübt.",
+          "abilitiesTitle": "Einfluss und Aufgaben",
+          "abilities": [
+            "Seefahrt im Dienst der Saethwyr",
+            "Lehenswart von Caer Gwaunhir auf Lebenszeit"
+          ],
+          "historyTitle": "Vom Schiffsdienst zum Lehenswart",
+          "historyText": "Ritterfürst Huw Saethwyr ernannte seinen langjährigen Freund Sir Kynwrig zum Hauptmann von Caer Gwaunhir. Daraufhin zog Kynwrig mit seinen drei Söhnen aus Gwynthor dorthin. Huw wollte ihn später zum Ritterherrn erheben und damit den erblichen Ritterstand der Angor begründen.\n\nIm Krieg gegen Ceitheach starben Kynwrigs Söhne Kynan, Maelgon und Keredig. Nach ihrem Tod lehnte Kynwrig die Erhebung ab. Als das Amt des Lehenswarts frei wurde, ernannte Huw ihn auf Lebenszeit. Haus Angor blieb bürgerlich.",
+          "worksTitle": "Prägende Ereignisse",
+          "works": [],
+          "extraSections": [
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Werte und Stellung",
+              "text": "Die Angor gelten als standhaft, pflichtbewusst, genügsam und loyal gegenüber den Saethwyr. Ihr Ansehen beruht auf dem Dienst vieler Generationen.\n\nKreirwy möchte den Familiennamen bewahren. Sie zieht eine Ehe mit einem Bürgerlichen in Betracht, der den Namen Angor annehmen würde. Kynwrig wünscht seiner Enkelin vor allem ein erfülltes Leben und überlässt ihr die Entscheidung."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Traditionen und Hausleben",
+              "text": "Über Generationen fuhren die Angor auf Schiffen der Saethwyr und übernahmen dort Verantwortung als Seeleute und Waffenknechte. Verdiente Angehörige der Familie erhielten persönlich den Ritterschlag."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Verbindungen",
+              "text": "Die Angor dienen Haus Saethwyr zur See und in Caer Gwaunhir. Kynwrigs Ernennung zum Lehenswart knüpft an seine Dienste als Hauptmann und seine langjährige Freundschaft mit Huw Saethwyr an."
+            }
+          ],
+          "triviaTitle": "Besonderheiten",
+          "trivia": [
+            "Das runde Wappen zeigt einen goldenen Anker mit Tau über drei goldenen Wellen auf dunkelgrünem Grund."
+          ],
+          "quotesTitle": "Hausmotto",
+          "quotes": [],
+          "connectionsTitle": "Verbündete und Kadettenhäuser",
+          "connections": [
+            {
+              "name": "Haus Saethwyr",
+              "detail": "Lehnsherr des Hauses Angor",
+              "image": "../Stammbäume/assets/images/houses/Llamreis Ankunft/haus-saethwyr.png",
+              "imageFormat": "square"
+            }
+          ],
+          "documentsTitle": "Mehr über das Haus",
+          "documents": [
+            {
+              "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Haus_Angor/angor-wappen-v1.png",
+              "title": "Haus Angor · vollständige Hausseite",
+              "text": "Familiengeschichte, Lebensgrundlage und verlinkte Angehörige.",
+              "link": "../Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=angor"
+            },
+            {
+              "title": "Caer Gwaunhir",
+              "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Tŵr Gwaunhir.png",
+              "text": "Wohnsitz der Angor und Amtssitz Kynwrigs.",
+              "link": "../Karten/karte.html?map=cenyr-celtigerns-wacht&pin=mmfmyoeqsehn"
+            },
+            {
+              "title": "Gwynthor",
+              "icon": "../Stammbäume/assets/images/regions/gwynthor.png",
+              "text": "Herkunftsort des Hauses Angor.",
+              "link": "../Orte/grossstadt.html?id=gwynthor"
+            },
+            {
+              "title": "Haus Saethwyr",
+              "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/haus-saethwyr.png",
+              "text": "Lehnsherr der Angor.",
+              "link": "../Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-saethwyr"
+            }
+          ],
+          "footer": ""
+        }
+      },
+      "registryTombstones": {},
+      "registryUpgrade": {
+        "fromRevision": 0,
+        "toRevision": 1
       }
     }
   }

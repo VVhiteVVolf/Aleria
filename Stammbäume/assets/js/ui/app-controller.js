@@ -6,6 +6,7 @@ import { createFamilyGraph } from '../domain/family-graph.js';
 import { createRecordId } from '../domain/family-schema.js';
 import { formatHouseProfile, getHouseRank, getHouseRankIcon, isHouseProfileEmpty } from '../domain/house-profile.js';
 import { createAlmanachCharacterController } from '../modules/almanach-bridge/almanach-character-controller.js';
+import { createBarbasHelpController } from '../modules/barbas-help/barbas-help-controller.js';
 import { createEditorToolbarController } from '../modules/editor-toolbar/editor-toolbar-controller.js';
 import { buildRegisteredHouseIndex } from '../modules/family-assets/house-emblem-index.js';
 import { createLocalFamilyLinkResolver } from '../modules/family-registry/family-navigation.js';
@@ -114,6 +115,7 @@ export function createAppController({
     toolbar: documentRef.querySelector('.toolbar'),
     documentRef
   });
+  const barbasHelpController = isEditing ? createBarbasHelpController({ documentRef, runtime }) : null;
   const { loadFamilyById, saveFamilyToLibrary } = familyLibrary || {};
   const localFamilySource = latestLocalFamilySource;
   const resolveLink = resolveFamilyLink || createLocalFamilyLinkResolver(localFamilySource);
@@ -154,6 +156,8 @@ export function createAppController({
     relationActionsDialog,
     cadetDialog,
     isProfileIdAvailable: familyId => isNewFamilyIdAvailable(familyId, { allowCurrent: true }),
+    isNewProfileIdAvailable: isNewFamilyIdAvailable,
+    onNewFamily: clearRequestedFamily,
     focusPerson(personId) {
       chartSession?.focus(personId, { fit: true });
     }
@@ -1087,6 +1091,12 @@ export function createAppController({
     return createEmptyFamily(familyId, placement);
   }
 
+  function clearRequestedFamily() {
+    const target = new URL(runtime.location.href);
+    target.searchParams.delete('family');
+    runtime.history.replaceState({}, '', target.href);
+  }
+
   async function handleAction(actionElement) {
     const action = actionElement.dataset.action;
     if (action === 'request-edit-mode') {
@@ -1288,6 +1298,15 @@ export function createAppController({
       case 'open-tree-generator':
         treeGeneratorController.open();
         break;
+      case 'open-structure-wizard':
+        treeGeneratorController.openStructure();
+        break;
+      case 'structure-wizard-next':
+        treeGeneratorController.nextStructureStep();
+        break;
+      case 'structure-wizard-back':
+        treeGeneratorController.previousStructureStep();
+        break;
       case 'close-tree-generator':
         treeGeneratorController.close();
         break;
@@ -1471,9 +1490,7 @@ export function createAppController({
     }
     store.replaceFamily(family, { source: 'new-founding-family' });
     store.selectPerson(family.view.focusPersonId);
-    const target = new URL(runtime.location.href);
-    target.searchParams.delete('family');
-    runtime.history.replaceState({}, '', target.href);
+    clearRequestedFamily();
     newFamilyDialog.close();
     if (values.nextStep === 'register') {
       familySaveDialog.open(family, []);
@@ -1773,6 +1790,7 @@ export function createAppController({
     if (isEditing) renderFamilyLegend(documentRef.getElementById('family-legend'));
     renderFamilyReadingGuide(documentRef.getElementById('chart-reading-guide'));
     if (isEditing) editorToolbarController.init();
+    barbasHelpController?.init();
     documentRef.addEventListener('click', onClick);
     documentRef.addEventListener('change', onChange);
     documentRef.addEventListener('submit', onSubmit);
@@ -1782,16 +1800,9 @@ export function createAppController({
     personSearch.init();
     root.dataset.ready = 'true';
     if (requestEditOnInit) runtime.setTimeout(() => editAccessDialog.open(), 0);
-    // Landingpage-CTA "＋ Neue Familie beginnen": startet immer mit einer leeren
-    // Familienakte (nicht mit der zuletzt geöffneten/zwischengespeicherten), damit
-    // der Generator garantiert bei Phase 1 beginnt statt mitten in einer fremden
-    // Generation fortzusetzen. Der Merker wird hier ein für alle Mal konsumiert.
+    // „Neue Familie beginnen“ startet direkt bei der Gründung im Struktur-Assistenten.
     if (autoOpenTreeGenerator && isEditing && consumePendingTreeGeneratorLaunch(runtime.sessionStorage)) {
-      runtime.setTimeout(() => {
-        store.replaceFamily(createEmptyWorkspaceFamily(), { source: 'tree-generator-cta' });
-        store.selectPerson('');
-        treeGeneratorController.open();
-      }, 0);
+      runtime.setTimeout(() => treeGeneratorController.openStructure(), 0);
     }
   }
 
@@ -1801,6 +1812,7 @@ export function createAppController({
     documentRef.removeEventListener('submit', onSubmit);
     documentRef.removeEventListener('keydown', onKeydown);
     editorToolbarController.destroy();
+    barbasHelpController?.destroy();
     personSearch.destroy();
     unsubscribe?.();
     chartSession?.destroy();

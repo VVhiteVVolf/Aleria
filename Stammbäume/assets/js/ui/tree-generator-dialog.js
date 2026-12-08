@@ -6,8 +6,7 @@ import {
   defaultGenerationParams,
   GENERATION_PARAMETER_DEFINITIONS
 } from '../modules/tree-generator/generation-policy.js';
-import { FAMILY_TEMPLATE_DEFINITIONS } from '../modules/tree-generator/family-template-catalog.js';
-import { AUTOMATIC_TEMPLATE_GENERATION_LIMITS } from '../modules/tree-generator/automatic-family-template.js';
+import { createStructureWizardDialog } from '../modules/tree-generator/structure-wizard-dialog.js';
 import { listLineagePartnerships } from '../modules/relationships/lineage-partnership-policy.js';
 
 // Die Oberfläche zeigt ausschließlich Parameter, die von der Generierungsregel
@@ -28,6 +27,8 @@ export function createTreeGeneratorDialog(documentRef = document) {
   const stepsEl = documentRef.getElementById('tree-generator-steps');
   const bodyEl = documentRef.getElementById('tree-generator-body');
   const footerEl = documentRef.getElementById('tree-generator-footer');
+
+  const structureView = createStructureWizardDialog({ form, body: bodyEl, title: titleEl, steps: stepsEl, footer: footerEl });
 
   // Rein lokaler UI-Zustand innerhalb einer offenen Sitzung (nicht in der Familie
   // gespeichert): welche Karte im Arbeitsblatt gerade das Kind-Formular zeigt, und
@@ -162,6 +163,7 @@ export function createTreeGeneratorDialog(documentRef = document) {
 
   function showProfileIdError(message = '') {
     const error = bodyEl.querySelector('#tree-generator-id-error');
+    if (!error) return;
     const titleInput = form.elements.namedItem('documentTitle');
     error.textContent = message;
     error.hidden = !message;
@@ -209,23 +211,19 @@ export function createTreeGeneratorDialog(documentRef = document) {
     `;
   }
 
-  function renderPhaseThree(family, params, automaticState = {}) {
+  function renderPhaseThree(mode) {
     renderSteps(3);
-    if (!automaticState.mode) {
+    if (!mode) {
       titleEl.textContent = 'Stammbaum aufbauen';
       bodyEl.innerHTML = `
         <p class="relation-step-lead">Wie möchtest du die neue Gründerfamilie fortsetzen?</p>
         <div class="tree-generator-choice-row">
           <button class="button" type="button" data-action="tree-generator-select-guided-mode">Etappenweise aufbauen</button>
-          <button class="button button--quiet" type="button" data-action="tree-generator-select-automatic-mode">Automatische Vorlage erstellen</button>
+          <button class="button button--quiet" type="button" data-action="tree-generator-select-automatic-mode">Struktur-Assistent</button>
         </div>
-        <p class="relation-step-note">Beide Wege verwenden dieselben Familienregeln. Die Automatik zeigt vor der Übernahme eine reproduzierbare Vorschau.</p>
+        <p class="relation-step-note">Der Struktur-Assistent erstellt einen Vorschlag für die Nachkommen des Gründerpaares.</p>
       `;
       footerEl.innerHTML = '';
-      return;
-    }
-    if (automaticState.mode === 'automatic') {
-      renderAutomaticPhaseThree(family, params, automaticState);
       return;
     }
     titleEl.textContent = 'Etappenweise · optionaler Zeitsprung';
@@ -246,63 +244,6 @@ export function createTreeGeneratorDialog(documentRef = document) {
     footerEl.innerHTML = `
       <button class="button button--quiet" type="button" data-action="tree-generator-back-to-mode-choice">Zurück zur Auswahl</button>
       <button class="button" type="button" id="tree-generator-commit-time-jump" data-action="tree-generator-commit-time-jump" hidden>Zeitsprung übernehmen</button>
-    `;
-  }
-
-  function renderAutomaticPhaseThree(family, params, automaticState) {
-    titleEl.textContent = 'Automatische Familienvorlage';
-    const options = automaticState.options || {};
-    const selectedTemplateId = options.templateId || 'balanced';
-    const generationCount = Number(options.generationCount) || 4;
-    const seed = options.seed || '';
-    const timeJump = options.timeJump || {};
-    const preview = automaticState.preview?.summary || null;
-    bodyEl.innerHTML = `
-      <p class="relation-step-lead">Die Generationenzahl umfasst das vorhandene Gründerpaar. Ein Zeitsprung ist ein Trenner und zählt nicht als eigene Generation.</p>
-      <fieldset class="tree-generator-params-group">
-        <legend>Vorlage</legend>
-        <div class="tree-generator-template-grid">
-          ${FAMILY_TEMPLATE_DEFINITIONS.map(template => `
-            <label class="tree-generator-template-choice">
-              <input type="radio" name="automaticTemplateId" value="${escapeHtml(template.id)}" ${template.id === selectedTemplateId ? 'checked' : ''}>
-              <strong>${escapeHtml(template.label)}</strong>
-              <span>${escapeHtml(template.description)}</span>
-            </label>
-          `).join('')}
-        </div>
-      </fieldset>
-      <div class="form-grid">
-        <label class="field">Sichtbare Generationen
-          <input name="automaticGenerationCount" type="number" value="${escapeHtml(String(generationCount))}" min="${AUTOMATIC_TEMPLATE_GENERATION_LIMITS.minimumGenerations}" max="${AUTOMATIC_TEMPLATE_GENERATION_LIMITS.maximumGenerations}">
-        </label>
-        <label class="field">Zufalls-Seed
-          <input name="automaticSeed" value="${escapeHtml(seed)}" placeholder="z. B. hausname-1">
-        </label>
-      </div>
-      <details class="tree-generator-params">
-        <summary>Optionaler Zeitsprung nach dem Gründerwappen</summary>
-        <label class="checkbox-field"><input type="checkbox" name="automaticTimeJumpEnabled" ${timeJump.enabled ? 'checked' : ''}> Zeitsprung einfügen</label>
-        <div class="form-grid">
-          <label class="field">Von Jahr<input name="automaticTimeJumpFromYear" value="${escapeHtml(timeJump.fromYear || '')}" placeholder="wird sonst berechnet"></label>
-          <label class="field">Bis Jahr<input name="automaticTimeJumpToYear" value="${escapeHtml(timeJump.toYear || '')}" placeholder="wird sonst berechnet"></label>
-          <label class="field">Anzahl Jahre<input name="automaticTimeJumpYears" type="number" min="0" max="10000" value="${escapeHtml(String(timeJump.years ?? 25))}"></label>
-          <label class="field field--wide">Bezeichnung<input name="automaticTimeJumpLabel" value="${escapeHtml(timeJump.label || 'Nicht einzeln überlieferte Generationen')}"></label>
-        </div>
-      </details>
-      ${renderParamPanel(params, { automatic: true })}
-      ${preview ? `
-        <div class="tree-generator-summary-card" data-role="automatic-preview-summary">
-          <strong>${escapeHtml(preview.templateLabel)} · ${preview.generationCount} Generationen</strong>
-          <span>${preview.personCount} Personen · ${preview.partnershipCount} Verbindungen · ${escapeHtml(preview.fromYear)} bis ${escapeHtml(preview.toYear)}${preview.timeJumpEnabled ? ' · mit Zeitsprung' : ''}</span>
-        </div>
-        <p class="relation-step-note" data-role="automatic-preview-note">Die Vorschau liegt noch nicht im Stammbaum. Erst „Vorlage übernehmen“ erzeugt einen einzigen lokalen Änderungsschritt.</p>
-      ` : ''}
-    `;
-    footerEl.innerHTML = `
-      <button class="button button--quiet" type="button" data-action="tree-generator-back-to-mode-choice">Zurück zur Auswahl</button>
-      ${preview
-        ? '<button class="button button--quiet" type="button" data-action="tree-generator-reroll-automatic">Neu würfeln</button><button class="button" type="button" data-action="tree-generator-accept-automatic">Vorlage übernehmen</button>'
-        : '<button class="button" type="button" data-action="tree-generator-preview-automatic">Vorschau erzeugen</button>'}
     `;
   }
 
@@ -383,10 +324,9 @@ export function createTreeGeneratorDialog(documentRef = document) {
     `;
   }
 
-  function renderParamPanel(params, options = {}) {
+  function renderParamPanel(params) {
     const groups = [];
     PARAMETER_DEFINITIONS
-      .filter(definition => !options.automatic || definition.id !== 'autoCalculateBirth')
       .forEach(definition => {
       let group = groups.find(item => item.name === definition.group);
       if (!group) { group = { name: definition.group, rows: [] }; groups.push(group); }
@@ -474,13 +414,13 @@ export function createTreeGeneratorDialog(documentRef = document) {
       `;
   }
 
-  function renderPhase(phaseInfo, family, params, automaticState = {}) {
+  function renderPhase(phaseInfo, family, params, mode = '') {
     if (phaseInfo.phase === 1) renderPhaseOne(family);
     else {
       phaseOnePlacementFields?.destroy();
       phaseOnePlacementFields = null;
       if (phaseInfo.phase === 2) renderPhaseTwo(family);
-      else if (phaseInfo.phase === 3) renderPhaseThree(family, params, automaticState);
+      else if (phaseInfo.phase === 3) renderPhaseThree(mode);
       else renderPhaseFour(family, phaseInfo, params);
     }
   }
@@ -537,20 +477,6 @@ export function createTreeGeneratorDialog(documentRef = document) {
         notes: String(values.notes || '').trim()
       };
     }
-    if (section === 'automatic-template') {
-      return {
-        templateId: String(values.automaticTemplateId || 'balanced'),
-        generationCount: Number(values.automaticGenerationCount || 4),
-        seed: String(values.automaticSeed || '').trim(),
-        timeJump: {
-          enabled: values.automaticTimeJumpEnabled === 'on',
-          fromYear: String(values.automaticTimeJumpFromYear || '').trim(),
-          toYear: String(values.automaticTimeJumpToYear || '').trim(),
-          years: Number(values.automaticTimeJumpYears || 0),
-          label: String(values.automaticTimeJumpLabel || '').trim()
-        }
-      };
-    }
     if (section === 'params') {
       const params = {};
       PARAMETER_DEFINITIONS.forEach(definition => {
@@ -580,6 +506,7 @@ export function createTreeGeneratorDialog(documentRef = document) {
   return Object.freeze({
     dialog,
     form,
+    structureView,
     open,
     close,
     renderPhase,

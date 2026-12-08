@@ -4,12 +4,12 @@
   "moneyUnit": "Kupfertaler",
   "method": "Interne Konsistenzprüfung einer fiktiven Wirtschaft. Vergleichsskala: 24 KT sparsamer Vierpersonenbedarf + 3 KT freie Mittel; 27 KT Hafenlohn bei sechs Diensttagen. Keine historische Preisstatistik.",
   "summary": {
-    "rows": 1699,
+    "rows": 1772,
     "adjusted": 139,
-    "retained": 1343,
+    "retained": 1416,
     "notOffered": 205,
     "unavailable": 12,
-    "eligibleVenues": 27,
+    "eligibleVenues": 30,
     "horseAndLivestockPriceChanges": 0
   },
   "limitations": [
@@ -246,6 +246,48 @@
     {
       "id": "selfaen-schmiede",
       "title": "Kirchenschmiede Sêlfaen",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Gwynthor-Stadt"
+      ],
+      "eligible": true,
+      "reason": "Begehbarer Verkaufsort mit Güterangebot."
+    },
+    {
+      "id": "glynnaer-gruene-sehne",
+      "title": "Zur Grünen Sehne",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Gwynthor-Stadt"
+      ],
+      "eligible": true,
+      "reason": "Begehbarer Verkaufsort mit Güterangebot."
+    },
+    {
+      "id": "llethwyn-bunte-stube",
+      "title": "Bunte Stube",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Gwynthor-Stadt"
+      ],
+      "eligible": true,
+      "reason": "Begehbarer Verkaufsort mit Güterangebot."
+    },
+    {
+      "id": "llethwyn-drei-saiten",
+      "title": "Zu den Drei Saiten",
       "tab": "Völker & Kulturen",
       "path": [
         "Cenyr",
@@ -712,6 +754,34 @@
         "Bannkreis Gwynthor",
         "Gwynthor-Stadt",
         "Gilde Federkiel - Gwynthor"
+      ],
+      "eligible": false,
+      "reason": "Kein konkret erwerbbares Güter- oder Badeangebot."
+    },
+    {
+      "id": "glynnaer-holzhof-eschenrain",
+      "title": "Holzhof am Eschenrain",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Holzhof am Eschenrain"
+      ],
+      "eligible": false,
+      "reason": "Kein konkret erwerbbares Güter- oder Badeangebot."
+    },
+    {
+      "id": "glynnaer-jagdhaus-stiller-horst",
+      "title": "Jagdhaus am Stillen Horst",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Jagdhaus am Stillen Horst"
       ],
       "eligible": false,
       "reason": "Kein konkret erwerbbares Güter- oder Badeangebot."
@@ -23466,6 +23536,1685 @@
       ],
       "decision": "beibehalten",
       "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 0,
+      "id": "standard:waffen-rustungen:kurzbogen",
+      "optionIndex": 0,
+      "name": "Cenyrischer Kurzbogen",
+      "unit": "1 Stück",
+      "price": {
+        "minCopper": 200,
+        "maxCopper": 200
+      },
+      "category": "boegen",
+      "status": "available",
+      "before": null,
+      "after": [
+        200,
+        200
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 1,
+      "id": "standard:waffen-rustungen:langbogen",
+      "optionIndex": 0,
+      "name": "Cenyrischer Langbogen",
+      "unit": "1 Stück",
+      "price": {
+        "minCopper": 500,
+        "maxCopper": 500
+      },
+      "category": "boegen",
+      "status": "available",
+      "before": null,
+      "after": [
+        500,
+        500
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 2,
+      "id": "glynnaer:jagdbogen",
+      "optionIndex": 0,
+      "name": "Cenyrischer Jagdbogen",
+      "unit": "1 Stück",
+      "price": {
+        "minCopper": 320,
+        "maxCopper": 320
+      },
+      "category": "boegen",
+      "status": "available",
+      "before": null,
+      "after": [
+        320,
+        320
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 3,
+      "id": "glynnaer:kriegsbogen",
+      "optionIndex": 0,
+      "name": "Cenyrischer Kriegsbogen",
+      "unit": "1 Stück",
+      "price": {
+        "minCopper": 680,
+        "maxCopper": 680
+      },
+      "category": "boegen",
+      "status": "available",
+      "before": null,
+      "after": [
+        680,
+        680
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 4,
+      "id": "glynnaer:reiterbogen",
+      "optionIndex": 0,
+      "name": "Cenyrischer Reiterbogen",
+      "unit": "1 Stück",
+      "price": {
+        "minCopper": 410,
+        "maxCopper": 410
+      },
+      "category": "boegen",
+      "status": "available",
+      "before": null,
+      "after": [
+        410,
+        410
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 5,
+      "id": "glynnaer:flachbogen",
+      "optionIndex": 0,
+      "name": "Cenyrischer Flachbogen",
+      "unit": "1 Stück",
+      "price": {
+        "minCopper": 340,
+        "maxCopper": 340
+      },
+      "category": "boegen",
+      "status": "available",
+      "before": null,
+      "after": [
+        340,
+        340
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 6,
+      "id": "glynnaer:feldbogen",
+      "optionIndex": 0,
+      "name": "Cenyrischer Feldbogen",
+      "unit": "1 Stück",
+      "price": {
+        "minCopper": 280,
+        "maxCopper": 280
+      },
+      "category": "boegen",
+      "status": "available",
+      "before": null,
+      "after": [
+        280,
+        280
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 7,
+      "id": "glynnaer:turnierbogen",
+      "optionIndex": 0,
+      "name": "Cenyrischer Turnierbogen",
+      "unit": "1 Stück",
+      "price": {
+        "minCopper": 530,
+        "maxCopper": 530
+      },
+      "category": "boegen",
+      "status": "available",
+      "before": null,
+      "after": [
+        530,
+        530
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 8,
+      "id": "standard:waffen-rustungen:armbrust",
+      "optionIndex": 0,
+      "name": "Einfache cenyrische Armbrust",
+      "unit": "1 Stück",
+      "price": {
+        "minCopper": 400,
+        "maxCopper": 400
+      },
+      "category": "armbrueste",
+      "status": "available",
+      "before": null,
+      "after": [
+        400,
+        400
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 9,
+      "id": "glynnaer:jagdarmbrust",
+      "optionIndex": 0,
+      "name": "Cenyrische Jagdarmbrust",
+      "unit": "1 Stück",
+      "price": {
+        "minCopper": 570,
+        "maxCopper": 570
+      },
+      "category": "armbrueste",
+      "status": "available",
+      "before": null,
+      "after": [
+        570,
+        570
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 10,
+      "id": "standard:waffen-rustungen:schwere-armbrust",
+      "optionIndex": 0,
+      "name": "Schwere cenyrische Armbrust",
+      "unit": "1 Stück",
+      "price": {
+        "minCopper": 800,
+        "maxCopper": 800
+      },
+      "category": "armbrueste",
+      "status": "available",
+      "before": null,
+      "after": [
+        800,
+        800
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 11,
+      "id": "glynnaer:taschenzwille",
+      "optionIndex": 0,
+      "name": "Cenyrische Taschenzwille",
+      "unit": "1 Stück",
+      "price": {
+        "minCopper": 20,
+        "maxCopper": 20
+      },
+      "category": "zwillen",
+      "status": "available",
+      "before": null,
+      "after": [
+        20,
+        20
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 12,
+      "id": "glynnaer:feldzwille",
+      "optionIndex": 0,
+      "name": "Cenyrische Feldzwille",
+      "unit": "1 Stück",
+      "price": {
+        "minCopper": 34,
+        "maxCopper": 34
+      },
+      "category": "zwillen",
+      "status": "available",
+      "before": null,
+      "after": [
+        34,
+        34
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 13,
+      "id": "glynnaer:gebrauchspfeile",
+      "optionIndex": 0,
+      "name": "Gebrauchspfeile",
+      "unit": "Satz zu 10 Pfeilen",
+      "price": {
+        "minCopper": 18,
+        "maxCopper": 18
+      },
+      "category": "pfeile",
+      "status": "available",
+      "before": null,
+      "after": [
+        18,
+        18
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 14,
+      "id": "glynnaer:uebungspfeile",
+      "optionIndex": 0,
+      "name": "Übungspfeile",
+      "unit": "Satz zu 10 Pfeilen",
+      "price": {
+        "minCopper": 14,
+        "maxCopper": 14
+      },
+      "category": "pfeile",
+      "status": "available",
+      "before": null,
+      "after": [
+        14,
+        14
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 15,
+      "id": "glynnaer:jagdpfeile",
+      "optionIndex": 0,
+      "name": "Jagdpfeile",
+      "unit": "Satz zu 10 Pfeilen",
+      "price": {
+        "minCopper": 25,
+        "maxCopper": 25
+      },
+      "category": "pfeile",
+      "status": "available",
+      "before": null,
+      "after": [
+        25,
+        25
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 16,
+      "id": "glynnaer:turnierpfeile",
+      "optionIndex": 0,
+      "name": "Turnierpfeile",
+      "unit": "Satz zu 10 Pfeilen",
+      "price": {
+        "minCopper": 31,
+        "maxCopper": 31
+      },
+      "category": "pfeile",
+      "status": "available",
+      "before": null,
+      "after": [
+        31,
+        31
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 17,
+      "id": "glynnaer:pfeilkopfsammlung",
+      "optionIndex": 0,
+      "name": "Pfeilkopfsammlung",
+      "unit": "1 Sammlung mit 4 Teilen",
+      "price": {
+        "minCopper": 17,
+        "maxCopper": 17
+      },
+      "category": "bestandteile",
+      "status": "available",
+      "before": null,
+      "after": [
+        17,
+        17
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 18,
+      "id": "glynnaer:pfeilschaefte",
+      "optionIndex": 0,
+      "name": "Einfache Pfeilschäfte",
+      "unit": "Bündel zu 10 Schäften",
+      "price": {
+        "minCopper": 8,
+        "maxCopper": 8
+      },
+      "category": "bestandteile",
+      "status": "available",
+      "before": null,
+      "after": [
+        8,
+        8
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 19,
+      "id": "glynnaer:armbrustbolzen",
+      "optionIndex": 0,
+      "name": "Armbrustbolzen",
+      "unit": "Satz zu 10 Bolzen",
+      "price": {
+        "minCopper": 25,
+        "maxCopper": 25
+      },
+      "category": "bestandteile",
+      "status": "available",
+      "before": null,
+      "after": [
+        25,
+        25
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 20,
+      "id": "glynnaer:schleudersteine",
+      "optionIndex": 0,
+      "name": "Schleudersteine",
+      "unit": "Beutel mit 12 Steinen",
+      "price": {
+        "minCopper": 5,
+        "maxCopper": 5
+      },
+      "category": "bestandteile",
+      "status": "available",
+      "before": null,
+      "after": [
+        5,
+        5
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 21,
+      "id": "glynnaer:hueftkoecher",
+      "optionIndex": 0,
+      "name": "Hüftköcher",
+      "unit": "1 Stück",
+      "price": {
+        "minCopper": 42,
+        "maxCopper": 42
+      },
+      "category": "koecher",
+      "status": "available",
+      "before": null,
+      "after": [
+        42,
+        42
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 22,
+      "id": "glynnaer:rueckenkoecher",
+      "optionIndex": 0,
+      "name": "Rückenköcher",
+      "unit": "1 Stück",
+      "price": {
+        "minCopper": 55,
+        "maxCopper": 55
+      },
+      "category": "koecher",
+      "status": "available",
+      "before": null,
+      "after": [
+        55,
+        55
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 23,
+      "id": "glynnaer:reisekoecher",
+      "optionIndex": 0,
+      "name": "Reiseköcher mit Abdeckung",
+      "unit": "1 Stück",
+      "price": {
+        "minCopper": 78,
+        "maxCopper": 78
+      },
+      "category": "koecher",
+      "status": "available",
+      "before": null,
+      "after": [
+        78,
+        78
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 24,
+      "id": "glynnaer:rabenfeder",
+      "optionIndex": 0,
+      "name": "Rabenfeder",
+      "unit": "Bündel zu 12 Federn",
+      "price": {
+        "minCopper": 9,
+        "maxCopper": 9
+      },
+      "category": "befiederungen",
+      "status": "available",
+      "before": null,
+      "after": [
+        9,
+        9
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 25,
+      "id": "glynnaer:blaufeder",
+      "optionIndex": 0,
+      "name": "Blaufeder",
+      "unit": "Bündel zu 12 Federn",
+      "price": {
+        "minCopper": 12,
+        "maxCopper": 12
+      },
+      "category": "befiederungen",
+      "status": "available",
+      "before": null,
+      "after": [
+        12,
+        12
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 26,
+      "id": "glynnaer:gaensefeder",
+      "optionIndex": 0,
+      "name": "Gänsefeder",
+      "unit": "Bündel zu 12 Federn",
+      "price": {
+        "minCopper": 7,
+        "maxCopper": 7
+      },
+      "category": "befiederungen",
+      "status": "available",
+      "before": null,
+      "after": [
+        7,
+        7
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 27,
+      "id": "glynnaer:goldfeder",
+      "optionIndex": 0,
+      "name": "Goldfeder",
+      "unit": "Bündel zu 12 Federn",
+      "price": {
+        "minCopper": 13,
+        "maxCopper": 13
+      },
+      "category": "befiederungen",
+      "status": "available",
+      "before": null,
+      "after": [
+        13,
+        13
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 28,
+      "id": "glynnaer:moorgluckenfeder",
+      "optionIndex": 0,
+      "name": "Uanric-Moorgluckenfeder",
+      "unit": "Bündel zu 12 Federn",
+      "price": {
+        "minCopper": 11,
+        "maxCopper": 11
+      },
+      "category": "befiederungen",
+      "status": "available",
+      "before": null,
+      "after": [
+        11,
+        11
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 29,
+      "id": "glynnaer:hofschimmerfeder",
+      "optionIndex": 0,
+      "name": "Hofschimmerfeder",
+      "unit": "Bündel zu 12 Federn",
+      "price": {
+        "minCopper": 12,
+        "maxCopper": 12
+      },
+      "category": "befiederungen",
+      "status": "available",
+      "before": null,
+      "after": [
+        12,
+        12
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 30,
+      "id": "glynnaer:sehnenetui",
+      "optionIndex": 0,
+      "name": "Sehnenetui",
+      "unit": "1 Stück",
+      "price": {
+        "minCopper": 12,
+        "maxCopper": 12
+      },
+      "category": "zubehoer",
+      "status": "available",
+      "before": null,
+      "after": [
+        12,
+        12
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 31,
+      "id": "glynnaer:armschutz",
+      "optionIndex": 0,
+      "name": "Armschutz",
+      "unit": "1 Stück",
+      "price": {
+        "minCopper": 29,
+        "maxCopper": 29
+      },
+      "category": "zubehoer",
+      "status": "available",
+      "before": null,
+      "after": [
+        29,
+        29
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 32,
+      "id": "glynnaer:fingerschutz",
+      "optionIndex": 0,
+      "name": "Fingerschutz",
+      "unit": "1 Stück",
+      "price": {
+        "minCopper": 14,
+        "maxCopper": 14
+      },
+      "category": "zubehoer",
+      "status": "available",
+      "before": null,
+      "after": [
+        14,
+        14
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 33,
+      "id": "glynnaer:bogenhuelle",
+      "optionIndex": 0,
+      "name": "Bogenhülle",
+      "unit": "1 Stück",
+      "price": {
+        "minCopper": 34,
+        "maxCopper": 34
+      },
+      "category": "zubehoer",
+      "status": "available",
+      "before": null,
+      "after": [
+        34,
+        34
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 34,
+      "id": "glynnaer:sehnenwachs",
+      "optionIndex": 0,
+      "name": "Sehnenwachs",
+      "unit": "1 Dose",
+      "price": {
+        "minCopper": 6,
+        "maxCopper": 6
+      },
+      "category": "zubehoer",
+      "status": "available",
+      "before": null,
+      "after": [
+        6,
+        6
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 4,
+      "itemIndex": 35,
+      "id": "glynnaer:zielscheibe",
+      "optionIndex": 0,
+      "name": "Tragbare Zielscheibe",
+      "unit": "1 Stück",
+      "price": {
+        "minCopper": 45,
+        "maxCopper": 45
+      },
+      "category": "zubehoer",
+      "status": "available",
+      "before": null,
+      "after": [
+        45,
+        45
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 5,
+      "itemIndex": 0,
+      "id": "glynnaer:eibenkrone",
+      "optionIndex": 0,
+      "name": "Eibenkrone",
+      "unit": "1 Einzelstück",
+      "price": {
+        "minCopper": 1070,
+        "maxCopper": 1070
+      },
+      "category": "einzelboegen",
+      "status": "available",
+      "before": null,
+      "after": [
+        1070,
+        1070
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 5,
+      "itemIndex": 1,
+      "id": "glynnaer:falkenwacht",
+      "optionIndex": 0,
+      "name": "Falkenwacht",
+      "unit": "1 Einzelstück",
+      "price": {
+        "minCopper": 870,
+        "maxCopper": 870
+      },
+      "category": "einzelboegen",
+      "status": "available",
+      "before": null,
+      "after": [
+        870,
+        870
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 5,
+      "itemIndex": 2,
+      "id": "glynnaer:daemmerfaehrte",
+      "optionIndex": 0,
+      "name": "Dämmerfährte",
+      "unit": "1 Einzelstück",
+      "price": {
+        "minCopper": 940,
+        "maxCopper": 940
+      },
+      "category": "einzelboegen",
+      "status": "available",
+      "before": null,
+      "after": [
+        940,
+        940
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zur Grünen Sehne",
+      "moduleId": "glynnaer-gruene-sehne",
+      "pageIndex": 5,
+      "itemIndex": 3,
+      "id": "glynnaer:eschenlied",
+      "optionIndex": 0,
+      "name": "Eschenlied",
+      "unit": "1 Einzelstück",
+      "price": {
+        "minCopper": 890,
+        "maxCopper": 890
+      },
+      "category": "einzelboegen",
+      "status": "available",
+      "before": null,
+      "after": [
+        890,
+        890
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Bunte Stube",
+      "moduleId": "llethwyn-bunte-stube",
+      "pageIndex": 4,
+      "itemIndex": 0,
+      "id": "llethwyn-bunte-stube:stoffhase",
+      "optionIndex": 0,
+      "name": "Stoffhase",
+      "unit": "1 Stofftier",
+      "price": {
+        "minCopper": 13,
+        "maxCopper": 13
+      },
+      "category": "stoff",
+      "status": "available",
+      "before": null,
+      "after": [
+        13,
+        13
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Bunte Stube",
+      "moduleId": "llethwyn-bunte-stube",
+      "pageIndex": 4,
+      "itemIndex": 1,
+      "id": "llethwyn-bunte-stube:stoffbaer",
+      "optionIndex": 0,
+      "name": "Stoffbär",
+      "unit": "1 Stofftier",
+      "price": {
+        "minCopper": 15,
+        "maxCopper": 15
+      },
+      "category": "stoff",
+      "status": "available",
+      "before": null,
+      "after": [
+        15,
+        15
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Bunte Stube",
+      "moduleId": "llethwyn-bunte-stube",
+      "pageIndex": 4,
+      "itemIndex": 2,
+      "id": "llethwyn-bunte-stube:stoffpuppe",
+      "optionIndex": 0,
+      "name": "Stoffpuppe mit Kleid",
+      "unit": "1 Puppe mit Kleid",
+      "price": {
+        "minCopper": 18,
+        "maxCopper": 18
+      },
+      "category": "stoff",
+      "status": "available",
+      "before": null,
+      "after": [
+        18,
+        18
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Bunte Stube",
+      "moduleId": "llethwyn-bunte-stube",
+      "pageIndex": 4,
+      "itemIndex": 3,
+      "id": "llethwyn-bunte-stube:tuchpuppe",
+      "optionIndex": 0,
+      "name": "Einfache Tuchpuppe",
+      "unit": "1 Puppe",
+      "price": {
+        "minCopper": 7,
+        "maxCopper": 7
+      },
+      "category": "stoff",
+      "status": "available",
+      "before": null,
+      "after": [
+        7,
+        7
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Bunte Stube",
+      "moduleId": "llethwyn-bunte-stube",
+      "pageIndex": 4,
+      "itemIndex": 4,
+      "id": "llethwyn-bunte-stube-holzfigur",
+      "optionIndex": 0,
+      "name": "Holzfigur (klein)",
+      "unit": "1 Figur",
+      "price": {
+        "minCopper": 5,
+        "maxCopper": 5
+      },
+      "category": "holz",
+      "status": "available",
+      "before": null,
+      "after": [
+        5,
+        5
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Bunte Stube",
+      "moduleId": "llethwyn-bunte-stube",
+      "pageIndex": 4,
+      "itemIndex": 5,
+      "id": "llethwyn-bunte-stube:holzpferd",
+      "optionIndex": 0,
+      "name": "Holzpferd",
+      "unit": "1 Figur",
+      "price": {
+        "minCopper": 11,
+        "maxCopper": 11
+      },
+      "category": "holz",
+      "status": "available",
+      "before": null,
+      "after": [
+        11,
+        11
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Bunte Stube",
+      "moduleId": "llethwyn-bunte-stube",
+      "pageIndex": 4,
+      "itemIndex": 6,
+      "id": "llethwyn-bunte-stube:tierpaar",
+      "optionIndex": 0,
+      "name": "Bemaltes Tierpaar",
+      "unit": "1 Satz mit 2 Figuren",
+      "price": {
+        "minCopper": 16,
+        "maxCopper": 16
+      },
+      "category": "holz",
+      "status": "available",
+      "before": null,
+      "after": [
+        16,
+        16
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Bunte Stube",
+      "moduleId": "llethwyn-bunte-stube",
+      "pageIndex": 4,
+      "itemIndex": 7,
+      "id": "llethwyn-bunte-stube:kreisel",
+      "optionIndex": 0,
+      "name": "Kreisel",
+      "unit": "1 Stück",
+      "price": {
+        "minCopper": 6,
+        "maxCopper": 6
+      },
+      "category": "holz",
+      "status": "available",
+      "before": null,
+      "after": [
+        6,
+        6
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Bunte Stube",
+      "moduleId": "llethwyn-bunte-stube",
+      "pageIndex": 4,
+      "itemIndex": 8,
+      "id": "llethwyn-bunte-stube:holzbaukloetze",
+      "optionIndex": 0,
+      "name": "Holzbauklötze",
+      "unit": "1 Satz mit 12 Klötzen",
+      "price": {
+        "minCopper": 21,
+        "maxCopper": 21
+      },
+      "category": "holz",
+      "status": "available",
+      "before": null,
+      "after": [
+        21,
+        21
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Bunte Stube",
+      "moduleId": "llethwyn-bunte-stube",
+      "pageIndex": 4,
+      "itemIndex": 9,
+      "id": "llethwyn-bunte-stube:zinnsoldat",
+      "optionIndex": 0,
+      "name": "Cenyrischer Zinnsoldat",
+      "unit": "1 Figur",
+      "price": {
+        "minCopper": 8,
+        "maxCopper": 8
+      },
+      "category": "zinn",
+      "status": "available",
+      "before": null,
+      "after": [
+        8,
+        8
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Bunte Stube",
+      "moduleId": "llethwyn-bunte-stube",
+      "pageIndex": 4,
+      "itemIndex": 10,
+      "id": "llethwyn-bunte-stube:wachttrupp",
+      "optionIndex": 0,
+      "name": "Cenyrischer Wachttrupp aus Zinn",
+      "unit": "1 Satz mit 5 Figuren",
+      "price": {
+        "minCopper": 32,
+        "maxCopper": 32
+      },
+      "category": "zinn",
+      "status": "available",
+      "before": null,
+      "after": [
+        32,
+        32
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Bunte Stube",
+      "moduleId": "llethwyn-bunte-stube",
+      "pageIndex": 4,
+      "itemIndex": 11,
+      "id": "llethwyn-bunte-stube:zinnreiter",
+      "optionIndex": 0,
+      "name": "Cenyrischer Zinnritter zu Pferd",
+      "unit": "1 Figur",
+      "price": {
+        "minCopper": 14,
+        "maxCopper": 14
+      },
+      "category": "zinn",
+      "status": "available",
+      "before": null,
+      "after": [
+        14,
+        14
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Bunte Stube",
+      "moduleId": "llethwyn-bunte-stube",
+      "pageIndex": 4,
+      "itemIndex": 12,
+      "id": "llethwyn-bunte-stube-holzspielwuerfel",
+      "optionIndex": 0,
+      "name": "Holzspielwürfel",
+      "unit": "1 Set",
+      "price": {
+        "minCopper": 3,
+        "maxCopper": 3
+      },
+      "category": "spiele",
+      "status": "available",
+      "before": null,
+      "after": [
+        3,
+        3
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Bunte Stube",
+      "moduleId": "llethwyn-bunte-stube",
+      "pageIndex": 4,
+      "itemIndex": 13,
+      "id": "llethwyn-bunte-stube:muehlespiel",
+      "optionIndex": 0,
+      "name": "Mühlespiel",
+      "unit": "1 Brett mit 18 Spielsteinen",
+      "price": {
+        "minCopper": 25,
+        "maxCopper": 25
+      },
+      "category": "spiele",
+      "status": "available",
+      "before": null,
+      "after": [
+        25,
+        25
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Bunte Stube",
+      "moduleId": "llethwyn-bunte-stube",
+      "pageIndex": 4,
+      "itemIndex": 14,
+      "id": "llethwyn-bunte-stube:spielsteine",
+      "optionIndex": 0,
+      "name": "Beutel Spielsteine",
+      "unit": "1 Beutel mit 18 Steinen",
+      "price": {
+        "minCopper": 9,
+        "maxCopper": 9
+      },
+      "category": "spiele",
+      "status": "available",
+      "before": null,
+      "after": [
+        9,
+        9
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zu den Drei Saiten",
+      "moduleId": "llethwyn-drei-saiten",
+      "pageIndex": 4,
+      "itemIndex": 0,
+      "id": "llethwyn-drei-saiten:spielgeige",
+      "optionIndex": 0,
+      "name": "Kleine Spielgeige",
+      "unit": "1 Instrument",
+      "price": {
+        "minCopper": 108,
+        "maxCopper": 108
+      },
+      "category": "streich",
+      "status": "available",
+      "before": null,
+      "after": [
+        108,
+        108
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zu den Drei Saiten",
+      "moduleId": "llethwyn-drei-saiten",
+      "pageIndex": 4,
+      "itemIndex": 1,
+      "id": "llethwyn-drei-saiten:konzertvioline",
+      "optionIndex": 0,
+      "name": "Konzertvioline",
+      "unit": "1 Instrument",
+      "price": {
+        "minCopper": 238,
+        "maxCopper": 238
+      },
+      "category": "streich",
+      "status": "available",
+      "before": null,
+      "after": [
+        238,
+        238
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zu den Drei Saiten",
+      "moduleId": "llethwyn-drei-saiten",
+      "pageIndex": 4,
+      "itemIndex": 2,
+      "id": "llethwyn-drei-saiten:reibelaute",
+      "optionIndex": 0,
+      "name": "Reibelaute",
+      "unit": "1 Instrument",
+      "price": {
+        "minCopper": 152,
+        "maxCopper": 152
+      },
+      "category": "streich",
+      "status": "available",
+      "before": null,
+      "after": [
+        152,
+        152
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zu den Drei Saiten",
+      "moduleId": "llethwyn-drei-saiten",
+      "pageIndex": 4,
+      "itemIndex": 3,
+      "id": "llethwyn-drei-saiten:reiselaute",
+      "optionIndex": 0,
+      "name": "Reiselaute",
+      "unit": "1 Instrument",
+      "price": {
+        "minCopper": 124,
+        "maxCopper": 124
+      },
+      "category": "zupf",
+      "status": "available",
+      "before": null,
+      "after": [
+        124,
+        124
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zu den Drei Saiten",
+      "moduleId": "llethwyn-drei-saiten",
+      "pageIndex": 4,
+      "itemIndex": 4,
+      "id": "llethwyn-drei-saiten:schwanenhalslaute",
+      "optionIndex": 0,
+      "name": "Schwanenhalslaute",
+      "unit": "1 Instrument",
+      "price": {
+        "minCopper": 206,
+        "maxCopper": 206
+      },
+      "category": "zupf",
+      "status": "available",
+      "before": null,
+      "after": [
+        206,
+        206
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zu den Drei Saiten",
+      "moduleId": "llethwyn-drei-saiten",
+      "pageIndex": 4,
+      "itemIndex": 5,
+      "id": "llethwyn-drei-saiten:handharfe",
+      "optionIndex": 0,
+      "name": "Handharfe",
+      "unit": "1 Instrument",
+      "price": {
+        "minCopper": 216,
+        "maxCopper": 216
+      },
+      "category": "zupf",
+      "status": "available",
+      "before": null,
+      "after": [
+        216,
+        216
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zu den Drei Saiten",
+      "moduleId": "llethwyn-drei-saiten",
+      "pageIndex": 4,
+      "itemIndex": 6,
+      "id": "llethwyn-drei-saiten:holzfloete",
+      "optionIndex": 0,
+      "name": "Holzflöte",
+      "unit": "1 Instrument",
+      "price": {
+        "minCopper": 28,
+        "maxCopper": 28
+      },
+      "category": "blas",
+      "status": "available",
+      "before": null,
+      "after": [
+        28,
+        28
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zu den Drei Saiten",
+      "moduleId": "llethwyn-drei-saiten",
+      "pageIndex": 4,
+      "itemIndex": 7,
+      "id": "llethwyn-drei-saiten:doppelfloete",
+      "optionIndex": 0,
+      "name": "Doppelflöte",
+      "unit": "1 Instrument",
+      "price": {
+        "minCopper": 64,
+        "maxCopper": 64
+      },
+      "category": "blas",
+      "status": "available",
+      "before": null,
+      "after": [
+        64,
+        64
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zu den Drei Saiten",
+      "moduleId": "llethwyn-drei-saiten",
+      "pageIndex": 4,
+      "itemIndex": 8,
+      "id": "llethwyn-drei-saiten:handtrommel",
+      "optionIndex": 0,
+      "name": "Handtrommel",
+      "unit": "1 Instrument",
+      "price": {
+        "minCopper": 54,
+        "maxCopper": 54
+      },
+      "category": "schlag",
+      "status": "available",
+      "before": null,
+      "after": [
+        54,
+        54
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zu den Drei Saiten",
+      "moduleId": "llethwyn-drei-saiten",
+      "pageIndex": 4,
+      "itemIndex": 9,
+      "id": "llethwyn-drei-saiten:rahmentrommel",
+      "optionIndex": 0,
+      "name": "Rahmentrommel",
+      "unit": "1 Instrument",
+      "price": {
+        "minCopper": 42,
+        "maxCopper": 42
+      },
+      "category": "schlag",
+      "status": "available",
+      "before": null,
+      "after": [
+        42,
+        42
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zu den Drei Saiten",
+      "moduleId": "llethwyn-drei-saiten",
+      "pageIndex": 4,
+      "itemIndex": 10,
+      "id": "llethwyn-drei-saiten:saitensatz",
+      "optionIndex": 0,
+      "name": "Saitensatz",
+      "unit": "1 passender Satz",
+      "price": {
+        "minCopper": 12,
+        "maxCopper": 12
+      },
+      "category": "zubehoer",
+      "status": "available",
+      "before": null,
+      "after": [
+        12,
+        12
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zu den Drei Saiten",
+      "moduleId": "llethwyn-drei-saiten",
+      "pageIndex": 4,
+      "itemIndex": 11,
+      "id": "llethwyn-drei-saiten:geigenbogen",
+      "optionIndex": 0,
+      "name": "Geigenbogen",
+      "unit": "1 Stück",
+      "price": {
+        "minCopper": 31,
+        "maxCopper": 31
+      },
+      "category": "zubehoer",
+      "status": "available",
+      "before": null,
+      "after": [
+        31,
+        31
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zu den Drei Saiten",
+      "moduleId": "llethwyn-drei-saiten",
+      "pageIndex": 4,
+      "itemIndex": 12,
+      "id": "llethwyn-drei-saiten:futteral",
+      "optionIndex": 0,
+      "name": "Futteral",
+      "unit": "1 Stück",
+      "price": {
+        "minCopper": 18,
+        "maxCopper": 18
+      },
+      "category": "zubehoer",
+      "status": "available",
+      "before": null,
+      "after": [
+        18,
+        18
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zu den Drei Saiten",
+      "moduleId": "llethwyn-drei-saiten",
+      "pageIndex": 4,
+      "itemIndex": 13,
+      "id": "llethwyn-drei-saiten:etui",
+      "optionIndex": 0,
+      "name": "Etui",
+      "unit": "1 Stück",
+      "price": {
+        "minCopper": 37,
+        "maxCopper": 37
+      },
+      "category": "zubehoer",
+      "status": "available",
+      "before": null,
+      "after": [
+        37,
+        37
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zu den Drei Saiten",
+      "moduleId": "llethwyn-drei-saiten",
+      "pageIndex": 5,
+      "itemIndex": 0,
+      "id": "llethwyn-drei-saiten:rosette-von-lynthor",
+      "optionIndex": 0,
+      "name": "Rosette von Lynthor",
+      "unit": "1 Zierlaute",
+      "price": {
+        "minCopper": 478,
+        "maxCopper": 478
+      },
+      "category": "schaustuecke",
+      "status": "available",
+      "before": null,
+      "after": [
+        478,
+        478
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zu den Drei Saiten",
+      "moduleId": "llethwyn-drei-saiten",
+      "pageIndex": 5,
+      "itemIndex": 1,
+      "id": "llethwyn-drei-saiten:seidenabend",
+      "optionIndex": 0,
+      "name": "Seidenabend",
+      "unit": "1 Konzertvioline",
+      "price": {
+        "minCopper": 525,
+        "maxCopper": 525
+      },
+      "category": "schaustuecke",
+      "status": "available",
+      "before": null,
+      "after": [
+        525,
+        525
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zu den Drei Saiten",
+      "moduleId": "llethwyn-drei-saiten",
+      "pageIndex": 5,
+      "itemIndex": 2,
+      "id": "llethwyn-drei-saiten:vier-morgen",
+      "optionIndex": 0,
+      "name": "Vier Morgen",
+      "unit": "1 Handharfe",
+      "price": {
+        "minCopper": 552,
+        "maxCopper": 552
+      },
+      "category": "schaustuecke",
+      "status": "available",
+      "before": null,
+      "after": [
+        552,
+        552
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Zu den Drei Saiten",
+      "moduleId": "llethwyn-drei-saiten",
+      "pageIndex": 5,
+      "itemIndex": 3,
+      "id": "llethwyn-drei-saiten:wasserstimme",
+      "optionIndex": 0,
+      "name": "Wasserstimme",
+      "unit": "1 Zierflöte",
+      "price": {
+        "minCopper": 146,
+        "maxCopper": 146
+      },
+      "category": "schaustuecke",
+      "status": "available",
+      "before": null,
+      "after": [
+        146,
+        146
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
     },
     {
       "source": "Der Sternenfang",

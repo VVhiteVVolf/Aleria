@@ -1,0 +1,235 @@
+.barbas-help {
+  --barbas-paper: #fff8e6;
+  position: fixed;
+  inset: auto;
+  z-index: 120;
+  display: grid;
+  grid-template-columns: clamp(4rem, 18vw, 5.5rem) minmax(0, 1fr);
+  align-items: end;
+  width: min(22rem, calc(100vw - 20px));
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  overflow: visible;
+  border: 0;
+  background: transparent;
+  color: #352b20;
+}
+
+.barbas-help[hidden],
+.barbas-help__actions[hidden],
+.barbas-help__button[hidden] {
+  display: none;
+}
+
+.barbas-help:focus-visible {
+  outline: 2px solid var(--focus, #025d58);
+  outline-offset: 3px;
+  border-radius: 0.4rem;
+}
+
+.barbas-help__sprite {
+  --sprite-row: 0%;
+  --sprite-frames: 6;
+  --sprite-last-frame: 71.428571%;
+  aspect-ratio: 12 / 13;
+  background-image: url('../images/barbas/barbas-sprites.webp');
+  background-position: 0 var(--sprite-row);
+  background-repeat: no-repeat;
+  background-size: 800% 900%;
+  filter: drop-shadow(0 0.24rem 0.2rem #442a1f55);
+  animation: barbas-sprite-cycle 1.35s steps(var(--sprite-frames), jump-none) infinite;
+}
+
+.barbas-help[data-pose='wave'] .barbas-help__sprite {
+  --sprite-row: 37.5%;
+  --sprite-frames: 4;
+  --sprite-last-frame: 42.857143%;
+  animation-duration: 730ms;
+  animation-iteration-count: 1;
+  animation-fill-mode: forwards;
+}
+
+.barbas-help[data-pose='offended'] .barbas-help__sprite {
+  --sprite-row: 75%;
+  animation-duration: 1.85s;
+  animation-iteration-count: 1;
+  animation-fill-mode: forwards;
+}
+
+.barbas-help[data-pose='writing'] .barbas-help__sprite {
+  --sprite-row: 87.5%;
+}
+
+.barbas-help[data-pose='scroll'] .barbas-help__sprite {
+  --sprite-row: 100%;
+}
+
+.barbas-help__bubble {
+  position: relative;
+  min-width: 0;
+  margin-bottom: 0.36rem;
+  padding: 0.58rem 0.7rem;
+  border: 1px solid #a48a61;
+  border-radius: 0.65rem;
+  background: var(--barbas-paper);
+  box-shadow: 0 0.32rem 1.1rem #442a1f38;
+}
+
+.barbas-help__bubble::before {
+  content: '';
+  position: absolute;
+  bottom: 1.19rem;
+  left: -0.33rem;
+  width: 0.58rem;
+  height: 0.58rem;
+  transform: rotate(45deg);
+  border-bottom: 1px solid #a48a61;
+  border-left: 1px solid #a48a61;
+  background: var(--barbas-paper);
+}
+
+.barbas-help__name {
+  color: #385929;
+  font: 700 0.99rem/1.2 var(--font-display, Georgia), serif;
+}
+
+.barbas-help__message {
+  margin: 0.22rem 0 0;
+  overflow-wrap: anywhere;
+  font: 0.83rem/1.38 var(--handbook-ui, var(--font-body, system-ui)), sans-serif;
+}
+
+.barbas-help__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.34rem;
+  margin-top: 0.36rem;
+}
+
+.barbas-help__button {
+  min-height: 1.8rem;
+  padding: 0.13rem 0.43rem;
+  border: 1px solid #af9a78;
+  border-radius: 0.32rem;
+  background: #fffaf0;
+  color: #4a3b2b;
+  font: 600 0.72rem/1.3 var(--handbook-ui, var(--font-body, system-ui)), sans-serif;
+  cursor: pointer;
+}
+
+.barbas-help__button:hover,
+.barbas-help__button[aria-pressed='true'] {
+  background: #f0e2c4;
+}
+
+.barbas-help__button:focus-visible {
+  outline: 2px solid var(--focus, #025d58);
+  outline-offset: 2px;
+}
+
+.barbas-help__confetti {
+  display: none;
+  position: absolute;
+  left: 12%;
+  bottom: 30%;
+  pointer-events: none;
+}
+
+.barbas-help[data-phase='help'] {
+  animation: barbas-arrival 190ms ease-out;
+}
+
+.barbas-help[data-phase='retreat'] {
+  pointer-events: none;
+}
+
+.barbas-help[data-phase='retreat'] .barbas-help__bubble,
+.barbas-help[data-phase='poof'] .barbas-help__bubble {
+  visibility: hidden;
+}
+
+.barbas-help[data-phase='retreat'] .barbas-help__sprite {
+  --sprite-row: 12.5%;
+  --sprite-last-frame: 100%;
+  --retreat-direction: 2.5rem;
+  animation: barbas-sprite-cycle 440ms steps(8, jump-none) forwards, barbas-retreat 440ms ease-in forwards;
+}
+
+.barbas-help[data-pose='run-left'] .barbas-help__sprite {
+  --sprite-row: 25%;
+  --retreat-direction: -2.5rem;
+}
+
+.barbas-help[data-phase='poof'] {
+  pointer-events: none;
+}
+
+.barbas-help[data-phase='poof'] .barbas-help__sprite {
+  animation: barbas-poof 180ms ease-in forwards;
+}
+
+.barbas-help[data-phase='poof'] .barbas-help__confetti {
+  display: block;
+}
+
+.barbas-help__confetti i {
+  position: absolute;
+  width: 0.46rem;
+  height: 0.59rem;
+  border-radius: 0.09rem;
+  background: var(--color);
+  animation: barbas-confetti 520ms ease-out forwards;
+}
+
+.barbas-help__confetti i:nth-child(1) { --x: -30px; --y: -25px; --color: #cf4c57; }
+.barbas-help__confetti i:nth-child(2) { --x: -15px; --y: -51px; --color: #f0b52d; }
+.barbas-help__confetti i:nth-child(3) { --x: 4px; --y: -60px; --color: #47783f; }
+.barbas-help__confetti i:nth-child(4) { --x: 29px; --y: -54px; --color: #706bb8; }
+.barbas-help__confetti i:nth-child(5) { --x: 54px; --y: -34px; --color: #d45831; }
+.barbas-help__confetti i:nth-child(6) { --x: 66px; --y: -13px; --color: #f0b52d; }
+.barbas-help__confetti i:nth-child(7) { --x: 51px; --y: 15px; --color: #cf4c57; }
+.barbas-help__confetti i:nth-child(8) { --x: 31px; --y: 32px; --color: #548ece; }
+.barbas-help__confetti i:nth-child(9) { --x: 15px; --y: 25px; --color: #47783f; }
+.barbas-help__confetti i:nth-child(10) { --x: -12px; --y: 34px; --color: #d45831; }
+.barbas-help__confetti i:nth-child(11) { --x: -24px; --y: 17px; --color: #706bb8; }
+.barbas-help__confetti i:nth-child(12) { --x: 2px; --y: -33px; --color: #548ece; }
+
+@keyframes barbas-sprite-cycle {
+  to { background-position-x: var(--sprite-last-frame); }
+}
+
+@keyframes barbas-arrival {
+  from { transform: translateX(0.65rem); opacity: 0; }
+}
+
+@keyframes barbas-retreat {
+  to { transform: translateX(var(--retreat-direction)); opacity: 0; }
+}
+
+@keyframes barbas-poof {
+  to { transform: scale(0.45); opacity: 0; }
+}
+
+@keyframes barbas-confetti {
+  from { opacity: 0; }
+  20% { opacity: 1; }
+  to { transform: translate(var(--x), var(--y)) rotate(150deg); opacity: 0; }
+}
+
+@media (pointer: coarse) {
+  .barbas-help__button { min-height: 2.75rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .barbas-help[data-phase],
+  .barbas-help[data-pose] .barbas-help__sprite,
+  .barbas-help__confetti i {
+    animation: none;
+  }
+
+  .barbas-help__confetti i { transform: translate(var(--x), var(--y)); }
+  .barbas-help[data-phase='poof'] .barbas-help__sprite { visibility: hidden; }
+}

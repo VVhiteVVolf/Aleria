@@ -1,31 +1,33 @@
 {
   "schemaVersion": 1,
   "familyId": "tymestl",
-  "revision": 1,
-  "updatedAt": "2026-12-08T19:43:16.450Z",
+  "revision": 2,
+  "updatedAt": "2026-12-08T20:44:37.948Z",
   "family": {
     "schema": "aleria.family-tree",
     "schemaVersion": 1,
     "document": {
       "id": "tymestl",
-      "title": "Tymestl",
+      "title": "Haus Tymestl",
       "motto": "„Wir fürchten den Sturm nicht. Wir sind der Sturm.“",
-      "description": "",
-      "emblem": "https://i.imgur.com/h3cpNRi.jpeg",
+      "description": "Seefahrendes Ritterhaus im Dienst der Saethwyr mit befestigtem Stammsitz bei Morfaen.",
+      "emblem": "assets/images/houses/Llamreis Ankunft/Haus_Tymestl/tymestl-wappen-v1.png",
       "houseProfile": {
         "rankId": "knight",
-        "seat": "",
-        "barony": "",
-        "county": "",
-        "kingdom": "",
-        "secondarySeats": [],
-        "liegeHouseId": "",
-        "liegeHouseName": "",
+        "seat": "Morfaen",
+        "barony": "Llamreis Ankunft",
+        "county": "Celtigerns Wacht",
+        "kingdom": "Cenyr",
+        "secondarySeats": [
+          "Gwynthor"
+        ],
+        "liegeHouseId": "haus-saethwyr",
+        "liegeHouseName": "Haus Saethwyr",
         "regionEmblems": {
-          "seat": "",
-          "barony": "",
-          "county": "",
-          "kingdom": ""
+          "seat": "assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Morfaen.png",
+          "barony": "assets/images/regions/llamreis-ankunft.png",
+          "county": "assets/images/regions/celtigerns-wacht.png",
+          "kingdom": "assets/images/regions/koenigreich-cenyr.png"
         }
       }
     },
@@ -79,37 +81,71 @@
         "status": "alive",
         "birth": "1668",
         "death": "",
-        "portrait": "https://i.imgur.com/QKF0PCA.jpeg",
+        "portrait": "assets/images/portraits/haus-tymestl/person-68f33c0f-v1.jpg",
         "portraitPlaceholder": "auto",
         "houseId": "house-tymestl",
         "familyRole": "core",
         "lineageRole": "head",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              "https://i.imgur.com/QKF0PCA.jpeg"
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-dcc56b29",
         "worldPersonId": "person--tymestl--person-dcc56b29",
-        "name": "??",
+        "name": "Dyric",
         "title": "",
         "sex": "male",
         "status": "alive",
         "birth": "1672",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-tymestl/person-dcc56b29-v1.webp",
         "portraitPlaceholder": "male",
         "houseId": "house-tymestl",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist ein redaktioneller Entwurf.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 1,
+            "notes": 1,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-75d7d02d",
         "worldPersonId": "person--tymestl--person-75d7d02d",
-        "name": "??",
+        "name": "unbekannter Ehepartner",
         "title": "",
         "sex": "female",
         "status": "alive",
@@ -122,12 +158,24 @@
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 1
+          }
+        }
       },
       {
         "id": "person-df5b9dda",
         "worldPersonId": "person--tymestl--person-df5b9dda",
-        "name": "??",
+        "name": "unbekannter Ehepartner",
         "title": "",
         "sex": "female",
         "status": "alive",
@@ -140,7 +188,19 @@
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 1
+          }
+        }
       },
       {
         "id": "person-c684c01a",
@@ -151,127 +211,271 @@
         "status": "alive",
         "birth": "1692",
         "death": "",
-        "portrait": "https://i.imgur.com/XOayRKj.jpeg",
+        "portrait": "assets/images/portraits/haus-tymestl/person-c684c01a-v1.jpg",
         "portraitPlaceholder": "auto",
         "houseId": "house-tymestl",
         "familyRole": "core",
         "lineageRole": "mainline",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              "https://i.imgur.com/XOayRKj.jpeg"
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-30cc8b7c",
         "worldPersonId": "person--tymestl--person-30cc8b7c",
-        "name": "??",
+        "name": "Saithan",
         "title": "",
         "sex": "male",
         "status": "alive",
         "birth": "1695",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-tymestl/person-30cc8b7c-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-tymestl",
         "familyRole": "core",
         "lineageRole": "mainline",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist ein redaktioneller Entwurf.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 1,
+            "notes": 1,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-eefb5163",
         "worldPersonId": "person--tymestl--person-eefb5163",
-        "name": "??",
+        "name": "Helygwen",
         "title": "",
         "sex": "female",
         "status": "alive",
         "birth": "1698",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-tymestl/person-eefb5163-v2.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-tymestl",
         "familyRole": "core",
         "lineageRole": "mainline",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist ein redaktioneller Entwurf.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 1,
+            "notes": 1,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-dcd16510",
         "worldPersonId": "person--tymestl--person-dcd16510",
-        "name": "??",
+        "name": "Abaelwyn",
         "title": "Ritter",
         "sex": "male",
         "status": "alive",
         "birth": "1701",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-tymestl/person-dcd16510-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "",
         "familyRole": "core",
         "lineageRole": "mainline",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist ein redaktioneller Entwurf.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 1,
+            "notes": 1,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-c28f3887",
         "worldPersonId": "person--tymestl--person-c28f3887",
-        "name": "??",
+        "name": "Brenar",
         "title": "",
         "sex": "male",
         "status": "alive",
         "birth": "1695",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-tymestl/person-c28f3887-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-tymestl",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist ein redaktioneller Entwurf.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 1,
+            "notes": 1,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-17cb0c5d",
         "worldPersonId": "person--tymestl--person-17cb0c5d",
-        "name": "??",
+        "name": "Maeleth",
         "title": "",
         "sex": "female",
         "status": "alive",
         "birth": "1699",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-tymestl/person-17cb0c5d-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-tymestl",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist ein redaktioneller Entwurf.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 1,
+            "notes": 1,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-6f2d47b2",
         "worldPersonId": "person--tymestl--person-6f2d47b2",
-        "name": "??",
+        "name": "Uwchan",
         "title": "",
         "sex": "male",
         "status": "alive",
         "birth": "1703",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-tymestl/person-6f2d47b2-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-tymestl",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist ein redaktioneller Entwurf.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 1,
+            "notes": 1,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-93d916d5",
         "worldPersonId": "person--tymestl--person-93d916d5",
-        "name": "??",
+        "name": "unbekannter Ehepartner",
         "title": "",
         "sex": "female",
         "status": "alive",
@@ -284,12 +488,24 @@
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 1
+          }
+        }
       },
       {
         "id": "person-ef94d676",
         "worldPersonId": "person--tymestl--person-ef94d676",
-        "name": "??",
+        "name": "unbekannter Ehepartner",
         "title": "",
         "sex": "female",
         "status": "alive",
@@ -302,12 +518,24 @@
         "lineageRole": "mainline",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 1
+          }
+        }
       },
       {
         "id": "person-3496e98c",
         "worldPersonId": "person--tymestl--person-3496e98c",
-        "name": "??",
+        "name": "unbekannter Ehepartner",
         "title": "",
         "sex": "male",
         "status": "alive",
@@ -320,12 +548,24 @@
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 1
+          }
+        }
       },
       {
         "id": "person-a3d48e52",
         "worldPersonId": "person--tymestl--person-a3d48e52",
-        "name": "??",
+        "name": "unbekannter Ehepartner",
         "title": "",
         "sex": "female",
         "status": "alive",
@@ -338,12 +578,24 @@
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 1
+          }
+        }
       },
       {
         "id": "person-d2731cc3",
         "worldPersonId": "person--tymestl--person-d2731cc3",
-        "name": "??",
+        "name": "unbekannter Ehepartner",
         "title": "",
         "sex": "female",
         "status": "alive",
@@ -356,12 +608,24 @@
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 1
+          }
+        }
       },
       {
         "id": "person-b08e670b",
         "worldPersonId": "person--tymestl--person-b08e670b",
-        "name": "??",
+        "name": "unbekannter Ehepartner",
         "title": "",
         "sex": "female",
         "status": "alive",
@@ -374,12 +638,24 @@
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 1
+          }
+        }
       },
       {
         "id": "person-833721c9",
         "worldPersonId": "person--tymestl--person-833721c9",
-        "name": "??",
+        "name": "unbekannter Ehepartner",
         "title": "",
         "sex": "male",
         "status": "alive",
@@ -392,43 +668,99 @@
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ]
+          },
+          "registryManagedFields": [
+            "name"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 1
+          }
+        }
       },
       {
         "id": "person-3aaa2301",
         "worldPersonId": "person--tymestl--person-3aaa2301",
-        "name": "??",
+        "name": "Helian",
         "title": "Ritter",
         "sex": "male",
         "status": "alive",
         "birth": "1716",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-tymestl/person-3aaa2301-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-tymestl",
         "familyRole": "core",
         "lineageRole": "mainline",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist ein redaktioneller Entwurf.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 1,
+            "notes": 1,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-57920827",
         "worldPersonId": "person--tymestl--person-57920827",
-        "name": "??",
+        "name": "Rhewella",
         "title": "Ritterin",
         "sex": "female",
         "status": "alive",
         "birth": "1718",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-tymestl/person-57920827-v2.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-tymestl",
         "familyRole": "core",
         "lineageRole": "mainline",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist ein redaktioneller Entwurf.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 1,
+            "notes": 1,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-a0ba4c7d",
@@ -439,194 +771,426 @@
         "status": "alive",
         "birth": "1720",
         "death": "",
-        "portrait": "https://i.imgur.com/KqfU8cv.jpeg",
+        "portrait": "assets/images/portraits/haus-tymestl/person-a0ba4c7d-v1.jpg",
         "portraitPlaceholder": "auto",
         "houseId": "",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
         "notes": "",
-        "extensions": {}
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "portrait": [
+              "https://i.imgur.com/KqfU8cv.jpeg"
+            ]
+          },
+          "registryManagedFields": [
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-ee66a99e",
         "worldPersonId": "person--tymestl--person-ee66a99e",
-        "name": "??",
+        "name": "Perdyn",
         "title": "Knappe",
         "sex": "female",
         "status": "alive",
         "birth": "1723",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-tymestl/person-ee66a99e-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-tymestl",
         "familyRole": "core",
         "lineageRole": "mainline",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist ein redaktioneller Entwurf.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 1,
+            "notes": 1,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-12f77786",
         "worldPersonId": "person--tymestl--person-12f77786",
-        "name": "??",
+        "name": "Lleuwyn",
         "title": "Knappe",
         "sex": "male",
         "status": "alive",
         "birth": "1724",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-tymestl/person-12f77786-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-tymestl",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist ein redaktioneller Entwurf.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 1,
+            "notes": 1,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-2c9ddf13",
         "worldPersonId": "person--tymestl--person-2c9ddf13",
-        "name": "??",
+        "name": "Sairwen",
         "title": "Knappin",
         "sex": "female",
         "status": "alive",
         "birth": "1723",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-tymestl/person-2c9ddf13-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-tymestl",
         "familyRole": "core",
         "lineageRole": "mainline",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist ein redaktioneller Entwurf.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 1,
+            "notes": 1,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-1129ba4b",
         "worldPersonId": "person--tymestl--person-1129ba4b",
-        "name": "??",
+        "name": "Ellban",
         "title": "Knappe",
         "sex": "male",
         "status": "alive",
         "birth": "1726",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-tymestl/person-1129ba4b-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-tymestl",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist ein redaktioneller Entwurf.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 1,
+            "notes": 1,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-4124dda9",
         "worldPersonId": "person--tymestl--person-4124dda9",
-        "name": "??",
+        "name": "Perban",
         "title": "Page",
         "sex": "male",
         "status": "alive",
         "birth": "1730",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-tymestl/person-4124dda9-v1.webp",
         "portraitPlaceholder": "child",
         "houseId": "house-tymestl",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist ein redaktioneller Entwurf.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 1,
+            "notes": 1,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-1f0ebd4d",
         "worldPersonId": "person--tymestl--person-1f0ebd4d",
-        "name": "??",
+        "name": "Gwaeden",
         "title": "Ritter",
         "sex": "male",
         "status": "alive",
         "birth": "1720",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-tymestl/person-1f0ebd4d-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-tymestl",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist ein redaktioneller Entwurf.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 1,
+            "notes": 1,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-bd988dce",
         "worldPersonId": "person--tymestl--person-bd988dce",
-        "name": "??",
+        "name": "Avelia",
         "title": "Ritter",
         "sex": "female",
         "status": "alive",
         "birth": "1722",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-tymestl/person-bd988dce-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-tymestl",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist ein redaktioneller Entwurf.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 1,
+            "notes": 1,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-7f76b02e",
         "worldPersonId": "person--tymestl--person-7f76b02e",
-        "name": "??",
+        "name": "Neddric",
         "title": "Knappe",
         "sex": "male",
         "status": "alive",
         "birth": "1726",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-tymestl/person-7f76b02e-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-tymestl",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist ein redaktioneller Entwurf.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 1,
+            "notes": 1,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-a0c0815d",
         "worldPersonId": "person--tymestl--person-a0c0815d",
-        "name": "??",
+        "name": "Dynella",
         "title": "Page",
         "sex": "female",
         "status": "alive",
         "birth": "1729",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-tymestl/person-a0c0815d-v1.webp",
         "portraitPlaceholder": "auto",
         "houseId": "house-tymestl",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist ein redaktioneller Entwurf.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 1,
+            "notes": 1,
+            "portrait": 1
+          }
+        }
       },
       {
         "id": "person-4ad96921",
         "worldPersonId": "person--tymestl--person-4ad96921",
-        "name": "??",
+        "name": "Nerae",
         "title": "??",
         "sex": "female",
         "status": "alive",
         "birth": "1733",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-tymestl/person-4ad96921-v2.webp",
         "portraitPlaceholder": "child",
         "houseId": "house-tymestl",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
-        "extensions": {}
+        "notes": "Der Vorname ist ein redaktioneller Entwurf.",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "name": [
+              "??"
+            ],
+            "notes": [
+              ""
+            ],
+            "portrait": [
+              ""
+            ]
+          },
+          "registryManagedFields": [
+            "name",
+            "notes",
+            "portrait"
+          ],
+          "registryManagedFieldRevisions": {
+            "name": 1,
+            "notes": 1,
+            "portrait": 1
+          }
+        }
       }
     ],
     "partnerships": [
@@ -1124,11 +1688,79 @@
         "id": "house-tymestl",
         "name": "Tymestl",
         "motto": "„Wir fürchten den Sturm nicht. Wir sind der Sturm.“",
-        "emblem": "https://i.imgur.com/h3cpNRi.jpeg",
+        "emblem": "assets/images/houses/Llamreis Ankunft/Haus_Tymestl/tymestl-wappen-v1.png",
+        "status": "active",
+        "extensions": {
+          "registryManagedFieldPreviousValues": {
+            "emblem": [
+              "https://i.imgur.com/h3cpNRi.jpeg"
+            ]
+          },
+          "registryManagedFields": [
+            "emblem"
+          ],
+          "registryManagedFieldRevisions": {
+            "emblem": 1
+          }
+        }
+      },
+      {
+        "id": "house-unbekannt-person-eefb5163",
+        "name": "Unbekanntes Haus",
+        "motto": "",
+        "emblem": "",
+        "status": "active"
+      },
+      {
+        "id": "house-unbekannt-person-17cb0c5d",
+        "name": "Unbekanntes Haus",
+        "motto": "",
+        "emblem": "",
         "status": "active"
       }
     ],
-    "cadetBranches": [],
+    "cadetBranches": [
+      {
+        "id": "wegverheiratet-person-eefb5163",
+        "name": "Unbekanntes Haus",
+        "subtitle": "Wegverheiratet",
+        "linkType": "married-away",
+        "parentPartnershipId": "partnership-584a5100",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-unbekannt-person-eefb5163",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "iron",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-unbekannt",
+        "notes": "Die Ehe ist in der Stammbaumquelle verzeichnet. Der Name des Zielhauses ist offen.",
+        "extensions": {
+          "chartAlignBelowPartnership": true
+        }
+      },
+      {
+        "id": "wegverheiratet-person-17cb0c5d",
+        "name": "Unbekanntes Haus",
+        "subtitle": "Wegverheiratet",
+        "linkType": "married-away",
+        "parentPartnershipId": "partnership-dac6266f",
+        "parentPersonId": "",
+        "childIds": [],
+        "houseId": "house-unbekannt-person-17cb0c5d",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "iron",
+        "frameScale": 1,
+        "founded": "",
+        "targetFamilyId": "haus-unbekannt",
+        "notes": "Die Ehe ist in der Stammbaumquelle verzeichnet. Der Name des Zielhauses ist offen.",
+        "extensions": {
+          "chartAlignBelowPartnership": true
+        }
+      }
+    ],
     "timeJumps": [
       {
         "id": "time-jump-6f13962a",
@@ -1210,8 +1842,13 @@
     },
     "extensions": {
       "registry": {
-        "folderPath": [],
-        "unclassified": true
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Morfaen"
+        ],
+        "unclassified": false
       },
       "generatorProfile": {
         "origin": "",
@@ -1229,13 +1866,207 @@
           "person-96dada56",
           "person-8180f28d"
         ],
+        "partnerships": [
+          "partnership-2dfcbb7c"
+        ],
         "parentages": [
           "parentage-37480ddc",
           "parentage-7e171c4d"
-        ],
-        "partnerships": [
-          "partnership-2dfcbb7c"
         ]
+      },
+      "sourceRevision": 1,
+      "registryManagedEntitySourceRevision": 0,
+      "sourceInventory": "assets/data/family-sources/cenyr/tymestl.json",
+      "sourceNote": "Der Stammbaum folgt der gleichlautenden ZIP-Quelle und ihrer veröffentlichten Revision 1. Für Rang, Sitz und Lehnsherrschaft gelten die ausgearbeitete Hausbeschreibung und der im Export belegte Ritterstand. Die 19 ergänzten Vornamen sind redaktionelle Entwürfe. Der undatierte Zeitsprung, das unbekannte Gründerpaar und die neun namenlosen Eheleute folgen der Stammbaumquelle.",
+      "registryManagedDocumentFields": [
+        "title",
+        "description",
+        "emblem"
+      ],
+      "registryManagedDocumentFieldRevisions": {
+        "title": 1,
+        "description": 1,
+        "emblem": 1
+      },
+      "registryManagedDocumentFieldPreviousValues": {
+        "title": [
+          "Tymestl"
+        ],
+        "description": [
+          ""
+        ],
+        "emblem": [
+          "https://i.imgur.com/h3cpNRi.jpeg",
+          "https://i.imgur.com/VtBcvUz.jpeg",
+          ""
+        ]
+      },
+      "registryManagedHouseProfileFields": [
+        "seat",
+        "barony",
+        "county",
+        "kingdom",
+        "secondarySeats",
+        "liegeHouseId",
+        "liegeHouseName",
+        "regionEmblems"
+      ],
+      "registryManagedHouseProfileFieldRevisions": {
+        "seat": 1,
+        "barony": 1,
+        "county": 1,
+        "kingdom": 1,
+        "secondarySeats": 1,
+        "liegeHouseId": 1,
+        "liegeHouseName": 1,
+        "regionEmblems": 1
+      },
+      "registryManagedExtensionFields": [
+        "registry",
+        "sourceInventory",
+        "sourceNote"
+      ],
+      "registryManagedExtensionFieldRevisions": {
+        "registry": 1,
+        "sourceInventory": 1,
+        "sourceNote": 1
+      },
+      "registryManagedRecordFields": [
+        "title",
+        "folderPath"
+      ],
+      "registryManagedViewFieldRevisions": {},
+      "registryManagedLineageFieldRevisions": {},
+      "houseBiographyModule": {
+        "schema": "aleria.house-module",
+        "schemaVersion": 1,
+        "pageTitle": "Haus Tymestl",
+        "housePage": true,
+        "image": "../Stammbäume/assets/images/portraits/haus-tymestl/person-68f33c0f-v1.jpg",
+        "imageWidth": 38,
+        "imageSquare": false,
+        "imageTall": true,
+        "description": "Haus Tymestl ist ein seefahrendes Ritterhaus im Dienst der Saethwyr. Sein befestigter Stammsitz mit eigenem Hafen liegt an der Küste bei Morfaen. Die Familie stellt Schiffskapitäne, Offiziere und Seekrieger und beteiligt sich am Schutz des Seehandels.",
+        "quote": "Wir fürchten den Sturm nicht. Wir sind der Sturm.",
+        "quoteBy": "",
+        "commentSequence": [],
+        "stats": [
+          [
+            "Voller Name",
+            "Haus Tymestl"
+          ],
+          [
+            "Rang",
+            "Ritterherr"
+          ],
+          [
+            "Stammsitz",
+            "Bei Morfaen"
+          ],
+          [
+            "Grafschaft",
+            "Celtigerns Wacht"
+          ],
+          [
+            "Oberhaupt",
+            "Rhydian Tymestl"
+          ],
+          [
+            "Lehnsherr",
+            "Haus Saethwyr"
+          ]
+        ],
+        "house": {
+          "crestImage": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Haus_Tymestl/tymestl-wappen-v1.png",
+          "sideWidth": 100,
+          "connectionPortraitHeight": 80,
+          "connectionTextOffset": 0,
+          "biographyTitle": "Die Tymestl bei Morfaen",
+          "biographyText": "Haus Tymestl ist ein seefahrendes Ritterhaus im Dienst der Saethwyr. Sein befestigter Stammsitz mit eigenem Hafen liegt an der Küste bei Morfaen. Die Familie stellt Schiffskapitäne, Offiziere und Seekrieger und beteiligt sich am Schutz des Seehandels.",
+          "abilitiesTitle": "Einfluss und Aufgaben",
+          "abilities": [
+            "Schiffsführung im Dienst der Saethwyr",
+            "Schutz der Küste und des Seehandels",
+            "Schiffsbau und Reparatur in der eigenen Werft"
+          ],
+          "historyTitle": "Im Dienst der Saethwyr",
+          "historyText": "Seit rund 650 Jahren gehören die Tymestl zur Ritterschaft der Saethwyr. Über Generationen haben Angehörige des Hauses auf deren Schiffen seemännische und militärische Führungsaufgaben übernommen.",
+          "worksTitle": "Prägende Ereignisse",
+          "works": [],
+          "extraSections": [
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Werte und Stellung",
+              "text": "Die Tymestl gelten als temperamentvoll, selbstbewusst, abenteuerlustig und willensstark. Sie übernehmen Verantwortung für die Menschen, deren Schutz ihnen anvertraut ist."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Traditionen und Hausleben",
+              "text": "Die Kinder des Hauses lernen früh zu schwimmen und zu segeln."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Besitz und Lebensgrundlage",
+              "text": "Die Werft am Stammsitz, zwei regional eingesetzte Handelsschiffe und ein Lagerhaus in Morfaen tragen den Haushalt. In Gwynthor steht der Familie ein Wohnflügel in der Burg ihrer Lehnsherren zur Verfügung."
+            },
+            {
+              "position": "afterWorks",
+              "mode": "text",
+              "title": "Verbindungen",
+              "text": "Haus Saethwyr ist der Lehnsherr der Tymestl. Viele Angehörige dienen unmittelbar auf seinen Schiffen."
+            }
+          ],
+          "triviaTitle": "Besonderheiten",
+          "trivia": [
+            "Das runde Wappen zeigt einen hellen Blitz über drei hellen Wellen auf dunkelblauem Grund. Ein silberner Flechtring umgibt das Zeichen."
+          ],
+          "quotesTitle": "Hausmotto",
+          "quotes": [],
+          "connectionsTitle": "Verbündete und Kadettenhäuser",
+          "connections": [
+            {
+              "name": "Haus Saethwyr",
+              "detail": "Lehnsherr des Hauses Tymestl",
+              "image": "../Stammbäume/assets/images/houses/Llamreis Ankunft/haus-saethwyr.png",
+              "imageFormat": "square"
+            }
+          ],
+          "documentsTitle": "Mehr über das Haus",
+          "documents": [
+            {
+              "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Haus_Tymestl/tymestl-wappen-v1.png",
+              "title": "Haus Tymestl · vollständige Hausseite",
+              "text": "Chronik, Besitz, Wappen und Hof mit verlinkten Portraits.",
+              "link": "../Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=tymestl"
+            },
+            {
+              "title": "Morfaen",
+              "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Morfaen.png",
+              "text": "Hafensiedlung nahe dem Stammsitz.",
+              "link": "../Karten/karte.html?map=cenyr-celtigerns-wacht&pin=mmfmwdec3k5q"
+            },
+            {
+              "title": "Haus Saethwyr",
+              "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/haus-saethwyr.png",
+              "text": "Lehnsherr der Tymestl.",
+              "link": "../Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-saethwyr"
+            },
+            {
+              "title": "Arian Saethwyr",
+              "icon": "../Stammbäume/assets/images/portraits/haus-saethwyr/arian-saethwyr.jpg",
+              "text": "Kapitänin des Schiffes, auf dem Gethin Tymestl dient.",
+              "link": "../Stammb%C3%A4ume/Stammbaum.html?family=haus-saethwyr&mode=view&person=arian-saethwyr"
+            }
+          ],
+          "footer": ""
+        }
+      },
+      "registryUpgrade": {
+        "fromRevision": 0,
+        "toRevision": 1
       }
     }
   }

@@ -31617,26 +31617,35 @@ test('Übernahme einer automatischen Vorschau bleibt genau eine Store- und Undo-
   assert.equal(store.undo(), false, 'die Vorlage darf nicht als Folge einzelner Personenaktionen im Verlauf liegen');
 });
 
-test('Generator-UI delegiert Automatikaktionen zentral und ohne Inline-Handler', async () => {
-  const [dialogSource, controllerSource, appSource] = await Promise.all([
+test('Geführter Generator und Struktur-Assistent delegieren Aktionen zentral und ohne Inline-Handler', async () => {
+  const [dialogSource, structureViewSource, structureSource, controllerSource, appSource] = await Promise.all([
     readFile(new URL('../assets/js/ui/tree-generator-dialog.js', import.meta.url), 'utf8'),
+    readFile(new URL('../assets/js/modules/tree-generator/structure-wizard-dialog.js', import.meta.url), 'utf8'),
+    readFile(new URL('../assets/js/modules/tree-generator/structure-wizard-controller.js', import.meta.url), 'utf8'),
     readFile(new URL('../assets/js/modules/tree-generator/tree-generator-controller.js', import.meta.url), 'utf8'),
     readFile(new URL('../assets/js/ui/app-controller.js', import.meta.url), 'utf8')
   ]);
   for (const action of [
     'tree-generator-select-guided-mode',
-    'tree-generator-select-automatic-mode',
-    'tree-generator-preview-automatic',
-    'tree-generator-reroll-automatic',
-    'tree-generator-accept-automatic'
+    'tree-generator-select-automatic-mode'
   ]) {
     assert.match(dialogSource, new RegExp(`data-action="${action}"`));
     assert.match(appSource, new RegExp(`case '${action}'`));
   }
-  assert.match(controllerSource, /store\.replaceFamily\(generatedFamily, \{ source: 'tree-generator-automatic-template' \}\)/);
-  assert.match(controllerSource, /dialog\.form\.addEventListener\('input', captureAutomaticOptionsFromForm\)/);
-  assert.match(controllerSource, /automaticTemplateOptionsSignature\(visibleOptions\) !== automaticPreviewSignature/);
+  for (const action of [
+    'structure-wizard-next',
+    'structure-wizard-back',
+    'tree-generator-preview-automatic',
+    'tree-generator-reroll-automatic',
+    'tree-generator-accept-automatic'
+  ]) {
+    assert.match(structureViewSource, new RegExp(`data-action="${action}"`));
+    assert.match(appSource, new RegExp(`case '${action}'`));
+  }
+  assert.match(controllerSource, /store\.replaceFamily\(generatedFamily, \{ source \}\)/);
+  assert.match(structureSource, /session\.preview\.signature !== automaticTemplateOptionsSignature\(generationOptions\(session\)\)/);
   assert.doesNotMatch(dialogSource, /\son(?:click|change|input)=/i);
+  assert.doesNotMatch(structureViewSource, /\son(?:click|change|input)=/i);
 });
 
 test('geänderte Automatikoptionen entwerten Signatur und sichtbare Vorschau', () => {

@@ -9813,8 +9813,8 @@
       "name": "Clan Ui’Duilb",
       "crest": "/Stammbäume/assets/images/houses/Dunfal/clan-ui-duilb.png",
       "href": "/Stammbäume/Stammbaum.html?family=haus-duilb&mode=view",
-      "status": "active",
-      "formerSeat": "",
+      "status": "extinct",
+      "formerSeat": "Dunfal",
       "territories": [],
       "priority": 23,
       "residences": []
@@ -10616,20 +10616,11 @@
       "name": "Clan Ui’Abhrach",
       "crest": "/Stammbäume/assets/images/houses/Blaithneach/clan-ui-abhrach.png",
       "href": "/Stammbäume/Stammbaum.html?family=haus-abhrach&mode=view",
-      "status": "active",
-      "formerSeat": "",
+      "status": "extinct",
+      "formerSeat": "Eorach",
       "territories": [],
       "priority": 22,
-      "residences": [
-        {
-          "seat": "Eorach",
-          "role": "Hauptsitz",
-          "kingdom": "Blaithneach",
-          "county": "Tir na Dílse",
-          "territory": "",
-          "rank": "unknown"
-        }
-      ]
+      "residences": []
     },
     {
       "id": "haus-magach",
@@ -13223,6 +13214,58 @@
       ]
     },
     {
+      "id": "haus-glynnaer",
+      "name": "Haus Glynnaer",
+      "crest": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Glynnaer/glynnaer-wappen-v1.png",
+      "href": "/Stammbäume/Stammbaum.html?family=haus-glynnaer&mode=view",
+      "status": "active",
+      "formerSeat": "",
+      "territories": [
+        {
+          "name": "Llamreis Ankunft",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht"
+        }
+      ],
+      "priority": 21,
+      "residences": [
+        {
+          "seat": "Gwynthor",
+          "role": "Hauptsitz",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht",
+          "territory": "Llamreis Ankunft",
+          "rank": "commoner"
+        }
+      ]
+    },
+    {
+      "id": "haus-llethwyn",
+      "name": "Haus Llethwyn",
+      "crest": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Llethwyn/llethwyn-wappen-v1.png",
+      "href": "/Stammbäume/Stammbaum.html?family=haus-llethwyn&mode=view",
+      "status": "active",
+      "formerSeat": "",
+      "territories": [
+        {
+          "name": "Llamreis Ankunft",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht"
+        }
+      ],
+      "priority": 21,
+      "residences": [
+        {
+          "seat": "Gwynthor",
+          "role": "Hauptsitz",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht",
+          "territory": "Llamreis Ankunft",
+          "rank": "commoner"
+        }
+      ]
+    },
+    {
       "id": "haus-cochdon",
       "name": "Haus Cochdon",
       "crest": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Cochdon.png",
@@ -14204,6 +14247,92 @@
           "county": "Celtigerns Wacht",
           "territory": "Llamreis Ankunft",
           "rank": "commoner"
+        }
+      ]
+    },
+    {
+      "id": "angor",
+      "name": "Haus Angor",
+      "crest": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Haus_Angor/angor-wappen-v1.png",
+      "href": "/Stammbäume/Stammbaum.html?family=angor&mode=view",
+      "status": "active",
+      "formerSeat": "",
+      "territories": [
+        {
+          "name": "Llamreis Ankunft",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht"
+        }
+      ],
+      "priority": 21,
+      "residences": [
+        {
+          "seat": "Caer Gwaunhir",
+          "role": "Hauptsitz",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht",
+          "territory": "Llamreis Ankunft",
+          "rank": "commoner"
+        }
+      ]
+    },
+    {
+      "id": "gorwel-1",
+      "name": "Haus Gorwel",
+      "crest": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Haus_Gorwel/gorwel-wappen-v1.png",
+      "href": "/Stammbäume/Stammbaum.html?family=gorwel-1&mode=view",
+      "status": "active",
+      "formerSeat": "",
+      "territories": [
+        {
+          "name": "Llamreis Ankunft",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht"
+        }
+      ],
+      "priority": 20,
+      "residences": [
+        {
+          "seat": "Morfaen",
+          "role": "Hauptsitz",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht",
+          "territory": "Llamreis Ankunft",
+          "rank": "knight"
+        }
+      ]
+    },
+    {
+      "id": "tymestl",
+      "name": "Haus Tymestl",
+      "crest": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Haus_Tymestl/tymestl-wappen-v1.png",
+      "href": "/Stammbäume/Stammbaum.html?family=tymestl&mode=view",
+      "status": "active",
+      "formerSeat": "",
+      "territories": [
+        {
+          "name": "Llamreis Ankunft",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht"
+        }
+      ],
+      "priority": 20,
+      "residences": [
+        {
+          "seat": "Bei Morfaen",
+          "role": "Hauptsitz",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht",
+          "territory": "Llamreis Ankunft",
+          "rank": "knight"
+        },
+        {
+          "seat": "Gwynthor",
+          "role": "Nebensitz",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht",
+          "territory": "Llamreis Ankunft",
+          "rank": "knight"
         }
       ]
     },

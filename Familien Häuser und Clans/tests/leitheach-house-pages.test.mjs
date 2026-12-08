@@ -91,8 +91,14 @@ test('alle Graphen, Personen, Profile, Ränge, Titel und Ortszuordnungen bleiben
     assert.equal(sha(JSON.stringify(graph(record.family))), reviewedGraphFingerprint(previous.id, previous.graphFingerprint), previous.id);
     assert.deepEqual(record.houseProfile, previous.profile, previous.id);
     assert.deepEqual(record.folderPath, previous.folderPath, previous.id);
-    assert.equal(sha(JSON.stringify(record.family.extensions.houseBiographyModule || null)),
-      reviewedBiographyFingerprint(previous.id, previous.biographyFingerprint), previous.id);
+    if (['haus-nic-blar', 'haus-cleirigh'].includes(previous.id)) {
+      // These related houses now have their own generated biographies.
+      assert.deepEqual(record.family.extensions.houseBiographyModule,
+        HOUSE_BIOGRAPHY_DEFAULTS[previous.id].biography, previous.id);
+    } else {
+      assert.equal(sha(JSON.stringify(record.family.extensions.houseBiographyModule || null)),
+        reviewedBiographyFingerprint(previous.id, previous.biographyFingerprint), previous.id);
+    }
   }
 });
 

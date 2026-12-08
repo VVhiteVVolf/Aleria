@@ -11,6 +11,8 @@ import { HOUSE_TONNARTH_FAMILY } from './house-tonnarth-family.js?v=20261016-ele
 import { HOUSE_YSGRIF_FAMILY } from './house-ysgrif-family.js';
 import { HOUSE_COEDDU_FAMILY } from './house-coeddu-family.js';
 import { HOUSE_CRAIGDDU_FAMILY } from './house-craigddu-family.js';
+import { HOUSE_GLYNNAER_FAMILY } from './house-glynnaer-family.js';
+import { HOUSE_LLETHWYN_FAMILY } from './house-llethwyn-family.js';
 import { KANNE_HOUSE_FAMILIES } from './krumme-kanne-families.js';
 import { KANNE_FAMILY_DEFINITIONS } from './krumme-kanne-family-people.js';
 import { HOUSE_RAVES_FAMILY } from './eleganz-family-records.js';
@@ -38,7 +40,9 @@ export const GWYNTHOR_COMMONER_HOUSE_DEFINITIONS = Object.freeze([
   Object.freeze({ slug: 'falchdyn', title: 'Falchdyn', file: 'Falchdyn.png' }),
   Object.freeze({ slug: 'coeddu', title: 'Coeddu', file: 'Coeddu.png' }),
   Object.freeze({ slug: 'gwernant', title: 'Gwernant', file: 'Gwernant/gwernant-emblem.png' }),
-  Object.freeze({ slug: 'craigddu', title: 'Craigddu', file: 'Craigddu.png' })
+  Object.freeze({ slug: 'craigddu', title: 'Craigddu', file: 'Craigddu.png' }),
+  Object.freeze({ slug: 'glynnaer', title: 'Glynnaer', file: 'Glynnaer/glynnaer-wappen-v1.png' }),
+  Object.freeze({ slug: 'llethwyn', title: 'Llethwyn', file: 'Llethwyn/llethwyn-wappen-v1.png' })
 ]);
 
 const DEVELOPED_FAMILIES = Object.freeze({
@@ -58,7 +62,9 @@ const DEVELOPED_FAMILIES = Object.freeze({
   ysgrif: HOUSE_YSGRIF_FAMILY,
   coeddu: HOUSE_COEDDU_FAMILY,
   gwernant: HOUSE_GWERNANT_FAMILY,
-  craigddu: HOUSE_CRAIGDDU_FAMILY
+  craigddu: HOUSE_CRAIGDDU_FAMILY,
+  glynnaer: HOUSE_GLYNNAER_FAMILY,
+  llethwyn: HOUSE_LLETHWYN_FAMILY
 });
 
 export const GWYNTHOR_COMMONER_HOUSE_FAMILIES = Object.freeze(

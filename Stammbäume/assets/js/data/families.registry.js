@@ -55,7 +55,10 @@ import { UATHNEACH_HOUSE_FAMILIES } from './uathneach-house-families.js?v=202611
 import { LOWER_KNIGHT_HOUSE_FAMILIES } from './lower-knight-house-families.js?v=armel-bio-20260912';
 import { ARTUS_STREBEN_HOUSE_FAMILIES } from './artus-streben-house-families.js';
 import { GWENDOLYNS_UFER_HOUSE_FAMILIES } from './gwendolyns-ufer-house-families.js';
-import { GWYNTHOR_COMMONER_HOUSE_FAMILIES } from './gwynthor-commoner-house-families.js?v=20261106-gwernant-v1';
+import { HOUSE_ANGOR_FAMILY } from './house-angor-family.js';
+import { HOUSE_GORWEL_FAMILY } from './house-gorwel-family.js';
+import { HOUSE_TYMESTL_FAMILY } from './house-tymestl-family.js';
+import { GWYNTHOR_COMMONER_HOUSE_FAMILIES } from './gwynthor-commoner-house-families.js?v=20261208-handwerksfamilien-v1';
 import { HOUSE_BRADRHITH_FAMILY } from './house-bradrhith-family.js';
 import { HOUSE_PERLLAN_FAMILY } from './house-perllan-family.js';
 import { HOUSE_GLYNMOR_FAMILY } from './house-glynmor-family.js';
@@ -482,6 +485,13 @@ export const FAMILY_REGISTRY = Object.freeze([
     title: family.document.title,
     family,
     type: family.document.houseProfile.rankId === 'commoner' ? 'commoner' : 'lower-nobility'
+  })),
+  familyRecord({ id: HOUSE_ANGOR_FAMILY.document.id, title: HOUSE_ANGOR_FAMILY.document.title, family: HOUSE_ANGOR_FAMILY, type: 'commoner' }),
+  ...[HOUSE_GORWEL_FAMILY, HOUSE_TYMESTL_FAMILY].map(family => familyRecord({
+    id: family.document.id,
+    title: family.document.title,
+    family,
+    type: 'lower-nobility'
   })),
   familyRecord({
     id: 'haus-bradrhith',

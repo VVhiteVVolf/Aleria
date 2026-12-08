@@ -1,0 +1,29 @@
+{
+  "id": "barbas",
+  "source": "Vom Nutzer geliefertes transparentes Sprite-Sheet für die Stammbaum-Werkstatt, 2026-12-08",
+  "generatorPrompt": null,
+  "original": {
+    "path": "barbas-original.png",
+    "sha256": "12f6af29e943d1d00d7436340a9da2020ef075c5a74ef2258ae6f59051bc4d56"
+  },
+  "active": {
+    "path": "../../../assets/images/barbas/barbas-sprites.webp",
+    "format": "WebP, verlustfrei",
+    "sha256": "a519a5d6217751a9c0effc724de28fda6bd906c8a484b936e455885e0e9924e7"
+  },
+  "width": 1536,
+  "height": 1872,
+  "cellWidth": 192,
+  "cellHeight": 208,
+  "rows": [
+    { "pose": "idle", "frames": 6 },
+    { "pose": "run-right", "frames": 8 },
+    { "pose": "run-left", "frames": 8 },
+    { "pose": "wave", "frames": 4 },
+    { "pose": "jump", "frames": 5 },
+    { "pose": "startled", "frames": 8 },
+    { "pose": "offended", "frames": 6 },
+    { "pose": "writing", "frames": 6 },
+    { "pose": "scroll", "frames": 6 }
+  ]
+}

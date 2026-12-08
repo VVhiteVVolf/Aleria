@@ -1,6 +1,11 @@
 // Datum der ersten Aufnahme einer ausgearbeiteten Akte ins Projektregister.
 // Bei neuen Familien ergänzen, bei Überarbeitungen den bisherigen Eintrag beibehalten.
 const registeredOn = {
+  'haus-glynnaer': '2026-12-08',
+  'haus-llethwyn': '2026-12-08',
+  'gorwel-1': '2026-12-08',
+  'tymestl': '2026-12-08',
+  'angor': '2026-12-08',
   'haus-hyfryd': '2026-12-06',
   'haus-melyn': '2026-12-06',
   // Erste ausgearbeitete Familienakten aus Llysfaen

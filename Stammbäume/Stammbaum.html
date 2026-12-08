@@ -14,6 +14,7 @@
   <link rel="stylesheet" href="assets/css/components.css">
   <link rel="stylesheet" href="assets/css/handbook-shell.css">
   <link rel="stylesheet" href="assets/css/editor-toolbar.css">
+  <link rel="stylesheet" href="assets/css/barbas-help.css">
   <link rel="stylesheet" href="assets/css/family-chart-theme.css">
   <link rel="stylesheet" href="assets/css/family-chart-person-frame.css">
   <link rel="stylesheet" href="assets/css/family-sync.css">
@@ -142,6 +143,11 @@
         </details>
       </div>
 
+      <div class="toolbar-group" aria-label="Aufbau und Hilfe">
+        <button class="button button--quiet" type="button" data-action="open-structure-wizard" data-help-anchor="structure-wizard" aria-haspopup="dialog">Struktur-Assistent</button>
+        <button class="button button--quiet" type="button" data-action="open-barbas-help" aria-controls="barbas-help" aria-expanded="false">Hilfe</button>
+      </div>
+
       <div class="toolbar-group" aria-label="Familienakte">
         <details class="toolbar-menu" data-toolbar-menu>
           <summary class="button toolbar-menu__trigger">Familie</summary>
@@ -158,7 +164,7 @@
             <button class="toolbar-menu__item" type="button" data-action="open-tree-generator">
               <span class="toolbar-menu__item-description">
                 <strong>Aktuelle Familie weiterbauen</strong>
-                <small>Geführt oder aus einer Vorlage</small>
+                <small>Geführt oder mit dem Struktur-Assistenten</small>
               </span>
             </button>
             <button class="toolbar-menu__item" type="button" data-action="start-new-family">
@@ -316,10 +322,10 @@
         <label class="field field--wide">Nach dem Gründerpaar
           <select name="nextStep">
             <option value="guided">Etappenweise Nachkommen und Zeitsprung ergänzen</option>
-            <option value="automatic">Automatische Familienvorlage konfigurieren</option>
+            <option value="automatic">Struktur-Assistent öffnen</option>
             <option value="register">Nur Gründerfamilie anlegen und im Register speichern</option>
           </select>
-          <span class="form-help">Die automatische Vorlage fragt anschließend nach Generationenzahl, Struktur und optionalem Zeitsprung.</span>
+          <span class="form-help">Der Struktur-Assistent fragt nach Zeitsprung, Generationen und Familienregeln und zeigt eine Vorschau.</span>
         </label>
       </div>
       <footer class="dialog-footer">
@@ -330,7 +336,7 @@
     </form>
   </dialog>
 
-  <dialog class="dialog dialog--wide" id="tree-generator-dialog">
+  <dialog class="dialog dialog--wide" id="tree-generator-dialog" aria-labelledby="tree-generator-title">
     <form method="dialog" id="tree-generator-form">
       <header class="dialog-header">
         <div>
