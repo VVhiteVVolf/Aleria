@@ -39,6 +39,7 @@ for (const record of families) {
 
 const newGuardHouseIds = new Set(['haus-brandyddyn', 'haus-curiad', 'haus-caelrith', 'haus-myrgath', 'haus-aelgorn']);
 const serviceFamilyIds = new Set(['haus-caws', 'haus-gofal', 'haus-hwylbren', 'haus-macrell', 'haus-mur', 'haus-penwaig']);
+const coastalHouseIds = new Set(['angor', 'gorwel-1', 'tymestl']);
 const newCenyrHouseIds = new Set(['haus-gwlannor']);
 const admittedGuardHouseRevisions = new Map([
   ['haus-brandyddyn', 6], ['haus-curiad', 6], ['haus-myrgath', 7],
@@ -49,6 +50,7 @@ const newReleaseHouseIds = new Set([
   ...newGuardHouseIds, 'haus-aurdden', 'haus-halenrhyd', 'haus-caeffyn', 'haus-ruddgraen', 'glynmor', 'haus-chamois',
   'haus-bwach', 'haus-afelwyn', 'haus-caehelyg', 'haus-cyffiniau', 'haus-gwerfil', 'haus-clawdd', ...serviceFamilyIds,
   'haus-hyfryd', 'haus-melyn',
+  ...coastalHouseIds, 'haus-glynnaer', 'haus-llethwyn',
 ]);
 
 test('Die bisherigen Hausseiten samt historischer ID-Prüfsumme und die hinzugekommenen Häuser bleiben erreichbar', async () => {
@@ -84,8 +86,9 @@ test('Die bisherigen Hausseiten samt historischer ID-Prüfsumme und die hinzugek
     const text = Object.values(content.biographySummary).join(' ');
     assert.ok(text.split(/\s+/).length < 1000, record.id);
     if (!content.biographyManagedExternally) {
-      const influence = serviceFamilyIds.has(record.id) ? content.biographySummary.influence ?? [] : [];
-      const achievements = serviceFamilyIds.has(record.id) ? content.biographySummary.achievements ?? [] : [];
+      const includesReviewedWorks = serviceFamilyIds.has(record.id) || coastalHouseIds.has(record.id);
+      const influence = includesReviewedWorks ? content.biographySummary.influence ?? [] : [];
+      const achievements = includesReviewedWorks ? content.biographySummary.achievements ?? [] : [];
       assert.deepEqual(biography.house.abilities ?? [], influence, record.id);
       assert.deepEqual(biography.house.works ?? [], achievements, record.id);
     }
