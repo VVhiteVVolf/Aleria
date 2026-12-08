@@ -18,6 +18,7 @@ import gwyllachTalyferPortrait from './gwyllach-talyfer-portrait-review-20261128
 import currentMetadata from './current-family-metadata-review-20261102.json' with { type: 'json' };
 import patrickBiographies from './patrick-biography-person-review-20261103.json' with { type: 'json' };
 import houseBiographyOwnership from './house-biography-ownership-review-20261103.json' with { type: 'json' };
+import albicBiographyOwnership from './albic-house-biography-ownership-review-20261208.json' with { type: 'json' };
 import sonnenkuesteAllegiance from './sonnenkueste-knight-allegiance-review-20261103.json' with { type: 'json' };
 import { applyFamilyMetadataReview } from './apply-family-metadata-review.mjs';
 import { projectReviewedTailoringSource } from './tailoring-family-baseline-projection.mjs';
@@ -25,6 +26,27 @@ import { getReviewedCenyrSourceMetadataProvenance } from './reviewed-later-famil
 import { projectReviewedHouseCorrections } from './reviewed-house-correction-projection.mjs';
 
 export const reviewHash = value => createHash('sha256').update(JSON.stringify(value)).digest('hex');
+
+const reviewedAlbicBiographyOwners = new Map(albicBiographyOwnership.groups.flatMap(
+  ({ familyIds, ...review }) => familyIds.map(familyId => [familyId, review])
+));
+
+function restoreReviewedAlbicBiographyOwner(record) {
+  const review = reviewedAlbicBiographyOwners.get(record.id);
+  if (!review) return;
+  const { registryManagedExtensionFields: owners } = record.family.extensions;
+  assert.ok(Array.isArray(owners), `${record.id}/approved-albic-biography-ownership`);
+  applyFamilyMetadataReview(record, {
+    familyId: record.id,
+    fields: [{
+      path: ['family', 'extensions', 'registryManagedExtensionFields'],
+      beforePresent: true,
+      afterPresent: true,
+      before: owners.toSpliced(review.previousOwnerIndex, 0, 'houseBiographyModule'),
+      afterSha256: review.expectedCurrentSha256
+    }]
+  });
+}
 
 const tlawdHyfrydMarriageReview = {
   beforeSha256: 'ad46b84d776aa392f4ffdf4a98380577ac58c4ecf97a18e128ec674fce08cde1',
@@ -91,6 +113,7 @@ export function protectedAlbicFamilies(records, prepare = projectReviewedCenyrSo
     projectReviewedHouseCorrections(copy);
     const ownershipReview = houseBiographyOwnership.reviews.find(review => review.familyId === record.id);
     if (ownershipReview) applyFamilyMetadataReview(copy, ownershipReview);
+    restoreReviewedAlbicBiographyOwner(copy);
     const allegianceReview = sonnenkuesteAllegiance.reviews.find(review => review.familyId === record.id);
     if (allegianceReview) applyFamilyMetadataReview(copy, allegianceReview);
     // Three approved biography identities changed presentation metadata only.
