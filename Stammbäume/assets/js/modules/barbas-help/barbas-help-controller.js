@@ -32,6 +32,7 @@ export function createBarbasHelpController({ documentRef, runtime }) {
   let hoveredAnchor = null;
   let ignoredAnchor = null;
   let shown = null;
+  let lastHint = null;
   let departing = false;
 
   function rememberDismissals(count) {
@@ -49,13 +50,26 @@ export function createBarbasHelpController({ documentRef, runtime }) {
     timer = runtime.setTimeout(callback, delay);
   }
 
-  function close() {
+  function clearActiveHelp() {
     clearTimer();
     departing = false;
     shown = null;
     audio.stop();
     trigger?.setAttribute('aria-expanded', 'false');
+  }
+
+  function close() {
+    clearActiveHelp();
     view.hide();
+  }
+
+  function settle() {
+    if (dismissals !== 1) {
+      close();
+      return;
+    }
+    clearActiveHelp();
+    view.park();
   }
 
   function setLine(line) {
@@ -65,10 +79,11 @@ export function createBarbasHelpController({ documentRef, runtime }) {
 
   function show(anchor, line, explicit = false) {
     if (!anchor.getClientRects().length) return;
-    if (shown?.anchor === anchor && panel.dataset.phase === 'help') return;
+    if (shown?.anchor === anchor && shown.explicit === explicit && panel.dataset.phase === 'help') return;
     clearTimer();
     departing = false;
     shown = { anchor, line, explicit };
+    if (!explicit) lastHint = line;
     trigger?.setAttribute('aria-expanded', 'true');
     view.setPhase('help');
     setLine(line);
@@ -78,21 +93,24 @@ export function createBarbasHelpController({ documentRef, runtime }) {
   function openHelp() {
     if (dismissals === 2) rememberDismissals(1);
     ignoredAnchor = null;
-    show(trigger, barbasWelcome, true);
+    show(trigger, lastHint || barbasWelcome, true);
     panel.focus({ preventScroll: true });
   }
 
   function returnPanelFocus() {
     if (panel.contains(documentRef.activeElement)) {
-      const returnTo = shown.anchor.getClientRects().length ? shown.anchor : trigger;
-      returnTo.focus({ preventScroll: true });
+      const dialog = panel.closest('dialog[open]');
+      const anchor = shown?.anchor;
+      const returnTo = anchor?.getClientRects().length
+        ? anchor : dialog?.querySelector('button:not([data-barbas-action])') || trigger;
+      returnTo?.focus({ preventScroll: true });
     }
   }
 
   function dismiss() {
-    if (!shown || departing) return;
+    if (panel.hidden || departing) return;
     departing = true;
-    ignoredAnchor = shown.anchor;
+    ignoredAnchor = shown?.anchor || null;
     returnPanelFocus();
     rememberDismissals(Math.min(2, dismissals + 1));
     if (dismissals === 2) {
@@ -105,10 +123,8 @@ export function createBarbasHelpController({ documentRef, runtime }) {
     setLine(barbasDismissal);
     view.position(shown.anchor);
     schedule(() => {
-      const { left } = shown.anchor.getBoundingClientRect();
-      panel.dataset.pose = left > documentRef.documentElement.clientWidth / 2 ? 'run-left' : 'run-right';
-      view.setPhase('retreat');
-      schedule(close, retreatDelay);
+      view.retreat();
+      schedule(settle, retreatDelay);
     }, complaintDelay);
   }
 
@@ -126,7 +142,8 @@ export function createBarbasHelpController({ documentRef, runtime }) {
       clearTimer();
       return;
     }
-    schedule(close, leaveDelay);
+    if (shown) schedule(settle, leaveDelay);
+    else if (dismissals === 1) settle();
   }
 
   function findAnchor(target) {
@@ -199,8 +216,8 @@ export function createBarbasHelpController({ documentRef, runtime }) {
         audio.stop();
         view.setLine(shown.line, { canSpeak: audio.canSpeak(shown.line), voiceEnabled });
       }
-    } else if (!departing && !panel.contains(target) && (!shown?.explicit || target.closest?.('[data-action]'))) {
-      close();
+    } else if (shown && !departing && !panel.contains(target) && (!shown.explicit || target.closest?.('[data-action]'))) {
+      settle();
     }
   }
 
@@ -209,13 +226,17 @@ export function createBarbasHelpController({ documentRef, runtime }) {
     event.preventDefault();
     ignoredAnchor = shown.anchor;
     returnPanelFocus();
-    close();
+    settle();
   }
 
   function onViewportMove() {
-    if (!shown || departing) return;
-    if (shown.anchor.getClientRects().length) view.position(shown.anchor);
-    else close();
+    if (departing) return;
+    if (shown?.anchor.getClientRects().length) view.position(shown.anchor);
+    else if (shown || dismissals === 1) settle();
+  }
+
+  function onDialogClose(event) {
+    if (panel.parentElement === event.target && event.target.matches('dialog')) onViewportMove();
   }
 
   function onAnimationEnd(event) {
@@ -231,22 +252,28 @@ export function createBarbasHelpController({ documentRef, runtime }) {
     focusout: onFocusOut,
     click: onClick,
     keydown: onKeydown,
-    scroll: onViewportMove
+    scroll: onViewportMove,
+    close: onDialogClose
   };
+
+  function capture(type) {
+    return type === 'scroll' || type === 'close';
+  }
 
   function init() {
     if (initialized || !trigger) return;
     initialized = true;
     panel.addEventListener('animationend', onAnimationEnd);
-    Object.entries(listeners).forEach(([type, listener]) => documentRef.addEventListener(type, listener, type === 'scroll'));
+    Object.entries(listeners).forEach(([type, listener]) => documentRef.addEventListener(type, listener, capture(type)));
     runtime.addEventListener('resize', onViewportMove);
+    if (dismissals === 1) settle();
   }
 
   function destroy() {
     if (!initialized) return;
     initialized = false;
     panel.removeEventListener('animationend', onAnimationEnd);
-    Object.entries(listeners).forEach(([type, listener]) => documentRef.removeEventListener(type, listener, type === 'scroll'));
+    Object.entries(listeners).forEach(([type, listener]) => documentRef.removeEventListener(type, listener, capture(type)));
     runtime.removeEventListener('resize', onViewportMove);
     close();
     panel.remove();

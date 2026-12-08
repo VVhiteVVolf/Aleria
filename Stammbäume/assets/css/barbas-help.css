@@ -19,7 +19,8 @@
 
 .barbas-help[hidden],
 .barbas-help__actions[hidden],
-.barbas-help__button[hidden] {
+.barbas-help__button[hidden],
+.barbas-help__parked-dismiss[hidden] {
   display: none;
 }
 
@@ -146,7 +147,54 @@
   pointer-events: none;
 }
 
-.barbas-help[data-phase='retreat'] .barbas-help__bubble,
+.barbas-help[data-compact] {
+  grid-template-columns: minmax(0, 1fr);
+  width: clamp(4rem, 18vw, 5.5rem);
+}
+
+.barbas-help[data-compact] .barbas-help__bubble {
+  display: none;
+}
+
+.barbas-help[data-phase='parked'] .barbas-help__sprite {
+  background-position-x: 42.857143%;
+  animation: none;
+}
+
+.barbas-help__parked-dismiss {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end;
+  padding: 0;
+  border: 0;
+  border-radius: 0.35rem;
+  background: transparent;
+  color: #4a3b2b;
+  cursor: pointer;
+}
+
+.barbas-help__parked-dismiss span {
+  display: grid;
+  width: 1.3rem;
+  height: 1.3rem;
+  place-items: center;
+  border: 1px solid #af9a78;
+  border-radius: 50%;
+  background: var(--barbas-paper);
+  font: 700 0.94rem/1 var(--handbook-ui, var(--font-body, system-ui)), sans-serif;
+}
+
+.barbas-help__parked-dismiss:hover span {
+  background: #f0e2c4;
+}
+
+.barbas-help__parked-dismiss:focus-visible {
+  outline: 2px solid var(--focus, #025d58);
+  outline-offset: 2px;
+}
+
 .barbas-help[data-phase='poof'] .barbas-help__bubble {
   visibility: hidden;
 }
@@ -154,13 +202,11 @@
 .barbas-help[data-phase='retreat'] .barbas-help__sprite {
   --sprite-row: 12.5%;
   --sprite-last-frame: 100%;
-  --retreat-direction: 2.5rem;
   animation: barbas-sprite-cycle 440ms steps(8, jump-none) forwards, barbas-retreat 440ms ease-in forwards;
 }
 
 .barbas-help[data-pose='run-left'] .barbas-help__sprite {
   --sprite-row: 25%;
-  --retreat-direction: -2.5rem;
 }
 
 .barbas-help[data-phase='poof'] {
@@ -173,6 +219,10 @@
 
 .barbas-help[data-phase='poof'] .barbas-help__confetti {
   display: block;
+}
+
+.barbas-help[data-compact] .barbas-help__confetti {
+  left: 33%;
 }
 
 .barbas-help__confetti i {
@@ -206,7 +256,7 @@
 }
 
 @keyframes barbas-retreat {
-  to { transform: translateX(var(--retreat-direction)); opacity: 0; }
+  to { transform: translate(var(--retreat-x), var(--retreat-y)); }
 }
 
 @keyframes barbas-poof {
