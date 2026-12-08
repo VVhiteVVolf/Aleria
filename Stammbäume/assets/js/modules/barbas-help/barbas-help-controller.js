@@ -23,7 +23,7 @@ export function createBarbasHelpController({ documentRef, runtime }) {
   const trigger = documentRef.querySelector(helpTriggerSelector);
   const view = createBarbasHelpView(documentRef);
   const { panel } = view;
-  const audio = createBarbasHelpAudio({ documentRef, runtime });
+  const audio = createBarbasHelpAudio({ documentRef });
   let dismissals = readDismissals(runtime);
   let voiceEnabled = false;
   let initialized = false;

@@ -347,6 +347,15 @@
             "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-macrell",
             "familyId": "haus-macrell",
             "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Macrell/macrell-emblem-v2.png"
+          },
+          {
+            "name": "Haus Tymestl",
+            "rank": "Ritterherr",
+            "seat": "Gwynthor (weiterer Sitz)",
+            "liege": "Haus Saethwyr",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=tymestl",
+            "familyId": "tymestl",
+            "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Haus_Tymestl/tymestl-wappen-v1.png"
           }
         ]
       },
@@ -694,6 +703,24 @@
             "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-aelgorn",
             "familyId": "haus-aelgorn",
             "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Aelgorn/aelgorn-emblem.png"
+          },
+          {
+            "name": "Haus Glynnaer",
+            "rank": "Bürgerlich",
+            "seat": "Gwynthor",
+            "liege": "",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-glynnaer",
+            "familyId": "haus-glynnaer",
+            "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Glynnaer/glynnaer-wappen-v1.png"
+          },
+          {
+            "name": "Haus Llethwyn",
+            "rank": "Bürgerlich",
+            "seat": "Gwynthor",
+            "liege": "",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-llethwyn",
+            "familyId": "haus-llethwyn",
+            "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Llethwyn/llethwyn-wappen-v1.png"
           },
           {
             "name": "Haus Cochdon",
@@ -1469,6 +1496,47 @@
             "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-gostyn",
             "familyId": "haus-gostyn",
             "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/haus-gostyn.png"
+          }
+        ]
+      }
+    ],
+    "twr-gwaunhir": [
+      {
+        "title": "Bürgerliche Häuser",
+        "items": [
+          {
+            "name": "Haus Angor",
+            "rank": "Bürgerliches Haus",
+            "seat": "Caer Gwaunhir",
+            "liege": "Haus Saethwyr",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=angor",
+            "familyId": "angor",
+            "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Haus_Angor/angor-wappen-v1.png"
+          }
+        ]
+      }
+    ],
+    "morfaen": [
+      {
+        "title": "Ritterhäuser",
+        "items": [
+          {
+            "name": "Haus Gorwel",
+            "rank": "Ritterherr",
+            "seat": "Morfaen",
+            "liege": "Haus Saethwyr",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=gorwel-1",
+            "familyId": "gorwel-1",
+            "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Haus_Gorwel/gorwel-wappen-v1.png"
+          },
+          {
+            "name": "Haus Tymestl",
+            "rank": "Ritterherr",
+            "seat": "Morfaen",
+            "liege": "Haus Saethwyr",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=tymestl",
+            "familyId": "tymestl",
+            "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Haus_Tymestl/tymestl-wappen-v1.png"
           }
         ]
       }
@@ -2855,7 +2923,7 @@
             "name": "Clan Ui’Rochraide",
             "imageSrc": "/Stammbäume/assets/images/houses/Ceitheach/clan-ui-rochraide.png",
             "imageAlt": "Wappen Haus Clan Ui’Rochraide",
-            "href": "/Stammbäume/Stammbaum.html?family=haus-ui-rochraide&mode=view",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-ui-rochraide",
             "seat": "Carraigreach",
             "liege": "",
             "rank": "Fürstenclan (historisch)",
@@ -2873,7 +2941,7 @@
             "name": "Clan Tir an Craobhan",
             "imageSrc": "/Stammbäume/assets/images/houses/Ceitheach/clan-tir-an-craobhan.png",
             "imageAlt": "Wappen Haus Clan Tir an Craobhan",
-            "href": "/Stammbäume/Stammbaum.html?family=haus-craobhan&mode=view",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-craobhan",
             "seat": "Carraigreach",
             "liege": "Clan Ui’Rochraide",
             "rank": "Offen (historisch)",
@@ -2885,7 +2953,7 @@
             "name": "Clan Fáill Ua’Eldath",
             "imageSrc": "/Stammbäume/assets/images/houses/Ceitheach/clan-faill-ua-eldath.png",
             "imageAlt": "Wappen Haus Clan Fáill Ua’Eldath",
-            "href": "/Stammbäume/Stammbaum.html?family=haus-eldath&mode=view",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-eldath",
             "seat": "Carraigreach",
             "liege": "Clan Ui’Rochraide",
             "rank": "Offen (historisch)",
@@ -2897,7 +2965,7 @@
             "name": "Clan Fáill Mallacht Eamhra",
             "imageSrc": "/Stammbäume/assets/images/houses/Ceitheach/clan-faill-mallacht-eamhra.png",
             "imageAlt": "Wappen Haus Clan Fáill Mallacht Eamhra",
-            "href": "/Stammbäume/Stammbaum.html?family=haus-eamhra&mode=view",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-eamhra",
             "seat": "Tineach",
             "liege": "Clan Ui’Rochraide",
             "rank": "Offen (historisch)",
@@ -2915,7 +2983,7 @@
             "name": "Clan Nic Blar",
             "imageSrc": "/Stammbäume/assets/images/houses/Ceitheach/clan-nic-blar.png",
             "imageAlt": "Wappen Haus Clan Nic Blar",
-            "href": "/Stammbäume/Stammbaum.html?family=haus-nic-blar&mode=view",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-nic-blar",
             "seat": "Lochcoille",
             "liege": "Clan Ui’Rochraide",
             "rank": "Mor-Tiarna-Clan (historisch)",
@@ -2933,7 +3001,7 @@
             "name": "Clan Mac Tuirseach",
             "imageSrc": "/Stammbäume/assets/images/houses/Ceitheach/clan-mac-tuirseach.png",
             "imageAlt": "Wappen Haus Clan Mac Tuirseach",
-            "href": "/Stammbäume/Stammbaum.html?family=haus-mac-tuirseach&mode=view",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-mac-tuirseach",
             "seat": "Lochanach",
             "liege": "Clan Ui’Rochraide",
             "rank": "Mor-Tiarna-Clan (historisch)",
@@ -2945,7 +3013,7 @@
             "name": "Clan Mallacht Seaghda",
             "imageSrc": "/Stammbäume/assets/images/houses/Ceitheach/clan-mallacht-seaghda.png",
             "imageAlt": "Wappen Haus Clan Mallacht Seaghda",
-            "href": "/Stammbäume/Stammbaum.html?family=haus-seaghda&mode=view",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-seaghda",
             "seat": "Glaennmor",
             "liege": "Clan Mac Tuirseach",
             "rank": "Offen (historisch)",
@@ -2963,7 +3031,7 @@
             "name": "Clan Dal’Leite",
             "imageSrc": "/Stammbäume/assets/images/houses/Ceitheach/clan-dal-leite.png",
             "imageAlt": "Wappen Haus Clan Dal’Leite",
-            "href": "/Stammbäume/Stammbaum.html?family=haus-dal-leite&mode=view",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-dal-leite",
             "seat": "Greinmhar",
             "liege": "Clan Ui’Rochraide",
             "rank": "Mor-Tiarna-Clan (historisch)",
@@ -2993,7 +3061,7 @@
             "name": "Clan Nic Holloran",
             "imageSrc": "/Stammbäume/assets/images/houses/Ceitheach/clan-nic-holloran.png",
             "imageAlt": "Wappen Haus Clan Nic Holloran",
-            "href": "/Stammbäume/Stammbaum.html?family=haus-nic-holloran&mode=view",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-nic-holloran",
             "seat": "Tirscath",
             "liege": "Clan Ui’Rochraide",
             "rank": "Mor-Tiarna-Clan (historisch)",
@@ -3005,7 +3073,7 @@
             "name": "Clan An’Morchoe",
             "imageSrc": "/Stammbäume/assets/images/houses/Ceitheach/clan-an-morchoe.png",
             "imageAlt": "Wappen Haus Clan An’Morchoe",
-            "href": "/Stammbäume/Stammbaum.html?family=haus-an-morchoe&mode=view",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-an-morchoe",
             "seat": "Sruthbruach",
             "liege": "Clan Nic Holloran",
             "rank": "Offen (historisch)",
@@ -3023,7 +3091,7 @@
             "name": "Clan Ua Nic Ceinselaig",
             "imageSrc": "/Stammbäume/assets/images/houses/Ceitheach/clan-ua-nic-ceinselaig.png",
             "imageAlt": "Wappen Haus Clan Ua Nic Ceinselaig",
-            "href": "/Stammbäume/Stammbaum.html?family=haus-ua-nic-ceinselaig&mode=view",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-ua-nic-ceinselaig",
             "seat": "Bruachan",
             "liege": "Clan Ui’Rochraide",
             "rank": "Mor-Tiarna-Clan (historisch)",
@@ -3035,7 +3103,7 @@
             "name": "Clan Tir An’Tordarroch",
             "imageSrc": "/Stammbäume/assets/images/houses/Ceitheach/clan-tir-an-tordarroch.png",
             "imageAlt": "Wappen Haus Clan Tir An’Tordarroch",
-            "href": "/Stammbäume/Stammbaum.html?family=haus-tir-an-tordarroch&mode=view",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-tir-an-tordarroch",
             "seat": "Teorannach",
             "liege": "Clan Ua Nic Ceinselaig",
             "rank": "Offen (historisch)",
@@ -3047,7 +3115,7 @@
             "name": "Clan An’Bhaird",
             "imageSrc": "/Stammbäume/assets/images/houses/Ceitheach/clan-an-bhaird.png",
             "imageAlt": "Wappen Haus Clan An’Bhaird",
-            "href": "/Stammbäume/Stammbaum.html?family=haus-an-bhaird&mode=view",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-an-bhaird",
             "seat": "Lochmorach",
             "liege": "Clan Ua Nic Ceinselaig",
             "rank": "Offen (historisch)",
@@ -3067,7 +3135,7 @@
             "name": "Clan Dal’Leite",
             "imageSrc": "/Stammbäume/assets/images/houses/Ceitheach/clan-dal-leite.png",
             "imageAlt": "Wappen Haus Clan Dal’Leite",
-            "href": "/Stammbäume/Stammbaum.html?family=haus-dal-leite&mode=view",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-dal-leite",
             "seat": "Greinmhar",
             "liege": "Clan Ui’Rochraide",
             "rank": "Mor-Tiarna-Clan (historisch)",
@@ -6915,6 +6983,26 @@
             "imageSrc": "/Stammbäume/assets/images/houses/Llamreis Ankunft/haus-clawdd-v2.png",
             "imageAlt": "Wappen Haus Clawdd",
             "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-clawdd"
+          },
+          {
+            "id": "gorwel-1",
+            "name": "Haus Gorwel",
+            "rank": "Ritterherr",
+            "seat": "Morfaen",
+            "liege": "Haus Saethwyr",
+            "imageSrc": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Haus_Gorwel/gorwel-wappen-v1.png",
+            "imageAlt": "Wappen Haus Gorwel",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=gorwel-1"
+          },
+          {
+            "id": "tymestl",
+            "name": "Haus Tymestl",
+            "rank": "Ritterherr",
+            "seat": "Morfaen",
+            "liege": "Haus Saethwyr",
+            "imageSrc": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Haus_Tymestl/tymestl-wappen-v1.png",
+            "imageAlt": "Wappen Haus Tymestl",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=tymestl"
           }
         ]
       },
@@ -7811,6 +7899,26 @@
             "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-cyffiniau"
           },
           {
+            "id": "haus-glynnaer",
+            "name": "Haus Glynnaer",
+            "rank": "Bürgerlich",
+            "seat": "Gwynthor",
+            "liege": "",
+            "imageSrc": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Glynnaer/glynnaer-wappen-v1.png",
+            "imageAlt": "Wappen Haus Glynnaer",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-glynnaer"
+          },
+          {
+            "id": "haus-llethwyn",
+            "name": "Haus Llethwyn",
+            "rank": "Bürgerlich",
+            "seat": "Gwynthor",
+            "liege": "",
+            "imageSrc": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Llethwyn/llethwyn-wappen-v1.png",
+            "imageAlt": "Wappen Haus Llethwyn",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-llethwyn"
+          },
+          {
             "id": "haus-maesren",
             "name": "Familie Maesren",
             "rank": "Bürgerlich",
@@ -7829,6 +7937,16 @@
             "imageSrc": "/Stammbäume/assets/images/houses/Ceitheach/sept-cneacail.png",
             "imageAlt": "Wappen Sept Cneacail",
             "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=sept-cneacail"
+          },
+          {
+            "id": "angor",
+            "name": "Haus Angor",
+            "rank": "Bürgerliches Haus",
+            "seat": "Caer Gwaunhir",
+            "liege": "Haus Saethwyr",
+            "imageSrc": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Haus_Angor/angor-wappen-v1.png",
+            "imageAlt": "Wappen Haus Angor",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=angor"
           }
         ]
       },
