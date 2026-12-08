@@ -1,0 +1,1529 @@
+{
+  "schemaVersion": 1,
+  "familyId": "gorwel-1",
+  "revision": 1,
+  "updatedAt": "2026-12-08T20:14:46.228Z",
+  "family": {
+    "schema": "aleria.family-tree",
+    "schemaVersion": 1,
+    "document": {
+      "id": "gorwel-1",
+      "title": "Gorwel 1",
+      "motto": "„Hinter jedem Horizont liegt ein neuer.“",
+      "description": "",
+      "emblem": "blob:https://imgur.com/a92f265a-3043-40dd-817b-149e5a86018c",
+      "houseProfile": {
+        "rankId": "knight",
+        "seat": "",
+        "barony": "",
+        "county": "",
+        "kingdom": "",
+        "secondarySeats": [],
+        "liegeHouseId": "",
+        "liegeHouseName": "",
+        "regionEmblems": {
+          "seat": "",
+          "barony": "",
+          "county": "",
+          "kingdom": ""
+        }
+      }
+    },
+    "persons": [
+      {
+        "id": "gorwel-1-gruender",
+        "worldPersonId": "person--gorwel-1--gorwel-1-gruender",
+        "name": "Unbekannter Gründer",
+        "title": "Gründer des Hauses",
+        "sex": "male",
+        "status": "alive",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-gorwel-1",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [
+          "Gründerfamilie"
+        ],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "gorwel-1-gruenderin",
+        "worldPersonId": "person--gorwel-1--gorwel-1-gruenderin",
+        "name": "Unbekannte Gründerin",
+        "title": "Gründerin des Hauses",
+        "sex": "female",
+        "status": "alive",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-gorwel-1",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [
+          "Gründerfamilie"
+        ],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-aca464b6",
+        "worldPersonId": "person--gorwel-1--person-aca464b6",
+        "name": "??",
+        "title": "",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1648",
+        "death": "1720",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-gorwel-1",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-57623e1e",
+        "worldPersonId": "person--gorwel-1--person-57623e1e",
+        "name": "??",
+        "title": "",
+        "sex": "unknown",
+        "status": "alive",
+        "birth": "1650",
+        "death": "1739",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-3d6dd3f6",
+        "worldPersonId": "person--gorwel-1--person-3d6dd3f6",
+        "name": "Gwyddno",
+        "title": "Ritterherr",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1669",
+        "death": "",
+        "portrait": "blob:https://imgur.com/ebe8a912-ed95-4a2e-bf6d-672947314e58",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-gorwel-1",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-e47fa561",
+        "worldPersonId": "person--gorwel-1--person-e47fa561",
+        "name": "??",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1671",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-gorwel-1",
+        "familyRole": "core",
+        "lineageRole": "mainline",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-0324723b",
+        "worldPersonId": "person--gorwel-1--person-0324723b",
+        "name": "??",
+        "title": "Ritter / Hofmeister Haus Saethwyr?",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1674",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-gorwel-1",
+        "familyRole": "core",
+        "lineageRole": "mainline",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-6c558b4b",
+        "worldPersonId": "person--gorwel-1--person-6c558b4b",
+        "name": "??",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1677",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-gorwel-1",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-0a4d9052",
+        "worldPersonId": "person--gorwel-1--person-0a4d9052",
+        "name": "??",
+        "title": "Ritter",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1679",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-gorwel-1",
+        "familyRole": "core",
+        "lineageRole": "mainline",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-88b934f2",
+        "worldPersonId": "person--gorwel-1--person-88b934f2",
+        "name": "??",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1672",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-5cf9ab4b",
+        "worldPersonId": "person--gorwel-1--person-5cf9ab4b",
+        "name": "??",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-c5a7dc2a",
+        "worldPersonId": "person--gorwel-1--person-c5a7dc2a",
+        "name": "??",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1676",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-e8745d7e",
+        "worldPersonId": "person--gorwel-1--person-e8745d7e",
+        "name": "??",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-68ee9f4a",
+        "worldPersonId": "person--gorwel-1--person-68ee9f4a",
+        "name": "??",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1682",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-8886a40f",
+        "worldPersonId": "person--gorwel-1--person-8886a40f",
+        "name": "??",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1692",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-8423c6e1",
+        "worldPersonId": "person--gorwel-1--person-8423c6e1",
+        "name": "Tegid",
+        "title": "??",
+        "sex": "unknown",
+        "status": "alive",
+        "birth": "1695",
+        "death": "",
+        "portrait": "https://i.imgur.com/93x5DZD.jpeg",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-f1f8127e",
+        "worldPersonId": "person--gorwel-1--person-f1f8127e",
+        "name": "??",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1700",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-gorwel-1",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-62356452",
+        "worldPersonId": "person--gorwel-1--person-62356452",
+        "name": "??",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1696",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-gorwel-1",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-98f34213",
+        "worldPersonId": "person--gorwel-1--person-98f34213",
+        "name": "??",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1698",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-57648c99",
+        "worldPersonId": "person--gorwel-1--person-57648c99",
+        "name": "??",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1702",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-gorwel-1",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-e1a4c4c9",
+        "worldPersonId": "person--gorwel-1--person-e1a4c4c9",
+        "name": "??",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1702",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-gorwel-1",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-efb5450c",
+        "worldPersonId": "person--gorwel-1--person-efb5450c",
+        "name": "??",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1706",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-04a3d3c6",
+        "worldPersonId": "person--gorwel-1--person-04a3d3c6",
+        "name": "??",
+        "title": "??",
+        "sex": "male",
+        "status": "alive",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-8e371c92",
+        "worldPersonId": "person--gorwel-1--person-8e371c92",
+        "name": "??",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1704",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-2345fc17",
+        "worldPersonId": "person--gorwel-1--person-2345fc17",
+        "name": "??",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1700",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-4f2fb71e",
+        "worldPersonId": "person--gorwel-1--person-4f2fb71e",
+        "name": "??",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1700",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-3cfd5871",
+        "worldPersonId": "person--gorwel-1--person-3cfd5871",
+        "name": "??",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-98da0f15",
+        "worldPersonId": "person--gorwel-1--person-98da0f15",
+        "name": "??",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1705",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-55fe96e9",
+        "worldPersonId": "person--gorwel-1--person-55fe96e9",
+        "name": "??",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1706",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-cced3426",
+        "worldPersonId": "person--gorwel-1--person-cced3426",
+        "name": "??",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "married",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-8487aaa7",
+        "worldPersonId": "person--gorwel-1--person-8487aaa7",
+        "name": "Elidyr",
+        "title": "Ritter / Navigator Arians Schiff",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1720",
+        "death": "",
+        "portrait": "https://i.imgur.com/zKJZQgD.jpeg",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-gorwel-1",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-5eb0c134",
+        "worldPersonId": "person--gorwel-1--person-5eb0c134",
+        "name": "??",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1723",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-gorwel-1",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-6abf9bc3",
+        "worldPersonId": "person--gorwel-1--person-6abf9bc3",
+        "name": "??",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1724",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-174bb14b",
+        "worldPersonId": "person--gorwel-1--person-174bb14b",
+        "name": "??",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1726",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-gorwel-1",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-57b1c058",
+        "worldPersonId": "person--gorwel-1--person-57b1c058",
+        "name": "??",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1729",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-gorwel-1",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-3833480a",
+        "worldPersonId": "person--gorwel-1--person-3833480a",
+        "name": "??",
+        "title": "Ritter",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1722",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-gorwel-1",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-8153ba2e",
+        "worldPersonId": "person--gorwel-1--person-8153ba2e",
+        "name": "??",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1725",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-gorwel-1",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-cead4556",
+        "worldPersonId": "person--gorwel-1--person-cead4556",
+        "name": "??",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1724",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-gorwel-1",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-1291ba31",
+        "worldPersonId": "person--gorwel-1--person-1291ba31",
+        "name": "??",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1727",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-gorwel-1",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-0e436219",
+        "worldPersonId": "person--gorwel-1--person-0e436219",
+        "name": "??",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1726",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-gorwel-1",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-fa53eca2",
+        "worldPersonId": "person--gorwel-1--person-fa53eca2",
+        "name": "??",
+        "title": "",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1732",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-gorwel-1",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "person-0975d2c6",
+        "worldPersonId": "person--gorwel-1--person-0975d2c6",
+        "name": "??",
+        "title": "",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1730",
+        "death": "",
+        "portrait": "",
+        "portraitPlaceholder": "auto",
+        "houseId": "house-gorwel-1",
+        "familyRole": "core",
+        "lineageRole": "branch",
+        "tags": [],
+        "notes": "",
+        "extensions": {}
+      }
+    ],
+    "partnerships": [
+      {
+        "id": "marriage-gorwel-1-founders",
+        "participantIds": [
+          "gorwel-1-gruender",
+          "gorwel-1-gruenderin"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "Gründerehe des Hauses.",
+        "extensions": {}
+      },
+      {
+        "id": "partnership-8332a463",
+        "participantIds": [
+          "person-aca464b6",
+          "person-57623e1e"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "partnership-2063734a",
+        "participantIds": [
+          "person-3d6dd3f6",
+          "person-88b934f2"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "partnership-b5c2675b",
+        "participantIds": [
+          "person-e47fa561",
+          "person-5cf9ab4b"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "partnership-4fb8faed",
+        "participantIds": [
+          "person-0324723b",
+          "person-c5a7dc2a"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "partnership-b51edfde",
+        "participantIds": [
+          "person-6c558b4b",
+          "person-e8745d7e"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "partnership-6a50047f",
+        "participantIds": [
+          "person-0a4d9052",
+          "person-68ee9f4a"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "partnership-e3c562cf",
+        "participantIds": [
+          "person-8886a40f",
+          "person-04a3d3c6"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "partnership-765e80cd",
+        "participantIds": [
+          "person-f1f8127e",
+          "person-8e371c92"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "partnership-15ac996e",
+        "participantIds": [
+          "person-8423c6e1",
+          "person-2345fc17"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "partnership-dd404c34",
+        "participantIds": [
+          "person-62356452",
+          "person-4f2fb71e"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "partnership-485c2556",
+        "participantIds": [
+          "person-98f34213",
+          "person-3cfd5871"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "partnership-8244d4a5",
+        "participantIds": [
+          "person-57648c99",
+          "person-98da0f15"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "partnership-2dbef033",
+        "participantIds": [
+          "person-e1a4c4c9",
+          "person-55fe96e9"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "partnership-884c40ed",
+        "participantIds": [
+          "person-efb5450c",
+          "person-cced3426"
+        ],
+        "type": "marriage",
+        "status": "active",
+        "start": "",
+        "end": "",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      }
+    ],
+    "parentages": [
+      {
+        "id": "parentage-194eaa2c",
+        "childId": "person-aca464b6",
+        "parentIds": [
+          "gorwel-1-gruender",
+          "gorwel-1-gruenderin"
+        ],
+        "partnershipId": "marriage-gorwel-1-founders",
+        "type": "claimed",
+        "legitimacy": "unknown",
+        "certainty": "probable",
+        "visibility": "public",
+        "notes": "Nach einem Zeitsprung wieder belegte Linie.",
+        "extensions": {
+          "timeJumpId": "time-jump-81270a7f",
+          "timeJumpCreated": true
+        }
+      },
+      {
+        "id": "parentage-76c0a611",
+        "childId": "person-3d6dd3f6",
+        "parentIds": [
+          "person-aca464b6",
+          "person-57623e1e"
+        ],
+        "partnershipId": "partnership-8332a463",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-a499763f",
+        "childId": "person-e47fa561",
+        "parentIds": [
+          "person-aca464b6",
+          "person-57623e1e"
+        ],
+        "partnershipId": "partnership-8332a463",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-fc3b7762",
+        "childId": "person-0324723b",
+        "parentIds": [
+          "person-aca464b6",
+          "person-57623e1e"
+        ],
+        "partnershipId": "partnership-8332a463",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-1fee47d4",
+        "childId": "person-6c558b4b",
+        "parentIds": [
+          "person-aca464b6",
+          "person-57623e1e"
+        ],
+        "partnershipId": "partnership-8332a463",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-61e7dbef",
+        "childId": "person-0a4d9052",
+        "parentIds": [
+          "person-aca464b6",
+          "person-57623e1e"
+        ],
+        "partnershipId": "partnership-8332a463",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-4b19555f",
+        "childId": "person-8886a40f",
+        "parentIds": [
+          "person-3d6dd3f6",
+          "person-88b934f2"
+        ],
+        "partnershipId": "partnership-2063734a",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-e4c5e615",
+        "childId": "person-8423c6e1",
+        "parentIds": [
+          "person-3d6dd3f6",
+          "person-88b934f2"
+        ],
+        "partnershipId": "partnership-2063734a",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-d9ce574d",
+        "childId": "person-f1f8127e",
+        "parentIds": [
+          "person-3d6dd3f6",
+          "person-88b934f2"
+        ],
+        "partnershipId": "partnership-2063734a",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-066c3e86",
+        "childId": "person-62356452",
+        "parentIds": [
+          "person-0324723b",
+          "person-c5a7dc2a"
+        ],
+        "partnershipId": "partnership-4fb8faed",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-e666f7b6",
+        "childId": "person-98f34213",
+        "parentIds": [
+          "person-0324723b",
+          "person-c5a7dc2a"
+        ],
+        "partnershipId": "partnership-4fb8faed",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-d2a1040a",
+        "childId": "person-57648c99",
+        "parentIds": [
+          "person-0324723b",
+          "person-c5a7dc2a"
+        ],
+        "partnershipId": "partnership-4fb8faed",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-34de500a",
+        "childId": "person-e1a4c4c9",
+        "parentIds": [
+          "person-0a4d9052",
+          "person-68ee9f4a"
+        ],
+        "partnershipId": "partnership-6a50047f",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-cd61d1d8",
+        "childId": "person-efb5450c",
+        "parentIds": [
+          "person-0a4d9052",
+          "person-68ee9f4a"
+        ],
+        "partnershipId": "partnership-6a50047f",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-3823e4a4",
+        "childId": "person-8487aaa7",
+        "parentIds": [
+          "person-8423c6e1",
+          "person-2345fc17"
+        ],
+        "partnershipId": "partnership-15ac996e",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-2234cc8c",
+        "childId": "person-5eb0c134",
+        "parentIds": [
+          "person-8423c6e1",
+          "person-2345fc17"
+        ],
+        "partnershipId": "partnership-15ac996e",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-33384a7d",
+        "childId": "person-6abf9bc3",
+        "parentIds": [
+          "person-2345fc17",
+          "person-8423c6e1"
+        ],
+        "partnershipId": "partnership-15ac996e",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-2893c860",
+        "childId": "person-174bb14b",
+        "parentIds": [
+          "person-f1f8127e",
+          "person-8e371c92"
+        ],
+        "partnershipId": "partnership-765e80cd",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-bc903a9b",
+        "childId": "person-57b1c058",
+        "parentIds": [
+          "person-f1f8127e",
+          "person-8e371c92"
+        ],
+        "partnershipId": "partnership-765e80cd",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-dd333ede",
+        "childId": "person-3833480a",
+        "parentIds": [
+          "person-62356452",
+          "person-4f2fb71e"
+        ],
+        "partnershipId": "partnership-dd404c34",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-6180dd40",
+        "childId": "person-8153ba2e",
+        "parentIds": [
+          "person-62356452",
+          "person-4f2fb71e"
+        ],
+        "partnershipId": "partnership-dd404c34",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-0e273c22",
+        "childId": "person-cead4556",
+        "parentIds": [
+          "person-57648c99",
+          "person-98da0f15"
+        ],
+        "partnershipId": "partnership-8244d4a5",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-c98562e3",
+        "childId": "person-1291ba31",
+        "parentIds": [
+          "person-57648c99",
+          "person-98da0f15"
+        ],
+        "partnershipId": "partnership-8244d4a5",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-9369d6f6",
+        "childId": "person-0e436219",
+        "parentIds": [
+          "person-e1a4c4c9",
+          "person-55fe96e9"
+        ],
+        "partnershipId": "partnership-2dbef033",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-e86d8b5f",
+        "childId": "person-fa53eca2",
+        "parentIds": [
+          "person-e1a4c4c9",
+          "person-55fe96e9"
+        ],
+        "partnershipId": "partnership-2dbef033",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      },
+      {
+        "id": "parentage-7f665adf",
+        "childId": "person-0975d2c6",
+        "parentIds": [
+          "person-57648c99",
+          "person-98da0f15"
+        ],
+        "partnershipId": "partnership-8244d4a5",
+        "type": "biological",
+        "legitimacy": "legitimate",
+        "certainty": "confirmed",
+        "visibility": "public",
+        "notes": "",
+        "extensions": {}
+      }
+    ],
+    "houses": [
+      {
+        "id": "house-gorwel-1",
+        "name": "Gorwel 1",
+        "motto": "„Hinter jedem Horizont liegt ein neuer.“",
+        "emblem": "blob:https://imgur.com/a92f265a-3043-40dd-817b-149e5a86018c",
+        "status": "active"
+      }
+    ],
+    "cadetBranches": [],
+    "timeJumps": [
+      {
+        "id": "time-jump-81270a7f",
+        "parentPartnershipId": "marriage-gorwel-1-founders",
+        "sharedParentPartnershipIds": [],
+        "parentPersonId": "",
+        "childIds": [
+          "person-aca464b6"
+        ],
+        "years": 0,
+        "fromYear": "",
+        "toYear": "",
+        "label": "",
+        "notes": "",
+        "extensions": {}
+      }
+    ],
+    "lineage": {
+      "founderPartnershipId": "marriage-gorwel-1-founders",
+      "houseId": "house-gorwel-1",
+      "crestSubtitle": "",
+      "crestEmblemScale": 0.86,
+      "crestFrame": "gold",
+      "crestFrameScale": 1,
+      "timeGap": {
+        "enabled": false,
+        "years": 0,
+        "fromYear": "",
+        "toYear": "",
+        "label": ""
+      },
+      "originHouse": {
+        "enabled": false,
+        "id": "lineage-origin-house",
+        "houseId": "",
+        "name": "Ursprungshaus",
+        "subtitle": "",
+        "emblem": "",
+        "emblemScale": 0.86,
+        "crestFrame": "gold",
+        "frameScale": 1,
+        "childIds": [],
+        "targetFamilyId": "",
+        "notes": "",
+        "timeGap": {
+          "enabled": false,
+          "years": 0,
+          "fromYear": "",
+          "toYear": "",
+          "label": ""
+        }
+      }
+    },
+    "presentation": {
+      "relationshipColors": {
+        "marriage": "#326c4a",
+        "engagement": "#b88b37",
+        "union": "#8e2724",
+        "affair": "#704485",
+        "concubinage": "#704485",
+        "political": "#9d7d48",
+        "forced": "#c7a974",
+        "biological": "#8e2724",
+        "adoptive": "#2f75a8",
+        "foster": "#2f75a8",
+        "step": "#7eb4d7",
+        "magical": "#704485",
+        "claimed": "#62615e"
+      }
+    },
+    "view": {
+      "focusPersonId": "gorwel-1-gruender",
+      "orientation": "vertical",
+      "ancestorDepth": 8,
+      "descendantDepth": 8,
+      "limitGenerations": false,
+      "showSiblings": true
+    },
+    "extensions": {
+      "registry": {
+        "folderPath": [],
+        "unclassified": true
+      },
+      "generatorProfile": {
+        "origin": "Morfaen",
+        "culture": "",
+        "religion": "",
+        "governance": "",
+        "foundingYear": "",
+        "founderHouseName": "",
+        "houseColors": "",
+        "specialTraits": ""
+      },
+      "registryTombstones": {
+        "partnerships": [
+          "partnership-d29adffc"
+        ],
+        "persons": [
+          "person-c0d459d4"
+        ]
+      }
+    }
+  }
+}
