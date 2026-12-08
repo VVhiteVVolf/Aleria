@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "families": [
     {
+      "id": "angor",
+      "familyId": "angor",
+      "title": "Angor",
+      "motto": "„Wir halten, wenn alles andere weicht.“",
+      "emblem": "https://i.imgur.com/1D4XxGb.png",
+      "folderPath": [],
+      "houseProfile": {
+        "rankId": "commoner",
+        "seat": "",
+        "barony": "",
+        "county": "",
+        "kingdom": "",
+        "secondarySeats": [],
+        "liegeHouseId": "",
+        "liegeHouseName": "",
+        "regionEmblems": {
+          "seat": "",
+          "barony": "",
+          "county": "",
+          "kingdom": ""
+        }
+      },
+      "personCount": 9,
+      "sourceRevision": 0,
+      "revision": 1,
+      "updatedAt": "2026-12-08T20:28:36.930Z",
+      "link": "Stammbaum.html?family=angor&mode=view",
+      "source": "github"
+    },
+    {
       "id": "haus-baerenherz",
       "familyId": "haus-baerenherz",
       "title": "Clan Bärenherz",
