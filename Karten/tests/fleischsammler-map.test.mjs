@@ -6,6 +6,7 @@ import { projectStilleEinkehrOriginalPins } from './support/stille-einkehr-pin-h
 import { projectHalenrhydOriginalPins } from './support/halenrhyd-pin-history.mjs';
 import { projectNorthernFarmOriginalPins } from './support/northern-farms-pin-history.mjs';
 import { projectChamoisOriginalPin } from './support/chamois-estate-pin-history.mjs';
+import { projectGwynthorWorkshopOriginalPins } from './support/gwynthor-workshops-pin-history.mjs';
 
 const directory = new URL('../Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/', import.meta.url);
 const read = file => JSON.parse(readFileSync(new URL(file, directory), 'utf8'));
@@ -77,7 +78,7 @@ test('the focused admission preserves every other pin and all map metadata', () 
   // farm. Project only that acknowledged patch back to its retained original
   // before checking this earlier seven-location admission's boundary.
   const pert = read('pert-maesglas.source.json');
-  const priorToChamois = projectChamoisOriginalPin(pins);
+  const priorToChamois = projectChamoisOriginalPin(projectGwynthorWorkshopOriginalPins(pins));
   const earlierPins = projectStilleEinkehrOriginalPins(projectHalenrhydOriginalPins(projectNorthernFarmOriginalPins(priorToChamois)))
     .map(pin => pin.id === pert.pinId ? pert.originalPin : pin);
   const preservation = source.publicationPreservation || source.preservation;
