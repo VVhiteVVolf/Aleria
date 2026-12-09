@@ -30,7 +30,7 @@ const memberDescriptions = {
 };
 
 const figures = persons.filter(person => Object.hasOwn(memberDescriptions, person.id)).map(person => ({
-  id: person.id, familyId, name: `${person.name} Angor`, role: person.title || 'Nachfahrin des Hauses',
+  id: person.id, familyId, name: person.name, role: person.title || 'Nachfahrin des Hauses',
   image: person.portrait ? treeImage(person.portrait) : '',
   detail: `Geboren ${person.birth}`,
   description: memberDescriptions[person.id]

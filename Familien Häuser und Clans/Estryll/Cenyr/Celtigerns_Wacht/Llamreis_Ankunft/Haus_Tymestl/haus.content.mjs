@@ -27,7 +27,7 @@ const memberRoles = {
 };
 
 const figures = persons.filter(person => person.familyRole === 'core' && person.birth).map(person => ({
-  id: person.id, familyId, name: `${person.name} Tymestl`,
+  id: person.id, familyId, name: person.name,
   role: person.title === '??' ? '' : person.title,
   image: person.portrait ? treeImage(person.portrait) : '',
   detail: `Geboren ${person.birth}`,

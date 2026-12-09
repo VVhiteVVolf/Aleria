@@ -115,7 +115,11 @@ test('landing packaging serves the complete curated chronicle and biography prev
   }
   assert.equal(getRegistryAdditionDate('haus-hyfryd'), '2026-12-06');
   assert.equal(getRegistryAdditionDate('haus-melyn'), '2026-12-06');
-  assert.deepEqual(landing.recentFamilies.map(record => record.id), ['haus-hyfryd', 'haus-melyn', ...llysfaenFamilyIds.slice(0, 2)]);
+  for (const id of ['angor', 'gorwel-1', 'tymestl']) {
+    assert.equal(getRegistryAdditionDate(id), '2026-12-08');
+    assert.ok(factFiles[0].some(fact => fact.houseId === id));
+  }
+  assert.deepEqual(landing.recentFamilies.map(record => record.id), ['angor', 'haus-glynnaer', 'gorwel-1', 'haus-llethwyn']);
   for (const record of landing.recentFamilies) {
     assert.ok(factFiles[0].some(fact => fact.houseId === record.id && fact.text === record.blurb));
   }

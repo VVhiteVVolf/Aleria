@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "familyId": "angor",
-  "revision": 3,
-  "updatedAt": "2026-12-09T06:16:38.248Z",
+  "revision": 4,
+  "updatedAt": "2026-12-09T09:46:42.015Z",
   "family": {
     "schema": "aleria.family-tree",
     "schemaVersion": 1,
@@ -73,7 +73,7 @@
       {
         "id": "person-14a9a7cd",
         "worldPersonId": "person--angor--person-14a9a7cd",
-        "name": "Kynwrig",
+        "name": "Kynwrig Angor",
         "title": "Lehenswart von Caer Gwaunhir",
         "sex": "male",
         "status": "alive",
@@ -143,7 +143,7 @@
       {
         "id": "person-8ddf06d0",
         "worldPersonId": "person--angor--person-8ddf06d0",
-        "name": "Kynan",
+        "name": "Kynan Angor",
         "title": "Ritter",
         "sex": "male",
         "status": "dead",
@@ -183,7 +183,7 @@
       {
         "id": "person-a5fe0e74",
         "worldPersonId": "person--angor--person-a5fe0e74",
-        "name": "Maelgon",
+        "name": "Maelgon Angor",
         "title": "Waffenknecht / Steuermann",
         "sex": "male",
         "status": "dead",
@@ -223,7 +223,7 @@
       {
         "id": "person-dc9580ae",
         "worldPersonId": "person--angor--person-dc9580ae",
-        "name": "Keredig",
+        "name": "Keredig Angor",
         "title": "Ritter",
         "sex": "male",
         "status": "dead",
@@ -293,7 +293,7 @@
       {
         "id": "person-0b23a242",
         "worldPersonId": "person--angor--person-0b23a242",
-        "name": "Kreirwy",
+        "name": "Kreirwy Angor",
         "title": "",
         "sex": "female",
         "status": "alive",
@@ -572,7 +572,7 @@
         "houseColors": "",
         "specialTraits": ""
       },
-      "sourceRevision": 2,
+      "sourceRevision": 3,
       "registryManagedEntitySourceRevision": 0,
       "sourceInventory": "assets/data/family-sources/cenyr/angor.json",
       "sourceNote": "Geburtsjahre, Verwandtschaft und Kennungen folgen dem Stammbaumexport und seiner gleichlautenden veröffentlichten Revision 1. Die ausgearbeitete Hausbeschreibung belegt den heutigen Wohnsitz, Kynwrigs Amt auf Lebenszeit und den Tod seiner drei Söhne im Krieg gegen Ceitheach. Ihre Todesjahre bleiben offen. Maelgons Stammbaumtitel und die Anrede als Sir im Hausartikel sind verschieden überliefert.",
@@ -759,8 +759,8 @@
       },
       "registryTombstones": {},
       "registryUpgrade": {
-        "fromRevision": 1,
-        "toRevision": 2
+        "fromRevision": 2,
+        "toRevision": 3
       }
     }
   }

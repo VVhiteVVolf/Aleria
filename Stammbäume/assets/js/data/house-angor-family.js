@@ -5,7 +5,8 @@ import { HOUSE_ANGOR_PORTRAITS } from './house-angor-portraits.js';
 import { replaceSourceManagedFieldValues } from './source-family-field-upgrade.js';
 
 const importRevision = 1;
-const sourceRevision = 2;
+const houseNameRevision = 2;
+const sourceRevision = 3;
 const title = 'Haus Angor';
 const description = 'Bürgerliches Haus aus Gwynthor im Dienst der Saethwyr. Sein Oberhaupt ist Lehenswart von Caer Gwaunhir auf Lebenszeit.';
 const emblem = 'assets/images/houses/Llamreis Ankunft/Haus_Angor/angor-wappen-v1.png';
@@ -27,6 +28,13 @@ const houseProfile = createHouseProfileFromFolderPath(folderPath, {
 const documentChanges = { title, description, emblem };
 const profileFields = ['seat', 'barony', 'county', 'kingdom', 'liegeHouseId', 'liegeHouseName', 'regionEmblems'];
 const fallenInWar = { status: 'dead', notes: 'Im Krieg gegen Ceitheach gefallen. Das Todesjahr ist offen.' };
+const fullNames = {
+  'person-14a9a7cd': 'Kynwrig Angor',
+  'person-8ddf06d0': 'Kynan Angor',
+  'person-a5fe0e74': 'Maelgon Angor',
+  'person-dc9580ae': 'Keredig Angor',
+  'person-0b23a242': 'Kreirwy Angor'
+};
 const personCorrections = {
   'person-14a9a7cd': {
     title: 'Lehenswart von Caer Gwaunhir',
@@ -48,7 +56,9 @@ function enrichPerson(person) {
     ...(namesUnknownSpouse ? { name: 'unbekannter Ehepartner' } : {}),
     ...(portrait ? { portrait: portrait.path } : {})
   };
-  return Object.keys(fields).length ? replaceSourceManagedFieldValues(person, fields, importRevision) : person;
+  const enriched = Object.keys(fields).length ? replaceSourceManagedFieldValues(person, fields, importRevision) : person;
+  const name = fullNames[person.id];
+  return name ? replaceSourceManagedFieldValues(enriched, { name }, sourceRevision) : enriched;
 }
 
 export const HOUSE_ANGOR_FAMILY = Object.freeze({
@@ -57,7 +67,7 @@ export const HOUSE_ANGOR_FAMILY = Object.freeze({
   persons: source.persons.map(enrichPerson),
   houses: source.houses.map(house => house.id === source.lineage.houseId
     ? replaceSourceManagedFieldValues(
-      replaceSourceManagedFieldValues(house, { emblem }, importRevision), { name: title }, sourceRevision
+      replaceSourceManagedFieldValues(house, { emblem }, importRevision), { name: title }, houseNameRevision
     )
     : house),
   extensions: {

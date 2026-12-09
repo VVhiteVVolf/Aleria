@@ -7,7 +7,8 @@ import { morfaenSpouseBirthFields } from './morfaen-spouse-birth-estimates.js';
 import { replaceSourceManagedFieldValues } from './source-family-field-upgrade.js';
 
 const importRevision = 1;
-const sourceRevision = 2;
+const birthAndHouseRevision = 2;
+const sourceRevision = 3;
 const title = 'Haus Tymestl';
 const description = 'Seefahrendes Ritterhaus im Dienst der Saethwyr mit befestigtem Stammsitz bei Morfaen.';
 const emblem = 'assets/images/houses/Llamreis Ankunft/Haus_Tymestl/tymestl-wappen-v1.png';
@@ -54,6 +55,12 @@ const draftedNames = {
   'person-4ad96921': 'Nerae'
 };
 
+const documentedNames = {
+  'person-68f33c0f': 'Rhydian Tymestl',
+  'person-c684c01a': 'Gwilym Tymestl',
+  'person-a0ba4c7d': 'Gethin Tymestl'
+};
+
 const marriedAway = [
   { personId: 'person-eefb5163', partnershipId: 'partnership-584a5100' },
   { personId: 'person-17cb0c5d', partnershipId: 'partnership-dac6266f' }
@@ -83,8 +90,10 @@ function enrichPerson(person) {
     ...morfaenSpouseBirthFields(enriched),
     ...(enriched.familyRole === 'core' && !enriched.houseId ? { houseId: source.lineage.houseId } : {})
   };
-  return Object.keys(corrections).length
-    ? replaceSourceManagedFieldValues(enriched, corrections, sourceRevision) : enriched;
+  const corrected = Object.keys(corrections).length
+    ? replaceSourceManagedFieldValues(enriched, corrections, birthAndHouseRevision) : enriched;
+  const name = draftedName ? `${draftedName} Tymestl` : documentedNames[person.id];
+  return name ? replaceSourceManagedFieldValues(corrected, { name }, sourceRevision) : corrected;
 }
 
 export const HOUSE_TYMESTL_FAMILY = Object.freeze({
@@ -94,7 +103,7 @@ export const HOUSE_TYMESTL_FAMILY = Object.freeze({
   houses: [
     ...source.houses.map(house => house.id === source.lineage.houseId
       ? replaceSourceManagedFieldValues(
-        replaceSourceManagedFieldValues(house, { emblem }, importRevision), { name: title }, sourceRevision
+        replaceSourceManagedFieldValues(house, { emblem }, importRevision), { name: title }, birthAndHouseRevision
       )
       : house),
     ...marriedAway.map(({ houseId: id, name }) => ({ id, name, motto: '', emblem: '', status: 'active' }))
