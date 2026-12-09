@@ -4,7 +4,8 @@ import { CELTIGERNS_WACHT_REGION_EMBLEMS } from './celtigerns-wacht-house-profil
 import { HOUSE_ANGOR_PORTRAITS } from './house-angor-portraits.js';
 import { replaceSourceManagedFieldValues } from './source-family-field-upgrade.js';
 
-const sourceRevision = 1;
+const importRevision = 1;
+const sourceRevision = 2;
 const title = 'Haus Angor';
 const description = 'Bürgerliches Haus aus Gwynthor im Dienst der Saethwyr. Sein Oberhaupt ist Lehenswart von Caer Gwaunhir auf Lebenszeit.';
 const emblem = 'assets/images/houses/Llamreis Ankunft/Haus_Angor/angor-wappen-v1.png';
@@ -47,7 +48,7 @@ function enrichPerson(person) {
     ...(namesUnknownSpouse ? { name: 'unbekannter Ehepartner' } : {}),
     ...(portrait ? { portrait: portrait.path } : {})
   };
-  return Object.keys(fields).length ? replaceSourceManagedFieldValues(person, fields, sourceRevision) : person;
+  return Object.keys(fields).length ? replaceSourceManagedFieldValues(person, fields, importRevision) : person;
 }
 
 export const HOUSE_ANGOR_FAMILY = Object.freeze({
@@ -55,7 +56,9 @@ export const HOUSE_ANGOR_FAMILY = Object.freeze({
   document: { ...source.document, ...documentChanges, houseProfile },
   persons: source.persons.map(enrichPerson),
   houses: source.houses.map(house => house.id === source.lineage.houseId
-    ? replaceSourceManagedFieldValues(house, { emblem }, sourceRevision)
+    ? replaceSourceManagedFieldValues(
+      replaceSourceManagedFieldValues(house, { emblem }, importRevision), { name: title }, sourceRevision
+    )
     : house),
   extensions: {
     ...source.extensions,
@@ -66,16 +69,16 @@ export const HOUSE_ANGOR_FAMILY = Object.freeze({
     registry: { ...source.extensions.registry, folderPath, unclassified: false },
     generatorProfile: { ...source.extensions.generatorProfile, origin: 'Gwynthor' },
     registryManagedDocumentFields: Object.keys(documentChanges),
-    registryManagedDocumentFieldRevisions: { title: sourceRevision, description: sourceRevision, emblem: sourceRevision },
+    registryManagedDocumentFieldRevisions: { title: importRevision, description: importRevision, emblem: importRevision },
     registryManagedDocumentFieldPreviousValues: {
       title: [source.document.title],
       description: [source.document.description],
       emblem: [source.document.emblem, 'https://i.imgur.com/U42WxhD.png', '']
     },
     registryManagedHouseProfileFields: profileFields,
-    registryManagedHouseProfileFieldRevisions: Object.fromEntries(profileFields.map(field => [field, sourceRevision])),
+    registryManagedHouseProfileFieldRevisions: Object.fromEntries(profileFields.map(field => [field, importRevision])),
     registryManagedExtensionFields: ['registry', 'sourceInventory', 'sourceNote'],
-    registryManagedExtensionFieldRevisions: { registry: sourceRevision, sourceInventory: sourceRevision, sourceNote: sourceRevision },
+    registryManagedExtensionFieldRevisions: { registry: importRevision, sourceInventory: importRevision, sourceNote: importRevision },
     registryManagedRecordFields: ['title', 'folderPath']
   }
 });

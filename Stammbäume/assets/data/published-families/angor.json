@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "familyId": "angor",
-  "revision": 2,
-  "updatedAt": "2026-12-08T20:44:37.948Z",
+  "revision": 3,
+  "updatedAt": "2026-12-09T06:16:38.248Z",
   "family": {
     "schema": "aleria.family-tree",
     "schemaVersion": 1,
@@ -454,7 +454,7 @@
     "houses": [
       {
         "id": "house-angor",
-        "name": "Angor",
+        "name": "Haus Angor",
         "motto": "„Wir halten, wenn alles andere weicht.“",
         "emblem": "assets/images/houses/Llamreis Ankunft/Haus_Angor/angor-wappen-v1.png",
         "status": "active",
@@ -572,7 +572,7 @@
         "houseColors": "",
         "specialTraits": ""
       },
-      "sourceRevision": 1,
+      "sourceRevision": 2,
       "registryManagedEntitySourceRevision": 0,
       "sourceInventory": "assets/data/family-sources/cenyr/angor.json",
       "sourceNote": "Geburtsjahre, Verwandtschaft und Kennungen folgen dem Stammbaumexport und seiner gleichlautenden veröffentlichten Revision 1. Die ausgearbeitete Hausbeschreibung belegt den heutigen Wohnsitz, Kynwrigs Amt auf Lebenszeit und den Tod seiner drei Söhne im Krieg gegen Ceitheach. Ihre Todesjahre bleiben offen. Maelgons Stammbaumtitel und die Anrede als Sir im Hausartikel sind verschieden überliefert.",
@@ -759,8 +759,8 @@
       },
       "registryTombstones": {},
       "registryUpgrade": {
-        "fromRevision": 0,
-        "toRevision": 1
+        "fromRevision": 1,
+        "toRevision": 2
       }
     }
   }

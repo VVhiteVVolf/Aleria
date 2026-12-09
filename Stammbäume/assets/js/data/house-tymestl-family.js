@@ -3,9 +3,11 @@ import { createHouseProfileFromFolderPath } from '../domain/house-profile.js';
 import { CELTIGERNS_WACHT_REGION_EMBLEMS } from './celtigerns-wacht-house-profiles.js';
 import { createMarriedAwayBranch } from './family-record-builders.js';
 import { HOUSE_TYMESTL_PORTRAITS } from './house-tymestl-portraits.js';
+import { morfaenSpouseBirthFields } from './morfaen-spouse-birth-estimates.js';
 import { replaceSourceManagedFieldValues } from './source-family-field-upgrade.js';
 
-const sourceRevision = 1;
+const importRevision = 1;
+const sourceRevision = 2;
 const title = 'Haus Tymestl';
 const description = 'Seefahrendes Ritterhaus im Dienst der Saethwyr mit befestigtem Stammsitz bei Morfaen.';
 const emblem = 'assets/images/houses/Llamreis Ankunft/Haus_Tymestl/tymestl-wappen-v1.png';
@@ -76,7 +78,13 @@ function enrichPerson(person) {
     ...(namesUnknownSpouse ? { name: 'unbekannter Ehepartner' } : {}),
     ...(portrait ? { portrait: portrait.path } : {})
   };
-  return Object.keys(fields).length ? replaceSourceManagedFieldValues(person, fields, sourceRevision) : person;
+  const enriched = Object.keys(fields).length ? replaceSourceManagedFieldValues(person, fields, importRevision) : person;
+  const corrections = {
+    ...morfaenSpouseBirthFields(enriched),
+    ...(enriched.familyRole === 'core' && !enriched.houseId ? { houseId: source.lineage.houseId } : {})
+  };
+  return Object.keys(corrections).length
+    ? replaceSourceManagedFieldValues(enriched, corrections, sourceRevision) : enriched;
 }
 
 export const HOUSE_TYMESTL_FAMILY = Object.freeze({
@@ -85,7 +93,9 @@ export const HOUSE_TYMESTL_FAMILY = Object.freeze({
   persons: source.persons.map(enrichPerson),
   houses: [
     ...source.houses.map(house => house.id === source.lineage.houseId
-      ? replaceSourceManagedFieldValues(house, { emblem }, sourceRevision)
+      ? replaceSourceManagedFieldValues(
+        replaceSourceManagedFieldValues(house, { emblem }, importRevision), { name: title }, sourceRevision
+      )
       : house),
     ...marriedAway.map(({ houseId: id, name }) => ({ id, name, motto: '', emblem: '', status: 'active' }))
   ],
@@ -98,16 +108,16 @@ export const HOUSE_TYMESTL_FAMILY = Object.freeze({
     sourceNote,
     registry: { ...source.extensions.registry, folderPath, unclassified: false },
     registryManagedDocumentFields: Object.keys(documentChanges),
-    registryManagedDocumentFieldRevisions: { title: sourceRevision, description: sourceRevision, emblem: sourceRevision },
+    registryManagedDocumentFieldRevisions: { title: importRevision, description: importRevision, emblem: importRevision },
     registryManagedDocumentFieldPreviousValues: {
       title: [source.document.title],
       description: [source.document.description],
       emblem: [source.document.emblem, 'https://i.imgur.com/VtBcvUz.jpeg', '']
     },
     registryManagedHouseProfileFields: profileFields,
-    registryManagedHouseProfileFieldRevisions: Object.fromEntries(profileFields.map(field => [field, sourceRevision])),
+    registryManagedHouseProfileFieldRevisions: Object.fromEntries(profileFields.map(field => [field, importRevision])),
     registryManagedExtensionFields: ['registry', 'sourceInventory', 'sourceNote'],
-    registryManagedExtensionFieldRevisions: { registry: sourceRevision, sourceInventory: sourceRevision, sourceNote: sourceRevision },
+    registryManagedExtensionFieldRevisions: { registry: importRevision, sourceInventory: importRevision, sourceNote: importRevision },
     registryManagedRecordFields: ['title', 'folderPath']
   }
 });

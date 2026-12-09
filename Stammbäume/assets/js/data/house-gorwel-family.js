@@ -3,6 +3,7 @@ import { createWorldPersonId } from '../domain/family-schema.js';
 import { createLlamreisHouseProfile } from './celtigerns-wacht-house-profiles.js';
 import { createFamilyPerson, createMarriage, createMarriedAwayBranch, createParentages } from './family-record-builders.js';
 import { HOUSE_GORWEL_PORTRAITS } from './house-gorwel-portraits.js';
+import { morfaenSpouseBirthFields } from './morfaen-spouse-birth-estimates.js';
 import { replaceSourceManagedFieldValues } from './source-family-field-upgrade.js';
 
 export const GORWEL_FAMILY_ID = 'gorwel-1';
@@ -15,7 +16,8 @@ export const GORWEL_PERSON_IDS = Object.freeze({
 });
 
 const importRevision = 1;
-const sourceRevision = 2;
+const namingRevision = 2;
+const sourceRevision = 3;
 const originalEmblem = 'blob:https://imgur.com/a92f265a-3043-40dd-817b-149e5a86018c';
 const originalGwyddnoPortrait = 'blob:https://imgur.com/ebe8a912-ed95-4a2e-bf6d-672947314e58';
 const { folderPath, folderIcons, ...houseProfile } = createLlamreisHouseProfile('knight', 'Morfaen', {
@@ -46,10 +48,15 @@ function sourcedPerson(id, { draftedGivenName, ...data }) {
   if (draftedGivenName) {
     person = replaceSourceManagedFieldValues(person, {
       name: `${draftedGivenName} Gorwel`, notes: 'Der Vorname ist eine redaktionelle Ergänzung aus dem Rheunwaith-Namensarchiv.'
-    }, sourceRevision);
+    }, namingRevision);
   } else if (person.familyRole === 'married' && person.name === '??') {
-    person = replaceSourceManagedFieldValues(person, { name: 'unbekannter Ehepartner' }, sourceRevision);
+    person = replaceSourceManagedFieldValues(person, { name: 'unbekannter Ehepartner' }, namingRevision);
   }
+  const corrections = {
+    ...morfaenSpouseBirthFields(person),
+    ...(person.familyRole === 'core' && !person.houseId ? { houseId: GORWEL_HOUSE_ID } : {})
+  };
+  if (Object.keys(corrections).length) person = replaceSourceManagedFieldValues(person, corrections, sourceRevision);
   return withSourcedPortrait(person);
 }
 

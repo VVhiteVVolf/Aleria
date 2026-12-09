@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "familyId": "gorwel-1",
-  "revision": 2,
-  "updatedAt": "2026-12-08T20:44:37.948Z",
+  "revision": 3,
+  "updatedAt": "2026-12-09T06:16:38.248Z",
   "family": {
     "schema": "aleria.family-tree",
     "schemaVersion": 1,
@@ -373,7 +373,7 @@
         "title": "",
         "sex": "male",
         "status": "alive",
-        "birth": "",
+        "birth": "um 1670",
         "death": "",
         "portrait": "",
         "portraitPlaceholder": "auto",
@@ -381,7 +381,7 @@
         "familyRole": "married",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
+        "notes": "Geburtsjahr redaktionell nach der Generation des Ehepartners geschätzt.",
         "extensions": {
           "registryManagedFieldPreviousValues": {
             "name": [
@@ -433,7 +433,7 @@
         "title": "",
         "sex": "male",
         "status": "alive",
-        "birth": "",
+        "birth": "um 1675",
         "death": "",
         "portrait": "",
         "portraitPlaceholder": "auto",
@@ -441,7 +441,7 @@
         "familyRole": "married",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
+        "notes": "Geburtsjahr redaktionell nach der Generation des Ehepartners geschätzt.",
         "extensions": {
           "registryManagedFieldPreviousValues": {
             "name": [
@@ -497,7 +497,7 @@
         "death": "",
         "portrait": "assets/images/portraits/haus-gorwel/person-8886a40f-v2.webp",
         "portraitPlaceholder": "auto",
-        "houseId": "",
+        "houseId": "house-gorwel-1",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
@@ -537,7 +537,7 @@
         "death": "",
         "portrait": "assets/images/portraits/haus-gorwel/person-8423c6e1-v1.jpg",
         "portraitPlaceholder": "auto",
-        "houseId": "",
+        "houseId": "house-gorwel-1",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
@@ -648,7 +648,7 @@
         "death": "",
         "portrait": "assets/images/portraits/haus-gorwel/person-98f34213-v1.webp",
         "portraitPlaceholder": "auto",
-        "houseId": "",
+        "houseId": "house-gorwel-1",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
@@ -768,7 +768,7 @@
         "death": "",
         "portrait": "assets/images/portraits/haus-gorwel/person-efb5450c-v1.webp",
         "portraitPlaceholder": "auto",
-        "houseId": "",
+        "houseId": "house-gorwel-1",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
@@ -804,7 +804,7 @@
         "title": "??",
         "sex": "male",
         "status": "alive",
-        "birth": "",
+        "birth": "um 1690",
         "death": "",
         "portrait": "",
         "portraitPlaceholder": "auto",
@@ -812,7 +812,7 @@
         "familyRole": "married",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
+        "notes": "Geburtsjahr redaktionell nach der Generation des Ehepartners geschätzt.",
         "extensions": {
           "registryManagedFieldPreviousValues": {
             "name": [
@@ -924,7 +924,7 @@
         "title": "",
         "sex": "male",
         "status": "alive",
-        "birth": "",
+        "birth": "um 1700",
         "death": "",
         "portrait": "",
         "portraitPlaceholder": "auto",
@@ -932,7 +932,7 @@
         "familyRole": "married",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
+        "notes": "Geburtsjahr redaktionell nach der Generation des Ehepartners geschätzt.",
         "extensions": {
           "registryManagedFieldPreviousValues": {
             "name": [
@@ -1014,7 +1014,7 @@
         "title": "",
         "sex": "male",
         "status": "alive",
-        "birth": "",
+        "birth": "um 1705",
         "death": "",
         "portrait": "",
         "portraitPlaceholder": "auto",
@@ -1022,7 +1022,7 @@
         "familyRole": "married",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
+        "notes": "Geburtsjahr redaktionell nach der Generation des Ehepartners geschätzt.",
         "extensions": {
           "registryManagedFieldPreviousValues": {
             "name": [
@@ -1119,7 +1119,7 @@
         "death": "",
         "portrait": "assets/images/portraits/haus-gorwel/person-6abf9bc3-v1.webp",
         "portraitPlaceholder": "auto",
-        "houseId": "",
+        "houseId": "house-gorwel-1",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
@@ -2163,35 +2163,40 @@
         "name": "Unbekanntes Haus",
         "motto": "",
         "emblem": "",
-        "status": "active"
+        "status": "active",
+        "extensions": {}
       },
       {
         "id": "house-unbekannt-person-6c558b4b",
         "name": "Unbekanntes Haus",
         "motto": "",
         "emblem": "",
-        "status": "active"
+        "status": "active",
+        "extensions": {}
       },
       {
         "id": "house-unbekannt-person-8886a40f",
         "name": "Unbekanntes Haus",
         "motto": "",
         "emblem": "",
-        "status": "active"
+        "status": "active",
+        "extensions": {}
       },
       {
         "id": "house-unbekannt-person-98f34213",
         "name": "Unbekanntes Haus",
         "motto": "",
         "emblem": "",
-        "status": "active"
+        "status": "active",
+        "extensions": {}
       },
       {
         "id": "house-unbekannt-person-efb5450c",
         "name": "Unbekanntes Haus",
         "motto": "",
         "emblem": "",
-        "status": "active"
+        "status": "active",
+        "extensions": {}
       }
     ],
     "cadetBranches": [
@@ -2376,7 +2381,7 @@
     },
     "extensions": {
       "blankFamily": false,
-      "sourceRevision": 2,
+      "sourceRevision": 3,
       "registryManagedEntitySourceRevision": 0,
       "sourceDocumentId": "gorwel-1",
       "registryManagedDocumentFields": [
@@ -2617,8 +2622,8 @@
         }
       },
       "registryUpgrade": {
-        "fromRevision": 0,
-        "toRevision": 2
+        "fromRevision": 2,
+        "toRevision": 3
       }
     }
   }

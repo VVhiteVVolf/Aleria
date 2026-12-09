@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "familyId": "tymestl",
-  "revision": 2,
-  "updatedAt": "2026-12-08T20:44:37.948Z",
+  "revision": 3,
+  "updatedAt": "2026-12-09T06:16:38.248Z",
   "family": {
     "schema": "aleria.family-tree",
     "schemaVersion": 1,
@@ -323,7 +323,7 @@
         "death": "",
         "portrait": "assets/images/portraits/haus-tymestl/person-dcd16510-v1.webp",
         "portraitPlaceholder": "auto",
-        "houseId": "",
+        "houseId": "house-tymestl",
         "familyRole": "core",
         "lineageRole": "mainline",
         "tags": [],
@@ -539,7 +539,7 @@
         "title": "",
         "sex": "male",
         "status": "alive",
-        "birth": "",
+        "birth": "um 1700",
         "death": "",
         "portrait": "",
         "portraitPlaceholder": "auto",
@@ -547,7 +547,7 @@
         "familyRole": "married",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
+        "notes": "Geburtsjahr redaktionell nach der Generation des Ehepartners geschätzt.",
         "extensions": {
           "registryManagedFieldPreviousValues": {
             "name": [
@@ -659,7 +659,7 @@
         "title": "",
         "sex": "male",
         "status": "alive",
-        "birth": "",
+        "birth": "um 1700",
         "death": "",
         "portrait": "",
         "portraitPlaceholder": "auto",
@@ -667,7 +667,7 @@
         "familyRole": "married",
         "lineageRole": "branch",
         "tags": [],
-        "notes": "",
+        "notes": "Geburtsjahr redaktionell nach der Generation des Ehepartners geschätzt.",
         "extensions": {
           "registryManagedFieldPreviousValues": {
             "name": [
@@ -773,7 +773,7 @@
         "death": "",
         "portrait": "assets/images/portraits/haus-tymestl/person-a0ba4c7d-v1.jpg",
         "portraitPlaceholder": "auto",
-        "houseId": "",
+        "houseId": "house-tymestl",
         "familyRole": "core",
         "lineageRole": "branch",
         "tags": [],
@@ -1686,7 +1686,7 @@
     "houses": [
       {
         "id": "house-tymestl",
-        "name": "Tymestl",
+        "name": "Haus Tymestl",
         "motto": "„Wir fürchten den Sturm nicht. Wir sind der Sturm.“",
         "emblem": "assets/images/houses/Llamreis Ankunft/Haus_Tymestl/tymestl-wappen-v1.png",
         "status": "active",
@@ -1709,14 +1709,16 @@
         "name": "Unbekanntes Haus",
         "motto": "",
         "emblem": "",
-        "status": "active"
+        "status": "active",
+        "extensions": {}
       },
       {
         "id": "house-unbekannt-person-17cb0c5d",
         "name": "Unbekanntes Haus",
         "motto": "",
         "emblem": "",
-        "status": "active"
+        "status": "active",
+        "extensions": {}
       }
     ],
     "cadetBranches": [
@@ -1874,7 +1876,7 @@
           "parentage-7e171c4d"
         ]
       },
-      "sourceRevision": 1,
+      "sourceRevision": 2,
       "registryManagedEntitySourceRevision": 0,
       "sourceInventory": "assets/data/family-sources/cenyr/tymestl.json",
       "sourceNote": "Der Stammbaum folgt der gleichlautenden ZIP-Quelle und ihrer veröffentlichten Revision 1. Für Rang, Sitz und Lehnsherrschaft gelten die ausgearbeitete Hausbeschreibung und der im Export belegte Ritterstand. Die 19 ergänzten Vornamen sind redaktionelle Entwürfe. Der undatierte Zeitsprung, das unbekannte Gründerpaar und die neun namenlosen Eheleute folgen der Stammbaumquelle.",
@@ -2065,8 +2067,8 @@
         }
       },
       "registryUpgrade": {
-        "fromRevision": 0,
-        "toRevision": 1
+        "fromRevision": 1,
+        "toRevision": 2
       }
     }
   }
