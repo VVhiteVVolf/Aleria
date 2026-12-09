@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "familyId": "gorwel-1",
-  "revision": 3,
-  "updatedAt": "2026-12-09T06:16:38.248Z",
+  "revision": 4,
+  "updatedAt": "2026-12-09T07:31:26.385Z",
   "family": {
     "schema": "aleria.family-tree",
     "schemaVersion": 1,
@@ -148,7 +148,7 @@
       {
         "id": "person-3d6dd3f6",
         "worldPersonId": "person--gorwel-1--person-3d6dd3f6",
-        "name": "Gwyddno",
+        "name": "Gwyddno Gorwel",
         "title": "Ritterherr",
         "sex": "male",
         "status": "alive",
@@ -529,7 +529,7 @@
       {
         "id": "person-8423c6e1",
         "worldPersonId": "person--gorwel-1--person-8423c6e1",
-        "name": "Tegid",
+        "name": "Tegid Gorwel",
         "title": "??",
         "sex": "unknown",
         "status": "alive",
@@ -1040,7 +1040,7 @@
       {
         "id": "person-8487aaa7",
         "worldPersonId": "person--gorwel-1--person-8487aaa7",
-        "name": "Elidyr",
+        "name": "Elidyr Gorwel",
         "title": "Ritter / Navigator Arians Schiff",
         "sex": "male",
         "status": "alive",
@@ -2381,7 +2381,7 @@
     },
     "extensions": {
       "blankFamily": false,
-      "sourceRevision": 3,
+      "sourceRevision": 4,
       "registryManagedEntitySourceRevision": 0,
       "sourceDocumentId": "gorwel-1",
       "registryManagedDocumentFields": [
@@ -2622,8 +2622,8 @@
         }
       },
       "registryUpgrade": {
-        "fromRevision": 2,
-        "toRevision": 3
+        "fromRevision": 3,
+        "toRevision": 4
       }
     }
   }

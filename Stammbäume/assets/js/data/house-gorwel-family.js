@@ -17,7 +17,13 @@ export const GORWEL_PERSON_IDS = Object.freeze({
 
 const importRevision = 1;
 const namingRevision = 2;
-const sourceRevision = 3;
+const birthAndHouseRevision = 3;
+const sourceRevision = 4;
+const fullNames = Object.freeze({
+  [GORWEL_PERSON_IDS.gwyddno]: 'Gwyddno Gorwel',
+  [GORWEL_PERSON_IDS.tegid]: 'Tegid Gorwel',
+  [GORWEL_PERSON_IDS.elidyr]: 'Elidyr Gorwel'
+});
 const originalEmblem = 'blob:https://imgur.com/a92f265a-3043-40dd-817b-149e5a86018c';
 const originalGwyddnoPortrait = 'blob:https://imgur.com/ebe8a912-ed95-4a2e-bf6d-672947314e58';
 const { folderPath, folderIcons, ...houseProfile } = createLlamreisHouseProfile('knight', 'Morfaen', {
@@ -56,7 +62,8 @@ function sourcedPerson(id, { draftedGivenName, ...data }) {
     ...morfaenSpouseBirthFields(person),
     ...(person.familyRole === 'core' && !person.houseId ? { houseId: GORWEL_HOUSE_ID } : {})
   };
-  if (Object.keys(corrections).length) person = replaceSourceManagedFieldValues(person, corrections, sourceRevision);
+  if (Object.keys(corrections).length) person = replaceSourceManagedFieldValues(person, corrections, birthAndHouseRevision);
+  if (fullNames[id]) person = replaceSourceManagedFieldValues(person, { name: fullNames[id] }, sourceRevision);
   return withSourcedPortrait(person);
 }
 
