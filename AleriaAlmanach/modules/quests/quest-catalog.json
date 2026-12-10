@@ -2411,6 +2411,183 @@
       "dataPath": "Cenyr/celtigerns-wacht/arthus-streben/rhosmere-bannkreis/data.json",
       "link": "karte.html?map=cenyr-celtigerns-wacht-arthus-streben-rhosmere-bannkreis",
       "rulingHouse": "Haus Gwefrydd"
+    },
+    {
+      "id": "roter-drache-erdgeschoss",
+      "title": "Zum Roten Drachen – Erdgeschoss",
+      "status": "active",
+      "type": "local",
+      "markerPresentation": "symbols",
+      "hierarchy": [
+        {
+          "level": "kingdom",
+          "slug": "cenyr",
+          "title": "Cenyr"
+        },
+        {
+          "level": "county",
+          "slug": "celtigerns-wacht",
+          "title": "Celtigerns Wacht"
+        },
+        {
+          "level": "barony",
+          "slug": "llamrais-ankunft",
+          "title": "Llamreis Ankunft"
+        },
+        {
+          "level": "lordship",
+          "slug": "herrschaft-der-gafyr",
+          "title": "Herrschaft der Gafyr"
+        },
+        {
+          "level": "region",
+          "slug": "morddwr-bannkreis",
+          "title": "Bannkreis Morddwr"
+        },
+        {
+          "level": "local",
+          "slug": "zum-roten-drachen",
+          "title": "Zum Roten Drachen"
+        },
+        {
+          "level": "floor",
+          "slug": "erdgeschoss",
+          "title": "Erdgeschoss"
+        }
+      ],
+      "interior": {
+        "id": "roter-drache",
+        "level": 0,
+        "label": "Erdgeschoss",
+        "siteTitle": "Zum Roten Drachen",
+        "parentHref": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne",
+        "schematic": true
+      },
+      "folder": "Innenplaene/roter-drache/erdgeschoss",
+      "config": "Innenplaene/roter-drache/erdgeschoss/template.config.js",
+      "images": {
+        "normal": "Innenplaene/roter-drache/erdgeschoss/Kartenbilder/grundriss.webp"
+      },
+      "dataPath": "Innenplaene/roter-drache/erdgeschoss/data.json",
+      "link": "karte.html?map=roter-drache-erdgeschoss"
+    },
+    {
+      "id": "roter-drache-gaesteetage",
+      "title": "Zum Roten Drachen – Gästeetage",
+      "status": "active",
+      "type": "local",
+      "markerPresentation": "symbols",
+      "hierarchy": [
+        {
+          "level": "kingdom",
+          "slug": "cenyr",
+          "title": "Cenyr"
+        },
+        {
+          "level": "county",
+          "slug": "celtigerns-wacht",
+          "title": "Celtigerns Wacht"
+        },
+        {
+          "level": "barony",
+          "slug": "llamrais-ankunft",
+          "title": "Llamreis Ankunft"
+        },
+        {
+          "level": "lordship",
+          "slug": "herrschaft-der-gafyr",
+          "title": "Herrschaft der Gafyr"
+        },
+        {
+          "level": "region",
+          "slug": "morddwr-bannkreis",
+          "title": "Bannkreis Morddwr"
+        },
+        {
+          "level": "local",
+          "slug": "zum-roten-drachen",
+          "title": "Zum Roten Drachen"
+        },
+        {
+          "level": "floor",
+          "slug": "gaesteetage",
+          "title": "Gästeetage"
+        }
+      ],
+      "interior": {
+        "id": "roter-drache",
+        "level": 1,
+        "label": "Gästeetage",
+        "siteTitle": "Zum Roten Drachen",
+        "parentHref": "/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne",
+        "schematic": true
+      },
+      "folder": "Innenplaene/roter-drache/gaesteetage",
+      "config": "Innenplaene/roter-drache/gaesteetage/template.config.js",
+      "images": {
+        "normal": "Innenplaene/roter-drache/gaesteetage/Kartenbilder/grundriss.webp"
+      },
+      "dataPath": "Innenplaene/roter-drache/gaesteetage/data.json",
+      "link": "karte.html?map=roter-drache-gaesteetage"
+    },
+    {
+      "id": "koenigliches-felsverlies-untergeschoss",
+      "title": "Königliches Felsverlies – Untergeschoss",
+      "status": "active",
+      "type": "local",
+      "markerPresentation": "symbols",
+      "hierarchy": [
+        {
+          "level": "kingdom",
+          "slug": "cenyr",
+          "title": "Cenyr"
+        },
+        {
+          "level": "county",
+          "slug": "vortigerns-ruh",
+          "title": "Vortigerns Ruh"
+        },
+        {
+          "level": "barony",
+          "slug": "tanwens-flamme",
+          "title": "Tanwens Flamme"
+        },
+        {
+          "level": "city",
+          "slug": "mathragon",
+          "title": "Mathragon"
+        },
+        {
+          "level": "local",
+          "slug": "castell-pendrag",
+          "title": "Castell Pendrag"
+        },
+        {
+          "level": "local",
+          "slug": "koenigliches-felsverlies",
+          "title": "Königliches Felsverlies"
+        },
+        {
+          "level": "floor",
+          "slug": "untergeschoss",
+          "title": "Untergeschoss"
+        }
+      ],
+      "interior": {
+        "id": "koenigliches-felsverlies",
+        "level": -1,
+        "label": "Untergeschoss",
+        "siteTitle": "Königliches Felsverlies",
+        "parentHref": "/AleriaAlmanach/AleriaAlmanach.html?entry=castell-pendrag-koeniglicher-bergfried",
+        "schematic": true
+      },
+      "folder": "Innenplaene/koenigliches-felsverlies/untergeschoss",
+      "config": "Innenplaene/koenigliches-felsverlies/untergeschoss/template.config.js",
+      "images": {
+        "normal": "Innenplaene/koenigliches-felsverlies/untergeschoss/Kartenbilder/grundriss.webp"
+      },
+      "dataPath": "Innenplaene/koenigliches-felsverlies/untergeschoss/data.json",
+      "link": "karte.html?map=koenigliches-felsverlies-untergeschoss"
     }
   ],
   "modules": [
