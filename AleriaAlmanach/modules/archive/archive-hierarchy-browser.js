@@ -200,6 +200,7 @@ function renderArchiveHierarchyContentHeading(node, model) {
   const stats = getArchiveHierarchyNodeStats(node);
   const section = getArchiveHierarchySection(node, model.tab);
   const preview = sanitizeImageSrc(node.section?.previewImage || '');
+  const placeHref = section.placeHref ? sanitizeHref(section.placeHref) : '';
   const icon = !node.path.length
     ? getArchiveDashboardTabIcon(model.tab, section.iconUrl)
     : typeof AleriaArchiveSectionIcons !== 'undefined'
@@ -213,6 +214,7 @@ function renderArchiveHierarchyContentHeading(node, model) {
       <div>
         <h2>${escapeHtml(node.label)}</h2>
         ${description ? `<p>${escapeHtml(description)}</p>` : ''}
+        ${placeHref ? `<a class="archive-hierarchy-place-link" href="${placeHref}">Ortsseite öffnen</a>` : ''}
         <small>${stats.moduleCount} ${stats.moduleCount === 1 ? 'Modul' : 'Module'} · ${stats.pageCount} ${stats.pageCount === 1 ? 'Seite' : 'Seiten'}</small>
       </div>
     </header>

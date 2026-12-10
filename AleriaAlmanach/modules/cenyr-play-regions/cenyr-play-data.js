@@ -91,10 +91,46 @@
     "path": [
       "Cenyr",
       "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Herrschaft der Wyrm"
+    ],
+    "icon": "../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Wyrm/assets/herrschaftsbanner.png",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Herrschaft der Gafyr"
+    ],
+    "icon": "../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Gafyr/assets/herrschaftsbanner.png",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Herrschaft der Saethwyr"
+    ],
+    "icon": "../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Saethwyr/assets/herrschaftsbanner.png",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
       "Gwendolyns Ufer",
       "Bannkreis Abergwint"
     ],
-    "icon": "../Stammbäume/assets/images/regions/abergwint.png",
+    "icon": "./assets/cenyr-play-regions/territory-icons/abergwint-banner-v1.webp",
     "description": ""
   },
   {
@@ -120,7 +156,7 @@
       "Artus Streben",
       "Bannkreis Rhosmere"
     ],
-    "icon": "../Stammbäume/assets/images/regions/rhosmere.png",
+    "icon": "./assets/cenyr-play-regions/territory-icons/rhosmere-banner-v1.webp",
     "description": ""
   },
   {
@@ -146,7 +182,7 @@
       "Rhonwens Tränen",
       "Bannkreis Castellbryn"
     ],
-    "icon": "../Stammbäume/assets/images/regions/castellbryn.png",
+    "icon": "./assets/cenyr-play-regions/territory-icons/castellbryn-banner-v1.webp",
     "description": ""
   },
   {
@@ -224,7 +260,7 @@
       "Gwendolyns Ufer",
       "Bannkreis Treathgorn"
     ],
-    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Gwendolyns Ufer/Treathgorn.png",
+    "icon": "./assets/cenyr-play-regions/territory-icons/treathgorn-banner-v1.webp",
     "description": ""
   },
   {
@@ -249,7 +285,7 @@
       "Gwendolyns Ufer",
       "Bannkreis Garwfaen"
     ],
-    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Gwendolyns Ufer/Garwfaen.png",
+    "icon": "./assets/cenyr-play-regions/territory-icons/garwfaen-banner-v1.webp",
     "description": ""
   },
   {
@@ -274,7 +310,7 @@
       "Gwendolyns Ufer",
       "Bannkreis Llysbryn"
     ],
-    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Gwendolyns Ufer/Lysbryn.png",
+    "icon": "./assets/cenyr-play-regions/territory-icons/llysbryn-banner-v1.webp",
     "description": ""
   },
   {
@@ -299,7 +335,7 @@
       "Gwendolyns Ufer",
       "Bannkreis Morcarryn"
     ],
-    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Gwendolyns Ufer/Morcarryn.png",
+    "icon": "./assets/cenyr-play-regions/territory-icons/morcarryn-banner-v1.webp",
     "description": ""
   },
   {
@@ -324,7 +360,7 @@
       "Gwendolyns Ufer",
       "Bannkreis Traethfael"
     ],
-    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Gwendolyns Ufer/Treathfael.png",
+    "icon": "./assets/cenyr-play-regions/territory-icons/traethfael-banner-v1.webp",
     "description": ""
   },
   {
@@ -349,7 +385,7 @@
       "Gwendolyns Ufer",
       "Bannkreis Glasdraeth"
     ],
-    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Gwendolyns Ufer/Glasdraith.png",
+    "icon": "./assets/cenyr-play-regions/territory-icons/glasdraeth-banner-v1.webp",
     "description": ""
   },
   {
@@ -374,7 +410,7 @@
       "Gwendolyns Ufer",
       "Bannkreis Mwyncarw"
     ],
-    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Gwendolyns Ufer/Mwyncarw.png",
+    "icon": "./assets/cenyr-play-regions/territory-icons/mwyncarw-banner-v1.webp",
     "description": ""
   },
   {
@@ -399,7 +435,7 @@
       "Gwendolyns Ufer",
       "Bannkreis Carregmawr"
     ],
-    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Gwendolyns Ufer/Carregmawr.png",
+    "icon": "./assets/cenyr-play-regions/territory-icons/carregmawr-banner-v1.webp",
     "description": ""
   },
   {
@@ -424,7 +460,7 @@
       "Gwendolyns Ufer",
       "Bannkreis Craithfael"
     ],
-    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Gwendolyns Ufer/Craithfael.png",
+    "icon": "./assets/cenyr-play-regions/territory-icons/craithfael-banner-v1.webp",
     "description": ""
   },
   {
@@ -439,6 +475,1459 @@
     ],
     "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Gwendolyns Ufer/Craithfael.png",
     "description": "Bergbausiedlung im Osten der Baronie."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Gwendolyns Ufer",
+      "Bannkreis Castell Rhewglyn"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/castell-rhewglyn-banner-v1.webp",
+    "description": "Höfe und Orte im Umland von Castell Rhewglyn."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Gwendolyns Ufer",
+      "Bannkreis Castell Rhewglyn",
+      "Castell Rhewglyn"
+    ],
+    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Gwendolyns Ufer/Castell Rhewglyn.png",
+    "description": "Grenzburg am Fluss zur Sonnenküste. Sie sichert die Übergänge und überwacht den Flussverkehr."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Gwendolyns Ufer",
+      "Bannkreis Côr Mynyddfaen"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/cor-mynyddfaen-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Gwendolyns Ufer",
+      "Bannkreis Côr Mynyddfaen",
+      "Côr Mynyddfaen"
+    ],
+    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Gwendolyns Ufer/Côr Mynyddfaen.png",
+    "description": "Kirchsiedlung mit einem Nimue geweihten Kloster. Seeleute und Entdecker suchen hier den Segen für ihre Fahrt."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Gwendolyns Ufer",
+      "Bannkreis Tŵr Morlan"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/twr-morlan-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Gwendolyns Ufer",
+      "Bannkreis Tŵr Morlan",
+      "Tŵr Morlan"
+    ],
+    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Gwendolyns Ufer/Twr Morlan.png",
+    "description": "Befestigte Leuchtturmsiedlung. Das Feuer weist Schiffen den Weg, während der Wachposten die umliegende Küste sichert."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Bannkreis Lynthor"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/lynthor-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Bannkreis Lynthor",
+      "Lynthor"
+    ],
+    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Lynthor.png",
+    "description": "Hügelstadt nahe Gwynthor mit einer Universität und einer Bardenakademie."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Bannkreis Tŵr Rhewgorn"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/twr-rhewgorn-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Bannkreis Tŵr Rhewgorn",
+      "Tŵr Rhewgorn"
+    ],
+    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Tŵr Rhewgorn.png",
+    "description": "Standort eines Wachturms am Zugang zum Gebirge."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Bannkreis Tŵr Gwyntstorm"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/twr-gwyntstorm-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Bannkreis Tŵr Gwyntstorm",
+      "Tŵr Gwyntstorm"
+    ],
+    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Tŵr Gwyntstorm.png",
+    "description": "Turmsiedlung an einem gräflichen Gebirgsposten, der die Ebene und die umliegenden Siedlungen überwacht.",
+    "placeHref": "../Orte/grossstadt.html?ort=twr-gwyntstorm",
+    "previousPath": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Tŵr Gwyntstorm"
+    ]
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Bannkreis Côr Ffynnonfaen"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/cor-ffynnonfaen-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Bannkreis Côr Ffynnonfaen",
+      "Côr Ffynnonfaen"
+    ],
+    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Côr Ffynnonfaen.png",
+    "description": "Kirchsiedlung um ein Eldryn geweihtes Kloster. Pilger suchen dort den Rat seiner Orakelpriester."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Bannkreis Côr Cwmfaen"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/cor-cwmfaen-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Bannkreis Côr Cwmfaen",
+      "Côr Cwmfaen"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/cor-cwmfaen-wappen-v1.webp",
+    "description": "Klostersiedlung auf einer Felsterrasse am Bergweg. Sie ist für ihren Kräuteranbau bekannt und bietet Reisenden Rast.",
+    "placeHref": "../Orte/grossstadt.html?ort=cor-cwmfaen"
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Bannkreis Tŵr Craigffordd"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/twr-craigffordd-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Bannkreis Tŵr Craigffordd",
+      "Tŵr Craigffordd"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/twr-craigffordd-wappen-v1.webp",
+    "description": "Turmsiedlung an der südlichen Engstelle des Bergwegs. Die Wache warnt Reisende vor Steinschlag und Wetterumschwüngen.",
+    "placeHref": "../Orte/grossstadt.html?ort=twr-craigffordd"
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Bannkreis Mwynfaen"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/mwynfaen-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Bannkreis Mwynfaen",
+      "Mwynfaen"
+    ],
+    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Mwynfaen.png",
+    "description": "Bergbausiedlung bei Nyth-Conraich unter direkter gräflicher Verwaltung."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Bannkreis Carregdrag"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/carregdrag-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Bannkreis Carregdrag",
+      "Carregdrag"
+    ],
+    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Carregdrag.png",
+    "description": "Gräfliche Bergbausiedlung mit Stollen für Edelmetalle und andere Erze."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Bannkreis Tân Maelfa"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/tan-maelfa-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Bannkreis Tân Maelfa",
+      "Tân Maelfa"
+    ],
+    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Tan Maelfa.png",
+    "description": "Küstendorf am Leuchtturm der Abendschilde des Ordens der Lilie. Es versorgt den Außenposten und seine Schiffe."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Herrschaft der Wyrm",
+      "Bannkreis Llysfaen"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/llysfaen-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Herrschaft der Wyrm",
+      "Bannkreis Llysfaen",
+      "Llysfaen"
+    ],
+    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Llysfaen.png",
+    "description": "Bauernsiedlung mit Pferde- und Viehzucht sowie Anbau von Futterpflanzen."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Herrschaft der Wyrm",
+      "Bannkreis Bronhir"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/bronhir-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Herrschaft der Wyrm",
+      "Bannkreis Bronhir",
+      "Bronhir"
+    ],
+    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Bronhir.png",
+    "description": "Bauernsiedlung, deren Äcker im kühlen Klima besonders für den Kartoffelanbau geeignet sind."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Herrschaft der Wyrm",
+      "Bannkreis Mwyncreig"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/mwyncreig-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Herrschaft der Wyrm",
+      "Bannkreis Mwyncreig",
+      "Mwyncreig"
+    ],
+    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Mwyncreig.png",
+    "description": "Handwerkssiedlung zwischen Wald und Gebirge. Holzverarbeitung und Steinabbau prägen die Arbeit vor Ort."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Herrschaft der Wyrm",
+      "Bannkreis Craithglyn"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/craithglyn-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Herrschaft der Wyrm",
+      "Bannkreis Craithglyn",
+      "Craithglyn"
+    ],
+    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Craithglyn.png",
+    "description": "Bergbausiedlung am Gebirgsfuß mit Edelmetall- und Erzabbau."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Herrschaft der Wyrm",
+      "Bannkreis Tŵr Brynmawr"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/twr-brynmawr-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Herrschaft der Wyrm",
+      "Bannkreis Tŵr Brynmawr",
+      "Tŵr Brynmawr"
+    ],
+    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Brynmawr.png",
+    "description": "Turmsiedlung am ehemaligen Wachposten der Wyrm. Eine kleine Garnison und Arbeiter begleiten den Wiederaufbau.",
+    "placeHref": "../Orte/grossstadt.html?ort=twr-brynmawr",
+    "previousPath": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Herrschaft der Wyrm",
+      "Tŵr Brynmawr"
+    ]
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Herrschaft der Gafyr",
+      "Bannkreis Bronfelen"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/bronfelen-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Herrschaft der Gafyr",
+      "Bannkreis Bronfelen",
+      "Bronfelen"
+    ],
+    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Bronfelen.png",
+    "description": "Bauernsiedlung, die die nördlichen Grenzorte mit Erzeugnissen aus Viehhaltung und Ackerbau versorgt."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Herrschaft der Gafyr",
+      "Bannkreis Gwaulwyn"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/gwaulwyn-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Herrschaft der Gafyr",
+      "Bannkreis Gwaulwyn",
+      "Gwaulwyn"
+    ],
+    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Gwaulwyn.png",
+    "description": "Siedlung mit Ziegenhaltung und Molkereien, die den Ziegenkäse der Gafyr herstellen."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Herrschaft der Gafyr",
+      "Bannkreis Morddwr"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/morddwr-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Herrschaft der Gafyr",
+      "Bannkreis Morddwr",
+      "Morddwr"
+    ],
+    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Morddwr.png",
+    "description": "Fischersiedlung an der Nordküste mit Fang und Verarbeitung von Meeresfrüchten."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Herrschaft der Gafyr",
+      "Bannkreis Mwyncairn"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/mwyncairn-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Herrschaft der Gafyr",
+      "Bannkreis Mwyncairn",
+      "Mwyncairn"
+    ],
+    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Mwyncairn.png",
+    "description": "Bergbau- und Holzsiedlung mit Schmieden für Waffen und Rüstungen."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Herrschaft der Gafyr",
+      "Bannkreis Carregfael"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/carregfael-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Herrschaft der Gafyr",
+      "Bannkreis Carregfael",
+      "Carregfael"
+    ],
+    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Carregfael.png",
+    "description": "Bergbausiedlung an bewaldeten Hängen mit Erzabbau und Holzgewinnung."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Herrschaft der Saethwyr",
+      "Bannkreis Llysfael"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/llysfael-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Herrschaft der Saethwyr",
+      "Bannkreis Llysfael",
+      "Llysfael"
+    ],
+    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Llysfael.png",
+    "description": "Bauernsiedlung mit Flachsanbau für Segel und Tauwerk."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Herrschaft der Saethwyr",
+      "Bannkreis Morfaen"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/morfaen-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Herrschaft der Saethwyr",
+      "Bannkreis Morfaen",
+      "Morfaen"
+    ],
+    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Morfaen.png",
+    "description": "Hafensiedlung an einer geschützten Bucht. Seehandel, Fischfang und Schiffbau greifen hier ineinander."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Herrschaft der Saethwyr",
+      "Bannkreis Glastraeth"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/glastraeth-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Herrschaft der Saethwyr",
+      "Bannkreis Glastraeth",
+      "Glastraeth"
+    ],
+    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Glastraeth.png",
+    "description": "Hafensiedlung mit Werften und Werkstätten für Segel, Tauwerk und Schiffsausrüstung."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Herrschaft der Saethwyr",
+      "Bannkreis Craithllyn"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/craithllyn-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Herrschaft der Saethwyr",
+      "Bannkreis Craithllyn",
+      "Craithllyn"
+    ],
+    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Craithllyn.png",
+    "description": "Bergsiedlung mit Erzabbau, Köhlerei und Holzgewinnung."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Herrschaft der Saethwyr",
+      "Bannkreis Caer Gwaunhir"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/caer-gwaunhir-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Herrschaft der Saethwyr",
+      "Bannkreis Caer Gwaunhir",
+      "Caer Gwaunhir"
+    ],
+    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Tŵr Gwaunhir.png",
+    "description": "Burgsiedlung mit einer befestigten Inselanlage der Saethwyr."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Artus Streben",
+      "Bannkreis Tŵr Coedlorn"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/twr-coedlorn-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Artus Streben",
+      "Bannkreis Tŵr Coedlorn",
+      "Tŵr Coedlorn"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/twr-coedlorn-wappen-v1.webp",
+    "description": "Turmsiedlung am Wachturm auf einem Hügel an der Grenze zu Llamreis Ankunft.",
+    "placeHref": "../Orte/grossstadt.html?ort=twr-coedlorn",
+    "previousPath": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Artus Streben",
+      "Tŵr Coedlorn"
+    ]
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Artus Streben",
+      "Bannkreis Llyswynfa"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/llyswynfa-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Artus Streben",
+      "Bannkreis Llyswynfa",
+      "Llyswynfa"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/llyswynfa-wappen-v1.webp",
+    "description": "Bauernsiedlung mit Anbau von Nahrungs- und Futterpflanzen."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Artus Streben",
+      "Bannkreis Gwaulhir"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/gwaulhir-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Artus Streben",
+      "Bannkreis Gwaulhir",
+      "Gwaulhir"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/gwaulhir-wappen-v1.webp",
+    "description": "Bauernsiedlung, die Pferde, Maultiere, Esel und Ochsen züchtet."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Artus Streben",
+      "Bannkreis Ffyncairglyn"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/ffyncairglyn-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Artus Streben",
+      "Bannkreis Ffyncairglyn",
+      "Ffyncairglyn"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/ffyncairglyn-wappen-v1.webp",
+    "description": "Waldsiedlung, die für Kräutersammlung und Heilpflanzen bekannt ist."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Artus Streben",
+      "Bannkreis Braichwaun"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/braichwaun-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Artus Streben",
+      "Bannkreis Braichwaun",
+      "Braichwaun"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/braichwaun-wappen-v1.webp",
+    "description": "Waldsiedlung mit Harzgewinnung und Pechherstellung."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Artus Streben",
+      "Bannkreis Ffynnonbrynn"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/ffynnonbrynn-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Artus Streben",
+      "Bannkreis Ffynnonbrynn",
+      "Ffynnonbrynn"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/ffynnonbrynn-wappen-v1.webp",
+    "description": "Waldsiedlung mit Jagd und Fellhandel."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Artus Streben",
+      "Bannkreis Caorthdar"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/caorthdar-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Artus Streben",
+      "Bannkreis Caorthdar",
+      "Caorthdar"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/caorthdar-wappen-v1.webp",
+    "description": "Waldsiedlung, in der Holz geschlagen und zu Holzkohle verarbeitet wird."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Artus Streben",
+      "Bannkreis Côr Bronwen"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/cor-bronwen-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Artus Streben",
+      "Bannkreis Côr Bronwen",
+      "Côr Bronwen"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/cor-bronwen-wappen-v1.webp",
+    "description": "Befestigte Siedlung um das Waldkloster der Aelrith."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Artus Streben",
+      "Bannkreis Côr Glasfaen"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/cor-glasfaen-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Artus Streben",
+      "Bannkreis Côr Glasfaen",
+      "Côr Glasfaen"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/cor-glasfaen-wappen-v1.webp",
+    "description": "Befestigte Siedlung um das Waldkloster der Sylvanaeth."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Artus Streben",
+      "Bannkreis Nantaur"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/nantaur-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Artus Streben",
+      "Bannkreis Nantaur",
+      "Nantaur"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/nantaur-wappen-v1.webp",
+    "description": "Bergbausiedlung der Baronie Artus Streben."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Artus Streben",
+      "Bannkreis Rhuddor"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/rhuddor-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Artus Streben",
+      "Bannkreis Rhuddor",
+      "Rhuddor"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/rhuddor-wappen-v1.webp",
+    "description": "Bergbausiedlung der Baronie Artus Streben."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Artus Streben",
+      "Bannkreis Caer Rhoswen"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/castell-rhoswen-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Artus Streben",
+      "Bannkreis Caer Rhoswen",
+      "Caer Rhoswen"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/castell-rhoswen-wappen-v1.webp",
+    "description": "Burg und Hauptort des Bannkreises Caer Rhoswen in der Baronie Artus Streben.",
+    "placeHref": "../Orte/grossstadt.html?ort=castell-rhoswen",
+    "previousPath": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Artus Streben",
+      "Castell Rhoswen"
+    ]
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Artus Streben",
+      "Bannkreis Broncelyn"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/broncelyn-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Artus Streben",
+      "Bannkreis Broncelyn",
+      "Broncelyn"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/broncelyn-wappen-v1.webp",
+    "description": "Von der Gilde Rhosmeres Rösser gepachtete Siedlung und ihr Hauptstandort für die Pferdezucht."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Rhonwens Tränen",
+      "Bannkreis Tân Gwaelon"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/tan-gwaelon-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Rhonwens Tränen",
+      "Bannkreis Tân Gwaelon",
+      "Tân Gwaelon"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/tan-gwaelon-wappen-v1.webp",
+    "description": "Hafensiedlung mit einem Leuchtturm an der Südküste der größten Insel."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Rhonwens Tränen",
+      "Bannkreis Morfael"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/morfael-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Rhonwens Tränen",
+      "Bannkreis Morfael",
+      "Morfael"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/morfael-wappen-v1.webp",
+    "description": "Fischersiedlung im Hinterland von Castellbryn."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Rhonwens Tränen",
+      "Bannkreis Traethgwen"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/traethgwen-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Rhonwens Tränen",
+      "Bannkreis Traethgwen",
+      "Traethgwen"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/traethgwen-wappen-v1.webp",
+    "description": "Küstensiedlung mit Seehandel und Fischerei."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Rhonwens Tränen",
+      "Bannkreis Glasfryn"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/glasfryn-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Rhonwens Tränen",
+      "Bannkreis Glasfryn",
+      "Glasfryn"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/glasfryn-wappen-v1.webp",
+    "description": "Küstensiedlung mit Fischerei und Perlentauchern."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Rhonwens Tränen",
+      "Bannkreis Côr Llynfael"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/cor-llynfael-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Rhonwens Tränen",
+      "Bannkreis Côr Llynfael",
+      "Côr Llynfael"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/cor-llynfael-wappen-v1.webp",
+    "description": "Befestigte Siedlung um ein Templerkloster mit Gefängnis."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Rhonwens Tränen",
+      "Bannkreis Côr Erynddwyn"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/cor-erynddwyn-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Rhonwens Tränen",
+      "Bannkreis Côr Erynddwyn",
+      "Côr Erynddwyn"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/cor-erynddwyn-wappen-v1.webp",
+    "description": "Befestigte Siedlung um ein Orinorkloster mit Buchdruck und Holzhandwerk."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Rhonwens Tränen",
+      "Bannkreis Ffynnoncoed"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/ffynnoncoed-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Rhonwens Tränen",
+      "Bannkreis Ffynnoncoed",
+      "Ffynnoncoed"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/ffynnoncoed-wappen-v1.webp",
+    "description": "Waldsiedlung auf der größten Insel mit Holzgewinnung und Holzverarbeitung."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Rhonwens Tränen",
+      "Bannkreis Talheli"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/talheli-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Rhonwens Tränen",
+      "Bannkreis Talheli",
+      "Talheli"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/talheli-wappen-v1.webp",
+    "description": "Hafensiedlung der Inselherrschaft Rhonwens Tränen."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Rhonwens Tränen",
+      "Bannkreis Tŵr Bryncarw"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/twr-bryncarw-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Rhonwens Tränen",
+      "Bannkreis Tŵr Bryncarw",
+      "Tŵr Bryncarw"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/twr-bryncarw-wappen-v1.webp",
+    "description": "Turmsiedlung an der Ruine eines Wachturms.",
+    "placeHref": "../Orte/grossstadt.html?ort=twr-bryncarw",
+    "previousPath": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Rhonwens Tränen",
+      "Tŵr Bryncarw"
+    ]
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Rhonwens Tränen",
+      "Bannkreis Caer Creigfryn"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/caer-creigfryn-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Rhonwens Tränen",
+      "Bannkreis Caer Creigfryn",
+      "Caer Creigfryn"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/caer-creigfryn-wappen-v1.webp",
+    "description": "Inselburg und Hauptort des Bannkreises Caer Creigfryn. Haus Merek erhielt die Burg zu Lehen.",
+    "placeHref": "../Orte/grossstadt.html?ort=twr-creigfryn",
+    "previousPath": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Rhonwens Tränen",
+      "Caer Creigfryn"
+    ]
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Rhonwens Tränen",
+      "Bannkreis Tŵr Gwaunfaen"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/twr-gwaunfaen-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Rhonwens Tränen",
+      "Bannkreis Tŵr Gwaunfaen",
+      "Tŵr Gwaunfaen"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/twr-gwaunfaen-wappen-v1.webp",
+    "description": "Turmsiedlung an der Ruine eines Leuchtturms.",
+    "placeHref": "../Orte/grossstadt.html?ort=twr-gwaunfaen",
+    "previousPath": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Rhonwens Tränen",
+      "Tŵr Gwaunfaen"
+    ]
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Rhonwens Tränen",
+      "Bannkreis Tŵr Caerlan"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/twr-caerlan-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Rhonwens Tränen",
+      "Bannkreis Tŵr Caerlan",
+      "Tŵr Caerlan"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/twr-caerlan-wappen-v1.webp",
+    "description": "Turmsiedlung der Inselherrschaft Rhonwens Tränen.",
+    "placeHref": "../Orte/grossstadt.html?ort=twr-caerlan",
+    "previousPath": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Rhonwens Tränen",
+      "Tŵr Caerlan"
+    ]
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Rhonwens Tränen",
+      "Bannkreis Tŵr Tidemor"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/twr-tidemor-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Rhonwens Tränen",
+      "Bannkreis Tŵr Tidemor",
+      "Tŵr Tidemor"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/twr-tidemor-wappen-v1.webp",
+    "description": "Turmsiedlung der Inselherrschaft Rhonwens Tränen.",
+    "placeHref": "../Orte/grossstadt.html?ort=twr-tidemor",
+    "previousPath": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Rhonwens Tränen",
+      "Tŵr Tidemor"
+    ]
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Rhonwens Tränen",
+      "Bannkreis Tŵr Draethmor"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/twr-draethmor-banner-v1.webp",
+    "description": ""
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Rhonwens Tränen",
+      "Bannkreis Tŵr Draethmor",
+      "Tŵr Draethmor"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/twr-draethmor-wappen-v1.webp",
+    "description": "Turmsiedlung an einer Wachturmruine auf einer kleinen Insel.",
+    "placeHref": "../Orte/grossstadt.html?ort=twr-dreathmor",
+    "previousPath": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Rhonwens Tränen",
+      "Tŵr Draethmor"
+    ]
   },
   {
     "sectionOnly": true,
@@ -6459,6 +7948,8 @@
       SECTIONS.push(section);
     }
     if (module.previewImage) section.previewImage = module.previewImage;
+    if (module.placeHref) section.placeHref = module.placeHref;
+    if (module.previousPath) section.previousPath = module.previousPath;
     if (module.sectionOnly) continue;
     if (previous === section) continue;
     if (previous) previous.entries = previous.entries.filter(candidate => candidate.id !== entryId);

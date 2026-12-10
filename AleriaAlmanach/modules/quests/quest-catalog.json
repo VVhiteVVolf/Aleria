@@ -2133,14 +2133,14 @@
       ],
       "folder": "Cenyr/celtigerns-wacht/llamrais-ankunft/herrschaft-der-wyrm/llysfaen-bannkreis",
       "images": {
-        "normal": "Cenyr/celtigerns-wacht/llamrais-ankunft/herrschaft-der-wyrm/llysfaen-bannkreis/Kartenbilder/LlysfaenBannkreisNormal.webp",
-        "pins": "Cenyr/celtigerns-wacht/llamrais-ankunft/herrschaft-der-wyrm/llysfaen-bannkreis/Kartenbilder/LlysfaenBannkreisMarker.webp"
+        "normal": "Cenyr/celtigerns-wacht/llamrais-ankunft/herrschaft-der-wyrm/llysfaen-bannkreis/Kartenbilder/LlysfaenBannkreisNormal-v2.webp"
       },
       "layerNames": {
         "normal": "Normal",
         "regions": "Regionen",
         "pins": "Markierungen"
       },
+      "markerPresentation": "symbols",
       "dataPath": "Cenyr/celtigerns-wacht/llamrais-ankunft/herrschaft-der-wyrm/llysfaen-bannkreis/data.json",
       "link": "karte.html?map=cenyr-celtigerns-wacht-llamrais-ankunft-wyrm-llysfaen-bannkreis",
       "rulingHouse": "Haus Wyrm"
@@ -2795,10 +2795,6 @@
       "title": "Die fünf Interessenbünde"
     },
     {
-      "id": "gestuet-caerthwyn",
-      "title": "Gestüt Caerthwyn"
-    },
-    {
       "id": "gwynthor-zuberhaus-reine-ratte",
       "title": "Die Reine Ratte"
     },
@@ -3097,6 +3093,10 @@
     {
       "id": "uathneachs-heim-innen",
       "title": "Im Inneren der Hütte"
+    },
+    {
+      "id": "gestuet-caerthwyn",
+      "title": "Gestüt Caerthwyn"
     },
     {
       "id": "castell-draig-wohnfluegel-grafen",
@@ -5425,76 +5425,6 @@
       "moduleId": "gwynthor-klingende-muenze-interessenbuende"
     },
     {
-      "id": "gestuet-caerthwyn",
-      "title": "Gestüt Caerthwyn",
-      "moduleId": "gestuet-caerthwyn"
-    },
-    {
-      "id": "gestuet-caerthwyn::page:ueberblick",
-      "title": "Gestüt Caerthwyn · Hofübersicht",
-      "moduleId": "gestuet-caerthwyn"
-    },
-    {
-      "id": "gestuet-caerthwyn::page:geschichte-lehen",
-      "title": "Gestüt Caerthwyn · Geschichte & Lehen",
-      "moduleId": "gestuet-caerthwyn"
-    },
-    {
-      "id": "gestuet-caerthwyn::page:hofalltag",
-      "title": "Gestüt Caerthwyn · Hof und Alltag",
-      "moduleId": "gestuet-caerthwyn"
-    },
-    {
-      "id": "gestuet-caerthwyn::page:personal",
-      "title": "Gestüt Caerthwyn · Personal",
-      "moduleId": "gestuet-caerthwyn"
-    },
-    {
-      "id": "gestuet-caerthwyn::page:stammbaum",
-      "title": "Gestüt Caerthwyn · Familie Caerthwyn",
-      "moduleId": "gestuet-caerthwyn"
-    },
-    {
-      "id": "gestuet-caerthwyn::page:zucht-angebot",
-      "title": "Gestüt Caerthwyn · Zucht & Angebot",
-      "moduleId": "gestuet-caerthwyn"
-    },
-    {
-      "id": "gestuet-caerthwyn::session:tor",
-      "title": "Gestüt Caerthwyn · Hoftor und Wachhaus",
-      "moduleId": "gestuet-caerthwyn"
-    },
-    {
-      "id": "gestuet-caerthwyn::session:hauptstall",
-      "title": "Gestüt Caerthwyn · Hauptstall",
-      "moduleId": "gestuet-caerthwyn"
-    },
-    {
-      "id": "gestuet-caerthwyn::session:pflegestall",
-      "title": "Gestüt Caerthwyn · Pflegestall",
-      "moduleId": "gestuet-caerthwyn"
-    },
-    {
-      "id": "gestuet-caerthwyn::session:koppel",
-      "title": "Gestüt Caerthwyn · Koppel und Weiden",
-      "moduleId": "gestuet-caerthwyn"
-    },
-    {
-      "id": "gestuet-caerthwyn::session:gasthaus",
-      "title": "Gestüt Caerthwyn · Gasthaus",
-      "moduleId": "gestuet-caerthwyn"
-    },
-    {
-      "id": "gestuet-caerthwyn::session:beschlag",
-      "title": "Gestüt Caerthwyn · Beschlagplatz und Schuppen",
-      "moduleId": "gestuet-caerthwyn"
-    },
-    {
-      "id": "gestuet-caerthwyn::session:kapelle",
-      "title": "Gestüt Caerthwyn · Kapelle und Arbeiterhäuser",
-      "moduleId": "gestuet-caerthwyn"
-    },
-    {
       "id": "gwynthor-zuberhaus-reine-ratte",
       "title": "Die Reine Ratte",
       "moduleId": "gwynthor-zuberhaus-reine-ratte"
@@ -6963,6 +6893,76 @@
       "id": "uathneachs-heim-innen::session:schreibstube",
       "title": "Im Inneren der Hütte · Schreibstube",
       "moduleId": "uathneachs-heim-innen"
+    },
+    {
+      "id": "gestuet-caerthwyn",
+      "title": "Gestüt Caerthwyn",
+      "moduleId": "gestuet-caerthwyn"
+    },
+    {
+      "id": "gestuet-caerthwyn::page:ueberblick",
+      "title": "Gestüt Caerthwyn · Hofübersicht",
+      "moduleId": "gestuet-caerthwyn"
+    },
+    {
+      "id": "gestuet-caerthwyn::page:geschichte-lehen",
+      "title": "Gestüt Caerthwyn · Geschichte & Lehen",
+      "moduleId": "gestuet-caerthwyn"
+    },
+    {
+      "id": "gestuet-caerthwyn::page:hofalltag",
+      "title": "Gestüt Caerthwyn · Hof und Alltag",
+      "moduleId": "gestuet-caerthwyn"
+    },
+    {
+      "id": "gestuet-caerthwyn::page:personal",
+      "title": "Gestüt Caerthwyn · Personal",
+      "moduleId": "gestuet-caerthwyn"
+    },
+    {
+      "id": "gestuet-caerthwyn::page:stammbaum",
+      "title": "Gestüt Caerthwyn · Familie Caerthwyn",
+      "moduleId": "gestuet-caerthwyn"
+    },
+    {
+      "id": "gestuet-caerthwyn::page:zucht-angebot",
+      "title": "Gestüt Caerthwyn · Zucht & Angebot",
+      "moduleId": "gestuet-caerthwyn"
+    },
+    {
+      "id": "gestuet-caerthwyn::session:tor",
+      "title": "Gestüt Caerthwyn · Hoftor und Wachhaus",
+      "moduleId": "gestuet-caerthwyn"
+    },
+    {
+      "id": "gestuet-caerthwyn::session:hauptstall",
+      "title": "Gestüt Caerthwyn · Hauptstall",
+      "moduleId": "gestuet-caerthwyn"
+    },
+    {
+      "id": "gestuet-caerthwyn::session:pflegestall",
+      "title": "Gestüt Caerthwyn · Pflegestall",
+      "moduleId": "gestuet-caerthwyn"
+    },
+    {
+      "id": "gestuet-caerthwyn::session:koppel",
+      "title": "Gestüt Caerthwyn · Koppel und Weiden",
+      "moduleId": "gestuet-caerthwyn"
+    },
+    {
+      "id": "gestuet-caerthwyn::session:gasthaus",
+      "title": "Gestüt Caerthwyn · Gasthaus",
+      "moduleId": "gestuet-caerthwyn"
+    },
+    {
+      "id": "gestuet-caerthwyn::session:beschlag",
+      "title": "Gestüt Caerthwyn · Beschlagplatz und Schuppen",
+      "moduleId": "gestuet-caerthwyn"
+    },
+    {
+      "id": "gestuet-caerthwyn::session:kapelle",
+      "title": "Gestüt Caerthwyn · Kapelle und Arbeiterhäuser",
+      "moduleId": "gestuet-caerthwyn"
     },
     {
       "id": "castell-draig-wohnfluegel-grafen",

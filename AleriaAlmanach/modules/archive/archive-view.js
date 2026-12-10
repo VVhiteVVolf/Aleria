@@ -87,6 +87,7 @@ let _archiveSearchNeedle = '';
 let _archiveSearchRenderTimer = null;
 let _archiveSearchUserTouched = false;
 let _archiveEntryMatchCount = 0;
+let _archivePlaceMatchCount = 0;
 let _archiveCharMatchCount = 0;
 let _archiveSectionMatchCount = 0;
 let _archiveEntrySectionMatchCount = 0;
@@ -298,6 +299,16 @@ function handleArchiveActionClick(event) {
     restoreArchiveHierarchyFocus(path, true);
     return;
   }
+  if (action === 'open-place-section') {
+    event.preventDefault();
+    const path = decodeArchivePathData(trigger.dataset.sectionPath || '');
+    const tab = trigger.dataset.tab;
+    if (!tab || !path.length) return;
+    setArchiveSearch('', { render: false });
+    switchTab(tab, { path });
+    restoreArchiveHierarchyFocus(path);
+    return;
+  }
   if (action === 'select-hierarchy-node') {
     event.preventDefault();
     if (_activeTab === 'Alle' || _activeTab === 'Charaktere' || _activeTab === 'Kreaturen') return;
@@ -431,13 +442,20 @@ function parseAliasInput(value) {
     .filter((alias, index, list) => list.findIndex(item => normalizeSearchText(item) === normalizeSearchText(alias)) === index);
 }
 
-function formatArchiveMeta(entryCount, charCount, sectionCount) {
+function getArchivePlaceSearchHref(section) {
+  if (!_archiveSearchNeedle || !section.placeHref) return '';
+  const text = normalizeSearchText([getSectionPathLabel(section), section.desc].filter(Boolean).join(' '));
+  return matchesArchiveSearch(text) ? sanitizeHref(section.placeHref) : '';
+}
+
+function formatArchiveMeta(entryCount, placeCount, charCount, sectionCount) {
   if (!_archiveSearchNeedle) {
     return 'Suche nach Titeln, Kategorien, Personen oder Stichworten aus dem Archiv.';
   }
 
   const parts = [];
   if (entryCount) parts.push(`${entryCount} Eintrag${entryCount === 1 ? '' : 'e'}`);
+  if (placeCount) parts.push(`${placeCount} Ort${placeCount === 1 ? '' : 'e'}`);
   if (charCount) parts.push(`${charCount} Charakter${charCount === 1 ? '' : 'e'}`);
 
   if (!parts.length) {
@@ -459,11 +477,12 @@ function updateArchiveSearchUI() {
   if (clearBtn) clearBtn.disabled = !_archiveSearchNeedle;
 
   const entryCount = _archiveEntryMatchCount;
+  const placeCount = _archivePlaceMatchCount;
   const charCount = _archiveCharMatchCount;
   const sectionCount = _archiveSectionMatchCount;
 
   if (meta) {
-    meta.textContent = formatArchiveMeta(entryCount, charCount, sectionCount);
+    meta.textContent = formatArchiveMeta(entryCount, placeCount, charCount, sectionCount);
   }
 
   const hasVisibleSections = !!document.querySelector('#main-content .section-block.visible')
@@ -486,6 +505,8 @@ function setArchiveSearch(value, options = {}) {
   if (clearBtn) clearBtn.disabled = !_archiveSearchNeedle;
 
   clearTimeout(_archiveSearchRenderTimer);
+  _archiveSearchRenderTimer = null;
+  if (options.render === false) return;
   if (options.immediate) {
     renderAll();
     return;
@@ -560,13 +581,14 @@ function getArchiveRootSection(tabSections = [], tab = _activeTab) {
 }
 
 function switchTab(tab, options = {}) {
-  tab = AleriaArchiveRegisterSplit.getDisplayTab(tab, options.path);
+  const hasPath = Array.isArray(options.path);
+  const path = hasPath ? AleriaArchiveRegisterSplit.resolvePath(tab, options.path) : [];
+  tab = AleriaArchiveRegisterSplit.getDisplayTab(tab, path);
   _activeTab = tab;
   if (options.resetPath) setActiveArchivePath(tab, []);
-  const hasPath = Array.isArray(options.path);
   if (hasPath) {
-    setActiveArchivePath(tab, options.path);
-    expandArchiveHierarchyPath(tab, options.path);
+    setActiveArchivePath(tab, path);
+    expandArchiveHierarchyPath(tab, path);
   }
   const main = document.getElementById('main-content');
   const rendered = main?.dataset.archiveRenderedTab === tab
@@ -629,6 +651,7 @@ function renderAll() {
   const customSectionSignatures = new Set(_customSections.map(section => makeSectionSignature(section)));
   let entryMatchCount = !searchActive && !shouldRenderArchiveDrilldown(_activeTab)
     ? sections.reduce((count, section) => count + section.entries.length, 0) : 0;
+  const matchedPlaces = new Set();
   let sectionMatchCount = !searchActive && !shouldRenderArchiveDrilldown(_activeTab) ? sections.length : 0;
   let priorityCardImageBudget = 10;
 
@@ -711,9 +734,13 @@ function renderAll() {
       ? section.entries.filter(entry => matchesArchiveSearch(buildEntrySearchText(entry, section))) : section.entries;
     entryMatchCount += filteredEntries.length;
     const sectionSignature = makeSectionSignature(section);
+    const placeHref = matchedPlaces.has(sectionSignature) ? '' : getArchivePlaceSearchHref(section);
+    if (placeHref) matchedPlaces.add(sectionSignature);
     const hierarchy = hierarchyBySignature.get(sectionSignature) || null;
     const showEmptySection = !_archiveSearchNeedle && !section.entries.length && !hierarchy;
-    if (filteredEntries.length || showEmptySection || hierarchy) sectionMatchCount++;
+    const hasMatches = filteredEntries.length || placeHref || showEmptySection || hierarchy;
+    const showCardGrid = !placeHref || filteredEntries.length > 0;
+    if (hasMatches) sectionMatchCount++;
     const theme = getThemeMetaForSection(section, sections);
     const sectionDepth = getSectionPathParts(section).length;
     const block = document.createElement('div');
@@ -721,7 +748,7 @@ function renderAll() {
     block.dataset.tab = section.tab || section.key;
     block.dataset.sectionTheme = theme.slug;
     block.dataset.sectionDepth = String(sectionDepth);
-    block.dataset.hasMatches = filteredEntries.length || showEmptySection || hierarchy ? 'true' : 'false';
+    block.dataset.hasMatches = hasMatches ? 'true' : 'false';
     if (hierarchy) block.classList.add('archive-section-browser');
     block.innerHTML = hierarchy
       ? `<div class="archive-browser-layout" data-archive-hierarchy-tab="${escapeHtml(hierarchy.model.tab)}">
@@ -731,10 +758,10 @@ function renderAll() {
             <div class="card-grid"></div>
           </section>
         </div>`
-      : `${renderArchiveSectionBand(section, filteredEntries, { isCustom: customSectionSignatures.has(makeSectionSignature(AleriaArchiveRegisterSplit.getStoredSection(section))) })}<div class="card-grid"></div>`;
+      : `${renderArchiveSectionBand(section, filteredEntries, { placeHref, isCustom: customSectionSignatures.has(makeSectionSignature(AleriaArchiveRegisterSplit.getStoredSection(section))) })}${showCardGrid ? '<div class="card-grid"></div>' : ''}`;
     main.appendChild(block);
     const grid = block.querySelector('.card-grid');
-    priorityCardImageBudget -= renderArchiveSectionCards(grid, section, filteredEntries, {
+    if (grid) priorityCardImageBudget -= renderArchiveSectionCards(grid, section, filteredEntries, {
       sectionByEntry: hierarchy ? sectionByEntry : null, manageMode: _archiveManageMode,
       priorityImageBudget: priorityCardImageBudget, searchActive: !!_archiveSearchNeedle
     });
@@ -779,6 +806,7 @@ function renderAll() {
     main.appendChild(creatureBlock);
   }
   _archiveEntryMatchCount = entryMatchCount;
+  _archivePlaceMatchCount = matchedPlaces.size;
   _archiveEntrySectionMatchCount = sectionMatchCount;
   _archiveSectionMatchCount = sectionMatchCount
     + ((charBlock ? charBlock.dataset.hasMatches !== 'false' : !searchActive) ? 1 : 0)

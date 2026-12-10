@@ -116,7 +116,7 @@
             data.place("Côr Glasfaen", "Befestigte Siedlung", "Befestigte Siedlung.png"),
             data.place("Nantaur", "Bergbausiedlung", "Bergbausiedlung.png"),
             data.place("Rhuddor", "Bergbausiedlung", "Bergbausiedlung.png"),
-            data.place("Castell Rhoswen", "Burg", "Kleine Burg.png"),
+            data.place("Caer Rhoswen", "Burg", "Kleine Burg.png"),
           ]),
         }),
         Object.freeze({

@@ -144,7 +144,7 @@ test('all eight new rural families remain at their seven Gwynthor homes without 
     assert.equal(matches[0].seat, `${locality.placeName} · Gwynthor`);
     assert.equal(matches[0].rank, 'Bürgerliche Familie');
     assert.equal(matches[0].liege, record.family.document.houseProfile.liegeHouseName || '');
-    assert.equal(decodeURI(matches[0].imageSrc), '/Stammbäume/' + locality.emblem);
+    assert.equal(decodeURI(matches[0].imageSrc), '/Stammbäume/assets/images/placeholders/neutral-crest.png');
     assert.deepEqual(record.folderPath, ['Cenyr', 'Celtigerns Wacht', 'Llamreis Ankunft', 'Gwynthor']);
     for (const sections of Object.values(territories)) {
       assert(!sections.some(section => section.cards.some(card => card.id === locality.familyId)), locality.familyId);

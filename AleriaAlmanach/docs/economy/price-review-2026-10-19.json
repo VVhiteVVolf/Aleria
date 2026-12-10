@@ -389,20 +389,6 @@
       "reason": "Kalkulation für diesen Ort ausdrücklich zurückgestellt."
     },
     {
-      "id": "gestuet-caerthwyn",
-      "title": "Gestüt Caerthwyn",
-      "tab": "Völker & Kulturen",
-      "path": [
-        "Cenyr",
-        "Celtigerns Wacht",
-        "Gwendolyns Ufer",
-        "Bannkreis Castell Rhewglyn",
-        "Gestüt Caerthwyn"
-      ],
-      "eligible": false,
-      "reason": "Kein konkret erwerbbares Güter- oder Badeangebot."
-    },
-    {
       "id": "gwynthor-zuberhaus-reine-ratte",
       "title": "Die Reine Ratte",
       "tab": "Völker & Kulturen",
@@ -428,6 +414,20 @@
         "Bannkreis Gwynthor",
         "Gwynthor-Stadt",
         "Gwynthor-Unterwelt"
+      ],
+      "eligible": false,
+      "reason": "Kein konkret erwerbbares Güter- oder Badeangebot."
+    },
+    {
+      "id": "gestuet-caerthwyn",
+      "title": "Gestüt Caerthwyn",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Gwendolyns Ufer",
+        "Bannkreis Castell Rhewglyn",
+        "Gestüt Caerthwyn"
       ],
       "eligible": false,
       "reason": "Kein konkret erwerbbares Güter- oder Badeangebot."
@@ -524,6 +524,9 @@
         "Cenyr",
         "Celtigerns Wacht",
         "Llamreis Ankunft",
+        "Herrschaft der Gafyr",
+        "Bannkreis Morddwr",
+        "Morddwr",
         "Zum Roten Drachen"
       ],
       "eligible": true,
@@ -537,6 +540,9 @@
         "Cenyr",
         "Celtigerns Wacht",
         "Llamreis Ankunft",
+        "Herrschaft der Gafyr",
+        "Bannkreis Morddwr",
+        "Morddwr",
         "Zum Roten Drachen"
       ],
       "eligible": false,
@@ -28661,6 +28667,144 @@
       "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
     },
     {
+      "source": "Die Reine Ratte",
+      "moduleId": "gwynthor-zuberhaus-reine-ratte",
+      "id": "service-0",
+      "name": "Schnelle Hafenwäsche",
+      "unit": "Eine Person · ein Waschgang",
+      "price": {
+        "minCopper": 0.5,
+        "maxCopper": 0.5
+      },
+      "category": "Dienstleistung",
+      "unchangedService": true,
+      "before": [
+        0.5,
+        0.5
+      ],
+      "after": [
+        0.5,
+        0.5
+      ],
+      "decision": "beibehalten",
+      "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
+    },
+    {
+      "source": "Die Reine Ratte",
+      "moduleId": "gwynthor-zuberhaus-reine-ratte",
+      "id": "service-1",
+      "name": "Ein Platz im Zuber",
+      "unit": "Eine Person · bis zu einer halben Stunde",
+      "price": {
+        "minCopper": 1.5,
+        "maxCopper": 1.5
+      },
+      "category": "Dienstleistung",
+      "unchangedService": true,
+      "before": [
+        1.5,
+        1.5
+      ],
+      "after": [
+        1.5,
+        1.5
+      ],
+      "decision": "beibehalten",
+      "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
+    },
+    {
+      "source": "Die Reine Ratte",
+      "moduleId": "gwynthor-zuberhaus-reine-ratte",
+      "id": "service-2",
+      "name": "Rücken schrubben",
+      "unit": "Eine Person · kurze Abreibung",
+      "price": {
+        "minCopper": 0.5,
+        "maxCopper": 0.5
+      },
+      "category": "Dienstleistung",
+      "unchangedService": true,
+      "before": [
+        0.5,
+        0.5
+      ],
+      "after": [
+        0.5,
+        0.5
+      ],
+      "decision": "beibehalten",
+      "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
+    },
+    {
+      "source": "Die Reine Ratte",
+      "moduleId": "gwynthor-zuberhaus-reine-ratte",
+      "id": "service-3",
+      "name": "Ein frisches Leinentuch",
+      "unit": "Ein Tuch · leihweise",
+      "price": {
+        "minCopper": 0.5,
+        "maxCopper": 0.5
+      },
+      "category": "Dienstleistung",
+      "unchangedService": true,
+      "before": [
+        0.5,
+        0.5
+      ],
+      "after": [
+        0.5,
+        0.5
+      ],
+      "decision": "beibehalten",
+      "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
+    },
+    {
+      "source": "Die Reine Ratte",
+      "moduleId": "gwynthor-zuberhaus-reine-ratte",
+      "id": "service-4",
+      "name": "Eine Stube für sich",
+      "unit": "Eine Person · eine Stunde · nach Verfügbarkeit",
+      "price": {
+        "minCopper": 3,
+        "maxCopper": 3
+      },
+      "category": "Dienstleistung",
+      "unchangedService": true,
+      "before": [
+        3,
+        3
+      ],
+      "after": [
+        3,
+        3
+      ],
+      "decision": "beibehalten",
+      "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
+    },
+    {
+      "source": "Die Reine Ratte",
+      "moduleId": "gwynthor-zuberhaus-reine-ratte",
+      "id": "service-5",
+      "name": "Gesellschaft hinter dem Vorhang",
+      "unit": "Nach persönlicher Vereinbarung · Stube gesondert",
+      "price": {
+        "minCopper": 4,
+        "maxCopper": 4
+      },
+      "category": "Dienstleistung",
+      "unchangedService": true,
+      "before": [
+        4,
+        4
+      ],
+      "after": [
+        4,
+        4
+      ],
+      "decision": "beibehalten",
+      "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
+    },
+    {
       "source": "Gestüt Caerthwyn",
       "moduleId": "gestuet-caerthwyn",
       "pageIndex": 6,
@@ -28871,144 +29015,6 @@
       ],
       "decision": "nicht erhältlich",
       "reason": "Bewusst nicht erhältlich; kein Absatz in der Kalkulation."
-    },
-    {
-      "source": "Die Reine Ratte",
-      "moduleId": "gwynthor-zuberhaus-reine-ratte",
-      "id": "service-0",
-      "name": "Schnelle Hafenwäsche",
-      "unit": "Eine Person · ein Waschgang",
-      "price": {
-        "minCopper": 0.5,
-        "maxCopper": 0.5
-      },
-      "category": "Dienstleistung",
-      "unchangedService": true,
-      "before": [
-        0.5,
-        0.5
-      ],
-      "after": [
-        0.5,
-        0.5
-      ],
-      "decision": "beibehalten",
-      "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
-    },
-    {
-      "source": "Die Reine Ratte",
-      "moduleId": "gwynthor-zuberhaus-reine-ratte",
-      "id": "service-1",
-      "name": "Ein Platz im Zuber",
-      "unit": "Eine Person · bis zu einer halben Stunde",
-      "price": {
-        "minCopper": 1.5,
-        "maxCopper": 1.5
-      },
-      "category": "Dienstleistung",
-      "unchangedService": true,
-      "before": [
-        1.5,
-        1.5
-      ],
-      "after": [
-        1.5,
-        1.5
-      ],
-      "decision": "beibehalten",
-      "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
-    },
-    {
-      "source": "Die Reine Ratte",
-      "moduleId": "gwynthor-zuberhaus-reine-ratte",
-      "id": "service-2",
-      "name": "Rücken schrubben",
-      "unit": "Eine Person · kurze Abreibung",
-      "price": {
-        "minCopper": 0.5,
-        "maxCopper": 0.5
-      },
-      "category": "Dienstleistung",
-      "unchangedService": true,
-      "before": [
-        0.5,
-        0.5
-      ],
-      "after": [
-        0.5,
-        0.5
-      ],
-      "decision": "beibehalten",
-      "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
-    },
-    {
-      "source": "Die Reine Ratte",
-      "moduleId": "gwynthor-zuberhaus-reine-ratte",
-      "id": "service-3",
-      "name": "Ein frisches Leinentuch",
-      "unit": "Ein Tuch · leihweise",
-      "price": {
-        "minCopper": 0.5,
-        "maxCopper": 0.5
-      },
-      "category": "Dienstleistung",
-      "unchangedService": true,
-      "before": [
-        0.5,
-        0.5
-      ],
-      "after": [
-        0.5,
-        0.5
-      ],
-      "decision": "beibehalten",
-      "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
-    },
-    {
-      "source": "Die Reine Ratte",
-      "moduleId": "gwynthor-zuberhaus-reine-ratte",
-      "id": "service-4",
-      "name": "Eine Stube für sich",
-      "unit": "Eine Person · eine Stunde · nach Verfügbarkeit",
-      "price": {
-        "minCopper": 3,
-        "maxCopper": 3
-      },
-      "category": "Dienstleistung",
-      "unchangedService": true,
-      "before": [
-        3,
-        3
-      ],
-      "after": [
-        3,
-        3
-      ],
-      "decision": "beibehalten",
-      "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
-    },
-    {
-      "source": "Die Reine Ratte",
-      "moduleId": "gwynthor-zuberhaus-reine-ratte",
-      "id": "service-5",
-      "name": "Gesellschaft hinter dem Vorhang",
-      "unit": "Nach persönlicher Vereinbarung · Stube gesondert",
-      "price": {
-        "minCopper": 4,
-        "maxCopper": 4
-      },
-      "category": "Dienstleistung",
-      "unchangedService": true,
-      "before": [
-        4,
-        4
-      ],
-      "after": [
-        4,
-        4
-      ],
-      "decision": "beibehalten",
-      "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
     },
     {
       "source": "Badehaus der Fontani",

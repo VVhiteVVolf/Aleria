@@ -3,6 +3,13 @@
 
   const countyRoot = "/Kontinente/Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht";
   const blankDataPath = "data/celtigerns-wacht-place.data.js";
+  const bannkreisIconRoot = "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons";
+  const placeCountyFolder = "Koenigreich_Cenyr/Grafschaft_Celtigerns_Wacht";
+  const bannkreisPlaceFolders = {
+    county: "Baronie_Llamreis_Ankunft",
+    arthus: "Baronie_Arthus_Streben",
+    rhonwen: "Herrschaft_Rhonwens_Traenen"
+  };
   const llamreisMappedDataPath = "data/llamreis-mapped-place.data.js?v=llamreis-maps-20260902a";
   const abergwintDataPath = "Koenigreich_Cenyr/Grafschaft_Celtigerns_Wacht/Baronie_Gwendolyns_Ufer/Abergwints_Bannkreis/Abergwint/ort.data.js?v=abergwint-board-placeholder-20260904a";
   const castellbrynDataPath = "Koenigreich_Cenyr/Grafschaft_Celtigerns_Wacht/Herrschaft_Rhonwens_Traenen/Castellbryns_Bannkreis/Castellbryn/ort.data.js?v=castellbryn-content-20260904a";
@@ -148,15 +155,20 @@
     defineInLlamreis("wetterspalte", "Wetterspalte", "Höhle"),
     defineInLlamreis("perlentaucherin", "Perlentaucherin", "Schiffswrack"),
     defineInLlamreis("cor-ffynnonfaen", "Côr Ffynnonfaen", "Befestigte Siedlung"),
+    defineBannkreisPlace("cor-cwmfaen", "Côr Cwmfaen", "Klostersiedlung", "county", { folder: "Cor_Cwmfaen" }),
+    defineBannkreisPlace("twr-craigffordd", "Tŵr Craigffordd", "Turmsiedlung", "county", { folder: "Twr_Craigffordd" }),
     defineInLlamreis("mwynfaen", "Mwynfaen", "Bergbausiedlung"),
     defineInLlamreis("carregdrag", "Carregdrag", "Bergbausiedlung"),
-    defineInLlamreis("twr-gwyntstorm", "Tŵr Gwyntstorm", "Turm"),
+    defineBannkreisPlace("twr-gwyntstorm", "Tŵr Gwyntstorm", "Turmsiedlung", "county", {
+      folder: "Twr_Gwyntstorm",
+      aliases: ["Tŵr Gwynstorm"]
+    }),
     define("twr-rhewgorn", "Tŵr Rhewgorn", "Turm", "county", mappedPlaceOptions("twr-rhewgorn", "Tŵr Rhewgorn", "Turm")),
     defineInLlamreis("twr-traethlan", "Tŵr Traethlan", "Turm", {
       dataPath: "Koenigreich_Cenyr/Grafschaft_Celtigerns_Wacht/Baronie_Llamreis_Ankunft/Twr_Traethlan/ort.data.js?v=20261205-traethlan-v1"
     }),
 
-    define("twr-coedlorn", "Tŵr Coedlorn", "Turm", "arthus"),
+    defineBannkreisPlace("twr-coedlorn", "Tŵr Coedlorn", "Turmsiedlung", "arthus", { folder: "Twr_Coedlorn" }),
     define("llyswynfa", "Llyswynfa", "Siedlung", "arthus"),
     define("gwaulhir", "Gwaulhir", "Siedlung", "arthus"),
     define("ffyncairglyn", "Ffyncairglyn", "Waldsiedlung", "arthus"),
@@ -167,7 +179,10 @@
     define("cor-glasfaen", "Côr Glasfaen", "Befestigte Siedlung", "arthus"),
     define("nantaur", "Nantaur", "Bergbausiedlung", "arthus"),
     define("rhuddor", "Rhuddor", "Bergbausiedlung", "arthus"),
-    define("castell-rhoswen", "Castell Rhoswen", "Burg", "arthus"),
+    defineBannkreisPlace("castell-rhoswen", "Caer Rhoswen", "Burg", "arthus", {
+      folder: "Caer_Rhoswen",
+      aliases: ["Castell Rhoswen"]
+    }),
     define("bernsteingrotte", "Bernsteingrotte", "Höhle", "arthus"),
     define("blutfels", "Blutfels", "Höhle", "arthus"),
     define("nebelgrotte", "Nebelgrotte", "Höhle", "arthus"),
@@ -207,7 +222,9 @@
     define("llysfael", "Llysfael", "Bauernsiedlung", "saethwyr"),
     define("craithllyn", "Craithllyn", "Bergbausiedlung", "saethwyr"),
 
-    define("twr-brynmawr", "Tŵr Brynmawr", "Turm", "wyrm", { dataPath: "Koenigreich_Cenyr/Grafschaft_Celtigerns_Wacht/Baronie_Llamreis_Ankunft/Herrschaft_Haus_Wyrm/Twr_Brynmawr/ort.data.js?v=wyrm-import-20260913a" }),
+    defineBannkreisPlace("twr-brynmawr", "Tŵr Brynmawr", "Turmsiedlung", "wyrm", {
+      dataPath: "Koenigreich_Cenyr/Grafschaft_Celtigerns_Wacht/Baronie_Llamreis_Ankunft/Herrschaft_Haus_Wyrm/Twr_Brynmawr/ort.data.js?v=20261210-bannkreis"
+    }),
     define("mwyncreig", "Mwyncreig", "Bergbausiedlung", "wyrm", { ...mappedPlaceOptions("mwyncreig", "Mwyncreig", "Bergbausiedlung", true), aliases: ["mwyncraig"], dataPath: "Koenigreich_Cenyr/Grafschaft_Celtigerns_Wacht/Baronie_Llamreis_Ankunft/Herrschaft_Haus_Wyrm/Mwyncreigs_Bannkreis/Mwyncreig/ort.data.js?v=wyrm-import-20260913a" }),
     define("craithglyn", "Craithglyn", "Bergbausiedlung", "wyrm", { dataPath: "Koenigreich_Cenyr/Grafschaft_Celtigerns_Wacht/Baronie_Llamreis_Ankunft/Herrschaft_Haus_Wyrm/Craithglyn/ort.data.js?v=merchant-directory-20261019" }),
     define("lysfaen", "Llysfaen", "Bauernsiedlung", "wyrm", { ...mappedPlaceOptions("llysfaen", "Llysfaen", "Bauernsiedlung", true), dataPath: "Koenigreich_Cenyr/Grafschaft_Celtigerns_Wacht/Baronie_Llamreis_Ankunft/Herrschaft_Haus_Wyrm/Lysfaens_Bannkreis/Lysfaen/ort.data.js?v=merchant-directory-20261019" }),
@@ -221,12 +238,19 @@
     define("cor-erynddwyn", "Côr Erynddwyn", "Befestigte Siedlung", "rhonwen"),
     define("ffynnoncoed", "Ffynnoncoed", "Waldsiedlung", "rhonwen"),
     define("talheli", "Talheli", "Hafensiedlung", "rhonwen"),
-    define("twr-bryncarw", "Tŵr Bryncarw", "Turm", "rhonwen"),
-    define("twr-creigfryn", "Caer Creigfryn", "Burg", "rhonwen"),
-    define("twr-gwaunfaen", "Tŵr Gwaunfaen", "Turm", "rhonwen"),
-    define("twr-caerlan", "Tŵr Caerlan", "Turm", "rhonwen"),
-    define("twr-tidemor", "Tŵr Tidemor", "Turm", "rhonwen"),
-    define("twr-dreathmor", "Tŵr Dreathmor", "Turm", "rhonwen"),
+    defineBannkreisPlace("twr-bryncarw", "Tŵr Bryncarw", "Turmsiedlung", "rhonwen", { folder: "Twr_Bryncarw" }),
+    defineBannkreisPlace("twr-creigfryn", "Caer Creigfryn", "Burg", "rhonwen", {
+      folder: "Caer_Creigfryn",
+      artId: "caer-creigfryn"
+    }),
+    defineBannkreisPlace("twr-gwaunfaen", "Tŵr Gwaunfaen", "Turmsiedlung", "rhonwen", { folder: "Twr_Gwaunfaen" }),
+    defineBannkreisPlace("twr-caerlan", "Tŵr Caerlan", "Turmsiedlung", "rhonwen", { folder: "Twr_Caerlan" }),
+    defineBannkreisPlace("twr-tidemor", "Tŵr Tidemor", "Turmsiedlung", "rhonwen", { folder: "Twr_Tidemor" }),
+    defineBannkreisPlace("twr-dreathmor", "Tŵr Draethmor", "Turmsiedlung", "rhonwen", {
+      folder: "Twr_Draethmor",
+      artId: "twr-draethmor",
+      aliases: ["Tŵr Dreathmor"]
+    }),
     define("schiffswrack", "Schiffswrack", "Wrack", "rhonwen"),
     define("achatorden", "Achatorden", "Orden", "rhonwen"),
     define("wellenschnitter", "Wellenschnitter", "Wahrzeichen", "rhonwen"),
@@ -263,7 +287,8 @@
     registryEntries,
     find,
     hrefFor,
-    createPlaceData
+    createPlaceData,
+    createBannkreisPlaceData
   });
 
   function domain(name, type, pageHref, liege, extraHierarchy = []) {
@@ -284,8 +309,8 @@
   function define(id, name, placeType, domainId, options = {}) {
     const parent = domains[domainId];
     const images = Object.freeze({
-      "icon-png": placeHeraldryById[id] || "",
-      "wappen-banner-png": parent.heraldry || ""
+      "icon-png": options.crest || placeHeraldryById[id] || "",
+      "wappen-banner-png": options.banner || parent.heraldry || ""
     });
     return Object.freeze({
       id,
@@ -301,6 +326,20 @@
         ...parent.hierarchy,
         { type: placeType, name, slug: id }
       ]).map(freezeHierarchyItem))
+    });
+  }
+
+  function defineBannkreisPlace(id, name, placeType, domainId, options = {}) {
+    const artId = options.artId || id;
+    const folder = options.folder;
+    const territory = domainId === "county" ? [...baseHierarchy, llamreisBarony] : domains[domainId].hierarchy;
+    const bannkreis = { type: "Bannkreis", name: `Bannkreis ${name}`, slug: `${normalizeId(name)}-bannkreis` };
+    return define(id, name, placeType, domainId, {
+      aliases: [...(options.aliases || []), `Bannkreis ${name}`, bannkreis.slug],
+      dataPath: options.dataPath || `${placeCountyFolder}/${bannkreisPlaceFolders[domainId]}/${folder}s_Bannkreis/${folder}/ort.data.js`,
+      crest: placeHeraldryById[id] || `${bannkreisIconRoot}/${artId}-wappen-v1.webp`,
+      banner: `${bannkreisIconRoot}/${artId}-banner-v1.webp`,
+      hierarchy: [...territory, bannkreis, { type: placeType, name, slug: id }]
     });
   }
 
@@ -367,6 +406,78 @@
         })
       }),
       sections: Object.freeze({ ...(overrides.sections || {}) })
+    });
+  }
+
+  function createBannkreisPlaceData(id, site) {
+    const entry = find(id);
+    if (entry?.hierarchy.at(-2)?.type !== "Bannkreis") return null;
+
+    const mapId = "cenyr-celtigerns-wacht";
+    const mapHref = `/Karten/karte.html?map=${mapId}&pin=${site.pin}`;
+    const bannkreis = entry.hierarchy.at(-2).name;
+    const watchParagraphs = [site.watch, site.equipment];
+    const watchVersion = site.watchVersion ?? 2;
+    const base = createPlaceData(id, {
+      features: { districts: false, noticeBoard: false },
+      presentation: {
+        motto: "",
+        map: mapHref,
+        images: {
+          "bild-einer-stadtwache-png": {
+            src: `/Orte/assets/celtigerns-bannkreis-wachen/${site.artId || id}-wache-v${watchVersion}.webp`,
+            alt: `Ganzkörperdarstellung eines Angehörigen der Ortswache von ${entry.name}`,
+            fit: "contain"
+          },
+          "karten-bild-png": site.illustration ? {
+            src: site.illustration,
+            alt: `Ortsansicht von ${entry.name}`,
+            href: mapHref,
+            fit: "contain"
+          } : {
+            src: "/Kontinente/assets/images/celtigerns-wacht-map-preview.jpg",
+            alt: `Grafschaftskarte mit Verweis auf ${entry.name}`,
+            href: mapHref,
+            fit: "contain"
+          }
+        }
+      },
+      sections: {
+        introduction: [site.introduction],
+        background: [site.background],
+        location: [site.location],
+        military: watchParagraphs,
+        economy: [site.economyDetails],
+        region: [`${entry.name} ist der Hauptort im ${bannkreis}.`]
+      }
+    });
+
+    return Object.freeze({
+      ...base,
+      structure: {
+        land: "Königreich Cenyr",
+        provinz: "Celtigerns Wacht",
+        region: bannkreis,
+        name: entry.name,
+        lehnsherr: entry.domain.liege,
+        gewerbe: site.economy
+      },
+      regionMap: {
+        mapId,
+        title: `Grafschaftskarte · ${entry.name}`,
+        embedHref: mapHref,
+        fullHref: mapHref
+      },
+      militaryView: {
+        status: "ready",
+        presentationMode: "qualitative",
+        title: `Wache von ${entry.name}`,
+        subtitle: `${site.watchTitle} im ${bannkreis}`,
+        sections: [
+          { title: "Wachdienst", paragraphs: [site.watch] },
+          { title: "Ausrüstung und Ortszeichen", paragraphs: [site.equipment] }
+        ]
+      }
     });
   }
 

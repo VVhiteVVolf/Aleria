@@ -63,8 +63,8 @@
       rulingHouse: "Haus Wyrm",
       cityImage: "LlysfaenStadt.webp",
       cityPins: "LlysfaenStadtMarker.webp",
-      regionNormal: "LlysfaenBannkreisNormal.webp",
-      regionPins: "LlysfaenBannkreisMarker.webp",
+      regionNormal: "LlysfaenBannkreisNormal-v2.webp",
+      regionMarkerPresentation: "symbols",
       cityLegacyLink: "Cenyr/celtigerns-wacht/llamrais-ankunft/herrschaft-der-wyrm/llysfaen-bannkreis/llysfaen/Llysfaens-Stadtkarte.html",
     },
     {
@@ -190,6 +190,7 @@
           regions: place.regionLayerName || "Regionen",
           pins: "Markierungen",
         },
+        ...(place.regionMarkerPresentation ? { markerPresentation: place.regionMarkerPresentation } : {}),
         dataPath: `${place.folder}/data.json`,
         link: `karte.html?map=${regionId}`,
         ...(place.rulingHouse ? { rulingHouse: place.rulingHouse } : {}),

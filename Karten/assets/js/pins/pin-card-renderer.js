@@ -1,7 +1,7 @@
 // Shared presentation for the location dialog and the editor's live preview.
 (function () {
   function imagePosition(value) {
-    return ['top', 'center', 'bottom'].includes(value) ? value : 'center';
+    return ['top', 'center', 'bottom', 'full'].includes(value) ? value : 'center';
   }
 
   function render(pin, { titleId = 'pin-card-title' } = {}) {

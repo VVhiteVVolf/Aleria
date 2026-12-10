@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "familyId": "gorwel-1",
-  "revision": 4,
-  "updatedAt": "2026-12-09T07:31:26.385Z",
+  "revision": 5,
+  "updatedAt": "2026-12-09T21:01:15.065Z",
   "family": {
     "schema": "aleria.family-tree",
     "schemaVersion": 1,
@@ -154,7 +154,7 @@
         "status": "alive",
         "birth": "1669",
         "death": "",
-        "portrait": "",
+        "portrait": "assets/images/portraits/haus-gorwel/person-3d6dd3f6-v1.jpg",
         "portraitPlaceholder": "auto",
         "houseId": "house-gorwel-1",
         "familyRole": "core",
@@ -2381,7 +2381,7 @@
     },
     "extensions": {
       "blankFamily": false,
-      "sourceRevision": 4,
+      "sourceRevision": 5,
       "registryManagedEntitySourceRevision": 0,
       "sourceDocumentId": "gorwel-1",
       "registryManagedDocumentFields": [
@@ -2622,8 +2622,8 @@
         }
       },
       "registryUpgrade": {
-        "fromRevision": 3,
-        "toRevision": 4
+        "fromRevision": 4,
+        "toRevision": 5
       }
     }
   }

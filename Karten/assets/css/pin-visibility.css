@@ -1,6 +1,6 @@
 /* Opacity preserves the marker's hit area and existing tooltip/click events. */
-#pl:not(.show-view-markers) .pin:not(.edit-mode) .pin-dot,
-#pl:not(.show-view-markers) .pin:not(.edit-mode) .pin-marker-img { opacity: 0; }
+#pl:not(.show-view-markers) .pin:not(.edit-mode, .show-on-raster-layer) .pin-dot,
+#pl:not(.show-view-markers) .pin:not(.edit-mode, .show-on-raster-layer) .pin-marker-img { opacity: 0; }
 .map-marker-visibility-control,
 .map-text-pin-control,
 .map-view-settings { display: none; }

@@ -32,11 +32,28 @@ const AleriaArchiveRegisterSplit = (() => {
     return isDisplayTab(tab) ? legacyTab : tab;
   }
 
+  function getPathMoves(sections = typeof SECTIONS !== 'undefined' ? SECTIONS : []) {
+    return sections.filter(section => section.previousPath?.length && section.path?.length);
+  }
+
+  function findPathMove(tab, path, moves) {
+    return moves.find(section => section.tab === getStoredTab(tab) && section.previousPath.length <= path.length
+      && section.previousPath.every((part, index) => normalizeSearchText(part) === normalizeSearchText(path[index])));
+  }
+
+  function movedPath(path, move) {
+    return move ? [...move.path, ...path.slice(move.previousPath.length)] : path;
+  }
+
+  function resolvePath(tab, path) {
+    return movedPath(path, findPathMove(tab, path, getPathMoves()));
+  }
+
   function getDisplayLocation(section, entry) {
     const tab = section.tab || section.key;
     const storedPath = getSectionPathParts(section);
     const path = isLegacyTab(tab) && !storedPath.length
-      ? culturalModulePaths.get(entry?.id) || storedPath : storedPath;
+      ? culturalModulePaths.get(entry?.id) || storedPath : resolvePath(tab, storedPath);
     return { tab: getDisplayTab(tab, path), path };
   }
 
@@ -48,14 +65,21 @@ const AleriaArchiveRegisterSplit = (() => {
     const registers = new Map([[playTab, []], [peoplesTab, []]]);
     const first = sections.findIndex(section => isLegacyTab(section.tab || section.key));
     if (first < 0) return sections;
+    const moves = getPathMoves(sections);
     for (const section of sections) {
       if (!isLegacyTab(section.tab || section.key)) continue;
-      const { tab, path } = getDisplayLocation(section);
+      const storedPath = getSectionPathParts(section);
+      const move = findPathMove(section.tab, storedPath, moves);
+      const path = movedPath(storedPath, move);
+      const tab = getDisplayTab(section.tab, path);
       const entries = section.entries || [];
+      const formerRoot = move && storedPath.length === move.previousPath.length;
+      if (formerRoot && !entries.length) continue;
       const directEntries = entries.filter(entry => path.length || !culturalModulePaths.has(entry?.id));
       const projected = {
-        ...section, tab, key: path.length ? section.key : tab,
+        ...section, tab, path, key: path.length ? (move ? path.at(-1) : section.key) : tab,
         desc: !path.length && section.key === 'Kultur' ? '' : section.desc,
+        ...(formerRoot ? { iconUrl: move.iconUrl, desc: move.desc, placeHref: move.placeHref, previewImage: move.previewImage } : {}),
         entries: directEntries
       };
       // The persisted root node supplies its historical title to the label helper.
@@ -86,6 +110,6 @@ const AleriaArchiveRegisterSplit = (() => {
 
   return Object.freeze({
     isLegacyTab, isDisplayTab, getDisplayTab, getGeographyTab, getStoredTab,
-    getDisplayLocation, getStoredSection, projectSections
+    getDisplayLocation, getStoredSection, projectSections, resolvePath
   });
 })();

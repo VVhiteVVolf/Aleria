@@ -9,6 +9,7 @@
   const mapAssetRoot = "/Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/Kartenbilder";
   const houseRoot = "/Stammbäume/assets/images/houses/Llamreis Ankunft";
   const commonerRoot = `${houseRoot}/Bürgerliche/Gwynthor`;
+  const neutralCrest = "/Stammbäume/assets/images/placeholders/neutral-crest.png";
   const establishmentAssetRoot = "/Orte/Koenigreich_Cenyr/Grafschaft_Celtigerns_Wacht/Baronie_Llamreis_Ankunft/Gwynthors_Bannkreis/Gwynthor/assets/etablissements";
   const militaryAssetRoot = "/Orte/Koenigreich_Cenyr/Grafschaft_Celtigerns_Wacht/Baronie_Llamreis_Ankunft/Gwynthors_Bannkreis/Gwynthor/assets";
 
@@ -326,7 +327,15 @@
           commonerHouse("craigddu", "Craigddu", "craigddu"),
           commonerHouse("trevoryn", "Trevoryn"),
           commonerHouse("svathamar", "Svathamar"),
-          commonerHouse("dubhdarach", "Dubhdarach")
+          commonerHouse("dubhdarach", "Dubhdarach"),
+          house("haus-ysgellfor", "Familie Ysgellfor", "Bürgerfamilie", "Caer Ysgellfor", "", neutralCrest),
+          house("haus-helfaen", "Familie Helfaen", "Bürgerlich", "Jagdhaus Helfaen", "", neutralCrest),
+          house("haus-marchwern", "Familie Marchwern", "Bürgerlich", "Marchwern-Gestüt", "", neutralCrest),
+          house("haus-tirfelyn", "Familie Tirfelyn", "Bürgerlich", "Tirfelyn-Hof", "", neutralCrest),
+          house("haus-dolweth", "Familie Dolweth", "Bürgerfamilie", "Dolweth-Kate", "", neutralCrest),
+          house("haus-brynial", "Familie Brynial", "Bürgerfamilie", "Brynial-Kate", "", neutralCrest),
+          house("haus-bragwen", "Familie Bragwen", "Bürgerfamilie", "Brauerhof Bragwen & Eiddfer", "", neutralCrest),
+          house("haus-eiddfer", "Familie Eiddfer", "Bürgerfamilie", "Brauerhof Bragwen & Eiddfer", "", neutralCrest)
         ])
       })
     ]),

@@ -7,11 +7,20 @@
       "Cenyr",
       "Celtigerns Wacht",
       "Llamreis Ankunft",
+      "Herrschaft der Gafyr",
+      "Bannkreis Morddwr",
+      "Morddwr",
       "Zum Roten Drachen"
     ],
     "description": "Straßentaverne, Herberge und Brauhaus der Gochwyr auf dem Weg von Gwynthor nach Rhosmere.",
     "icon": "./public/assets/item-register/providers/roter-drache.png",
     "previewImage": "./assets/archive-scene-previews/zum-roten-drachen-taverne-v1.webp",
+    "previousPath": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Zum Roten Drachen"
+    ],
     "entry": {
       "id": "zum-roten-drachen-taverne",
       "title": "Zum Roten Drachen · Taverne",
@@ -4292,11 +4301,20 @@
       "Cenyr",
       "Celtigerns Wacht",
       "Llamreis Ankunft",
+      "Herrschaft der Gafyr",
+      "Bannkreis Morddwr",
+      "Morddwr",
       "Zum Roten Drachen"
     ],
     "description": "Straßentaverne, Herberge und Brauhaus der Gochwyr auf dem Weg von Gwynthor nach Rhosmere.",
     "icon": "./public/assets/item-register/providers/roter-drache.png",
     "previewImage": "./assets/archive-scene-previews/zum-roten-drachen-taverne-v1.webp",
+    "previousPath": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Zum Roten Drachen"
+    ],
     "entry": {
       "id": "roter-drache",
       "title": "Ein Abend beim Roten Drachen",
@@ -4837,6 +4855,7 @@
       SECTIONS.push(section);
     }
     if (module.previewImage) section.previewImage = module.previewImage;
+    if (module.previousPath) section.previousPath = module.previousPath;
     if (module.sectionOnly) continue;
     if (previous === section) continue;
     if (previous) previous.entries = previous.entries.filter(candidate => candidate.id !== entryId);

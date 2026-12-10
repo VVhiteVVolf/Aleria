@@ -55,6 +55,7 @@
     visiblePins().forEach(pin => {
       const element = document.createElement('div');
       element.className = 'pin' + (runtime.isEditMode() ? ' edit-mode' : '') + (pin.secret ? ' secret' : '') + (selection.has(pin.id) ? ' selected' : '');
+      element.classList.toggle('show-on-raster-layer', pin.showOnRasterLayer === true);
       element.dataset.id = pin.id;
       element.style.left = (pin.x * image.width) + 'px';
       element.style.top = (pin.y * image.height) + 'px';
@@ -77,13 +78,12 @@
       let markerHtml;
       if(iconUrl){
         // Custom icon (from the Marker-Katalog, see assets/js/data/default-marker-catalog.js)
-        // Normally a teardrop's tip belongs on the coordinate. Imported maps can
-        // instead describe a point within the marker head, shared with their
-        // original raster overlay. Rendering uses that map-owned anchor too.
+        // A pin can anchor a centered emblem or a transparent tip precisely.
+        // Imported raster maps can still define their shared anchor.
         // Falls back to the plain dot if the image 404s.
         const size = Math.round(options.dotSize * 2.2 * (pin.pinMarkerScale || 1));
-        const anchorY = Number.isFinite(options.markerAnchorY) && options.markerAnchorY >= 0 && options.markerAnchorY <= 1
-          ? options.markerAnchorY : 1;
+        const anchorY = [pin.pinMarkerAnchorY, options.markerAnchorY, 1]
+          .find(anchor => Number.isFinite(anchor) && anchor >= 0 && anchor <= 1);
         element.style.setProperty('--pin-marker-anchor-y', `${anchorY * 100}%`);
         element.style.setProperty('--pin-marker-offset-y', `${-anchorY * 100}%`);
         labelOffset += Math.round(size * (1 - anchorY));

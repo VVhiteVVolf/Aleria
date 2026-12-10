@@ -15,7 +15,7 @@ const section = (tab, path, entries = [], nodeId = '') => ({ key: path.at(-1) ||
 
 function harness(sections) {
   const context = vm.createContext({
-    sections, getSectionPathParts: record => record.path,
+    sections, SECTIONS: sections, getSectionPathParts: record => record.path,
     normalizeSearchText: text => text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim(),
     getPages: entry => entry.pages
   });
@@ -103,4 +103,27 @@ test('both reader registers use the same presentation projection as old tab link
   assert.deepEqual(Array.from(context.getActiveArchivePath()), dances);
   assert.equal(context.getPreferredArchiveStoredSection(records), records[0]);
   assert.equal(JSON.stringify(records), before);
+});
+
+test('relocated places preserve old links and stored entries without duplicate empty folders', () => {
+  const barony = ['Cenyr', 'Celtigerns Wacht', 'Artus Streben'];
+  const oldPath = [...barony, 'Castell Rhoswen'];
+  const newPath = [...barony, 'Bannkreis Caer Rhoswen', 'Caer Rhoswen'];
+  const saved = scene('rhoswen-gespraech', 'abend');
+  const moved = { ...section(legacyTab, newPath), previousPath: oldPath,
+    iconUrl: 'rhoswen.webp', placeHref: '../Orte/grossstadt.html?ort=castell-rhoswen' };
+  const oldEmpty = section(legacyTab, oldPath);
+  const oldChild = section(legacyTab, [...oldPath, 'Torhaus'], [saved], 'node:torhaus');
+  const unrelated = section(legacyTab, [...barony, 'Castell Rhoswen West']);
+  const stored = [moved, oldEmpty, oldChild, unrelated];
+  const { api, resolveThread } = harness(stored);
+  const before = JSON.stringify(stored);
+  const projected = api.projectSections(stored).filter(item => item.tab === 'Spielbereich');
+  assert.deepEqual(Array.from(projected, item => Array.from(item.path)), [newPath, [...newPath, 'Torhaus'], unrelated.path]);
+  assert.equal(projected[0].placeHref, moved.placeHref);
+  assert.equal(api.getStoredSection(projected[1]), oldChild);
+  assert.equal(resolveThread('rhoswen-gespraech::session:abend', projected).entry, saved);
+  assert.deepEqual(Array.from(api.resolvePath('Spielbereich', oldPath)), newPath);
+  assert.deepEqual(Array.from(api.getDisplayLocation(oldChild, saved).path), [...newPath, 'Torhaus']);
+  assert.equal(JSON.stringify(stored), before);
 });

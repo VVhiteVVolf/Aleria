@@ -100,7 +100,7 @@ test('county leadership and the cathedral preserve their original offices and kn
 });
 
 test('localities govern the exact number of deacons, judges, rent masters and cell leaders', () => {
-  const deacons = { saethwyr: 5, gafyr: 5, wyrm: 4, draig: 3, 'arthus-streben': 11, 'gwendolyns-ufer': 11, 'rhonwens-traenen': 9 };
+  const deacons = { saethwyr: 5, gafyr: 5, wyrm: 4, draig: 6, 'arthus-streben': 11, 'gwendolyns-ufer': 11, 'rhonwens-traenen': 9 };
   for (const house of houses) {
     assert.equal(house.plans.klerus.localities.length, deacons[house.id]);
     for (const area of ['gerichtsbarkeit', 'finanzen', 'spionage']) {
@@ -363,7 +363,8 @@ test('Caer Gwaunhir nutzt als Burgsiedlung die bestehenden Amtskennungen', () =>
   assert.deepEqual(saethwyr.places.find(place => place.name === name), { name, type: 'Burgsiedlung' });
   const local = saethwyr.plans['ortsrat-twrgwaunhir'];
   assert.equal(local.head.key, key);
-  assert.equal(local.head.title, 'Lehenswart von Caer Gwaunhir');
+  assert.equal(local.head.title, 'Lehenswart auf Lebenszeit');
+  assert.equal(local.head.holder, idFor('Kynwrig Angor'));
   assert.equal(local.head.authority.role, 'lehenswart');
   assert.equal(saethwyr.plans.militaer.slots.find(post => post.key === 'militaer/wacht-gwaunhir').title, 'Hauptmann der Wache von Caer Gwaunhir');
   assert(saethwyr.plans.klerus.slots.some(post => post.title === 'Diakon von Caer Gwaunhir'));
@@ -591,7 +592,15 @@ test('v4 military drafts keep house appointments and stationing while freeing th
 });
 
 test('local offices include settlements and documented seats, with previous assignments retained', () => {
-  assert.deepEqual(houses.map(house => house.plans.lehenswarte.slots.length), [5, 5, 5, 8, 13, 13, 15]);
+  assert.deepEqual(houses.map(house => house.plans.lehenswarte.slots.length), [5, 5, 5, 10, 13, 13, 15]);
+  for (const [place, title] of [
+    ['Côr Cwmfaen', 'Oberer von Côr Cwmfaen'],
+    ['Tŵr Craigffordd', 'Hauptmann von Tŵr Craigffordd'],
+  ]) {
+    const office = draig.plans.lehenswarte.slots.find(slot => slot.place === place);
+    assert.equal(office?.title, title);
+    assert.equal(office.holder, null, place);
+  }
   assert.ok(houses.some(house => house.plans.lehenswarte.slots.some(slot => slot.place === 'Tŵr Traethlan')));
   const aberllan = draig.plans.lehenswarte.slots.find(slot => slot.place === 'Aberllan');
   assert.equal(people.get(aberllan.holder).name, 'Lyonnel Garrael');

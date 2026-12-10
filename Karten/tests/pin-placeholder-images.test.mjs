@@ -22,11 +22,21 @@ const placeholders = globalThis.KartoPinPlaceholders;
 const testDirectory = dirname(fileURLToPath(import.meta.url));
 const asset = name => `/Karten/assets/images/pin-placeholders/${name}.webp`;
 const read = path => readFileSync(new URL(path, import.meta.url), 'utf8');
+function createSceneMapWindow(map) {
+  const window = { KartoMapRegistry: globalThis.KartoMapRegistry, KartoCategoryCatalog, KartoPinTablePresets };
+  vm.runInNewContext(read(`../${map.config}`), { window });
+  vm.runInNewContext(read('../assets/js/pins/pin-placeholder-images.js'), { window, URL });
+  return window;
+}
+
 const sceneMap = globalThis.KartoMapRegistry.byId('caer-ysgellfor');
-const sceneMapWindow = { KartoMapRegistry: globalThis.KartoMapRegistry, KartoCategoryCatalog, KartoPinTablePresets };
-vm.runInNewContext(read(`../${sceneMap.config}`), { window: sceneMapWindow });
-vm.runInNewContext(read('../assets/js/pins/pin-placeholder-images.js'), { window: sceneMapWindow, URL });
+const countyMap = globalThis.KartoMapRegistry.byId('cenyr-celtigerns-wacht');
+const sceneMapWindow = createSceneMapWindow(sceneMap);
 const sceneMapPolicy = sceneMapWindow.KartoPinPlaceholders;
+const scenePolicies = new Map([
+  [sceneMap.dataPath, sceneMapPolicy],
+  [countyMap.dataPath, createSceneMapWindow(countyMap).KartoPinPlaceholders]
+]);
 
 test('pins without an image receive a stable project placeholder', () => {
   const pin = { id: 'gwynthor-markt', title: 'Markt von Gwynthor', x: 42, y: 17 };
@@ -170,7 +180,7 @@ test('all persisted pin images are validated locality maps, approved local scene
     const pins = JSON.parse(readFileSync(resolve(directory, file), 'utf8')).state?.pins;
     if (!Array.isArray(pins)) continue;
     maps++;
-    const imagePolicy = file.replace(/\\/g, '/') === sceneMap.dataPath ? sceneMapPolicy : placeholders;
+    const imagePolicy = scenePolicies.get(file.replace(/\\/g, '/')) || placeholders;
     for (const { img, id } of pins) {
       if (!img) continue;
       assert.ok(imagePolicy.isMap(img) || imagePolicy.sources.includes(img) || !imagePolicy.resolve({ img, id }).isPlaceholder, `${file}/${id}: ${img}`);

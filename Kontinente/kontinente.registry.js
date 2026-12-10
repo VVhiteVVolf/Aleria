@@ -20526,8 +20526,8 @@ window.KONTINENTE_REGISTRY = [
     name: "Grafschaft Celtigerns Wacht - Gwyl Celtigern",
     type: "Grafschaft",
     page: "Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht/Grafschaft Celtigerns Wacht.html",
-    data: "Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht/grafschaft.data.js?v=20261127-dienstfamilien",
-    contentSource: "Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht/celtigerns-wacht-grafschaft.inline-export.json?v=gwaunhir-20261128",
+    data: "Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht/grafschaft.data.js?v=20261210-passorte",
+    contentSource: "Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht/celtigerns-wacht-grafschaft.inline-export.json?v=20261210-passorte",
     contentPolicy: {
       blockedLinkHosts: ["animexx.de"],
       linkReplacements: {
@@ -20567,7 +20567,7 @@ window.KONTINENTE_REGISTRY = [
     name: "Baronie Arthus Streben",
     type: "Baronie",
     page: "Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht/Baronie Arthus Streben/Baronie Arthus Streben.html",
-    data: "Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht/Baronie Arthus Streben/baronie.data.js?v=panels-20260911a",
+    data: "Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht/Baronie Arthus Streben/baronie.data.js?v=20261210-rhoswen",
     hierarchy: [
       { type: "Sammlung", name: "Kontinente", slug: "kontinente" },
       { type: "Kontinent", name: "Estryll", slug: "estryll" },

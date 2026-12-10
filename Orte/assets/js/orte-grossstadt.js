@@ -89,6 +89,7 @@
     const sourceLine = lines[1];
     if (!quoteLine || !sourceLine) return;
 
+    quoteLine.hidden = motto === "";
     quoteLine.textContent = motto && motto !== "…" ? `„${motto}“` : "…";
     sourceLine.textContent = source ? `– ${source}` : "";
     sourceLine.hidden = !source;

@@ -18,29 +18,24 @@ export const GORWEL_PERSON_IDS = Object.freeze({
 const importRevision = 1;
 const namingRevision = 2;
 const birthAndHouseRevision = 3;
-const sourceRevision = 4;
+const fullNameRevision = 4;
+const sourceRevision = 5;
 const fullNames = Object.freeze({
   [GORWEL_PERSON_IDS.gwyddno]: 'Gwyddno Gorwel',
   [GORWEL_PERSON_IDS.tegid]: 'Tegid Gorwel',
   [GORWEL_PERSON_IDS.elidyr]: 'Elidyr Gorwel'
 });
 const originalEmblem = 'blob:https://imgur.com/a92f265a-3043-40dd-817b-149e5a86018c';
-const originalGwyddnoPortrait = 'blob:https://imgur.com/ebe8a912-ed95-4a2e-bf6d-672947314e58';
 const { folderPath, folderIcons, ...houseProfile } = createLlamreisHouseProfile('knight', 'Morfaen', {
   liegeHouseId: 'haus-saethwyr', liegeHouseName: 'Haus Saethwyr'
 });
 
 function withSourcedPortrait(person) {
   const portrait = HOUSE_GORWEL_PORTRAITS[person.id];
-  if (portrait) {
-    return replaceSourceManagedFieldValues(person, { portrait: portrait.path }, importRevision, {
-      portrait: [portrait.source, ...(person.id === GORWEL_PERSON_IDS.gwyddno ? [originalGwyddnoPortrait] : [])].filter(Boolean)
-    });
-  }
-  if (person.id === GORWEL_PERSON_IDS.gwyddno) {
-    return replaceSourceManagedFieldValues(person, { portrait: '' }, importRevision, { portrait: [originalGwyddnoPortrait] });
-  }
-  return person;
+  if (!portrait) return person;
+  return replaceSourceManagedFieldValues(person, { portrait: portrait.path }, portrait.revision ?? importRevision, {
+    portrait: [portrait.source, portrait.previousSource].filter(Boolean)
+  });
 }
 
 function sourcedPerson(id, { draftedGivenName, ...data }) {
@@ -63,7 +58,7 @@ function sourcedPerson(id, { draftedGivenName, ...data }) {
     ...(person.familyRole === 'core' && !person.houseId ? { houseId: GORWEL_HOUSE_ID } : {})
   };
   if (Object.keys(corrections).length) person = replaceSourceManagedFieldValues(person, corrections, birthAndHouseRevision);
-  if (fullNames[id]) person = replaceSourceManagedFieldValues(person, { name: fullNames[id] }, sourceRevision);
+  if (fullNames[id]) person = replaceSourceManagedFieldValues(person, { name: fullNames[id] }, fullNameRevision);
   return withSourcedPortrait(person);
 }
 

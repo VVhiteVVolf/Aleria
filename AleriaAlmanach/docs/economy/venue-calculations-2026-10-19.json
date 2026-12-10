@@ -475,20 +475,6 @@
       "reason": "Kalkulation für diesen Ort ausdrücklich zurückgestellt."
     },
     {
-      "id": "gestuet-caerthwyn",
-      "title": "Gestüt Caerthwyn",
-      "tab": "Völker & Kulturen",
-      "path": [
-        "Cenyr",
-        "Celtigerns Wacht",
-        "Gwendolyns Ufer",
-        "Bannkreis Castell Rhewglyn",
-        "Gestüt Caerthwyn"
-      ],
-      "eligible": false,
-      "reason": "Kein konkret erwerbbares Güter- oder Badeangebot."
-    },
-    {
       "id": "gwynthor-zuberhaus-reine-ratte",
       "title": "Die Reine Ratte",
       "tab": "Völker & Kulturen",
@@ -514,6 +500,20 @@
         "Bannkreis Gwynthor",
         "Gwynthor-Stadt",
         "Gwynthor-Unterwelt"
+      ],
+      "eligible": false,
+      "reason": "Kein konkret erwerbbares Güter- oder Badeangebot."
+    },
+    {
+      "id": "gestuet-caerthwyn",
+      "title": "Gestüt Caerthwyn",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Gwendolyns Ufer",
+        "Bannkreis Castell Rhewglyn",
+        "Gestüt Caerthwyn"
       ],
       "eligible": false,
       "reason": "Kein konkret erwerbbares Güter- oder Badeangebot."
@@ -610,6 +610,9 @@
         "Cenyr",
         "Celtigerns Wacht",
         "Llamreis Ankunft",
+        "Herrschaft der Gafyr",
+        "Bannkreis Morddwr",
+        "Morddwr",
         "Zum Roten Drachen"
       ],
       "eligible": true,
@@ -623,6 +626,9 @@
         "Cenyr",
         "Celtigerns Wacht",
         "Llamreis Ankunft",
+        "Herrschaft der Gafyr",
+        "Bannkreis Morddwr",
+        "Morddwr",
         "Zum Roten Drachen"
       ],
       "eligible": false,

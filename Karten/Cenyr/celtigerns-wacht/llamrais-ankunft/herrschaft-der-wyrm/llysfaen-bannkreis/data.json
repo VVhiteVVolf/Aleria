@@ -4,9 +4,3096 @@
   "revision": 0,
   "updatedAt": "2026-09-02T00:00:00.000Z",
   "state": {
-    "pins": [],
-    "dotSize": 18,
-    "lblSize": 13,
+    "pins": [
+      {
+        "id": "llysfaen-bannkreis-marker-001",
+        "x": 0.8173828125,
+        "y": 0.054227704960164484,
+        "title": "Mine",
+        "cat": "location-mine",
+        "kind": "place",
+        "templateId": "handwerk",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/einzelnemine.png",
+        "pinMarkerScale": 0.90341,
+        "pinMarkerAnchorY": 0.98636,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Betreiber",
+            "v": ""
+          },
+          {
+            "k": "Rohstoffe",
+            "v": ""
+          },
+          {
+            "k": "Abbauweise",
+            "v": ""
+          },
+          {
+            "k": "Tiefe / Stollen",
+            "v": ""
+          },
+          {
+            "k": "Belegschaft",
+            "v": ""
+          },
+          {
+            "k": "Fördermenge",
+            "v": ""
+          },
+          {
+            "k": "Sicherung",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Besonderheiten",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-002",
+        "x": 0.101318359375,
+        "y": 0.04883063479825238,
+        "title": "Festung",
+        "cat": "location-festung",
+        "kind": "place",
+        "templateId": "militaer",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/festung.png",
+        "pinMarkerScale": 1.00568,
+        "pinMarkerAnchorY": 0.98636,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Befehlshaber",
+            "v": ""
+          },
+          {
+            "k": "Unterstellung",
+            "v": ""
+          },
+          {
+            "k": "Besatzung",
+            "v": ""
+          },
+          {
+            "k": "Aufgaben",
+            "v": ""
+          },
+          {
+            "k": "Ausrüstung",
+            "v": ""
+          },
+          {
+            "k": "Befestigung",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Gerüchte",
+            "v": ""
+          },
+          {
+            "k": "Besonderheiten",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-003",
+        "x": 0.350341796875,
+        "y": 0.03238242097147263,
+        "title": "Unbekannter POI",
+        "cat": "mmflxnnhbh4g",
+        "kind": "place",
+        "templateId": "natur",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/unbekannter-poi-v1.webp",
+        "pinMarkerScale": 0.91,
+        "pinMarkerAnchorY": 0.5,
+        "text": "Art und Name dieses Orts sind noch unbekannt.",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-004",
+        "x": 0.0322265625,
+        "y": 0.07221793883320483,
+        "title": "Zoll- und Grenzposten",
+        "cat": "location-grenzposten",
+        "kind": "place",
+        "templateId": "verwaltung",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/zoll-grenzposten.png",
+        "pinMarkerScale": 1,
+        "pinMarkerAnchorY": 0.98636,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Zuständigkeit",
+            "v": ""
+          },
+          {
+            "k": "Leitung",
+            "v": ""
+          },
+          {
+            "k": "Grenze / Übergang",
+            "v": ""
+          },
+          {
+            "k": "Besatzung",
+            "v": ""
+          },
+          {
+            "k": "Kontrollen",
+            "v": ""
+          },
+          {
+            "k": "Zölle / Abgaben",
+            "v": ""
+          },
+          {
+            "k": "Durchlasszeiten",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Besonderheiten",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-005",
+        "x": 0.49853515625,
+        "y": 0.08429709586224621,
+        "title": "Kirchenruine",
+        "cat": "location-kirchenruine",
+        "kind": "place",
+        "templateId": "ruine",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/zerst-rte-kirche.png",
+        "pinMarkerScale": 0.93182,
+        "pinMarkerAnchorY": 0.98182,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Ursprung",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Ursache des Verfalls",
+            "v": ""
+          },
+          {
+            "k": "Aktuelle Bewohner",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Schätze / Reliquien",
+            "v": ""
+          },
+          {
+            "k": "Gerüchte",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-006",
+        "x": 0.24755859375,
+        "y": 0.09097918272937548,
+        "title": "Hexenhütte",
+        "cat": "location-hexenhuette",
+        "kind": "place",
+        "templateId": "gebaeude",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/hexenhaus.png",
+        "pinMarkerScale": 0.98864,
+        "pinMarkerAnchorY": 0.98182,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Bewohner",
+            "v": ""
+          },
+          {
+            "k": "Zugehörigkeit",
+            "v": ""
+          },
+          {
+            "k": "Schwerpunkt / Magie",
+            "v": ""
+          },
+          {
+            "k": "Räume / Anlagen",
+            "v": ""
+          },
+          {
+            "k": "Dienste",
+            "v": ""
+          },
+          {
+            "k": "Schutz / Bann",
+            "v": ""
+          },
+          {
+            "k": "Zugang",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Besonderheiten",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-007",
+        "x": 0.6982421875,
+        "y": 0.05345669493703418,
+        "title": "Unbekannter POI",
+        "cat": "mmflxnnhbh4g",
+        "kind": "place",
+        "templateId": "natur",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/unbekannter-poi-v1.webp",
+        "pinMarkerScale": 0.91,
+        "pinMarkerAnchorY": 0.5,
+        "text": "Art und Name dieses Orts sind noch unbekannt.",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-008",
+        "x": 0.5830078125,
+        "y": 0.09097918272937548,
+        "title": "Turmruine",
+        "cat": "mmflwmdfcyua",
+        "kind": "place",
+        "templateId": "ruine",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/zerst-rter-turm.png",
+        "pinMarkerScale": 1.14773,
+        "pinMarkerAnchorY": 0.98636,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Ursprung",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Ursache des Verfalls",
+            "v": ""
+          },
+          {
+            "k": "Aktuelle Bewohner",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Schätze / Reliquien",
+            "v": ""
+          },
+          {
+            "k": "Gerüchte",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-009",
+        "x": 0.386474609375,
+        "y": 0.14135183757388847,
+        "title": "Unbekannter POI",
+        "cat": "mmflxnnhbh4g",
+        "kind": "place",
+        "templateId": "natur",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/unbekannter-poi-v1.webp",
+        "pinMarkerScale": 0.91,
+        "pinMarkerAnchorY": 0.5,
+        "text": "Art und Name dieses Orts sind noch unbekannt.",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-010",
+        "x": 0.02783203125,
+        "y": 0.1431508609611925,
+        "title": "Unbekannter POI",
+        "cat": "mmflxnnhbh4g",
+        "kind": "place",
+        "templateId": "natur",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/unbekannter-poi-v1.webp",
+        "pinMarkerScale": 0.91,
+        "pinMarkerAnchorY": 0.5,
+        "text": "Art und Name dieses Orts sind noch unbekannt.",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-011",
+        "x": 0.920654296875,
+        "y": 0.18350038550501158,
+        "title": "Lagerplatz",
+        "cat": "location-lagerplatz",
+        "kind": "place",
+        "templateId": "natur",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/lager.png",
+        "pinMarkerScale": 1.22727,
+        "pinMarkerAnchorY": 0.98636,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Nutzer",
+            "v": ""
+          },
+          {
+            "k": "Kapazität",
+            "v": ""
+          },
+          {
+            "k": "Unterkünfte",
+            "v": ""
+          },
+          {
+            "k": "Wasser / Versorgung",
+            "v": ""
+          },
+          {
+            "k": "Feuerstellen",
+            "v": ""
+          },
+          {
+            "k": "Umgebung",
+            "v": ""
+          },
+          {
+            "k": "Zugang",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Besonderheiten",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-012",
+        "x": 0.096435546875,
+        "y": 0.14751991775893086,
+        "title": "Unbekannter POI",
+        "cat": "mmflxnnhbh4g",
+        "kind": "place",
+        "templateId": "natur",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/unbekannter-poi-v1.webp",
+        "pinMarkerScale": 0.91,
+        "pinMarkerAnchorY": 0.5,
+        "text": "Art und Name dieses Orts sind noch unbekannt.",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-013",
+        "x": 0.654052734375,
+        "y": 0.19223849910048832,
+        "title": "Heiligtum",
+        "cat": "location-heiligtum",
+        "kind": "place",
+        "templateId": "institution",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/heiligtum.png",
+        "pinMarkerScale": 1.28409,
+        "pinMarkerAnchorY": 0.99091,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Gottheit / Verehrung",
+            "v": ""
+          },
+          {
+            "k": "Hüter",
+            "v": ""
+          },
+          {
+            "k": "Gemeinschaft",
+            "v": ""
+          },
+          {
+            "k": "Riten",
+            "v": ""
+          },
+          {
+            "k": "Opfergaben",
+            "v": ""
+          },
+          {
+            "k": "Reliquien",
+            "v": ""
+          },
+          {
+            "k": "Zugang",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Besonderheiten",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-014",
+        "x": 0.2666015625,
+        "y": 0.19275250578257516,
+        "title": "Holzfällerlager",
+        "cat": "location-holzfaellerlager",
+        "kind": "place",
+        "templateId": "handwerk",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/holzf-llerlager.png",
+        "pinMarkerScale": 0.93182,
+        "pinMarkerAnchorY": 0.98182,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Betreiber",
+            "v": ""
+          },
+          {
+            "k": "Schlaggebiet",
+            "v": ""
+          },
+          {
+            "k": "Holzarten",
+            "v": ""
+          },
+          {
+            "k": "Belegschaft",
+            "v": ""
+          },
+          {
+            "k": "Werkzeuge",
+            "v": ""
+          },
+          {
+            "k": "Transport",
+            "v": ""
+          },
+          {
+            "k": "Abnehmer",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Besonderheiten",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-015",
+        "x": 0.50927734375,
+        "y": 0.18041634541249035,
+        "title": "Unbekannter POI",
+        "cat": "mmflxnnhbh4g",
+        "kind": "place",
+        "templateId": "natur",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/unbekannter-poi-v1.webp",
+        "pinMarkerScale": 0.91,
+        "pinMarkerAnchorY": 0.5,
+        "text": "Art und Name dieses Orts sind noch unbekannt.",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-016",
+        "x": 0.1923828125,
+        "y": 0.21074273965561552,
+        "title": "Unbekannter POI",
+        "cat": "mmflxnnhbh4g",
+        "kind": "place",
+        "templateId": "natur",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/unbekannter-poi-v1.webp",
+        "pinMarkerScale": 0.91,
+        "pinMarkerAnchorY": 0.5,
+        "text": "Art und Name dieses Orts sind noch unbekannt.",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-017",
+        "x": 0.1005859375,
+        "y": 0.2618864045232588,
+        "title": "Bauernsiedlung",
+        "cat": "mmflrqajby8b",
+        "kind": "place",
+        "templateId": "siedlung",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/bauernsiedlung.png",
+        "pinMarkerScale": 1.03977,
+        "pinMarkerAnchorY": 0.99545,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Gewerbe",
+            "v": ""
+          },
+          {
+            "k": "Regierungstyp",
+            "v": ""
+          },
+          {
+            "k": "Führung",
+            "v": ""
+          },
+          {
+            "k": "Lehensherr",
+            "v": ""
+          },
+          {
+            "k": "Bevölkerung",
+            "v": ""
+          },
+          {
+            "k": "Einwohnerzahl",
+            "v": ""
+          },
+          {
+            "k": "Bekannte Familien",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Ressourcen",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-018",
+        "x": 0.333740234375,
+        "y": 0.2731945515291699,
+        "title": "Jagdhaus",
+        "cat": "location-jagdhaus",
+        "kind": "place",
+        "templateId": "gebaeude",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/j-gerhaus.png",
+        "pinMarkerScale": 1.17045,
+        "pinMarkerAnchorY": 0.98636,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Besitzer",
+            "v": ""
+          },
+          {
+            "k": "Bewohner",
+            "v": ""
+          },
+          {
+            "k": "Jagdrevier",
+            "v": ""
+          },
+          {
+            "k": "Wildbestand",
+            "v": ""
+          },
+          {
+            "k": "Ausrüstung",
+            "v": ""
+          },
+          {
+            "k": "Versorgung",
+            "v": ""
+          },
+          {
+            "k": "Zugang",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Besonderheiten",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-019",
+        "x": 0.844482421875,
+        "y": 0.30737599588794656,
+        "title": "Monsterhort",
+        "cat": "location-monsterhort",
+        "kind": "place",
+        "templateId": "monsterhort",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/kreaturenhort.png",
+        "pinMarkerScale": 1.65341,
+        "pinMarkerAnchorY": 0.97955,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Kreatur(en)",
+            "v": ""
+          },
+          {
+            "k": "Anzahl",
+            "v": ""
+          },
+          {
+            "k": "Gefährlichkeit",
+            "v": ""
+          },
+          {
+            "k": "Territorium",
+            "v": ""
+          },
+          {
+            "k": "Beute / Schatz",
+            "v": ""
+          },
+          {
+            "k": "Schwächen",
+            "v": ""
+          },
+          {
+            "k": "Verbündete",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-020",
+        "x": 0.922607421875,
+        "y": 0.2503212541763043,
+        "title": "Unbekannter POI",
+        "cat": "mmflxnnhbh4g",
+        "kind": "place",
+        "templateId": "natur",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/unbekannter-poi-v1.webp",
+        "pinMarkerScale": 0.91,
+        "pinMarkerAnchorY": 0.5,
+        "text": "Art und Name dieses Orts sind noch unbekannt.",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-021",
+        "x": 0.04638671875,
+        "y": 0.2588023644307376,
+        "title": "Unbekannter POI",
+        "cat": "mmflxnnhbh4g",
+        "kind": "place",
+        "templateId": "natur",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/unbekannter-poi-v1.webp",
+        "pinMarkerScale": 0.91,
+        "pinMarkerAnchorY": 0.5,
+        "text": "Art und Name dieses Orts sind noch unbekannt.",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-022",
+        "x": 0.47314453125,
+        "y": 0.2947828321768183,
+        "title": "Hausruine",
+        "cat": "location-hausruine",
+        "kind": "place",
+        "templateId": "ruine",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/zerst-rtes-heim.png",
+        "pinMarkerScale": 0.90909,
+        "pinMarkerAnchorY": 0.98636,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Ursprung",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Ursache des Verfalls",
+            "v": ""
+          },
+          {
+            "k": "Aktuelle Bewohner",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Schätze / Reliquien",
+            "v": ""
+          },
+          {
+            "k": "Gerüchte",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-023",
+        "x": 0.74853515625,
+        "y": 0.30891801593420715,
+        "title": "Banditenversteck",
+        "cat": "location-banditenlager",
+        "kind": "place",
+        "templateId": "monsterhort",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/banditenversteck2.png",
+        "pinMarkerScale": 0.9375,
+        "pinMarkerAnchorY": 0.99545,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Gruppierung",
+            "v": ""
+          },
+          {
+            "k": "Anführer",
+            "v": ""
+          },
+          {
+            "k": "Anzahl",
+            "v": ""
+          },
+          {
+            "k": "Aktivitäten",
+            "v": ""
+          },
+          {
+            "k": "Revier / Routen",
+            "v": ""
+          },
+          {
+            "k": "Vorräte / Beute",
+            "v": ""
+          },
+          {
+            "k": "Bewachung",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Besonderheiten",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-024",
+        "x": 0.61083984375,
+        "y": 0.3145720894371627,
+        "title": "Unbekannter POI",
+        "cat": "mmflxnnhbh4g",
+        "kind": "place",
+        "templateId": "natur",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/unbekannter-poi-v1.webp",
+        "pinMarkerScale": 0.91,
+        "pinMarkerAnchorY": 0.5,
+        "text": "Art und Name dieses Orts sind noch unbekannt.",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-025",
+        "x": 0.0859375,
+        "y": 0.32279619635055257,
+        "title": "Unbekannter POI",
+        "cat": "mmflxnnhbh4g",
+        "kind": "place",
+        "templateId": "natur",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/unbekannter-poi-v1.webp",
+        "pinMarkerScale": 0.91,
+        "pinMarkerAnchorY": 0.5,
+        "text": "Art und Name dieses Orts sind noch unbekannt.",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-026",
+        "x": 0.16748046875,
+        "y": 0.35851966075558983,
+        "title": "Bauernsiedlung",
+        "cat": "mmflrqajby8b",
+        "kind": "place",
+        "templateId": "siedlung",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/bauernsiedlung.png",
+        "pinMarkerScale": 1.03977,
+        "pinMarkerAnchorY": 0.99545,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Gewerbe",
+            "v": ""
+          },
+          {
+            "k": "Regierungstyp",
+            "v": ""
+          },
+          {
+            "k": "Führung",
+            "v": ""
+          },
+          {
+            "k": "Lehensherr",
+            "v": ""
+          },
+          {
+            "k": "Bevölkerung",
+            "v": ""
+          },
+          {
+            "k": "Einwohnerzahl",
+            "v": ""
+          },
+          {
+            "k": "Bekannte Familien",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Ressourcen",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-027",
+        "x": 0.47607421875,
+        "y": 0.35851966075558983,
+        "title": "Festung",
+        "cat": "location-festung",
+        "kind": "place",
+        "templateId": "militaer",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/festung.png",
+        "pinMarkerScale": 1.01136,
+        "pinMarkerAnchorY": 0.98636,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Befehlshaber",
+            "v": ""
+          },
+          {
+            "k": "Unterstellung",
+            "v": ""
+          },
+          {
+            "k": "Besatzung",
+            "v": ""
+          },
+          {
+            "k": "Aufgaben",
+            "v": ""
+          },
+          {
+            "k": "Ausrüstung",
+            "v": ""
+          },
+          {
+            "k": "Befestigung",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Gerüchte",
+            "v": ""
+          },
+          {
+            "k": "Besonderheiten",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-028",
+        "x": 0.301513671875,
+        "y": 0.37034181444358777,
+        "title": "Hausruine",
+        "cat": "location-hausruine",
+        "kind": "place",
+        "templateId": "ruine",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/zerst-rtes-heim.png",
+        "pinMarkerScale": 0.90909,
+        "pinMarkerAnchorY": 0.98636,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Ursprung",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Ursache des Verfalls",
+            "v": ""
+          },
+          {
+            "k": "Aktuelle Bewohner",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Schätze / Reliquien",
+            "v": ""
+          },
+          {
+            "k": "Gerüchte",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-029",
+        "x": 0.91064453125,
+        "y": 0.3883320483166281,
+        "title": "Jagdhaus",
+        "cat": "location-jagdhaus",
+        "kind": "place",
+        "templateId": "gebaeude",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/j-gerhaus.png",
+        "pinMarkerScale": 1.16477,
+        "pinMarkerAnchorY": 0.98636,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Besitzer",
+            "v": ""
+          },
+          {
+            "k": "Bewohner",
+            "v": ""
+          },
+          {
+            "k": "Jagdrevier",
+            "v": ""
+          },
+          {
+            "k": "Wildbestand",
+            "v": ""
+          },
+          {
+            "k": "Ausrüstung",
+            "v": ""
+          },
+          {
+            "k": "Versorgung",
+            "v": ""
+          },
+          {
+            "k": "Zugang",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Besonderheiten",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-030",
+        "x": 0.02001953125,
+        "y": 0.4004112053456695,
+        "title": "Taverne",
+        "cat": "mmflvj37jbh2",
+        "kind": "place",
+        "templateId": "gastbetrieb",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/taverne.png",
+        "pinMarkerScale": 1.16477,
+        "pinMarkerAnchorY": 0.98636,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Betreiber",
+            "v": ""
+          },
+          {
+            "k": "Speisen / Getränke",
+            "v": ""
+          },
+          {
+            "k": "Unterkunft",
+            "v": ""
+          },
+          {
+            "k": "Preislage",
+            "v": ""
+          },
+          {
+            "k": "Öffnungszeiten",
+            "v": ""
+          },
+          {
+            "k": "Stammgäste",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Gerüchte",
+            "v": ""
+          },
+          {
+            "k": "Besonderheiten",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-031",
+        "x": 0.562255859375,
+        "y": 0.4209714726291442,
+        "title": "Jagdhaus",
+        "cat": "location-jagdhaus",
+        "kind": "place",
+        "templateId": "gebaeude",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/j-gerhaus.png",
+        "pinMarkerScale": 1.16477,
+        "pinMarkerAnchorY": 0.98636,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Besitzer",
+            "v": ""
+          },
+          {
+            "k": "Bewohner",
+            "v": ""
+          },
+          {
+            "k": "Jagdrevier",
+            "v": ""
+          },
+          {
+            "k": "Wildbestand",
+            "v": ""
+          },
+          {
+            "k": "Ausrüstung",
+            "v": ""
+          },
+          {
+            "k": "Versorgung",
+            "v": ""
+          },
+          {
+            "k": "Zugang",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Besonderheiten",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-032",
+        "x": 0.4208984375,
+        "y": 0.43998971986635826,
+        "title": "Landgut",
+        "cat": "location-landgut",
+        "kind": "place",
+        "templateId": "landwirtschaft",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/landgut.png",
+        "pinMarkerScale": 1.21591,
+        "pinMarkerAnchorY": 0.98636,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Besitzer",
+            "v": ""
+          },
+          {
+            "k": "Bewirtschaftung",
+            "v": ""
+          },
+          {
+            "k": "Anbau",
+            "v": ""
+          },
+          {
+            "k": "Erzeugnisse",
+            "v": ""
+          },
+          {
+            "k": "Fläche",
+            "v": ""
+          },
+          {
+            "k": "Arbeitskräfte",
+            "v": ""
+          },
+          {
+            "k": "Versorgung / Abnehmer",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Besonderheiten",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-033",
+        "x": 0.73779296875,
+        "y": 0.45592392701105117,
+        "title": "Holzfällerlager",
+        "cat": "location-holzfaellerlager",
+        "kind": "place",
+        "templateId": "handwerk",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/holzf-llerlager.png",
+        "pinMarkerScale": 0.94318,
+        "pinMarkerAnchorY": 0.98182,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Betreiber",
+            "v": ""
+          },
+          {
+            "k": "Schlaggebiet",
+            "v": ""
+          },
+          {
+            "k": "Holzarten",
+            "v": ""
+          },
+          {
+            "k": "Belegschaft",
+            "v": ""
+          },
+          {
+            "k": "Werkzeuge",
+            "v": ""
+          },
+          {
+            "k": "Transport",
+            "v": ""
+          },
+          {
+            "k": "Abnehmer",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Besonderheiten",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-034",
+        "x": 0.13427734375,
+        "y": 0.4510408635312259,
+        "title": "Obstplantage",
+        "cat": "location-obstplantage",
+        "kind": "place",
+        "templateId": "landwirtschaft",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/obstplantage.png",
+        "pinMarkerScale": 1.0625,
+        "pinMarkerAnchorY": 0.975,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Besitzer",
+            "v": ""
+          },
+          {
+            "k": "Bewirtschaftung",
+            "v": ""
+          },
+          {
+            "k": "Anbau",
+            "v": ""
+          },
+          {
+            "k": "Erzeugnisse",
+            "v": ""
+          },
+          {
+            "k": "Fläche",
+            "v": ""
+          },
+          {
+            "k": "Arbeitskräfte",
+            "v": ""
+          },
+          {
+            "k": "Versorgung / Abnehmer",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Besonderheiten",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-035",
+        "x": 0.0615234375,
+        "y": 0.4405037265484451,
+        "title": "Unbekannter POI",
+        "cat": "mmflxnnhbh4g",
+        "kind": "place",
+        "templateId": "natur",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/unbekannter-poi-v1.webp",
+        "pinMarkerScale": 0.91,
+        "pinMarkerAnchorY": 0.5,
+        "text": "Art und Name dieses Orts sind noch unbekannt.",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-036",
+        "x": 0.474365234375,
+        "y": 0.4898483680287844,
+        "title": "Hausruine",
+        "cat": "location-hausruine",
+        "kind": "place",
+        "templateId": "ruine",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/zerst-rtes-heim.png",
+        "pinMarkerScale": 0.90909,
+        "pinMarkerAnchorY": 0.98636,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Ursprung",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Ursache des Verfalls",
+            "v": ""
+          },
+          {
+            "k": "Aktuelle Bewohner",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Schätze / Reliquien",
+            "v": ""
+          },
+          {
+            "k": "Gerüchte",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-037",
+        "x": 0.6416015625,
+        "y": 0.45592392701105117,
+        "title": "Unbekannter POI",
+        "cat": "mmflxnnhbh4g",
+        "kind": "place",
+        "templateId": "natur",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/unbekannter-poi-v1.webp",
+        "pinMarkerScale": 0.91,
+        "pinMarkerAnchorY": 0.5,
+        "text": "Art und Name dieses Orts sind noch unbekannt.",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-038",
+        "x": 0.33349609375,
+        "y": 0.5024415317399126,
+        "title": "Bauernsiedlung",
+        "cat": "mmflrqajby8b",
+        "kind": "place",
+        "templateId": "siedlung",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/bauernsiedlung.png",
+        "pinMarkerScale": 1.03977,
+        "pinMarkerAnchorY": 0.99545,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Gewerbe",
+            "v": ""
+          },
+          {
+            "k": "Regierungstyp",
+            "v": ""
+          },
+          {
+            "k": "Führung",
+            "v": ""
+          },
+          {
+            "k": "Lehensherr",
+            "v": ""
+          },
+          {
+            "k": "Bevölkerung",
+            "v": ""
+          },
+          {
+            "k": "Einwohnerzahl",
+            "v": ""
+          },
+          {
+            "k": "Bekannte Familien",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Ressourcen",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-039",
+        "x": 0.884521484375,
+        "y": 0.5260858391159086,
+        "title": "Zoll- und Grenzposten",
+        "cat": "location-grenzposten",
+        "kind": "place",
+        "templateId": "verwaltung",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/zoll-grenzposten.png",
+        "pinMarkerScale": 1,
+        "pinMarkerAnchorY": 0.98636,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Zuständigkeit",
+            "v": ""
+          },
+          {
+            "k": "Leitung",
+            "v": ""
+          },
+          {
+            "k": "Grenze / Übergang",
+            "v": ""
+          },
+          {
+            "k": "Besatzung",
+            "v": ""
+          },
+          {
+            "k": "Kontrollen",
+            "v": ""
+          },
+          {
+            "k": "Zölle / Abgaben",
+            "v": ""
+          },
+          {
+            "k": "Durchlasszeiten",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Besonderheiten",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-040",
+        "x": 0.2197265625,
+        "y": 0.5296838858905166,
+        "title": "Obstplantage",
+        "cat": "location-obstplantage",
+        "kind": "place",
+        "templateId": "landwirtschaft",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/obstplantage.png",
+        "pinMarkerScale": 1.05682,
+        "pinMarkerAnchorY": 0.975,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Besitzer",
+            "v": ""
+          },
+          {
+            "k": "Bewirtschaftung",
+            "v": ""
+          },
+          {
+            "k": "Anbau",
+            "v": ""
+          },
+          {
+            "k": "Erzeugnisse",
+            "v": ""
+          },
+          {
+            "k": "Fläche",
+            "v": ""
+          },
+          {
+            "k": "Arbeitskräfte",
+            "v": ""
+          },
+          {
+            "k": "Versorgung / Abnehmer",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Besonderheiten",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-041",
+        "x": 0.805419921875,
+        "y": 0.5520431765612953,
+        "title": "Landgut",
+        "cat": "location-landgut",
+        "kind": "place",
+        "templateId": "landwirtschaft",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/landgut.png",
+        "pinMarkerScale": 1.21591,
+        "pinMarkerAnchorY": 0.98636,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Besitzer",
+            "v": ""
+          },
+          {
+            "k": "Bewirtschaftung",
+            "v": ""
+          },
+          {
+            "k": "Anbau",
+            "v": ""
+          },
+          {
+            "k": "Erzeugnisse",
+            "v": ""
+          },
+          {
+            "k": "Fläche",
+            "v": ""
+          },
+          {
+            "k": "Arbeitskräfte",
+            "v": ""
+          },
+          {
+            "k": "Versorgung / Abnehmer",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Besonderheiten",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-hauptort",
+        "x": 0.451904296875,
+        "y": 0.6494474428167566,
+        "title": "Llysfaen",
+        "cat": "mmflwdjfl6ah",
+        "kind": "place",
+        "templateId": "siedlung",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/orte/llysfaen-stadtmarker-v1.webp",
+        "pinMarkerScale": 3,
+        "pinMarkerAnchorY": 0.943359375,
+        "img": "/Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/herrschaft-der-wyrm/llysfaen-bannkreis/llysfaen/Kartenbilder/LlysfaenStadt.webp",
+        "imgLink": "/Karten/karte.html?map=cenyr-celtigerns-wacht-llamrais-ankunft-wyrm-llysfaen-stadtkarte",
+        "imgPosition": "full",
+        "crest": "/Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Llysfaen.png",
+        "house": "Haus Wyrm",
+        "table": [
+          {
+            "k": "Typ",
+            "v": "Hauptort des Bannkreises"
+          },
+          {
+            "k": "Zugehörigkeit",
+            "v": "Herrschaft der Wyrm"
+          },
+          {
+            "k": "Gewerbe",
+            "v": "Pferdezucht, Viehzucht und Futteranbau"
+          }
+        ],
+        "text": "Llysfaen ist der Hauptort seines Bannkreises. Die Bauernsiedlung liegt an der Hauptstraße von Celtigerns Wacht. Pferdezucht, Viehzucht und Futteranbau prägen den Ort.\n\n[URL=/Karten/karte.html?map=cenyr-celtigerns-wacht-llamrais-ankunft-wyrm-llysfaen-stadtkarte]Stadtkarte öffnen[/URL]\n[URL=/Orte/grossstadt.html?id=lysfaen]Ortsseite öffnen[/URL]",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-043",
+        "x": 0.5732421875,
+        "y": 0.5201747622719095,
+        "title": "Unbekannter POI",
+        "cat": "mmflxnnhbh4g",
+        "kind": "place",
+        "templateId": "natur",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/unbekannter-poi-v1.webp",
+        "pinMarkerScale": 0.91,
+        "pinMarkerAnchorY": 0.5,
+        "text": "Art und Name dieses Orts sind noch unbekannt.",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-044",
+        "x": 0.728515625,
+        "y": 0.5813415574402467,
+        "title": "Bauernsiedlung",
+        "cat": "mmflrqajby8b",
+        "kind": "place",
+        "templateId": "siedlung",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/bauernsiedlung.png",
+        "pinMarkerScale": 1.03977,
+        "pinMarkerAnchorY": 0.99545,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Gewerbe",
+            "v": ""
+          },
+          {
+            "k": "Regierungstyp",
+            "v": ""
+          },
+          {
+            "k": "Führung",
+            "v": ""
+          },
+          {
+            "k": "Lehensherr",
+            "v": ""
+          },
+          {
+            "k": "Bevölkerung",
+            "v": ""
+          },
+          {
+            "k": "Einwohnerzahl",
+            "v": ""
+          },
+          {
+            "k": "Bekannte Familien",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Ressourcen",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-045",
+        "x": 0.03564453125,
+        "y": 0.5905936777178104,
+        "title": "Zoll- und Grenzposten",
+        "cat": "location-grenzposten",
+        "kind": "place",
+        "templateId": "verwaltung",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/zoll-grenzposten.png",
+        "pinMarkerScale": 0.99432,
+        "pinMarkerAnchorY": 0.98636,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Zuständigkeit",
+            "v": ""
+          },
+          {
+            "k": "Leitung",
+            "v": ""
+          },
+          {
+            "k": "Grenze / Übergang",
+            "v": ""
+          },
+          {
+            "k": "Besatzung",
+            "v": ""
+          },
+          {
+            "k": "Kontrollen",
+            "v": ""
+          },
+          {
+            "k": "Zölle / Abgaben",
+            "v": ""
+          },
+          {
+            "k": "Durchlasszeiten",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Besonderheiten",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-046",
+        "x": 0.65966796875,
+        "y": 0.6106399383191982,
+        "title": "Taverne",
+        "cat": "mmflvj37jbh2",
+        "kind": "place",
+        "templateId": "gastbetrieb",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/taverne.png",
+        "pinMarkerScale": 1.16477,
+        "pinMarkerAnchorY": 0.98636,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Betreiber",
+            "v": ""
+          },
+          {
+            "k": "Speisen / Getränke",
+            "v": ""
+          },
+          {
+            "k": "Unterkunft",
+            "v": ""
+          },
+          {
+            "k": "Preislage",
+            "v": ""
+          },
+          {
+            "k": "Öffnungszeiten",
+            "v": ""
+          },
+          {
+            "k": "Stammgäste",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Gerüchte",
+            "v": ""
+          },
+          {
+            "k": "Besonderheiten",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-047",
+        "x": 0.937255859375,
+        "y": 0.6319712156258032,
+        "title": "Grube",
+        "cat": "location-mine",
+        "kind": "place",
+        "templateId": "handwerk",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/grube.png",
+        "pinMarkerScale": 0.84091,
+        "pinMarkerAnchorY": 0.98636,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Betreiber",
+            "v": ""
+          },
+          {
+            "k": "Rohstoffe",
+            "v": ""
+          },
+          {
+            "k": "Abbauweise",
+            "v": ""
+          },
+          {
+            "k": "Tiefe / Stollen",
+            "v": ""
+          },
+          {
+            "k": "Belegschaft",
+            "v": ""
+          },
+          {
+            "k": "Fördermenge",
+            "v": ""
+          },
+          {
+            "k": "Sicherung",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Besonderheiten",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-048",
+        "x": 0.190185546875,
+        "y": 0.6319712156258032,
+        "title": "Poststation",
+        "cat": "location-poststation",
+        "kind": "place",
+        "templateId": "verwaltung",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/poststation.png",
+        "pinMarkerScale": 0.80682,
+        "pinMarkerAnchorY": 0.98636,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Leitung",
+            "v": ""
+          },
+          {
+            "k": "Postrouten",
+            "v": ""
+          },
+          {
+            "k": "Boten / Kutscher",
+            "v": ""
+          },
+          {
+            "k": "Pferde / Fahrzeuge",
+            "v": ""
+          },
+          {
+            "k": "Fahrzeiten",
+            "v": ""
+          },
+          {
+            "k": "Dienstleistungen",
+            "v": ""
+          },
+          {
+            "k": "Gebühren",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Besonderheiten",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-049",
+        "x": 0.75341796875,
+        "y": 0.6291441788743254,
+        "title": "Unbekannter POI",
+        "cat": "mmflxnnhbh4g",
+        "kind": "place",
+        "templateId": "natur",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/unbekannter-poi-v1.webp",
+        "pinMarkerScale": 0.91,
+        "pinMarkerAnchorY": 0.5,
+        "text": "Art und Name dieses Orts sind noch unbekannt.",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-050",
+        "x": 0.09716796875,
+        "y": 0.6450783860190182,
+        "title": "Unbekannter POI",
+        "cat": "mmflxnnhbh4g",
+        "kind": "place",
+        "templateId": "natur",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/unbekannter-poi-v1.webp",
+        "pinMarkerScale": 0.91,
+        "pinMarkerAnchorY": 0.5,
+        "text": "Art und Name dieses Orts sind noch unbekannt.",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-051",
+        "x": 0.88623046875,
+        "y": 0.6561295296838859,
+        "title": "Unbekannter POI",
+        "cat": "mmflxnnhbh4g",
+        "kind": "place",
+        "templateId": "natur",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/unbekannter-poi-v1.webp",
+        "pinMarkerScale": 0.91,
+        "pinMarkerAnchorY": 0.5,
+        "text": "Art und Name dieses Orts sind noch unbekannt.",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-052",
+        "x": 0.670654296875,
+        "y": 0.705988177846312,
+        "title": "Hausruine",
+        "cat": "location-hausruine",
+        "kind": "place",
+        "templateId": "ruine",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/zerst-rtes-heim.png",
+        "pinMarkerScale": 0.91477,
+        "pinMarkerAnchorY": 0.98636,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Ursprung",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Ursache des Verfalls",
+            "v": ""
+          },
+          {
+            "k": "Aktuelle Bewohner",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Schätze / Reliquien",
+            "v": ""
+          },
+          {
+            "k": "Gerüchte",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-053",
+        "x": 0.376953125,
+        "y": 0.6782318170136212,
+        "title": "Unbekannter POI",
+        "cat": "mmflxnnhbh4g",
+        "kind": "place",
+        "templateId": "natur",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/unbekannter-poi-v1.webp",
+        "pinMarkerScale": 0.91,
+        "pinMarkerAnchorY": 0.5,
+        "text": "Art und Name dieses Orts sind noch unbekannt.",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-054",
+        "x": 0.45947265625,
+        "y": 0.7509637625289128,
+        "title": "Monsterhort",
+        "cat": "location-monsterhort",
+        "kind": "place",
+        "templateId": "monsterhort",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/kreaturenhort.png",
+        "pinMarkerScale": 1.875,
+        "pinMarkerAnchorY": 0.97955,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Kreatur(en)",
+            "v": ""
+          },
+          {
+            "k": "Anzahl",
+            "v": ""
+          },
+          {
+            "k": "Gefährlichkeit",
+            "v": ""
+          },
+          {
+            "k": "Territorium",
+            "v": ""
+          },
+          {
+            "k": "Beute / Schatz",
+            "v": ""
+          },
+          {
+            "k": "Schwächen",
+            "v": ""
+          },
+          {
+            "k": "Verbündete",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-055",
+        "x": 0.03466796875,
+        "y": 0.7011051143664868,
+        "title": "Unbekannter POI",
+        "cat": "mmflxnnhbh4g",
+        "kind": "place",
+        "templateId": "natur",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/unbekannter-poi-v1.webp",
+        "pinMarkerScale": 0.91,
+        "pinMarkerAnchorY": 0.5,
+        "text": "Art und Name dieses Orts sind noch unbekannt.",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-056",
+        "x": 0.15869140625,
+        "y": 0.7322025186327422,
+        "title": "Bauernsiedlung",
+        "cat": "mmflrqajby8b",
+        "kind": "place",
+        "templateId": "siedlung",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/bauernsiedlung.png",
+        "pinMarkerScale": 1.03977,
+        "pinMarkerAnchorY": 0.99545,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Gewerbe",
+            "v": ""
+          },
+          {
+            "k": "Regierungstyp",
+            "v": ""
+          },
+          {
+            "k": "Führung",
+            "v": ""
+          },
+          {
+            "k": "Lehensherr",
+            "v": ""
+          },
+          {
+            "k": "Bevölkerung",
+            "v": ""
+          },
+          {
+            "k": "Einwohnerzahl",
+            "v": ""
+          },
+          {
+            "k": "Bekannte Familien",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Ressourcen",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-057",
+        "x": 0.94580078125,
+        "y": 0.7679259830377795,
+        "title": "Fischerhütte",
+        "cat": "location-fischerei",
+        "kind": "place",
+        "templateId": "handwerk",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/fischerh-tte.png",
+        "pinMarkerScale": 0.89773,
+        "pinMarkerAnchorY": 0.99545,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Betreiber",
+            "v": ""
+          },
+          {
+            "k": "Fanggebiet",
+            "v": ""
+          },
+          {
+            "k": "Fischarten",
+            "v": ""
+          },
+          {
+            "k": "Boote / Gerät",
+            "v": ""
+          },
+          {
+            "k": "Fangzeiten",
+            "v": ""
+          },
+          {
+            "k": "Verarbeitung",
+            "v": ""
+          },
+          {
+            "k": "Abnehmer",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Besonderheiten",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-058",
+        "x": 0.854248046875,
+        "y": 0.7877152402981239,
+        "title": "Landgut",
+        "cat": "location-landgut",
+        "kind": "place",
+        "templateId": "landwirtschaft",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/landgut.png",
+        "pinMarkerScale": 1.21591,
+        "pinMarkerAnchorY": 0.98636,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Besitzer",
+            "v": ""
+          },
+          {
+            "k": "Bewirtschaftung",
+            "v": ""
+          },
+          {
+            "k": "Anbau",
+            "v": ""
+          },
+          {
+            "k": "Erzeugnisse",
+            "v": ""
+          },
+          {
+            "k": "Fläche",
+            "v": ""
+          },
+          {
+            "k": "Arbeitskräfte",
+            "v": ""
+          },
+          {
+            "k": "Versorgung / Abnehmer",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Besonderheiten",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-059",
+        "x": 0.283935546875,
+        "y": 0.796710357234644,
+        "title": "Hausruine",
+        "cat": "location-hausruine",
+        "kind": "place",
+        "templateId": "ruine",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/zerst-rtes-heim.png",
+        "pinMarkerScale": 0.90909,
+        "pinMarkerAnchorY": 0.98636,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Ursprung",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Ursache des Verfalls",
+            "v": ""
+          },
+          {
+            "k": "Aktuelle Bewohner",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Schätze / Reliquien",
+            "v": ""
+          },
+          {
+            "k": "Gerüchte",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-060",
+        "x": 0.564697265625,
+        "y": 0.7710100231303006,
+        "title": "Unbekannter POI",
+        "cat": "mmflxnnhbh4g",
+        "kind": "place",
+        "templateId": "natur",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/unbekannter-poi-v1.webp",
+        "pinMarkerScale": 0.91,
+        "pinMarkerAnchorY": 0.5,
+        "text": "Art und Name dieses Orts sind noch unbekannt.",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-061",
+        "x": 0.751953125,
+        "y": 0.8057054741711642,
+        "title": "Handelskontor",
+        "cat": "location-handelskontor",
+        "kind": "place",
+        "templateId": "handel",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/kontor.png",
+        "pinMarkerScale": 0.83523,
+        "pinMarkerAnchorY": 0.98182,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Betreiber",
+            "v": ""
+          },
+          {
+            "k": "Waren / Angebot",
+            "v": ""
+          },
+          {
+            "k": "Markt- / Öffnungszeiten",
+            "v": ""
+          },
+          {
+            "k": "Lieferanten",
+            "v": ""
+          },
+          {
+            "k": "Kundschaft",
+            "v": ""
+          },
+          {
+            "k": "Gebühren / Abgaben",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Gerüchte",
+            "v": ""
+          },
+          {
+            "k": "Besonderheiten",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-062",
+        "x": 0.508056640625,
+        "y": 0.8604471858134156,
+        "title": "Hexenhütte",
+        "cat": "location-hexenhuette",
+        "kind": "place",
+        "templateId": "gebaeude",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/hexenhaus.png",
+        "pinMarkerScale": 1.00568,
+        "pinMarkerAnchorY": 0.98182,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Bewohner",
+            "v": ""
+          },
+          {
+            "k": "Zugehörigkeit",
+            "v": ""
+          },
+          {
+            "k": "Schwerpunkt / Magie",
+            "v": ""
+          },
+          {
+            "k": "Räume / Anlagen",
+            "v": ""
+          },
+          {
+            "k": "Dienste",
+            "v": ""
+          },
+          {
+            "k": "Schutz / Bann",
+            "v": ""
+          },
+          {
+            "k": "Zugang",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Besonderheiten",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-063",
+        "x": 0.322509765625,
+        "y": 0.8630172192238499,
+        "title": "Unbekannter POI",
+        "cat": "mmflxnnhbh4g",
+        "kind": "place",
+        "templateId": "natur",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/unbekannter-poi-v1.webp",
+        "pinMarkerScale": 0.91,
+        "pinMarkerAnchorY": 0.5,
+        "text": "Art und Name dieses Orts sind noch unbekannt.",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-064",
+        "x": 0.62841796875,
+        "y": 0.9175019275250579,
+        "title": "Fischerhütte",
+        "cat": "location-fischerei",
+        "kind": "place",
+        "templateId": "handwerk",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/fischerh-tte.png",
+        "pinMarkerScale": 0.90341,
+        "pinMarkerAnchorY": 0.99545,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Betreiber",
+            "v": ""
+          },
+          {
+            "k": "Fanggebiet",
+            "v": ""
+          },
+          {
+            "k": "Fischarten",
+            "v": ""
+          },
+          {
+            "k": "Boote / Gerät",
+            "v": ""
+          },
+          {
+            "k": "Fangzeiten",
+            "v": ""
+          },
+          {
+            "k": "Verarbeitung",
+            "v": ""
+          },
+          {
+            "k": "Abnehmer",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Besonderheiten",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-065",
+        "x": 0.538330078125,
+        "y": 0.9372911847854022,
+        "title": "Landgut",
+        "cat": "location-landgut",
+        "kind": "place",
+        "templateId": "landwirtschaft",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/landgut.png",
+        "pinMarkerScale": 1.21591,
+        "pinMarkerAnchorY": 0.98636,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Besitzer",
+            "v": ""
+          },
+          {
+            "k": "Bewirtschaftung",
+            "v": ""
+          },
+          {
+            "k": "Anbau",
+            "v": ""
+          },
+          {
+            "k": "Erzeugnisse",
+            "v": ""
+          },
+          {
+            "k": "Fläche",
+            "v": ""
+          },
+          {
+            "k": "Arbeitskräfte",
+            "v": ""
+          },
+          {
+            "k": "Versorgung / Abnehmer",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Besonderheiten",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-066",
+        "x": 0.378173828125,
+        "y": 0.9501413518375739,
+        "title": "Landgut",
+        "cat": "location-landgut",
+        "kind": "place",
+        "templateId": "landwirtschaft",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/landgut.png",
+        "pinMarkerScale": 1.21591,
+        "pinMarkerAnchorY": 0.98636,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Besitzer",
+            "v": ""
+          },
+          {
+            "k": "Bewirtschaftung",
+            "v": ""
+          },
+          {
+            "k": "Anbau",
+            "v": ""
+          },
+          {
+            "k": "Erzeugnisse",
+            "v": ""
+          },
+          {
+            "k": "Fläche",
+            "v": ""
+          },
+          {
+            "k": "Arbeitskräfte",
+            "v": ""
+          },
+          {
+            "k": "Versorgung / Abnehmer",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Besonderheiten",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "llysfaen-bannkreis-marker-068",
+        "x": 0.4443359375,
+        "y": 0.986378822924698,
+        "title": "Festung",
+        "cat": "location-festung",
+        "kind": "place",
+        "templateId": "militaer",
+        "region": "Llysfaens Bannkreis",
+        "pinMarker": "/Karten/assets/icons/welt/festung.png",
+        "pinMarkerScale": 1.00568,
+        "pinMarkerAnchorY": 0.98636,
+        "table": [
+          {
+            "k": "Name",
+            "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": ""
+          },
+          {
+            "k": "Befehlshaber",
+            "v": ""
+          },
+          {
+            "k": "Unterstellung",
+            "v": ""
+          },
+          {
+            "k": "Besatzung",
+            "v": ""
+          },
+          {
+            "k": "Aufgaben",
+            "v": ""
+          },
+          {
+            "k": "Ausrüstung",
+            "v": ""
+          },
+          {
+            "k": "Befestigung",
+            "v": ""
+          },
+          {
+            "k": "Zustand",
+            "v": ""
+          },
+          {
+            "k": "Gerüchte",
+            "v": ""
+          },
+          {
+            "k": "Besonderheiten",
+            "v": ""
+          }
+        ],
+        "text": "",
+        "secret": false
+      }
+    ],
+    "dotSize": 80,
+    "lblSize": 50,
     "regionIcon": "",
     "regionTitle": "Llysfaen – Bannkreis",
     "layerNames": {
@@ -14,7 +3101,617 @@
       "regions": "Regionen",
       "pins": "Markierungen"
     },
-    "dm": { "sessions": [], "notes": "", "groupStatus": {} },
-    "markerCatalog": []
+    "dm": {
+      "sessions": [],
+      "notes": "",
+      "groupStatus": {}
+    },
+    "markerCatalog": [
+      {
+        "id": "llysfaen-stadtmarker",
+        "url": "/Karten/assets/icons/orte/llysfaen-stadtmarker-v1.webp",
+        "name": "Llysfaen",
+        "group": "Llysfaens Bannkreis"
+      },
+      {
+        "id": "unbekannter-poi",
+        "url": "/Karten/assets/icons/welt/unbekannter-poi-v1.webp",
+        "name": "Unbekannter POI",
+        "group": "Llysfaens Bannkreis"
+      }
+    ],
+    "cats": [
+      {
+        "id": "mmflrbzxydg7",
+        "label": "Hauptstadt",
+        "color": "#ff0000"
+      },
+      {
+        "id": "mmflrqajby8b",
+        "label": "Bauernsiedlung",
+        "color": "#6060b0"
+      },
+      {
+        "id": "mmflry5furso",
+        "label": "Hafensiedlung",
+        "color": "#b03030"
+      },
+      {
+        "id": "mmfls5afqqpr",
+        "label": "Burgsiedlung",
+        "color": "#9050b0"
+      },
+      {
+        "id": "mmflsfqh3sft",
+        "label": "Handelssiedlung",
+        "color": "#3a8a3a"
+      },
+      {
+        "id": "mmflsrndeiee",
+        "label": "Brückensiedlung",
+        "color": "#2a7aaa"
+      },
+      {
+        "id": "mmflt1x3v22o",
+        "label": "Bergbausiedlung",
+        "color": "#7a6040"
+      },
+      {
+        "id": "mmflt7uj831y",
+        "label": "Waldsiedlung",
+        "color": "#c07030"
+      },
+      {
+        "id": "mmflteurd4n5",
+        "label": "Kirchensiedlung",
+        "color": "#508080"
+      },
+      {
+        "id": "mmfltia1m3s7",
+        "label": "Leuchtturmsiedlung",
+        "color": "#c49a20"
+      },
+      {
+        "id": "mmfltullsctk",
+        "label": "Festungssiedlung",
+        "color": "#6060b0"
+      },
+      {
+        "id": "mmflvj37jbh2",
+        "label": "Taverne",
+        "color": "#b03030"
+      },
+      {
+        "id": "mmflvquv2rr3",
+        "label": "Siedlungsruine",
+        "color": "#9050b0"
+      },
+      {
+        "id": "mmflw1z5ko6e",
+        "label": "Stadtruine",
+        "color": "#3a8a3a"
+      },
+      {
+        "id": "mmflw73t2e8v",
+        "label": "Bardensiedlung",
+        "color": "#2a7aaa"
+      },
+      {
+        "id": "mmflwdjfl6ah",
+        "label": "Stadt",
+        "color": "#7a6040"
+      },
+      {
+        "id": "mmflwmdfcyua",
+        "label": "Turmruine",
+        "color": "#c07030"
+      },
+      {
+        "id": "mmflwxad8w1j",
+        "label": "Schiffswrack",
+        "color": "#508080"
+      },
+      {
+        "id": "mmflx4731uj6",
+        "label": "Turnierplatz",
+        "color": "#c49a20"
+      },
+      {
+        "id": "mmflxnnhbh4g",
+        "label": "Besondere Orte",
+        "color": "#6060b0"
+      },
+      {
+        "id": "location-dorf",
+        "label": "Dorf",
+        "color": "#7a6040",
+        "marker": "/Karten/assets/icons/welt/bardensiedlung.png"
+      },
+      {
+        "id": "location-flusssiedlung",
+        "label": "Flusssiedlung",
+        "color": "#2a7aaa",
+        "marker": "/Karten/assets/icons/welt/flusssiedlung.png"
+      },
+      {
+        "id": "location-bauernhof",
+        "label": "Bauernhof",
+        "color": "#3a8a3a",
+        "marker": "/Karten/assets/icons/welt/bauernsiedlung.png"
+      },
+      {
+        "id": "location-landgut",
+        "label": "Landgut",
+        "color": "#906438",
+        "marker": "/Karten/assets/icons/welt/landgut.png"
+      },
+      {
+        "id": "location-anwesen",
+        "label": "Anwesen",
+        "color": "#b08030",
+        "marker": "/Karten/assets/icons/welt/anwesen.png"
+      },
+      {
+        "id": "location-rittergut",
+        "label": "Rittergut",
+        "color": "#508080",
+        "marker": "/Karten/assets/icons/welt/kleine-burg.png"
+      },
+      {
+        "id": "location-weingut",
+        "label": "Weingut",
+        "color": "#a45630",
+        "marker": "/Karten/assets/icons/welt/weingut.png"
+      },
+      {
+        "id": "location-obstplantage",
+        "label": "Obstplantage",
+        "color": "#6060b0",
+        "marker": "/Karten/assets/icons/welt/obstplantage.png"
+      },
+      {
+        "id": "location-viehweide",
+        "label": "Viehweide",
+        "color": "#7a6040",
+        "marker": "/Karten/assets/icons/welt/weide.png"
+      },
+      {
+        "id": "location-gestuet",
+        "label": "Gestüt",
+        "color": "#3a8a3a",
+        "marker": "/Karten/assets/icons/welt/gest-t.png"
+      },
+      {
+        "id": "location-muehle",
+        "label": "Mühle",
+        "color": "#906438",
+        "marker": "/Karten/assets/icons/welt/m-hle.png"
+      },
+      {
+        "id": "location-mine",
+        "label": "Mine",
+        "color": "#b08030",
+        "marker": "/Karten/assets/icons/welt/einzelnemine.png"
+      },
+      {
+        "id": "location-steinbruch",
+        "label": "Steinbruch",
+        "color": "#508080",
+        "marker": "/Karten/assets/icons/welt/steinbruch-1.png"
+      },
+      {
+        "id": "location-schmiede",
+        "label": "Schmiede",
+        "color": "#a45630",
+        "marker": "/Karten/assets/icons/welt/schmiede.png"
+      },
+      {
+        "id": "location-brauerei",
+        "label": "Brauerei",
+        "color": "#6060b0",
+        "marker": "/Karten/assets/icons/welt/brauersiedlung.png"
+      },
+      {
+        "id": "location-fischerei",
+        "label": "Fischerei",
+        "color": "#7a6040",
+        "marker": "/Karten/assets/icons/welt/fischerh-tte.png"
+      },
+      {
+        "id": "location-holzfaellerlager",
+        "label": "Holzfällerlager",
+        "color": "#3a8a3a",
+        "marker": "/Karten/assets/icons/welt/holzf-llerlager.png"
+      },
+      {
+        "id": "location-koehlerei",
+        "label": "Köhlerei",
+        "color": "#906438",
+        "marker": "/Karten/assets/icons/welt/k-hler3.png"
+      },
+      {
+        "id": "location-imkerei",
+        "label": "Imkerei",
+        "color": "#b08030",
+        "marker": "/Karten/assets/icons/welt/imkerhof.png"
+      },
+      {
+        "id": "location-handelskontor",
+        "label": "Handelskontor",
+        "color": "#508080",
+        "marker": "/Karten/assets/icons/welt/kontor.png"
+      },
+      {
+        "id": "location-markt",
+        "label": "Markt",
+        "color": "#a45630",
+        "marker": "/Karten/assets/icons/welt/marktstand.png"
+      },
+      {
+        "id": "location-gildenhaus",
+        "label": "Gildenhaus",
+        "color": "#6060b0",
+        "marker": "/Karten/assets/icons/welt/gildenzentrale.png"
+      },
+      {
+        "id": "location-burg",
+        "label": "Burg",
+        "color": "#7a6040",
+        "marker": "/Karten/assets/icons/welt/gro-e-burg.png"
+      },
+      {
+        "id": "location-turm",
+        "label": "Turm",
+        "color": "#3a8a3a",
+        "marker": "/Karten/assets/icons/welt/turm.png"
+      },
+      {
+        "id": "location-leuchtturm",
+        "label": "Leuchtturm",
+        "color": "#906438",
+        "marker": "/Karten/assets/icons/welt/leuchtturm.png"
+      },
+      {
+        "id": "location-aussenposten",
+        "label": "Außenposten",
+        "color": "#b08030",
+        "marker": "/Karten/assets/icons/welt/au-enposten.png"
+      },
+      {
+        "id": "location-grenzposten",
+        "label": "Grenzposten",
+        "color": "#508080",
+        "marker": "/Karten/assets/icons/welt/zoll-grenzposten.png"
+      },
+      {
+        "id": "location-heerlager",
+        "label": "Heerlager",
+        "color": "#a45630",
+        "marker": "/Karten/assets/icons/welt/heereslager.png"
+      },
+      {
+        "id": "location-lagerplatz",
+        "label": "Lagerplatz",
+        "color": "#6060b0",
+        "marker": "/Karten/assets/icons/welt/lager.png"
+      },
+      {
+        "id": "location-jaegerlager",
+        "label": "Jägerlager",
+        "color": "#7a6040",
+        "marker": "/Karten/assets/icons/welt/j-gerlager.png"
+      },
+      {
+        "id": "location-jagdhaus",
+        "label": "Jagdhaus",
+        "color": "#3a8a3a",
+        "marker": "/Karten/assets/icons/welt/j-gerhaus.png"
+      },
+      {
+        "id": "location-druidenhuette",
+        "label": "Druidenhütte",
+        "color": "#906438",
+        "marker": "/Karten/assets/icons/welt/druidenh-tte.png"
+      },
+      {
+        "id": "location-hexenhuette",
+        "label": "Hexenhütte",
+        "color": "#b08030",
+        "marker": "/Karten/assets/icons/welt/hexenhaus.png"
+      },
+      {
+        "id": "location-schrein",
+        "label": "Schrein",
+        "color": "#508080",
+        "marker": "/Karten/assets/icons/welt/wegschrein.png"
+      },
+      {
+        "id": "location-heiligtum",
+        "label": "Heiligtum",
+        "color": "#a45630",
+        "marker": "/Karten/assets/icons/welt/heiligtum.png"
+      },
+      {
+        "id": "location-friedhof",
+        "label": "Friedhof",
+        "color": "#6060b0",
+        "marker": "/Karten/assets/icons/welt/l-ndlicher-friedhof.png"
+      },
+      {
+        "id": "location-grabstaette",
+        "label": "Grabstätte",
+        "color": "#7a6040",
+        "marker": "/Karten/assets/icons/welt/grabmal.png"
+      },
+      {
+        "id": "location-ruine",
+        "label": "Ruine",
+        "color": "#3a8a3a",
+        "marker": "/Karten/assets/icons/welt/ruine2.png"
+      },
+      {
+        "id": "location-ausgrabung",
+        "label": "Ausgrabung",
+        "color": "#906438",
+        "marker": "/Karten/assets/icons/welt/ausgrabung.png"
+      },
+      {
+        "id": "location-hoehle",
+        "label": "Höhle",
+        "color": "#b08030",
+        "marker": "/Karten/assets/icons/welt/h-hle.png"
+      },
+      {
+        "id": "location-hain",
+        "label": "Hain",
+        "color": "#508080",
+        "marker": "/Karten/assets/icons/welt/hain.png"
+      },
+      {
+        "id": "location-ahnenbaum",
+        "label": "Ahnenbaum",
+        "color": "#a45630",
+        "marker": "/Karten/assets/icons/welt/ahnenbaum.png"
+      },
+      {
+        "id": "location-quelle",
+        "label": "Quelle",
+        "color": "#6060b0",
+        "marker": "/Karten/assets/icons/welt/quelle.png"
+      },
+      {
+        "id": "location-berggipfel",
+        "label": "Berggipfel",
+        "color": "#7a6040",
+        "marker": "/Karten/assets/icons/welt/gipfel.png"
+      },
+      {
+        "id": "location-monsterhort",
+        "label": "Monsterhort",
+        "color": "#3a8a3a",
+        "marker": "/Karten/assets/icons/welt/kreaturenhort.png"
+      },
+      {
+        "id": "location-banditenlager",
+        "label": "Banditenlager",
+        "color": "#906438",
+        "marker": "/Karten/assets/icons/welt/banditenlager.png"
+      },
+      {
+        "id": "location-hafen",
+        "label": "Hafen / Steg",
+        "color": "#b08030",
+        "marker": "/Karten/assets/icons/welt/gro-er-hafen.png"
+      },
+      {
+        "id": "location-werft",
+        "label": "Werft",
+        "color": "#508080",
+        "marker": "/Karten/assets/icons/welt/schiffswerft.png"
+      },
+      {
+        "id": "location-poststation",
+        "label": "Poststation",
+        "color": "#a45630",
+        "marker": "/Karten/assets/icons/welt/poststation.png"
+      },
+      {
+        "id": "location-schule",
+        "label": "Schule",
+        "color": "#6060b0",
+        "marker": "/Karten/assets/icons/welt/l-ndliche-universit-t.png"
+      },
+      {
+        "id": "location-zirkus",
+        "label": "Zirkus",
+        "color": "#7a6040",
+        "marker": "/Karten/assets/icons/welt/zirkus3.png"
+      },
+      {
+        "id": "location-wohnhaus",
+        "label": "Wohnhaus",
+        "color": "#906438",
+        "marker": "/Karten/assets/icons/welt/b-uerliches-heim.png"
+      },
+      {
+        "id": "location-brauersiedlung",
+        "label": "Brauersiedlung",
+        "color": "#7a6040",
+        "marker": "/Karten/assets/icons/welt/brauersiedlung.png"
+      },
+      {
+        "id": "location-klostersiedlung",
+        "label": "Klostersiedlung",
+        "color": "#3a8a3a",
+        "marker": "/Karten/assets/icons/welt/klostersiedlung.png"
+      },
+      {
+        "id": "location-rosszuchtsiedlung",
+        "label": "Rosszuchtsiedlung",
+        "color": "#508080",
+        "marker": "/Karten/assets/icons/welt/pferdezuchtsiedlung.png"
+      },
+      {
+        "id": "location-sumpfsiedlung",
+        "label": "Sumpfsiedlung",
+        "color": "#906438",
+        "marker": "/Karten/assets/icons/welt/sumpfsiedlung.png"
+      },
+      {
+        "id": "location-unterwasserstadt",
+        "label": "Unterwasserstadt",
+        "color": "#6060b0",
+        "marker": "/Karten/assets/icons/welt/unterwasserstadt.png"
+      },
+      {
+        "id": "location-festung",
+        "label": "Festung",
+        "color": "#b08030",
+        "marker": "/Karten/assets/icons/welt/festung.png"
+      },
+      {
+        "id": "location-magierturm",
+        "label": "Magierturm",
+        "color": "#7a6040",
+        "marker": "/Karten/assets/icons/welt/magierturm.png"
+      },
+      {
+        "id": "location-diebesgilde",
+        "label": "Diebesgilde",
+        "color": "#3a8a3a",
+        "marker": "/Karten/assets/icons/welt/diebesgilde.png"
+      },
+      {
+        "id": "location-piratenversteck",
+        "label": "Piratenversteck",
+        "color": "#508080",
+        "marker": "/Karten/assets/icons/welt/piratenlager.png"
+      },
+      {
+        "id": "location-schmugglerversteck",
+        "label": "Schmugglerversteck",
+        "color": "#906438",
+        "marker": "/Karten/assets/icons/welt/schmuggler3.png"
+      },
+      {
+        "id": "location-verwunschener-wald",
+        "label": "Verwunschener Wald",
+        "color": "#6060b0",
+        "marker": "/Karten/assets/icons/welt/waldschrat.png"
+      },
+      {
+        "id": "location-wahrzeichen",
+        "label": "Wahrzeichen",
+        "color": "#b08030",
+        "marker": "/Karten/assets/icons/welt/wahrzeichen.png"
+      },
+      {
+        "id": "location-dimensionaler-riss",
+        "label": "Dimensionaler Riss",
+        "color": "#7a6040",
+        "marker": "/Karten/assets/icons/welt/dimensionaler-riss.png"
+      },
+      {
+        "id": "location-galgen",
+        "label": "Galgen",
+        "color": "#3a8a3a",
+        "marker": "/Karten/assets/icons/welt/exekutionsplatz.png"
+      },
+      {
+        "id": "location-muenzpraegestaette",
+        "label": "Münzprägestätte",
+        "color": "#508080",
+        "marker": "/Karten/assets/icons/welt/m-nzpr-ger.png"
+      },
+      {
+        "id": "location-bogenschiessstand",
+        "label": "Bogenschießstand",
+        "color": "#906438",
+        "marker": "/Karten/assets/icons/welt/schie-stand2.png"
+      },
+      {
+        "id": "location-ziegelei",
+        "label": "Ziegelei",
+        "color": "#6060b0",
+        "marker": "/Karten/assets/icons/welt/ziegelbrenner.png"
+      },
+      {
+        "id": "location-schiff",
+        "label": "Schiff",
+        "color": "#b08030",
+        "marker": "/Karten/assets/icons/orte/schiff-gut.png"
+      },
+      {
+        "id": "location-kreaturenlager",
+        "label": "Kreaturenlager",
+        "color": "#7a6040",
+        "marker": "/Karten/assets/icons/welt/goblinlager.png"
+      },
+      {
+        "id": "location-heisse-quellen",
+        "label": "Heiße Quellen",
+        "color": "#3a8a3a",
+        "marker": "/Karten/assets/icons/welt/hei-e-quellen.png"
+      },
+      {
+        "id": "location-brueckenruine",
+        "label": "Brückenruine",
+        "color": "#508080",
+        "marker": "/Karten/assets/icons/welt/zerst-rte-br-cke.png"
+      },
+      {
+        "id": "location-kirchenruine",
+        "label": "Kirchenruine",
+        "color": "#906438",
+        "marker": "/Karten/assets/icons/welt/zerst-rte-kirche.png"
+      },
+      {
+        "id": "location-hausruine",
+        "label": "Hausruine",
+        "color": "#6060b0",
+        "marker": "/Karten/assets/icons/welt/zerst-rtes-heim.png"
+      },
+      {
+        "id": "location-huegelgrab",
+        "label": "Hügelgrab",
+        "color": "#b08030",
+        "marker": "/Karten/assets/icons/welt/h-gelgrab.png"
+      },
+      {
+        "id": "location-plantage",
+        "label": "Plantage",
+        "color": "#7a6040",
+        "marker": "/Karten/assets/icons/welt/landgut.png"
+      },
+      {
+        "id": "location-kultstaette",
+        "label": "Kultstätte",
+        "color": "#3a8a3a",
+        "marker": "/Karten/assets/icons/welt/okkulter-schrein.png"
+      },
+      {
+        "id": "location-zelt",
+        "label": "Zelt",
+        "color": "#508080",
+        "marker": "/Karten/assets/icons/welt/ritterlicheszelt.png"
+      },
+      {
+        "id": "location-faehrstelle",
+        "label": "Fährstelle",
+        "color": "#906438",
+        "marker": "/Karten/assets/icons/orte/f-hre-steg.png"
+      },
+      {
+        "id": "location-schlachtfeld",
+        "label": "Schlachtfeld",
+        "color": "#6060b0"
+      }
+    ],
+    "categoryCatalogVersion": 3,
+    "displaySettingsVersion": 1,
+    "markerPresentation": "symbols",
+    "pinVisibilityVersion": 1,
+    "showMarkers": true,
+    "showPinLabels": false
   }
 }

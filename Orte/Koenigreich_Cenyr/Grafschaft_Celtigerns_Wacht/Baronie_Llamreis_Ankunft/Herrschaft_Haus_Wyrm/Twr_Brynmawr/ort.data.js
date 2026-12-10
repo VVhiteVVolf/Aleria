@@ -4,6 +4,7 @@
   const createPlaceData = window.ALERIA_CELTIGERNS_PLACES?.createPlaceData;
   if (typeof createPlaceData !== "function") return;
 
+  const countyMap = "/Karten/karte.html?map=cenyr-celtigerns-wacht&pin=mmgycb2b96v2";
   const base = createPlaceData("twr-brynmawr", {
     "parentage": {
       "barony": "Llamreis Ankunft",
@@ -14,11 +15,12 @@
       "noticeBoard": true
     },
     "presentation": {
+      "motto": "",
       "map": "/Orte/Koenigreich_Cenyr/Grafschaft_Celtigerns_Wacht/Baronie_Llamreis_Ankunft/Herrschaft_Haus_Wyrm/Twr_Brynmawr/assets/ortskarte.jpg",
       "images": {
         "bild-einer-stadtwache-png": {
-          "src": "/Orte/Koenigreich_Cenyr/Grafschaft_Celtigerns_Wacht/Baronie_Llamreis_Ankunft/Herrschaft_Haus_Wyrm/Twr_Brynmawr/assets/wache.png",
-          "alt": "Wache von Tŵr Brynmawr",
+          "src": "/Orte/assets/celtigerns-bannkreis-wachen/twr-brynmawr-wache-v2.webp",
+          "alt": "Ganzkörperdarstellung der Küstenwache von Tŵr Brynmawr",
           "fit": "contain"
         },
         "karten-bild-png": {
@@ -79,6 +81,9 @@
         "Die Garnison selbst ist noch im Aufbau. Ein Teil lebt in Zelten, ein anderer in provisorischen Holzunterkünften. Lediglich der Turm, teils neu errichtet, teils aus alten Mauern zusammengesetzt, bietet Schutz bei Sturm oder Angriff. Trainiert wird auf einer offenen Schluchtwiese, Speerwurf neben Mörtelkarren – der Alltag ist geprägt vom ständigen Spagat zwischen Militär und Baustelle.",
         "Doch der Wille der Wyrm ist ungebrochen – und wo ihre Banner wehen, wächst bald auch Stein."
       ],
+      "economy": [
+        "Der Wiederaufbau prägt den Ort. Handwerker und Versorgungsboote arbeiten um die Baustelle und die wachsende Anlegestelle. Die Taverne versorgt Soldaten, Arbeiter und Seeleute."
+      ],
       "newspaper": [
         {
           "type": "subheading",
@@ -92,13 +97,38 @@
         "Die Redaktion für Tŵr Brynmawr ist vorbereitet. Besetzung und Beiträge folgen."
       ],
       "region": [
-        "…"
+        "Tŵr Brynmawr ist der Hauptort seines Bannkreises unter Haus Wyrm. Die Garnison schützt den Wiederaufbau, den Turm und die Anlegestelle."
       ]
     }
   });
 
   window.ORT_DATA = Object.freeze({
     ...base,
+    "regionMap": {
+      "mapId": "cenyr-celtigerns-wacht",
+      "title": "Grafschaftskarte · Tŵr Brynmawr",
+      "embedHref": countyMap,
+      "fullHref": countyMap
+    },
+    "militaryView": {
+      "status": "ready",
+      "presentationMode": "qualitative",
+      "title": "Wache von Tŵr Brynmawr",
+      "subtitle": "Küstenwache und Garnison am wiederaufgebauten Turm",
+      "sections": [
+        {
+          "title": "Garnison und Wiederaufbau",
+          "paragraphs": base.sections.military
+        },
+        {
+          "title": "Küstenwache und Ortszeichen",
+          "paragraphs": [
+            "Die Küstenwachen versehen Dienst am Anlegeplatz und an den Zugängen zur Baustelle. Dort begegnen ihnen Arbeiter, Fischer und Mannschaften der Versorgungsboote.",
+            "Die Darstellung verbindet wettertaugliche Mäntel und schlichte Rüstung mit dem goldenen Bauzeichen des Ortes auf Schilden und Banner."
+          ]
+        }
+      ]
+    },
     "structure": {
       "vorherrschender adel": "Haus Wyrm",
       "regierungstyp": "Militärische Basis",

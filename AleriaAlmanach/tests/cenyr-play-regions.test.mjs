@@ -9,8 +9,13 @@ import { buildCenyrPlayRegistrations } from '../modules/cenyr-play-regions/castl
 import { MATHRAGON_CITY } from '../modules/cenyr-play-regions/mathragon-city.mjs';
 import { CASTELL_PENDRAG } from '../modules/cenyr-play-regions/pendrag-castle.mjs';
 import { CENYR_PLAY_CITY_PATHS } from '../modules/cenyr-play-regions/region-sections.mjs';
+import { CELTIGERNS_SETTLEMENTS } from '../modules/cenyr-play-regions/celtigerns-settlements.mjs';
+import { buildCaerthwynRegistrations } from '../modules/gestuet-caerthwyn/caerthwyn-module.mjs';
 
 const registrations = buildCenyrPlayRegistrations();
+const sectionsByPath = new Map(registrations.filter(row => row.sectionOnly)
+  .map(row => [JSON.stringify(row.path), row]));
+const sectionAt = path => sectionsByPath.get(JSON.stringify(path));
 const root = new URL('../../', import.meta.url);
 const runtimePath = new URL('../modules/cenyr-play-regions/cenyr-play-data.js', import.meta.url);
 const archiveUrl = new URL('AleriaAlmanach/AleriaAlmanach.html', root);
@@ -41,20 +46,58 @@ test('new cities and their districts register under their mapped territories wit
   await Promise.all(withPanoramas.map(section => access(new URL(section.previewImage, archiveUrl))));
 });
 
-test('city and Bannkreis navigation share the established local place heraldry', () => {
-  const sectionsByPath = new Map(registrations.filter(row => row.sectionOnly)
-    .map(row => [JSON.stringify(row.path), row]));
+test('existing county cities retain their crests and Bannkreise get individual banners', () => {
   const cityIcons = new Map();
   for (const [id, cityPath] of Object.entries(CENYR_PLAY_CITY_PATHS)) {
-    const city = sectionsByPath.get(JSON.stringify(cityPath));
-    const bannkreis = sectionsByPath.get(JSON.stringify(cityPath.slice(0, -1)));
+    const city = sectionAt(cityPath);
+    const bannkreis = sectionAt(cityPath.slice(0, -1));
     assert.match(city.icon, /^\.\.\/Stammbäume\/assets\/images\/regions\//u, id);
-    assert.equal(bannkreis.icon, city.icon, id);
+    if (cityPath[1] === 'Celtigerns Wacht') {
+      assert.equal(bannkreis.icon, `./assets/cenyr-play-regions/territory-icons/${id}-banner-v1.webp`, id);
+    }
     cityIcons.set(id, city.icon);
   }
   assert.equal(new Set(cityIcons.values()).size, cityIcons.size);
   assert.match(cityIcons.get('llysbryn'), /\/Gwendolyns Ufer\/Lysbryn\.png$/);
   assert.match(cityIcons.get('glasdraeth'), /\/Gwendolyns Ufer\/Glasdraith\.png$/);
+});
+
+test('all main places, including towers and castles, have separate Bannkreis banners', () => {
+  for (const { region, lordship, places } of CELTIGERNS_SETTLEMENTS) {
+    const territory = ['Cenyr', 'Celtigerns Wacht', region, ...(lordship ? [lordship] : [])];
+    for (const { id, name, historicPlaceName, ortId } of places) {
+      const bannkreis = [...territory, `Bannkreis ${name}`];
+      const place = sectionAt([...bannkreis, name]);
+      assert.ok(place?.description.trim(), id);
+      assert.match(place.icon, /\/(?:territory-icons\/[^/]+-wappen-v1\.webp|(?:Llamreis Ankunft|Gwendolyns Ufer)\/[^/]+\.png)$/u, id);
+      assert.equal(sectionAt(bannkreis)?.icon, `./assets/cenyr-play-regions/territory-icons/${id}-banner-v1.webp`, id);
+      if (ortId) assert.equal(place.placeHref, `../Orte/grossstadt.html?ort=${ortId}`);
+      if (historicPlaceName) {
+        assert.deepEqual(place.previousPath, [...territory, historicPlaceName]);
+        assert.equal(sectionAt(place.previousPath), undefined);
+      }
+    }
+  }
+  const bannkreis = ['Cenyr', 'Celtigerns Wacht', 'Gwendolyns Ufer', 'Bannkreis Castell Rhewglyn'];
+  assert.ok(sectionAt([...bannkreis, 'Castell Rhewglyn']));
+  assert.deepEqual(buildCaerthwynRegistrations().map(row => row.path), [[...bannkreis, 'Gestüt Caerthwyn']]);
+});
+
+test('settlements with active detailed maps use the same local names and territories', async () => {
+  const window = {};
+  runInNewContext(await readFile(new URL('Karten/karten.registry.js', root), 'utf8'), { window });
+  const maps = window.KartoMapRegistry.byStatus('active').filter(map =>
+    map.id.startsWith('cenyr-celtigerns-wacht-') && map.hierarchy.at(-1)?.level === 'region'
+    && map.hierarchy.at(-1).title.endsWith(' – Bannkreis'));
+  assert.equal(maps.length, 9);
+  for (const map of maps) {
+    const title = map.hierarchy.at(-1).title.split(' – ')[0];
+    const territory = Array.from(map.hierarchy.slice(0, -1), place => place.title.replace('Arthus Streben', 'Artus Streben'));
+    const bannkreis = [...territory, `Bannkreis ${title}`];
+    assert.ok(sectionAt(bannkreis), map.id);
+    assert.ok(sectionAt([...bannkreis, title]) || sectionAt([...bannkreis, `${title}-Stadt`]), map.id);
+    await access(new URL(`Karten/${map.dataPath}`, root));
+  }
 });
 
 test('the registrar moves a whole castle beneath its new section without replacing its existing entry', async () => {

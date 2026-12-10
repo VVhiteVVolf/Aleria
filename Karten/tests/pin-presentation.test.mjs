@@ -46,5 +46,13 @@ test('reviewed albic maps preserve their protected positions, texts and geometry
   assert.equal(state.showMarkers,true);assert.equal(state.pinVisibilityVersion,1);
   assert.equal(ctx.window.KartoMapRegistry.byId(map.id).markerPresentation,'symbols');
  }
- for(const map of ctx.window.KartoMapRegistry.all().filter(m=>/^(cenyr|aldrimar)-/.test(m.id)))assert.notEqual(map.markerPresentation,'symbols',map.id);
+ const llysfaenBannkreis = 'cenyr-celtigerns-wacht-llamrais-ankunft-wyrm-llysfaen-bannkreis';
+ for(const map of ctx.window.KartoMapRegistry.all().filter(m=>/^(cenyr|aldrimar)-/.test(m.id))){
+  if(map.id===llysfaenBannkreis){
+   assert.equal(map.markerPresentation,'symbols',map.id);
+   assert.equal(map.images.pins,undefined,map.id);
+  }else{
+   assert.notEqual(map.markerPresentation,'symbols',map.id);
+  }
+ }
 });

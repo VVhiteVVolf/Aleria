@@ -27,6 +27,11 @@ export const HOUSE_GORWEL_PORTRAITS = Object.freeze({
     "path": "assets/images/portraits/haus-gorwel/person-3833480a-v1.webp",
     "generation": "tymestl-gorwel-20261208"
   },
+  "person-3d6dd3f6": {
+    "path": "assets/images/portraits/haus-gorwel/person-3d6dd3f6-v1.jpg",
+    "previousSource": "blob:https://imgur.com/ebe8a912-ed95-4a2e-bf6d-672947314e58",
+    "revision": 5
+  },
   "person-57648c99": {
     "path": "assets/images/portraits/haus-gorwel/person-57648c99-v1.webp",
     "generation": "tymestl-gorwel-20261208"

@@ -1,6 +1,6 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { renderArchiveSectionRegistration } from '../modules/archive/archive-section-registration.mjs';
-import { buildRoterDracheEntries, DRACHE_SECTION } from '../modules/roter-drache/roter-drache-module.mjs';
+import { buildRoterDracheEntries, DRACHE_PREVIOUS_PATH, DRACHE_SECTION } from '../modules/roter-drache/roter-drache-module.mjs';
 
 const feature = new URL('../modules/roter-drache/', import.meta.url);
 const outputDirectory = new URL('../../Charakter Archiv Exporte/Module/Zum Roten Drachen/', import.meta.url);
@@ -8,7 +8,7 @@ const json = async name => JSON.parse(await readFile(new URL(`source/${name}.jso
 const [tavern, evening, lateEvening] = await Promise.all(['tavern-before', 'evening-before', 'late-evening'].map(json));
 const entries = buildRoterDracheEntries(tavern.entry, evening.entry, lateEvening);
 const { tab, path, desc: description, iconUrl: icon, previewImage } = DRACHE_SECTION;
-const registrations = entries.map(entry => ({ tab, path, description, icon, previewImage, entry }));
+const registrations = entries.map(entry => ({ tab, path, description, icon, previewImage, previousPath: DRACHE_PREVIOUS_PATH, entry }));
 
 const outputs = new Map([
   [new URL('roter-drache-data.js', feature), renderArchiveSectionRegistration('registerRoterDrache', registrations, 'scripts/build-roter-drache.mjs')],

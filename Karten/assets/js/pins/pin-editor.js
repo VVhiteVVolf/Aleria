@@ -222,7 +222,7 @@
           <div class="e-row">
             <label class="e-lbl" for="sb-img-position">Bildausschnitt</label>
             <select class="e-sel" id="sb-img-position">
-              ${[['top', 'Oberen Bildbereich betonen'], ['center', 'Bildmitte betonen'], ['bottom', 'Unteren Bildbereich betonen']].map(([value, label]) => `<option value="${value}"${window.KartoPinCard.imagePosition(pin.imgPosition) === value ? ' selected' : ''}>${label}</option>`).join('')}
+              ${[['top', 'Oberen Bildbereich betonen'], ['center', 'Bildmitte betonen'], ['bottom', 'Unteren Bildbereich betonen'], ['full', 'Ganzes Bild anzeigen']].map(([value, label]) => `<option value="${value}"${window.KartoPinCard.imagePosition(pin.imgPosition) === value ? ' selected' : ''}>${label}</option>`).join('')}
             </select>
             <p class="pin-editor-help">Das Bild füllt den Platz neben der Infotabelle. Die Vorschau zeigt den gewählten Ausschnitt.</p>
           </div>

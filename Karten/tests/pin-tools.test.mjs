@@ -80,6 +80,28 @@ test('Bildmarker verwenden den Kartenanker ohne Ortskoordinaten oder Entwürfe z
   }
 });
 
+test('Ein eigener Bildanker sitzt auf den Ortskoordinaten und zieht mit ihnen mit', () => {
+  const f = fixture([
+    { id: 'unknown', title: 'Unbekannter POI', x: .25, y: .3, pinMarkerAnchorY: .5 },
+    { id: 'invalid', title: 'Zweiter Ort', x: .6, y: .6, pinMarkerAnchorY: 2 },
+  ]);
+  f.window.KartoRuntime.pinDisplayOptions = () => ({dotSize:80, labelSize:40, markerAnchorY:.43});
+  f.window.KartoRuntime.categoryForPin = () => ({marker:'/marker.png'});
+  f.load('pin-renderer');
+  f.window.KartoPinRenderer.renderPins();
+  const [marker, fallback] = f.layer.children;
+  assert.equal(marker.style['--pin-marker-offset-y'], '-50%');
+  assert.equal(fallback.style['--pin-marker-offset-y'], '-43%');
+  marker.listeners.mousedown(mouse(500, 600));
+  f.events.mousemove(mouse(900, 1000));
+  f.tick();
+  f.events.mouseup(mouse(900, 1000));
+  assert.equal(marker.style.left, '450px');
+  assert.equal(marker.style.top, '500px');
+  assert.equal(f.state.pins[0].pinMarkerAnchorY, .5);
+  assert.equal(f.saves(), 1);
+});
+
 test('Ziehen behält DOM-Knoten, bündelt Frames und speichert die letzte Position mit einem Undo', () => {
   const f = fixture();
   f.load('pin-renderer');

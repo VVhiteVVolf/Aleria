@@ -7,18 +7,6 @@
       "Cenyr",
       "Celtigerns Wacht",
       "Gwendolyns Ufer",
-      "Bannkreis Castell Rhewglyn"
-    ],
-    "sectionOnly": true,
-    "description": "Höfe und Orte im Umland von Castell Rhewglyn.",
-    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Gwendolyns Ufer/Castell Rhewglyn.png"
-  },
-  {
-    "tab": "Völker & Kulturen",
-    "path": [
-      "Cenyr",
-      "Celtigerns Wacht",
-      "Gwendolyns Ufer",
       "Bannkreis Castell Rhewglyn",
       "Gestüt Caerthwyn"
     ],

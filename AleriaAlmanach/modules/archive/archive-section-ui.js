@@ -45,6 +45,7 @@ function renderArchiveSectionBand(section, entries = [], options = {}) {
   const path = getSectionPathParts(section);
   const breadcrumbs = path.length > 1 ? path.slice(0, -1) : [];
   const hasIcon = !!getArchiveSectionIconSrc(section);
+  const placeHref = options.placeHref || '';
   return `
     <div class="archive-section-band${hasIcon ? ' has-icon' : ''}">
       ${renderArchiveSectionIcon(section)}
@@ -53,15 +54,19 @@ function renderArchiveSectionBand(section, entries = [], options = {}) {
         <div class="archive-section-title-row">
           <span class="archive-section-title">${escapeHtml(title)}</span>
           ${options.isCustom ? '<span class="archive-section-badge">Eigener Reiter</span>' : ''}
-          ${isEmpty ? '<span class="archive-section-badge muted">Leer</span>' : ''}
+          ${isEmpty && !placeHref ? '<span class="archive-section-badge muted">Leer</span>' : ''}
         </div>
         ${desc ? `<div class="archive-section-desc">${escapeHtml(desc)}</div>` : ''}
+        ${placeHref ? `<div class="archive-section-place-actions">
+          <button type="button" class="archive-hierarchy-place-link" data-archive-action="open-place-section" data-tab="${escapeHtml(section.tab)}" data-section-path="${escapeHtml(encodeArchivePathData(path))}">Im Almanach öffnen</button>
+          <a class="archive-hierarchy-place-link" href="${escapeHtml(placeHref)}">Ortsseite öffnen</a>
+        </div>` : ''}
       </div>
-      <div class="archive-section-stats">
+      ${isEmpty && placeHref ? '' : `<div class="archive-section-stats">
         <span><strong>${stats.moduleCount}</strong> Module</span>
         <span><strong>${stats.pageCount}</strong> Seiten</span>
         <span><strong>${stats.commentEnabledCount}</strong> Dialog</span>
-      </div>
+      </div>`}
     </div>`;
 }
 

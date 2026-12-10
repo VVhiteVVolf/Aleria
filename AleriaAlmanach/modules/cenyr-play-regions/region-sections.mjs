@@ -1,8 +1,12 @@
+import { CELTIGERNS_SETTLEMENTS } from './celtigerns-settlements.mjs';
 import { CENYR_PLAY_ARCHIVE_TAB } from './location-scene-modules.mjs';
 
 const regionArt = '../Stammbäume/assets/images/regions';
-const coastArt = `${regionArt}/Cenyr/Celtigerns Wacht/Gwendolyns Ufer`;
+const countyArt = `${regionArt}/Cenyr/Celtigerns Wacht`;
+const countyIcons = './assets/cenyr-play-regions/territory-icons';
+const coastArt = `${countyArt}/Gwendolyns Ufer`;
 const crownArt = `${regionArt}/Cenyr/Vortigerns Ruh`;
+const lordshipArt = '../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft';
 
 const cenyr = ['Cenyr'];
 const celtigernsWacht = [...cenyr, 'Celtigerns Wacht'];
@@ -13,6 +17,11 @@ const rhonwensTraenen = [...celtigernsWacht, 'Rhonwens Tränen'];
 const tanwensFlamme = [...vortigernsRuh, 'Tanwens Flamme'];
 export const UTHERS_AUFSTIEG_PATH = Object.freeze([...vortigernsRuh, 'Uthers Aufstieg']);
 
+const lordships = ['Wyrm', 'Gafyr', 'Saethwyr'].map(house => ({
+  path: [...celtigernsWacht, 'Llamreis Ankunft', `Herrschaft der ${house}`],
+  icon: `${lordshipArt}/Haus_${house}/assets/herrschaftsbanner.png`
+}));
+
 const territories = [
   { path: cenyr, icon: `${regionArt}/koenigreich-cenyr.png` },
   { path: celtigernsWacht, icon: `${regionArt}/celtigerns-wacht.png` },
@@ -21,7 +30,8 @@ const territories = [
   { path: rhonwensTraenen, icon: `${regionArt}/rhonwens-traenen.png` },
   { path: vortigernsRuh, icon: `${regionArt}/vortigerns-ruh.png` },
   { path: tanwensFlamme, icon: `${crownArt}/Tanwens Flamme.png` },
-  { path: UTHERS_AUFSTIEG_PATH, icon: `${crownArt}/Uthers Aufstieg.png` }
+  { path: UTHERS_AUFSTIEG_PATH, icon: `${crownArt}/Uthers Aufstieg.png` },
+  ...lordships
 ];
 
 const panorama = (place, version) => `./assets/cenyr-play-regions/${place}/scenes/aussenansicht-v${version}.webp`;
@@ -76,21 +86,58 @@ const coastalSettlements = [
   placeCrest: `${coastArt}/${crestFileName ?? place.name}.png`
 }));
 
-const places = [...capitals, ...coastalSettlements];
+const existingCities = [...capitals, ...coastalSettlements].map(place => ({
+  ...place,
+  label: `${place.name}-Stadt`
+}));
 
-export const CENYR_PLAY_CITY_PATHS = Object.freeze(Object.fromEntries(places.map(({ id, name, territory }) => [
-  id, Object.freeze([...territory, `Bannkreis ${name}`, `${name}-Stadt`])
+const placesWithExistingCrests = new Set(['Gwendolyns Ufer', 'Llamreis Ankunft']);
+const settlements = CELTIGERNS_SETTLEMENTS.flatMap(({ region, lordship, places }) => {
+  const territory = [...celtigernsWacht, region, ...(lordship ? [lordship] : [])];
+  return places.map(({ crestFileName, placeCrest, ...place }) => ({
+    ...place,
+    territory,
+    label: place.name,
+    placeCrest: placeCrest ?? (placesWithExistingCrests.has(region)
+      ? `${countyArt}/${region}/${crestFileName ?? place.name}.png`
+      : `${countyIcons}/${place.id}-wappen-v1.webp`)
+  }));
+});
+
+function bannkreisPath({ territory, name }) {
+  return [...territory, `Bannkreis ${name}`];
+}
+
+function placePath(place) {
+  return [...bannkreisPath(place), place.label];
+}
+
+export const CENYR_PLAY_CITY_PATHS = Object.freeze(Object.fromEntries(existingCities.map(place => [
+  place.id, Object.freeze(placePath(place))
 ])));
 
+export function getCenyrPlaySettlementPath(id) {
+  const place = settlements.find(place => place.id === id);
+  return place ? placePath(place) : null;
+}
+
+function buildPlaceSections(place) {
+  const { id, territory, placeCrest, description, previewImage, bannkreisDescription, historicPlaceName, ortId } = place;
+  const icon = territory[1] === celtigernsWacht[1] ? `${countyIcons}/${id}-banner-v1.webp` : placeCrest;
+  const section = {
+    path: placePath(place), icon: placeCrest, description, previewImage,
+    ...(historicPlaceName ? { previousPath: [...territory, historicPlaceName] } : {}),
+    ...(ortId ? { placeHref: `../Orte/grossstadt.html?ort=${encodeURIComponent(ortId)}` } : {})
+  };
+  return [{ path: bannkreisPath(place), icon, description: bannkreisDescription }, section];
+}
+
 export function buildCenyrPlayRegionSections() {
-  const placeSections = places.flatMap(({ id, placeCrest, description, previewImage }) => {
-    const cityPath = CENYR_PLAY_CITY_PATHS[id];
-    return [
-      { path: cityPath.slice(0, -1), icon: placeCrest },
-      { path: cityPath, icon: placeCrest, description, previewImage }
-    ];
-  });
-  return [...territories, ...placeSections].map(({ path, icon, description = '', previewImage }) => ({
-    sectionOnly: true, tab: CENYR_PLAY_ARCHIVE_TAB, path: [...path], icon, description, ...(previewImage ? { previewImage } : {})
+  const placeSections = [...existingCities, ...settlements].flatMap(buildPlaceSections);
+  return [...territories, ...placeSections].map(({ path, icon, description = '', previewImage, placeHref, previousPath }) => ({
+    sectionOnly: true, tab: CENYR_PLAY_ARCHIVE_TAB, path: [...path], icon, description,
+    ...(previewImage ? { previewImage } : {}),
+    ...(placeHref ? { placeHref } : {}),
+    ...(previousPath ? { previousPath } : {})
   }));
 }

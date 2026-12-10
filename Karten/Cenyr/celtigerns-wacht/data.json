@@ -6,6 +6,72 @@
   "state": {
     "pins": [
       {
+        "id": "cor-cwmfaen",
+        "x": 0.34033203125,
+        "y": 0.5162760416666666,
+        "title": "Côr Cwmfaen",
+        "cat": "location-klostersiedlung",
+        "img": "/AleriaAlmanach/assets/celtigerns-wacht/ortsansichten/cor-cwmfaen-v1.webp",
+        "imgPosition": "full",
+        "pinMarker": "/Karten/assets/icons/orte/cor-cwmfaen-v1.webp",
+        "pinMarkerScale": 0.73,
+        "pinMarkerAnchorY": 0.98636,
+        "showOnRasterLayer": true,
+        "templateId": "siedlung",
+        "crest": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/cor-cwmfaen-wappen-v1.webp",
+        "banner": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/cor-cwmfaen-banner-v1.webp",
+        "table": [
+          {
+            "k": "Typ",
+            "v": "Klostersiedlung"
+          },
+          {
+            "k": "Lage",
+            "v": "Felsterrasse am Bergweg"
+          },
+          {
+            "k": "Gewerbe",
+            "v": "Kräuteranbau und Versorgung von Reisenden"
+          }
+        ],
+        "text": "Unter einer Felskante liegt Côr Cwmfaen auf einer schmalen Terrasse am Bergweg. Um das Kloster stehen ein paar Häuser und niedrige Mauern fassen die Kräuterbeete. Reisende finden dort Rast und Auskunft über den Zustand des Passwegs.\n\n[URL=/Orte/grossstadt.html?id=cor-cwmfaen]Ortsseite öffnen[/URL]",
+        "secret": false,
+        "dominionId": "msa3c53vo1h89v"
+      },
+      {
+        "id": "twr-craigffordd",
+        "x": 0.365966796875,
+        "y": 0.5970052083333334,
+        "title": "Tŵr Craigffordd",
+        "cat": "location-turmsiedlung",
+        "img": "/AleriaAlmanach/assets/celtigerns-wacht/ortsansichten/twr-craigffordd-v1.webp",
+        "imgPosition": "full",
+        "pinMarker": "/Karten/assets/icons/orte/twr-craigffordd-v1.webp",
+        "pinMarkerScale": 0.61,
+        "pinMarkerAnchorY": 0.98636,
+        "showOnRasterLayer": true,
+        "templateId": "siedlung",
+        "crest": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/twr-craigffordd-wappen-v1.webp",
+        "banner": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/twr-craigffordd-banner-v1.webp",
+        "table": [
+          {
+            "k": "Typ",
+            "v": "Turmsiedlung"
+          },
+          {
+            "k": "Lage",
+            "v": "Felsabsatz an der südlichen Engstelle des Bergwegs"
+          },
+          {
+            "k": "Aufgabe",
+            "v": "Wegdienst und Warnung vor Steinschlag"
+          }
+        ],
+        "text": "Vom Felsabsatz am südlichen Engpass wacht Tŵr Craigffordd über den Bergweg. Häuser, ein Vorratsschuppen und ein Unterstand für Lasttiere umgeben den Turm. Die Wache warnt Reisende vor Steinschlag und Wetterumschwüngen.\n\n[URL=/Orte/grossstadt.html?id=twr-craigffordd]Ortsseite öffnen[/URL]",
+        "secret": false,
+        "dominionId": "msa3c53vo1h89v"
+      },
+      {
         "id": "mmf1p32izs8d",
         "x": 0.44091543554102863,
         "y": 0.6288788926869618,
@@ -4050,7 +4116,7 @@
         "id": "mmgyeab7sc85",
         "x": 0.7716323984123106,
         "y": 0.017047612675792304,
-        "title": "Castell Rhoswen",
+        "title": "Caer Rhoswen",
         "cat": "mmflxnnhbh4g",
         "img": "",
         "table": [
@@ -6109,6 +6175,13 @@
         "label": "Turm",
         "color": "#3a8a3a",
         "marker": "/Karten/assets/icons/welt/turm.png"
+      },
+      {
+        "id": "location-turmsiedlung",
+        "label": "Turmsiedlung",
+        "color": "#3a8a3a",
+        "marker": "/Karten/assets/icons/welt/turm.png",
+        "placeholderCategoryId": "location-turm"
       },
       {
         "id": "location-leuchtturm",

@@ -1,4 +1,5 @@
 import { applyVenuePriceReview } from '../economy-pricing/price-review-model.mjs';
+import { getCenyrPlaySettlementPath } from '../cenyr-play-regions/region-sections.mjs';
 import { DRACHE_EXTERIOR, DRACHE_INTERIOR, DRACHE_LOCATION, DRACHE_SIGN, dracheSceneImage } from './roter-drache-art.mjs';
 import { buildDracheFamily, buildDracheOperations, completeDracheGuests, completeDracheHierarchy, completeDracheOverview, completeEganBiography } from './roter-drache-house.mjs';
 import { buildDracheMenu } from './roter-drache-menu.mjs';
@@ -8,9 +9,10 @@ import { buildDracheServices } from './roter-drache-services.mjs';
 
 export const DRACHE_TAVERN_ID = 'zum-roten-drachen-taverne';
 export const DRACHE_EVENING_ID = 'roter-drache';
+export const DRACHE_PREVIOUS_PATH = Object.freeze(['Cenyr', 'Celtigerns Wacht', 'Llamreis Ankunft', 'Zum Roten Drachen']);
 export const DRACHE_SECTION = Object.freeze({
   key: 'Zum Roten Drachen', tab: 'Völker & Kulturen',
-  path: ['Cenyr', 'Celtigerns Wacht', 'Llamreis Ankunft', 'Zum Roten Drachen'],
+  path: [...getCenyrPlaySettlementPath('morddwr'), 'Zum Roten Drachen'],
   desc: 'Straßentaverne, Herberge und Brauhaus der Gochwyr auf dem Weg von Gwynthor nach Rhosmere.',
   iconUrl: DRACHE_SIGN, previewImage: DRACHE_EXTERIOR
 });

@@ -181,8 +181,11 @@ test('Grafschaft erhält ihre 65 historischen Hauskarten und führt die ergänzt
       : card);
   assert.deepEqual(existingCards, countyBaseline.cards, 'Every original card, image, link and card order remains unchanged');
   assert.equal(JSON.stringify(existingCards), JSON.stringify(countyBaseline.cards), 'Original card field order and values remain byte-identical after the exact Maerllys image projection');
-  assert.deepEqual(cards.filter(card => localityIds.has(card.id)).map(card => card.id).sort(), [...localityIds].sort());
+  const ruralCards = cards.filter(card => localityIds.has(card.id));
+  const neutralCrest = '/Stammbäume/assets/images/placeholders/neutral-crest.png';
+  assert.deepEqual(ruralCards.map(card => card.id).sort(), [...localityIds].sort());
   assert.equal(localityIds.size, 8);
+  assert.ok(ruralCards.every(card => card.imageSrc === neutralCrest), 'All eight public rural cards use the established neutral crest');
   assert.equal(cards.length, countyBaseline.cards.length + localityIds.size + 4 + newGuardHouseIds.size
     + serviceFamilyIds.size + newCenyrHouseIds.size);
   assert.deepEqual(cards.filter(card => newCenyrHouseIds.has(card.id)), [{
@@ -248,7 +251,8 @@ test('Grafschaft erhält ihre 65 historischen Hauskarten und führt die ergänzt
       assert.equal(target.searchParams.get('family'), card.id);
       assert.equal(target.searchParams.get('mode'), 'view');
       assert.equal(target.href, new URL(profile.href, 'http://aleria.local/').href);
-      assert.equal(decodeURIComponent(card.imageSrc), '/Stammbäume/' + profile.imageSource);
+      assert.equal(decodeURIComponent(card.imageSrc),
+        localityIds.has(card.id) ? neutralCrest : '/Stammbäume/' + profile.imageSource);
       await access(new URL('Stammbäume/Stammbaum.html', project));
     }
     await access(new URL(card.imageSrc.slice(1), project));

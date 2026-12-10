@@ -14,7 +14,6 @@ import { buildCaerthwynHorseGoods } from './caerthwyn-horse-goods.mjs';
 const content = JSON.parse(readFileSync(new URL('./caerthwyn-content.json', import.meta.url), 'utf8'));
 const { title, subtitle, profile, sections, staffGroups, people, breeds, horses, dialogue } = content;
 const regionPath = ['Cenyr', 'Celtigerns Wacht', 'Gwendolyns Ufer', CAERTHWYN_LOCATION];
-const castellCrest = '../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Gwendolyns Ufer/Castell Rhewglyn.png';
 const castellMap = '../Karten/karte.html?map=cenyr-celtigerns-wacht&amp;pin=mmfmxg7keshu';
 const houseLink = `../Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=${CAERTHWYN_FAMILY_ID}`;
 
@@ -90,7 +89,6 @@ export function buildCaerthwynRegistrations() {
   const tab = CENYR_PLAY_ARCHIVE_TAB;
   const entry = createGestuetCaerthwynModule();
   return [
-    { tab, path: [...regionPath], sectionOnly: true, description: 'Höfe und Orte im Umland von Castell Rhewglyn.', icon: castellCrest },
     { tab, path: [...regionPath, entry.title], description: entry.subtitle, icon: CAERTHWYN_SIGN, entry }
   ];
 }

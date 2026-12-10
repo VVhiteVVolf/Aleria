@@ -113,8 +113,8 @@ export const OFFICE_CAST = {
       ],
       "contacts": [
         {
-          "id": null,
-          "title": "Lehenswart",
+          "id": "person--angor--person-14a9a7cd",
+          "title": "Lehenswart auf Lebenszeit",
           "seat": "Caer Gwaunhir",
           "note": ""
         },
@@ -1593,6 +1593,14 @@ export const OFFICE_CAST = {
           "type": "Befestigte Siedlung"
         },
         {
+          "name": "Côr Cwmfaen",
+          "type": "Klostersiedlung"
+        },
+        {
+          "name": "Tŵr Craigffordd",
+          "type": "Turmsiedlung"
+        },
+        {
           "name": "Mwynfaen",
           "type": "Bergbausiedlung"
         },
@@ -1602,7 +1610,7 @@ export const OFFICE_CAST = {
         },
         {
           "name": "Tŵr Gwyntstorm",
-          "type": "Turm"
+          "type": "Turmsiedlung"
         },
         {
           "name": "Tŵr Rhewgorn",
@@ -1853,7 +1861,7 @@ export const OFFICE_CAST = {
           "type": "Bergbausiedlung"
         },
         {
-          "name": "Castell Rhoswen",
+          "name": "Caer Rhoswen",
           "type": "Burg"
         }
       ]
@@ -2438,6 +2446,12 @@ export const OFFICE_CAST = {
       "name": "Arianwen Bradrhith",
       "portrait": "/Stammbäume/assets/images/portraits/haus-bradrhith/arianwen-bradrhith.png",
       "href": "/Stammbäume/Stammbaum.html?family=haus-bradrhith&mode=view&person=arianwen-bradrhith"
+    },
+    {
+      "id": "person--angor--person-14a9a7cd",
+      "name": "Kynwrig Angor",
+      "portrait": "/Stammbäume/assets/images/portraits/haus-angor/person-14a9a7cd-v1.jpg",
+      "href": "/Stammbäume/Stammbaum.html?family=angor&mode=view&person=person-14a9a7cd"
     },
     {
       "id": "person--celtigerns-wacht--gwenydd-anghof",

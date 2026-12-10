@@ -62,3 +62,26 @@ test('explicit global search still finds modules across all tabs and activates s
   assert.equal(app.document.querySelectorAll('.entry-card').length, 0);
   assert.equal(app.calls.dashboard, 2);
 });
+
+test('named place sections are found by description or path without counting empty folders as places', async () => {
+  const app = await createArchiveRenderHarness({ sections: 5, entriesPerSection: 1 });
+  const placeHref = '../Orte/grossstadt.html?ort=cor-cwmfaen';
+  const place = { key: 'Cwmfaen', path: ['Llamreis Ankunft', 'Cwmfaen'], desc: 'Klostersiedlung am Bergweg', entries: [] };
+  Object.assign(app.records[0], place, { placeHref });
+  Object.assign(app.records[1], place, { key: 'Unverlinktes Register' });
+  Object.assign(app.records[2], place, { key: 'Unsichere URL', placeHref: 'javascript:alert(1)' });
+  app.records[3].entries[0].title = 'Notizen vom Bergweg';
+  app.render();
+  assert.deepEqual(app.calls.placeLinks, []);
+  app.search('Bergweg');
+  app.render();
+  assert.equal(app.counts().places, 1);
+  assert.equal(app.counts().entries, 1);
+  assert.deepEqual(app.calls.placeLinks, [placeHref]);
+  assert.match(app.document.getElementById('archive-search-meta').textContent, /1 Eintrag · 1 Ort/);
+  app.search('Cwmfaen');
+  app.render();
+  assert.equal(app.counts().places, 1);
+  assert.equal(app.counts().entries, 0);
+  assert.equal(app.document.querySelectorAll('.entry-card').length, 0);
+});

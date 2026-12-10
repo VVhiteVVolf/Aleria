@@ -133,10 +133,13 @@
 .sv-location-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
 [data-image-position="top"] .sv-location-image { object-position: center top; }
 [data-image-position="bottom"] .sv-location-image { object-position: center bottom; }
+[data-image-position="full"] .sv-location-image { object-fit: contain; }
 .sv-img-ph { display: grid; place-items: center; height: 100%; min-height: 160px; color: #8c7547; font-style: italic; }
 .pin-card [hidden] { display: none; }
 .sv-body--compact { grid-template-columns: minmax(0, 1fr); }
 .sv-body--compact .sv-img-wrap { height: clamp(180px, 32cqi, 320px); }
+.sv-body--compact[data-image-position="full"] { grid-template-columns: min(360px, 42%) minmax(0, 1fr); align-items: center; }
+.sv-body--compact[data-image-position="full"] .sv-img-wrap { height: auto; aspect-ratio: 1; }
 /* Unfilled place cards show the entire square illustration. */
 .sv-body--placeholder-only .sv-img-wrap { width: min(100%, 480px); height: auto; aspect-ratio: 1; justify-self: center; }
 .sv-table { width: 100%; border-collapse: collapse; table-layout: fixed; }
@@ -168,6 +171,8 @@
   .sv-affil { flex-wrap: wrap; gap: .15rem .45rem; line-height: 1.3; }
   .sv-body { grid-template-columns: minmax(0, 1fr); }
   .sv-img-wrap { height: clamp(170px, 48cqi, 280px); }
+  .sv-body--compact[data-image-position="full"] { grid-template-columns: minmax(0, 1fr); }
+  .sv-body--compact[data-image-position="full"] .sv-img-wrap { width: min(100%, 264px); justify-self: center; }
   .sv-table th, .sv-table td { padding: 8px 11px; }
   .sv-lore { padding: 1.1rem; }
 }
