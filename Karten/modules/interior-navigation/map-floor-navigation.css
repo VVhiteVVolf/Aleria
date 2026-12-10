@@ -1,0 +1,68 @@
+body:not(.map-edit-mode) #topbar:has(.map-floor-nav:not([hidden])) > :is(
+  #toggle-household-crests,
+  [data-action="open-region-manager"],
+  [data-quest-context-link]
+) {
+  display: none;
+}
+
+.map-floor-nav:not([hidden]) {
+  display: flex;
+  flex: 0 0 100%;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .35rem 1rem;
+  min-width: 0;
+  padding-top: .35rem;
+  border-top: 1px solid var(--border2);
+}
+
+.map-floor-nav__floors {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem;
+  min-width: 0;
+  list-style: none;
+}
+
+.map-floor-nav__floors li {
+  min-width: 0;
+}
+
+.map-floor-nav__floors a,
+.map-floor-nav__floors [aria-current] {
+  display: block;
+  padding: .3rem .6rem;
+  border: 1px solid var(--border2);
+  border-radius: 2px;
+  background: var(--p1);
+  color: var(--ink2);
+  font: 600 var(--fs-sm) / 1.4 'Cinzel', serif;
+  overflow-wrap: anywhere;
+}
+
+.map-floor-nav__floors [aria-current] {
+  border-color: var(--ink2);
+  background: var(--ink2);
+  color: var(--p1);
+}
+
+.map-floor-nav__floors a:hover {
+  border-color: var(--gold);
+  background: var(--p2);
+}
+
+.map-floor-nav__back {
+  color: var(--ink2);
+  font-size: .95rem;
+}
+
+.map-floor-nav__note {
+  color: var(--ink3);
+  font-size: var(--fs-sm);
+}
+
+.map-floor-nav a:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}

@@ -77,15 +77,19 @@ for (const place of places) {
   });
 }
 
-test("Tŵr Traethlan verwendet im Ortsentwurf das vorhandene Cymrath-Wappen und den Kartenpin", () => {
+test("Tŵr Traethlan behält Ortsakte, Turmgeschichte und Kartenpin und führt eigenes Wappen und Bannkreis", () => {
   const place = loadPlace("twr-traethlan");
   assert.equal(place.meta.id, "twr-traethlan");
   assert.equal(place.meta.status, "Draft");
   assert.equal(place.parentage.region, "Llamreis Ankunft");
-  assert.equal(place.hierarchy.at(-2).slug, "llamreis-ankunft");
+  assert.equal(place.hierarchy.at(-3).slug, "llamreis-ankunft");
+  assert.equal(place.hierarchy.at(-2).slug, "twr-traethlan-bannkreis");
+  assert.equal(place.meta.type, "Turmsitz");
   const crest = place.presentation.images["icon-png"];
   const crestPath = decodeURI(crest.src).slice(1);
-  assert.equal(crestPath, "Stammbäume/assets/images/houses/Llamreis Ankunft/haus-cymrath-o-traethlan.png");
+  assert.equal(crestPath, "AleriaAlmanach/assets/cenyr-play-regions/territory-icons/twr-traethlan-wappen-v1.webp");
+  assert.match(place.presentation.banner, /twr-traethlan-banner-v1.webp$/);
+  assert.match(place.sections.introduction.join(" "), /Cymrath O’Traethlan/);
   assert.equal(fs.existsSync(path.join(projectRoot, crestPath)), true);
   const route = new URL(crest.href, "https://aleria.example");
   assert.equal(route.searchParams.get("map"), "cenyr-celtigerns-wacht");
@@ -93,6 +97,7 @@ test("Tŵr Traethlan verwendet im Ortsentwurf das vorhandene Cymrath-Wappen und 
   const marker = region.state.pins.find(pin => pin.id === route.searchParams.get("pin"));
   assert.equal(marker.title, place.name);
   assert.equal(marker.secret, false);
+  assert.equal(crest.href, place.regionMap.fullHref);
   assert.match(place.sections.background.join(" "), /heutige bauliche Zustand ist offen/);
 });
 

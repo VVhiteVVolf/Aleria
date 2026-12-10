@@ -1117,7 +1117,7 @@ function askDel(id){
 
 function fmtText(t){
   if(!t)return'';
-  let h=esc(t);
+  let h=esc(t.replace(/\r\n?/g,'\n').trim());
   h=h.replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');
   h=h.replace(/\*(.+?)\*/g,'<em>$1</em>');
   h=h.replace(/---/g,'<hr style="border:none;border-top:1px solid rgba(100,70,20,.2);margin:.38rem 0"/>');
@@ -1126,7 +1126,7 @@ function fmtText(t){
     const safeUrl=url.replace(/"/g,'%22');
     return `<a href="${safeUrl}" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:underline;text-underline-offset:2px;font-style:normal;">${txt}</a>`;
   });
-  h=h.split(/\n\n+/).map(p=>`<p>${p.replace(/\n/g,'<br/>')}</p>`).join('');
+  h=h.split(/\n(?:[ \t]*\n)+/).filter(Boolean).map(p=>`<p>${p.replace(/\n/g,'<br/>')}</p>`).join('');
   return h;
 }
 

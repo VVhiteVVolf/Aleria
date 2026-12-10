@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "dataPath": "Innenplaene/koenigliches-felsverlies/untergeschoss/data.json",
+  "revision": 1,
+  "updatedAt": "2026-12-10T00:00:00.000Z",
+  "state": {
+    "cats": [
+      {
+        "id": "raumweg",
+        "label": "Zugänge und Treppen",
+        "color": "#4e685b"
+      },
+      {
+        "id": "verliesraum",
+        "label": "Verliesräume",
+        "color": "#515675"
+      }
+    ],
+    "pins": [
+      {
+        "id": "koenigliches-felsverlies-untergeschoss-zugang",
+        "title": "Abstieg vom Bergfried",
+        "x": 0.13839285714285715,
+        "y": 0.5039473684210526,
+        "cat": "raumweg",
+        "kind": "place",
+        "templateId": "raumuebergang",
+        "pinMarker": "/Karten/assets/icons/innenplaene/treppe.webp",
+        "img": "",
+        "imgLink": "/Karten/karte.html?map=koenigliches-felsverlies-untergeschoss&pin=koenigliches-felsverlies-untergeschoss-gang",
+        "table": [
+          {
+            "k": "Name",
+            "v": "Abstieg vom Bergfried"
+          },
+          {
+            "k": "Typ",
+            "v": "Übergang"
+          },
+          {
+            "k": "Geschoss",
+            "v": "Untergeschoss"
+          },
+          {
+            "k": "Ziel",
+            "v": "Gang im Fels"
+          },
+          {
+            "k": "Zugang",
+            "v": "Treppe unter dem Bergfried"
+          }
+        ],
+        "text": "Der Grundriss setzt am unteren Treppenabsatz ein.",
+        "secret": false
+      },
+      {
+        "id": "koenigliches-felsverlies-untergeschoss-gang",
+        "title": "Gang im Fels",
+        "x": 0.4089285714285714,
+        "y": 0.5105263157894737,
+        "cat": "verliesraum",
+        "kind": "place",
+        "templateId": "dungeonraum",
+        "pinMarker": "/Karten/assets/icons/innenplaene/tuer.webp",
+        "img": "/AleriaAlmanach/assets/cenyr-play-regions/castell-pendrag/scenes/felsverlies-gang-v1.webp",
+        "imgLink": "",
+        "table": [
+          {
+            "k": "Name",
+            "v": "Gang im Fels"
+          },
+          {
+            "k": "Typ",
+            "v": "Verliesraum"
+          },
+          {
+            "k": "Geschoss",
+            "v": "Untergeschoss"
+          },
+          {
+            "k": "Sichtbare Merkmale",
+            "v": "Bögen aus Mauerwerk, freiliegender Burgfels"
+          },
+          {
+            "k": "Verbindungen",
+            "v": "Treppenabsatz, Seitennischen und Wachstube"
+          }
+        ],
+        "text": "[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=castell-pendrag-koenigliches-felsverlies&thread=castell-pendrag-koenigliches-felsverlies%3A%3Asession%3Afelsverlies-gang]Szene im Almanach öffnen[/URL]",
+        "secret": false
+      },
+      {
+        "id": "koenigliches-felsverlies-untergeschoss-zelle",
+        "title": "Zelle in der Seitennische",
+        "x": 0.48928571428571427,
+        "y": 0.3105263157894737,
+        "cat": "verliesraum",
+        "kind": "place",
+        "templateId": "dungeonraum",
+        "pinMarker": "/Karten/assets/icons/innenplaene/zelle.webp",
+        "img": "/AleriaAlmanach/assets/cenyr-play-regions/castell-pendrag/scenes/felsverlies-zelle-v1.webp",
+        "imgLink": "",
+        "table": [
+          {
+            "k": "Name",
+            "v": "Zelle in der Seitennische"
+          },
+          {
+            "k": "Typ",
+            "v": "Verliesraum"
+          },
+          {
+            "k": "Geschoss",
+            "v": "Untergeschoss"
+          },
+          {
+            "k": "Sichtbare Merkmale",
+            "v": "Steinbank, Hocker, Wassereimer und hoch gelegenes Fenster"
+          },
+          {
+            "k": "Verbindungen",
+            "v": "Massive Tür zum Gang im Fels"
+          }
+        ],
+        "text": "[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=castell-pendrag-koenigliches-felsverlies&thread=castell-pendrag-koenigliches-felsverlies%3A%3Asession%3Afelsverlies-zelle]Szene im Almanach öffnen[/URL]",
+        "secret": false
+      },
+      {
+        "id": "koenigliches-felsverlies-untergeschoss-wachstube",
+        "title": "Wachstube",
+        "x": 0.8383928571428572,
+        "y": 0.4881578947368421,
+        "cat": "verliesraum",
+        "kind": "place",
+        "templateId": "dungeonraum",
+        "pinMarker": "/Karten/assets/icons/innenplaene/wache.webp",
+        "img": "/AleriaAlmanach/assets/cenyr-play-regions/castell-pendrag/scenes/felsverlies-wachstube-v1.webp",
+        "imgLink": "",
+        "table": [
+          {
+            "k": "Name",
+            "v": "Wachstube"
+          },
+          {
+            "k": "Typ",
+            "v": "Verliesraum"
+          },
+          {
+            "k": "Geschoss",
+            "v": "Untergeschoss"
+          },
+          {
+            "k": "Sichtbare Merkmale",
+            "v": "Schreibbank und Tisch mit Wachbuch"
+          },
+          {
+            "k": "Verbindungen",
+            "v": "Seitentür am Ende des unteren Gangs"
+          }
+        ],
+        "text": "[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=castell-pendrag-koenigliches-felsverlies&thread=castell-pendrag-koenigliches-felsverlies%3A%3Asession%3Afelsverlies-wachstube]Szene im Almanach öffnen[/URL]",
+        "secret": false
+      }
+    ],
+    "regions": [],
+    "dominions": [],
+    "dotSize": 34,
+    "lblSize": 20,
+    "displaySettingsVersion": 1
+  }
+}

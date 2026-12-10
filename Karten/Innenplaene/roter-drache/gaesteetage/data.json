@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 1,
+  "dataPath": "Innenplaene/roter-drache/gaesteetage/data.json",
+  "revision": 1,
+  "updatedAt": "2026-12-10T00:00:00.000Z",
+  "state": {
+    "cats": [
+      {
+        "id": "innenraum",
+        "label": "Räume",
+        "color": "#795239"
+      },
+      {
+        "id": "mietzimmer",
+        "label": "Gästezimmer",
+        "color": "#885267"
+      },
+      {
+        "id": "raumweg",
+        "label": "Zugänge und Treppen",
+        "color": "#4e685b"
+      }
+    ],
+    "pins": [
+      {
+        "id": "roter-drache-gaesteetage-treppe",
+        "title": "Treppe ins Erdgeschoss",
+        "x": 0.18571428571428572,
+        "y": 0.25921052631578945,
+        "cat": "raumweg",
+        "kind": "place",
+        "templateId": "raumuebergang",
+        "pinMarker": "/Karten/assets/icons/innenplaene/treppe.webp",
+        "img": "",
+        "imgLink": "/Karten/karte.html?map=roter-drache-erdgeschoss&pin=roter-drache-erdgeschoss-treppe",
+        "table": [
+          {
+            "k": "Name",
+            "v": "Treppe ins Erdgeschoss"
+          },
+          {
+            "k": "Typ",
+            "v": "Übergang"
+          },
+          {
+            "k": "Geschoss",
+            "v": "Gästeetage"
+          },
+          {
+            "k": "Ziel",
+            "v": "Erdgeschoss · Schankstube und Empfang"
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "roter-drache-gaesteetage-einzelkammer",
+        "title": "Einzelkammer",
+        "x": 0.38839285714285715,
+        "y": 0.2855263157894737,
+        "cat": "mietzimmer",
+        "kind": "place",
+        "templateId": "gastzimmer",
+        "pinMarker": "/Karten/assets/icons/innenplaene/bett.webp",
+        "img": "/AleriaAlmanach/assets/roter-drache/scenes/gaestezimmer-v1.webp",
+        "imgLink": "",
+        "table": [
+          {
+            "k": "Name",
+            "v": "Einzelkammer"
+          },
+          {
+            "k": "Typ",
+            "v": "Gastzimmer"
+          },
+          {
+            "k": "Geschoss",
+            "v": "Gästeetage"
+          },
+          {
+            "k": "Betten",
+            "v": "Ein Schlafplatz"
+          },
+          {
+            "k": "Tarif",
+            "v": "Standardübernachtung · 10 Kupfertaler je Nacht"
+          },
+          {
+            "k": "Buchungsstelle",
+            "v": "Eira am Tresen"
+          },
+          {
+            "k": "Zugang",
+            "v": "Nach freier Kammer"
+          }
+        ],
+        "text": "Die Position im Grundriss zeigt eine mögliche Einzelkammer.\n\n[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne&thread=zum-roten-drachen-taverne%3A%3Asession%3A10]Szene im Almanach öffnen[/URL]\n\n[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne&thread=zum-roten-drachen-taverne%3A%3Apage%3Adrache-dienstleistungen]Unterkunft und Buchungsstelle öffnen[/URL]",
+        "secret": false
+      },
+      {
+        "id": "roter-drache-gaesteetage-doppelkammer",
+        "title": "Doppelkammer",
+        "x": 0.7116071428571429,
+        "y": 0.2855263157894737,
+        "cat": "mietzimmer",
+        "kind": "place",
+        "templateId": "gastzimmer",
+        "pinMarker": "/Karten/assets/icons/innenplaene/bett.webp",
+        "img": "/AleriaAlmanach/assets/roter-drache/scenes/gaestezimmer-v1.webp",
+        "imgLink": "",
+        "table": [
+          {
+            "k": "Name",
+            "v": "Doppelkammer"
+          },
+          {
+            "k": "Typ",
+            "v": "Gastzimmer"
+          },
+          {
+            "k": "Geschoss",
+            "v": "Gästeetage"
+          },
+          {
+            "k": "Betten",
+            "v": "Zwei Schlafplätze"
+          },
+          {
+            "k": "Tarif",
+            "v": "Den Gesamtpreis bei der Vergabe erfragen"
+          },
+          {
+            "k": "Buchungsstelle",
+            "v": "Eira am Tresen"
+          },
+          {
+            "k": "Zugang",
+            "v": "Nach freier Kammer"
+          }
+        ],
+        "text": "Die Position im Grundriss zeigt eine mögliche Doppelkammer.\n\n[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne&thread=zum-roten-drachen-taverne%3A%3Asession%3A10]Szene im Almanach öffnen[/URL]\n\n[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne&thread=zum-roten-drachen-taverne%3A%3Apage%3Adrache-dienstleistungen]Unterkunft und Buchungsstelle öffnen[/URL]",
+        "secret": false
+      },
+      {
+        "id": "roter-drache-gaesteetage-bessere-kammer",
+        "title": "Bessere Kammer",
+        "x": 0.38839285714285715,
+        "y": 0.6960526315789474,
+        "cat": "mietzimmer",
+        "kind": "place",
+        "templateId": "gastzimmer",
+        "pinMarker": "/Karten/assets/icons/innenplaene/bett.webp",
+        "img": "/AleriaAlmanach/assets/roter-drache/scenes/luxuszimmer-v1.webp",
+        "imgLink": "",
+        "table": [
+          {
+            "k": "Name",
+            "v": "Bessere Kammer"
+          },
+          {
+            "k": "Typ",
+            "v": "Gastzimmer"
+          },
+          {
+            "k": "Geschoss",
+            "v": "Gästeetage"
+          },
+          {
+            "k": "Tarif",
+            "v": "Nach Absprache"
+          },
+          {
+            "k": "Buchungsstelle",
+            "v": "Mairead Gochwyr am Empfang"
+          },
+          {
+            "k": "Zugang",
+            "v": "Nach freier Kammer"
+          }
+        ],
+        "text": "[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne&thread=zum-roten-drachen-taverne%3A%3Asession%3A11]Szene im Almanach öffnen[/URL]\n\n[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne&thread=zum-roten-drachen-taverne%3A%3Apage%3Adrache-dienstleistungen]Unterkunft und Buchungsstelle öffnen[/URL]",
+        "secret": false
+      },
+      {
+        "id": "roter-drache-gaesteetage-waschplatz",
+        "title": "Waschgelegenheit",
+        "x": 0.7267857142857143,
+        "y": 0.6960526315789474,
+        "cat": "innenraum",
+        "kind": "place",
+        "templateId": "hausraum",
+        "pinMarker": "/Karten/assets/icons/innenplaene/raum.webp",
+        "img": "",
+        "imgLink": "",
+        "table": [
+          {
+            "k": "Name",
+            "v": "Waschgelegenheit"
+          },
+          {
+            "k": "Typ",
+            "v": "Innenraum"
+          },
+          {
+            "k": "Geschoss",
+            "v": "Gästeetage"
+          },
+          {
+            "k": "Nutzung",
+            "v": "Waschgelegenheit für Übernachtungsgäste"
+          }
+        ],
+        "text": "Die Waschgelegenheit ist belegt. Ihre Lage im Gästeplan ist schematisch.",
+        "secret": false
+      }
+    ],
+    "regions": [],
+    "dominions": [],
+    "dotSize": 34,
+    "lblSize": 20,
+    "displaySettingsVersion": 1
+  }
+}

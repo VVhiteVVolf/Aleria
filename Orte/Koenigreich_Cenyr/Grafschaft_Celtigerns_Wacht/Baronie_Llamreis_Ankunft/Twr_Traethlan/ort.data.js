@@ -5,15 +5,18 @@
   const placeId = "twr-traethlan";
   const emblem = catalog.find(placeId).images["icon-png"];
 
-  window.ORT_DATA = catalog.createPlaceData(placeId, {
-    parentage: { region: "Llamreis Ankunft" },
-    features: { districts: false, noticeBoard: false, militaryView: false },
+  window.ORT_DATA = catalog.createBannkreisRecordData(placeId, "mmgyc853ydp3", {
+    parentage: { region: "Llamreis Ankunft", liege: "Haus Draig" },
+    structure: {
+      herrschaft: "Haus Cymrath O’Traethlan",
+      "vorherrschender adel": "Haus Cymrath O’Traethlan"
+    },
     presentation: {
       motto: "",
       images: {
         "icon-png": {
           src: emblem,
-          alt: "Wappen des Hauses Cymrath O’Traethlan",
+          alt: "Ortswappen von Tŵr Traethlan",
           href: "/Karten/karte.html?map=cenyr-celtigerns-wacht&pin=mmgyc853ydp3"
         }
       }

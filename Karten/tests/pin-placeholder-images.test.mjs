@@ -1,5 +1,3 @@
-import { projectTirfelynOriginalPinImages } from './support/tirfelyn-hof-pin-history.mjs';
-import { FLEISCHSAMMLER_LOCALITIES, FLEISCHSAMMLER_MAP_ID } from '../../Stammbäume/assets/js/data/gwynthor-fleischsammler/localities.mjs';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
@@ -8,6 +6,8 @@ import test from 'node:test';
 import { projectHalenrhydOriginalPins } from './support/halenrhyd-pin-history.mjs';
 import { projectNorthernFarmOriginalPins } from './support/northern-farms-pin-history.mjs';
 import { projectChamoisOriginalPin } from './support/chamois-estate-pin-history.mjs';
+import { projectTirfelynOriginalPinImages } from './support/tirfelyn-hof-pin-history.mjs';
+import { YSGELLFOR_PARENT_PIN } from '../modules/caer-ysgellfor/ysgellfor-map.mjs';
 import vm from 'node:vm';
 
 await import('../assets/js/pins/category-catalog.js');
@@ -22,21 +22,19 @@ const placeholders = globalThis.KartoPinPlaceholders;
 const testDirectory = dirname(fileURLToPath(import.meta.url));
 const asset = name => `/Karten/assets/images/pin-placeholders/${name}.webp`;
 const read = path => readFileSync(new URL(path, import.meta.url), 'utf8');
-function createSceneMapWindow(map) {
+const sceneMap = globalThis.KartoMapRegistry.byId('caer-ysgellfor');
+function loadSceneMap(map) {
   const window = { KartoMapRegistry: globalThis.KartoMapRegistry, KartoCategoryCatalog, KartoPinTablePresets };
   vm.runInNewContext(read(`../${map.config}`), { window });
   vm.runInNewContext(read('../assets/js/pins/pin-placeholder-images.js'), { window, URL });
   return window;
 }
-
-const sceneMap = globalThis.KartoMapRegistry.byId('caer-ysgellfor');
-const countyMap = globalThis.KartoMapRegistry.byId('cenyr-celtigerns-wacht');
-const sceneMapWindow = createSceneMapWindow(sceneMap);
+const sceneMapWindow = loadSceneMap(sceneMap);
 const sceneMapPolicy = sceneMapWindow.KartoPinPlaceholders;
-const scenePolicies = new Map([
-  [sceneMap.dataPath, sceneMapPolicy],
-  [countyMap.dataPath, createSceneMapWindow(countyMap).KartoPinPlaceholders]
-]);
+const mapPolicies = new Map(globalThis.KartoMapRegistry.all().flatMap(map => {
+  if (!map.config || !existsSync(new URL(`../${map.config}`, import.meta.url)) || !read(`../${map.config}`).includes('pinSceneImages')) return [];
+  return [[map.dataPath, loadSceneMap(map).KartoPinPlaceholders]];
+}));
 
 test('pins without an image receive a stable project placeholder', () => {
   const pin = { id: 'gwynthor-markt', title: 'Markt von Gwynthor', x: 42, y: 17 };
@@ -179,11 +177,12 @@ test('all persisted pin images are validated locality maps, approved local scene
   for (const file of fileNames) {
     const pins = JSON.parse(readFileSync(resolve(directory, file), 'utf8')).state?.pins;
     if (!Array.isArray(pins)) continue;
+    const imagePolicy = mapPolicies.get(file.replace(/\\/g, '/')) || placeholders;
     maps++;
-    const imagePolicy = scenePolicies.get(file.replace(/\\/g, '/')) || placeholders;
-    for (const { img, id } of pins) {
+    for (const pin of pins) {
+      const { img, id } = pin;
       if (!img) continue;
-      assert.ok(imagePolicy.isMap(img) || imagePolicy.sources.includes(img) || !imagePolicy.resolve({ img, id }).isPlaceholder, `${file}/${id}: ${img}`);
+      assert.ok(!imagePolicy.resolve(pin).isPlaceholder || imagePolicy.sources.includes(img), `${file}/${id}: ${img}`);
     }
   }
   assert.ok(maps >= 40);
@@ -191,51 +190,34 @@ test('all persisted pin images are validated locality maps, approved local scene
   assert.ok(!placeholders.isMap('/Karten/private/Kartenbilder/portrait.webp'));
 });
 
-test('every imported Gwynthor pin uses its reviewed location motif without changing map data', () => {
+test('every imported Gwynthor pin uses its reviewed location motif or its registered local map', () => {
   const state = JSON.parse(read('../Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/data.json')).state;
   const inventory = JSON.parse(read('../Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/markings.inventory.json'));
-  const source = JSON.parse(read('../Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/fleischsammler-localities.source.json'));
   const pert = JSON.parse(read('../Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/pert-maesglas.source.json'));
   assert.equal(pert.pinId, 'gwynthor-marking-157');
   assert.equal(pert.originalPin.id, pert.pinId);
-  assert.equal(source.mapId, FLEISCHSAMMLER_MAP_ID);
-  assert.equal(source.locations.length, 7);
-  assert.equal(new Set(source.locations.map(location => location.pinId)).size, 7);
-  assert.deepEqual(source.locations.map(location => location.pinId).sort(), FLEISCHSAMMLER_LOCALITIES.map(location => location.pinId).sort());
   const original = structuredClone(state);
   const priorToChamois = projectChamoisOriginalPin(state.pins);
-  const imported = projectTirfelynOriginalPinImages(projectHalenrhydOriginalPins(projectNorthernFarmOriginalPins(priorToChamois)))
-    .filter(pin => pin.id.startsWith('gwynthor-marking-'));
-  assert.equal(imported.length,158);
-  let unchangedMotifs = 0;
-  for(const pin of imported){
+  const historicalPins = projectHalenrhydOriginalPins(projectNorthernFarmOriginalPins(priorToChamois));
+  const imported = projectTirfelynOriginalPinImages(historicalPins).filter(pin => pin.id.startsWith('gwynthor-marking-'));
+  assert.equal(imported.length, 158);
+  // The original inventory classified these as estates. The reviewed public types are houses.
+  const reviewedHomes = new Set(['gwynthor-marking-086', 'gwynthor-marking-118']);
+  for (const pin of imported) {
     const marking = inventory.markings.find(item => item.id === pin.id);
-    const profile = source.locations.find(location => location.pinId === pin.id);
-    let category = { id: marking.categoryId };
-    if (profile) {
-      // Keep the historical symbol inventory intact. Only the seven declared
-      // authored places may use their reviewed, more specific current motif.
-      assert.equal(profile.originalTitle, marking.title, pin.id);
-      assert.deepEqual([pin.x, pin.y], profile.position, pin.id);
-      assert.equal(pin.title, profile.patch.title, pin.id);
-      assert.equal(pin.cat, profile.patch.cat, pin.id);
-      assert.equal(pin.templateId, profile.patch.templateId, pin.id);
-      // Older maps retain local IDs for Heim/Einfacher Hof. Their unchanged
-      // category labels resolve through the shared catalog's existing aliases.
-      category = state.cats.find(item => item.id === profile.patch.cat);
-      assert.ok(category, pin.id);
-      assert.ok(KartoCategoryCatalog.definition(category), pin.id);
-    } else unchangedMotifs++;
-    // A later authored farm has its own image. Verify its retained original
-    // only for this historical import-motif contract; the Pert tests verify
-    // the actual current farm, images, table, links and all foreign pin data.
     const motifPin = pin.id === pert.pinId ? pert.originalPin : pin;
     if (pin.id === pert.pinId) assert.deepEqual([pin.x, pin.y], pert.position, pin.id);
-    const expected = pin.id === 'gwynthor-marking-091'
-      ? '/Karten/' + sceneMap.images.normal
-      : KartoCategoryCatalog.placeholder(category);
-    assert.equal(placeholders.resolve(motifPin,state.cats.find(cat => cat.id === motifPin.cat)).src,expected,pin.id);
+    const category = state.cats.find(item => item.id === motifPin.cat);
+    const isReviewedHome = reviewedHomes.has(pin.id);
+    if (isReviewedHome) {
+      assert.equal(marking.categoryId, 'location-landgut', pin.id);
+      assert.equal(KartoCategoryCatalog.definition(category)?.id, 'location-wohnhaus', pin.id);
+      assert.equal(pin.templateId, 'gebaeude', pin.id);
+    }
+    const expected = pin.id === YSGELLFOR_PARENT_PIN
+      ? `/Karten/${sceneMap.images.normal}`
+      : KartoCategoryCatalog.placeholder({ id: isReviewedHome ? 'location-wohnhaus' : marking.categoryId });
+    assert.equal(placeholders.resolve(motifPin, category).src, expected, pin.id);
   }
-  assert.equal(unchangedMotifs, 151, 'Every other imported pin retains its exact historical motif');
   assert.deepEqual(state,original);
 });

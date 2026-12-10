@@ -1,4 +1,4 @@
-import { CELTIGERNS_SETTLEMENTS } from './celtigerns-settlements.mjs';
+import { CELTIGERNS_SETTLEMENTS } from './celtigerns-settlements.mjs?v=20261210-bannkreis-heraldik';
 import { CENYR_PLAY_ARCHIVE_TAB } from './location-scene-modules.mjs';
 
 const regionArt = '../Stammbäume/assets/images/regions';

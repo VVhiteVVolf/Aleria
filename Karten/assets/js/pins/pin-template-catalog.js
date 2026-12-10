@@ -14,6 +14,19 @@
       id, icon, label, desc,
       table: ['Name', 'Typ', ...fields, 'Zustand', 'Gerüchte', 'Besonderheiten'].map(k => ({ k, v: '' }))
     })),
+    ...[
+      ['hausraum', '🚪', 'Hausraum', 'Raum eines Gebäudes mit Nutzung und Zugang',
+        ['Nutzung', 'Bewohner', 'Zuständigkeit', 'Zugang']],
+      ['gastzimmer', '🛏', 'Gastzimmer', 'Zimmer oder Übernachtungsangebot',
+        ['Betten', 'Tarif', 'Buchungsstelle', 'Zugang']],
+      ['dungeonraum', '⚔', 'Dungeonraum', 'Sichtbare Merkmale und bekannte Verbindungen',
+        ['Sichtbare Merkmale', 'Verbindungen', 'Zugang']],
+      ['raumuebergang', '↕', 'Übergang', 'Tür, Eingang oder Geschosswechsel',
+        ['Ziel', 'Zugang']],
+    ].map(([id, icon, label, desc, fields]) => ({
+      id, icon, label, desc, interior: true,
+      table: ['Name', 'Typ', 'Geschoss', ...fields].map(k => ({ k, v: '' }))
+    })),
     {
       id:'siedlung', icon:'🏘', label:'Siedlung / Ort',
       desc:'Stadt, Dorf, Weiler…',

@@ -533,6 +533,32 @@
       "Cenyr",
       "Celtigerns Wacht",
       "Gwendolyns Ufer",
+      "Bannkreis Morddyn"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/morddyn-banner-v1.webp",
+    "description": "Gebiet um den Hafen und die Siedlung von Morddyn an Gwendolyns Ufer."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Gwendolyns Ufer",
+      "Bannkreis Morddyn",
+      "Morddyn"
+    ],
+    "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Gwendolyns Ufer/Morddyn.png",
+    "description": "Hafensiedlung mit Myrddin Draigs Anwesen, Magierläden und örtlicher Lehensverwaltung durch Haus Penwyn.",
+    "placeHref": "../Orte/grossstadt.html?ort=morddyn"
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Gwendolyns Ufer",
       "Bannkreis Tŵr Morlan"
     ],
     "icon": "./assets/cenyr-play-regions/territory-icons/twr-morlan-banner-v1.webp",
@@ -640,6 +666,32 @@
       "Cenyr",
       "Celtigerns Wacht",
       "Llamreis Ankunft",
+      "Bannkreis Tŵr Traethlan"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/twr-traethlan-banner-v1.webp",
+    "description": "Die Insel vor Gwynthor mit dem Turmsitz von Tŵr Traethlan."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Bannkreis Tŵr Traethlan",
+      "Tŵr Traethlan"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/twr-traethlan-wappen-v1.webp",
+    "description": "Turmsitz des Hauses Cymrath O’Traethlan auf einer kleinen Insel vor Gwynthor. Der heutige Bauzustand ist offen.",
+    "placeHref": "../Orte/grossstadt.html?ort=twr-traethlan"
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
       "Bannkreis Côr Ffynnonfaen"
     ],
     "icon": "./assets/cenyr-play-regions/territory-icons/cor-ffynnonfaen-banner-v1.webp",
@@ -734,6 +786,110 @@
     ],
     "icon": "../Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Mwynfaen.png",
     "description": "Bergbausiedlung bei Nyth-Conraich unter direkter gräflicher Verwaltung."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Bannkreis Nyth-Conraich"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/nyth-conraich-banner-v1.webp",
+    "description": "Gebiet um die Bergbastion und ehemalige Stadt Nyth-Conraich."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Bannkreis Nyth-Conraich",
+      "Nyth-Conraich"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/nyth-conraich-wappen-v1.webp",
+    "description": "Ruine einer Stadt der Crannath hoch im Gebirge. Die Ruinenpforte untersucht ihre Überreste.",
+    "placeHref": "../Orte/grossstadt.html?ort=nyth-conraich"
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Bannkreis Lycath"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/lycath-banner-v1.webp",
+    "description": "Gebiet um die ehemalige Festung Lycath."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Bannkreis Lycath",
+      "Lycath"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/lycath-wappen-v1.webp",
+    "description": "Fundamente einer antiken Festung der Crannath.",
+    "placeHref": "../Orte/grossstadt.html?ort=lycath"
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Bannkreis Brawneth"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/brawneth-banner-v1.webp",
+    "description": "Gebiet um die ehemalige Siedlung Brawneth."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Bannkreis Brawneth",
+      "Brawneth"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/brawneth-wappen-v1.webp",
+    "description": "Fundamente einer ehemaligen Crannath-Siedlung, die wahrscheinlich vom Bergbau geprägt war.",
+    "placeHref": "../Orte/grossstadt.html?ort=brawneth"
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Bannkreis Conbryn"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/conbryn-banner-v1.webp",
+    "description": "Gebiet um den ehemaligen Vorposten Conbryn."
+  },
+  {
+    "sectionOnly": true,
+    "tab": "Völker & Kulturen",
+    "path": [
+      "Cenyr",
+      "Celtigerns Wacht",
+      "Llamreis Ankunft",
+      "Bannkreis Conbryn",
+      "Conbryn"
+    ],
+    "icon": "./assets/cenyr-play-regions/territory-icons/conbryn-wappen-v1.webp",
+    "description": "Ruine eines antiken Wachtturms der Crannath.",
+    "placeHref": "../Orte/grossstadt.html?ort=conbryn"
   },
   {
     "sectionOnly": true,
@@ -7393,7 +7549,7 @@
           "imageFit": "cover",
           "imagePosition": "center",
           "imageTall": true,
-          "sessionIntro": "<p>Die Treppe führt unter dem Bergfried zu einem langen Gang im Burgfels. An manchen Stellen tragen gemauerte Bögen die Decke, dazwischen tritt das rohe Gestein hervor.</p><p>Einzelne Türen liegen in Seitennischen. Zur Wachstube hin bleibt der Gang eben und ausreichend hell, um über den Absatz zu gehen.</p><p>Weiter in der Burg</p><ul><li><a href=\"./AleriaAlmanach.html?entry=castell-pendrag-koenigliche-burgwache&amp;thread=castell-pendrag-koenigliche-burgwache%3A%3Asession%3Akoeniglicher-wachsaal\">Königliche Burgwache und Wallgang</a></li></ul>",
+          "sessionIntro": "<p>Die Treppe führt unter dem Bergfried zu einem langen Gang im Burgfels. An manchen Stellen tragen gemauerte Bögen die Decke, dazwischen tritt das rohe Gestein hervor.</p><p>Einzelne Türen liegen in Seitennischen. Zur Wachstube hin bleibt der Gang eben und ausreichend hell, um über den Absatz zu gehen.</p><p><a href=\"../Karten/karte.html?map=koenigliches-felsverlies-untergeschoss\" target=\"_blank\" rel=\"noopener\">Innenplan öffnen</a></p><p>Weiter in der Burg</p><ul><li><a href=\"./AleriaAlmanach.html?entry=castell-pendrag-koenigliche-burgwache&amp;thread=castell-pendrag-koenigliche-burgwache%3A%3Asession%3Akoeniglicher-wachsaal\">Königliche Burgwache und Wallgang</a></li></ul>",
           "sessionLocation": "Castell Pendrag · Im Gang des Felsverlieses",
           "sessionStatus": "active",
           "sessionParticipants": [],

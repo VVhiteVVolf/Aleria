@@ -30,8 +30,7 @@
 .pin:not(.selected):hover .pin-marker-img { filter: drop-shadow(0 0 8px white); }
 .pin.dragging { will-change: left, top; }
 #pl:not(.marker-layer-active) .pin:not(.pin-text) { display: none; }
-#pl.show-pin-labels .pin-label,
-#pl .pin.navigation-target .pin-label { opacity: 1; }
+#pl.show-pin-labels .pin-label { opacity: 1; }
 #pl .pin.navigation-target .pin-dot,
 #pl .pin.navigation-target .pin-marker-img { opacity: 1; }
 .pin.navigation-target { z-index: 1; }

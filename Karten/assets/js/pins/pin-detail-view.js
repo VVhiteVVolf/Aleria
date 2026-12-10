@@ -1,5 +1,6 @@
 (function(){
   const runtime = window.KartoRuntime;
+  let openPinId;
 
   function state(){
     return runtime.state();
@@ -15,13 +16,16 @@
 
   function close(){
     document.getElementById('scroll-mo').classList.remove('open');
+    openPinId = undefined;
   }
 
   function renderScrollView(pin){
+    openPinId = pin.id;
     const content = document.getElementById('scroll-content');
     const actions = document.getElementById('scroll-actions');
     const esc = runtime.esc;
     content.innerHTML = window.KartoPinCard.render(pin, { titleId: 'pin-detail-title' });
+    window.KartoPinCardFamilies.bind(content, pin);
 
     actions.innerHTML = `
       ${runtime.isEditMode()
@@ -31,6 +35,13 @@
         : ''}
       <button class="s-btn s-cancel" data-action="close-scroll">Schließen</button>`;
   }
+
+  window.addEventListener('aleria:karto:territory-context-ready', () => {
+    if (openPinId && document.getElementById('scroll-mo').classList.contains('open')) {
+      const pin = state().pins.find(item => item.id === openPinId);
+      if (pin) renderScrollView(pin);
+    }
+  });
 
   window.KartoPinDetailView = {
     open,

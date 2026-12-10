@@ -11,7 +11,7 @@ const read = file => fs.readFileSync(path.join(root, file), "utf8");
 const worldSource = read("js/world-content/celtigerns-wacht-places.js");
 const registrySource = read("Orte/orte.registry.js");
 const countyMap = JSON.parse(read("Karten/Cenyr/celtigerns-wacht/data.json"));
-const publicPins = new Set(countyMap.state.pins.filter(pin => !pin.secret).map(pin => pin.id));
+const publicPins = new Set(countyMap.state.pins.filter(pin => !pin.secret && pin.visibility !== "private").map(pin => pin.id));
 const paths = [
   ["castell-rhoswen", "Caer Rhoswen"],
   ["twr-coedlorn", "Tŵr Coedlorn"],
@@ -80,4 +80,34 @@ test("the renamed place and historical spelling variants still resolve to their 
   assert.equal(catalog.hrefFor("Caer Rhoswen"), "/Orte/grossstadt.html?id=castell-rhoswen");
   assert.equal(catalog.find("Tŵr Gwynstorm").id, "twr-gwyntstorm");
   assert.equal(catalog.find("Tŵr Dreathmor").name, "Tŵr Draethmor");
+});
+
+test("the five newly documented ruin and harbor districts have their own records and map targets", () => {
+  const places = [
+    ["morddyn", "Morddyn", "gwendolyns-ufer", "Hafen", "mmfmw85m7mh8"],
+    ["lycath", "Lycath", "llamreis-ankunft", "Festungsruine", "mmgycnkhdtf6"],
+    ["conbryn", "Conbryn", "llamreis-ankunft", "Turmruine", "mmgycqipt10j"],
+    ["brawneth", "Brawneth", "llamreis-ankunft", "Siedlungsruine", "mmgycs3rmf9r"],
+    ["nyth-conraich", "Nyth-Conraich", "llamreis-ankunft", "Stadtruine", "mmgydbr92x5d"]
+  ];
+  for (const [id, name, territory, type, pin] of places) {
+    const { entry, data, catalog } = loadPlace(id);
+    assert.equal(entry.name, name);
+    assert.equal(data.hierarchy.at(-3).slug, territory);
+    assert.equal(data.hierarchy.at(-2).name, `Bannkreis ${name}`);
+    assert.equal(data.meta.type, type);
+    assert.equal(catalog.find(`Bannkreis ${name}`).id, id);
+    assert.ok(data.sections.introduction[0]);
+    assert.equal(data.features.militaryView, false);
+    const { heraldry, banner } = data.presentation;
+    assert.notEqual(heraldry, banner);
+    assert.match(banner, new RegExp(`/${id}-banner-v1\\.webp$`));
+    for (const src of [heraldry, banner]) {
+      assert.equal(fs.existsSync(path.join(root, decodeURI(src).slice(1))), true, src);
+    }
+    const route = new URL(data.regionMap.fullHref, "https://aleria.example");
+    assert.equal(route.searchParams.get("map"), "cenyr-celtigerns-wacht");
+    assert.equal(route.searchParams.get("pin"), pin);
+    assert.equal(publicPins.has(pin), true);
+  }
 });

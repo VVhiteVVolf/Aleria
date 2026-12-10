@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "dataPath": "Cenyr/celtigerns-wacht/data.json",
-  "revision": 11,
-  "updatedAt": "2026-11-27T21:54:18.299Z",
+  "revision": 12,
+  "updatedAt": "2026-12-10T17:27:36.497Z",
   "state": {
     "pins": [
       {
@@ -13,28 +13,58 @@
         "cat": "location-klostersiedlung",
         "img": "/AleriaAlmanach/assets/celtigerns-wacht/ortsansichten/cor-cwmfaen-v1.webp",
         "imgPosition": "full",
-        "pinMarker": "/Karten/assets/icons/orte/cor-cwmfaen-v1.webp",
-        "pinMarkerScale": 0.73,
-        "pinMarkerAnchorY": 0.98636,
+        "pinMarkerScale": 0.72,
         "showOnRasterLayer": true,
         "templateId": "siedlung",
         "crest": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/cor-cwmfaen-wappen-v1.webp",
         "banner": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/cor-cwmfaen-banner-v1.webp",
         "table": [
           {
+            "k": "Name",
+            "v": "Côr Cwmfaen"
+          },
+          {
             "k": "Typ",
             "v": "Klostersiedlung"
           },
           {
-            "k": "Lage",
-            "v": "Felsterrasse am Bergweg"
+            "k": "Gewerbe",
+            "v": "Anbau von Küchen- und Heilkräutern, Rast und Versorgung von Reisenden"
           },
           {
-            "k": "Gewerbe",
-            "v": "Kräuteranbau und Versorgung von Reisenden"
+            "k": "Regierungstyp",
+            "v": "Gräfliche Baronie mit klösterlicher Ortsgemeinschaft"
+          },
+          {
+            "k": "Führung",
+            "v": "Klostergemeinschaft mit weltlicher Klosterwache"
+          },
+          {
+            "k": "Lehensherr",
+            "v": "Haus Draig O'Gwynthor, gräfliche Baronie Llamreis Ankunft"
+          },
+          {
+            "k": "Bevölkerung",
+            "v": "Klostergemeinschaft, Klosterwache und Bewohner der umliegenden Häuser"
+          },
+          {
+            "k": "Einwohnerzahl",
+            "v": "Nicht überliefert"
+          },
+          {
+            "k": "Bekannte Familien",
+            "v": "Keine namentlich belegt"
+          },
+          {
+            "k": "Gefahren",
+            "v": "Steinschlag und ausgewaschene Stellen am Passweg"
+          },
+          {
+            "k": "Ressourcen",
+            "v": "Geschützte Kräuterbeete und Rastmöglichkeit am Bergweg"
           }
         ],
-        "text": "Unter einer Felskante liegt Côr Cwmfaen auf einer schmalen Terrasse am Bergweg. Um das Kloster stehen ein paar Häuser und niedrige Mauern fassen die Kräuterbeete. Reisende finden dort Rast und Auskunft über den Zustand des Passwegs.\n\n[URL=/Orte/grossstadt.html?id=cor-cwmfaen]Ortsseite öffnen[/URL]",
+        "text": "Côr Cwmfaen liegt unter einer Felskante auf einer schmalen Terrasse am Bergweg. Einige Häuser stehen um die Klosterkirche. Zwischen Kirche und Hang schützen niedrige Steinmauern die Beete, auf denen die Gemeinschaft Küchen- und Heilkräuter zieht.\n\nDer Ort gehört zur gräflichen Baronie Llamreis Ankunft. Die Klostergemeinschaft versorgt Reisende und gibt Auskunft über den Zustand des Passwegs. Die weltliche Klosterwache beobachtet den Zugang zur Terrasse und nimmt Meldungen über Steinschlag und ausgewaschene Stellen entgegen.\n\n[URL=/Orte/grossstadt.html?id=cor-cwmfaen]Ortsseite öffnen[/URL]",
         "secret": false,
         "dominionId": "msa3c53vo1h89v"
       },
@@ -46,28 +76,58 @@
         "cat": "location-turmsiedlung",
         "img": "/AleriaAlmanach/assets/celtigerns-wacht/ortsansichten/twr-craigffordd-v1.webp",
         "imgPosition": "full",
-        "pinMarker": "/Karten/assets/icons/orte/twr-craigffordd-v1.webp",
-        "pinMarkerScale": 0.61,
-        "pinMarkerAnchorY": 0.98636,
+        "pinMarkerScale": 0.67,
         "showOnRasterLayer": true,
         "templateId": "siedlung",
         "crest": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/twr-craigffordd-wappen-v1.webp",
         "banner": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/twr-craigffordd-banner-v1.webp",
         "table": [
           {
+            "k": "Name",
+            "v": "Tŵr Craigffordd"
+          },
+          {
             "k": "Typ",
             "v": "Turmsiedlung"
           },
           {
-            "k": "Lage",
-            "v": "Felsabsatz an der südlichen Engstelle des Bergwegs"
+            "k": "Gewerbe",
+            "v": "Wegdienst und Versorgung von Lasttieren auf dem Bergweg"
           },
           {
-            "k": "Aufgabe",
-            "v": "Wegdienst und Warnung vor Steinschlag"
+            "k": "Regierungstyp",
+            "v": "Gräflicher Wachposten mit ziviler Turmsiedlung"
+          },
+          {
+            "k": "Führung",
+            "v": "Passwache für Wegaufsicht und Warnungen"
+          },
+          {
+            "k": "Lehensherr",
+            "v": "Haus Draig O'Gwynthor, gräfliche Baronie Llamreis Ankunft"
+          },
+          {
+            "k": "Bevölkerung",
+            "v": "Wachleute und Bewohner weniger Häuser am Turm"
+          },
+          {
+            "k": "Einwohnerzahl",
+            "v": "Nicht überliefert"
+          },
+          {
+            "k": "Bekannte Familien",
+            "v": "Keine namentlich belegt"
+          },
+          {
+            "k": "Gefahren",
+            "v": "Steinschlag, Wetterumschwünge und Wegschäden an der Engstelle"
+          },
+          {
+            "k": "Ressourcen",
+            "v": "Vorräte im Schuppen und einfacher Unterstand für Lasttiere"
           }
         ],
-        "text": "Vom Felsabsatz am südlichen Engpass wacht Tŵr Craigffordd über den Bergweg. Häuser, ein Vorratsschuppen und ein Unterstand für Lasttiere umgeben den Turm. Die Wache warnt Reisende vor Steinschlag und Wetterumschwüngen.\n\n[URL=/Orte/grossstadt.html?id=twr-craigffordd]Ortsseite öffnen[/URL]",
+        "text": "Tŵr Craigffordd steht auf einem Felsabsatz an der südlichen Engstelle des Bergwegs. Die Straße biegt unterhalb des Absatzes ab. Weil am Hang wenig ebene Fläche verfügbar ist, liegen die Häuser, der Vorratsschuppen und der Unterstand für Lasttiere dicht am Turm.\n\nDer Wachturm gehört zur gräflichen Baronie Llamreis Ankunft. Vom Turm aus beobachtet die Passwache die südliche Zufahrt. Sie warnt Reisende vor Steinschlag und Wetterumschwüngen, meldet Wegschäden und weist Versorgungsfuhren den Zugang zum Unterstand.\n\n[URL=/Orte/grossstadt.html?id=twr-craigffordd]Ortsseite öffnen[/URL]",
         "secret": false,
         "dominionId": "msa3c53vo1h89v"
       },
@@ -126,12 +186,13 @@
         ],
         "text": "**Gwynthor **ist die Hauptstadt der gesamten Grafschaft und der Sitz des Hauses **Draig O'Gwynthor**.",
         "secret": false,
-        "crest": "https://i.imgur.com/AS9WhF5.png",
+        "crest": "/Stammb%C3%A4ume/assets/images/regions/gwynthor.png",
         "region": "Gräfische Baronie - Llamreis Ankunft",
         "house": "Haus Draig O'Gwynthor",
         "faction": "",
         "banner": "https://i.imgur.com/AS9WhF5.png",
-        "dominionId": "msa3c53vo1h89v"
+        "dominionId": "msa3c53vo1h89v",
+        "bannerLink": "/Karten/karte.html?map=cenyr-celtigerns-wacht-llamrais-ankunft-gwynthor-bannkreis"
       },
       {
         "id": "mmfmid58xe1k",
@@ -262,13 +323,13 @@
         "id": "mmfmoqcl7y8b",
         "x": 0.35170135985150897,
         "y": 0.6696547116659747,
-        "title": "Lysfaen",
+        "title": "Llysfaen",
         "cat": "mmflrqajby8b",
         "img": "https://i.imgur.com/PJHY9PF.jpeg",
         "table": [
           {
             "k": "Name",
-            "v": "Lysfaen"
+            "v": "Llysfaen"
           },
           {
             "k": "Typ",
@@ -276,11 +337,11 @@
           },
           {
             "k": "Gewerbe",
-            "v": "Viehhaltung und Landwirtschaft"
+            "v": "Ackerbau, Vieh- und Pferdezucht, Stoff- und Lederverarbeitung"
           },
           {
             "k": "Regierungstyp",
-            "v": "Feudale Amtsverwaltungß"
+            "v": "Feudale Amtsverwaltung"
           },
           {
             "k": "Führung",
@@ -288,27 +349,27 @@
           },
           {
             "k": "Lehensherr",
-            "v": ""
+            "v": "Haus Wyrm"
           },
           {
             "k": "Bevölkerung",
-            "v": ""
+            "v": "Unterschicht und Mittelschicht"
           },
           {
             "k": "Einwohnerzahl",
-            "v": ""
+            "v": "900 im Ort; Umland zusätzlich"
           },
           {
             "k": "Bekannte Familien",
-            "v": ""
+            "v": "Jernigan, Glyn, Crewe, Talfryn, Blevins, Argall, Brogar, Rhyddid, Rhydderch"
           },
           {
             "k": "Gefahren",
-            "v": ""
+            "v": "Vieh- und Pferdediebstahl"
           },
           {
             "k": "Ressourcen",
-            "v": ""
+            "v": "Vieh, Wolle, Fleisch, Leder, Futterpflanzen, Pferde"
           }
         ],
         "text": "**Llysfaen **ist eine Bauernsiedlung unter der Herrschaft des Hauses Wyrm, die sich auf die Zucht von Pferden und anderen Tieren spezialisiert hat. Die Siedlung ist außerdem für den Anbau von Futterpflanzen bekannt, die für die Versorgung der Tiere unerlässlich sind. Llysfaen spielt eine zentrale Rolle in der regionalen Landwirtschaft, da sowohl die Tiere als auch das Futter für die umliegenden Gebiete von großer Bedeutung sind. Die enge Verbindung zwischen Tierzucht und Ackerbau macht Llysfaen zu einem wichtigen Bestandteil der Wirtschaft der Herrschaft Wyrm.",
@@ -317,10 +378,10 @@
         "region": "Herrschaft der Wyrm",
         "house": "Haus ....",
         "faction": "",
-        "banner": "https://i.imgur.com/E6oTNVH.png",
+        "banner": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/llysfaen-banner-v1.webp",
         "imgLink": "",
-        "crestLink": "",
-        "bannerLink": "",
+        "crestLink": "/Karten/karte.html?map=cenyr-celtigerns-wacht-llamrais-ankunft-wyrm-llysfaen-stadtkarte",
+        "bannerLink": "/Karten/karte.html?map=cenyr-celtigerns-wacht-llamrais-ankunft-wyrm-llysfaen-bannkreis",
         "dominionId": "msa3c53viyll7z"
       },
       {
@@ -382,10 +443,10 @@
         "region": "Herrschaft der Wyrm",
         "house": "Haus ....",
         "faction": "",
-        "banner": "https://i.imgur.com/E6oTNVH.png",
+        "banner": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/bronhir-banner-v1.webp",
         "imgLink": "",
-        "crestLink": "",
-        "bannerLink": "",
+        "crestLink": "/Karten/karte.html?map=cenyr-celtigerns-wacht-llamrais-ankunft-wyrm-bronhir-stadtkarte",
+        "bannerLink": "/Karten/karte.html?map=cenyr-celtigerns-wacht-llamrais-ankunft-wyrm-bronhir-bannkreis",
         "dominionId": "msa3c53viyll7z"
       },
       {
@@ -864,11 +925,11 @@
           },
           {
             "k": "Führung",
-            "v": "Lehenswart Rhys Penwny / Oberherrschaft durch Myrddin Draig"
+            "v": "Lehenswart Rhys Penwyn"
           },
           {
             "k": "Lehensherr",
-            "v": ""
+            "v": "Myrddin Draig (Haus Draig)"
           },
           {
             "k": "Bevölkerung",
@@ -880,7 +941,7 @@
           },
           {
             "k": "Bekannte Familien",
-            "v": ""
+            "v": "Haus Penwyn"
           },
           {
             "k": "Gefahren",
@@ -891,14 +952,16 @@
             "v": ""
           }
         ],
-        "text": "Morddyn ist eine kleine, abgelegene Siedlung in Celtigerns Wacht, die als Rückzugsort für den mächtigen Magier Myrddin dient. Ursprünglich benannt, nachdem Myrddin als junger Magierlehrling den Bewohnern half, ist der Ort heute unter seiner indirekten Herrschaft. Die Penwyn-Familie, die größten Grundbesitzer der Siedlung, stellt oft den Lehnswart und führt die lokale Verwaltung. Morddyn ist bekannt für seine Magierläden, kleine Handwerksbetriebe und sein persönliches Dock, an dem Myrddins Schiff vor Anker liegt. Obwohl die Siedlung klein ist, spielt sie eine besondere Rolle in der Region und ist ein Ort, der Magie und Tradition verbindet.",
+        "text": "Morddyn ist eine kleine, abgelegene Siedlung in Celtigerns Wacht, die als Rückzugsort für den mächtigen Magier Myrddin dient. Ursprünglich benannt, nachdem Myrddin als junger Magierlehrling den Bewohnern half, ist der Ort heute unter seiner indirekten Herrschaft.\n\nDie Penwyn-Familie, die größten Grundbesitzer der Siedlung, stellt oft den Lehnswart und führt die lokale Verwaltung.\n\nMorddyn ist bekannt für seine Magierläden, kleine Handwerksbetriebe und sein persönliches Dock, an dem Myrddins Schiff vor Anker liegt. Obwohl die Siedlung klein ist, spielt sie eine besondere Rolle in der Region und ist ein Ort, der Magie und Tradition verbindet.\n[URL=/Orte/grossstadt.html?id=morddyn]Ortsseite öffnen[/URL]",
         "secret": false,
         "crest": "https://i.imgur.com/EXfry8h.png",
         "region": "Exklave des Hauses Draig - Myrddin Draig",
         "house": "Haus Penwyn (als Lehenswarte)",
         "faction": "",
         "banner": "https://i.imgur.com/AS9WhF5.png",
-        "dominionId": "msa3c53vyq3dvo"
+        "dominionId": "msa3c53vyq3dvo",
+        "imgLink": "https://i.imgur.com/y2MWc8V.jpeg",
+        "crestLink": "https://i.imgur.com/y2MWc8V.jpeg"
       },
       {
         "id": "mmfmw9fv9xss",
@@ -1536,9 +1599,9 @@
         "region": "Baronie von Gwendolyns Ufer",
         "house": "Haus Gwyvern O'Abergwint",
         "faction": "",
-        "banner": "https://i.imgur.com/gdUM3iC.png",
-        "crestLink": "",
-        "bannerLink": "",
+        "banner": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/abergwint-banner-v1.webp",
+        "crestLink": "/Karten/karte.html?map=cenyr-celtigerns-wacht-gwendolyns-ufer-abergwint-stadtkarte",
+        "bannerLink": "/Karten/karte.html?map=cenyr-celtigerns-wacht-gwendolyns-ufer-abergwint-bannkreis",
         "pinMarker": "https://i.imgur.com/ig4QY5L.png",
         "imgLink": "",
         "dominionId": "msa3c53vvlq57o"
@@ -1967,10 +2030,10 @@
         "region": "Herrschaft der Wyrm",
         "house": "Haus ....",
         "faction": "",
-        "banner": "https://i.imgur.com/E6oTNVH.png",
+        "banner": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/craithglyn-banner-v1.webp",
         "imgLink": "",
         "crestLink": "",
-        "bannerLink": "",
+        "bannerLink": "/Karten/karte.html?map=cenyr-celtigerns-wacht-llamrais-ankunft-wyrm-craithglyn-bannkreis",
         "dominionId": "msa3c53viyll7z"
       },
       {
@@ -2027,24 +2090,28 @@
         "x": 0.37585926543873954,
         "y": 0.7474795435127022,
         "title": "Tŵr Traethlan",
-        "cat": "mmflwmdfcyua",
+        "cat": "location-turm",
         "img": "",
         "table": [
           {
             "k": "Name",
-            "v": ""
+            "v": "Tŵr Traethlan"
+          },
+          {
+            "k": "Typ",
+            "v": "Turmsitz"
           },
           {
             "k": "Ursprung",
-            "v": ""
+            "v": "Küstenwachturm auf einer kleinen Insel vor Gwynthor"
           },
           {
             "k": "Zustand",
-            "v": ""
+            "v": "Heutiger baulicher Zustand offen"
           },
           {
             "k": "Ursache des Verfalls",
-            "v": ""
+            "v": "Zerstörung im Krieg laut älterer Grafschaftskarte"
           },
           {
             "k": "Aktuelle Bewohner",
@@ -2063,17 +2130,17 @@
             "v": ""
           }
         ],
-        "text": "Tŵr Traethlan war ein Wachtturm auf einer kleinen Insel vor Gwynthor, errichtet, um die Küsten der Region zu sichern. Der Turm wurde während des Krieges zerstört, und heute stehen nur noch die Überreste als stumme Zeugen vergangener Schlachten.",
+        "text": "Tŵr Traethlan liegt auf einer kleinen Insel vor Gwynthor und ist als Sitz des Hauses Cymrath O’Traethlan verzeichnet. Der Wachtturm wurde zur Sicherung der Küste errichtet. Die ältere Grafschaftskarte überliefert seine Zerstörung im Krieg. Der heutige bauliche Zustand ist offen.\n\n[URL=/Orte/grossstadt.html?id=twr-traethlan]Ortsseite öffnen[/URL]",
         "secret": false,
-        "region": "",
-        "house": "",
+        "region": "Llamreis Ankunft",
+        "house": "Haus Cymrath O’Traethlan",
         "imgLink": "",
-        "crest": "",
+        "crest": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/twr-traethlan-wappen-v1.webp",
         "crestLink": "",
-        "banner": "",
+        "banner": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/twr-traethlan-banner-v1.webp",
         "bannerLink": "",
         "faction": "",
-        "dominionId": ""
+        "dominionId": "cw-haus-cymrath-o-traethlan"
       },
       {
         "id": "mmgyc9dv3cx5",
@@ -2218,9 +2285,9 @@
         "secret": false,
         "imgLink": "",
         "crest": "https://i.imgur.com/VsRZAjG.png",
-        "crestLink": "",
-        "banner": "https://i.imgur.com/E6oTNVH.png",
-        "bannerLink": "",
+        "crestLink": "/Karten/karte.html?map=cenyr-celtigerns-wacht-llamrais-ankunft-wyrm-mwyncreig-stadtkarte",
+        "banner": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/mwyncreig-banner-v1.webp",
+        "bannerLink": "/Karten/karte.html?map=cenyr-celtigerns-wacht-llamrais-ankunft-wyrm-mwyncreig-bannkreis",
         "region": "Gräfische Baronie - Llamreis Ankunft",
         "house": "Haus ....",
         "faction": "",
@@ -2415,11 +2482,11 @@
         "region": "",
         "house": "",
         "faction": "",
-        "banner": "",
+        "banner": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/lynthor-banner-v1.webp",
         "pinMarker": "https://i.imgur.com/UdZpwwT.png",
         "imgLink": "",
-        "crestLink": "",
-        "bannerLink": "",
+        "crestLink": "/Karten/karte.html?map=cenyr-celtigerns-wacht-llamrais-ankunft-lynthor-stadtkarte",
+        "bannerLink": "/Karten/karte.html?map=cenyr-celtigerns-wacht-llamrais-ankunft-lynthor-bannkreis",
         "dominionId": "msa3c53vo1h89v"
       },
       {
@@ -2432,15 +2499,19 @@
         "table": [
           {
             "k": "Name",
-            "v": ""
+            "v": "Lycath"
+          },
+          {
+            "k": "Typ",
+            "v": "Festungsruine"
           },
           {
             "k": "Ursprung",
-            "v": ""
+            "v": "Antike Festung der Crannath"
           },
           {
             "k": "Zustand",
-            "v": ""
+            "v": "Fundamente der ehemaligen Festung"
           },
           {
             "k": "Ursache des Verfalls",
@@ -2463,14 +2534,14 @@
             "v": ""
           }
         ],
-        "text": "Lycath war einst eine antike Festung der Crannath, die eine bedeutende Rolle in der Verteidigung der Region spielte. Heute jedoch sind nur noch alte Fundamente übrig, die von der einstigen Stärke und Macht dieser Festung künden.",
+        "text": "Lycath war einst eine antike Festung der Crannath, die eine bedeutende Rolle in der Verteidigung der Region spielte. Heute jedoch sind nur noch alte Fundamente übrig, die von der einstigen Stärke und Macht dieser Festung künden.\n\n[URL=/Orte/grossstadt.html?id=lycath]Ortsseite öffnen[/URL]",
         "secret": false,
         "region": "",
         "house": "",
         "imgLink": "",
-        "crest": "",
+        "crest": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/lycath-wappen-v1.webp",
         "crestLink": "",
-        "banner": "",
+        "banner": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/lycath-banner-v1.webp",
         "bannerLink": "",
         "faction": "",
         "dominionId": "msa3c53vo1h89v"
@@ -2533,20 +2604,24 @@
         "x": 0.4449340265704427,
         "y": 0.3309751577223437,
         "title": "Conbryn",
-        "cat": "mmflw1z5ko6e",
+        "cat": "mmflwmdfcyua",
         "img": "",
         "table": [
           {
             "k": "Name",
-            "v": ""
+            "v": "Conbryn"
+          },
+          {
+            "k": "Typ",
+            "v": "Turmruine"
           },
           {
             "k": "Ursprung",
-            "v": ""
+            "v": "Antiker Wachtturm und Vorposten der Crannath"
           },
           {
             "k": "Zustand",
-            "v": ""
+            "v": "Fundamente und einzelne Turmreste"
           },
           {
             "k": "Ursache des Verfalls",
@@ -2569,14 +2644,14 @@
             "v": ""
           }
         ],
-        "text": "Conbryn war einst ein antiker Vorposten der Crannath, der als wichtiger Wachturm und Verteidigungsanlage diente. Heute sind nur noch die Fundamente und vage Überreste des einst prächtigen Turms zu sehen, die stumm von der strategischen Bedeutung dieses Ortes in vergangenen Zeiten zeugen.",
+        "text": "Conbryn war einst ein antiker Vorposten der Crannath, der als wichtiger Wachturm und Verteidigungsanlage diente. Heute sind nur noch die Fundamente und vage Überreste des einst prächtigen Turms zu sehen, die stumm von der strategischen Bedeutung dieses Ortes in vergangenen Zeiten zeugen.\n\n[URL=/Orte/grossstadt.html?id=conbryn]Ortsseite öffnen[/URL]",
         "secret": false,
         "region": "",
         "house": "",
         "imgLink": "",
-        "crest": "",
+        "crest": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/conbryn-wappen-v1.webp",
         "crestLink": "",
-        "banner": "",
+        "banner": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/conbryn-banner-v1.webp",
         "bannerLink": "",
         "faction": "",
         "dominionId": "msa3c53vo1h89v"
@@ -2591,15 +2666,19 @@
         "table": [
           {
             "k": "Name",
-            "v": ""
+            "v": "Brawneth"
+          },
+          {
+            "k": "Typ",
+            "v": "Siedlungsruine"
           },
           {
             "k": "Ursprung",
-            "v": ""
+            "v": "Crannath-Siedlung, vermutlich Bergbau"
           },
           {
             "k": "Zustand",
-            "v": ""
+            "v": "Fundamente, heute Forschungsstätte der Ruinenpforte"
           },
           {
             "k": "Ursache des Verfalls",
@@ -2622,14 +2701,14 @@
             "v": ""
           }
         ],
-        "text": "Brawneth ist eine alte Siedlung der Crannath, die heute nur noch aus Fundamenten besteht. Sie dient als Forschungsstätte der Ruinenpforte und wird von dieser intensiv untersucht. Ursprünglich handelte es sich vermutlich um eine Crannath-Bergbausiedlung, die in der Region eine wichtige Rolle spielte.",
+        "text": "Brawneth ist eine alte Siedlung der Crannath, die heute nur noch aus Fundamenten besteht. Sie dient als Forschungsstätte der Ruinenpforte und wird von dieser intensiv untersucht. Ursprünglich handelte es sich vermutlich um eine Crannath-Bergbausiedlung, die in der Region eine wichtige Rolle spielte.\n\n[URL=/Orte/grossstadt.html?id=brawneth]Ortsseite öffnen[/URL]",
         "secret": false,
         "region": "",
         "house": "",
         "imgLink": "",
-        "crest": "",
+        "crest": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/brawneth-wappen-v1.webp",
         "crestLink": "",
-        "banner": "",
+        "banner": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/brawneth-banner-v1.webp",
         "bannerLink": "",
         "faction": "",
         "dominionId": "msa3c53vo1h89v"
@@ -2709,44 +2788,61 @@
         "table": [
           {
             "k": "Name",
-            "v": "..."
+            "v": "Tŵr Gwyntstorm"
           },
           {
             "k": "Typ",
-            "v": "..."
+            "v": "Turmsiedlung"
           },
           {
             "k": "Gewerbe",
-            "v": "..."
+            "v": "Versorgung des Gebirgspostens"
           },
           {
             "k": "Regierungstyp",
-            "v": "..."
+            "v": "Unmittelbar gräflich verwalteter Gebirgsposten"
           },
           {
             "k": "Führung",
-            "v": "..."
+            "v": "Bergwache im Wachentwurf"
           },
           {
-            "k": "Einwohner",
-            "v": "..."
+            "k": "Lehensherr",
+            "v": "Direkte gräfliche Verwaltung von Celtigerns Wacht"
           },
           {
-            "k": "Prominente Familien",
-            "v": "..."
+            "k": "Bevölkerung",
+            "v": ""
+          },
+          {
+            "k": "Einwohnerzahl",
+            "v": ""
+          },
+          {
+            "k": "Bekannte Familien",
+            "v": ""
+          },
+          {
+            "k": "Gefahren",
+            "v": ""
+          },
+          {
+            "k": "Ressourcen",
+            "v": "Gebirgszufahrten für Vorräte und Ausrüstung"
           }
         ],
-        "text": "Tŵr Gwyntstorm liegt tiefer im Gebirge und dient als wichtiger Wachturm, der die umliegende Ebene überwacht. Er spielt eine zentrale Rolle für die Sicherheit der umliegenden Siedlungen und fungiert als Schutzposten, um potenzielle Bedrohungen frühzeitig zu erkennen. Der Turm wurde bisher keinem Adelshaus zugewiesen und bleibt unter der direkten Kontrolle des Grafen.",
+        "text": "Tŵr Gwyntstorm liegt tiefer im Gebirge und dient als wichtiger Wachturm, der die umliegende Ebene überwacht. Er spielt eine zentrale Rolle für die Sicherheit der umliegenden Siedlungen und fungiert als Schutzposten, um potenzielle Bedrohungen frühzeitig zu erkennen. Der Turm wurde bisher keinem Adelshaus zugewiesen und bleibt unter der direkten Kontrolle des Grafen.\n\n[URL=/Orte/grossstadt.html?id=twr-gwyntstorm]Ortsseite öffnen[/URL]",
         "secret": false,
         "imgLink": "",
-        "crest": "",
+        "crest": "/Stammb%C3%A4ume/assets/images/regions/Cenyr/Celtigerns%20Wacht/Llamreis%20Ankunft/T%C5%B5r%20Gwyntstorm.png",
         "crestLink": "",
-        "banner": "https://i.imgur.com/AS9WhF5.png",
+        "banner": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/twr-gwyntstorm-banner-v1.webp",
         "bannerLink": "",
         "region": "",
         "house": "",
         "faction": "",
-        "dominionId": "msa3c53vo1h89v"
+        "dominionId": "msa3c53vo1h89v",
+        "templateId": "siedlung"
       },
       {
         "id": "mmgycx88qf9m",
@@ -2794,10 +2890,10 @@
         "region": "",
         "house": "",
         "imgLink": "",
-        "crest": "",
-        "crestLink": "",
-        "banner": "https://i.imgur.com/AS9WhF5.png",
-        "bannerLink": "",
+        "crest": "/Stammb%C3%A4ume/assets/images/regions/Cenyr/Celtigerns%20Wacht/Llamreis%20Ankunft/T%C5%B5r%20Rhewgorn.png",
+        "crestLink": "/Karten/karte.html?map=cenyr-celtigerns-wacht-llamrais-ankunft-twr-rhewgorn-stadtkarte",
+        "banner": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/twr-rhewgorn-banner-v1.webp",
+        "bannerLink": "/Karten/karte.html?map=cenyr-celtigerns-wacht-llamrais-ankunft-twr-rhewgorn-bannkreis",
         "faction": "",
         "dominionId": "msa3c53vo1h89v"
       },
@@ -2805,25 +2901,25 @@
         "id": "mmgyd235c08e",
         "x": 0.6302410225627412,
         "y": 0.4126475388725293,
-        "title": "Zum roten Drachen",
+        "title": "Zum Roten Drachen",
         "cat": "mmflxnnhbh4g",
         "img": "",
         "table": [
           {
             "k": "Name",
-            "v": ""
+            "v": "Zum Roten Drachen"
           },
           {
             "k": "Typ",
-            "v": ""
+            "v": "Taverne und Herberge"
           },
           {
             "k": "Gewerbe",
-            "v": ""
+            "v": "Ausschank, Unterkunft, Brau- und Brennhaus"
           },
           {
             "k": "Besitzer",
-            "v": ""
+            "v": "Egan Gochwyr"
           },
           {
             "k": "Zustand",
@@ -2842,14 +2938,14 @@
             "v": ""
           }
         ],
-        "text": "Die Taverne \"Zum roten Drachen\" gehört dem Hause Penderyn und ist ein beliebter Zwischenstopp für Reisende, die von Süden nach Norden unterwegs sind. Neben der herzlichen Gastfreundschaft betreiben die Penderyn hier auch ihre eigene Destillerie, in der ihr berühmter Whiskey hergestellt wird. In der Taverne wird jedoch nicht nur Whiskey ausgeschenkt, sondern auch Bier, und es gibt reichlich herzhafte Mahlzeiten für hungrige Gäste.",
+        "text": "Zum Roten Drachen liegt an der Hauptstraße von Gwynthor nach Rhosmere auf gepachtetem Grund in der Gegend von Morddwr. Egan und Mairead Gochwyr führen die Herberge mit Schankstube, Gästezimmern und Wagenhof. Die Penderyn sind Gildenpartner für das Brau- und Brennhaus.\n\n[URL=/Karten/karte.html?map=roter-drache-erdgeschoss]Innenplan der Herberge öffnen[/URL]",
         "secret": false,
         "region": "",
         "house": "",
         "crest": "https://i.imgur.com/MuwLhG4.png",
         "banner": "https://i.imgur.com/8OwGQat.png",
         "faction": "",
-        "imgLink": "",
+        "imgLink": "/Karten/karte.html?map=roter-drache-erdgeschoss",
         "crestLink": "",
         "bannerLink": "",
         "dominionId": "msa3c53vo1h89v"
@@ -3031,15 +3127,19 @@
         "table": [
           {
             "k": "Name",
-            "v": "..."
+            "v": "Nyth-Conraich"
+          },
+          {
+            "k": "Typ",
+            "v": "Stadtruine"
           },
           {
             "k": "Ursprung",
-            "v": ""
+            "v": "Bastion der Crannath zur Sicherung des südlichen Tals"
           },
           {
             "k": "Zustand",
-            "v": ""
+            "v": "Hochgebirgsruine und Forschungsstätte der Ruinenpforte"
           },
           {
             "k": "Ursache des Verfalls",
@@ -3062,10 +3162,10 @@
             "v": ""
           }
         ],
-        "text": "Nyth-Conraich ist eine antike Ruine der Crannath, erbaut hoch oben im Gebirge als Bastion des Südens zur Verteidigung des darunterliegenden Tals. Einst war das Gebirge um Nyth-Conraich dicht bewaldet, doch heute ist die Landschaft kahl und karg. Mehrmals versuchte das Grafenhaus Draig, die Stadt wieder aufzubauen, doch die schwierige Lage der Ruine sowie äußere Umstände machten dies unmöglich.\n \nDas raue Wetter, die Abgelegenheit und die wilde Natur stellten sich als unüberwindbare Hindernisse heraus. Zudem stießen die Bauversuche immer wieder auf bedeutende Fundstücke, die die Aufmerksamkeit der Ruinenpforte auf sich zogen und die Grafschaft überzeugten, stattdessen hier zu forschen.\n \nHeute bleibt Nyth-Conraich eine antike Ruine, die hoch im Gebirge thront. Derzeit wird sie von einer Forschungsgruppe der Ruinenpforte durchkämmt, die die Kultur der Crannath in der Region \"Grafschaft Celtigerns Wacht\" untersucht.",
+        "text": "Nyth-Conraich ist eine antike Ruine der Crannath, erbaut hoch oben im Gebirge als Bastion des Südens zur Verteidigung des darunterliegenden Tals. Einst war das Gebirge um Nyth-Conraich dicht bewaldet, doch heute ist die Landschaft kahl und karg. Mehrmals versuchte das Grafenhaus Draig, die Stadt wieder aufzubauen, doch die schwierige Lage der Ruine sowie äußere Umstände machten dies unmöglich.\n \nDas raue Wetter, die Abgelegenheit und die wilde Natur stellten sich als unüberwindbare Hindernisse heraus. Zudem stießen die Bauversuche immer wieder auf bedeutende Fundstücke, die die Aufmerksamkeit der Ruinenpforte auf sich zogen und die Grafschaft überzeugten, stattdessen hier zu forschen.\n \nHeute bleibt Nyth-Conraich eine antike Ruine, die hoch im Gebirge thront. Derzeit wird sie von einer Forschungsgruppe der Ruinenpforte durchkämmt, die die Kultur der Crannath in der Region \"Grafschaft Celtigerns Wacht\" untersucht.\n\n[URL=/Orte/grossstadt.html?id=nyth-conraich]Ortsseite öffnen[/URL]",
         "secret": false,
-        "crest": "",
-        "banner": "",
+        "crest": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/nyth-conraich-wappen-v1.webp",
+        "banner": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/nyth-conraich-banner-v1.webp",
         "region": "",
         "house": "",
         "faction": "",
@@ -3642,27 +3742,27 @@
         "table": [
           {
             "k": "Name",
-            "v": ""
+            "v": "Tŵr Coedlorn"
           },
           {
             "k": "Typ",
-            "v": ""
+            "v": "Turmsiedlung"
           },
           {
             "k": "Gewerbe",
-            "v": ""
+            "v": "Grenzweg und Versorgung des Wachpostens"
           },
           {
             "k": "Regierungstyp",
-            "v": ""
+            "v": "Grenzwachturm der Baronie Artus Streben"
           },
           {
             "k": "Führung",
-            "v": ""
+            "v": "Grenzwache am Turm"
           },
           {
             "k": "Lehensherr",
-            "v": ""
+            "v": "Haus Gwefrydd"
           },
           {
             "k": "Bevölkerung",
@@ -3682,20 +3782,21 @@
           },
           {
             "k": "Ressourcen",
-            "v": ""
+            "v": "Grenzweg für Fuhrwerke zwischen Artus Streben und Llamreis Ankunft"
           }
         ],
-        "text": "Tŵr Coedlorn ist ein Wachturm, der auf einem Hügel an der Grenze zum Süden der Baronie von Artus Streben errichtet wurde, nahe der Region Llamreis Ankunft. Der Turm dient als strategischer Grenzposten und überwacht die Übergänge zwischen den beiden Baronien. Aufgrund seiner erhöhten Lage bietet Tŵr Coedlorn eine weite Sicht über die umliegenden Gebiete und spielt eine wichtige Rolle in der Verteidigung der Baronie.",
+        "text": "Tŵr Coedlorn ist ein Wachturm, der auf einem Hügel an der Grenze zum Süden der Baronie von Artus Streben errichtet wurde, nahe der Region Llamreis Ankunft. Der Turm dient als strategischer Grenzposten und überwacht die Übergänge zwischen den beiden Baronien. Aufgrund seiner erhöhten Lage bietet Tŵr Coedlorn eine weite Sicht über die umliegenden Gebiete und spielt eine wichtige Rolle in der Verteidigung der Baronie.\n\n[URL=/Orte/grossstadt.html?id=twr-coedlorn]Ortsseite öffnen[/URL]",
         "secret": false,
         "region": "",
         "house": "",
         "imgLink": "",
-        "crest": "",
+        "crest": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/twr-coedlorn-wappen-v1.webp",
         "crestLink": "",
-        "banner": "https://i.imgur.com/zr41Png.png",
+        "banner": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/twr-coedlorn-banner-v1.webp",
         "bannerLink": "",
         "faction": "",
-        "dominionId": ""
+        "dominionId": "msa3c53vv33tbi",
+        "templateId": "siedlung"
       },
       {
         "id": "mmgydyhrrwv6",
@@ -3753,13 +3854,13 @@
         "text": "...Folgt...",
         "secret": false,
         "crest": "",
-        "banner": "https://i.imgur.com/zr41Png.png",
+        "banner": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/rhosmere-banner-v1.webp",
         "region": "",
         "house": "",
         "faction": "",
         "imgLink": "",
         "crestLink": "",
-        "bannerLink": "",
+        "bannerLink": "/Karten/karte.html?map=cenyr-celtigerns-wacht-arthus-streben-rhosmere-bannkreis",
         "dominionId": "msa3c53vv33tbi"
       },
       {
@@ -4122,19 +4223,19 @@
         "table": [
           {
             "k": "Name",
-            "v": ""
+            "v": "Caer Rhoswen"
           },
           {
             "k": "Typ",
-            "v": ""
+            "v": "Burg"
           },
           {
             "k": "Gewerbe",
-            "v": ""
+            "v": "Burgversorgung als Ortsentwurf"
           },
           {
             "k": "Regierungstyp",
-            "v": ""
+            "v": "Burgsitz der Baronie Artus Streben"
           },
           {
             "k": "Führung",
@@ -4142,7 +4243,7 @@
           },
           {
             "k": "Lehensherr",
-            "v": ""
+            "v": "Haus Gwefrydd"
           },
           {
             "k": "Bevölkerung",
@@ -4165,17 +4266,18 @@
             "v": ""
           }
         ],
-        "text": "...Folgt...",
+        "text": "Caer Rhoswen ist der Burgsitz im gleichnamigen Bannkreis in Artus Streben. Die Rose über der hellen Burg ziert Wappen und Banner.\n\nDer Atlas führt Caer Rhoswen als Burg der Baronie. Die zum Sitz gehörenden Güter sind noch in Ausarbeitung.\n\n[URL=/Orte/grossstadt.html?id=castell-rhoswen]Ortsseite öffnen[/URL]",
         "secret": false,
         "region": "",
         "house": "",
         "imgLink": "",
-        "crest": "",
+        "crest": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/castell-rhoswen-wappen-v1.webp",
         "crestLink": "",
-        "banner": "https://i.imgur.com/zr41Png.png",
+        "banner": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/castell-rhoswen-banner-v1.webp",
         "bannerLink": "",
         "faction": "",
-        "dominionId": ""
+        "dominionId": "msa3c53vv33tbi",
+        "templateId": "siedlung"
       },
       {
         "id": "mmgyebef0pwm",
@@ -4447,15 +4549,15 @@
         "table": [
           {
             "k": "Name",
-            "v": ""
+            "v": "Tŵr Draethmor"
           },
           {
             "k": "Typ",
-            "v": ""
+            "v": "Turmort mit Wachturmruine"
           },
           {
             "k": "Gewerbe",
-            "v": ""
+            "v": "Keine reguläre Garnisonsversorgung seit dem Verfall"
           },
           {
             "k": "Regierungstyp",
@@ -4467,7 +4569,7 @@
           },
           {
             "k": "Lehensherr",
-            "v": ""
+            "v": "Haus Arwydd"
           },
           {
             "k": "Bevölkerung",
@@ -4487,20 +4589,21 @@
           },
           {
             "k": "Ressourcen",
-            "v": ""
+            "v": "Inselzugang über Ufer und Anlandung"
           }
         ],
-        "text": "Tŵr Draethmor ist ein ehemaliger Wachturm auf einer der kleineren Inseln von Rhonwens Tränen, der heute als Ruine steht. Während des Krieges war der Turm von großer strategischer Bedeutung, da er zur Sicherheit der Insel beitrug und den Seeverkehr überwachte. Seit dem Ende der Konflikte und dem Friedensschluss haben die Arwydd jedoch nicht genügend Männer, um den Turm weiterhin zu bemannen, und so verfiel er im Laufe der Jahre. Heute steht Tŵr Draethmor als stiller Zeuge vergangener Kämpfe.",
+        "text": "Tŵr Draethmor ist ein ehemaliger Wachturm auf einer der kleineren Inseln von Rhonwens Tränen, der heute als Ruine steht. Während des Krieges war der Turm von großer strategischer Bedeutung, da er zur Sicherheit der Insel beitrug und den Seeverkehr überwachte. Seit dem Ende der Konflikte und dem Friedensschluss haben die Arwydd jedoch nicht genügend Männer, um den Turm weiterhin zu bemannen, und so verfiel er im Laufe der Jahre. Heute steht Tŵr Draethmor als stiller Zeuge vergangener Kämpfe.\n\n[URL=/Orte/grossstadt.html?id=twr-dreathmor]Ortsseite öffnen[/URL]",
         "secret": false,
         "region": "",
         "house": "",
         "imgLink": "",
-        "crest": "",
+        "crest": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/twr-draethmor-wappen-v1.webp",
         "crestLink": "",
-        "banner": "https://i.imgur.com/wEvVrHF.png",
+        "banner": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/twr-draethmor-banner-v1.webp",
         "bannerLink": "",
         "faction": "",
-        "dominionId": ""
+        "dominionId": "msa3c53vulpw53",
+        "templateId": "siedlung"
       },
       {
         "id": "mmgyeig565i5",
@@ -4571,28 +4674,44 @@
         "id": "mmgyek1tm6il",
         "x": 0.8264587396351548,
         "y": 0.24727077711803905,
-        "title": "Twr Caerlan",
+        "title": "Tŵr Caerlan",
         "cat": "mmflxnnhbh4g",
         "img": "",
         "table": [
           {
             "k": "Name",
+            "v": "Tŵr Caerlan"
+          },
+          {
+            "k": "Typ",
+            "v": "Turmsiedlung"
+          },
+          {
+            "k": "Gewerbe",
+            "v": "Örtlicher Verkehr und Versorgung im Entwurf"
+          },
+          {
+            "k": "Regierungstyp",
             "v": ""
           },
           {
-            "k": "Ursprung",
+            "k": "Führung",
             "v": ""
           },
           {
-            "k": "Zustand",
+            "k": "Lehensherr",
+            "v": "Haus Arwydd"
+          },
+          {
+            "k": "Bevölkerung",
             "v": ""
           },
           {
-            "k": "Ursache des Verfalls",
+            "k": "Einwohnerzahl",
             "v": ""
           },
           {
-            "k": "Aktuelle Bewohner",
+            "k": "Bekannte Familien",
             "v": ""
           },
           {
@@ -4600,25 +4719,22 @@
             "v": ""
           },
           {
-            "k": "Schätze / Reliquien",
-            "v": ""
-          },
-          {
-            "k": "Gerüchte",
+            "k": "Ressourcen",
             "v": ""
           }
         ],
-        "text": "...Folgt...",
+        "text": "Tŵr Caerlan ist die Turmsiedlung im Zentrum seines Bannkreises in Rhonwens Tränen.\n\nDie Grafschaftskarte verzeichnet Tŵr Caerlan als Turm der Inselherrschaft. Die nähere Ortsgeschichte ist offen.\n\n[URL=/Orte/grossstadt.html?id=twr-caerlan]Ortsseite öffnen[/URL]",
         "secret": false,
         "region": "",
         "house": "",
-        "crest": "",
-        "banner": "https://i.imgur.com/wEvVrHF.png",
+        "crest": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/twr-caerlan-wappen-v1.webp",
+        "banner": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/twr-caerlan-banner-v1.webp",
         "faction": "",
         "imgLink": "",
         "crestLink": "",
         "bannerLink": "",
-        "dominionId": ""
+        "dominionId": "msa3c53vulpw53",
+        "templateId": "siedlung"
       },
       {
         "id": "mmgyelddsq0f",
@@ -4884,21 +5000,21 @@
         "id": "mmgyeqipcrak",
         "x": 0.9314832244451489,
         "y": 0.06071881087927003,
-        "title": "Twr Tidemor",
+        "title": "Tŵr Tidemor",
         "cat": "mmflxnnhbh4g",
         "img": "",
         "table": [
           {
             "k": "Name",
-            "v": ""
+            "v": "Tŵr Tidemor"
           },
           {
             "k": "Typ",
-            "v": ""
+            "v": "Turmsiedlung"
           },
           {
             "k": "Gewerbe",
-            "v": ""
+            "v": "Küstenwege und kleine Anlandungen im Ortsentwurf"
           },
           {
             "k": "Regierungstyp",
@@ -4910,7 +5026,7 @@
           },
           {
             "k": "Lehensherr",
-            "v": ""
+            "v": "Haus Arwydd"
           },
           {
             "k": "Bevölkerung",
@@ -4926,24 +5042,25 @@
           },
           {
             "k": "Gefahren",
-            "v": ""
+            "v": "Gezeiten am Küstenzugang laut Ortsentwurf"
           },
           {
             "k": "Ressourcen",
             "v": ""
           }
         ],
-        "text": "...Folgt...",
+        "text": "Tŵr Tidemor ist der Turmort des gleichnamigen Bannkreises in Rhonwens Tränen.\n\nTŵr Tidemor ist als Turm von Rhonwens Tränen verzeichnet. Die Ortsgeschichte ist noch in Ausarbeitung.\n\n[URL=/Orte/grossstadt.html?id=twr-tidemor]Ortsseite öffnen[/URL]",
         "secret": false,
         "region": "",
         "house": "",
-        "crest": "",
-        "banner": "https://i.imgur.com/wEvVrHF.png",
+        "crest": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/twr-tidemor-wappen-v1.webp",
+        "banner": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/twr-tidemor-banner-v1.webp",
         "faction": "",
         "imgLink": "",
         "crestLink": "",
         "bannerLink": "",
-        "dominionId": ""
+        "dominionId": "msa3c53vulpw53",
+        "templateId": "siedlung"
       },
       {
         "id": "mmgyet0kggqr",
@@ -4984,19 +5101,31 @@
           {
             "k": "Gerüchte",
             "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": "Inselburg, Wiederbesiedlung noch offen"
+          },
+          {
+            "k": "Lehensherr",
+            "v": "Ritterhaus Merek"
+          },
+          {
+            "k": "Ressourcen",
+            "v": "Inselanlandung und Aufstieg zur Burg"
           }
         ],
-        "text": "Caer Creigfryn ist eine kleine Burg auf einer felsigen Insel Rhonwens Tränen. Bis 1720 war sie der Sitz des Ritterhauses Skellor, eines Vasallen der Illysywen. Nach deren Niederlage wurden die Skellor von dort vertrieben. Die Burg lag anschließend rund zwanzig Jahre verlassen, blieb aber in einem einigermaßen guten Zustand. Inzwischen wurde sie dem Ritterhaus Merek als Lehen zugesprochen. Eine Wiederbesiedlung oder abgeschlossene Instandsetzung ist noch nicht festgelegt. Arvel Skellor überlebte den Untergang seines Hauses als Einziger des im Sturm gesunkenen Fluchtschiffs.",
+        "text": "Caer Creigfryn ist eine kleine Burg auf einer felsigen Insel Rhonwens Tränen. Bis 1720 war sie der Sitz des Ritterhauses Skellor, eines Vasallen der Illysywen. Nach deren Niederlage wurden die Skellor von dort vertrieben. Die Burg lag anschließend rund zwanzig Jahre verlassen, blieb aber in einem einigermaßen guten Zustand. Inzwischen wurde sie dem Ritterhaus Merek als Lehen zugesprochen. Eine Wiederbesiedlung oder abgeschlossene Instandsetzung ist noch nicht festgelegt. Arvel Skellor überlebte den Untergang seines Hauses als Einziger des im Sturm gesunkenen Fluchtschiffs.\n\n[URL=/Orte/grossstadt.html?id=twr-creigfryn]Ortsseite öffnen[/URL]",
         "secret": false,
         "region": "Rhonwens Tränen",
         "house": "Haus Merek",
         "imgLink": "",
         "crest": "/Stammbäume/assets/images/houses/Rhonwens Tränen/Ritterliche/Merek.png",
         "crestLink": "/Familien Häuser und Clans/kleinehaeuser.html?haus=haus-merek",
-        "banner": "https://i.imgur.com/wEvVrHF.png",
+        "banner": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/caer-creigfryn-banner-v1.webp",
         "bannerLink": "",
         "faction": "",
-        "dominionId": ""
+        "dominionId": "cw-haus-merek"
       },
       {
         "id": "mmgyettjx0ag",
@@ -5008,19 +5137,19 @@
         "table": [
           {
             "k": "Name",
-            "v": ""
+            "v": "Tŵr Gwaunfaen"
           },
           {
             "k": "Ursprung",
-            "v": ""
+            "v": "Leuchtturm für die Schifffahrt"
           },
           {
             "k": "Zustand",
-            "v": ""
+            "v": "Verlassene Ruine, Leuchtfeuer erloschen"
           },
           {
             "k": "Ursache des Verfalls",
-            "v": ""
+            "v": "Der Leuchtturm wurde aufgegeben"
           },
           {
             "k": "Aktuelle Bewohner",
@@ -5028,7 +5157,7 @@
           },
           {
             "k": "Gefahren",
-            "v": ""
+            "v": "Unsichere Küstenabschnitte am alten Leuchtturm"
           },
           {
             "k": "Schätze / Reliquien",
@@ -5037,19 +5166,31 @@
           {
             "k": "Gerüchte",
             "v": ""
+          },
+          {
+            "k": "Typ",
+            "v": "Turmort mit Leuchtturmruine"
+          },
+          {
+            "k": "Gewerbe",
+            "v": "Küstenwege und Beobachtung der Schifffahrt"
+          },
+          {
+            "k": "Lehensherr",
+            "v": "Haus Arwydd"
           }
         ],
-        "text": "Tŵr Gwaunfaen war einst ein Leuchtturm, der den Schiffsverkehr sicher durch gefährliche Gewässer führte. Doch der Turm wurde aufgegeben und ist heute nur noch eine verfallene Ruine, die stumm von seiner einstigen Bedeutung zeugt.",
+        "text": "Tŵr Gwaunfaen war einst ein Leuchtturm, der den Schiffsverkehr sicher durch gefährliche Gewässer führte. Doch der Turm wurde aufgegeben und ist heute nur noch eine verfallene Ruine, die stumm von seiner einstigen Bedeutung zeugt.\n\n[URL=/Orte/grossstadt.html?id=twr-gwaunfaen]Ortsseite öffnen[/URL]",
         "secret": false,
         "region": "",
         "house": "",
         "imgLink": "",
-        "crest": "",
+        "crest": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/twr-gwaunfaen-wappen-v1.webp",
         "crestLink": "",
-        "banner": "https://i.imgur.com/wEvVrHF.png",
+        "banner": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/twr-gwaunfaen-banner-v1.webp",
         "bannerLink": "",
         "faction": "",
-        "dominionId": ""
+        "dominionId": "msa3c53vulpw53"
       },
       {
         "id": "mmgyev9tihv6",
@@ -5174,8 +5315,8 @@
         "imgLink": "",
         "crest": "",
         "crestLink": "",
-        "banner": "https://i.imgur.com/wEvVrHF.png",
-        "bannerLink": "",
+        "banner": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/castellbryn-banner-v1.webp",
+        "bannerLink": "/Karten/karte.html?map=cenyr-celtigerns-wacht-rhonwens-traenen-castellbryn-bannkreis",
         "region": "",
         "house": "",
         "faction": "",
@@ -5256,15 +5397,15 @@
         "table": [
           {
             "k": "Name",
-            "v": ""
+            "v": "Tŵr Bryncarw"
           },
           {
             "k": "Typ",
-            "v": ""
+            "v": "Turmort mit Wachturmruine"
           },
           {
             "k": "Gewerbe",
-            "v": ""
+            "v": "Versorgung eines örtlichen Streifendienstes vorgesehen"
           },
           {
             "k": "Regierungstyp",
@@ -5276,7 +5417,7 @@
           },
           {
             "k": "Lehensherr",
-            "v": ""
+            "v": "Haus Arwydd"
           },
           {
             "k": "Bevölkerung",
@@ -5292,24 +5433,25 @@
           },
           {
             "k": "Gefahren",
-            "v": ""
+            "v": "Gefährliche Mauerreste des zerstörten Wachturms"
           },
           {
             "k": "Ressourcen",
             "v": ""
           }
         ],
-        "text": "Tŵr Bryncarw war ein Wachturm der Herrschaft von Rhonwens Tränen, der seit seiner Zerstörung im Konflikt mit Caisil nicht wieder aufgebaut wurde. Der Turm diente einst als wichtiger Verteidigungsposten, doch heute erinnern nur noch die Ruinen an seine frühere Bedeutung.",
+        "text": "Tŵr Bryncarw war ein Wachturm der Herrschaft von Rhonwens Tränen, der seit seiner Zerstörung im Konflikt mit Caisil nicht wieder aufgebaut wurde. Der Turm diente einst als wichtiger Verteidigungsposten, doch heute erinnern nur noch die Ruinen an seine frühere Bedeutung.\n\n[URL=/Orte/grossstadt.html?id=twr-bryncarw]Ortsseite öffnen[/URL]",
         "secret": false,
         "region": "",
         "house": "",
         "imgLink": "",
-        "crest": "",
+        "crest": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/twr-bryncarw-wappen-v1.webp",
         "crestLink": "",
-        "banner": "https://i.imgur.com/wEvVrHF.png",
+        "banner": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/twr-bryncarw-banner-v1.webp",
         "bannerLink": "",
         "faction": "",
-        "dominionId": ""
+        "dominionId": "msa3c53vulpw53",
+        "templateId": "siedlung"
       },
       {
         "id": "mmgyf34fkpay",

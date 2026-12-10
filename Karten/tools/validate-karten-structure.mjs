@@ -47,6 +47,13 @@ function isExternalUrl(value) {
   }
 }
 
+function imageExists(imagePath) {
+  if (isExternalUrl(imagePath)) return true;
+  // The query and fragment belong to the browser URL, not to the local file name.
+  const [localPath] = imagePath.split(/[?#]/, 1);
+  return Boolean(localPath) && fileExists(localPath);
+}
+
 function readRegistry() {
   if (!fs.existsSync(REGISTRY_FILE)) {
     reportError("Missing karten.registry.js");
@@ -141,16 +148,14 @@ function validateActiveMap(map) {
       reportError(`${label}: missing image "${key}"`);
       return;
     }
-    if (isExternalUrl(imagePath)) return;
-    if (!fileExists(imagePath)) {
+    if (!imageExists(imagePath)) {
       reportError(`${label}: image "${key}" not found: ${imagePath}`);
     }
   });
 
   OPTIONAL_IMAGE_KEYS.forEach((key) => {
     const imagePath = map.images[key];
-    if (!imagePath || isExternalUrl(imagePath)) return;
-    if (!fileExists(imagePath)) {
+    if (imagePath && !imageExists(imagePath)) {
       reportError(`${label}: image "${key}" not found: ${imagePath}`);
     }
   });

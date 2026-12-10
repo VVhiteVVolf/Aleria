@@ -200,6 +200,62 @@
     return maps;
   }
 
+  const INTERIOR_SITES = [
+    {
+      id: 'roter-drache',
+      title: 'Zum Roten Drachen',
+      hierarchy: [
+        { level: 'kingdom', slug: 'cenyr', title: 'Cenyr' },
+        { level: 'county', slug: 'celtigerns-wacht', title: 'Celtigerns Wacht' },
+        { level: 'barony', slug: 'llamrais-ankunft', title: 'Llamreis Ankunft' },
+        { level: 'lordship', slug: 'herrschaft-der-gafyr', title: 'Herrschaft der Gafyr' },
+        { level: 'region', slug: 'morddwr-bannkreis', title: 'Bannkreis Morddwr' },
+        { level: 'local', slug: 'zum-roten-drachen', title: 'Zum Roten Drachen' },
+      ],
+      parentHref: '/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne',
+      floors: [
+        { slug: 'erdgeschoss', level: 0, label: 'Erdgeschoss' },
+        { slug: 'gaesteetage', level: 1, label: 'Gästeetage' },
+      ],
+    },
+    {
+      id: 'koenigliches-felsverlies',
+      title: 'Königliches Felsverlies',
+      hierarchy: [
+        { level: 'kingdom', slug: 'cenyr', title: 'Cenyr' },
+        { level: 'county', slug: 'vortigerns-ruh', title: 'Vortigerns Ruh' },
+        { level: 'barony', slug: 'tanwens-flamme', title: 'Tanwens Flamme' },
+        { level: 'city', slug: 'mathragon', title: 'Mathragon' },
+        { level: 'local', slug: 'castell-pendrag', title: 'Castell Pendrag' },
+        { level: 'local', slug: 'koenigliches-felsverlies', title: 'Königliches Felsverlies' },
+      ],
+      parentHref: '/AleriaAlmanach/AleriaAlmanach.html?entry=castell-pendrag-koeniglicher-bergfried',
+      floors: [{ slug: 'untergeschoss', level: -1, label: 'Untergeschoss' }],
+    },
+  ];
+
+  function createInteriorMaps(site) {
+    return site.floors.map(floor => {
+      const id = `${site.id}-${floor.slug}`;
+      const folder = `Innenplaene/${site.id}/${floor.slug}`;
+      return {
+        id,
+        title: `${site.title} – ${floor.label}`,
+        status: MAP_STATUS.ACTIVE,
+        type: MAP_TYPES.LOCAL,
+        markerPresentation: 'symbols',
+        hierarchy: [...site.hierarchy, { level: 'floor', slug: floor.slug, title: floor.label }],
+        interior: Object.freeze({ id: site.id, level: floor.level, label: floor.label,
+          siteTitle: site.title, parentHref: site.parentHref, schematic: true }),
+        folder,
+        config: `${folder}/template.config.js`,
+        images: { normal: `${folder}/Kartenbilder/grundriss.webp` },
+        dataPath: `${folder}/data.json`,
+        link: `karte.html?map=${id}`,
+      };
+    });
+  }
+
   const MAPS = [
     // BEGIN CAER_YSGELLFOR_GENERATED
     {
@@ -1642,6 +1698,7 @@
       rulingHouse: "Haus Draig",
     },
     ...SETTLEMENT_MAPS.flatMap(createSettlementMaps),
+    ...INTERIOR_SITES.flatMap(createInteriorMaps),
   ].map(Object.freeze);
 
   function all() {

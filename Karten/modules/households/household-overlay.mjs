@@ -1,4 +1,4 @@
-import { createCatalogLoader } from './household-catalog.mjs';
+import { loadHouseholdCatalog } from './household-catalog.mjs';
 import { householdGroups } from './household-model.mjs';
 import { createHouseholdLayer } from './household-layer.mjs?v=20261115-rosters-v1';
 import { mountHouseholdField } from './household-editor.mjs';
@@ -12,8 +12,9 @@ export function mountHouseholdOverlay(runtime, root = document) {
   if (!map || !controls) return;
   const config = runtime.config();
   const selectedMap = window.KARTO_SELECTED_MAP || { id: config?.mapId, hierarchy: [] };
-  const loadCatalog = createCatalogLoader();
-  root.addEventListener('aleria:karto:pin-residents-editor', event => mountHouseholdField(event.detail, { loadCatalog, map: selectedMap, dominions: runtime.dominions() }));
+  root.addEventListener('aleria:karto:pin-residents-editor', event => mountHouseholdField(event.detail, {
+    loadCatalog: loadHouseholdCatalog, map: selectedMap, dominions: runtime.dominions(),
+  }));
   if (config?.householdLayer === false) return;
   const layer = createHouseholdLayer(map, runtime);
   const toggle = document.createElement('button');
@@ -36,7 +37,7 @@ export function mountHouseholdOverlay(runtime, root = document) {
     if (index || loading) return;
     loading = true; toggle.setAttribute('aria-busy', 'true');
     try {
-      index = await loadCatalog(); redraw();
+      index = await loadHouseholdCatalog(); redraw();
       if (enabled && runtime.state().pins?.length && !householdGroups(runtime.state().pins, selectedMap, index, { dominions: runtime.dominions() }).length) runtime.toast('Für diese Karte sind noch keine festen Familiensitze zugeordnet.');
     } catch (error) { enabled = false; redraw(); runtime.toast(error.message); }
     finally { loading = false; toggle.removeAttribute('aria-busy'); }

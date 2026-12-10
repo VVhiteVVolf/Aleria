@@ -4,7 +4,9 @@
   let selectedTemplate = null;
   let pendingKind = 'place';
 
-  const PIN_TEMPLATES = window.KartoPinTemplateCatalog.templates;
+  const interior = Boolean(window.KartoMapProfiles?.isInterior(window.KARTO_SELECTED_MAP));
+  const PIN_TEMPLATES = Object.freeze(window.KartoPinTemplateCatalog.templates
+    .filter(template => Boolean(template.interior) === interior));
 
   function startAdd(kind = 'place'){
     if(!runtime.isEditMode()) return;

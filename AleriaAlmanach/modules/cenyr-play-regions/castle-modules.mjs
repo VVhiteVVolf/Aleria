@@ -33,17 +33,20 @@ function buildCastleLocationModule(location, path, area = location, passages = '
     getSceneImage: scene => sceneImage(location, scene),
     getIntroSupplement: (scene, index) => {
       const mapLink = scene.id === 'aussenansicht' ? `<p><a href="${mapUrl}" target="_blank" rel="noopener">Zur Karte</a></p>` : '';
-      return mapLink + (index === 0 ? passages : '');
+      const interiorLink = index === 0 && area.interiorMapId
+        ? `<p><a href="../Karten/karte.html?map=${encodeURIComponent(area.interiorMapId)}" target="_blank" rel="noopener">Innenplan öffnen</a></p>` : '';
+      return mapLink + interiorLink + (index === 0 ? passages : '');
     }
   });
 }
 
 function extendCastleAreas(castle, baseAreas) {
   const areas = new Map(baseAreas.map(area => [area.id || '', area]));
-  for (const { id, title, scenes } of complexes[castle.id] || []) {
+  for (const { id, title, scenes, interiorMapId } of complexes[castle.id] || []) {
     const previous = areas.get(id);
     if (!previous && (!id || !title)) throw new Error(`Ungültiger Burgbereich für ${castle.id}: ${id}`);
-    areas.set(id, { id, title: title ?? previous.title, scenes: [...(previous?.scenes ?? []), ...scenes] });
+    areas.set(id, { id, title: title ?? previous.title, scenes: [...(previous?.scenes ?? []), ...scenes],
+      ...(interiorMapId && { interiorMapId }) });
   }
   const scenes = [...areas.values()].flatMap(area => area.scenes.map(scene => scene.id));
   if (new Set(scenes).size !== scenes.length) throw new Error(`Doppelte Szenenkennung für ${castle.id}`);

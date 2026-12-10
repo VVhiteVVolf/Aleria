@@ -14,6 +14,11 @@ export const CELTIGERNS_SETTLEMENTS = [
         description: 'Kirchsiedlung mit einem Nimue geweihten Kloster. Seeleute und Entdecker suchen hier den Segen für ihre Fahrt.'
       },
       {
+        id: 'morddyn', name: 'Morddyn', ortId: 'morddyn',
+        description: 'Hafensiedlung mit Myrddin Draigs Anwesen, Magierläden und örtlicher Lehensverwaltung durch Haus Penwyn.',
+        bannkreisDescription: 'Gebiet um den Hafen und die Siedlung von Morddyn an Gwendolyns Ufer.'
+      },
+      {
         id: 'twr-morlan', name: 'Tŵr Morlan', crestFileName: 'Twr Morlan',
         description: 'Befestigte Leuchtturmsiedlung. Das Feuer weist Schiffen den Weg, während der Wachposten die umliegende Küste sichert.'
       }
@@ -25,6 +30,12 @@ export const CELTIGERNS_SETTLEMENTS = [
       { id: 'lynthor', name: 'Lynthor', description: 'Hügelstadt nahe Gwynthor mit einer Universität und einer Bardenakademie.' },
       { id: 'twr-rhewgorn', name: 'Tŵr Rhewgorn', description: 'Standort eines Wachturms am Zugang zum Gebirge.' },
       { id: 'twr-gwyntstorm', name: 'Tŵr Gwyntstorm', historicPlaceName: 'Tŵr Gwyntstorm', ortId: 'twr-gwyntstorm', description: 'Turmsiedlung an einem gräflichen Gebirgsposten, der die Ebene und die umliegenden Siedlungen überwacht.' },
+      {
+        id: 'twr-traethlan', name: 'Tŵr Traethlan', ortId: 'twr-traethlan',
+        placeCrest: './assets/cenyr-play-regions/territory-icons/twr-traethlan-wappen-v1.webp',
+        description: 'Turmsitz des Hauses Cymrath O’Traethlan auf einer kleinen Insel vor Gwynthor. Der heutige Bauzustand ist offen.',
+        bannkreisDescription: 'Die Insel vor Gwynthor mit dem Turmsitz von Tŵr Traethlan.'
+      },
       { id: 'cor-ffynnonfaen', name: 'Côr Ffynnonfaen', description: 'Kirchsiedlung um ein Eldryn geweihtes Kloster. Pilger suchen dort den Rat seiner Orakelpriester.' },
       {
         id: 'cor-cwmfaen', name: 'Côr Cwmfaen', ortId: 'cor-cwmfaen',
@@ -37,6 +48,30 @@ export const CELTIGERNS_SETTLEMENTS = [
         description: 'Turmsiedlung an der südlichen Engstelle des Bergwegs. Die Wache warnt Reisende vor Steinschlag und Wetterumschwüngen.'
       },
       { id: 'mwynfaen', name: 'Mwynfaen', description: 'Bergbausiedlung bei Nyth-Conraich unter direkter gräflicher Verwaltung.' },
+      {
+        id: 'nyth-conraich', name: 'Nyth-Conraich', ortId: 'nyth-conraich',
+        placeCrest: './assets/cenyr-play-regions/territory-icons/nyth-conraich-wappen-v1.webp',
+        description: 'Ruine einer Stadt der Crannath hoch im Gebirge. Die Ruinenpforte untersucht ihre Überreste.',
+        bannkreisDescription: 'Gebiet um die Bergbastion und ehemalige Stadt Nyth-Conraich.'
+      },
+      {
+        id: 'lycath', name: 'Lycath', ortId: 'lycath',
+        placeCrest: './assets/cenyr-play-regions/territory-icons/lycath-wappen-v1.webp',
+        description: 'Fundamente einer antiken Festung der Crannath.',
+        bannkreisDescription: 'Gebiet um die ehemalige Festung Lycath.'
+      },
+      {
+        id: 'brawneth', name: 'Brawneth', ortId: 'brawneth',
+        placeCrest: './assets/cenyr-play-regions/territory-icons/brawneth-wappen-v1.webp',
+        description: 'Fundamente einer ehemaligen Crannath-Siedlung, die wahrscheinlich vom Bergbau geprägt war.',
+        bannkreisDescription: 'Gebiet um die ehemalige Siedlung Brawneth.'
+      },
+      {
+        id: 'conbryn', name: 'Conbryn', ortId: 'conbryn',
+        placeCrest: './assets/cenyr-play-regions/territory-icons/conbryn-wappen-v1.webp',
+        description: 'Ruine eines antiken Wachtturms der Crannath.',
+        bannkreisDescription: 'Gebiet um den ehemaligen Vorposten Conbryn.'
+      },
       { id: 'carregdrag', name: 'Carregdrag', description: 'Gräfliche Bergbausiedlung mit Stollen für Edelmetalle und andere Erze.' },
       { id: 'tan-maelfa', name: 'Tân Maelfa', crestFileName: 'Tan Maelfa', description: 'Küstendorf am Leuchtturm der Abendschilde des Ordens der Lilie. Es versorgt den Außenposten und seine Schiffe.' }
     ]

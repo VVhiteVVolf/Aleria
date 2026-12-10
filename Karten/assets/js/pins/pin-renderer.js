@@ -10,6 +10,9 @@
   let dragMoved = false;
   let dragClientStart = null;
   let tooltipHideTimer = null;
+  const tooltipPicture = document.getElementById('pt-picture');
+  const tooltipImage = tooltipPicture?.querySelector('img');
+  tooltipImage?.addEventListener('error', () => { tooltipPicture.hidden = true; });
   const openPopovers = new Set();
   window.addEventListener('aleria:karto:popover-visibility', event => {
     const { id, open } = event.detail || {};
@@ -316,6 +319,15 @@
     document.getElementById('pt-cat').innerHTML = `<span class="pt-cat" style="color:${color};border-color:${color}66;background:rgba(${rgb.r},${rgb.g},${rgb.b},.12);">
       <span style="width:6px;height:6px;border-radius:50%;background:${color};display:inline-block;flex-shrink:0;"></span>${runtime.esc(category.label)}
     </span>`;
+    if (tooltipImage) {
+      const local = window.KartoMapProfiles?.forMap(window.KARTO_SELECTED_MAP).id === 'place';
+      const image = local && window.KartoPinCardData.localImage(pin, category);
+      tooltipPicture.hidden = !image?.src;
+      if (image?.src) {
+        tooltipPicture.querySelector('figcaption').hidden = image.kind !== 'placeholder';
+        tooltipImage.src = image.src;
+      }
+    }
 
     const plain = (pin.text || '').replace(/\*\*(.+?)\*\*/g, '$1').replace(/\*(.+?)\*/g, '$1').replace(/---/g, '').trim();
     const text = document.getElementById('pt-text');

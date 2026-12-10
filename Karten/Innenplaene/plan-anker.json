@@ -1,0 +1,98 @@
+{
+  "roter-drache-erdgeschoss": {
+    "eingang": {
+      "x": 0.29464285714285715,
+      "y": 0.7894736842105263,
+      "icon": "/Karten/assets/icons/innenplaene/tuer.webp"
+    },
+    "schankraum": {
+      "x": 0.31607142857142856,
+      "y": 0.48026315789473684,
+      "icon": "/Karten/assets/icons/innenplaene/raum.webp"
+    },
+    "tresen": {
+      "x": 0.46875,
+      "y": 0.26973684210526316,
+      "icon": "/Karten/assets/icons/innenplaene/raum.webp"
+    },
+    "kueche": {
+      "x": 0.7116071428571429,
+      "y": 0.28421052631578947,
+      "icon": "/Karten/assets/icons/innenplaene/raum.webp"
+    },
+    "treppe": {
+      "x": 0.18571428571428572,
+      "y": 0.25921052631578945,
+      "icon": "/Karten/assets/icons/innenplaene/treppe.webp"
+    },
+    "hinterzimmer": {
+      "x": 0.6160714285714286,
+      "y": 0.6960526315789474,
+      "icon": "/Karten/assets/icons/innenplaene/raum.webp"
+    },
+    "privatsalon": {
+      "x": 0.7321428571428571,
+      "y": 0.6960526315789474,
+      "icon": "/Karten/assets/icons/innenplaene/raum.webp"
+    },
+    "vorratskammer": {
+      "x": 0.8428571428571429,
+      "y": 0.6960526315789474,
+      "icon": "/Karten/assets/icons/innenplaene/raum.webp"
+    }
+  },
+  "roter-drache-gaesteetage": {
+    "treppe": {
+      "x": 0.18571428571428572,
+      "y": 0.25921052631578945,
+      "icon": "/Karten/assets/icons/innenplaene/treppe.webp"
+    },
+    "einzelkammer": {
+      "x": 0.38839285714285715,
+      "y": 0.2855263157894737,
+      "icon": "/Karten/assets/icons/innenplaene/bett.webp"
+    },
+    "doppelkammer": {
+      "x": 0.7116071428571429,
+      "y": 0.2855263157894737,
+      "icon": "/Karten/assets/icons/innenplaene/bett.webp"
+    },
+    "bessere-kammer": {
+      "x": 0.38839285714285715,
+      "y": 0.6960526315789474,
+      "icon": "/Karten/assets/icons/innenplaene/bett.webp"
+    },
+    "waschplatz": {
+      "x": 0.7267857142857143,
+      "y": 0.6960526315789474,
+      "icon": "/Karten/assets/icons/innenplaene/raum.webp"
+    },
+    "flur": {
+      "x": 0.4669642857142857,
+      "y": 0.4986842105263158,
+      "icon": "/Karten/assets/icons/innenplaene/raum.webp"
+    }
+  },
+  "koenigliches-felsverlies-untergeschoss": {
+    "zugang": {
+      "x": 0.13839285714285715,
+      "y": 0.5039473684210526,
+      "icon": "/Karten/assets/icons/innenplaene/treppe.webp"
+    },
+    "gang": {
+      "x": 0.4089285714285714,
+      "y": 0.5105263157894737,
+      "icon": "/Karten/assets/icons/innenplaene/raum.webp"
+    },
+    "zelle": {
+      "x": 0.48928571428571427,
+      "y": 0.3105263157894737,
+      "icon": "/Karten/assets/icons/innenplaene/zelle.webp"
+    },
+    "wachstube": {
+      "x": 0.8383928571428572,
+      "y": 0.4881578947368421,
+      "icon": "/Karten/assets/icons/innenplaene/wache.webp"
+    }
+  }
+}

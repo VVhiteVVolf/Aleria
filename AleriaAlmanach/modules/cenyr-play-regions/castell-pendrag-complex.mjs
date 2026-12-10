@@ -131,6 +131,7 @@ export const CASTELL_PENDRAG_COMPLEX = [
   {
     id: 'koenigliches-felsverlies',
     title: 'Königliches Felsverlies',
+    interiorMapId: 'koenigliches-felsverlies-untergeschoss',
     scenes: [
       scene('felsverlies-gang', 'Im Gang des Felsverlieses',
         'Die Treppe führt unter dem Bergfried zu einem langen Gang im Burgfels. An manchen Stellen tragen gemauerte Bögen die Decke, dazwischen tritt das rohe Gestein hervor.',

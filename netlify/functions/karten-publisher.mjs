@@ -130,7 +130,24 @@ function validateState(state) {
   return state;
 }
 
+function containsRestrictedMapData(node) {
+  if (!node || typeof node !== 'object') return false;
+  const visibility = new Set(['private', 'secret', 'gm', 'sl']);
+  const pending = [node];
+  while (pending.length) {
+    const item = pending.pop();
+    if (item.secret === true || visibility.has(item.visibility) || visibility.has(item.audience)) return true;
+    for (const value of Object.values(item)) if (value && typeof value === 'object') pending.push(value);
+  }
+  return false;
+}
+
 async function publish({ dataPath, state, expectedRevision }, config, fetchRef = fetch) {
+  if (/^Innenplaene\//i.test(dataPath) && containsRestrictedMapData(state)) {
+    throw Object.assign(new Error('Dieser Innenplan enthält Spielleitungsdaten. Speichere sie in der getrennten Spielleitungsfassung.'), {
+      code: 'private-interior-data'
+    });
+  }
   if (!config.token) throw new Error('ALERIA_GITHUB_TOKEN ist in Netlify noch nicht gesetzt.');
   const github = createGitHubClient(config, fetchRef);
   const repoPath = `Karten/${dataPath}`;
@@ -227,7 +244,7 @@ export async function handler(event) {
       commitUrl: `https://github.com/${config.repository}/commit/${result.commitSha}`,
     });
   } catch (error) {
-    const statusCode = error instanceof SyntaxError ? 400 : error.status === 422 ? 409 : 500;
+    const statusCode = error instanceof SyntaxError || error.code === 'private-interior-data' ? 400 : error.status === 422 ? 409 : 500;
     return json(statusCode, {
       code: statusCode === 409 ? 'github-conflict' : 'publish-failed',
       message:

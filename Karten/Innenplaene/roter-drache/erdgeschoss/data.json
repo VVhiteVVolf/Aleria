@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "dataPath": "Innenplaene/roter-drache/erdgeschoss/data.json",
+  "revision": 1,
+  "updatedAt": "2026-12-10T00:00:00.000Z",
+  "state": {
+    "cats": [
+      {
+        "id": "innenraum",
+        "label": "Räume",
+        "color": "#795239"
+      },
+      {
+        "id": "raumweg",
+        "label": "Zugänge und Treppen",
+        "color": "#4e685b"
+      }
+    ],
+    "pins": [
+      {
+        "id": "roter-drache-erdgeschoss-eingang",
+        "title": "Eingang zur Schankstube",
+        "x": 0.29464285714285715,
+        "y": 0.7894736842105263,
+        "cat": "raumweg",
+        "kind": "place",
+        "templateId": "raumuebergang",
+        "pinMarker": "/Karten/assets/icons/innenplaene/tuer.webp",
+        "img": "",
+        "imgLink": "/Karten/karte.html?map=roter-drache-erdgeschoss&pin=roter-drache-erdgeschoss-schankraum",
+        "table": [
+          {
+            "k": "Name",
+            "v": "Eingang zur Schankstube"
+          },
+          {
+            "k": "Typ",
+            "v": "Übergang"
+          },
+          {
+            "k": "Geschoss",
+            "v": "Erdgeschoss"
+          },
+          {
+            "k": "Ziel",
+            "v": "Schankstube und Tresen"
+          },
+          {
+            "k": "Zugang",
+            "v": "Von der Hauptstraße Gwynthor–Rhosmere"
+          }
+        ],
+        "text": "",
+        "secret": false
+      },
+      {
+        "id": "roter-drache-erdgeschoss-schankraum",
+        "title": "Schankstube",
+        "x": 0.31607142857142856,
+        "y": 0.48026315789473684,
+        "cat": "innenraum",
+        "kind": "place",
+        "templateId": "hausraum",
+        "pinMarker": "/Karten/assets/icons/innenplaene/raum.webp",
+        "img": "/AleriaAlmanach/assets/roter-drache/scenes/schankraum-v1.webp",
+        "imgLink": "",
+        "table": [
+          {
+            "k": "Name",
+            "v": "Schankstube"
+          },
+          {
+            "k": "Typ",
+            "v": "Innenraum"
+          },
+          {
+            "k": "Geschoss",
+            "v": "Erdgeschoss"
+          },
+          {
+            "k": "Nutzung",
+            "v": "Ausschank und Essen"
+          },
+          {
+            "k": "Zuständigkeit",
+            "v": "Mairead Gochwyr führt den Innenbetrieb"
+          }
+        ],
+        "text": "[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne&thread=zum-roten-drachen-taverne%3A%3Asession%3A5]Szene im Almanach öffnen[/URL]",
+        "secret": false
+      },
+      {
+        "id": "roter-drache-erdgeschoss-tresen",
+        "title": "Tresen und Empfang",
+        "x": 0.46875,
+        "y": 0.26973684210526316,
+        "cat": "innenraum",
+        "kind": "place",
+        "templateId": "hausraum",
+        "pinMarker": "/Karten/assets/icons/innenplaene/tuer.webp",
+        "img": "",
+        "imgLink": "",
+        "table": [
+          {
+            "k": "Name",
+            "v": "Tresen und Empfang"
+          },
+          {
+            "k": "Typ",
+            "v": "Innenraum"
+          },
+          {
+            "k": "Geschoss",
+            "v": "Erdgeschoss"
+          },
+          {
+            "k": "Nutzung",
+            "v": "Anmeldung, Kammervergabe und Auskunft"
+          },
+          {
+            "k": "Zuständigkeit",
+            "v": "Eira · besondere Wünsche bei Mairead"
+          },
+          {
+            "k": "Zugang",
+            "v": "Bei der Ankunft zuerst hier melden"
+          }
+        ],
+        "text": "[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne&thread=zum-roten-drachen-taverne%3A%3Apage%3Adrache-dienstleistungen]Unterkunft und Buchungsstelle öffnen[/URL]",
+        "secret": false
+      },
+      {
+        "id": "roter-drache-erdgeschoss-kueche",
+        "title": "Küche",
+        "x": 0.7116071428571429,
+        "y": 0.28421052631578947,
+        "cat": "innenraum",
+        "kind": "place",
+        "templateId": "hausraum",
+        "pinMarker": "/Karten/assets/icons/innenplaene/raum.webp",
+        "img": "/AleriaAlmanach/assets/roter-drache/scenes/kueche-v1.webp",
+        "imgLink": "",
+        "table": [
+          {
+            "k": "Name",
+            "v": "Küche"
+          },
+          {
+            "k": "Typ",
+            "v": "Innenraum"
+          },
+          {
+            "k": "Geschoss",
+            "v": "Erdgeschoss"
+          },
+          {
+            "k": "Nutzung",
+            "v": "Zubereitung der Speisen"
+          },
+          {
+            "k": "Zuständigkeit",
+            "v": "Catrin"
+          }
+        ],
+        "text": "[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne&thread=zum-roten-drachen-taverne%3A%3Asession%3A9]Szene im Almanach öffnen[/URL]",
+        "secret": false
+      },
+      {
+        "id": "roter-drache-erdgeschoss-hinterzimmer",
+        "title": "Hinterzimmer",
+        "x": 0.6160714285714286,
+        "y": 0.6960526315789474,
+        "cat": "innenraum",
+        "kind": "place",
+        "templateId": "hausraum",
+        "pinMarker": "/Karten/assets/icons/innenplaene/raum.webp",
+        "img": "/AleriaAlmanach/assets/roter-drache/scenes/hinterzimmer-v1.webp",
+        "imgLink": "",
+        "table": [
+          {
+            "k": "Name",
+            "v": "Hinterzimmer"
+          },
+          {
+            "k": "Typ",
+            "v": "Innenraum"
+          },
+          {
+            "k": "Geschoss",
+            "v": "Erdgeschoss"
+          },
+          {
+            "k": "Nutzung",
+            "v": "Ruhige Gespräche abseits der Schankstube"
+          },
+          {
+            "k": "Zugang",
+            "v": "Hinter der Schankstube"
+          }
+        ],
+        "text": "[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne&thread=zum-roten-drachen-taverne%3A%3Asession%3A6]Szene im Almanach öffnen[/URL]",
+        "secret": false
+      },
+      {
+        "id": "roter-drache-erdgeschoss-privatsalon",
+        "title": "Privatsalon",
+        "x": 0.7321428571428571,
+        "y": 0.6960526315789474,
+        "cat": "innenraum",
+        "kind": "place",
+        "templateId": "hausraum",
+        "pinMarker": "/Karten/assets/icons/innenplaene/tuer.webp",
+        "img": "/AleriaAlmanach/assets/roter-drache/scenes/privatsalon-v1.webp",
+        "imgLink": "",
+        "table": [
+          {
+            "k": "Name",
+            "v": "Privatsalon"
+          },
+          {
+            "k": "Typ",
+            "v": "Innenraum"
+          },
+          {
+            "k": "Geschoss",
+            "v": "Erdgeschoss"
+          },
+          {
+            "k": "Nutzung",
+            "v": "Vereinbarte Besuche"
+          },
+          {
+            "k": "Zugang",
+            "v": "Nach Absprache"
+          }
+        ],
+        "text": "[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne&thread=zum-roten-drachen-taverne%3A%3Asession%3A7]Szene im Almanach öffnen[/URL]",
+        "secret": false
+      },
+      {
+        "id": "roter-drache-erdgeschoss-vorratskammer",
+        "title": "Vorratskammer",
+        "x": 0.8428571428571429,
+        "y": 0.6960526315789474,
+        "cat": "innenraum",
+        "kind": "place",
+        "templateId": "hausraum",
+        "pinMarker": "/Karten/assets/icons/innenplaene/raum.webp",
+        "img": "/AleriaAlmanach/assets/roter-drache/scenes/vorratskammer-v1.webp",
+        "imgLink": "",
+        "table": [
+          {
+            "k": "Name",
+            "v": "Vorratskammer"
+          },
+          {
+            "k": "Typ",
+            "v": "Innenraum"
+          },
+          {
+            "k": "Geschoss",
+            "v": "Erdgeschoss"
+          },
+          {
+            "k": "Nutzung",
+            "v": "Vorräte für den Küchen- und Schankbetrieb"
+          }
+        ],
+        "text": "[URL=/AleriaAlmanach/AleriaAlmanach.html?entry=zum-roten-drachen-taverne&thread=zum-roten-drachen-taverne%3A%3Asession%3A8]Szene im Almanach öffnen[/URL]",
+        "secret": false
+      },
+      {
+        "id": "roter-drache-erdgeschoss-treppe",
+        "title": "Treppe zur Gästeetage",
+        "x": 0.18571428571428572,
+        "y": 0.25921052631578945,
+        "cat": "raumweg",
+        "kind": "place",
+        "templateId": "raumuebergang",
+        "pinMarker": "/Karten/assets/icons/innenplaene/treppe.webp",
+        "img": "",
+        "imgLink": "/Karten/karte.html?map=roter-drache-gaesteetage&pin=roter-drache-gaesteetage-treppe",
+        "table": [
+          {
+            "k": "Name",
+            "v": "Treppe zur Gästeetage"
+          },
+          {
+            "k": "Typ",
+            "v": "Übergang"
+          },
+          {
+            "k": "Geschoss",
+            "v": "Erdgeschoss"
+          },
+          {
+            "k": "Ziel",
+            "v": "Gästeetage"
+          }
+        ],
+        "text": "",
+        "secret": false
+      }
+    ],
+    "regions": [],
+    "dominions": [],
+    "dotSize": 34,
+    "lblSize": 20,
+    "displaySettingsVersion": 1
+  }
+}

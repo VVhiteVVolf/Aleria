@@ -17,7 +17,8 @@ export function completeDracheOverview(page) {
     description: paragraphs(
       'An der Hauptstraße von <strong>Gwynthor nach Rhosmere</strong> hängt das rote Drachenschild über einer Herberge mit Wagenhof, Stallungen und Brau- und Brennhaus. Reisende kehren zum Essen ein, finden ein Bett oder warten hier auf Geleit für die Weiterfahrt. Der Hof liegt auf gepachtetem Grund in der Gegend von Morddwr.',
       'Egan und Mairead Gochwyr führen den Familienbetrieb. Die Penderyn bilden Brauer aus, beaufsichtigen die Produktion und stellen über die <strong>Drakenschluck-Söldner</strong> drei Wachen. Catrins Küche nimmt Wild, Fisch und Gemüse aus der Gegend an. Das rauchige Brandhorn ist das Hausbier aus der Zeit des Roten Geißbocks.',
-      'Die Herberge hat Einzel- und Doppelkammern auf mehreren Etagen. Eira behält die Schlüssel und die Belegung im Blick. Wer ein Pferd oder einen Wagen unterstellen will, meldet sich bei Owain im Hof.'),
+      'Die Herberge hat Einzel- und Doppelkammern auf mehreren Etagen. Eira behält die Schlüssel und die Belegung im Blick. Wer ein Pferd oder einen Wagen unterstellen will, meldet sich bei Owain im Hof.',
+      '<a href="/Karten/karte.html?map=roter-drache-erdgeschoss" target="_blank" rel="noopener">Innenplan der Herberge öffnen</a>'),
     quote: '„Ich glaub, das reicht für heute, alter Freund.“', quoteBy: 'Egan Gochwyr, zu Goron am Tresen',
     stats: [
       ['Lage', DRACHE_LOCATION], ['Früherer Name', 'Zum Roten Geißbock'], ['Eigentümer', 'Egan Gochwyr'],

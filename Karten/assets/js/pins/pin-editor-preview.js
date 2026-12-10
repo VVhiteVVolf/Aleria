@@ -37,9 +37,7 @@
     // Keep an image's error fallback until a genuinely different URL is selected.
     if (after.tagName === 'IMG' && before.getAttribute('src') !== after.getAttribute('src')) {
       live.hidden = false;
-      const banner = live.closest('.sv-banner');
-      if (banner) banner.hidden = false;
-      const fallback = live.closest('.sv-img-wrap, .sv-crest')?.querySelector('.sv-img-ph, .sv-crest-placeholder');
+      const fallback = live.closest('.sv-img-wrap, .sv-emblem-image')?.querySelector('.sv-img-ph, .sv-emblem-empty');
       if (fallback) fallback.hidden = true;
     }
     syncChildren(live, before, after);
@@ -63,7 +61,10 @@
     const nextMarkup = pin
       ? `<div class="editor-preview-card">${window.KartoPinCard.render(pin, {titleId:'pin-preview-title'})}</div>`
       : '<div class="editor-preview-empty">Kein Pin gewählt.</div>';
-    if (target === container && nextMarkup === markup) return;
+    if (target === container && nextMarkup === markup) {
+      if (pin) window.KartoPinCardFamilies.bind(target, pin);
+      return;
+    }
     const next = document.createElement('template');
     next.innerHTML = nextMarkup;
     if (target !== container || !previous) target.replaceChildren(next.content.cloneNode(true));
@@ -71,6 +72,7 @@
     container = target;
     previous = next.content;
     markup = nextMarkup;
+    if (pin) window.KartoPinCardFamilies.bind(target, pin);
   }
 
   function schedule(pin) {

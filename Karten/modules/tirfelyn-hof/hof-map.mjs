@@ -7,6 +7,7 @@ import { hofSceneLink } from '../../../shared/tirfelyn-hof/hof-areas.mjs';
 
 export const HOF_MAP_IMAGE = `${HOF_MAP_FOLDER}/Kartenbilder/Tirfelyn - Hof.png?v=20261116-map-v2`;
 export const HOF_MAP_LINK = `/Karten/karte.html?map=${HOF_MAP_ID}`;
+const hofPinId = poi => `tirfelyn-${poi.key}`;
 
 export function hofMapRegistryEntry() {
   return { id: HOF_MAP_ID, title: 'Tirfelyn-Hof', status: 'active', type: 'local',
@@ -27,7 +28,9 @@ export function hofMapConfig() {
   return { mapId: HOF_MAP_ID, title: 'Tirfelyn-Hof', documentTitle: 'Tirfelyn-Hof – Aleria',
     categoryBarMode: 'used',
     images: { normal: HOF_MAP_IMAGE, pins: HOF_MAP_IMAGE }, layerNames: { normal: 'Normal', pins: 'Markierungen' },
-    markerPresentation: 'symbols', rasterImages: { normal: raster, pins: raster }, peopleLayer: buildHofPeopleLayer(), storage: { dataPath: `${HOF_MAP_FOLDER}/data.json` } };
+    markerPresentation: 'symbols', rasterImages: { normal: raster, pins: raster }, peopleLayer: buildHofPeopleLayer(),
+    pinSceneImages: Object.fromEntries(HOF_MAPPED_POIS.map(poi => [hofPinId(poi), poi.image])),
+    storage: { dataPath: `${HOF_MAP_FOLDER}/data.json` } };
 }
 
 export function buildHofMap() {
@@ -38,7 +41,7 @@ export function buildHofMap() {
     const cat = poi.residenceId ? 'hof-wohnhaus' : /acker|getreide|weide|garten|gehege/.test(poi.key) ? 'hof-land'
       : /lager|speicher|schuppen|brunnen/.test(poi.key) && poi.key !== 'holzfaellerlager' ? 'hof-vorrat' : 'hof-arbeit';
     const templateId = poi.residenceId ? 'gebaeude' : /schmiede|muehle/.test(poi.key) ? 'handwerk' : 'landwirtschaft';
-    return { id: `tirfelyn-${poi.key}`, title: poi.title, x: poi.position[0], y: poi.position[1], cat, kind: 'place',
+    return { id: hofPinId(poi), title: poi.title, x: poi.position[0], y: poi.position[1], cat, kind: 'place',
       pinMarker: marker?.url || '', pinMarkerScale: 1.5,
       templateId, img: '', imgLink: '', crest: '', crestLink: '', banner: '', bannerLink: '',
       region: 'Tirfelyn-Hof · Bannkreis Gwynthor', house: 'Familie Tirfelyn', faction: '',

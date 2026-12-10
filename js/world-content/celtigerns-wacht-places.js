@@ -5,6 +5,7 @@
   const blankDataPath = "data/celtigerns-wacht-place.data.js";
   const bannkreisIconRoot = "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons";
   const placeCountyFolder = "Koenigreich_Cenyr/Grafschaft_Celtigerns_Wacht";
+  const heraldryBannkreisDataPath = "data/celtigerns-heraldry-bannkreis.data.js";
   const bannkreisPlaceFolders = {
     county: "Baronie_Llamreis_Ankunft",
     arthus: "Baronie_Arthus_Streben",
@@ -40,7 +41,6 @@
     carregdrag: settlementHeraldryPath("Llamreis Ankunft", "Carregdrag"),
     "twr-gwyntstorm": settlementHeraldryPath("Llamreis Ankunft", "Tŵr Gwyntstorm"),
     "twr-rhewgorn": settlementHeraldryPath("Llamreis Ankunft", "Tŵr Rhewgorn"),
-    "twr-traethlan": heraldryPath("houses", "Llamreis Ankunft", "haus-cymrath-o-traethlan"),
 
     "twr-morlan": settlementHeraldryPath("Gwendolyns Ufer", "Twr Morlan"),
     "castell-rhewglyn": settlementHeraldryPath("Gwendolyns Ufer", "Castell Rhewglyn"),
@@ -79,7 +79,13 @@
     Object.freeze({ type: "Königreich", name: "Cenyr", slug: "cenyr" }),
     Object.freeze({ type: "Grafschaft", name: "Celtigerns Wacht", slug: "celtigerns-wacht" })
   ]);
-  const llamreisBarony = Object.freeze({ type: "Baronie", name: "Llamreis Ankunft", slug: "llamreis-ankunft" });
+  const llamreisBarony = Object.freeze({
+    type: "Baronie",
+    name: "Llamreis Ankunft",
+    slug: "llamreis-ankunft",
+    administrationHref: countyPage(),
+    heraldry: heraldryPath("regions", "llamreis-ankunft")
+  });
 
   const domains = Object.freeze({
     county: Object.freeze({
@@ -142,11 +148,11 @@
       ]
     }),
 
-    defineInLlamreis("nyth-conraich", "Nyth Conraich", "Ruine"),
-    defineInLlamreis("lycath", "Lycath", "Ruine"),
-    defineInLlamreis("conbryn", "Conbryn", "Ruine"),
+    defineBannkreisPlace("nyth-conraich", "Nyth-Conraich", "Stadtruine", "county", { dataPath: heraldryBannkreisDataPath }),
+    defineBannkreisPlace("lycath", "Lycath", "Festungsruine", "county", { dataPath: heraldryBannkreisDataPath }),
+    defineBannkreisPlace("conbryn", "Conbryn", "Turmruine", "county", { dataPath: heraldryBannkreisDataPath }),
     defineInLlamreis("conmar", "Conmar", "Ruine"),
-    defineInLlamreis("brawneth", "Brawneth", "Ruine"),
+    defineBannkreisPlace("brawneth", "Brawneth", "Siedlungsruine", "county", { dataPath: heraldryBannkreisDataPath }),
     defineInLlamreis("zum-roten-drachen", "Zum roten Drachen", "Taverne"),
     defineInLlamreis("tan-maelfa", "Tan Maelfa", "Abendschilde"),
     defineInLlamreis("twr-dragwyn", "Tŵr Dragwyn", "Arkanum von Avallorn"),
@@ -164,8 +170,8 @@
       aliases: ["Tŵr Gwynstorm"]
     }),
     define("twr-rhewgorn", "Tŵr Rhewgorn", "Turm", "county", mappedPlaceOptions("twr-rhewgorn", "Tŵr Rhewgorn", "Turm")),
-    defineInLlamreis("twr-traethlan", "Tŵr Traethlan", "Turm", {
-      dataPath: "Koenigreich_Cenyr/Grafschaft_Celtigerns_Wacht/Baronie_Llamreis_Ankunft/Twr_Traethlan/ort.data.js?v=20261205-traethlan-v1"
+    defineBannkreisPlace("twr-traethlan", "Tŵr Traethlan", "Turmsitz", "county", {
+      dataPath: "Koenigreich_Cenyr/Grafschaft_Celtigerns_Wacht/Baronie_Llamreis_Ankunft/Twr_Traethlan/ort.data.js?v=20261210-traethlan-heraldik"
     }),
 
     defineBannkreisPlace("twr-coedlorn", "Tŵr Coedlorn", "Turmsiedlung", "arthus", { folder: "Twr_Coedlorn" }),
@@ -208,7 +214,7 @@
     define("schwarzer-rumpf", "Schwarzer Rumpf", "Schiffswrack", "gwendolyn"),
     define("sirenentraene", "Sirenenträne", "Schiffswrack", "gwendolyn"),
     define("der-rostige-haken", "Der rostige Haken", "Taverne", "gwendolyn"),
-    define("morddyn", "Morddyn", "Hafen", "gwendolyn"),
+    defineBannkreisPlace("morddyn", "Morddyn", "Hafen", "gwendolyn", { dataPath: heraldryBannkreisDataPath }),
 
     define("morddwr", "Morddwr", "Hafensiedlung", "gafyr"),
     define("gwaulwyn", "Gwaulwyn", "Bauernsiedlung", "gafyr"),
@@ -288,6 +294,7 @@
     find,
     hrefFor,
     createPlaceData,
+    createBannkreisRecordData,
     createBannkreisPlaceData
   });
 
@@ -409,12 +416,48 @@
     });
   }
 
+  function countyPlaceMap(entry, pin) {
+    const mapId = "cenyr-celtigerns-wacht";
+    const mapHref = `/Karten/karte.html?map=${mapId}&pin=${encodeURIComponent(pin)}`;
+    return {
+      mapId,
+      title: `Grafschaftskarte · ${entry.name}`,
+      embedHref: mapHref,
+      fullHref: mapHref
+    };
+  }
+
+  function createBannkreisRecordData(id, pin, overrides = {}) {
+    const entry = find(id);
+    if (entry?.hierarchy.at(-2)?.type !== "Bannkreis") return null;
+
+    const regionMap = countyPlaceMap(entry, pin);
+    const base = createPlaceData(id, {
+      ...overrides,
+      features: { districts: false, noticeBoard: false, militaryView: false, ...overrides.features },
+      presentation: { motto: "", map: regionMap.fullHref, ...overrides.presentation }
+    });
+
+    return Object.freeze({
+      ...base,
+      structure: {
+        land: "Königreich Cenyr",
+        provinz: "Celtigerns Wacht",
+        region: entry.hierarchy.at(-2).name,
+        name: entry.name,
+        lehnsherr: base.parentage.liege,
+        ...overrides.structure
+      },
+      regionMap
+    });
+  }
+
   function createBannkreisPlaceData(id, site) {
     const entry = find(id);
     if (entry?.hierarchy.at(-2)?.type !== "Bannkreis") return null;
 
-    const mapId = "cenyr-celtigerns-wacht";
-    const mapHref = `/Karten/karte.html?map=${mapId}&pin=${site.pin}`;
+    const regionMap = countyPlaceMap(entry, site.pin);
+    const mapHref = regionMap.fullHref;
     const bannkreis = entry.hierarchy.at(-2).name;
     const watchParagraphs = [site.watch, site.equipment];
     const watchVersion = site.watchVersion ?? 2;
@@ -462,12 +505,7 @@
         lehnsherr: entry.domain.liege,
         gewerbe: site.economy
       },
-      regionMap: {
-        mapId,
-        title: `Grafschaftskarte · ${entry.name}`,
-        embedHref: mapHref,
-        fullHref: mapHref
-      },
+      regionMap,
       militaryView: {
         status: "ready",
         presentationMode: "qualitative",

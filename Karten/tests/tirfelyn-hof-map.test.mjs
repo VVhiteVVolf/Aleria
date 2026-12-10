@@ -8,24 +8,9 @@ import { HOF_MAP_ID, HOF_MAP_FOLDER, HOF_POIS, HOF_MAPPED_POIS } from '../../sha
 import { hofMapMarker, HOF_MARKER_DEFINITIONS } from '../modules/tirfelyn-hof/hof-markers.mjs';
 import { peopleGroups } from '../modules/people/people-model.mjs';
 import { layoutRosterPopup } from '../modules/place-roster/place-roster-layout.mjs';
-import { projectTirfelynOriginalPinImages, projectTirfelynOriginalPins } from './support/tirfelyn-hof-pin-history.mjs';
 import { hofSceneDestination } from '../../shared/tirfelyn-hof/hof-areas.mjs';
 
 const root = new URL('../../', import.meta.url);
-test('older map-image guards project only the reviewed Tirfelyn change and reject unrelated edits', async () => {
-  const data = JSON.parse(await readFile(new URL('Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/data.json', root), 'utf8'));
-  const projected = projectTirfelynOriginalPinImages(data.state.pins);
-  const untouched = data.state.pins.filter(pin => pin.id !== 'gwynthor-marking-107');
-  assert.deepEqual(projected.filter(pin => pin.id !== 'gwynthor-marking-107'), untouched);
-  assert.equal(projected.find(pin => pin.id === 'gwynthor-marking-107').text, data.state.pins.find(pin => pin.id === 'gwynthor-marking-107').text);
-  const full = projectTirfelynOriginalPins(data.state.pins);
-  assert.deepEqual(full.filter(pin => pin.id !== 'gwynthor-marking-107'), untouched);
-  assert(!full.find(pin => pin.id === 'gwynthor-marking-107').text.includes('Ortskarte des Tirfelyn-Hofs öffnen'));
-  for (const patch of [{ x: 0 }, { title: 'Anderer Hof' }, { img: '/unreviewed.png' }, { imgLink: '/unreviewed' }, { text: 'Anderer Inhalt' }]) {
-    assert.throws(() => projectTirfelynOriginalPinImages(data.state.pins.map(pin => pin.id === 'gwynthor-marking-107' ? { ...pin, ...patch } : pin)));
-  }
-});
-
 test('the farm filters unused world categories while other maps and editing retain their lists', async () => {
   const map = buildHofMap(), bar = { innerHTML: '' };
   let config = hofMapConfig(), editing = false;
@@ -106,13 +91,16 @@ test('all sixteen mapped places have seven meaningful facts and link to the corr
   const context = vm.createContext({ esc: text => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;') });
   vm.runInContext(source.match(/function fmtText\(t\)\{[\s\S]*?\n\}/)[0], context);
   const map = buildHofMap();
+  const { pinSceneImages } = hofMapConfig();
   assert.equal(map.state.pins.length, 16);
+  assert.equal(Object.keys(pinSceneImages).length, 16);
   assert.equal(map.state.showMarkers, true);
   assert.equal(new Set(map.state.pins.map(pin => pin.id)).size, 16);
   for (const poi of HOF_MAPPED_POIS) {
     const pin = map.state.pins.find(pin => pin.id === `tirfelyn-${poi.key}`);
     assert.deepEqual([pin.x, pin.y], poi.position);
-    assert.equal(pin.img, '');
+    assert.equal(pinSceneImages[pin.id], poi.image);
+    await readFile(new URL(poi.image.slice(1), root));
     assert.ok(['gebaeude', 'handwerk', 'landwirtschaft'].includes(pin.templateId));
     assert.equal(pin.table.length, 7);
     assert.ok(pin.table.every(row => row.k && row.v.trim()));

@@ -5,6 +5,7 @@ import { createHouseholdIndex, createHouseholdCatalog, householdGroups, resident
 import { layoutHouseholds } from '../modules/households/household-layout.mjs';
 import { createCatalogLoader } from '../modules/households/household-catalog.mjs';
 import { attachHouseholdRegions } from '../modules/households/household-regions.mjs';
+import { readPinResidents } from '../assets/js/pins/pin-residents-context.mjs';
 
 const catalog = JSON.parse(readFileSync(new URL('../modules/households/households.generated.json', import.meta.url)));
 const index = createHouseholdIndex(catalog);
@@ -110,10 +111,64 @@ test('layout keeps crests readable within the viewport and culls offscreen ancho
   assert.equal(layoutHouseholds(groups, { ...options, transform: { x: 4000, y: 0, z: 2 } }).length, 0);
 });
 
+test('dense roster pills find extra space beyond the original six positions on a narrow map', () => {
+  const viewport = { width: 320, height: 450 };
+  const families = index.families.slice(0, 3);
+  const groups = Array.from({ length: 10 }, (_, i) => ({
+    pin: { id: `close-${i}`, x: .5 + i * .001, y: .5 }, families
+  }));
+  const boxes = layoutHouseholds(groups, { image: viewport, viewport, transform: { x: 0, y: 0, z: 1 } });
+  assert.equal(boxes.length, groups.length);
+  for (const [index, box] of boxes.entries()) {
+    assert.ok(box.x >= 0 && box.x + box.width <= viewport.width);
+    assert.ok(box.y >= 0 && box.y + box.height <= viewport.height);
+    for (const other of boxes.slice(0, index)) {
+      const intersects = box.x < other.x + other.width && other.x < box.x + box.width
+        && box.y < other.y + other.height && other.y < box.y + box.height;
+      assert.equal(intersects, false, `${box.pin.id} / ${other.pin.id}`);
+    }
+  }
+});
+
 test('catalog loading is shared and retries after a failed request', async () => {
   let calls = 0;
   const load = createCatalogLoader(async () => { calls++; return { ok: calls > 1, json: async () => catalog }; });
   await assert.rejects(load(), /geladen/);
   const [first, second] = await Promise.all([load(), load()]);
   assert.equal(first, second); assert.equal(calls, 2);
+});
+
+test('location cards use exact residents and group their existing family links by documented rank', () => {
+  const state = readMap('Cenyr/celtigerns-wacht');
+  const pin = state.pins.find(place => place.title === 'Gwynthor');
+  const context = { pins: state.pins, dominions: state.dominions };
+  const result = readPinResidents(pin, county, index, context);
+  assert.equal(result.status, 'ready');
+  assert.equal(result.groups[0].id, 'county');
+  assert.equal(result.groups[0].label, 'Grafengeschlecht');
+  assert.ok(result.groups[0].families.some(family => family.id === 'haus-draig'));
+  const tlawd = result.groups.flatMap(group => group.families).find(family => family.id === 'haus-tlawd');
+  assert.equal(tlawd.href, index.byId.get(tlawd.id).href);
+  assert.ok(tlawd.crest);
+  assert.ok(tlawd.role);
+  const elsewhere = { ...pin, id: 'hof', title: 'Unbenannter Hof', house: 'Haus Draig' };
+  assert.equal(readPinResidents(elsewhere, county, index, context).status, 'empty');
+
+  const creigfryn = state.pins.find(place => place.title === 'Caer Creigfryn');
+  assert.equal(readPinResidents(creigfryn, county, index, context).status, 'empty');
+});
+
+test('location cards honor explicit lists and keep protected or ambiguous assignments out of public cards', () => {
+  const pin = { id: 'one', title: 'Gwynthor' };
+  const twin = { ...pin, id: 'two' };
+  assert.equal(readPinResidents(pin, county, index, { pins: [twin] }).status, 'empty');
+  assert.equal(readPinResidents(pin, county, index, { pins: [{ ...twin, secret: true }] }).status, 'ready');
+  assert.equal(readPinResidents(pin, county, index, { pins: [{ ...pin, secret: true }] }).status, 'empty');
+  assert.equal(readPinResidents({ ...pin, secret: true }, county, index).status, 'empty');
+  assert.equal(readPinResidents({ ...pin, kind: 'text' }, county, index).status, 'empty');
+  assert.equal(readPinResidents({ ...pin, residentFamilyIds: [] }, county, index).status, 'empty');
+  assert.equal(readPinResidents({ ...pin, residentFamilyIds: ['missing', 'haus-skellor'] }, county, index).status, 'empty');
+  const explicit = { ...pin, residentFamilyIds: ['house-tlawd', 'haus-tlawd'] };
+  const result = readPinResidents(explicit, county, index, { pins: [twin] });
+  assert.deepEqual(result.groups.flatMap(group => group.families).map(family => family.id), ['haus-tlawd']);
 });

@@ -36,6 +36,13 @@ export async function verifyMapSearch({ command, evaluate }) {
   assert.equal(clicked.id, place.id);
   assert.ok(clicked.dx < 1 && clicked.dy < 1, 'Der Pin muss im Kartenfenster zentriert sein.');
   await evaluate('closeScroll()');
+  await command('Input.dispatchMouseEvent', { type: 'mouseMoved', x: 1, y: 1 });
+  const targetLabel = await evaluate(`(async () => {
+    await new Promise(resolve => setTimeout(resolve, 200));
+    return getComputedStyle(document.querySelector('#pl .navigation-target .pin-label')).opacity;
+  })()`);
+  const labelsEnabled = await evaluate(`KartoRuntime.state().showPinLabels === true`);
+  assert.equal(targetLabel, labelsEnabled ? '1' : '0', 'Der Zielpin folgt der allgemeinen Beschriftungseinstellung.');
   await typeSearch('Mine');
   await command('Input.dispatchKeyEvent', { type: 'keyDown', key: 'ArrowDown', code: 'ArrowDown' });
   await command('Input.dispatchKeyEvent', { type: 'keyUp', key: 'ArrowDown', code: 'ArrowDown' });

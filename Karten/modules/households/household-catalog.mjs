@@ -7,3 +7,5 @@ export function createCatalogLoader(fetcher = fetch) {
     .then(catalog => { if (catalog.schemaVersion !== 1) throw new Error('Unbekanntes Wappenregister.'); return createHouseholdIndex(catalog); })
     .catch(error => { pending = null; throw error; });
 }
+
+export const loadHouseholdCatalog = createCatalogLoader();

@@ -291,6 +291,24 @@ window.KARTO_CONFIG = {
       }
     ]
   },
+  "pinSceneImages": {
+    "tirfelyn-holzfaellerlager": "/AleriaAlmanach/assets/tirfelyn-hof/scenes/holzfaellerlager-v1.png",
+    "tirfelyn-holzfaellerhaus-ost": "/AleriaAlmanach/assets/tirfelyn-hof/scenes/holzfaellerhaus-ost-v1.png",
+    "tirfelyn-holzfaellerhaus-sued": "/AleriaAlmanach/assets/tirfelyn-hof/scenes/holzfaellerhaus-sued-v1.png",
+    "tirfelyn-bedienstetenhuette-01": "/AleriaAlmanach/assets/tirfelyn-hof/scenes/bedienstetenhuette-01-v1.png",
+    "tirfelyn-bedienstetenhuette-02": "/AleriaAlmanach/assets/tirfelyn-hof/scenes/bedienstetenhuette-02-v1.png",
+    "tirfelyn-bedienstetenhuette-03": "/AleriaAlmanach/assets/tirfelyn-hof/scenes/bedienstetenhuette-03-v1.png",
+    "tirfelyn-bedienstetenhuette-04": "/AleriaAlmanach/assets/tirfelyn-hof/scenes/bedienstetenhuette-04-v1.png",
+    "tirfelyn-bedienstetenhuette-05": "/AleriaAlmanach/assets/tirfelyn-hof/scenes/bedienstetenhuette-05-v1.png",
+    "tirfelyn-bedienstetenhuette-06": "/AleriaAlmanach/assets/tirfelyn-hof/scenes/bedienstetenhuette-06-v1.png",
+    "tirfelyn-muehle": "/AleriaAlmanach/assets/tirfelyn-hof/scenes/muehle-v1.png",
+    "tirfelyn-gerberhaus": "/AleriaAlmanach/assets/tirfelyn-hof/scenes/gerberhaus-v1.png",
+    "tirfelyn-bauernherrenhaus": "/AleriaAlmanach/assets/tirfelyn-hof/scenes/bauernherrenhaus-v1.png",
+    "tirfelyn-hufschmiede": "/AleriaAlmanach/assets/tirfelyn-hof/scenes/hufschmiede-v1.png",
+    "tirfelyn-imkerei": "/AleriaAlmanach/assets/tirfelyn-hof/scenes/imkerei-v1.png",
+    "tirfelyn-gestuet": "/AleriaAlmanach/assets/tirfelyn-hof/scenes/gestuet-v1.png",
+    "tirfelyn-raeucherhaus": "/AleriaAlmanach/assets/tirfelyn-hof/scenes/raeucherhaus-v1.png"
+  },
   "storage": {
     "dataPath": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/tirfelyn-hof/data.json"
   }

@@ -5,17 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Karten-Vorlage — Aleria</title>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="assets/css/karto-map.css?v=20261205-responsive">
-<link rel="stylesheet" href="assets/css/pin-card.css?v=20261210-full-image">
-<link rel="stylesheet" href="assets/css/pin-visibility.css?v=20261210-raster-marker">
+<link rel="stylesheet" href="assets/css/karto-map.css?v=20261210-ortsbilder">
+<link rel="stylesheet" href="assets/css/pin-card.css?v=20261210-innenplaene">
+<link rel="stylesheet" href="assets/css/pin-visibility.css?v=20261210-hover-labels">
 <link rel="stylesheet" href="assets/css/pin-editor.css?v=20260911b">
 <link rel="stylesheet" href="assets/css/media-library.css?v=20260901c">
 <link rel="stylesheet" href="modules/regions/regions.css?v=20261022b">
 <link rel="stylesheet" href="modules/households/households.css?v=20261023">
 <link rel="stylesheet" href="modules/place-roster/place-roster.css?v=20261115-personen-v1">
+<link rel="stylesheet" href="modules/interior-navigation/map-floor-navigation.css?v=20261210-innenplaene">
 
 <script src="assets/js/data/celtigerns-wacht-dominions.js?v=llamreis-maps-20260902a"></script>
-<script src="karten.registry.js?v=20261210-llysfaen-marker"></script>
+<script src="karten.registry.js?v=20261210-innenplaene"></script>
 <script src="assets/js/map/map-image-sources.js?v=20261116-map-image-versions-v1"></script>
 <script>
 (function(){
@@ -60,7 +61,7 @@
 
   window.KARTO_BOOT_STATUS = 'active';
   if (selectedMap.config) {
-    document.write(`<script src="${selectedMap.config}?v=20261129-ysgellfor-personen"><\/script>`);
+    document.write(`<script src="${selectedMap.config}?v=20261210-ortsbilder"><\/script>`);
   } else {
     window.KARTO_CONFIG = {
       mapId: selectedMap.id,
@@ -217,6 +218,7 @@ if (window.KARTO_BOOT_STATUS === 'active') {
     <div id="sdot"></div>
     <span data-role="map-storage-status" style="font-family:'Cinzel',serif;font-size:var(--fs-xs);color:var(--ink3);opacity:.65;letter-spacing:0.05em">LOKAL</span>
   </div>
+  <nav class="map-floor-nav" data-role="map-floor-navigation" aria-label="Geschosse" hidden></nav>
 </div>
 
 <div id="map-route-status" class="map-route-status" hidden>
@@ -851,6 +853,7 @@ if (window.KARTO_BOOT_STATUS === 'active') {
   <div class="pt-inner">
     <div class="pt-title" id="pt-title"></div>
     <div id="pt-cat"></div>
+    <figure class="pt-picture" id="pt-picture" hidden><img alt=""><figcaption hidden>Platzhalterbild</figcaption></figure>
     <div class="pt-text" id="pt-text"></div>
     <div class="pt-hint">Klicken zum Öffnen</div>
   </div>
@@ -877,15 +880,18 @@ if (window.KARTO_BOOT_STATUS === 'active') {
 <script src="assets/js/lsb/lsb-interaction.js?v=20261029-performance-v1"></script>
 <script src="assets/js/data/default-marker-catalog.js?v=20261115-hoforte-v1"></script>
 <script src="assets/js/pins/category-catalog.js?v=sonnenkueste-20261019"></script>
-<script src="assets/js/pins/pin-template-catalog.js?v=20261001-template-pins"></script>
+<script src="assets/js/pins/pin-template-catalog.js?v=20261210-innenplaene"></script>
 <script src="assets/js/pins/pin-table-presets.js?v=sonnenkueste-20261019"></script>
-<script src="assets/js/pins/pin-placeholder-images.js?v=20261128-known-pin-scenes"></script>
+<script src="assets/js/pins/pin-placeholder-images.js?v=20261210-ortsbilder"></script>
 <script src="assets/js/media/media-assets.registry.js?v=tal-der-milane-20261019"></script>
-<script src="assets/js/pins/pin-card-renderer.js?v=20261210-full-image"></script>
+<script src="assets/js/map/map-profiles.js?v=20261210-innenplaene"></script>
+<script src="assets/js/pins/pin-card-data.js?v=20261210-ortsbilder"></script>
+<script src="assets/js/pins/pin-card-renderer.js?v=20261210-ortsbilder"></script>
+<script src="assets/js/pins/pin-card-families.js?v=20261210-ortsfenster"></script>
 <script src="assets/js/map/map-display-settings.js?v=20261018a"></script>
 <script src="assets/js/pins/pin-presentation.js?v=20261022-symbols"></script>
 <script src="assets/js/map/map-raster-images.js?v=20261029-performance-v1"></script>
-<script src="assets/js/karto-app.js?v=20261205-responsive"></script>
+<script src="assets/js/karto-app.js?v=20261210-paragraphs"></script>
 <script src="assets/js/media/media-library.js?v=20261124-location-maps"></script>
 <script src="assets/js/lsb/lsb-groups.js"></script>
 <script src="assets/js/lsb/lsb-modals.js"></script>
@@ -897,14 +903,14 @@ if (window.KARTO_BOOT_STATUS === 'active') {
 <script src="assets/js/map/map-view.js?v=20261029-performance-v1"></script>
 <script src="assets/js/pins/marker-catalog.js"></script>
 <script src="assets/js/pins/categories.js?v=20261115-local-categories-v1"></script>
-<script src="assets/js/pins/pin-templates.js?v=20261001-template-pins"></script>
+<script src="assets/js/pins/pin-templates.js?v=20261210-innenplaene"></script>
 <script src="assets/js/pins/stamp-overwrite.js?v=20261001-placeholders"></script>
 <script src="assets/js/pins/pin-lettering.js?v=20260920a"></script>
-<script src="assets/js/pins/pin-renderer.js?v=20261210-markeranker"></script>
+<script src="assets/js/pins/pin-renderer.js?v=20261210-ortsbilder"></script>
 <script src="assets/js/pins/pin-visibility.js?v=20261001-map-search-view"></script>
-<script src="assets/js/pins/pin-detail-view.js?v=20261115-popover-preview-v1"></script>
+<script src="assets/js/pins/pin-detail-view.js?v=20261210-ortsfenster"></script>
 <script src="assets/js/pins/pin-editor-draft.js?v=20260901a"></script>
-<script src="assets/js/pins/pin-editor-preview.js?v=20261001-pin-performance"></script>
+<script src="assets/js/pins/pin-editor-preview.js?v=20261210-ortsfenster"></script>
 <script src="assets/js/pins/pin-editor.js?v=20261210-full-image"></script>
 <script src="assets/js/pins/pin-navigation.js?v=20261001-map-search-view"></script>
 <script src="assets/js/pins/pin-deep-link.js?v=20261020"></script>
@@ -941,8 +947,13 @@ if (window.KARTO_BOOT_STATUS === 'active') {
 </script>
 <script src="assets/js/core/karto-bootstrap.js"></script>
 <script type="module" src="modules/regions/region-editor.mjs?v=20261029-performance-v1"></script>
-<script type="module" src="modules/households/household-overlay.mjs?v=20261129-ysgellfor-personen"></script>
+<script defer src="/js/world-content/celtigerns-wacht-places.js?v=20261210-bannkreis-heraldik"></script>
+<script defer src="/Orte/orte.registry.js?v=20261210-ortsfenster"></script>
+<script defer src="/Kontinente/kontinente.registry.js?v=20261210-passorte"></script>
+<script type="module" src="assets/js/pins/pin-territory-context.js?v=20261210-bannkreis-heraldik"></script>
+<script type="module" src="modules/households/household-overlay.mjs?v=20261210-ortsfenster"></script>
 <script type="module" src="modules/people/people-overlay.mjs?v=20261129-ysgellfor-personenvorschau"></script>
 <script type="module" src="modules/territory-navigation/map-territory-navigation.mjs?v=20261024a"></script>
+<script type="module" src="modules/interior-navigation/map-floor-navigation.mjs?v=20261210-innenplaene"></script>
 </body>
 </html>

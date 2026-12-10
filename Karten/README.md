@@ -11,6 +11,8 @@ Der Zukunftsplan liegt in `ZUKUNFTSPLAN.md`.
 
 Infotabellen, Anzeigeoptionen und formbare Schriftzug-Pins sind in
 [PIN_EDITOR.md](docs/PIN_EDITOR.md) beschrieben.
+Maßstab, Marker und Infotabellen der verschiedenen Kartenebenen stehen in
+[KARTENEBENEN.md](docs/KARTENEBENEN.md).
 
 Bearbeitbare Regionsflächen und Grenzlinien liegen im gemeinsamen Werkzeug
 **Bearbeiten → Gebiete**. Bedienung und Datenmodell:
@@ -123,11 +125,37 @@ Unter `Medien → Bildausschnitt` lässt sich der obere, mittlere oder untere
 Bildbereich betonen. Die Auswahl wird mit dem Pin gespeichert. Auf dem Handy
 wechselt `Vorschau` zwischen Formular und Vorschau, ohne Eingaben zu verwerfen.
 
-Im Markierungslayer sind Punkte und eigene Markersymbole im Lesemodus zunächst
-unsichtbar, aber weiterhin anklickbar. Im Bearbeitungsmodus sind sie sichtbar.
-Unter `⚙ Ansicht` kann `Markierungspunkte auch in der Ansicht anzeigen` aktiviert
-werden. Diese persönliche Einstellung gilt pro Karte und Browser und verändert
-keinen Kartenentwurf. Geheime Pins bleiben im Lesemodus verborgen.
+Karten mit illustrierter Raster-Markerebene verwenden ihre vorhandenen
+interaktiven Trefferflächen. Unter `⚙ Ansicht` kann
+`Markierungspunkte auch in der Ansicht anzeigen` aktiviert werden. Diese
+persönliche Einstellung gilt pro Karte und Browser und verändert keinen
+Kartenentwurf. Geheime Pins bleiben im Lesemodus verborgen.
+
+## Markerebene aus einer Konzeptkarte
+
+Für neue und ausdrücklich zur Umstellung ausgewählte Karten übernimmt Codex
+die Markerebene. Die gelieferte saubere Ebene 1 ist die Normalkarte.
+Regionen und weitere gelieferte Ebenen bleiben eigenständig. Die annotierte
+Fassung dient als Positions- und Stilreferenz und bleibt als Quelle erhalten.
+Llysfaens Bannkreis dient als Referenz für diesen Ablauf.
+
+1. Grundkarte, Konzept und registrierten Kartenstand abgleichen. Abmessungen,
+   Gelände und markante Bauwerke für den Positionsabgleich prüfen. Gelieferte
+   Originale, aktive Fassungen und die Herkunft nachweisen.
+2. Jedes sichtbare Konzeptzeichen als eigenen bearbeitbaren Pin in der
+   zuständigen Kartendatei registrieren. Bestehende Pin-IDs, Namen und
+   Inhalte übernehmen, falls sie derselben Stelle zugeordnet sind. Den
+   passenden Typmarker aus dem Katalog verwenden. Fragezeichen erhalten das
+   runde Fragezeichen-Symbol und den Titel „Unbekannter POI“. Die
+   Positionsliste hält offene Ortszuordnungen fest.
+3. Den Hauptort mit einem größeren Zeichen kennzeichnen. Ortswappen oder
+   bestätigtes Motiv und eine Pergamentrolle mit dem Ortsnamen bilden eine
+   gemeinsame transparente Grafik. Vorhandene Orts- und Stadtkarten am Pin
+   verknüpfen.
+4. Die Karte für editierbare Symbole registrieren (`markerPresentation:
+   "symbols"`). Die Ebene **Markierungen** zeigt die Pins aus den Kartendaten
+   über der Normalkarte. Position, Maßstab, Suche, Detailansicht und
+   Umschalten im lokalen Browser auf Desktop und Mobil prüfen.
 
 ## Entwicklungsstand
 
