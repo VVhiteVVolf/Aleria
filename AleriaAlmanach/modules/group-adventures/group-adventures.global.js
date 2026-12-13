@@ -26,6 +26,15 @@ var AleriaGroupAdventures = (() => {
     upgradeEntry: () => upgradeEntry
   });
 
+  // modules/item-register/item-wallet.js
+  var WALLET_UNITS = Object.freeze([
+    { id: "gold", label: "Gold", minorValue: 1e5 },
+    { id: "silver", label: "Silber", minorValue: 1e4 },
+    { id: "copper", label: "Kupfer", minorValue: 100 },
+    { id: "pfennig", label: "Eisenpfennig", minorValue: 1 }
+  ].map(Object.freeze));
+  var maximum = BigInt(Number.MAX_SAFE_INTEGER);
+
   // modules/item-register/item-register-money.js
   var UNITS = Object.freeze({
     g: 1e3,
@@ -1136,7 +1145,7 @@ var AleriaGroupAdventures = (() => {
 
   // modules/character-development/development-psychological-traits.js
   var skill9 = (name, bonus) => ({ name, bonus });
-  var cap = (maximum) => ["intelligence", "wisdom"].map((attributeKey) => ({ attributeKey, maximum }));
+  var cap = (maximum2) => ["intelligence", "wisdom"].map((attributeKey) => ({ attributeKey, maximum: maximum2 }));
   var PSYCHOLOGICAL_TRAIT_DEFINITIONS = Object.freeze([
     [
       "psychopath",
