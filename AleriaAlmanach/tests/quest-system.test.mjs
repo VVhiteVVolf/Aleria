@@ -108,29 +108,63 @@ test('imported, undone and unlinked scene mechanics never become quest evidence 
   assert.deepEqual(projectQuestJournal(run, comments, { evidenceIds: ['import', 'undone'] }).activities.map(row => row.id), ['rest']);
 });
 
-test('a scene query error preserves the mounted tracker and later updates, and teardown ignores pending callbacks', async () => {
+async function mountedSceneTracker(t, { access, readCatalog } = {}) {
   const previous = globalThis.document;
-  const element = () => ({ children: [], markup: '', querySelector: () => null, addEventListener() {},
+  const element = () => ({ children: [], markup: '', querySelector: () => null, setAttribute() {},
+    addEventListener(name, handler) { this[name] = handler; },
     append(child) { this.children.push(child); },
     get innerHTML() { return this.markup + this.children.map(child => child.innerHTML).join(''); },
     set innerHTML(value) { this.markup = value; this.children = []; }
   });
   const root = Object.assign(element(), { isConnected: true, dataset: { moduleId: 'inn', threadId: 'scene' } });
   const scope = { querySelectorAll: () => [root] };
-  let next, error, stopped = 0;
+  const tracker = { root, stopped: 0, unmount: () => unmountQuestSceneTrackers(scope),
+    log: id => root.click({ target: { closest: () => ({ dataset: { questSceneLog: id } }) } }) };
   globalThis.document = { createElement: element };
-  try {
-    mountQuestSceneTrackers(scope, { client: async () => ({ context(_input, onNext, onError) { next = onNext; error = onError; return () => stopped++; } }), readCatalog: async () => ({}) });
-    await new Promise(resolve => setImmediate(resolve));
-    const run = { id: 'run', title: 'Erster Stand', party: [], links: { scenes: ['scene'] }, status: 'active' };
-    next({ runs: [run] }); assert.match(root.innerHTML, /Erster Stand/);
-    error(Error('Quelle unterbrochen'));
-    next({ runs: [{ ...run, title: 'Aktueller Stand' }] });
-    assert.match(root.innerHTML, /Aktueller Stand/); assert.match(root.innerHTML, /nicht verbunden/);
-    unmountQuestSceneTrackers(scope); assert.equal(stopped, 1);
-    const html = root.innerHTML;
-    next({ runs: [{ ...run, title: 'Zu spät' }] }); assert.equal(root.innerHTML, html);
-  } finally { unmountQuestSceneTrackers(scope); globalThis.document = previous; }
+  t.after(() => { tracker.unmount(); globalThis.document = previous; });
+  mountQuestSceneTrackers(scope, { readCatalog, client: async () => ({
+    access,
+    context(_input, next, error) { Object.assign(tracker, { next, error }); return () => tracker.stopped++; }
+  }) });
+  await new Promise(resolve => setImmediate(resolve));
+  return tracker;
+}
+test('a scene query error preserves the mounted tracker and later updates, and teardown ignores pending callbacks', async t => {
+  const tracker = await mountedSceneTracker(t, { readCatalog: async () => ({}) });
+  const { next, error, root } = tracker;
+  const run = { id: 'run', title: 'Erster Stand', party: [], links: { scenes: ['scene'] }, status: 'active' };
+  next({ runs: [run] }); assert.match(root.innerHTML, /Erster Stand/);
+  error(Error('Quelle unterbrochen'));
+  next({ runs: [{ ...run, title: 'Aktueller Stand' }] });
+  assert.match(root.innerHTML, /Aktueller Stand/); assert.match(root.innerHTML, /nicht verbunden/);
+  tracker.unmount(); assert.equal(tracker.stopped, 1);
+  const html = root.innerHTML;
+  next({ runs: [{ ...run, title: 'Zu spät' }] }); assert.equal(root.innerHTML, html);
+});
+test('scene links need no catalog or login and guest journeys never enter a character form', async t => {
+  let logins = 0, catalogReads = 0;
+  const tracker = await mountedSceneTracker(t, {
+    async access() { logins++; return { uid: 'actor' }; },
+    async readCatalog() { catalogReads++; throw Error('Katalog offline'); }
+  });
+  const regular = { id: 'run', title: 'Gruppe', links: { scenes: ['scene'] }, status: 'active',
+    party: [{ kind: 'character', name: 'Mara', recordId: 'one' }] };
+  const guest = { ...regular, id: 'guest:one', guest: true, title: 'Reise', party: [{ kind: 'guest', name: 'Virtuell', recordId: 'one' }] };
+  tracker.next({ runs: [regular, guest] });
+  const { root } = tracker;
+  assert.match(root.innerHTML, /run=guest%3Aone/);
+  assert.match(root.innerHTML, /Gastreise/);
+  assert.match(root.innerHTML, /data-quest-scene-log="run"/);
+  assert.doesNotMatch(root.innerHTML, /data-quest-scene-log="guest:one"|Virtuell/);
+  await tracker.log(guest.id);
+  assert.equal(logins, 0);
+  assert.equal(catalogReads, 0);
+  await tracker.log(regular.id);
+  assert.equal(logins, 1);
+  assert.equal(catalogReads, 1);
+  assert.equal(root.children.at(-1).textContent, 'Katalog offline');
+  assert.match(root.innerHTML, /run=guest%3Aone/);
+  assert.match(root.innerHTML, /run=run/);
 });
 test('a missing run subscription cannot be hidden by a successful board or module update', async () => {
   const store=createQuestStore({quests:[],boards:[],maps:[],modules:[],scenes:[]});let next,error;

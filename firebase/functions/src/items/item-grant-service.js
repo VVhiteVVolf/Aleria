@@ -1,6 +1,7 @@
 import { HttpsError } from 'firebase-functions/v2/https';
 import { createGrantedItem } from '../generated/item-register/item-register-model.js';
-import { moneyState, moneyTotal, toMinor, formatMoney } from '../generated/item-register/item-register-money.js';
+import { moneyStateFromMinor, toMinor, formatMoney } from '../generated/item-register/item-register-money.js';
+import { walletMinor } from '../generated/item-register/item-wallet.js';
 import { attachInventoryEquipment } from '../generated/character-equipment/character-equipment-registration.js';
 import { synchronizeEquipmentFromInventory } from '../generated/character-equipment/character-equipment-sync.js';
 import { itemDefinitionKey, assertItemQuantity } from '../generated/item-definitions/item-definition-model.js';
@@ -39,9 +40,9 @@ export async function prepareItemGrant(database, transaction, record, grants, { 
     attachInventoryEquipment(combatProfile, item, { definition });
     unique.push({ definition, instanceId, quantity, holder: { kind: recordKind, recordId: record.id, itemId: item.id } });
   }
-  const amount = toMinor(copper), wallet = toMinor(moneyTotal(inventory.moneyState || inventory.money));
+  const amount = toMinor(copper), wallet = walletMinor(inventory.moneyState || inventory.money);
   if (!Number.isSafeInteger(wallet + amount)) throw new HttpsError('invalid-argument', 'Der Geldbetrag ist zu groß.');
-  if (amount) { inventory.moneyState = moneyState((wallet + amount) / 100); inventory.money = formatMoney(inventory.moneyState); }
+  if (amount) { inventory.moneyState = moneyStateFromMinor(wallet + amount); inventory.money = formatMoney(inventory.moneyState); }
   const claim = await prepareUniqueItemClaims(database, transaction, unique, { actorUid, now });
   const synced = synchronizeEquipmentFromInventory({ inventory, combatProfile, definitions });
   return { ...selectiveItemInventoryUpdate(record, synced, granted.map(item => item.id)), granted,

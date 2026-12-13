@@ -1,5 +1,5 @@
 import { getConditionClockContributors, normalizeRuntimeCondition } from './combat-condition-duration.js';
-import { applyCombatDamage, normalizeCombatHitPointState } from './combat-state-model.js';
+import { applyCombatDamage, normalizeCombatHitPointState } from './combat-hit-point-state.js';
 import { resolveDamageResponse } from './combat-effect-model.js';
 import { getRegenerationTrait } from './combat-creature-traits.js';
 import { getPeriodicConditionDamage } from '../combat-status/combat-condition-rules.js';

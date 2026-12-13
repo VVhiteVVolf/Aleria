@@ -1,3 +1,5 @@
+import { noticeQuestHref, questPublication } from '../links/notice-quest-links-model.mjs';
+
 (function () {
   'use strict';
   let activeId = '';
@@ -36,13 +38,13 @@
     document.getElementById('scroll-actions').innerHTML = rt().isEditMode()
       ? `<button class="s-btn s-edit" type="button" data-action="zettel-open-edit" data-zettel-id="${esc(activeId)}">Bearbeiten</button>${!archiveEntryId ? `<button class="s-btn" type="button" data-action="archive-publication" data-notice-id="${esc(activeId)}">Abhaken &amp; zusammenknüllen</button>` : ''}<button class="s-btn s-cancel" type="button" data-action="close-scroll">Schließen</button>`
       : '<button class="s-btn s-cancel" type="button" data-action="close-scroll">Schließen</button>';
-    if (!notice.secret && notice.typ !== 'gedenken') {
-      const publicationId = notice.noticeGroupId || notice.id;
-      const config = window.TAFEL_CONFIG;
-      const sourceBoard = config.storage?.authoredNoticeSources?.find(source => source.publicationIds.includes(publicationId));
+    const questHref = noticeQuestHref(window.TAFEL_CONFIG, notice, items);
+    if (questHref) {
       const questLink = document.createElement('a'); questLink.className = 's-btn';
-      questLink.textContent = 'Quest & Abenteuer ↗'; questLink.target = '_blank'; questLink.rel = 'noopener';
-      questLink.href = `/AleriaAlmanach/quests.html?board=${encodeURIComponent(sourceBoard?.boardId || config.boardId)}&notice=${encodeURIComponent(publicationId)}`;
+      const sharedId = notice.noticeGroupId && questPublication(notice.noticeGroupId, rt().state().zettel).sharedId;
+      questLink.textContent = sharedId ? 'Geteilte Kennung · ursprünglichen Auftrag öffnen ↗' : 'Quest & Abenteuer ↗';
+      questLink.target = '_blank'; questLink.rel = 'noopener';
+      questLink.href = questHref;
       document.getElementById('scroll-actions').append(questLink);
     }
     const card = document.getElementById('scroll-card');

@@ -90,7 +90,10 @@ test('Zustandsübersicht dedupliziert Figuren und zeigt Quelle, Uhr, Wirkungsber
   assert.deepEqual(getCommentConditionActorIds({ selectedCharacterId: record.id, segments: [{}, { actorId: record.id }, { sceneActorId: 'wolf' }] }), [record.id, 'wolf']);
   const profile = actor([effect('advantage', { source: '<script>Quelle</script>' }), effect('disadvantage', { durationKind: 'scene-comments', durationAmount: 3 })]);
   const html = renderCommentActorConditions(profile, { actorId: record.id, threadId: 'scene' });
-  for (const value of ['2 eigene Beiträge', '3 Szenenbeiträge', 'Vorteil: Angriffe', 'Nachteil: Fertigkeitsproben', '&lt;script&gt;Quelle']) assert.ok(html.includes(value), value);
+  for (const value of ['2 eigene Beiträge', '3 Szenenbeiträge', '&lt;script&gt;Quelle',
+    'Angriff: Vorteil · Fertigkeitsproben: Vorteil', 'Angriff: Nachteil · Fertigkeitsproben: Nachteil']) {
+    assert.ok(html.includes(value), value);
+  }
   assert.ok(!html.includes('<script>'));
   assert.ok(!renderCommentActorConditions(profile, { canManage: false }).includes('data-action='));
 });

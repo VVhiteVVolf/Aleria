@@ -71,12 +71,14 @@ const COMMENT_FIREBASE_READY_TIMEOUT_MS = 4500;
 const COMMENT_LOCAL_STORE_KEY = 'aleria-local-comments-v1';
 const COMMENT_LOCAL_TURN_STORE_KEY = 'aleria-local-comment-turns-v1';
 
-function readLocalCommentStore() {
+function readLocalCommentStore(strict = false) {
   try {
     const raw = localStorage.getItem(COMMENT_LOCAL_STORE_KEY);
     const parsed = raw ? JSON.parse(raw) : {};
-    return parsed && typeof parsed === 'object' ? parsed : {};
+    if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) return parsed;
+    throw new Error('Lokale Kommentardaten sind ungültig.');
   } catch (error) {
+    if (strict) throw error;
     console.warn('local comment store read failed:', error);
     return {};
   }
@@ -86,12 +88,14 @@ function writeLocalCommentStore(store) {
   localStorage.setItem(COMMENT_LOCAL_STORE_KEY, JSON.stringify(store || {}));
 }
 
-function readLocalCommentTurnStore() {
+function readLocalCommentTurnStore(strict = false) {
   try {
     const raw = localStorage.getItem(COMMENT_LOCAL_TURN_STORE_KEY);
     const parsed = raw ? JSON.parse(raw) : {};
-    return parsed && typeof parsed === 'object' ? parsed : {};
+    if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) return parsed;
+    throw new Error('Lokale Redestab-Daten sind ungültig.');
   } catch (error) {
+    if (strict) throw error;
     console.warn('local comment turn store read failed:', error);
     return {};
   }
@@ -182,6 +186,31 @@ function makeLocalSceneTransitionComment(entryId, text, deleteCode, metadata, no
 function getLocalCommentBackend() {
   return {
     _localFallback: true,
+    async importMissingCommentRecords(kind, records) {
+      if (!['comments', 'commentTurns'].includes(kind)) throw new Error('Unbekannte Kommentarart.');
+      const turns = kind === 'commentTurns';
+      const store = turns ? readLocalCommentTurnStore(true) : readLocalCommentStore(true);
+      // Firestore document IDs are unique across threads. Preserve the same
+      // invariant when importing a package offline.
+      const ids = new Set(turns ? Object.keys(store) : Object.values(store).flat().map(item => item.id));
+      let imported = 0;
+      for (const record of records) {
+        if (ids.has(record.id)) continue;
+        if (turns) {
+          store[record.id] = { ...record, localOnly: true };
+        } else {
+          const list = store[record.entryId] ||= [];
+          list.push({ ...normalizeCommentModuleInsertForStorage(record), localOnly: true });
+        }
+        ids.add(record.id);
+        imported++;
+      }
+      if (imported) {
+        if (turns) writeLocalCommentTurnStore(store);
+        else writeLocalCommentStore(store);
+      }
+      return { imported, skipped: records.length - imported };
+    },
     async loadComments(entryId) {
       const store = readLocalCommentStore();
       return sortCommentsByTimeline(store[String(entryId || '')] || []);

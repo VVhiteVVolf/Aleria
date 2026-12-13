@@ -61,6 +61,20 @@ const AleriaArchiveRegisterSplit = (() => {
     return storedSections.get(section) || section;
   }
 
+  // Keep the original placeholder in storage and in the editor, including
+  // its legacy links. Only exclude the untouched shell from reader listings.
+  function readerSections(sections) {
+    return projectSections(sections).map(section => {
+      const entries = section.entries || [];
+      const visible = entries.filter(entry => !(entry?.id === 'ph-platzhalter'
+        && entry.title === '[PLATZHALTER]' && !entry.pages?.length));
+      if (entries.length === visible.length) return section;
+      const display = { ...section, entries: visible };
+      storedSections.set(display, getStoredSection(section));
+      return display;
+    });
+  }
+
   function projectSections(sections) {
     const registers = new Map([[playTab, []], [peoplesTab, []]]);
     const first = sections.findIndex(section => isLegacyTab(section.tab || section.key));
@@ -110,6 +124,6 @@ const AleriaArchiveRegisterSplit = (() => {
 
   return Object.freeze({
     isLegacyTab, isDisplayTab, getDisplayTab, getGeographyTab, getStoredTab,
-    getDisplayLocation, getStoredSection, projectSections, resolvePath
+    getDisplayLocation, getStoredSection, projectSections, readerSections, resolvePath
   });
 })();

@@ -171,8 +171,7 @@ function parseCharacterInventoryMoneyText(text = '') {
 function sanitizeCharacterInventoryMoney(value = {}) {
   if (typeof value === 'string') return parseCharacterInventoryMoneyText(value);
   if (!value || typeof value !== 'object') return splitCharacterInventoryCopper(0);
-  const total = value.totalCopper != null ? Number(value.totalCopper) : getCharacterInventoryMoneyTotal(value);
-  return splitCharacterInventoryCopper(total);
+  return splitCharacterInventoryCopper(getCharacterInventoryMoneyTotal(value));
 }
 
 function formatCharacterInventoryMoney(value = {}) {

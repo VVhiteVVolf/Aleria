@@ -10,7 +10,9 @@ Der aktive Almanach verwendet Firestore `(default)` für Kommentare, Szenenzüge
 | Veröffentlichte Stammbäume | `Stammbäume/assets/data/published-families` in GitHub | Registry, Familienakten und vorhandene Revisionsbackups; lokale Entwürfe erst nach Veröffentlichung enthalten |
 | Veröffentlichte Karten | jeweilige `Karten/.../data.json` in GitHub | Git-Verlauf; lokale Browserentwürfe erst nach Veröffentlichung enthalten |
 | Kommentare, Szenenzüge, Charaktere und Live-Ressourcen | Firebase `(default)` | private Vollsicherung; Szenenbackups enthalten nur das betreffende Modul und seine Kommentare/Züge |
-| Online-Moduländerungen | Firebase `module_store_entries` und Manifest | private Vollsicherung; betreffendes Modul auch im Szenenbackup |
+| Online-Moduländerungen | Firestore `module_store_entries` und Manifest in `char_tabs/config` | private Vollsicherung, betreffendes Modul auch im Szenenbackup |
+| Gemeinsames Questjournal | Firestore `quests`, `quest_runs` und `quest_events` | private Vollsicherung und `questBackup` einschließlich Belohnungsbelegen und Gruppenkonten |
+| Lokale Gastreisen | IndexedDB `aleria-quest-journal` im jeweiligen Browserprofil | außerhalb der Firebase-Sicherungen |
 | Nutzer, Provider und Rollen | Firebase Authentication | privater Nutzerexport; niemals in das öffentliche GitHub-Backup aufnehmen |
 | Bilder bei externen Anbietern | jeweiliger Anbieter | weder Git noch Szenenexport sichern automatisch die Bilddateien |
 
@@ -25,7 +27,7 @@ Der Schlüssel ist an das aktuelle Windows-Benutzerprofil gebunden. Eine Kopie a
 
 Eine sichere Firestore-Probe erfolgt mit `FIRESTORE_EMULATOR_HOST=127.0.0.1:PORT` und `verify-project-backup.mjs DATEI --emulator`. Das Prüfwerkzeug akzeptiert ausschließlich lokale Emulatoradressen und schreibt in `demo-aleria-restore-check`. Eine produktive Wiederherstellung erfordert einen eigenen, geprüften Migrationsablauf; das Prüfwerkzeug ist dafür absichtlich nicht verwendbar.
 
-`backup-scene-from-project.mjs DATEI MODUL-ID` prüft einen Szenenexport aus einer solchen Vollsicherung mit dem tatsächlichen Browserimporter. Erst `--apply` legt die vier öffentlichen Dateien auf GitHub an. Dieser Vorgang beendet keine Sitzung und verändert keine Online-Daten. Automatische Sitzungsabschlüsse verwenden weiterhin `endSceneSession` und `writeSceneBackupToGitHub`. Jeder Kommentar steht einmal im Export; Thread-Zuordnung, historische Kommentare und vollständige Mechanikdaten bleiben erhalten.
+`backup-scene-from-project.mjs DATEI MODUL-ID` prüft einen Szenenexport aus einer solchen Vollsicherung mit dem tatsächlichen Browserimporter. Erst `--apply` legt die vier öffentlichen Dateien auf GitHub an. Dieser Vorgang lässt die Sitzung und die Firestore-Dokumente unverändert. Automatische Sitzungsabschlüsse verwenden weiterhin `endSceneSession` und `writeSceneBackupToGitHub`. Jeder Kommentar steht einmal im Export; Thread-Zuordnung, historische Kommentare und vollständige Mechanikdaten bleiben erhalten.
 
 ## Kommentaraktivität und Lesekosten
 
@@ -33,9 +35,11 @@ Eine sichere Firestore-Probe erfolgt mit `FIRESTORE_EMULATOR_HOST=127.0.0.1:PORT
 
 Der Index liest bei einer Kommentaränderung den betroffenen Thread mit projizierten Feldern erneut. Das kostet weiterhin einen Read je Thread-Kommentar, spart aber die wiederholten Komplettabfragen bei Seitenaufrufen. Ein Zeitstempelvergleich verhindert, dass ein verspätetes Ereignis eine neuere Übersicht überschreibt. Die Initialisierung erfolgt erst nach dem Trigger-Deployment mit `node firebase/scripts/operations/backfill-comment-activity.mjs --apply`; sie schreibt ausschließlich die abgeleiteten Dokumente und den Bereitschaftsmarker.
 
+Die produktive Initialisierung am 12. Oktober 2026 umfasst 28 Thread-Zusammenfassungen mit zusammen 3.542 Kommentaren. Die erste Übersichtsabfrage liest 29 Dokumente einschließlich Bereitschaftsmarker statt 3.542 vollständiger Kommentardokumente. Das ist keine gemessene Gesamtreduktion aller Firestore-Kosten. Der Vergleich der Sicherungen vor und nach der Initialisierung hat alle 4.005 ursprünglichen Firestore-Dokumente mit unveränderten Feldern bestätigt.
+
 ## Anmeldung und Veröffentlichungsrechte
 
-Die produktive Initialisierung am 12. Oktober 2026 umfasst 28 Thread-Zusammenfassungen mit zusammen 3.542 Kommentaren. Die erste Übersichtsabfrage liest 29 Dokumente einschließlich Bereitschaftsmarker statt 3.542 vollständiger Kommentardokumente. Das ist keine gemessene Gesamtreduktion aller Firestore-Kosten. Der Vergleich der Sicherungen vor und nach der Initialisierung hat alle 4.005 ursprünglichen Firestore-Dokumente mit unveränderten Feldern bestätigt.
+Im eigenständigen Questbuch lassen sich öffentliche Aufträge ohne Anmeldung öffnen und lokal spielen. Erst beim Start einer Gastreise im gemeinsamen Journal fordert das Questbuch bei fehlender Sitzung einen anonymen Firebase-Zugang an. Eine vorhandene Anmeldung bleibt erhalten. `commitQuest` speichert die Gastreise ohne Figuren, Gruppenkonto oder Belohnungsbuchungen. Die Einträge im gemeinsamen Journal sind öffentlich lesbar.
 
 Die E-Mail/Passwort-Anmeldung im Almanach ist optional. „Gildenpass anlegen“ verknüpft den anonymen Nutzer mit Zugangsdaten und erhält UID und vorhandene Custom Claims. „Anmelden“ wechselt zum gewählten Konto; es führt keine Nutzer zusammen und vergibt keine Rolle. Nach dem Abmelden wird für das Kommentieren ein neuer anonymer Zugang hergestellt. Passwörter werden nur an Firebase Auth übergeben und nicht selbst gespeichert. `browserLocalPersistence` erhält das Konto über einen Browserneustart hinweg; Abmelden, Löschen der Browserdaten und private Browserfenster begrenzen diese Speicherung.
 
@@ -65,7 +69,7 @@ App Check wird nicht ohne Site-Key und beobachtete gültige Zugriffe erzwungen. 
 
 `configure-cost-alerts.mjs --apply` verwaltet nur das Aleria-Budget mit 10 EUR pro Kalendermonat, ohne Verrechnung von Testguthaben. Warnschwellen: 20, 50, 80 und 100 Prozent sowie 100 Prozent prognostizierter Kosten. Bestehende andere Budgets werden erhalten. Budgetwarnungen sind kein Ausgabenlimit und stoppen keine Dienste. Das Konto wird dadurch nicht auf einen bezahlten Tarif umgestellt.
 
-Das im Konto angezeigte Google-Testguthaben endet am 3. November 2026. Für dauerhaften Betrieb muss der Kontoinhaber vor Ablauf den gewünschten Abrechnungsstatus prüfen. Firestore hat auf Blaze kein projektspezifisches hartes Kostenlimit. Die Warnung gilt nur für Aleria; ein weiteres Projekt im selben Abrechnungskonto ist davon getrennt.
+Beim Audit war für das Google-Testguthaben der 3. November 2026 als Ablaufdatum angegeben. Den aktuellen Abrechnungsstatus kann der Kontoinhaber im Abrechnungskonto prüfen. Firestore hat auf Blaze kein projektspezifisches hartes Kostenlimit. Die Warnung gilt nur für Aleria; ein weiteres Projekt im selben Abrechnungskonto ist davon getrennt.
 
 Netlify wird separat abgerechnet. Beim Audit war automatisches Nachkaufen ausgeschaltet. 97 erfolgreiche Produktionsdeployments im laufenden Abrechnungszeitraum entsprechen nach dem aktuellen Tarif rechnerisch 1.455 Deploy-Credits; dies ist keine Rechnung und kein verifizierter Kontostand. Produktive Veröffentlichungen bündeln. Reine Archiv- und Backup-Commits tragen `[skip ci]`, damit sie keinen Website-Deploy auslösen. Der tatsächliche verbleibende Creditstand muss im Netlify-Abrechnungsbereich geprüft werden.
 
@@ -120,25 +124,27 @@ Das bisherige Werkstatt-Passwort `7777` öffnet nur die lokale UI. Firebase-Rech
 
 ## Lokale Prüfung
 
-```powershell
-cd firebase
-npm install
-
-cd functions
-npm install
-npm test
-```
-
-Rules werden getrennt gegen die Emulatoren geprüft:
+Die Befehle laufen vom Repository-Stamm aus. Das Functions-Paket verwendet Node.js 22. `npm test` startet zuerst `sync:mechanics`. Dieser Schritt liest die öffentlichen Handelsquellen aus Git `HEAD`, erstellt den Handelskatalog neu und ersetzt `firebase/functions/src/generated` aus den aktuellen Almanach-Modulen. Auch der Predeploy der Functions führt diesen Test aus. Für eine Veröffentlichung deshalb die geprüfte öffentliche Git-Arbeitskopie verwenden.
 
 ```powershell
-npx firebase-tools emulators:exec --project aleria-family-rules-test --only firestore "node --test firebase/tests/firestore-rules.test.mjs"
-npx firebase-tools emulators:exec --project aleria-family-storage-rules-test --only storage "node --test firebase/tests/storage-rules.test.mjs"
+npm --prefix firebase ci
+npm --prefix firebase/functions ci
+npm --prefix firebase/functions test
 ```
 
-## Ersteinrichtung Produktion
+Die Regeltests laufen getrennt gegen die Emulatoren. Der erste Befehl prüft die aktive Standarddatenbank, die beiden weiteren prüfen die ältere Familienarchitektur.
 
-Die folgenden Schritte benötigen ein autorisiertes Firebase-Konto mit passenden IAM-Rechten und eine bewusst gewählte Firestore-Region:
+```powershell
+npm --prefix firebase run test:rules
+.\firebase\node_modules\.bin\firebase.cmd emulators:exec --project aleria-family-rules-test --only firestore "node --test firebase/tests/firestore-rules.test.mjs"
+.\firebase\node_modules\.bin\firebase.cmd emulators:exec --project aleria-family-storage-rules-test --only storage "node --test firebase/tests/storage-rules.test.mjs"
+```
+
+## Ersteinrichtung der älteren Familienarchitektur
+
+Der aktive Almanach nutzt die Functions-Codebasis `family-trees` mit der Standarddatenbank `(default)`. Der Codebasisname bezeichnet im CLI-Filter die Functions-Gruppe, etwa `functions:family-trees:commitQuest`. Die folgenden Schritte betreffen nur eine gesondert freigegebene Einrichtung der älteren Familienarchitektur. Der aufgeführte Gesamtdeploy würde auch die aktive Standarddatenbank und alle Functions betreffen.
+
+Die Ersteinrichtung benötigt ein autorisiertes Firebase-Konto mit passenden IAM-Rechten und eine bewusst gewählte Firestore-Region.
 
 ```powershell
 npx firebase-tools login
@@ -147,14 +153,9 @@ npx firebase-tools firestore:databases:create family-trees --project aleriaproje
 npx firebase-tools deploy --project aleriaprojekt --only firestore,storage,functions
 ```
 
-Danach E-Mail/Passwort in Firebase Authentication aktivieren, mindestens ein Benutzerkonto anlegen und den Erstimport mit dessen UID ausführen:
+Für die Vorschau des Erstimports ist `node firebase/scripts/seed-family-workspaces.mjs` vorgesehen. Das Skript benötigt ein von `firebase/scripts` aus auflösbares `firebase-admin`. Die Installation in `firebase/functions` allein genügt dafür nicht. In `firebase/package.json` sind keine Seed-Befehle hinterlegt.
 
-```powershell
-cd firebase
-npm run seed:families -- --owner-uid=FIREBASE_UID
-```
-
-Ohne `--owner-uid` erzeugt die Migration bewusst keine Browser-Mitgliedschaft. Vor einem Produktionsimport zuerst den Dry-Run `npm run seed:families:dry` prüfen.
+Erst `--commit` schreibt in die benannte Datenbank. Die zusätzliche Option `--owner-uid=FIREBASE_UID` ordnet einem vorhandenen Firebase-Konto eine Mitgliedschaft zu. Ohne diese Option legt die Migration keine Browser-Mitgliedschaft an.
 
 ## Noch notwendige Konsolenentscheidungen
 

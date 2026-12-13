@@ -47,12 +47,57 @@ export function normalizeQuestRewards(input = []) {
     throw Error('Unbekannte Belohnungsart.');
   });
 }
+function normalizeQuestObjectives(input, reserved = []) {
+  const rows = (Array.isArray(input) ? input : []).map(row => ({
+    title: text(row.title, 300), id: row.id ? questId(row.id) : ''
+  })).filter(row => row.title);
+  if (rows.length > 30) throw Error('Eine Quest kann höchstens 30 Ziele enthalten.');
+  const used = new Set();
+  for (const { id } of rows) {
+    if (!id) continue;
+    if (used.has(id)) throw Error('Jedes Questziel benötigt eine eigene Kennung.');
+    used.add(id);
+  }
+  for (const id of reserved) used.add(id);
+  let next = 1;
+  for (const row of rows) {
+    if (row.id) continue;
+    while (used.has(`goal-${next}`)) next++;
+    row.id = `goal-${next++}`;
+  }
+  return rows;
+}
+
+// The editor accepts one title per line. Match each previous occurrence only
+// once, then retain unmatched IDs for renames when no lines were added/removed.
+export function editQuestObjectives(lines, previous = []) {
+  const titles = lines.split('\n').map(line => text(line, 300)).filter(Boolean);
+  const remaining = [...previous];
+  const rows = titles.map(title => {
+    const index = remaining.findIndex(row => row.title === title);
+    return { title, id: index < 0 ? '' : remaining.splice(index, 1)[0].id };
+  });
+  if (titles.length === previous.length) {
+    for (const row of rows) if (!row.id) row.id = remaining.shift()?.id;
+  }
+  return normalizeQuestObjectives(rows, previous.map(row => row.id));
+}
+
+export function hasQuestPayout(plan) {
+  return Array.isArray(plan) && plan.some(allocation => allocation.rewards?.length > 0);
+}
+
+export function hasEmptyQuestReceipt(run) {
+  return run.rewardReceipt?.runId === run.id && Array.isArray(run.rewardReceipt.allocations)
+    && run.rewardReceipt.allocations.length === 0;
+}
+
 export function normalizeQuest(input = {}) {
   const title = text(input.title, 180);
   if (!title) throw Error('Der Auftrag braucht einen Titel.');
   return { schemaVersion: QUEST_SCHEMA, id: questId(input.id), title, summary: text(input.summary, 6000), patron: text(input.patron, 180),
     links: normalizeQuestLinks(input.links), rewards: normalizeQuestRewards(input.rewards),
-    objectives: (Array.isArray(input.objectives) ? input.objectives : []).slice(0, 30).map((row, index) => ({ id: questId(row.id || `goal-${index + 1}`), title: text(row.title, 300) })).filter(row => row.title),
+    objectives: normalizeQuestObjectives(input.objectives),
     ...(input.dossier ? { dossier: normalizeQuestDossier(input.dossier) } : {}),
     revision: Number.isSafeInteger(input.revision) ? input.revision : 0 };
 }
@@ -67,10 +112,22 @@ export function normalizeQuestParty(input = []) {
     seen.add(key); return member;
   });
 }
+function matchesQuestNotice(quest, board, notice) {
+  const links = quest.links || {};
+  if (links.notices?.some(row => row.noticeId === notice && (!board || row.boardId === board))) return true;
+  // A publication can have several sheets and no sheet named after the group.
+  // Keep the reverse link pointing at an actual sheet the board can open.
+  const sourceId = quest.questId || quest.id;
+  return (links.boards || []).some(id => (!board || id === board) && (
+    sourceId === `notice:${id}:${notice}` ||
+    (sourceId?.startsWith(`notice:${id}:`) && quest.boardAvailability?.notices?.some(sheet => sheet.id === notice))
+  ));
+}
+
 export function questMatches(quest, search = '', context = {}) {
   const links = quest.links || {};
-  if (context.board && !links.boards?.includes(context.board)) return false;
-  if (context.notice && !links.notices?.some(row => row.noticeId === context.notice)) return false;
+  if (context.board && !links.boards?.includes(context.board) && !links.notices?.some(row => row.boardId === context.board)) return false;
+  if (context.notice && !matchesQuestNotice(quest, context.board, context.notice)) return false;
   if (context.map && !links.maps?.includes(context.map)) return false;
   if (context.module && !links.modules?.includes(context.module) && !links.scenes?.some(id => id.split('::')[0] === context.module)) return false;
   return [quest.title, quest.summary, quest.patron, quest.groupName, ...(quest.party || []).map(row => row.name)].join(' ').toLocaleLowerCase('de').includes(search.toLocaleLowerCase('de').trim());

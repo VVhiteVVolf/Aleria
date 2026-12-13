@@ -28,9 +28,6 @@ async function submitShowcaseItem() {
     return;
   }
 
-  errEl.style.display = 'none';
-  btn.disabled = true;
-  btn.textContent = 'Wird gespeichert...';
   const metadata = {
     commentMode: 'showcase',
     commentKind: 'narrator',
@@ -43,33 +40,10 @@ async function submitShowcaseItem() {
     schemaVersion: 3
   };
 
-  let backend = null;
-  try {
-    backend = await getCommentBackend({ timeoutMs: 1200 });
-    await backend.addComment(threadId, 'Erzähler', '', null, text, COMMENT_DELETE_CODE, true, metadata);
-    closeShowcaseForm();
-    await loadCommentsIntoPage(threadId, true, _showcaseInsertAfterId ? {} : { page: 'last' });
-    if (typeof refreshCurrentModuleCommenterHighlights === 'function') refreshCurrentModuleCommenterHighlights();
-    loadSidebarFeed();
-  } catch (error) {
-    if (backend && !backend._localFallback) {
-      try {
-        const localBackend = getLocalCommentBackend();
-        await localBackend.addComment(threadId, 'Erzähler', '', null, text, COMMENT_DELETE_CODE, true, metadata);
-        showCommentFallbackNotice();
-        closeShowcaseForm();
-        await loadCommentsIntoPage(threadId, true, _showcaseInsertAfterId ? {} : { page: 'last' });
-        return;
-      } catch (localError) {
-        console.warn('local showcase fallback save failed:', localError);
-      }
-    }
-    const message = getFriendlyErrorMessage(error, 'Vorstellung konnte nicht gespeichert werden.');
-    errEl.textContent = message;
-    errEl.style.display = 'block';
-    if (typeof showAppStatus === 'function') showAppStatus(message, 'error');
-    btn.disabled = false;
-    btn.textContent = 'Vorstellen';
-  }
+  return submitNarratorContribution({
+    threadId, text, metadata, insertAfterId: _showcaseInsertAfterId, btn, errEl,
+    onSaved: closeShowcaseForm,
+    failureMessage: 'Vorstellung konnte nicht gespeichert werden.', retryLabel: 'Vorstellen'
+  });
 }
 

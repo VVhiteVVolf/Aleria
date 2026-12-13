@@ -2,7 +2,7 @@
 
 Diese Tests führen die produktiven Callable-Handler mit echter Firestore-Speicherung aus. Die Würfelbelege kommen aus dem Frontend-Kampfsystem; die Handler berechnen sie mit den Servermodulen erneut. Profile sind Kopien der vorhandenen Charakterbogen-, Inventar- und Kreaturendaten. Firebase-Login und produktive Sicherheitsregeln werden hier nicht getestet: Die Testaufrufe erhalten explizite lokale Spieleridentitäten.
 
-Benötigt wird ein separater Firestore-Emulator auf **127.0.0.1:8180**, mit dem Projekt **demo-aleria-combat-checkup**. Die Tests leeren ausschließlich diese feste Demo-Datenbank vor jedem Test. Sie lehnen den Start ohne die passende lokale Emulatoradresse ab.
+Die Kampftests verwenden einen separaten Firestore-Emulator für **demo-aleria-combat-checkup**, standardmäßig auf **127.0.0.1:8180**. Die gemeinsame Testumgebung akzeptiert über `ALERIA_COMBAT_TEST_PORT` auch einen anderen lokalen Port von 1024 bis 65535. `FIRESTORE_EMULATOR_HOST` muss exakt zu `127.0.0.1` und dem gewählten Port passen. Beim Zurücksetzen der Szene leeren die Tests ausschließlich diese feste Demo-Datenbank.
 
 Den bereits installierten Emulator beispielsweise in einem eigenen Terminal starten:
 
@@ -11,7 +11,9 @@ $combatEmulatorJar = Join-Path $env:USERPROFILE '.cache/firebase/emulators/cloud
 java -jar $combatEmulatorJar --host 127.0.0.1 --port 8180 --project_id demo-aleria-combat-checkup --single_project_mode true
 ```
 
-Beispiel in PowerShell, aus `firebase/functions`, bei bereits laufendem Emulator:
+Die folgenden npm-Befehle führen zuerst `sync:mechanics` aus. Dabei wird der Handelskatalog aus den öffentlichen Quellen von Git `HEAD` erstellt und `src/generated` aus den aktuellen Almanach-Modulen ersetzt. Ein lokaler Testlauf kann deshalb auch Dateien in der Arbeitskopie ändern.
+
+Die Beispiele laufen in PowerShell aus `firebase/functions` bei bereits laufendem Emulator auf dem Standardport.
 
 ```powershell
 $env:FIRESTORE_EMULATOR_HOST = '127.0.0.1:8180'

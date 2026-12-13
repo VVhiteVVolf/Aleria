@@ -134,16 +134,14 @@ function getAllSections() {
   const includedEntryIds = new Set();
   const builtins = sourceSections
     .filter(section => section && Array.isArray(section.entries))
-    .map(section => ({
+    .map(({ entries, ...section }) => ({
       ...deepClone(section),
-      entries: (section.entries || []).map(entry => {
+      entries: entries.map(entry => {
         if (!entry?.id) return deepClone(entry);
         if (includedEntryIds.has(entry.id)) return null;
         includedEntryIds.add(entry.id);
         if (isModuleEntryHidden(entry.id)) return null;
-        const nextEntry = _entryOverrides[entry.id]
-          ? deepClone({ ..._entryOverrides[entry.id], id: entry.id })
-          : deepClone(entry);
+        const nextEntry = deepClone(resolveModuleRecord(entry.id, { section, entry }).entry);
         const assignedNodeId = _moduleNodeAssignments[entry.id];
         const movedSection = assignedNodeId && findModuleSectionNodeById(assignedNodeId)
           ? getModuleSectionFromNode(findModuleSectionNodeById(assignedNodeId), [])
@@ -170,7 +168,7 @@ function getAllSections() {
     const signature = makeSectionSignature(customSection);
     const target = merged.find(existing => makeSectionSignature(existing) === signature);
     if (target) {
-      target.entries.push(...customSection.entries.map(entry => deepClone(entry)));
+      target.entries.push(...customSection.entries);
     } else {
       merged.push(customSection);
     }
@@ -184,7 +182,7 @@ function getAllSections() {
       merged.push(target);
     }
     target.entries = (target.entries || []).filter(entry => entry?.id !== item.entry.id);
-    target.entries.push(deepClone(item.entry));
+    target.entries.push(item.entry);
   });
 
   _moduleSectionNodes.forEach(node => {
@@ -223,6 +221,36 @@ function findCustomSectionByEntryId(entryId) {
     if (found) return { section, entry: found };
   }
   return null;
+}
+
+// A custom module can subsequently ship as a builtin. Its saved copy remains
+// part of the store, but the effective record and future edits belong together.
+function resolveModuleRecord(entryId, builtin = findBuiltinSectionByEntryId(entryId)) {
+  const override = _entryOverrides[entryId];
+  if (builtin) {
+    return {
+      section: builtin.section,
+      entry: override ? { ...override, id: entryId } : builtin.entry,
+      sourceKind: override ? 'override' : 'builtin',
+      writeKind: 'override'
+    };
+  }
+  const custom = findCustomSectionByEntryId(entryId);
+  if (custom) return { ...custom, sourceKind: 'custom', writeKind: 'custom' };
+  return null;
+}
+
+function storeModuleRecord(section, entry) {
+  const id = entry.id;
+  const record = resolveModuleRecord(id);
+  if (record?.writeKind === 'override') {
+    _entryOverrides[id] = entry;
+    unhideModuleEntry(id);
+    setModuleSectionMove(id, section);
+    return;
+  }
+  if (record) removeCustomModuleById(id);
+  upsertCustomModule(section, entry);
 }
 
 function findCurrentSectionByEntryId(entryId) {
@@ -282,13 +310,7 @@ function setModuleSceneStartDateAleria(entryId, pageIndex, value) {
   page.sessionDateAleria = date;
   entry.pages = pages;
   const savedEntry = sanitizeModuleEntry({ ...entry, id });
-  if (findCustomSectionByEntryId(id)) {
-    removeCustomModuleById(id);
-    upsertCustomModule(current.section, savedEntry);
-  } else {
-    _entryOverrides[id] = savedEntry;
-    unhideModuleEntry(id);
-  }
+  storeModuleRecord(current.section, savedEntry);
 
   if (typeof currentEntry !== 'undefined' && String(currentEntry?.id || '') === id) {
     currentEntry = savedEntry;

@@ -145,16 +145,21 @@ function getModuleStoreSerializedBytes(payload = getModuleStorePayload(Date.now(
 
 function getModuleStoreStorageSizes(payload) {
   const normalized = normalizeModuleStorePayload(payload);
-  const entries = [...normalized.customSections.flatMap(section => section.entries || []),
-    ...Object.values(normalized.entryOverrides)];
+  const entryBytes = new Map();
+  for (const entry of normalized.customSections.flatMap(section => section.entries || [])) {
+    entryBytes.set(entry.id, getUtf8ByteLength(JSON.stringify(entry)));
+  }
+  // An override and its older custom copy share one public document ID.
+  for (const [id, entry] of Object.entries(normalized.entryOverrides)) {
+    entryBytes.set(id, (entryBytes.get(id) || 0) + getUtf8ByteLength(JSON.stringify(entry)));
+  }
   const manifest = { ...normalized,
     customSections: normalized.customSections.map(({ entries, ...section }) => ({
       ...section, entryIds: (entries || []).map(entry => entry.id)
     })), entryOverrides: Object.keys(normalized.entryOverrides) };
   return {
     bytes: getUtf8ByteLength(JSON.stringify(normalized)),
-    largestDocumentBytes: entries.reduce((largest, entry) => Math.max(largest,
-      getUtf8ByteLength(JSON.stringify(entry))), getUtf8ByteLength(JSON.stringify(manifest)))
+    largestDocumentBytes: Math.max(...entryBytes.values(), getUtf8ByteLength(JSON.stringify(manifest)))
   };
 }
 
@@ -196,7 +201,7 @@ function updateModuleStoreSizePanel(payload = getModuleStorePayload(Date.now()))
       ? 'Ein einzelner Eintrag liegt nahe am Online-Limit. Große Module aufteilen und vorher ein Vollbackup herunterladen.'
       : state === 'warn'
         ? 'Ein einzelner Eintrag wird groß. Vollbackups regelmäßig herunterladen.'
-        : 'Module werden einzeln online gespeichert. Das Online-Limit gilt je Eintrag, nicht für den Gesamtbestand.';
+        : 'Die Anzeige schätzt die Größe einzelner Dokumente. Geänderte Module werden gemeinsam gespeichert.';
   }
 }
 
@@ -530,7 +535,7 @@ function saveModuleStore(options = {}) {
       updateFirebaseSyncStatus('local', 'Moduländerung im Browser gesichert.');
       if (options.remote !== false) scheduleRemoteModuleStoreSave(payload);
     }).catch(reportModuleStoreLocalSaveError);
-    return true;
+    return options.awaitCommit ? commit.then(() => payload) : true;
   } catch (error) {
     reportModuleStoreLocalSaveError(error);
     return false;
@@ -548,11 +553,62 @@ function reportModuleStoreLocalSaveError(error) {
   }
 }
 
-const moduleStoreSyncActivity = { generation: 0, initialReadPending: false, deferredRemote: null };
+// Imports can be retried after any step. Never enqueue a second remote save
+// while the caller is explicitly waiting for the online acknowledgement.
+async function commitModuleImportLocally(items, syncNow) {
+  const before = getModuleStorePayload();
+  let signature;
+  try {
+    for (const { section, entry } of items) storeModuleRecord(section, entry);
+    signature = getModuleStoreContentSignature(getModuleStorePayload());
+    const stored = readLocalModuleStorePayload();
+    if ((!moduleStoreLocalPersistence.hasPendingWrites() || signature === moduleStoreSyncActivity.pendingImportReceipt)
+        && signature === getModuleStoreContentSignature(stored)) {
+      return stored;
+    }
+    const payload = await saveModuleStore({ remote: !syncNow, awaitCommit: true });
+    if (!payload) throw new Error('Das Modulpaket konnte lokal nicht gesichert werden.');
+    await moduleStoreLocalPersistence.flush();
+    if (signature !== getModuleStoreContentSignature(readLocalModuleStorePayload())) {
+      throw new Error('Der Modulstand wurde während des Imports geändert. Bitte den aktuellen Stand prüfen.');
+    }
+    return payload;
+  } catch (error) {
+    // A rejected write must not become part of a later, unrelated save.
+    // Do not undo edits that arrived while this transaction was pending.
+    if (!signature || signature === getModuleStoreContentSignature(getModuleStorePayload())) {
+      applyModuleStorePayload(before);
+    }
+    throw error;
+  }
+}
+
+async function syncImportedModuleStore(payload) {
+  const signature = getModuleStoreContentSignature(payload);
+  const current = () => signature === getModuleStoreContentSignature(readLocalModuleStorePayload());
+  const ready = () => !moduleStoreSyncActivity.initialReadPending && !moduleStoreSyncActivity.deferredRemote && current();
+  if (moduleStoreSyncActivity.pendingImportReceipt !== signature && !await isLocalModuleStoreSynced(payload)) {
+    if (!ready() || !await pushModuleStoreToFirebase(payload, ready)) {
+      throw new Error('Es liegt ein neuer Modulstand vor. Bitte den Abgleich abwarten und den Import wiederholen.');
+    }
+    // The upload succeeded even if its local receipt cannot be written yet.
+    // Keep that distinction on a retry in the same tab.
+    if (current()) moduleStoreSyncActivity.pendingImportReceipt = signature;
+  }
+  if (ready() && moduleStoreSyncActivity.pendingImportReceipt === signature) {
+    await writeModuleStoreSyncMeta(payload);
+    await moduleStoreLocalPersistence.flush();
+    moduleStoreSyncActivity.pendingImportReceipt = null;
+  }
+  if (!ready()) throw new Error('Der Modulstand hat sich geändert. Bitte die Zuordnung vor dem Kommentarimport prüfen.');
+}
+
+const moduleStoreSyncActivity = { generation: 0, initialReadPending: false, deferredRemote: null, pendingImportReceipt: null };
 let moduleStoreRemoteApplyQueue = Promise.resolve();
 
 function cancelPendingModuleStoreUpload() {
   moduleStoreSyncActivity.generation += 1;
+  moduleStoreSyncActivity.pendingImportReceipt = null;
   clearTimeout(_moduleStoreRemoteSaveTimer);
   _moduleStoreRemoteSaveTimer = null;
 }
@@ -582,11 +638,11 @@ function deferOnlineModuleStoreDuringEdit(payload) {
   return true;
 }
 
-async function adoptOnlineModuleStore(remotePayload, generation) {
+async function adoptOnlineModuleStore(remotePayload, generation, source) {
   let recovered = false;
   while (true) {
     const state = await getCurrentModuleStoreSyncState(remotePayload);
-    if (generation !== moduleStoreSyncActivity.generation || deferOnlineModuleStoreDuringEdit(remotePayload)) return { applied: false, recovered };
+    if (generation !== moduleStoreSyncActivity.generation || deferOnlineModuleStoreDuringEdit(source)) return { applied: false, recovered };
     if (!state.sameContent && hasModuleStoreContent(state.localPayload) && !state.localIsSynced) {
       await preserveUnsyncedModuleStore(state.localPayload);
       recovered = true;
@@ -594,7 +650,7 @@ async function adoptOnlineModuleStore(remotePayload, generation) {
     // Edits made while the recovery transaction committed must also be retained.
     if (getModuleStoreContentSignature(state.localPayload)
       !== getModuleStoreContentSignature(readLocalModuleStorePayload())) continue;
-    if (generation !== moduleStoreSyncActivity.generation || deferOnlineModuleStoreDuringEdit(remotePayload)) return { applied: false, recovered };
+    if (generation !== moduleStoreSyncActivity.generation || deferOnlineModuleStoreDuringEdit(source)) return { applied: false, recovered };
     applyModuleStorePayload(remotePayload);
     if (!state.sameContent) {
       await writeLocalModuleStorePayload(remotePayload);
@@ -602,6 +658,7 @@ async function adoptOnlineModuleStore(remotePayload, generation) {
       renderAll();
     }
     await writeModuleStoreSyncMeta(remotePayload);
+    window._fb?.acknowledgeModuleStore?.(source, remotePayload);
     _moduleStoreSyncConflict = null;
     const stillCurrent = getModuleStoreContentSignature(remotePayload)
       === getModuleStoreContentSignature(readLocalModuleStorePayload());
@@ -616,7 +673,7 @@ async function processRemoteModuleStore(payload, generation) {
   if (generation !== moduleStoreSyncActivity.generation || deferOnlineModuleStoreDuringEdit(payload)) return;
   try {
     const remotePayload = normalizeModuleStorePayload(payload);
-    const result = await adoptOnlineModuleStore(remotePayload, generation);
+    const result = await adoptOnlineModuleStore(remotePayload, generation, payload);
     if (result.applied && globalThis.AleriaModuleSectionPolicy?.hasRemovedContent?.(payload)) {
       scheduleRemoteModuleStoreSave({ ...remotePayload, updatedAtClient: Date.now() });
     }

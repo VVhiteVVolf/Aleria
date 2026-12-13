@@ -99,9 +99,28 @@ Bestände anzulegen. `sold` liefert bis zu 100 öffentliche Einträge pro Seite
 und gegebenenfalls einen `{at,id}`-Cursor. Die vollständigen Originalsnapshots
 und Transaktionsaufträge sind ausschließlich serverseitig lesbar.
 
+## Geldbeutel
+
+Im lokalen Entwicklungsstand vom 13. Dezember 2026 verwenden Szenenhandel
+und [Schnellkauf](../catalog-purchase/README.md) für die Kontoauswahl
+`scene-trade-account.js`. Ein ungültiges Guthaben sperrt den betroffenen
+Geldbeutel für Zahlungen und Verkaufserlöse.
+Die Figur kann weiterhin Waren empfangen oder für eine Gruppe bestellen.
+Andere Geldbeutel bleiben nutzbar.
+
+`../item-register/item-wallet.js` liest auch ältere Betragsangaben wie
+`1 GT 5 Pf` und rechnet sie in ganze Eisenpfennige um. Ist `totalCopper`
+vorhanden, hat dieser Gesamtbetrag Vorrang vor den einzelnen Münzfeldern.
+Der gespeicherte Wert `1.234,56` in diesem Feld entspricht 123 456
+Eisenpfennigen. Teilpfennige, negative Werte und zu große Beträge werden
+abgewiesen. Die [Geldübergabe in Szenen](../scene-inventory/README.md)
+nutzt dieselbe Umrechnung.
+
 ## Prüfung und spätere Veröffentlichung
 
-Fachtests: `tests/scene-trade-*.test.mjs`,
+`tests/item-register-wallet.test.mjs` prüft die Geldbeutel im Browsermodell und
+in der serverseitigen Kopie der Buchungsregeln.
+Weitere Fachtests sind `tests/scene-trade-*.test.mjs`,
 `tests/trade-catalog-unique-authoring.test.mjs` und
 `firebase/functions/tests/scene-trade.test.js`. Die echten
 Transaktionsprüfungen unter

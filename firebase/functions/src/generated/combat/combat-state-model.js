@@ -7,11 +7,8 @@ import { advanceSceneConditionClock, sceneClockBeforeSegment } from '../scene-ti
 import { advanceSubstanceStateMap } from '../character-health/substance-state.js';
 import { getDroppedCombatWeapon } from './combat-weapon-availability.js';
 import { applyDismountSnapshots } from './combat-support-equipment.js';
-// Pure combat-state helpers.
 import { getLightAttackDamageModifier } from './combat-technique-damage.js';
-// This module is the single source of truth for damage application and for
-// replaying stored combat resolutions into the current scene state.
-
+import { applyCombatDamage, normalizeCombatHitPointState } from './combat-hit-point-state.js';
 import { resetCommentScopedResources, getActionPaymentCosts } from './combat-action-economy.js?v=20260905-resource-balance-v2';
 import { applyCriticalConsequencesForComment, capCriticalResources } from '../combat-critical/combat-critical-model.js';
 import { sceneItemEvents, applySceneItemEvent, applyDroppedWeaponsToStates } from '../scene-items/scene-items-model.js';
@@ -30,53 +27,8 @@ import { applyCombatStatusCommentToStateMap } from '../combat-status/combat-stat
 import { reconcileConcentrationConditions } from './combat-condition-lifecycle.js?v=20260906-character-vitality-v1';
 import { applyChallengeCombatSnapshots } from '../herausforderung/herausforderung-combat-snapshots.js';
 
-function finiteOrNull(value) {
-  if (value == null || value === '') return null;
-  const number = Number(value);
-  return Number.isFinite(number) ? number : null;
-}
-
-function clampHitPointValue(value, fallback = 0) {
-  const number = finiteOrNull(value);
-  return Math.max(0, number == null ? fallback : number);
-}
-
-export function normalizeCombatHitPointState(source = {}, fallback = {}) {
-  const maximum = clampHitPointValue(
-    source.maximum ?? source.maximumHitPoints ?? source.maximumOverride,
-    clampHitPointValue(fallback.maximum ?? fallback.maximumHitPoints ?? fallback.maximumOverride, 0)
-  );
-  const fallbackCurrent = finiteOrNull(fallback.current ?? fallback.currentHitPoints);
-  const currentValue = finiteOrNull(source.current ?? source.currentHitPoints);
-  const current = Math.min(maximum || Number.MAX_SAFE_INTEGER, Math.max(0,
-    currentValue == null ? (fallbackCurrent == null ? maximum : fallbackCurrent) : currentValue
-  ));
-  const temporary = clampHitPointValue(
-    source.temporary ?? source.temporaryHitPoints,
-    clampHitPointValue(fallback.temporary ?? fallback.temporaryHitPoints, 0)
-  );
-  return { current, maximum, temporary };
-}
-
-export function applyCombatDamage(state = {}, damage = 0) {
-  const before = normalizeCombatHitPointState(state);
-  const incoming = Math.max(0, finiteOrNull(damage) ?? 0);
-  const absorbedByTemporary = Math.min(before.temporary, incoming);
-  const hitPointDamage = Math.min(before.current, incoming - absorbedByTemporary);
-  const after = {
-    current: Math.max(0, before.current - hitPointDamage),
-    maximum: before.maximum,
-    temporary: Math.max(0, before.temporary - absorbedByTemporary)
-  };
-  return {
-    before,
-    after,
-    incoming,
-    absorbedByTemporary,
-    hitPointDamage,
-    defeated: before.current > 0 && after.current === 0
-  };
-}
+// Keep existing callers compatible while periodic effects use the shared hit point model.
+export { applyCombatDamage, normalizeCombatHitPointState };
 
 export function normalizeCombatResources(resources = []) {
   return (Array.isArray(resources) ? resources : []).map((resource, index) => ({

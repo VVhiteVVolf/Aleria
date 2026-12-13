@@ -1,15 +1,21 @@
 import { assertServerModuleStoreSnapshot } from './module-store-online-source.js';
 import { getFirebaseModuleStoreRevision, parseModuleStoreRevision } from './module-store-revision.js';
 
-function configurationKey(data) {
+export function orderedModuleValue(value) {
+  if (Array.isArray(value)) return value.map(orderedModuleValue);
+  if (!value || typeof value !== 'object') return value;
+  return Object.fromEntries(Object.keys(value).sort().map(key => [key, orderedModuleValue(value[key])]));
+}
+
+export function moduleStoreConfigurationKey(data = {}, includeTimestamp = true) {
   const revision = getFirebaseModuleStoreRevision(data);
-  if (!revision) return null;
-  const ordered = value => Array.isArray(value) ? value.map(ordered) : value && typeof value === 'object'
-    ? Object.fromEntries(Object.keys(value).sort().map(key => [key, ordered(value[key])])) : value;
-  const timestamp = data.moduleStoreUpdatedAt;
+  const timestamp = includeTimestamp && data.moduleStoreUpdatedAt;
   const serverRevision = Number.isFinite(timestamp?.seconds) && Number.isFinite(timestamp?.nanoseconds)
     ? [timestamp.seconds, timestamp.nanoseconds] : parseModuleStoreRevision(timestamp);
-  return JSON.stringify({ revision, serverRevision, manifest: ordered(data.moduleStoreManifest) });
+  const manifest = data.moduleStoreManifest;
+  const legacy = !manifest && (data.moduleStoreData ?? data.moduleStore);
+  return JSON.stringify({ revision, serverRevision, manifest: orderedModuleValue(manifest || null),
+    legacy: orderedModuleValue(legacy || null) });
 }
 
 // A fresh server configuration remains the authority. Its matching split read
@@ -25,7 +31,7 @@ export function createServerModuleStoreLoader({ loadSplit }) {
       current = null;
       return typeof data?.moduleStoreData === 'string' ? { data: data.moduleStoreData } : data?.moduleStore || null;
     }
-    const key = configurationKey(data);
+    const key = getFirebaseModuleStoreRevision(data) ? moduleStoreConfigurationKey(data) : null;
     if (key && current?.key === key) return current.promise;
     const read = { key, promise: null };
     read.promise = Promise.resolve().then(() => loadSplit(data, { serverOnly: true })).catch(error => {

@@ -2,14 +2,21 @@
 const archiveNonSceneAsset = /(?:^|[\/_ .-])(?:avatar(?:s)?|banner(?:s)?|coat-of-arms|crest(?:s)?|emblem(?:s)?|flag(?:s)?|goods|icons?|items?|karte(?:n)?|ladenschild|leseprobe|map(?:s)?|pin(?:s)?|placeholder|platzhalter|portrait(?:s)?|porträt(?:s)?|schriftprobe|schild|silhouett(?:e|es|en)|specimen|symbol(?:s)?|wappen)(?:$|[\/_ .-])/i;
 const archiveSceneAsset = /(?:^|[\/_ .-])(?:aussenansicht|courtyard|exterior|innenraum|scene(?:s)?|szene(?:n)?)(?:$|[\/_ .-])/i;
 
-function archivePreviewAssetKey(value) {
+function archivePreviewAssetKey(value, localOnly = false) {
   if (!value) return '';
   try {
     const url = new URL(value, 'https://aleria.invalid/AleriaAlmanach/AleriaAlmanach.html');
+    if (localOnly && url.origin !== 'https://aleria.invalid') return '';
     return decodeURIComponent(url.pathname).toLowerCase();
   } catch {
     return '';
   }
+}
+
+// Keep the full-size source on scene pages, user images and remote storage.
+function archiveThumbnailUrl(value) {
+  if (typeof ARCHIVE_THUMBNAIL_PATHS === 'undefined') return value;
+  return ARCHIVE_THUMBNAIL_PATHS[archivePreviewAssetKey(value, true)] || value;
 }
 
 function getArchiveEntryScenePreviewImage(entry) {
@@ -19,7 +26,7 @@ function getArchiveEntryScenePreviewImage(entry) {
     entry.symbol, entry.crest,
     ...pages.flatMap(page => [page.guild?.crestImage, page.characterInventory?.portrait, page.biography?.portrait,
       page.biographyPage ? page.image : ''])
-  ].map(archivePreviewAssetKey).filter(Boolean));
+  ].map(value => archivePreviewAssetKey(value)).filter(Boolean));
   const scenePages = pages.filter(page => page.sessionPage);
   const sceneKeys = new Set(scenePages.map(page => archivePreviewAssetKey(page.image)).filter(Boolean));
   const useScene = (value, { approved = false } = {}) => {

@@ -3,15 +3,7 @@
 function persistExistingModuleEntry(sourceEntry, section) {
   const entry = sanitizeModuleEntry(sourceEntry);
   if (!entry?.id || !section) throw new Error('Das Modul ist nicht mehr verfügbar.');
-  const builtin = findBuiltinSectionByEntryId(entry.id);
-  if (builtin) {
-    _entryOverrides[entry.id] = entry;
-    unhideModuleEntry(entry.id);
-    setModuleSectionMove(entry.id, section);
-  } else {
-    removeCustomModuleById(entry.id);
-    upsertCustomModule(section, entry);
-  }
+  storeModuleRecord(section, entry);
   if (saveModuleStore() === false) throw new Error('Die Änderung konnte nicht lokal gesichert werden.');
   return entry;
 }

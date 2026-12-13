@@ -3,8 +3,7 @@ import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import vm from 'node:vm';
 import { parseModuleStoreRevision, getFirebaseModuleStoreRevision } from '../modules/module-store/module-store-revision.js';
-import { readFirebaseModuleEntry as decodeFirebaseModuleEntry } from '../modules/module-store/module-entry-serialization.js';
-import { createServerModuleStoreLoader } from '../modules/module-store/module-store-server-loader.js';
+import { buildSplitModuleStore, readSplitModuleStore } from '../modules/module-store/module-store-split.js';
 
 const publishedAt = '2026-10-05T08:43:26.202Z';
 const publishedRevision = Date.parse(publishedAt);
@@ -57,18 +56,12 @@ function syncContext() {
     renderAll() {}, showAppStatus() {}, showAppStatusHtml() {},
     showFriendlyAppError(error) { throw error; }, escapeHtml: value => value,
     parseModuleStoreRevision, getFirebaseModuleStoreRevision,
-    db: {}, MODULE_STORE_SPLIT_FORMAT: 'split-v1', MODULE_STORE_ENTRY_COLLECTION: 'module_store_entries',
-    collection: (_db, path) => path,
-    decodeFirebaseModuleEntry,
-    createServerModuleStoreLoader,
     _fb: { saveModuleStore: async payload => saved.push(clone(payload)), subscribeModuleStore: () => () => {} }
   });
   context.window = context;
   vm.runInContext(readFileSync(new URL('../modules/module-store/module-store-local.js', import.meta.url), 'utf8'), context);
   vm.runInContext('moduleStoreLocalPersistence.ready()', context);
   vm.runInContext(readFileSync(new URL('../modules/module-store/module-store-sync.js', import.meta.url), 'utf8'), context);
-  const firebase = readFileSync(new URL('../firebase.js', import.meta.url), 'utf8');
-  vm.runInContext(firebase.slice(firebase.indexOf('    function normalizeFirebaseModuleStore('), firebase.indexOf('    async function hashDeleteCode(')), context);
   return { context, saved, storage };
 }
 
@@ -104,12 +97,12 @@ test('the actual split loader keeps an ISO release newer than the eight-person c
   const local = store(1791163186471, '8 Namen');
   context.writeLocalModuleStorePayload(local);
   await context.writeModuleStoreSyncMeta(local);
-  context.getDocs = async () => ({ docs: [{ data: () => ({ entryId: 'rhydians-schiffsmannschaft',
-    entryJson: JSON.stringify({ id: 'rhydians-schiffsmannschaft', title: '28 Namen mit Bildern' }) }) }] });
-  const remote = await context.loadSplitModuleStore({ moduleStoreManifest: {
+  const entries = new Map([['rhydians-schiffsmannschaft', { entryId: 'rhydians-schiffsmannschaft',
+    entryJson: JSON.stringify({ id: 'rhydians-schiffsmannschaft', title: '28 Namen mit Bildern' }) }]]);
+  const { payload: remote } = readSplitModuleStore({ moduleStoreManifest: {
     format: 'split-v1', updatedAtClient: publishedAt,
     customSections: [{ key: 'Haus Arth', tab: 'Gruppen', entryIds: ['rhydians-schiffsmannschaft'] }]
-  } });
+  } }, entries);
   assert.equal(remote.updatedAtClient, publishedRevision);
   context._fb.loadModuleStore = async () => remote;
   await context.setupModuleStoreRemoteSync();
@@ -257,6 +250,16 @@ test('incoming online state cancels stale queued uploads while deliberate later 
   assert.equal(saved[0].customSections[0].entries[0].title, 'Deliberate edit');
 });
 
+test('the storage estimate combines the original and the override in the same Firestore document', () => {
+  const { context } = syncContext();
+  const value = store(300, 'x'.repeat(500));
+  const entry = value.customSections[0].entries[0];
+  const override = { ...entry, title: 'y'.repeat(400) };
+  value.entryOverrides = { [entry.id]: override };
+  assert.equal(context.getModuleStoreStorageSizes(value).largestDocumentBytes,
+    Buffer.byteLength(JSON.stringify(entry)) + Buffer.byteLength(JSON.stringify(override)));
+});
+
 test('the split module round trip retains section icons and content', async () => {
   const { context } = syncContext();
   context.getSectionPathParts = section => section.path || [];
@@ -264,9 +267,9 @@ test('the split module round trip retains section icons and content', async () =
   vm.runInContext(sectionSource.slice(0, sectionSource.indexOf('function cleanModuleSectionMove(')), context);
   const payload = store(200, 'Mit Bereichsbild');
   payload.customSections[0].iconUrl = './assets/section.png';
-  const split = context.buildSplitModuleStore(payload);
-  context.getDocs = async () => ({ docs: split.docs.map(item => ({ data: () => item.data })) });
-  const restored = await context.loadSplitModuleStore({ moduleStoreManifest: split.manifest });
+  const split = buildSplitModuleStore(payload);
+  const docs = new Map(split.docs.map(item => [item.id, item.data]));
+  const { payload: restored } = readSplitModuleStore({ moduleStoreManifest: split.manifest }, docs);
   assert.equal(context.getModuleStoreContentSignature(restored), context.getModuleStoreContentSignature(payload));
 });
 

@@ -1,4 +1,7 @@
-# Lokale Modulspeicherung
+# Modulspeicherung im Browser und online
+
+Die Hinweise zum Paketimport und zur Online-Transaktion beschreiben den
+lokalen Entwicklungsstand vom 13. Dezember 2026.
 
 Die Archivansicht führt jede Modul-ID nur einmal. Wird ein früher gespeichertes
 Modul später mit der Anwendung ausgeliefert, gilt dieselbe Priorität wie beim
@@ -10,9 +13,9 @@ Löschbestätigung verwenden dieselbe Zuordnung.
 
 `module-store-local.js` besitzt ausschließlich den lokalen Modulcache und seine
 Synchronisationsbelege. Die Datenbank `aleria-module-store` (IndexedDB, Version 1)
-enthält einen Object Store `records`. Vollständige Modulstände werden nicht mehr
-in localStorage geschrieben. Ohne IndexedDB bleibt localStorage als ausdrücklich
-begrenzter Ersatz verfügbar.
+enthält einen Object Store `records`. Bei verfügbarer IndexedDB speichert der
+Almanach dort die vollständigen Modulstände. Ohne IndexedDB dient der kleinere
+`localStorage` als Ersatz.
 
 Der Start wartet auf `ready()` und die Anwendung des lokalen Standes, bevor das
 Archiv bereitgemeldet oder mit Firebase abgeglichen wird. Die bisherigen beiden
@@ -45,12 +48,13 @@ und Gegenstandsbeiträge übernehmen das validierte Datum serverseitig. Ein
 wiederholter Gegenstandsvorgang behält den zuerst gespeicherten Beitrag samt
 Datum; vorhandene Vorgangsbelege werden nicht umgeschrieben.
 
-`saveModuleStore()` behält den bisherigen Boolean-Vertrag: `true` bedeutet, dass
-die Änderung zum Speichern angenommen wurde. Der Synchronisationsstatus meldet
-die lokale Sicherung erst nach dem Commit. Editoren, die ihre Wiederherstellungs-
-daten löschen oder sich schließen, warten zusätzlich auf `flush()`. Firebase-
-Schreiboperationen warten ebenfalls auf die lokale Sicherung. Fehler bleiben
-sichtbar und fordern einen JSON-Export an.
+Bei `saveModuleStore()` bedeutet `true`, dass der Speicher die Änderung
+angenommen hat. Mit `{ awaitCommit: true }` kann der Import zusätzlich auf den
+lokal gesicherten Modulstand warten. Die Statusanzeige bestätigt die lokale
+Sicherung erst nach Abschluss des Schreibvorgangs. Die Editoren warten auf
+`flush()`, bevor sie Wiederherstellungsdaten entfernen oder schließen. Auch
+die Online-Übertragung wartet auf die lokale Sicherung. Bei einem lokalen
+Speicherfehler fordert die Oberfläche zum JSON-Export auf.
 
 Synchronisationsbelege verwenden SHA-256 über den bereits vorhandenen kanonischen
 Inhaltsvergleich. Alte JSON-Belege werden weiterhin erkannt und ohne Veränderung
@@ -58,7 +62,58 @@ ihres Basisstands oder Synchronisationsdatums migriert. Asynchrone Vergleiche
 prüfen erneut, ob während der Prüfsumme eine Bearbeitung stattgefunden hat.
 
 Die Speicheranzeige bewertet den größten einzelnen Online-Eintrag einschließlich
-der Bereichsmetadaten, nicht die Summe aller separat gespeicherten Module.
+der Bereichsmetadaten. Eine eigene Kopie und eine Überschreibung mit derselben
+ID teilen sich ein Dokument und zählen gemeinsam.
+
+## Modulpakete importieren und Fehler beheben
+
+Beim direkten Import gilt zunächst die ID aus der Datei. Eine neue Ziel-ID
+legt eine eigene Kopie an, sofern sie frei ist. Ein geänderter Titel allein
+erzeugt keine Kopie. Die Bestätigung zeigt die ursprüngliche und die gewählte
+ID, den Zielbereich und gegebenenfalls das Modul, das ersetzt wird.
+
+Der Import sichert zunächst die Module im Browser. Bei einem Masterpaket
+oder eingebetteten Kommentaren wartet er anschließend auf den Online-Abgleich,
+sofern der lokale Kommentarersatz nicht aktiv ist. Erst danach ergänzt er
+[Kommentare und Redestab-Stände](../comments/README.md#kommentare-und-redestab-importieren).
+Im lokalen Ersatzbetrieb kennzeichnet die Oberfläche den Import als
+**nur lokal**. Für eine Online-Übernahme der Kommentare die unveränderte
+Datei nach der Wiederverbindung erneut in dasselbe Ziel importieren.
+
+Eine Fehlermeldung nach der lokalen Sicherung nennt den unvollständigen
+Schritt. Bereits ergänzte Beiträge bleiben bei einer Wiederholung erhalten.
+Der Modul-Editor merkt sich ausstehende Kommentare im Wiederherstellungsentwurf.
+Reicht der Platz dafür nicht, weist die Wiederherstellung darauf hin, dass
+die Kommentare erneut aus der Datei geladen werden müssen. Änderungen, die
+während des Speicherns im Editor eingegeben wurden, bleiben als neuer Entwurf
+offen.
+
+## Online-Speicherung
+
+`module-store-firebase.js` liest den Stand über den bestätigten Serverpfad.
+Nach dem Lesen der Einträge prüft es das Manifest erneut. Ein Wechsel während
+des Lesens, fehlende Einträge, unlesbares JSON und Einträge aus einer neueren
+Revision verhindern die Übernahme. Ältere Revisionen einzelner unveränderter
+Dokumente bleiben gültig. Erst nach der lokalen Übernahme bestätigt
+`acknowledgeModuleStore` die Bearbeitungsgrundlage.
+
+`module-store-split.js` verwendet dieselben `split-v1`-IDs wie die bestehenden
+Cloud Functions. In `entryJson` steht die wirksame Fassung. Falls eine frühere
+eigene Kopie und eine Überschreibung gleichzeitig existieren, erhält
+`customEntryJson` die eigene Fassung mitsamt ihren ursprünglichen Verweisen.
+
+Die Transaktion prüft die übernommene Basis und die betroffenen Dokumente.
+Sie schreibt die Änderungen und das Manifest gemeinsam. Das Entfernen einer
+Zuordnung ersetzt das zugehörige Feld vollständig. Charakterreiter und fremde
+Konfigurationsfelder bleiben erhalten. Nur dokumentierte Einträge der
+übernommenen Fassung kommen für Löschungen infrage. Eine unerwartete Kollision
+mit einer unzugeordneten ID bricht den Vorgang ab.
+
+Bei Verbindungsfehlern, Konflikten oder Überschreiten der
+[Firestore-Grenzen](https://firebase.google.com/docs/firestore/quotas)
+bleibt die lokale Sicherung verfügbar. Automatische Teilveröffentlichungen und
+ein Wechsel in das alte Einzeldokumentformat entfallen. Die Online-Aktualisierung
+ist erst nach dem erfolgreichen Commit bestätigt.
 
 Seit dem 4. November 2026 wird beim Start und bei bestätigten Live-Änderungen
 immer der Online-Stand geladen. Ein Browsercache wird dabei niemals allein
@@ -99,8 +154,17 @@ Die kompakte, grün pulsierende Online-Anzeige öffnet ihre Details erst nach
 einem bewussten Klick oder der Tastaturbetätigung ihres echten Buttons.
 Fehler bleiben erkennbar; reduzierte Bewegung wird berücksichtigt.
 
-Prüfung: `node --test --experimental-test-isolation=none tests/module-store-revision.test.mjs tests/module-store-online-source.test.mjs tests/module-store-server-loader.test.mjs tests/firebase-module-storage.test.mjs` und
-`node tests/module-store-local.browser.mjs`. Der Browsertest benötigt Playwright;
-optional setzen `PLAYWRIGHT_MODULE` und `PLAYWRIGHT_EXECUTABLE` dessen Modulpfad
+## Prüfung
+
+Die folgenden Befehle im Verzeichnis `AleriaAlmanach` ausführen.
+
+```powershell
+node --test tests/module-import-persistence.test.mjs
+node --test --experimental-test-isolation=none tests/module-store-revision.test.mjs tests/module-store-online-source.test.mjs tests/module-store-server-loader.test.mjs tests/firebase-module-storage.test.mjs tests/firebase-module-transaction.test.mjs
+node tests/module-store-local.browser.mjs
+```
+
+Der Browsertest benötigt Playwright.
+Optional setzen `PLAYWRIGHT_MODULE` und `PLAYWRIGHT_EXECUTABLE` dessen Modulpfad
 und den Browser. Er arbeitet mit isolierten Browserprofilen und blockiert alle
 externen Netzwerkanfragen.

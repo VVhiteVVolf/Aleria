@@ -18,10 +18,6 @@ async function submitEditFazit() {
   }
   const text = buildFazitPlainText(item) || item.title;
 
-  errEl.style.display = 'none';
-  btn.disabled = true;
-  btn.textContent = 'Wird gespeichert …';
-
   const commentId = _editingFazitCommentId;
   const metadata = {
     commentMode: 'fazit',
@@ -34,50 +30,8 @@ async function submitEditFazit() {
     schemaVersion: 3
   };
 
-  let backend = null;
-  try {
-    backend = await getCommentBackend({ timeoutMs: 1200 });
-    await backend.updateComment(commentId, {
-      text,
-      charName: 'Erzähler',
-      charTitle: '',
-      portrait: null,
-      narrator: true,
-      ...metadata
-    });
-    clearCurrentFazitDraft();
-    closeFazitForm();
-    _editingFazitCommentId = null;
-    await loadCommentsIntoPage(threadId, true);
-    if (typeof refreshCurrentModuleCommenterHighlights === 'function') refreshCurrentModuleCommenterHighlights();
-    loadSidebarFeed();
-  } catch (error) {
-    if (backend && !backend._localFallback) {
-      try {
-        const localBackend = getLocalCommentBackend();
-        await localBackend.updateComment(commentId, {
-          text,
-          charName: 'Erzähler',
-          charTitle: '',
-          portrait: null,
-          narrator: true,
-          ...metadata
-        });
-        showCommentFallbackNotice();
-        clearCurrentFazitDraft();
-        closeFazitForm();
-        _editingFazitCommentId = null;
-        await loadCommentsIntoPage(threadId, true);
-        return;
-      } catch (localError) {
-        console.warn('local fazit edit fallback save failed:', localError);
-      }
-    }
-    const message = getFriendlyErrorMessage(error, 'Änderungen konnten nicht gespeichert werden.');
-    errEl.textContent = message;
-    errEl.style.display = 'block';
-    if (typeof showAppStatus === 'function') showAppStatus(message, 'error');
-    btn.disabled = false;
-    btn.textContent = 'Änderungen speichern';
-  }
+  return submitNarratorContribution({
+    threadId, text, metadata, commentId, btn, errEl,
+    onSaved() { clearCurrentFazitDraft(); closeFazitForm(); }
+  });
 }

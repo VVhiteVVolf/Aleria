@@ -1,7 +1,8 @@
+import { isDefinitiveRejection } from '../core/callable-rejection.js';
+
 // An unresolved inventory operation retains its exact identity and payload.
 // Feature adapters own request validation and user-facing wording.
 const copy = value => structuredClone(value);
-const definitive = error => /(?:invalid-argument|permission-denied|unauthenticated|not-found|aborted|failed-precondition|already-exists|resource-exhausted)$/.test(error?.code || '');
 export function createInventoryTransactionSubmission(commit, {
   makeId = () => crypto.randomUUID(), namespace, validateRequest,
   storageError, identityError, pendingError, runningError, emptyError,
@@ -42,7 +43,7 @@ export function createInventoryTransactionSubmission(commit, {
     if (!pending) throw emptyError();
     storePending(pending); running = true;
     try { const result = await commit(copy(pending)); clearPending(); pending = null; return result; }
-    catch (error) { if (definitive(error)) { clearPending(); pending = null; } throw error; }
+    catch (error) { if (isDefinitiveRejection(error)) { clearPending(); pending = null; } throw error; }
     finally { running = false; }
   };
   return {

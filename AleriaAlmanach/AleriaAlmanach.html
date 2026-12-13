@@ -13,7 +13,7 @@
 <link rel="stylesheet" href="./modules/loading-screen/loading-screen-vignettes.css?v=20261120-ruhige-szenen-v1">
 <link rel="stylesheet" href="./modules/loading-screen/loading-screen-fitting-room.css?v=20261122-refri-anprobe-v2">
 <link rel="modulepreload" href="./modules/loading-screen/loading-screen-scenes.js?v=20261122-carys-archery-v1">
-<link rel="icon" type="image/png" href="../IconOrdner/ReiterIcons/Platzhalter.png">
+<link rel="icon" type="image/webp" href="./modules/archive/thumbnails/platzhalter.webp">
 <link rel="preconnect" href="https://i.imgur.com">
 <link rel="dns-prefetch" href="//i.imgur.com">
 <link rel="preconnect" href="https://imgur.com">
@@ -21,7 +21,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../shared/layout/responsive-widths.css?v=20261205-responsive-v1">
 <link rel="stylesheet" href="./styles.css?v=20260520-cleanup-v1">
-<link rel="stylesheet" href="./styles/archive.css?v=20261210-ortssuche">
+<link rel="stylesheet" href="./styles/archive.css?v=20261213-stabilisierung">
 <link rel="stylesheet" href="./modules/module-section-manager/module-section-manager.css?v=20260912-v1">
 <link rel="stylesheet" href="./modules/archive/archive-shell.css?v=20261205-responsive-v1">
 <link rel="stylesheet" href="./modules/dashboard/dashboard.css?v=20261128-widescreen-v1">
@@ -168,7 +168,7 @@
   <!-- Firebase -->
   <link rel="stylesheet" href="./modules/newspaper-edition/newspaper-edition.css?v=20261202-newspaper-v1">
   <link rel="stylesheet" href="./styles/account.css?v=20261012-guild-v3">
-  <script type="module" src="./modules/auth/firebase-bootstrap.mjs?v=20261124-phase-storage"></script>
+  <script type="module" src="./modules/auth/firebase-bootstrap.mjs?v=20261213-stabilisierung"></script>
   <script type="module" src="./modules/character-genealogy/genealogy-bootstrap.js?v=20261113-register-v2"></script>
   <script src="../Fonts/Rheunwaith-Font-1.000/rheunwaith.js?v=2-gezeiten" defer></script>
   <script src="../Fonts/Karnrith-Font-2.000/karnrith.js?v=3" defer></script>
@@ -288,7 +288,7 @@
   <script src="./modules/core/app-core.js?v=20261202-newspaper-v1" defer></script>
   <script src="./modules/core/content-safety.js?v=20261203-rich-link-routing-v1" defer></script>
   <script src="./modules/core/aleria-calendar.js?v=20260919-play-days-v1" defer></script>
-  <script src="./modules/economy-calculator/economy-runtime.global.js?v=20261106-gwernant-staff-v1" defer></script>
+  <script src="./modules/economy-calculator/economy-runtime.global.js?v=20261213-stabilisierung" defer></script>
   <script type="module" src="./modules/calendar/calendar-dashboard.mjs?v=20260911-calendar-v2"></script>
   <script src="./modules/module-editor/module-editor-aleria-date-field.js?v=20260723-aleria-calendar-v1" defer></script>
   <script src="./modules/app/app-status.js?v=20260602-mojibake-fix-v1" defer></script>
@@ -298,9 +298,9 @@
   <script src="./modules/module-store/module-section-policy.js?v=20260826-section-policy-v1" defer></script>
   <script src="./modules/module-store/module-store-tree.js?v=20261019-bannkreis-v1" defer></script>
   <script src="./modules/module-store/module-store-local.js?v=20261107-tab-sync-v1" defer></script>
-  <script src="./modules/module-store/module-store-sync.js?v=20261118-startup-v1" defer></script>
-  <script src="./modules/module-store/module-store-sections.js?v=20261019-bannkreis-v1" defer></script>
-  <script src="./modules/module-store/module-entry-write.js?v=20261005-group-edit-access-v1" defer></script>
+  <script src="./modules/module-store/module-store-sync.js?v=20261213-stabilisierung" defer></script>
+  <script src="./modules/module-store/module-store-sections.js?v=20261213-stabilisierung" defer></script>
+  <script src="./modules/module-store/module-entry-write.js?v=20261213-stabilisierung" defer></script>
   <script src="./modules/world-date/world-date-model.js?v=20260826-world-date-v1" defer></script>
   <script src="./modules/world-date/world-date-store.js?v=20260826-world-date-shared-v4" defer></script>
   <script src="./modules/world-date/world-date-scene-default.js?v=20261107-comment-date-v1" defer></script>
@@ -311,7 +311,7 @@
   <script src="../Karten/karten.registry.js?v=20260723-landing-map-picker-v1" defer></script>
   <script src="./modules/module-section-manager/module-section-manager-template.js?v=20260912-v1" defer></script>
   <script src="./modules/module-section-manager/module-section-manager-view.js?v=20260912-v1" defer></script>
-  <script src="./modules/module-store/module-section-management.js?v=20261202-register-split-v1" defer></script>
+  <script src="./modules/module-store/module-section-management.js?v=20261213-stabilisierung" defer></script>
   <script src="./modules/module-editor/module-editor-auth.js?v=20261005-group-edit-access-v1" defer></script>
   <script src="./modules/module-editor/module-editor-preview.js?v=20260909-template-layout-v1" defer></script>
   <script src="./modules/module-editor/module-editor-dnd.js?v=20260520-cleanup-v1" defer></script>
@@ -341,8 +341,8 @@
   <script src="./modules/module-editor/module-editor-house-warriors.js?v=20260712-house-warriors-images-v2" defer></script>
   <script src="./modules/family-tree-embed/family-tree-embed-editor.js?v=20260716-family-tree-registry-v1" defer></script>
   <script src="./modules/module-editor/module-editor-templates.js?v=20261202-newspaper-v1" defer></script>
-  <script src="./modules/module-editor/module-editor-workflow.js?v=20261202-register-split-v1" defer></script>
-  <script src="./modules/module-editor/module-editor-drafts.js?v=20260711-module-drafts-v1" defer></script>
+  <script src="./modules/module-editor/module-editor-workflow.js?v=20261213-stabilisierung" defer></script>
+  <script src="./modules/module-editor/module-editor-drafts.js?v=20261213-stabilisierung" defer></script>
   <script src="./modules/module-editor/module-editor-cast-picker.js?v=20260520-cleanup-v1" defer></script>
   <script src="./modules/module-editor/module-editor-simple-lines.js?v=20260809-character-biography-tab-v1" defer></script>
   <script src="./modules/module-editor/module-editor-scene-blocks.js?v=20260604-scene-comments-v1" defer></script>
@@ -353,7 +353,7 @@
   <script src="./modules/module-editor/module-editor-profiles.js?v=20260616-card-hierarchy-v1" defer></script>
   <script src="./modules/module-editor/module-editor-wanted.js?v=20260616-card-hierarchy-v1" defer></script>
   <script src="./modules/currency/currency-art.global.js?v=20261101-aleria-currency-v1" defer></script>
-  <script src="./modules/module-editor/module-editor-character-inventory.js?v=20261104-explicit-empty-attributes-v1" defer></script>
+  <script src="./modules/module-editor/module-editor-character-inventory.js?v=20261213-stabilisierung" defer></script>
   <script src="./modules/module-editor/module-editor-session.js?v=20261113-all-frames-v1" defer></script>
   <script src="./modules/module-editor/module-editor-biography.js?v=20261121-biography-portraits-v1" defer></script>
   <script src="./modules/module-editor/module-editor-icon-field.js?v=20260925-creature-biography-v2" defer></script>
@@ -376,11 +376,11 @@
   <script src="./modules/module-editor/module-editor-family.js?v=20260715-family-workbench-v2" defer></script>
   <script src="./modules/module-editor/module-editor-template-transfer.js?v=20261129-dienstgrade-v1" defer></script>
   <script src="./modules/module-editor/module-editor-pages.js?v=20261112-image-position-v1" defer></script>
-  <script src="./modules/module-editor/module-editor-controller.js?v=20261202-register-split-v1" defer></script>
+  <script src="./modules/module-editor/module-editor-controller.js?v=20261213-stabilisierung" defer></script>
   <script src="./modules/module-editor/module-editor-events.js?v=20261102-biography-layout-v2" defer></script>
   <script src="./modules/backup/almanach-backup.js?v=20261202-utf8-v1" defer></script>
-  <script src="./modules/comments/comments-session-io.js?v=20260613-thread-rescue-v2" defer></script>
-  <script src="./modules/inline-editor/inline-editor-state.js?v=20261104-startup-v1" defer></script>
+  <script src="./modules/comments/comments-session-io.js?v=20261213-stabilisierung" defer></script>
+  <script src="./modules/inline-editor/inline-editor-state.js?v=20261213-stabilisierung" defer></script>
   <script src="./modules/inline-editor/inline-editor-panels.js?v=20261112-image-position-v1" defer></script>
   <script src="./modules/inline-editor/inline-editor-card-layout.js?v=20260616-card-tree-v1" defer></script>
   <script src="./modules/inline-editor/inline-editor-profiles.js?v=20260616-inline-card-hierarchy-v1" defer></script>
@@ -448,18 +448,19 @@
   <script src="./modules/rendering/module-renderer.js?v=20261121-biography-portraits-v1" defer></script>
   <script src="./modules/archive/archive-card-meta.js?v=20261129-story-comments-v1" defer></script>
   <script src="./modules/archive/archive-scene-preview-art.js?v=20261203-draig-wing-guides-v1" defer></script>
-  <script src="./modules/archive/archive-scene-preview.js?v=20261202-scene-previews-v1" defer></script>
-  <script src="./modules/archive/archive-register-split.js?v=20261210-ortsverzeichnis" defer></script>
+  <script src="./modules/archive/archive-thumbnails.generated.js?v=20261213" defer></script>
+  <script src="./modules/archive/archive-scene-preview.js?v=20261213-stabilisierung" defer></script>
+  <script src="./modules/archive/archive-register-split.js?v=20261213-stabilisierung" defer></script>
   <script src="./modules/archive/archive-entry-card.js?v=20261202-register-split-v1" defer></script>
   <script src="./modules/archive/archive-section-ui.js?v=20261210-ortssuche" defer></script>
   <script src="./modules/archive/archive-section-icons.js?v=20261202-register-split-v2" defer></script>
   <script src="./modules/archive/archive-hierarchy-browser.js?v=20261210-ortsverzeichnis" defer></script>
   <script src="./modules/archive/archive-hierarchy-controller.js?v=20261019-navigation-v2" defer></script>
   <script src="./modules/dashboard/dashboard-state.js?v=20261019-economy-v1" defer></script>
-  <script src="./modules/archive/archive-dashboard.js?v=20261202-register-split-v1" defer></script>
+  <script src="./modules/archive/archive-dashboard.js?v=20261213-stabilisierung" defer></script>
   <script src="./modules/archive/archive-module-stamp.js?v=20261202-register-split-v1" defer></script>
   <script src="./modules/archive/archive-navigation.js?v=20261127-reader-v1" defer></script>
-  <script src="./modules/archive/archive-view.js?v=20261210-ortssuche" defer></script>
+  <script src="./modules/archive/archive-view.js?v=20261213-stabilisierung" defer></script>
   <script src="./modules/image-library/image-library-model.js?v=20261116-avatar-capacity-v1" defer></script>
 <script src="./modules/image-library/image-library-import.js?v=20261116-avatar-capacity-v1" defer></script>
 <script src="./modules/characters/character-image-sets.js?v=20261116-avatar-capacity-v1" defer></script>
@@ -537,7 +538,7 @@
   <script src="./modules/comments/comment-bubble-preference.js?v=20261113-all-frames-v1" defer></script>
   <script src="./modules/session/session-status.js?v=20260710-session-status-v1" defer></script>
   <script src="./modules/comments/comments-page.js?v=20261124-phase-counter" defer></script>
-  <script src="./modules/comments/comments-backend.js?v=20261203-arrival-clock-v1" defer></script>
+  <script src="./modules/comments/comments-backend.js?v=20261213-stabilisierung" defer></script>
   <script src="./modules/comments/comments-form-state.js?v=20261119-twins-v1" defer></script>
   <script src="./modules/comments/comments-scene-cast.js?v=20261108-foreign-voice-v1" defer></script>
   <script src="./modules/comments/comments-form.js?v=20261119-twins-v1" defer></script>
@@ -554,7 +555,7 @@
   <script src="./modules/backup/scene-backup-ui.js?v=20261012-scene-backup-v1" defer></script>
   <script src="./modules/comments/comments-turn.js?v=20261105-comment-recovery-v1" defer></script>
   <script src="./modules/comments/comments-pagination.js?v=20261117-comment-actions-v1" defer></script>
-  <script src="./modules/comments/comments-thread.js?v=20261124-phase-counter" defer></script>
+  <script src="./modules/comments/comments-thread.js?v=20261213-stabilisierung" defer></script>
   <script type="module" src="./modules/comments/comment-page-bundles-controller.mjs?v=20261113-continuation-v2"></script>
   <script src="./modules/dashboard/dashboard-scene-activity.js?v=20261128-scene-grid-v1" defer></script>
   <script src="./modules/scene-time/scene-time-events.js?v=20260919-play-days-v1" defer></script>
@@ -563,10 +564,10 @@
   <script src="./modules/scene-transition/scene-transition-events.js?v=20261203-arrival-clock-v1" defer></script>
   <script src="./modules/scene-polls/scene-polls-events.js?v=20260625-scene-polls-v1" defer></script>
   <script src="./modules/comments/comments-jump.js?v=20261104-comment-controls-v1" defer></script>
-  <script src="./modules/comments/comments-submit.js?v=20261121-encounter-cards-v1" defer></script>
+  <script src="./modules/comments/comments-submit.js?v=20261213-stabilisierung" defer></script>
   <script src="./modules/comments/comments-showcase.js?v=20260602-mojibake-fix-v1" defer></script>
-  <script src="./modules/comments/comments-showcase-submit.js?v=20260602-mojibake-fix-v1" defer></script>
-  <script src="./modules/comments/comments-showcase-edit-submit.js?v=20260602-mojibake-fix-v1" defer></script>
+  <script src="./modules/comments/comments-showcase-submit.js?v=20261213-stabilisierung" defer></script>
+  <script src="./modules/comments/comments-showcase-edit-submit.js?v=20261213-stabilisierung" defer></script>
   <script src="./modules/comments/comments-showcase-profile.js?v=20260520-cleanup-v1" defer></script>
   <script src="./modules/comments/comments-fazit-history.js?v=20260821-fazit-workbench-v3" defer></script>
   <script src="./modules/comments/comments-fazit-draft.js?v=20260821-fazit-workbench-v3" defer></script>
@@ -575,9 +576,9 @@
   <script src="./modules/comments/comments-fazit-workbench.js?v=20261112-scene-report-v1" defer></script>
   <script src="./modules/comments/comments-fazit-editor-events.js?v=20260821-fazit-workbench-v3" defer></script>
   <script src="./modules/comments/comments-fazit-ai.js?v=20260807-fazit-v4" defer></script>
-  <script src="./modules/comments/comments-fazit-submit.js?v=20260821-fazit-workbench-v3" defer></script>
-  <script src="./modules/comments/comments-fazit-edit-submit.js?v=20260821-fazit-workbench-v3" defer></script>
-  <script src="./modules/comments/comments-attachments.js?v=20260710-image-attachment-v1" defer></script>
+  <script src="./modules/comments/comments-fazit-submit.js?v=20261213-stabilisierung" defer></script>
+  <script src="./modules/comments/comments-fazit-edit-submit.js?v=20261213-stabilisierung" defer></script>
+  <script src="./modules/comments/comments-attachments.js?v=20261213-stabilisierung" defer></script>
   <script src="./modules/comments/comments-module-insert.js?v=20260709-scene-module-import-export-v1" defer></script>
   <script src="./modules/comments/comments-edit-state.js?v=20261108-foreign-voice-v5" defer></script>
   <script src="./modules/comments/comments-edit-segments.js?v=20261119-twins-v1" defer></script>
@@ -605,7 +606,7 @@
   <script src="./modules/modal/modal-controller.js?v=20261129-story-comments-v1" defer></script>
   <script src="./modules/modal/modal-events.js?v=20261004-biography-export-v1" defer></script>
   <script src="./modules/sidebar/sidebar-feed.js?v=20261116-hof-areas-v1" defer></script>
-  <script src="./modules/sidebar/sidebar-registers.js?v=20261205-seitenregister-v1" defer></script>
+  <script src="./modules/sidebar/sidebar-registers.js?v=20261213-stabilisierung" defer></script>
   <script src="./modules/topic-board/topic-board-travel.js?v=20260911-topic-board-studio-v1" defer></script>
   <script src="./modules/topic-board/topic-board-schedule.js?v=20260911-topic-board-studio-v1" defer></script>
   <script src="./modules/topic-board/topic-board-model.js?v=20260911-topic-board-studio-v1" defer></script>
@@ -782,7 +783,7 @@
 <script src="./modules/archive/archive-entry-links.js?v=20261202-register-split-v1" defer></script>
 <script src="./app.js?v=20261208-shell-ready-v1" defer></script>
 <script src="./module-richtext.js?v=20261102-biography-layout-v2" defer></script>
-<script src="./module-import-export.js?v=20260703-scene-module-editor-v1" defer></script>
+<script src="./module-import-export.js?v=20261213-stabilisierung" defer></script>
 <script src="./modules/app/app-interactions.js?v=20261119-comment-edit-v1" defer></script>
 <script src="./modules/comments/comments-segment-events.js?v=20261108-foreign-voice-v1" defer></script>
 <script src="./modules/comments/comments-assistant.js?v=20260816-segment-avatar-sets-v1" defer></script>

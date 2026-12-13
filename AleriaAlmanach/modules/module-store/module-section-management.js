@@ -777,10 +777,12 @@ async function handleModuleSectionManagerModuleImport(input) {
       return;
     }
     renderModuleSectionManager();
-    const comments = result.commentCount ? `, ${result.commentCount} Kommentare` : '';
-    setModuleSectionManagerStatus(`"${result.entry.title || result.entry.id}" wurde in ${getSectionOptionLabel(result.section)} eingefuegt${comments}.`, 'success');
+    const comments = result.commentCount || result.turnCount || result.skipped ? ' ' + summarizeCommentImport(result) : '';
+    const status = result.localOnly ? 'lokal gespeichert' : 'gespeichert und synchronisiert';
+    const message = `„${result.entry.title || result.entry.id}“ in ${getSectionOptionLabel(result.section)} ${status}.${comments}`;
+    setModuleSectionManagerStatus(message, 'success');
     if (typeof showAppStatus === 'function') {
-      showAppStatus(`Modul "${result.entry.title || result.entry.id}" wurde eingefuegt.`, 'success');
+      showAppStatus(message, 'success');
     }
   } catch (error) {
     console.error('section manager module import failed:', error);

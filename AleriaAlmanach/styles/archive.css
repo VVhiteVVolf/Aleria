@@ -545,16 +545,18 @@
   @media (max-width: 760px) {
 
     .archive-section-band {
+      grid-template-columns: minmax(0, 1fr);
       max-width: 100%;
       padding: 0.85rem;
       overflow: hidden;
     }
 
-    .archive-section-band {
-      grid-template-columns: 1fr;
+    .archive-section-band.has-icon {
+      grid-template-columns: auto minmax(0, 1fr);
     }
 
     .archive-section-stats {
+      grid-column: 1 / -1;
       justify-content: flex-start;
     }
 

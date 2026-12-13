@@ -5,16 +5,21 @@
 oder Kreatur. Redaktionelles Gruppenkassenbuch und Bestandsplanung im Modul
 werden weder verrechnet noch verändert.
 
+Für eine Entnahme durch eine Figur erhält die Funktion folgenden Auftrag.
+
 ```js
-{
-  operationId, groupId, action: 'withdraw' | 'deposit',
-  member: { kind: 'character' | 'creature', recordId },
-  object: { kind: 'item', itemId, quantity }
-    // oder { kind: 'money', currency: 'gold'|'silver'|'copper'|'pfennig', quantity }
+const input = {
+  operationId, groupId, action: 'withdraw',
+  member: { kind: 'character', recordId },
+  object: { kind: 'item', itemId, quantity },
   expectedGroupRevision, expectedMemberRevision,
   entryId // optional, ein wirklich verknüpfter offener ::session:-Thread
-}
+};
 ```
+
+Eine Einzahlung verwendet `action: 'deposit'`, eine Kreatur `member.kind: 'creature'`.
+Für Geld lautet das Feld beispielsweise `object: { kind: 'money', currency: 'pfennig', quantity }`.
+Zulässige Münzarten sind `gold`, `silver`, `copper` und `pfennig`.
 
 Eine freie Registerzuteilung verwendet stattdessen
 `action: 'grant', product: { template, definitionRef, moduleId, sourceRevision },

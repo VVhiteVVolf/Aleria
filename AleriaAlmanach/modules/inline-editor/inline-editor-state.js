@@ -403,9 +403,7 @@ async function openModuleEditorForEntry(entryId) {
   if (!await prepareInlineModuleActorData()) return false;
   const payload = buildModuleExportPayload(entryId);
   if (!payload) return;
-  const sourceKind = findCustomSectionByEntryId(entryId)
-    ? 'custom'
-    : (_entryOverrides[entryId] ? 'override' : 'builtin');
+  const { sourceKind } = resolveModuleRecord(entryId);
   _inlineModuleEdit = {
     active: true,
     mode: 'edit',
@@ -469,28 +467,7 @@ async function saveInlineModuleEdit() {
     const { section, entry } = validation;
     entry.id = String(entry.id || '').trim() || slugify(entry.title || 'modul');
 
-    if (context.mode === 'edit') {
-      if (context.sourceKind === 'custom') {
-        removeCustomModuleById(context.entryId);
-        upsertCustomModule(section, { ...entry, id: context.entryId });
-        entry.id = context.entryId;
-      } else {
-        _entryOverrides[context.entryId] = { ...entry, id: context.entryId };
-        entry.id = context.entryId;
-        unhideModuleEntry(context.entryId);
-        setModuleSectionMove(context.entryId, section);
-      }
-    } else {
-      removeCustomModuleById(entry.id);
-      delete _entryOverrides[entry.id];
-      const builtin = findBuiltinSectionByEntryId(entry.id);
-      if (builtin) {
-        _entryOverrides[entry.id] = entry;
-        unhideModuleEntry(entry.id);
-        setModuleSectionMove(entry.id, section);
-      }
-      else upsertCustomModule(section, entry);
-    }
+    storeModuleRecord(section, entry);
 
     if (saveModuleStore() === false) return;
     await moduleStoreLocalPersistence.flush();

@@ -1,4 +1,4 @@
-import { moneyTotal, toMinor } from '../item-register/item-register-money.js';
+import { tradeAccount as account } from '../scene-trade/scene-trade-account.js';
 import { sceneTradeLinePrice } from '../scene-trade/scene-trade-model.js';
 
 const text = value => String(value ?? '').trim();
@@ -42,12 +42,6 @@ export function catalogPurchaseOffers(offers = [], { moduleId, pageIndex, source
   return sourceRef ? matchCatalogPurchaseOffers(selected, { ...sourceRef, moduleId, pageIndex }) : selected;
 }
 
-function account(record, kind, signedIn) {
-  return { key: `${kind}:${record.id}`, id: record.id, kind, name: record.name || record.title || record.id,
-    record, canDebit: signedIn, revision: Number(kind === 'group' ? record.revision || 0 : record.inventory?.revision || 0),
-    minor: toMinor(moneyTotal(record.inventory?.moneyState || record.inventory?.money || {})) };
-}
-
 /** Only roster identities backed by actual character records authorize a group order. */
 export function catalogPurchaseGroupMembers(data, group) {
   const characters = new Map((data.characters || []).filter(usableCharacter).map(record => [record.id, record]));
@@ -69,7 +63,7 @@ export function catalogPurchaseAccounts(data, actorCharacterId = '') {
 
 /** An empty or invalid remembered payer remains empty; opening never chooses a wallet. */
 export function resolveCatalogPurchaseSelection(data, saved = {}) {
-  const options = catalogPurchasePayerOptions(data), payer = options.find(option => option.key === saved.payerKey && option.canDebit);
+  const options = catalogPurchasePayerOptions(data), payer = options.find(option => option.key === saved.payerKey && option.canDebit && !option.walletError);
   if (!payer) return { payerKey: '', recipientKey: '', actorCharacterId: '' };
   const characters = options.filter(option => option.kind === 'character');
   let actor = characters.find(option => option.id === saved.actorCharacterId);
@@ -94,6 +88,7 @@ export function catalogPurchasePreview(input = {}, data = {}) {
     || ['unknown', 'checking', 'owned', 'sold', 'unavailable'].includes(product.availabilityStatus)) errors.push('Diese Ware ist nicht zum Direktkauf verfügbar.');
   if (uniqueProduct(product) && product.availabilityStatus !== 'available') errors.push('Die Verfügbarkeit dieses Einzelstücks ist noch nicht bestätigt.');
   if (!actor) errors.push('Bitte eine bestellende Figur wählen.');
+  if (payer?.walletError) errors.push(payer.walletError);
   if (!payer) errors.push('Bitte einen verfügbaren Geldbeutel wählen.');
   if (!recipient && input.buyForOther === true) errors.push('Bitte die Figur wählen, die die Ware erhalten soll.');
   if (!Number.isSafeInteger(quantity) || quantity < 1 || quantity > 9999) errors.push('Die Menge muss zwischen 1 und 9.999 liegen.');

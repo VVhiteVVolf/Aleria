@@ -1,6 +1,62 @@
 ﻿// Comment submit flow.
 // Keeps save, fallback, and post-save reload behavior separate from form rendering.
 
+function reportSavedCommentRefreshError(error) {
+  console.warn('comment saved; scene refresh failed:', error);
+  if (typeof showAppStatus === 'function') {
+    showAppStatus('Beitrag gespeichert. Die Szenenanzeige konnte noch nicht aktualisiert werden. Bitte die Szene neu laden.', 'info');
+  }
+}
+
+async function refreshSavedCommentThread(threadId, options, onSaved) {
+  try {
+    onSaved?.();
+    await loadCommentsIntoPage(threadId, true, options);
+    if (typeof refreshCurrentModuleCommenterHighlights === 'function') refreshCurrentModuleCommenterHighlights();
+    if (typeof loadSidebarFeed === 'function') await loadSidebarFeed();
+  } catch (error) {
+    reportSavedCommentRefreshError(error);
+  }
+}
+
+// Narrator forms share one write boundary. A failed view update after an
+// acknowledgement must never submit the same contribution to another store.
+async function submitNarratorContribution({
+  threadId, text, metadata, commentId, insertAfterId, onSaved, btn, errEl,
+  failureMessage = 'Änderungen konnten nicht gespeichert werden.', retryLabel = 'Änderungen speichern'
+}) {
+  if (btn.disabled) return;
+  errEl.style.display = 'none';
+  btn.disabled = true;
+  btn.textContent = 'Wird gespeichert …';
+  const write = backend => commentId
+    ? backend.updateComment(commentId, { text, charName: 'Erzähler', charTitle: '', portrait: null, narrator: true, ...metadata })
+    : backend.addComment(threadId, 'Erzähler', '', null, text, COMMENT_DELETE_CODE, true, metadata);
+  let fallbackError;
+  try {
+    const backend = await getCommentBackend({ timeoutMs: 1200 });
+    try {
+      await write(backend);
+    } catch (error) {
+      if (!backend || backend._localFallback) throw error;
+      await write(getLocalCommentBackend());
+      fallbackError = error;
+    }
+  } catch (error) {
+    const message = getFriendlyErrorMessage(error, failureMessage);
+    errEl.textContent = message;
+    errEl.style.display = 'block';
+    if (typeof showAppStatus === 'function') showAppStatus(message, 'error');
+    btn.disabled = false;
+    btn.textContent = retryLabel;
+    return;
+  }
+  await refreshSavedCommentThread(threadId, commentId || insertAfterId ? {} : { page: 'last' }, () => {
+    onSaved();
+    if (fallbackError) showCommentFallbackNotice(fallbackError);
+  });
+}
+
 async function submitComment() {
   syncCommentSegmentsToLegacyText();
   let commentSegments = buildCommentSegmentsForSave();
@@ -150,9 +206,7 @@ async function submitComment() {
           clearCommentDraft(threadId, draftId);
           closeCommentForm({ preserveDraft: false });
           requestCommentAutoScroll(threadId);
-          await loadCommentsIntoPage(threadId, true, { page: 'last' });
-          if (typeof refreshCurrentModuleCommenterHighlights === 'function') refreshCurrentModuleCommenterHighlights();
-          if (typeof loadSidebarFeed === 'function') loadSidebarFeed();
+          await refreshSavedCommentThread(threadId, { page: 'last' });
           btn.disabled = false;
           btn.textContent = 'Eintragen';
           _commentSubmitInFlight = false;
@@ -190,9 +244,7 @@ async function submitComment() {
     }
     clearCommentDraft(threadId, draftId);
     closeCommentForm({ preserveDraft: false });
-    await loadCommentsIntoPage(threadId, true, insertAfterId ? {} : { page: 'last' });
-    if (typeof refreshCurrentModuleCommenterHighlights === 'function') refreshCurrentModuleCommenterHighlights();
-    loadSidebarFeed(); // refresh activity feed
+    await refreshSavedCommentThread(threadId, insertAfterId ? {} : { page: 'last' });
     btn.textContent = 'Eintragen';
     _commentSubmitInFlight = false;
   } catch(e) {
@@ -204,8 +256,7 @@ async function submitComment() {
       btn.disabled = false;
       btn.textContent = 'Eintragen';
       _commentSubmitInFlight = false;
-      console.warn('comment saved; scene refresh failed:', e);
-      if (typeof showAppStatus === 'function') showAppStatus('Beitrag gespeichert. Die Szenenanzeige konnte noch nicht aktualisiert werden; bitte die Szene neu laden.', 'info');
+      reportSavedCommentRefreshError(e);
       return;
     }
     const hasPersistentCombatTransaction = (commentMetadata.commentSegments || []).some(segment => (
@@ -236,7 +287,7 @@ async function submitComment() {
         requestModule?.completeMechanicalCommentRequest(threadId, draftId);
         clearCommentDraft(threadId, draftId);
         closeCommentForm({ preserveDraft: false });
-        await loadCommentsIntoPage(threadId, true, insertAfterId ? {} : { page: 'last' });
+        await refreshSavedCommentThread(threadId, insertAfterId ? {} : { page: 'last' });
         btn.disabled = false;
         btn.textContent = 'Eintragen';
         _commentSubmitInFlight = false;

@@ -126,7 +126,7 @@ function setActiveArchivePath(tab, path = []) {
 }
 
 function getArchiveDisplaySections() {
-  return AleriaArchiveRegisterSplit.projectSections(getValidSections());
+  return AleriaArchiveRegisterSplit.readerSections(getValidSections());
 }
 
 function getPreferredArchiveStoredSection(sections, tab = _activeTab) {

@@ -20,6 +20,8 @@ const files = [
   'landing/group-landing-roster.js',
   'group-adventures/group-adventures-classic-api.mjs',
   'quests/quest-model.js',
+  'quests/quest-run-model.js',
+  'quests/quest-guest-model.js',
   'quests/quest-dossier-model.js',
   'quests/quest-area-model.js',
   'item-definitions/item-migration-model.js',

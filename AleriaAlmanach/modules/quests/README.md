@@ -1,11 +1,71 @@
 # Quests & Abenteuer
 
-Die Seite `../../quests.html` und dieses Feature besitzen den zentralen
-Questvertrag. Ausführlicher Stand, Schnittstellen, Rechte, Probe und Releasefolge:
-[QUEST_SYSTEM_2026-11-01.md](../../docs/quests/QUEST_SYSTEM_2026-11-01.md).
-Die erste bebilderte Quest, Reisevermessung, Szenenstandorte und das Gruppenkonto:
-[TROETZLI_QUEST_2026-11-01.md](../../docs/quests/TROETZLI_QUEST_2026-11-01.md).
+Im [Abenteuerjournal](../../quests.html) lassen sich öffentliche Aufträge
+finden, Reisen beginnen und laufende Abenteuer fortsetzen. Die Berichte zum
+[Questsystem](../../docs/quests/QUEST_SYSTEM_2026-11-01.md) und zur
+[ersten bebilderten Quest](../../docs/quests/TROETZLI_QUEST_2026-11-01.md)
+dokumentieren den Stand vom 1. November 2026.
 
+## Öffnen und Aufbrechen
+
+Die Anleitung zu Gastreisen und Direkteinstiegen gilt für den lokalen
+Entwicklungsstand vom 13. Dezember 2026.
+
+Eine öffentliche Questakte ist ohne Konto und Rolle lesbar. Titel,
+Aushangtext und Einladung sind sichtbar. Vorbereitung und Begegnungen sind
+anfangs eingeklappt. Das gilt auch für Ziele und Reiseverlauf, außer bei
+lokalen Reisen, für die Spielleitung sowie für die Person, die eine Reise
+gestartet hat oder mit eigenen Figuren beteiligt ist. Das Einklappen schützt
+vor versehentlichem Lesen von Spoilern. Die Inhalte öffentlicher Akten
+bleiben zugänglich. Ob ein Aushang heute zum Aufbruch einlädt, bestimmt
+das Aleria-Datum.
+
+Mit **Als Gast beginnen** ist keine Figur nötig. Voreingestellt ist ein
+lokales Journal in IndexedDB. Der Link mit `?localRun=` gilt nur im selben
+Browserprofil auf derselben Website. Beim Löschen der Websitedaten geht
+dieser Stand verloren. Die Reise enthält eine Kopie des Auftrags. Sie
+bleibt bei einem Katalogausfall lesbar, sofern die Seite selbst lädt.
+Sie gehört weder zur Online-Sicherung noch zur automatischen Synchronisation.
+
+Wer ausdrücklich das **gemeinsame Journal** wählt, veröffentlicht Gastnamen
+und Reiseeinträge. Erst dafür verwendet der Client eine vorhandene Sitzung
+oder fordert eine anonyme Firebase-UID an. Bei einer anonymen Reise kann
+nach Verlust dieser Sitzung nur die Spielleitung den Verlauf fortschreiben.
+Bei Verbindungsfehlern wechselt der Speicherort nie automatisch. Öffentliche
+Gastreisen erfordern die aktualisierte Funktion `commitQuest` und für Gäste
+ohne aktive Sitzung die anonyme Anmeldung im Firebase-Projekt.
+
+Gastreisen haben ein eigenes Journal ohne Figurenbuchungen und Auszahlungen.
+Für **Mit Figuren beginnen** ist eine aktive Sitzung erforderlich. Wer eigene
+Figuren oder Kreaturen besitzt, kann sie anmelden. Die Spielleitung darf
+auch Gruppen aus fremden Figuren zusammenstellen. Sie bestätigt den Abschluss
+und die Verteilung von Belohnungen. Bei einem regulären Abschluss ohne
+Belohnung ist eine ausdrückliche Bestätigung nötig. Ohne auswählbare Figuren
+bietet die Seite den Gaststart an.
+
+## Direkteinstiege
+
+- `?quest=` öffnet die Auftragsakte. Eine zusätzliche `group`-Kennung aus
+  der Landingpage wählt die Gruppe für den Figurenstart vor.
+- `?run=` öffnet einen Durchlauf im gemeinsamen Journal. Eine Gastreise
+  führt aus der Szene direkt dorthin. Die Standortpflege für reale Figuren
+  bleibt getrennt.
+- `?board=…&notice=…` verbindet Tafel und Veröffentlichung. Bei mehreren
+  Blättern erkennt das Journal die Gruppenkennung und die IDs der einzelnen
+  öffentlichen Blätter. Der Rückweg öffnet ein tatsächlich vorhandenes Blatt.
+
+Wenn das ursprüngliche Hauptblatt aus einem Stapel gelöst wird, können
+zwei Aufträge dieselbe Kennung behalten. In diesem Fall verweist die Tafel
+auf den ursprünglichen Auftrag und kennzeichnet die geteilte ID. Die
+Belohnungen und Zeiträume beider Veröffentlichungen bleiben getrennt. Nur
+wenn das Hauptblatt selbst keinen Auftrag enthält, wird die verbleibende
+Gruppe unter der bisherigen Kennung geführt.
+
+## Zuständigkeiten
+
+- `quest-run-model.js` und `quest-guest-model.js` erzeugen den gemeinsamen Startzustand für Browser und Functions.
+- `quest-guest-controller.js` und `quest-guest-form.js` verwalten Speicherwahl und Gastaktionen.
+- `quest-local-journal.js` speichert Reise und Verlauf gemeinsam mit Revisionsprüfung.
 - `quest-model.js`: reiner, gemeinsam mit den Functions verwendeter Vertrag.
 - `quest-sources.js` / `quest-catalog.json`: Projektion öffentlicher Quellen.
 - `quest-board-availability.js`: datierte Sichtbarkeit der Tafelaushänge, aus der vorhandenen Tafelarchiv- und Kalenderlogik.
@@ -28,7 +88,12 @@ Die erste bebilderte Quest, Reisevermessung, Szenenstandorte und das Gruppenkont
 Die spoilerfreie Fleischsammler-Vorbereitung und ihre sieben benannten Orte:
 [FLEISCHSAMMLER_QUEST_2026-11-02.md](../../docs/quests/FLEISCHSAMMLER_QUEST_2026-11-02.md).
 
-Die allgemeine Landingpage-Anbindung liegt unter `../landing/landing-quest-*`.
+Die Landingpage lädt den öffentlichen Katalog und den Live-Stand unabhängig
+voneinander. Bei fehlender Verbindung bleiben die im Katalog verknüpften
+Aufträge über `../landing/landing-quest-journal.js` erreichbar. Der
+Szenentracker liest die gemeinsamen Durchläufe auch bei einem Katalogausfall.
+Er lädt den Katalog erst zum Bearbeiten eines Figurenverlaufs.
+
 Servervorgänge liegen unter `firebase/functions/src/quests`. Kein UI-Bereich
 schreibt direkt in Quest-, Inventar-, Geld- oder Kampfdokumente.
 

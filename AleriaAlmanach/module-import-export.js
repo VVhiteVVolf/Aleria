@@ -109,52 +109,25 @@ function getModuleCommentBundleSourceId(bundle, targetEntryId = '') {
   return String(targetEntryId || '').trim();
 }
 
-function makeImportedCommentId(originalId, sourceEntryId, targetEntryId, fallbackIndex = 0) {
-  const base = String(originalId || '').trim() || `import-${Date.now()}-${fallbackIndex}`;
-  if (String(sourceEntryId || '') === String(targetEntryId || '')) return base;
-  return `${base}__${slugify(targetEntryId || 'modul')}`;
-}
-
-async function importModuleCommentsBundle(bundle, targetEntryId) {
-  if (!bundle) return { commentCount: 0, turnCount: 0 };
+async function importModuleCommentsBundle(bundle, targetEntryId, backend = null) {
   const normalized = normalizeModuleCommentImportBundle(bundle, { id: targetEntryId });
-  if (!normalized) return { commentCount: 0, turnCount: 0 };
-  const commentBackend = typeof getCommentBackend === 'function'
-    ? await getCommentBackend({ timeoutMs: 1200 })
-    : window._fb;
-  if (!commentBackend?.saveBackupComment) {
-    throw new Error('Kommentar-Import ist nicht verfügbar.');
-  }
-  const sourceEntryId = getModuleCommentBundleSourceId(normalized, targetEntryId);
+  if (!normalized) return { commentCount: 0, turnCount: 0, skipped: 0 };
+  const commentBackend = backend || await getCommentBackend({ timeoutMs: 1200 });
+  const sourceId = getModuleCommentBundleSourceId(normalized, targetEntryId);
   const targetId = String(targetEntryId || '').trim();
-  let commentCount = 0;
-  let turnCount = 0;
-
-  for (const [index, comment] of normalized.comments.entries()) {
-    const oldId = String(comment?.id || '').trim();
-    const newId = makeImportedCommentId(oldId, sourceEntryId, targetId, index + 1);
-    const data = cloneForBackup(comment);
-    data.entryId = remapModuleCommentThreadId(data.entryId, sourceEntryId, targetId) || targetId;
-    delete data.id;
-    delete data.exportOrder;
-    delete data.threadOrder;
-    await commentBackend.saveBackupComment(newId, data);
-    commentCount += 1;
-  }
-
-  if (commentBackend.saveBackupCommentTurn) {
-    for (const turn of normalized.commentTurns) {
-      const data = cloneForBackup(turn);
-      const oldThreadId = String(data.threadId || data.id || '').trim();
-      const newThreadId = remapModuleCommentThreadId(oldThreadId, sourceEntryId, targetId);
-      data.threadId = newThreadId;
-      delete data.id;
-      await commentBackend.saveBackupCommentTurn(newThreadId, data);
-      turnCount += 1;
+  const { importCommentRecords } = await import('./modules/comments/comment-import.mjs?v=20261213-additive-v1');
+  return importCommentRecords(commentBackend, {
+    comments: normalized.comments,
+    turns: normalized.commentTurns,
+    suffix: sourceId === targetId ? '' : '__' + slugify(targetId),
+    mapThread(threadId) {
+      if (!threadId) return targetId;
+      if (parseCommentThreadLocation(threadId).baseEntryId !== sourceId) {
+        throw new Error('Das Paket enthält Kommentare eines anderen Moduls. Bitte die Quelldatei prüfen.');
+      }
+      return remapModuleCommentThreadId(threadId, sourceId, targetId);
     }
-  }
-
-  return { commentCount, turnCount };
+  });
 }
 
 function collectAllModuleExportPayloads() {
@@ -239,11 +212,49 @@ function normalizeMasterModulePackagePayload(parsed) {
   const items = Array.isArray(parsed.modules) ? parsed.modules : [];
   const modules = items.map(item => normalizeModuleImportPayload(item));
   if (!modules.length) throw new Error('Das Masterpaket enthält keine Module.');
+  if (new Set(modules.map(item => item.entry.id)).size !== modules.length) {
+    throw new Error('Das Masterpaket enthält dieselbe Modul-ID mehrfach. Bitte die Quelldatei prüfen.');
+  }
   return {
     version: Number(parsed.version) || 1,
     summary: parsed.summary || {},
     modules
   };
+}
+
+async function persistModuleImport(items, { master = false, onLocalSave } = {}) {
+  const bundles = items.filter(item => item.commentBundle);
+  const syncNow = master || bundles.length > 0;
+  const payload = await commitModuleImportLocally(items, syncNow);
+  onLocalSave?.();
+  const result = { commentCount: 0, turnCount: 0, skipped: 0, localOnly: true };
+  if (!syncNow) return result;
+
+  let step = 'Online-Abgleich';
+  try {
+    const backend = bundles.length ? await getCommentBackend({ timeoutMs: 1200 }) : null;
+    if (!backend?._localFallback) {
+      updateFirebaseSyncStatus('syncing', 'Import lokal gespeichert. Online-Abgleich läuft …');
+      await syncImportedModuleStore(payload);
+      result.localOnly = false;
+    } else {
+      scheduleRemoteModuleStoreSave(payload);
+    }
+    step = 'Kommentarimport';
+    for (const item of bundles) {
+      const saved = await importModuleCommentsBundle(item.commentBundle, item.entry.id, backend);
+      result.commentCount += saved.commentCount;
+      result.turnCount += saved.turnCount;
+      result.skipped += saved.skipped;
+      result.localOnly ||= saved.localOnly;
+    }
+  } catch (error) {
+    const message = `Module lokal gespeichert. ${step} unvollständig. ${error.message || ''} Beim Wiederholen bleiben vorhandene Kommentare erhalten.`;
+    updateFirebaseSyncStatus('error', message);
+    throw new Error(message, { cause: error });
+  }
+  updateFirebaseSyncStatus(result.localOnly ? 'local' : 'synced', result.localOnly ? 'Import nur lokal gespeichert.' : 'Import synchronisiert.');
+  return result;
 }
 
 async function applyAllModulePackagesPayload(parsed) {
@@ -259,57 +270,21 @@ async function applyAllModulePackagesPayload(parsed) {
   if (!confirmBackupBeforeDestructiveImport('Masterpaket importieren', `Module: ${master.modules.length}\nKommentare: ${summary.commentCount} in ${summary.threadCount} Threads\nRedestab-Staende: ${summary.turnCount}`)) {
     return;
   }
-  if (!confirm(`Masterpaket importieren?\n\nModule: ${master.modules.length}\nKommentare: ${summary.commentCount} in ${summary.threadCount} Threads\nRedestab-Stände: ${summary.turnCount}\n\nGleiche Modul-IDs und gleiche Kommentar-IDs werden überschrieben.`)) {
+  if (!confirm(`Masterpaket importieren?\n\nModule: ${master.modules.length}\nKommentare: ${summary.commentCount} in ${summary.threadCount} Threads\nRedestab-Stände: ${summary.turnCount}\n\nModule mit gleicher ID werden ersetzt. Vorhandene Kommentare und Redestab-Stände bleiben erhalten.`)) {
     return;
   }
 
   setModuleEditorStatus('Masterpaket wird importiert...');
   updateFirebaseSyncStatus('syncing', 'Masterpaket wird eingespielt...');
 
-  for (const item of master.modules) {
-    const entry = sanitizeModuleEntry(item.entry);
-    const section = cleanCustomSection({ ...item.section, entries: [] });
-    const builtin = findBuiltinSectionByEntryId(entry.id);
-    removeCustomModuleById(entry.id);
-    if (builtin) {
-      _entryOverrides[entry.id] = entry;
-      unhideModuleEntry(entry.id);
-      setModuleSectionMove(entry.id, section);
-    } else {
-      delete _entryOverrides[entry.id];
-      upsertCustomModule(section, entry);
-    }
-  }
-
-  saveModuleStore({ remote: false });
-  const storePayload = getModuleStorePayload(Date.now());
-  writeLocalModuleStorePayload(storePayload);
-  try {
-    await pushModuleStoreToFirebase(storePayload);
-    writeModuleStoreSyncMeta(storePayload);
-  } catch (error) {
-    console.warn('master module store remote import failed:', error);
-    updateFirebaseSyncStatus('error', 'Module lokal importiert, Online-Sync fehlgeschlagen.');
-    showFriendlyAppError(error, 'Module wurden lokal importiert, aber noch nicht online synchronisiert.');
-  }
-
-  let importedComments = 0;
-  let importedTurns = 0;
-  for (const item of master.modules) {
-    if (!item.commentBundle) continue;
-    const result = await importModuleCommentsBundle(item.commentBundle, item.entry.id);
-    importedComments += result.commentCount;
-    importedTurns += result.turnCount;
-  }
-
+  const result = await persistModuleImport(master.modules, { master: true, onLocalSave: renderAll });
   _moduleEditorPendingCommentImport = null;
   clearModuleEditorUndoSnapshot();
-  renderAll();
   loadSidebarFeed();
-  setModuleEditorStatus(`Masterpaket importiert: ${master.modules.length} Module, ${importedComments} Kommentare, ${importedTurns} Redestab-Stände.`);
-  warnIfModuleStoreSizeIsHigh(storePayload);
-  updateFirebaseSyncStatus('synced', 'Masterpaket importiert.');
-  showAppStatus('Modul-Masterpaket wurde importiert.', 'success');
+  const message = `Masterpaket importiert. ${master.modules.length} Module. ${summarizeCommentImport(result)}`;
+  setModuleEditorStatus(message);
+  showAppStatus(message, 'success');
+  return result;
 }
 
 function getDirectModuleImportTargetSection(sectionSignature) {
@@ -324,10 +299,11 @@ function getDirectModuleImportTargetSection(sectionSignature) {
 function getDirectModuleImportOverwriteNotice(entryId) {
   const id = String(entryId || '').trim();
   if (!id) return '';
-  const existing = findCurrentSectionByEntryId(id);
+  const existing = findCurrentSectionByEntryId(id) || resolveModuleRecord(id);
   if (!existing && !_entryOverrides[id]) return '';
   const oldSection = existing?.section ? `\nBisheriger Bereich: ${getSectionOptionLabel(existing.section)}` : '';
-  return `\n\nAchtung: Die Modul-ID "${id}" existiert bereits und wird ersetzt.${oldSection}`;
+  const previous = existing?.entry || _entryOverrides[id];
+  return `\n\nDas vorhandene Modul „${previous.title || id}“ (${id}) wird ersetzt.${oldSection}`;
 }
 
 async function applySingleModuleImportToSection(parsed, sectionSignature, options = {}) {
@@ -335,7 +311,10 @@ async function applySingleModuleImportToSection(parsed, sectionSignature, option
   const targetSection = getDirectModuleImportTargetSection(sectionSignature);
   const entryInput = sanitizeModuleEntry(imported.entry);
   const titleOverride = String(options.titleOverride || '').trim();
-  const idOverride = slugify(options.idOverride || '').slice(0, 80);
+  const idOverride = String(options.idOverride || '').trim();
+  if (idOverride && !MODULE_ID_PATTERN.test(idOverride)) {
+    throw new Error('Ungültige neue Modul-ID. Bitte nur Kleinbuchstaben, Zahlen und Bindestriche verwenden, höchstens 80 Zeichen.');
+  }
   if (titleOverride) entryInput.title = titleOverride;
   if (idOverride) entryInput.id = idOverride;
   const validation = assertValidModulePayload({
@@ -350,44 +329,24 @@ async function applySingleModuleImportToSection(parsed, sectionSignature, option
   if (options.confirm !== false) {
     const details = [
       `Modul: ${entry.title || entry.id}`,
+      `Original-ID: ${imported.entry.id}`,
+      `Ziel-ID: ${entry.id}`,
       `Zielbereich: ${getSectionOptionLabel(section)}`,
       `Seiten: ${Array.isArray(entry.pages) ? entry.pages.length : 0}`,
       `Kommentare: ${commentSummary.commentCount}`,
-      `Redestab-Staende: ${commentSummary.turnCount}`,
+      `Redestab-Stände: ${commentSummary.turnCount}`,
+      'Vorhandene Kommentare und Redestab-Stände bleiben erhalten.'
     ].join('\n');
     if (!confirm(`Modul direkt einfuegen?\n\n${details}${overwriteNotice}`)) {
       return { cancelled: true, entry, section, commentCount: 0, turnCount: 0 };
     }
   }
 
-  const builtin = findBuiltinSectionByEntryId(entry.id);
-  removeCustomModuleById(entry.id);
-  if (builtin) {
-    _entryOverrides[entry.id] = entry;
-    unhideModuleEntry(entry.id);
-    setModuleSectionMove(entry.id, section);
-  } else {
-    delete _entryOverrides[entry.id];
-    upsertCustomModule(section, entry);
-  }
-
-  saveModuleStore();
-
-  let importedComments = { commentCount: 0, turnCount: 0 };
-  if (imported.commentBundle) {
-    importedComments = await importModuleCommentsBundle(imported.commentBundle, entry.id);
-  }
-
-  renderAll();
+  const result = await persistModuleImport([{ section, entry, commentBundle: imported.commentBundle }], {
+    onLocalSave: renderAll
+  });
   if (typeof loadSidebarFeed === 'function') loadSidebarFeed();
-
-  return {
-    cancelled: false,
-    entry,
-    section,
-    commentCount: importedComments.commentCount || 0,
-    turnCount: importedComments.turnCount || 0
-  };
+  return { cancelled: false, entry, section, ...result };
 }
 
 function importModuleFileIntoSection(file, sectionSignature, options = {}) {

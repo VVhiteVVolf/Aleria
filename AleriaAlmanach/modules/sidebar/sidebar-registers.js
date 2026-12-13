@@ -44,7 +44,7 @@ const ALMANACH_LEFT_REGISTER_ITEMS = [
 ];
 
 function buildAlmanachLeftRegisterContent(item, iconSrc) {
-  return `<img src="${escapeHtml(iconSrc)}" alt="" loading="lazy" decoding="async">
+  return `<img src="${escapeHtml(archiveThumbnailUrl(iconSrc))}" alt="" loading="lazy" decoding="async">
     <span class="almanach-left-register-copy">
       <strong>${escapeHtml(item.label)}</strong>
       <small>${escapeHtml(item.note || 'Noch nicht verknüpft')}</small>

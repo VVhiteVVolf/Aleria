@@ -31,7 +31,9 @@ export function mountSceneTradeActorPickers(root, { getAccounts, canEdit, onSele
     picker.dataset.pickerLimit = String(limit);
     picker.querySelector('[data-trade-actor-options]').innerHTML = records.slice(0, limit).map(account => {
       const value = picker.dataset.pickerActor === 'true' ? account.id : account.key;
-      return `<button type="button" class="scene-trade-actor-option" data-trade-picker-value="${html(value)}" role="option" aria-selected="${value === picker.dataset.pickerValue}"${account.definitionsReady === false ? ' disabled' : ''}>${renderSceneTradeActorAvatar(account)}<span class="scene-trade-actor-name">${html(account.name)}${account.definitionsReady === false ? '<small>Inventar wird vorbereitet …</small>' : account.kind === 'group' ? '<small>Gruppenkasse</small>' : ''}</span></button>`;
+      const controlsWallet = ['payerKey', 'sellerKey'].includes(picker.dataset.pickerField);
+      const reason = controlsWallet && account.walletError || (account.definitionsReady === false ? 'Inventar wird vorbereitet …' : '');
+      return `<button type="button" class="scene-trade-actor-option" data-trade-picker-value="${html(value)}" role="option" aria-selected="${value === picker.dataset.pickerValue}"${reason ? ' disabled' : ''}>${renderSceneTradeActorAvatar(account)}<span class="scene-trade-actor-name">${html(account.name)}${reason ? `<small>${html(reason)}</small>` : account.kind === 'group' ? '<small>Gruppenkasse</small>' : ''}</span></button>`;
     }).join('') || `<p class="scene-trade-actor-hint">${html(emptyMessage)}</p>`;
     if (records.length > limit) picker.querySelector('[data-trade-actor-options]').insertAdjacentHTML('beforeend', '<button type="button" class="scene-trade-actor-add" data-trade-picker-more>Weitere Personen zeigen</button>');
   }

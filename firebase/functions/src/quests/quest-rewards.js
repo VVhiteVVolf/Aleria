@@ -1,5 +1,5 @@
 import { HttpsError } from 'firebase-functions/v2/https';
-import { normalizeQuestRewards, questId } from '../generated/quests/quest-model.js';
+import { hasQuestPayout, hasEmptyQuestReceipt, normalizeQuestRewards, questId } from '../generated/quests/quest-model.js';
 import { resolveRegisterItemTemplate } from '../mechanics/item-register-template.js';
 import { withItemInventoryRevisions } from '../items/item-inventory-update.js';
 import { prepareItemGrant } from '../items/item-grant-service.js';
@@ -15,6 +15,25 @@ export function normalizeQuestAllocations(input, party, groupModuleId = '') {
     seen.add(key); return { ...(kind === 'group' ? { kind } : {}), recordId, rewards: normalizeQuestRewards(row.rewards) };
   });
 }
+export function questRewardDistribution(plan, run) {
+  const rewardPlan = normalizeQuestAllocations(plan || [], run.party, run.groupModuleId).filter(row => row.rewards.length);
+  return { rewardPlan, rewardStatus: hasQuestPayout(rewardPlan) ? 'ready' : 'none' };
+}
+
+// Older versions could create a claim without any allocations. Permit recovery
+// only if both records independently confirm the empty transaction.
+export async function readQuestPaymentRecord(database, transaction, run) {
+  const claim = database.doc(`quest_reward_claims/${run.id}`);
+  const prior = await transaction.get(claim);
+  if (!prior.exists && !run.rewardReceipt && run.rewardStatus !== 'claimed') return { claim };
+  const receipt = prior.data();
+  if (!hasEmptyQuestReceipt(run) || !receipt || !hasEmptyQuestReceipt({ id: run.id, rewardReceipt: receipt })
+    || run.rewardReceipt.at !== receipt.at || run.rewardReceipt.actorUid !== receipt.actorUid) {
+    throw new HttpsError('already-exists', 'Die Questbelohnung wurde bereits vergeben. Nur ausstehende Belohnungen lassen sich korrigieren.');
+  }
+  return { claim, emptyReceipt: receipt };
+}
+
 // Prepare all recipients before writing any document: all-or-nothing payout.
 export async function prepareQuestPayout(database, transaction, run, actorUid, now) {
   const prepared = [], uniqueIds = new Set(), definitionPreparations = new Map();

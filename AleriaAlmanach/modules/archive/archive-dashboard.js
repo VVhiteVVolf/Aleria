@@ -139,7 +139,7 @@ function buildArchiveDashboardSceneCards(sections = [], options = {}) {
   const limit = options.activityOnly ? 12 : 4;
   const scenes = getArchiveDashboardScenes(sections, options).slice(0, limit);
   return scenes.map(item => {
-    const image = getArchiveDashboardEntryImage(item.entry, item.section);
+    const image = archiveThumbnailUrl(getArchiveDashboardEntryImage(item.entry, item.section));
     const activity = typeof getAlmanachDashboardSceneActivity === 'function'
       ? getAlmanachDashboardSceneActivity(item.entry.id)
       : null;
@@ -299,7 +299,7 @@ function buildArchiveDashboardSectionCards(sections = []) {
     const description = href ? 'Schulen, Druidenkunst & göttliche Magie' : `${stats.moduleCount} Module · ${stats.pageCount} Seiten`;
     return `
       <${tag} class="archive-dashboard-section" ${action} data-section-theme="${escapeHtml(group.theme.slug)}">
-        ${group.iconUrl ? `<img class="archive-dashboard-section-icon" src="${group.iconUrl}" alt="" loading="lazy" decoding="async">` : '<span class="archive-dashboard-section-mark" aria-hidden="true">✦</span>'}
+        ${group.iconUrl ? `<img class="archive-dashboard-section-icon" src="${archiveThumbnailUrl(group.iconUrl)}" alt="" loading="lazy" decoding="async">` : '<span class="archive-dashboard-section-mark" aria-hidden="true">✦</span>'}
         <span class="archive-dashboard-section-copy">
           <span class="archive-dashboard-section-name">${escapeHtml(group.label)}</span>
           <span class="archive-dashboard-section-meta">${escapeHtml(description)}</span>

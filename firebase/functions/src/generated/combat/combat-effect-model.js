@@ -1,4 +1,4 @@
-import { applyCombatDamage, normalizeCombatHitPointState } from './combat-state-model.js?v=20260928-equipment-art-v4';
+import { applyCombatDamage, normalizeCombatHitPointState } from './combat-hit-point-state.js';
 import { applyBerserkSurvival } from './combat-berserk-state.js';
 import { consumeDamageGuard } from './combat-damage-guard.js';
 import { resolveEquipmentDamageProtection } from '../character-equipment/equipment-damage-protection.js';

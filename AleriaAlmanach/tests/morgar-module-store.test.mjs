@@ -26,7 +26,7 @@ function moduleStore() {
     '../modules/language/morgar/morgar-tables.js', '../modules/language/morgar/morgar-entry.js',
     '../modules/language/morgar/morgar-terminology-migration.js',
     '../modules/language/morgar/morgar-migration.js', '../modules/module-store/module-entry-migrations.js',
-    '../modules/core/app-core.js', '../modules/module-editor/module-editor-cast-picker.js',
+    '../modules/core/content-safety.js', '../modules/core/app-core.js', '../modules/module-editor/module-editor-cast-picker.js',
     '../modules/module-store/module-store-tree.js', '../modules/module-store/module-store-sections.js',
     '../modules/module-store/module-store-local.js', '../modules/module-store/module-store-sync.js'
   ]) vm.runInContext(readFileSync(new URL(source, import.meta.url), 'utf8'), context, { filename: source });

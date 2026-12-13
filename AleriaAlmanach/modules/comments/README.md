@@ -1,4 +1,4 @@
-# Kommentarverbindung
+# Kommentare und Szenenbeiträge
 
 ## Fremde Stimme innerhalb eines Beitrags
 
@@ -70,20 +70,57 @@ Abständen. Offline wird nicht weiter abgefragt; ein späteres Online-/Ready-Ere
 kann eine neue Episode starten. Berechtigungs-, Authentifizierungs- und andere
 ausdrücklich terminale Fehler erzeugen keinen automatischen Wiederholungssturm.
 
-Bereits geladene Beiträge bleiben während einer Unterbrechung sichtbar. Lokale
-`localOnly`-Beiträge und Entwürfe werden weder gelöscht noch automatisch gesendet.
-Die Wiederverbindung aktualisiert den Leserbereich, ohne das Kommentarformular
-neu aufzubauen. Lade-/Abonnementgenerationen schützen Szenenwechsel, geschlossene
-Dialoge und verspätete Rückrufe.
+Bereits geladene Beiträge bleiben während einer Unterbrechung sichtbar. Bei der
+Wiederverbindung liest `comments-thread.js` die mit `localOnly` markierten
+Beiträge erneut aus dem lokalen Speicher. Damit erscheinen auch nachträgliche
+lokale Änderungen. Bei gleicher ID zeigt die Ansicht die Online-Fassung einmal
+an. Lokale Beiträge und Entwürfe bleiben im Browser und werden bei diesem
+Abgleich nicht automatisch versendet.
+
+Der Leserbereich wird aktualisiert, ohne das Kommentarformular neu aufzubauen.
+Ein bestehendes Abonnement für denselben Thread bleibt nach dem Speichern
+aktiv. Verspätete Antworten einer verlassenen Szene oder eines geschlossenen
+Dialogs werden verworfen.
+
+## Kommentare und Redestab importieren
+
+Der ergänzende Import ist im lokalen Entwicklungsstand vom 13. Dezember 2026
+dokumentiert. Online müssen Oberfläche und Importfunktion zusammenpassen.
+
+Einzelne Kommentarbereiche und [Modulpakete](../module-store/README.md)
+verwenden denselben ergänzenden Import in `comment-import.mjs`. Bei einem
+anderen Ziel werden die Threadverweise angepasst und die Kommentar-IDs um
+eine Zielkennung ergänzt. Ältere Beiträge ohne ID erhalten eine Kennung aus
+Inhalt und Position in der Datei. Für einen erneuten Versuch dieselbe Datei
+und dasselbe Ziel verwenden.
+
+Der Import überspringt vorhandene Kommentar-IDs auch dann, wenn sie zu
+einem anderen Thread gehören. Ein vorhandener Redestab bleibt ebenfalls
+erhalten. Doppelte IDs innerhalb derselben Importliste führen zu einer
+Fehlermeldung. Die Zusammenfassung zählt ergänzte und übersprungene Datensätze.
+
+Online dürfen `admin` und `moderator` diesen Import ausführen. Die Function
+`importBackupRecords` prüft jeden Abschnitt innerhalb einer Transaktion und
+legt nur fehlende Datensätze an. Dazu muss sie `preserveExisting` und
+`missingRecords` unterstützen. Bei einer älteren Version bricht der Import ab.
+Die ausdrückliche Wiederherstellung eines Vollbackups ist ein eigener Vorgang
+und kann bestehende Daten ersetzen.
 
 ## Prüfungen
 
-Die Regressionen liegen in `AleriaAlmanach/tests/comment-connection-recovery.test.mjs`
+Die Regressionen zur Verbindung liegen in `AleriaAlmanach/tests/comment-connection-recovery.test.mjs`
 und sind in der bestehenden Prüfgruppe `almanach-runtime` eingebunden. Ergänzende
 Prüfungen schützen Kommentartransaktionen, Abonnementwiederverwendung, die
 Aktivitätsprojektion und den kompakten Synchronisationsstatus. Der lokale
 Browserablauf samt synthetischen Daten und Sichtbelegen liegt für diesen Fix unter
 `diagnostics/comments-loading-20261105/fix-browser/`.
+
+Die Importtests lassen sich vom Projektstamm aus getrennt ausführen.
+
+```powershell
+node --test AleriaAlmanach/tests/module-import-persistence.test.mjs
+node --test firebase/functions/tests/import-missing-comment-records.test.js
+```
 
 ## Fazit als Szenenbericht
 

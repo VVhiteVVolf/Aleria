@@ -1,4 +1,5 @@
-import { moneyTotal, toMinor } from '../item-register/item-register-money.js';
+import { toMinor } from '../item-register/item-register-money.js';
+import { tradeAccount as account } from './scene-trade-account.js';
 import { materializeInventoryItem, resolveItemDefinition } from '../item-definitions/item-definition-resolver.js';
 import { sceneTradeLinePrice } from './scene-trade-model.js';
 import { isInventoryPlaceholder } from '../character-inventory/inventory-placeholders.js';
@@ -25,10 +26,6 @@ export function sceneTradeGroupAvailability(data) {
 export function sceneTradeAccounts(data) {
   // Scene trading is shared by signed-in participants; record ownership is archival metadata here.
   const signedIn = !!data.access?.uid;
-  const account = (record, kind, canDebit) => ({ key: `${kind}:${record.id}`, id: record.id, kind,
-    name: record.name || record.title || record.id, record, canDebit,
-    revision: Number(kind === 'group' ? record.revision || 0 : record.inventory?.revision || 0),
-    minor: toMinor(moneyTotal(record.inventory?.moneyState || record.inventory?.money || {})) });
   return [
     ...(data.characters || []).map(record => account(record, 'character', signedIn)),
     ...sceneTradeGroupAvailability(data).filter(group => group.eligible).map(group => group.record)
@@ -37,7 +34,7 @@ export function sceneTradeAccounts(data) {
 }
 export function initializeSceneTradeDefaults(state, data, actorId = '', selectableAccounts = null) {
   data.tradeThreadId = state.threadId; data.tradeActorCharacterId = state.actorCharacterId || actorId;
-  const accounts = selectableAccounts || sceneTradeAccounts(data), debitAccounts = accounts.filter(account => account.canDebit);
+  const accounts = selectableAccounts || sceneTradeAccounts(data), debitAccounts = accounts.filter(account => account.canDebit && !account.walletError);
   const actor = debitAccounts.find(account => account.kind === 'character' && account.id === actorId)
     || debitAccounts.find(account => account.kind === 'character');
   if (!accounts.some(account => account.key === state.payerKey && account.canDebit)) state.payerKey = actor?.key || debitAccounts[0]?.key || '';
@@ -85,6 +82,7 @@ export function addSceneTradeBuy(state, product, makeId = () => crypto.randomUUI
     priceMode: referenceUnitMinor == null ? 'agreed' : 'standard', agreedTotalMinor: null, priceNeedsReview: false });
 }
 export function addSceneTradeSell(state, item, account, offers, makeId = () => crypto.randomUUID()) {
+  if (account?.walletError) throw Error(account.walletError);
   if (!account?.canDebit) throw Error('Zum Verkaufen ist eine aktive Anmeldung erforderlich.');
   if (isInventoryPlaceholder(item)) throw Error('Dieser unveränderte Editor-Platzhalter ist noch kein verkäuflicher Gegenstand.');
   if (state.lines.some(line => line.direction === 'sell' && line.sellerKey === account.key && line.itemId === item.id)) throw Error('Dieser Gegenstand liegt bereits in der Bestellung.');
@@ -135,6 +133,7 @@ export function sceneTradeSummary(state, data, availableAccounts = sceneTradeAcc
       if (!item || Number(item.quantity ?? 1) < line.quantity) errors.push(`„${line.title}“ ist nicht mehr in dieser Menge im Inventar.`);
     }
     if (!source) errors.push('Ein gewählter Geldbeutel oder Bestand ist nicht mehr verfügbar.');
+    else if (source.walletError) errors.push(source.walletError);
     else if (!source.canDebit) errors.push('Für den Handel ist eine aktive Anmeldung erforderlich.');
     if (!recipient) errors.push('Ein Empfänger ist nicht mehr verfügbar.');
     touched.add(sourceKey); touched.add(line.recipientKey);

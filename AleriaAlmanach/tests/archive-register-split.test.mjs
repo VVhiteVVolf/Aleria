@@ -27,6 +27,20 @@ function harness(sections) {
   };
 }
 
+test('only the untouched placeholder is omitted in reader views, without changing stored entries or threads', () => {
+  const shell = { id: 'ph-platzhalter', title: '[PLATZHALTER]', pages: [] };
+  const active = scene('b', 'legacy-discussion');
+  const source = section(legacyTab, [], [shell, active], 'root');
+  const { api, resolveThread } = harness([source]);
+  const view = api.readerSections([source]);
+  assert.deepEqual(Array.from(view[0].entries, entry => entry.id), ['b']);
+  assert.equal(api.getStoredSection(view[0]), source);
+  assert.equal(source.entries[0], shell);
+  assert.equal(resolveThread('b::session:legacy-discussion', view).entry, active);
+  shell.pages.push({ sessionPage: true, commentThreadKey: 'existing' });
+  assert.equal(api.readerSections([source])[0].entries[0], shell);
+});
+
 test('geography and empty boroughs go to Spielbereich, related customs go to Völker', () => {
   const forge = scene('coeddu-schmiede', 'bespielte-werkstatt');
   const dance = scene('drachentanz-volkstanz', 'abend');

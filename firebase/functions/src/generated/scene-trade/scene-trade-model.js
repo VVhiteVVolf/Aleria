@@ -1,6 +1,7 @@
 import { createGrantedItem } from '../item-register/item-register-model.js';
 import { resalePrice } from '../item-register/item-register-trade.js';
-import { formatMoney, moneyState, moneyTotal, toMinor } from '../item-register/item-register-money.js';
+import { formatMoney, moneyStateFromMinor, toMinor } from '../item-register/item-register-money.js';
+import { walletMinor } from '../item-register/item-wallet.js';
 import { isInventoryPlaceholder } from '../character-inventory/inventory-placeholders.js';
 import { attachInventoryEquipment } from '../character-equipment/character-equipment-registration.js';
 import { isItemDefinitionStackable } from '../item-definitions/item-definition-model.js';
@@ -233,10 +234,9 @@ export function applySceneTradeOrder({ records: originalRecords, lines, merchant
     if (record.inventory.items.length > MAX_ITEMS) throw Error('Das Empfängerinventar überschreitet die 80 Inventareinträge.');
     const account = accounts.get(record.key);
     if (!account) continue;
-    const balance = add(toMinor(moneyTotal(record.inventory.moneyState || record.inventory.money)), account.netMinor);
+    const balance = add(walletMinor(record.inventory.moneyState || record.inventory.money), account.netMinor);
     if (balance < 0) throw Error(`${record.name || 'Die Figur'} besitzt nicht genug Geld.`);
-    if (toMinor(balance / 100) !== balance) throw Error('Der Geldbetrag ist zu groß, um ihn genau zu speichern.');
-    record.inventory.moneyState = moneyState(balance / 100);
+    record.inventory.moneyState = moneyStateFromMinor(balance);
     record.inventory.money = formatMoney(record.inventory.moneyState);
   }
   return { records: [...records.values()], soldItems, claims,

@@ -55,7 +55,9 @@ test('both old masters are cousins, with plausible dates and exact portrait ages
 });
 
 test('existing spouses keep world identities and the continuation follows the husband', () => {
-  assertMirroredCrossFamilyBatch([{family},{family:tlawd}]);
+  // Follow the full registry since both households now have further in-laws.
+  const reviewed = new Map([family, tlawd].map(item => [item.document.id, item]));
+  assertMirroredCrossFamilyBatch(FAMILY_REGISTRY.map(row => ({ family: reviewed.get(row.id) || row.family })));
   for (const [id, world] of [['einion','person--family-tree--einion'],['ulaena','person--family-tree--ulaena']]) {
     assert.equal(family.persons.find(p => p.id === id).worldPersonId, world);
     assert.equal(tlawd.persons.find(p => p.id === id).worldPersonId, world);
@@ -87,9 +89,11 @@ test('staff tabs have individual posts, including vacancies, with no small child
 test('standard weapons and armour retain register prices beside the five own ranges', () => {
   const catalog = entry.pages[4].tradeCatalog;
   assert.equal(catalog.categories.length,7);
-  assert.equal(catalog.items.length,71);
+  const expectedIds = [...GOFRANN_STANDARD_ITEMS.map(item => item.id), ...GOFRANN_PRODUCTS.map(item => `gofrann:${item.key}`)];
+  assert.deepEqual(catalog.items.map(item => item.id), expectedIds);
+  assert.equal(new Set(expectedIds).size, expectedIds.length);
   const offers = buildModuleOffers([entry]);
-  assert.equal(offers.length,71);
+  assert.equal(offers.length, expectedIds.length);
   for (const item of GOFRANN_STANDARD_ITEMS) {
     const offer = offers.find(o => o.title === item.title);
     assert.equal(offer.priceRange.minCopper, item.priceRange.minCopper, item.id);

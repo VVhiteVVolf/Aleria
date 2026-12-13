@@ -16,7 +16,11 @@ export async function loadDraigWingReview() {
     catch (error) { if (error.code === 'ENOENT') continue; throw error; }
     for (const directory of directories.filter(directory => directory.isDirectory())) {
       const file = new URL(`${directory.name}/character.json`, familyDirectory);
-      const record = JSON.parse(await readFile(file, 'utf8'));
+      // Relocated people can leave an empty or assets-only directory behind.
+      // Malformed or unreadable records must still fail the review.
+      let record;
+      try { record = JSON.parse(await readFile(file, 'utf8')); }
+      catch (error) { if (error.code === 'ENOENT') continue; throw error; }
       const linkedPerson = selected.find(person => (record.links.familyTree || []).some(link => link.familyId === 'haus-draig' && link.personId === person.id));
       if (!worldIds.has(record.identity.worldPersonId) && !linkedPerson) continue;
       characters.push({ worldPersonId: linkedPerson?.worldPersonId || record.identity.worldPersonId, characterId: record.character.id,

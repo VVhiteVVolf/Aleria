@@ -30,31 +30,54 @@ export async function prepareInventoryCompanionWrites({ transaction, db, doc, ch
   return writes;
 }
 
-export async function saveLinkedCreature({ db, doc, runTransaction, id, data, forceOverwrite = false, returnRecord = false }) {
+async function updateCompanionOwner({ transaction, db, doc, id, current, data }) {
+  const origin = current.itemOrigin;
+  const characterRef = doc(db, 'characters', origin.ownerCharacterId);
+  const characterSnapshot = await transaction.get(characterRef);
+  const character = characterSnapshot.data();
+  const characterLock = await transaction.get(doc(db, 'combat_profile_locks', 'characters', 'records', origin.ownerCharacterId));
+  if (characterLock.data()?.activeEncounterKeys?.length) throw new Error('Die Besitzerfigur nimmt gerade an einem Kampf teil.');
+  const next = { ...current, ...data, itemOrigin: origin, id };
+  const inventory = inventoryWithCreatureIdentity(character || {}, next);
+  if (['name', 'portrait', 'notes'].some(field => next[field] !== current[field])) {
+    const revision = Math.max(Date.now(), Number(character.inventory?.revision || 0) + 1);
+    transaction.update(characterRef, { inventory: { ...inventory, revision }, updatedAt: new Date().toISOString() });
+  }
+}
+
+const revisionLabels = { combatProfile: 'Kampfprofil', loot: 'Beute', biography: 'Biographie' };
+
+// The creature can be assigned to an owner while the editor is open. Resolve
+// the binding and both revisions again on each Firestore transaction attempt.
+export async function saveCreatureRecord({ db, doc, runTransaction, id, data, userId,
+  requireOwner = false, forceOverwrite = false, returnRecord = false }) {
+  const { ownerUid: ignoredOwnerUid, createdBy: ignoredCreatedBy, ...safeData } = data || {};
   return runTransaction(db, async transaction => {
     const ref = doc(db, 'creatures', id);
     const snap = await transaction.get(ref);
     const current = snap.data();
     const lock = await transaction.get(doc(db, 'combat_profile_locks', 'creatures', 'records', id));
-    if (lock.data()?.activeEncounterKeys?.length) throw new Error('Der Begleiter nimmt gerade an einem Kampf teil.');
-    if (!forceOverwrite && detectStaleCharacterFields(current, data, { combatProfile: 'Kampfprofil', loot: 'Beute', biography: 'Biographie' }).length) throw new Error('Der Kreaturenbogen wurde zwischenzeitlich geändert. Bitte neu öffnen.');
-    const origin = current?.itemOrigin;
-    if (!origin?.ownerCharacterId) throw new Error('Die Besitzerzuordnung wurde geändert. Bitte den Kreaturenbogen neu öffnen.');
-    const characterRef = doc(db, 'characters', origin.ownerCharacterId);
-    const characterSnapshot = await transaction.get(characterRef);
-    const character = characterSnapshot.data();
-    const characterLock = await transaction.get(doc(db, 'combat_profile_locks', 'characters', 'records', origin.ownerCharacterId));
-    if (characterLock.data()?.activeEncounterKeys?.length) throw new Error('Die Besitzerfigur nimmt gerade an einem Kampf teil.');
-    const next = { ...current, ...data, itemOrigin: origin, id };
-    const inventory = inventoryWithCreatureIdentity(character || {}, next);
-    if (['name', 'portrait', 'notes'].some(field => next[field] !== current[field])) {
-      const revision = Math.max(Date.now(), Number(character.inventory?.revision || 0) + 1);
-      transaction.update(characterRef, { inventory: { ...inventory, revision }, updatedAt: new Date().toISOString() });
+    if (lock.data()?.activeEncounterKeys?.length) throw new Error('Diese Kreatur nimmt gerade an einem Kampf teil. Bitte den Kampf zuerst beenden.');
+    const stale = detectStaleCharacterFields(current, safeData, revisionLabels);
+    if (!forceOverwrite && stale.length) {
+      throw new Error(`Der Kreaturenbogen wurde zwischenzeitlich geändert (${stale.join(' und ')}). Bitte neu öffnen.`);
     }
-    const fields = ['combatProfile', 'loot', 'biography'];
+    const origin = current?.itemOrigin;
+    if (origin?.ownerCharacterId) {
+      await updateCompanionOwner({ transaction, db, doc, id, current, data: safeData });
+    } else if (requireOwner) {
+      throw new Error('Die Besitzerzuordnung wurde geändert. Bitte den Kreaturenbogen neu öffnen.');
+    }
+    const fields = Object.keys(revisionLabels);
     const revision = Math.max(Date.now(), ...fields.map(field => Number(current?.[field]?.revision || 0) + 1));
-    const stamped = stampFreshRevisions(data, fields, revision);
-    transaction.set(ref, { ...stamped, itemOrigin: origin }, { merge: true });
-    return returnRecord ? { ...current, ...stamped, itemOrigin: origin, id } : id;
+    const payload = stampFreshRevisions(safeData, fields, revision);
+    if (origin) payload.itemOrigin = origin;
+    if (!current) Object.assign(payload, { ownerUid: userId, createdBy: userId });
+    transaction.set(ref, payload, { merge: true });
+    return returnRecord ? { ...current, ...payload, id } : id;
   });
+}
+
+export function saveLinkedCreature(options) {
+  return saveCreatureRecord({ ...options, requireOwner: true });
 }

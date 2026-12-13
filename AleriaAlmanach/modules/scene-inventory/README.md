@@ -12,9 +12,11 @@ kein Charakterkonto und besitzt keinen Bestand.
 - `scene-inventory-people.js`: wiederverwendete Avatarwähler und
   Szenenteilnehmerauflösung, Suche, Szenenfilter und priorisierte Vorschläge.
 - `scene-inventory-money-ui.js`: Geldvorschau, Gegenwerte und Schnellbeträge.
-- `scene-inventory-money.js`: gemeinsame reine Pfennigrechnung. Ein Kupfer
-  entspricht 100 Eisenpfennig; 90 Pfennig aus einem Kupfer lassen zehn
-  Pfennig übrig. Es werden weder Gegenstände noch Kampfprofile normalisiert.
+- `scene-inventory-money.js` prüft die Übergabe und berechnet die neuen
+  Geldbestände. Der lokale Entwicklungsstand nutzt dafür die
+  [gemeinsame Geldbeutelprüfung](../scene-trade/README.md#geldbeutel).
+  Wer von einem Kupfer 90 Pfennig übergibt, behält zehn Pfennig.
+  Gegenstände und Kampfprofile bleiben unverändert.
 - `scene-inventory-money-client.js`: vorhandener Firebase-Kontext,
   Geldrequest und nach UID/Thread getrennte offene Vorgänge.
 - `inventory-transactions/inventory-transaction-submission.js`: gemeinsamer
@@ -64,7 +66,7 @@ Der echte Controller wird mit `scene-inventory-money.browser.mjs` und
 abgeschottetem Fixturetransport auf Desktop und Mobil geprüft.
 
 Backendfälle liegen in `firebase/functions/tests/inventory-transfer.test.js`
-und `tests/integration/inventory-transfer.integration.mjs`. Letztere erlauben
+und `firebase/functions/tests/integration/inventory-transfer.integration.mjs`. Letztere erlauben
 nur den lokalen Demo-Emulator. Produktionsinventare sind kein Testmaterial.
 
 Frontend und der aktualisierte Callable `commitInventoryTransfer` gehören

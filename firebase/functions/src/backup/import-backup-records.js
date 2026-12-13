@@ -68,6 +68,33 @@ function normalizeRecord(kind, input, request, importedAt) {
   };
 }
 
+// Module and thread imports are additive. Unlike a full restore, they may
+// never replace a newer contribution or turn, even during concurrent writes.
+async function importMissingCommentRecords(database, kind, records, request) {
+  if (!['comments', 'commentTurns'].includes(kind)) fail('invalid-argument', 'Nur Kommentare und Redestab-Stände können ergänzt werden.');
+  const incoming = new Map();
+  for (const record of records) {
+    const raw = String(record?.id || '').trim();
+    const id = cleanId(raw);
+    if (id !== raw || incoming.has(id)) fail('invalid-argument', 'Die Import-ID ist zu lang oder doppelt vergeben.');
+    if (kind === 'comments' ? !String(record.entryId || '').trim() : record.threadId !== id) {
+      fail('invalid-argument', 'Der Kommentarbereich ist ungültig.');
+    }
+    incoming.set(id, record);
+  }
+  const collection = database.collection(COLLECTIONS[kind]);
+  const refs = [...incoming.keys()].map(id => collection.doc(id));
+  const importedAt = new Date().toISOString();
+  return database.runTransaction(async transaction => {
+    const snapshots = await transaction.getAll(...refs);
+    const missing = snapshots.filter(snapshot => !snapshot.exists);
+    for (const { id, ref } of missing) {
+      transaction.create(ref, normalizeRecord(kind, incoming.get(id), request, importedAt));
+    }
+    return { kind, imported: missing.length, skipped: snapshots.length - missing.length };
+  });
+}
+
 export const importBackupRecords = onCall({
   region: 'europe-west1',
   maxInstances: 3,
@@ -81,12 +108,16 @@ export const importBackupRecords = onCall({
   const kind = String(payload.kind || '');
   const collectionName = COLLECTIONS[kind];
   if (!collectionName) fail('invalid-argument', 'Unbekannte Importart.');
-  const records = Array.isArray(payload.records) ? payload.records : [];
-  if (!records.length || records.length > MAX_RECORDS) {
+  // A distinct field ensures an older deployment rejects an additive
+  // request rather than silently treating it as a destructive restore.
+  const additive = payload.preserveExisting === true;
+  const records = additive ? payload.missingRecords : payload.records;
+  if (!Array.isArray(records) || !records.length || records.length > MAX_RECORDS) {
     fail('invalid-argument', `Ein Importabschnitt muss 1 bis ${MAX_RECORDS} Datensätze enthalten.`);
   }
 
   const database = getFirestore();
+  if (additive) return importMissingCommentRecords(database, kind, records, request);
   if (['characters', 'creatures'].includes(kind)) return database.runTransaction(async transaction => {
     const definitions = await readItemDefinitionIndex(database, transaction, records, { verifyHolders: false });
     const claims = [], writes = [];
@@ -118,4 +149,4 @@ export const importBackupRecords = onCall({
   return { kind, imported: records.length, stateAuthority: kind === 'comments' ? 'profile-snapshot' : null };
 });
 
-export const backupImportInternals = Object.freeze({ isMechanicalComment, normalizeImportedComment });
+export const backupImportInternals = Object.freeze({ isMechanicalComment, normalizeImportedComment, importMissingCommentRecords });

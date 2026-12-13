@@ -397,14 +397,16 @@ function validateModulePageAssets(errors, page, index) {
 }
 
 function findModuleIdConflict(entryId, context) {
-  const sourceId = context?.sourceEntryId || '';
-  const sourceKind = context?.sourceKind || '';
-  const sameEditedEntry = context?.mode === 'edit' && sourceId === entryId;
-  const custom = findCustomSectionByEntryId(entryId);
-  if (custom && !(sameEditedEntry && sourceKind === 'custom')) {
+  const record = resolveModuleRecord(entryId);
+  if (context?.mode === 'edit' && context.sourceEntryId === entryId) {
+    return record?.sourceKind === context.sourceKind
+      ? ''
+      : 'Die gespeicherte Fassung hat sich geändert. Bitte den Entwurf exportieren und das Modul neu öffnen.';
+  }
+  if (record?.sourceKind === 'custom') {
     return 'Diese Modul-ID existiert bereits als eigenes Modul.';
   }
-  if (_entryOverrides[entryId] && !(sameEditedEntry && sourceKind === 'override')) {
+  if (_entryOverrides[entryId]) {
     return 'Diese Modul-ID existiert bereits als gespeicherte Bearbeitung.';
   }
   return '';

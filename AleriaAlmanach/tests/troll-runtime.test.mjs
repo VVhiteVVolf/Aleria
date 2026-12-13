@@ -64,7 +64,12 @@ test('Regeneration clamps at maximum, cannot revive, and skips second targets', 
   assert.equal(result.turnStart.restored, 2);
   assert.equal(result.actorHitPointSnapshot.after.current, base.maximumHitPoints);
   const dead = { ...actor, currentHitPoints: 0 };
-  await assert.rejects(() => service().resolveAttack({ actor: dead, target: actor }), /0 Trefferpunkten/);
+  const passed = await service().resolveAttack({ actor: dead, target: dead });
+  assert.equal(passed.turnStart, undefined);
+  assert.equal(passed.actorHitPointSnapshot, null);
+  assert.deepEqual(passed.attack.diceResults, []);
+  const attacking = { ...base, currentHitPoints: 0 };
+  await assert.rejects(() => service().resolveAttack({ actor: attacking, target: actor }), /0 Trefferpunkten/);
   assert.equal((await service().resolveAttack({ actor, target: actor }, { skipResourceCosts: true })).turnStart, undefined);
 });
 
@@ -91,7 +96,7 @@ test('Club hit resolves CON save and stun blocks actions while allowing a skippe
   assert.equal(result.secondarySaves[0].succeeded, false);
   const stunned = overlayCombatHitPointState(target, { temporaryConditions: result.targetConditionSnapshot.after });
   assert.equal(validateCombatActorProfile(stunned).ready, false);
-  await assert.rejects(() => service().resolveAttack({ actor: stunned, target: base }), /betäubt/);
+  await assert.rejects(() => service().resolveAttack({ actor: stunned, target: base }), /Betäubt.*keine selbstbestimmte Handlung/);
   const skipped = overlayCombatHitPointState({ ...wait(), characterId: 'victim' }, { temporaryConditions: result.targetConditionSnapshot.after });
   assert.equal(validateCombatActorProfile(skipped).ready, true);
 });

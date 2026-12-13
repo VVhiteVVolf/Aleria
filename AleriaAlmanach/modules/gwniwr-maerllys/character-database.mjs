@@ -14,6 +14,24 @@ function mergeFamilyProjections(existing=[],reviewed=[]){
  return [...merged.values()];
 }
 
+// Replaying a dated import must not turn a later change to a family tree
+// (e.g. a different display name or portrait) into a new historical receipt.
+function isRecordedFamilySnapshot(record, entry) {
+ const { character, sourcePath, exportedAt } = entry;
+ if (record.sync.sourceArchive !== sourcePath || record.sync.sourceExportedAt !== exportedAt) return false;
+ const sources = character.genealogy?.sources;
+ if (!sources?.length || !sources.every(source => record.links.familyTree.some(link =>
+  link.familyId === source.familyId && link.personId === source.personId && link.url && link.url === source.url))) return false;
+ const withoutFingerprints = genealogy => ({
+  ...genealogy, sources: genealogy?.sources?.map(({ fingerprint, ...link }) => link)
+ });
+ return !isDeepStrictEqual(character.genealogy, record.character.genealogy)
+  && isDeepStrictEqual(withoutFingerprints(character.genealogy), withoutFingerprints(record.character.genealogy))
+  && isDeepStrictEqual(character.identity, record.character.identity)
+  && record.sources.firestoreExports.some(source => isDeepStrictEqual(source.genealogy, record.character.genealogy)
+    && Object.entries(character).every(([key, value]) => key === 'genealogy' || isDeepStrictEqual(source[key], value)));
+}
+
 /** Apply only reviewed family metadata on the caller's own database basis. */
 export function projectTailoringCharacterDatabase(basis, families){
  const prior=[...REVIEWED_EXISTING_CHARACTERS,...basis.snapshot.characters.filter(c=>!REVIEWED_EXISTING_CHARACTERS.some(p=>p.id===c.id))];
@@ -44,6 +62,7 @@ export function projectTailoringCharacterDatabase(basis, families){
   const row=basis.registry.records.find(r=>r.firestoreDocumentId===entry.character.id);
   assert.ok(existing&&previous&&row,'Bestehende Akte unvollständig '+entry.character.id);
   if(hasNewerCharacterRecordProjection({...basis,record:existing,sourcePath:entry.sourcePath,exportedAt:entry.exportedAt}))return{record:existing,path:row.path,snapshotCharacter:previous};
+  if(isRecordedFamilySnapshot(existing,entry))return{record:existing,path:row.path,snapshotCharacter:previous};
   const next=structuredClone(existing),person=structuredClone(previous),character=structuredClone(existing.character);
   const own=existing.local?.authoredFeature===TAILORING_CHARACTER_FEATURE;
   const fields=own?Object.keys(entry.character).filter(k=>!['id','name'].includes(k))

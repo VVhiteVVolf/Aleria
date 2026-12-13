@@ -6,6 +6,7 @@ import { requestItemRegister } from '../modules/item-register/item-register-dema
 import { mountInventoryChooser } from '../modules/landing/group-landing-inventory-editor.js';
 import { createSceneElementAiScene } from '../modules/scene-elements/scene-element-ai-guide.js';
 import { collectSceneElementParticipants } from '../modules/scene-elements/scene-element-conditions.js';
+import { SCENE_ELEMENT_TYPES } from '../modules/scene-elements/scene-element-model.js';
 
 const tick = () => new Promise(resolve => setImmediate(resolve));
 const deferred = () => { let resolve, reject; const promise = new Promise((yes, no) => { resolve = yes; reject = no; }); return { promise, resolve, reject }; };
@@ -118,7 +119,7 @@ test('a challenge refreshes only the still-open reward picker after demand loadi
   for (const closeBeforeReady of [false, true]) {
     const wait = deferred(), fields = new Map(), refreshed = [], statuses = [];
     const root = { dataset: {}, querySelector(selector) { if (!fields.has(selector)) fields.set(selector, {}); return fields.get(selector); } };
-    const context = vm.createContext({ console, Map, crypto, submitting: false, activeThreadId: '', editingComment: null, draftApproaches: [],
+    const context = vm.createContext({ console, Map, crypto, SCENE_ELEMENT_TYPES, submitting: false, activeThreadId: '', editingComment: null, draftApproaches: [],
       draftAudience: {}, draftTargetActor: {}, dialogCombatContext: {}, draftCombatBound: false, operationId: '', submittedDraft: '',
       getCurrentCommentThread: () => ({ kind: 'session' }), getCurrentCommentThreadId: () => 'scene', getCachedCommentsForThread: () => [], getAvailableCommentCharacters: () => [],
       defaultApproaches: () => [{}], normalizeChallengeAudience: () => ({}), normalizeChallengeTarget: () => ({}),

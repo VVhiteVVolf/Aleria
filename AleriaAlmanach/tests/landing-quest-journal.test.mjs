@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import vm from 'node:vm';
 import { readFile } from 'node:fs/promises';
+import { setImmediate as flush } from 'node:timers/promises';
 import { createLandingPage, normalizeLandingData } from '../modules/landing/landing-model.js';
 import { normalizeLandingQuestJournal, landingQuestJournalShell, landingQuestJournalHref } from '../modules/landing/landing-quest-model.js';
 import { mountLandingQuestJournal, unmountLandingQuestJournal } from '../modules/landing/landing-quest-journal.js';
@@ -106,4 +107,92 @@ test('editor preview never initializes Firebase or modifies a real run', () => {
   const content={innerHTML:''},host={querySelector:()=>content,addEventListener(){}},context={root:{querySelector:()=>host},entry:{id:'preview'},page:createLandingPage(),preview:true};
   let connections=0;mountLandingQuestJournal(context,{client:async()=>{connections++;},catalog:async()=>({quests:[]})});
   assert.equal(connections,0);assert.match(content.innerHTML,/Vorschau/);unmountLandingQuestJournal(context);
+});
+
+function mountedJournal(t, client, catalog) {
+  const content = { innerHTML: '' }, host = { querySelector: () => content, addEventListener() {} };
+  const context = { root: { querySelector: () => host }, entry: { id: 'group:one' }, page: createLandingPage() };
+  context.page.landing.questJournal.questIds = ['pinned'];
+  mountLandingQuestJournal(context, { client, catalog });
+  t.after(() => unmountLandingQuestJournal(context));
+  return { context, content };
+}
+const publicCatalog = () => ({ quests: [
+  { id: 'module:one', title: 'Öffentlicher Auftrag', links: { modules: ['group:one'] } },
+  { id: 'pinned', title: 'Auswahl & Planung', links: { modules: [] } },
+  { id: 'other', title: 'Fremder Auftrag', links: { modules: ['group:two'] } }
+] });
+
+test('group-specific public links work before Firebase connects and survive a connection failure', async t => {
+  const client = Promise.withResolvers();
+  const { content } = mountedJournal(t, () => client.promise, publicCatalog);
+  await flush();
+  assert.match(content.innerHTML, /quest=module%3Aone&amp;group=group%3Aone/);
+  assert.match(content.innerHTML, /quest=pinned&amp;group=group%3Aone/);
+  assert.match(content.innerHTML, /Auswahl &amp; Planung/);
+  assert.match(content.innerHTML, /module=group%3Aone&amp;view=active/);
+  assert.match(content.innerHTML, /group=group%3Aone&amp;view=available/);
+  assert.doesNotMatch(content.innerHTML, /Fremder Auftrag|Noch keine verknüpfte Gruppe|Unterwegs · 0/);
+  client.reject(Error('offline'));
+  await flush();
+  assert.match(content.innerHTML, /Öffentlicher Auftrag/);
+  assert.match(content.innerHTML, /derzeit nicht verbunden/);
+});
+
+test('a late catalog preserves live titles, unique links and read-only group context', async t => {
+  const catalog = Promise.withResolvers();
+  let push, fail, request;
+  const { content } = mountedJournal(t, () => ({
+    context(input, next, error) { request = input; push = next; fail = error; return () => {}; }
+  }), () => catalog.promise);
+  await flush();
+  assert.deepEqual(request.questIds, ['pinned']);
+  assert.equal(request.moduleId, 'group:one');
+  push({ quests: [{ id: 'module:one', title: 'Neue Fassung' }], runs: [] });
+  assert.match(content.innerHTML, /Neue Fassung/);
+  catalog.resolve(publicCatalog());
+  await flush();
+  assert.equal(content.innerHTML.match(/quest=module%3Aone/g)?.length, 1);
+  assert.match(content.innerHTML, /Neue Fassung/);
+  assert.match(content.innerHTML, /quest=pinned/);
+  assert.doesNotMatch(content.innerHTML, /Öffentlicher Auftrag|Fremder Auftrag/);
+  fail(Error('offline'));
+  assert.match(content.innerHTML, /quest=pinned/);
+  assert.match(content.innerHTML, /derzeit nicht verbunden/);
+  push({ quests: [], runs: [] });
+  assert.match(content.innerHTML, /Öffentlicher Auftrag/);
+});
+
+test('a catalog failure leaves the live group journal available', async t => {
+  const { content } = mountedJournal(t, () => ({
+    context(_input, next) { next({ quests: [{ id: 'live', title: 'Online' }], runs: [] }); return () => {}; }
+  }), async () => { throw Error('unavailable'); });
+  await flush();
+  assert.match(content.innerHTML, /quest=live&amp;group=group%3Aone/);
+  assert.match(content.innerHTML, /Questkatalog konnte nicht geladen werden/);
+});
+
+test('a guest journey is linked without suggesting a group payout or a real party', async t => {
+  const guest = { id: 'guest:one', guest: true, status: 'active', title: 'Reise', rewardStatus: 'none',
+    party: [{ kind: 'guest', name: 'Virtueller Reisender' }] };
+  const { content } = mountedJournal(t, () => ({
+    context(_input, next) { next({ quests: [], runs: [guest] }); return () => {}; }
+  }), publicCatalog);
+  await flush();
+  assert.match(content.innerHTML, /run=guest%3Aone/);
+  assert.match(content.innerHTML, /Gastreise/);
+  assert.doesNotMatch(content.innerHTML, /Virtueller Reisender|Belohnung/);
+});
+
+test('late catalog and connection promises cannot resurrect an unmounted journal', async t => {
+  const catalog = Promise.withResolvers(), client = Promise.withResolvers();
+  const { content, context } = mountedJournal(t, () => client.promise, () => catalog.promise);
+  const initial = content.innerHTML;
+  unmountLandingQuestJournal(context);
+  let subscriptions = 0;
+  catalog.resolve(publicCatalog());
+  client.resolve({ context() { subscriptions++; } });
+  await flush();
+  assert.equal(subscriptions, 0);
+  assert.equal(content.innerHTML, initial);
 });

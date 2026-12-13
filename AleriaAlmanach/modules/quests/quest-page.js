@@ -6,7 +6,13 @@ import { mergeAuthoredArchiveState } from '../../../Anzeigetafeln/assets/js/arch
 const root = document.querySelector('[data-quest-page]');
 if (root) {
   try {
-    const catalog = await getQuestCatalog();
+    // A stored run carries its own quest snapshot and remains usable without the catalog.
+    const catalog = await getQuestCatalog().catch(() => {
+      const notice = root.querySelector('[data-quest-catalog-status]');
+      notice.hidden = false;
+      notice.textContent = 'Der öffentliche Katalog fehlt gerade. Gespeicherte Reisen können weiterhin geöffnet werden.';
+      return { quests: [], boards: [], boardStates: [], maps: [], modules: [], scenes: [] };
+    });
     const page = mountQuestPage(root, { catalog, calendar: globalThis.AleriaCalendar,
       async mergeBoard(board, state) {
         const row = catalog.boardStates.find(row => row.boardId === board.id);
@@ -26,7 +32,7 @@ if (root) {
         return [...new Map([...STANDARD_ITEMS, ...goods, ...itemDefinitionStore.snapshot().templates].filter(item => !['pferde','vieh'].includes(item.category)).map(item => [`${item.definitionRef?.id || item.id}@${item.definitionRef?.revision || ''}`, item])).values()];
       }
     });
-    getQuestClient().then(repository => page.connect(repository)).catch(error => page.fail(error));
-    window.addEventListener('pagehide', () => page.destroy(), { once: true });
+    getQuestClient().then(repository => page.connect(repository)).catch(() => page.fail(Error('Verbindung derzeit nicht verfügbar.')));
+    window.addEventListener('pagehide', event => { if (!event.persisted) page.destroy(); });
   } catch (error) { root.querySelector('[data-quest-status]').textContent = error.message; }
 }

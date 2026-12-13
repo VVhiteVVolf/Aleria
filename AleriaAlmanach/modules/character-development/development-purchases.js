@@ -74,7 +74,7 @@ export function applyDevelopmentChoices(profile, plan) {
   const managed = new Set(DEVELOPMENT_TRAITS.map(t => t.id));
   const ownedRetired = new Set(getOwnedRetiredDevelopmentTraits(profile).map(trait=>trait.id));
   for(const id of selected)if(!managed.has(id)&&!ownedRetired.has(id))errors.push(`Unbekannter Trait: ${id}`);
-  const priorIds = new Set(next.quirks.map(q => getDevelopmentTraitId(q)||q.id));
+  const priorIds = new Set(next.quirks.filter(q => q.active !== false).map(q => getDevelopmentTraitId(q) || q.id));
   const signatures=new Set();
   next.quirks = next.quirks.filter(q => {
     const reference=getDevelopmentTraitId(q);
@@ -86,15 +86,19 @@ export function applyDevelopmentChoices(profile, plan) {
       }
       return true;
     }
-    if(!managed.has(reference))return true;
+    // The plan lists active traits only. Preserve dormant personal copies even if
+    // an active copy of the same catalogue trait is selected or removed.
+    if (!managed.has(reference) || q.active === false) return true;
     if(!selected.has(reference))return false;
     const signature=JSON.stringify([reference,q.name,q.description,q.mechanics,q.triggerRules]);
     if(signatures.has(signature)){changes.push({key:`duplicate-${q.id}`,label:'Doppeltes Katalogmerkmal zusammengeführt',before:q.name,after:'Eine Fassung'});return false;}
     signatures.add(signature);return true;
   });
   for (const trait of DEVELOPMENT_TRAITS.filter(t => selected.has(t.id))) {
-    const existing = next.quirks.find(q => getDevelopmentTraitId(q) === trait.id);
+    const copies = next.quirks.filter(q => getDevelopmentTraitId(q) === trait.id);
+    const existing = copies.find(q => q.active !== false) || copies[0];
     if (existing) {
+      if (existing.active === false) changes.push({ key: trait.id, label: 'Trait aktiviert', before: existing.name, after: 'Aktiv' });
       existing.active = true;
       if(existing.id!==trait.id)existing.developmentTraitId=trait.id;
       if(trait.id==='development-trait-arkaner-fokus'&&existing.mechanics?.attack===-1&&existing.mechanics?.spellAttack===1&&!existing.mechanics.attackScope)existing.mechanics.attackScope='weapon';

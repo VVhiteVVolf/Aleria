@@ -1,0 +1,73 @@
+@layer quest {
+.quest-disclosure {
+  margin-block: 18px;
+  border-block: 1px solid var(--q-line);
+  overflow-wrap: anywhere;
+}
+.quest-disclosure > summary {
+  padding: 14px 8px;
+  color: var(--q-green);
+  cursor: pointer;
+  font-size: 18px;
+}
+.quest-disclosure > summary small {
+  color: #705633;
+  font-size: 13px;
+}
+.quest-disclosure > summary:hover, .quest-disclosure[open] > summary {
+  background: #e6d5aa57;
+}
+.quest-disclosure > summary:focus-visible {
+  outline: 2px solid var(--q-green);
+  outline-offset: -2px;
+}
+.quest-guest-destination {
+  display: grid;
+  gap: 8px;
+  min-inline-size: 0;
+  border: 1px solid var(--q-line);
+  padding: 10px;
+}
+.quest-guest-destination legend {
+  padding-inline: 6px;
+  color: #665233;
+}
+.quest-guest-destination label {
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  color: var(--q-green);
+}
+.quest-guest-destination label:has(:checked) {
+  background: #fff9e887;
+  box-shadow: inset 3px 0 var(--q-green);
+}
+.quest-guest-destination input[type="radio"] {
+  flex: 0 0 17px;
+  width: 17px;
+  height: 17px;
+  margin: 2px 0 0;
+  accent-color: var(--q-green);
+}
+.quest-guest-destination small {
+  display: block;
+  margin-top: 4px;
+  color: #665233;
+  line-height: 1.4;
+}
+.quest-guest-time summary {
+  color: var(--q-green);
+  font-size: 14px;
+  cursor: pointer;
+  padding-block: 4px;
+}
+.quest-guest-time[open] summary {
+  margin-bottom: 10px;
+}
+.quest-form-stack .quest-error:empty {
+  display: none;
+}
+}

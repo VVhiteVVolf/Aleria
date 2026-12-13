@@ -24,11 +24,8 @@
     import { createItemRegisterFirebase } from './modules/item-register/item-register-firebase.js';
     import { createItemDefinitionsFirebase } from './modules/item-definitions/item-definition-firebase.js';
     import { createQuestBackupClient } from './modules/quests/quest-backup-client.js';
-    import { readFirebaseModuleEntry as decodeFirebaseModuleEntry } from './modules/module-store/module-entry-serialization.js';
-    import { prepareInventoryCompanionWrites, saveLinkedCreature } from './modules/item-register/item-register-companion-firebase.js?v=20261006-regional-equipment-v2';
-    import { parseModuleStoreRevision, getFirebaseModuleStoreRevision } from './modules/module-store/module-store-revision.js';
-    import { assertServerModuleStoreSnapshot, subscribeServerModuleStore } from './modules/module-store/module-store-online-source.js';
-    import { createServerModuleStoreLoader } from './modules/module-store/module-store-server-loader.js';
+    import { createModuleStoreRepository } from './modules/module-store/module-store-firebase.js';
+    import { prepareInventoryCompanionWrites, saveCreatureRecord } from './modules/item-register/item-register-companion-firebase.js?v=20261213-creature-record';
     import { createWorldDateReadRepository, WORLD_DATE_DOCUMENT } from './modules/world-date/world-date-read-repository.mjs';
 
     const app = initializeApp(firebasePublicConfig);
@@ -84,10 +81,8 @@
       'cadetBranches',
       'timeJumps'
     ]);
-    const MODULE_STORE_COLLECTION = 'char_tabs';
-    const MODULE_STORE_DOC = 'config';
-    const MODULE_STORE_ENTRY_COLLECTION = 'module_store_entries';
-    const MODULE_STORE_SPLIT_FORMAT = 'split-v1';
+    const moduleStore = createModuleStoreRepository({ db,
+      sdk: { doc, collection, getDocFromServer, getDocsFromServer, onSnapshot, runTransaction, serverTimestamp } });
     const ITEM_DATABASE_COLLECTION = 'item_database';
     const ITEM_DATABASE_DOC = 'global';
     const ITEM_DATABASE_ENTRY_COLLECTION = 'item_database_entries';
@@ -183,33 +178,6 @@
         schemaVersion: 1,
         updatedAtClient: Math.max(0, Number(data.updatedAtClient) || Date.now())
       };
-    }
-
-    function normalizeFirebaseModuleStore(data) {
-      return {
-        version: data?.version || 1,
-        updatedAtClient: parseModuleStoreRevision(data?.updatedAtClient) || Date.now(),
-        customSections: Array.isArray(data?.customSections) ? data.customSections : [],
-        moduleSectionNodes: Array.isArray(data?.moduleSectionNodes) ? data.moduleSectionNodes : [],
-        moduleNodeAssignments: data?.moduleNodeAssignments && typeof data.moduleNodeAssignments === 'object' ? data.moduleNodeAssignments : {},
-        moduleSectionMoves: data?.moduleSectionMoves && typeof data.moduleSectionMoves === 'object' ? data.moduleSectionMoves : {},
-        hiddenModuleIds: data?.hiddenModuleIds && typeof data.hiddenModuleIds === 'object' ? data.hiddenModuleIds : {},
-        archiveDashboardInsights: Array.isArray(data?.archiveDashboardInsights) ? data.archiveDashboardInsights : [],
-        entryOverrides: data?.entryOverrides && typeof data.entryOverrides === 'object' ? data.entryOverrides : {}
-      };
-    }
-
-    function getModuleEntryDocId(entryId) {
-      return encodeURIComponent(String(entryId || '').trim()).replace(/\./g, '%2E');
-    }
-
-    function serializeFirebaseModuleEntry(entry) {
-      return JSON.stringify(entry || null);
-    }
-
-    function readFirebaseModuleEntry(data) {
-      try { return decodeFirebaseModuleEntry(data); }
-      catch (error) { console.warn('module store entry JSON parse failed:', error); return null; }
     }
 
     function getItemDatabaseEntryDocId(kind, key) {
@@ -320,169 +288,6 @@
       await Promise.all(existing.docs
         .filter(item => !nextIds.has(item.id))
         .map(item => deleteDoc(doc(db, ITEM_DATABASE_ENTRY_COLLECTION, item.id))));
-    }
-
-    function buildSplitModuleStore(data) {
-      const normalized = normalizeFirebaseModuleStore(data);
-      const docs = [];
-      const customSections = normalized.customSections.map((section, sectionIndex) => {
-        const entries = Array.isArray(section?.entries) ? section.entries : [];
-        const entryIds = [];
-        entries.forEach((entry, entryIndex) => {
-          const entryId = String(entry?.id || '').trim();
-          if (!entryId) return;
-          entryIds.push(entryId);
-          docs.push({
-            id: getModuleEntryDocId(entryId),
-            data: {
-              entryId,
-              moduleKind: 'custom',
-              section: {
-                key: String(section?.key || '').trim(),
-                tab: String(section?.tab || '').trim(),
-                desc: String(section?.desc || '').trim(),
-                ...(section?.iconUrl ? { iconUrl: String(section.iconUrl).trim() } : {}),
-                nodeId: String(section?.nodeId || '').trim(),
-                path: Array.isArray(section?.path) ? section.path.map(part => String(part || '').trim()).filter(Boolean) : []
-              },
-              sectionIndex,
-              entryIndex,
-              entry: null,
-              entryJson: serializeFirebaseModuleEntry(entry),
-              updatedAtClient: normalized.updatedAtClient,
-              schemaVersion: 1
-            }
-          });
-        });
-        return {
-          key: String(section?.key || '').trim(),
-          tab: String(section?.tab || '').trim(),
-          desc: String(section?.desc || '').trim(),
-          ...(section?.iconUrl ? { iconUrl: String(section.iconUrl).trim() } : {}),
-          nodeId: String(section?.nodeId || '').trim(),
-          path: Array.isArray(section?.path) ? section.path.map(part => String(part || '').trim()).filter(Boolean) : [],
-          entryIds
-        };
-      });
-
-      const entryOverrideIds = [];
-      Object.entries(normalized.entryOverrides).forEach(([entryId, entry]) => {
-        const safeId = String(entryId || entry?.id || '').trim();
-        if (!safeId) return;
-        entryOverrideIds.push(safeId);
-        docs.push({
-          id: getModuleEntryDocId(safeId),
-          data: {
-            entryId: safeId,
-            moduleKind: 'override',
-            entry: null,
-            entryJson: serializeFirebaseModuleEntry({ ...entry, id: safeId }),
-            updatedAtClient: normalized.updatedAtClient,
-            schemaVersion: 1
-          }
-        });
-      });
-
-      return {
-        manifest: {
-          format: MODULE_STORE_SPLIT_FORMAT,
-          version: normalized.version,
-          updatedAtClient: normalized.updatedAtClient,
-          customSections,
-          moduleSectionNodes: normalized.moduleSectionNodes || [],
-          moduleNodeAssignments: normalized.moduleNodeAssignments || {},
-          moduleSectionMoves: normalized.moduleSectionMoves || {},
-          hiddenModuleIds: normalized.hiddenModuleIds || {},
-          archiveDashboardInsights: normalized.archiveDashboardInsights || [],
-          entryOverrideIds
-        },
-        docs
-      };
-    }
-
-    async function loadSplitModuleStore(configData, { serverOnly = false } = {}) {
-      const manifest = configData?.moduleStoreManifest;
-      if (!manifest || manifest.format !== MODULE_STORE_SPLIT_FORMAT) return null;
-
-      const snap = await (serverOnly ? getDocsFromServer : getDocs)(collection(db, MODULE_STORE_ENTRY_COLLECTION));
-      if (serverOnly) assertServerModuleStoreSnapshot(snap);
-      const docsByEntryId = new Map();
-      snap.docs.forEach(item => {
-        const data = item.data();
-        const entry = readFirebaseModuleEntry(data);
-        const entryId = String(data?.entryId || entry?.id || '').trim();
-        if (entryId && entry) docsByEntryId.set(entryId, { ...data, entry });
-      });
-
-      const customSections = (Array.isArray(manifest.customSections) ? manifest.customSections : [])
-        .map(section => ({
-          key: String(section?.key || '').trim(),
-          tab: String(section?.tab || section?.key || '').trim(),
-          desc: String(section?.desc || '').trim(),
-          ...(section?.iconUrl ? { iconUrl: String(section.iconUrl).trim() } : {}),
-          nodeId: String(section?.nodeId || '').trim(),
-          path: Array.isArray(section?.path) ? section.path.map(part => String(part || '').trim()).filter(Boolean) : [],
-          entries: (Array.isArray(section?.entryIds) ? section.entryIds : [])
-            .map(entryId => docsByEntryId.get(String(entryId || '').trim())?.entry)
-            .filter(Boolean)
-        }));
-
-      const entryOverrides = {};
-      (Array.isArray(manifest.entryOverrideIds) ? manifest.entryOverrideIds : []).forEach(entryId => {
-        const safeId = String(entryId || '').trim();
-        const entry = docsByEntryId.get(safeId)?.entry;
-        if (safeId && entry) entryOverrides[safeId] = { ...entry, id: safeId };
-      });
-
-      return {
-        version: manifest.version || 1,
-        updatedAtClient: getFirebaseModuleStoreRevision(configData),
-        customSections,
-        moduleSectionNodes: Array.isArray(manifest.moduleSectionNodes) ? manifest.moduleSectionNodes : [],
-        moduleNodeAssignments: manifest.moduleNodeAssignments || configData?.moduleNodeAssignments || {},
-        moduleSectionMoves: manifest.moduleSectionMoves || configData?.moduleSectionMoves || {},
-        hiddenModuleIds: manifest.hiddenModuleIds || configData?.hiddenModuleIds || {},
-        archiveDashboardInsights: Array.isArray(manifest.archiveDashboardInsights) ? manifest.archiveDashboardInsights : [],
-        entryOverrides
-      };
-    }
-
-    const loadServerModuleStore = createServerModuleStoreLoader({ loadSplit: loadSplitModuleStore });
-
-    async function saveSplitModuleStore(data) {
-      const normalized = normalizeFirebaseModuleStore(data);
-      const split = buildSplitModuleStore(normalized);
-      const nextDocIds = new Set(split.docs.map(item => item.id));
-      const entriesRef = collection(db, MODULE_STORE_ENTRY_COLLECTION);
-      const existing = await getDocs(entriesRef);
-
-      await Promise.all(existing.docs
-        .filter(item => !nextDocIds.has(item.id))
-        .map(item => deleteDoc(doc(db, MODULE_STORE_ENTRY_COLLECTION, item.id))));
-
-      await Promise.all(split.docs.map(item => setDoc(
-        doc(db, MODULE_STORE_ENTRY_COLLECTION, item.id),
-        {
-          ...item.data,
-          updatedAt: serverTimestamp()
-        },
-        { merge: false }
-      )));
-
-      await setDoc(doc(db, MODULE_STORE_COLLECTION, MODULE_STORE_DOC), {
-        moduleStoreData: null,
-        moduleStore: null,
-        moduleStoreMode: MODULE_STORE_SPLIT_FORMAT,
-        moduleStoreType: 'almanach-module-store',
-        moduleStoreManifest: split.manifest,
-        moduleSectionNodes: normalized.moduleSectionNodes || [],
-        moduleNodeAssignments: normalized.moduleNodeAssignments || {},
-        moduleSectionMoves: normalized.moduleSectionMoves || {},
-        hiddenModuleIds: normalized.hiddenModuleIds || {},
-        archiveDashboardInsights: normalized.archiveDashboardInsights || [],
-        moduleStoreUpdatedAtClient: normalized.updatedAtClient,
-        moduleStoreUpdatedAt: serverTimestamp()
-      }, { merge: true });
     }
 
     async function hashDeleteCode(code) {
@@ -1034,7 +839,7 @@
             updatedAtClient: Date.now(),
             updatedAt: serverTimestamp()
           };
-          transaction.set(reference, update, { merge: true });
+          transaction.update(reference, update);
           return {
             voted: votes[user.uid] === true,
             proposal: { id: safeId, ...current, ...update, updatedAt: null }
@@ -1283,6 +1088,23 @@
         }
         return { kind, imported };
       },
+      async importMissingCommentRecords(kind, records) {
+        await requireModerator();
+        if (!['comments', 'commentTurns'].includes(kind) || !Array.isArray(records) || records.length > 200) {
+          throw new Error('Ungültiges Paket für den Kommentarimport.');
+        }
+        if (!records.length) return { imported: 0, skipped: 0 };
+        // Older endpoints reject this distinct payload instead of overwriting existing threads.
+        const result = await importBackupRecordsCallable({
+          kind, missingRecords: cloneSerializableValue(records), preserveExisting: true
+        });
+        const { imported, skipped } = result.data || {};
+        if (![imported, skipped].every(count => Number.isSafeInteger(count) && count >= 0)
+          || imported + skipped !== records.length) {
+          throw new Error('Der Kommentarimport wurde nicht vollständig bestätigt.');
+        }
+        return { imported, skipped };
+      },
       async saveCreature(id, data, options = {}) {
         const user = await requireFirebaseUser();
         const known = id && globalThis.AleriaCreatures?.getAll?.().find(creature => creature.id === id);
@@ -1301,34 +1123,8 @@
           return options.returnRecord ? { ...result.data, id: recordId } : recordId;
         }
         if (id) {
-          const ref = doc(db, 'creatures', id);
-          const lockSnap = await getDoc(doc(db, 'combat_profile_locks', 'creatures', 'records', id));
-          if ((lockSnap.data()?.activeEncounterKeys || []).length) {
-            throw new Error('Diese Kreatur nimmt gerade an einem aktiven Kampf teil, deshalb ist das Kampfprofil gesperrt. Beende den Kampf zuerst über die Kampfliste ("Kampf beenden"), um den Bogen wieder speichern zu können.');
-          }
-          const { ownerUid: ignoredOwnerUid, createdBy: ignoredCreatedBy, ...safeData } = data || {};
-          void ignoredOwnerUid;
-          void ignoredCreatedBy;
-          const existing = await getDoc(ref);
-          if (existing.data()?.itemOrigin?.ownerCharacterId) {
-            return saveLinkedCreature({ db, doc, runTransaction, id, data: safeData, forceOverwrite: options.forceOverwrite, returnRecord: options.returnRecord });
-          }
-          if (existing.data()?.itemOrigin) safeData.itemOrigin = existing.data().itemOrigin;
-          // Derselbe Schutz gegen veraltete Browser-Tabs wie bei saveCharacter() - siehe dort für
-          // die ausführliche Begründung. Kreaturen haben statt inventory ein loot-Feld. Ein
-          // expliziter Import (forceOverwrite) setzt sich immer durch.
-          if ((safeData.combatProfile || safeData.loot || safeData.biography) && !options.forceOverwrite && existing.exists()) {
-            const staleFields = detectStaleCharacterFields(existing.data(), safeData, { combatProfile: 'Kampfprofil', loot: 'Beute', biography: 'Biographie' });
-            if (staleFields.length) {
-              throw new Error(`Diese Kreatur wurde zwischenzeitlich anderswo aktualisiert (${staleFields.join(' und ')}, z. B. durch einen Import) und dein geöffneter Bogen ist veraltet. Bitte die Seite neu laden und den Bogen erneut öffnen, bevor du speicherst - sonst würde die neuere Version überschrieben.`);
-            }
-          }
-          const fields = ['combatProfile', 'loot', 'biography'];
-          const revision = Math.max(Date.now(), ...fields.map(field => Number(existing.data()?.[field]?.revision || 0) + 1));
-          const stamped = stampFreshRevisions(safeData, fields, revision);
-          const payload = existing.exists() ? stamped : { ...stamped, ownerUid: user.uid, createdBy: user.uid };
-          await setDoc(ref, payload, { merge: true });
-          return options.returnRecord ? { ...existing.data(), ...payload, id } : id;
+          return saveCreatureRecord({ db, doc, runTransaction, id, data, userId: user.uid,
+            forceOverwrite: options.forceOverwrite, returnRecord: options.returnRecord });
         }
         const payload = {
           ...stampFreshRevisions(data || {}, ['combatProfile', 'loot', 'biography']),
@@ -1391,8 +1187,7 @@
       },
       async loadModuleStore() {
         try {
-          const snap = assertServerModuleStoreSnapshot(await getDocFromServer(doc(db, MODULE_STORE_COLLECTION, MODULE_STORE_DOC)));
-          return await loadServerModuleStore(snap);
+          return await moduleStore.load();
         } catch(e) {
           if (e?.code === 'module-store-awaiting-server') throw e;
           console.error('loadModuleStore:', e);
@@ -1405,35 +1200,15 @@
       async saveModuleStore(data) {
         try {
           await requireFirebaseUser();
-          const normalized = normalizeFirebaseModuleStore(data);
-          try {
-            await saveSplitModuleStore(normalized);
-            return;
-          } catch(splitError) {
-            console.warn('saveModuleStore split fallback:', splitError);
-            notifyAppStatus('Split-Speicher nicht erreichbar. Modulstand wird im alten Format gespeichert.', 'error');
-          }
-          await setDoc(doc(db, MODULE_STORE_COLLECTION, MODULE_STORE_DOC), {
-            moduleStoreData: JSON.stringify(normalized),
-            moduleStore: null,
-            moduleStoreManifest: null,
-            moduleStoreType: 'almanach-module-store',
-            moduleStoreMode: 'legacy',
-            moduleStoreUpdatedAtClient: normalized.updatedAtClient,
-            moduleStoreUpdatedAt: serverTimestamp()
-          }, { merge: true });
+          await moduleStore.save(data);
         } catch(e) {
           console.error('saveModuleStore:', e);
           notifyAppStatus(getFirebaseErrorMessage(e, 'Almanach-Module konnten nicht online gespeichert werden.'));
           throw e;
         }
       },
-      subscribeModuleStore(onNext, onError) {
-        return subscribeServerModuleStore({
-          onSnapshot, reference: doc(db, MODULE_STORE_COLLECTION, MODULE_STORE_DOC), onNext, onError,
-          decode: loadServerModuleStore
-        });
-      },
+      acknowledgeModuleStore: moduleStore.acknowledge,
+      subscribeModuleStore: moduleStore.subscribe,
       itemRegister: createItemRegisterFirebase({ db, collection, onSnapshot, httpsCallable, functions, requireUser: requireFirebaseUser }),
       itemDefinitions: createItemDefinitionsFirebase({ db, collection, doc, getDoc, getDocs, onSnapshot, httpsCallable, functions, requireUser: requireFirebaseUser }),
       quests: createQuestBackupClient({ httpsCallable, functions, requireUser: requireFirebaseUser }),

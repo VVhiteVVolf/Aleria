@@ -1,3 +1,5 @@
+import { walletMinor } from './item-wallet.js';
+
 // Money is calculated in integer Pfennige (1/100 Kupfertaler). Public inventory
 // records keep totalCopper for compatibility with existing character sheets.
 const UNITS = Object.freeze({ g: 1000, gt: 1000, gold: 1000, goldtaler: 1000, goldstück: 1000,
@@ -23,19 +25,22 @@ export function toMinor(copper) {
 }
 
 export function moneyState(copper = 0) {
-  const minor = toMinor(copper);
+  return moneyStateFromMinor(toMinor(copper));
+}
+
+export function moneyStateFromMinor(minor) {
+  if (!Number.isSafeInteger(minor) || minor < 0) throw Error('Der Geldbetrag ist ungültig.');
+  // The persisted compatibility value must round-trip down to the last Pfennig.
+  if (walletMinor({ totalCopper: minor / 100 }) !== minor) throw Error('Der Geldbetrag ist zu groß.');
   const gold = Math.floor(minor / 100000);
   const silver = Math.floor((minor % 100000) / 10000);
   return { gold, silver, copper: Math.floor((minor % 10000) / 100), pfennig: minor % 100, totalCopper: minor / 100 };
 }
 
 export function moneyTotal(value = {}) {
-  if (typeof value === 'string') {
-    const parts = [...value.matchAll(/(\d[\d.,]*)\s*(Gold(?:taler)?|Silber(?:taler)?|Kupfer(?:taler)?|(?:Eisen)?Pfennig)/gi)];
-    return parts.reduce((sum, part) => sum + (localizedNumber(part[1]) || 0) * UNITS[part[2].toLowerCase()], 0);
-  }
-  if (value?.totalCopper != null) return toMinor(value.totalCopper) / 100;
-  return toMinor((Number(value?.gold) || 0) * 1000 + (Number(value?.silver) || 0) * 100 + (Number(value?.copper) || 0) + (Number(value?.pfennig) || 0) / 100) / 100;
+  const minor = walletMinor(value);
+  if (toMinor(minor / 100) !== minor) throw Error('Das Guthaben ist zu groß, um es genau zu speichern.');
+  return minor / 100;
 }
 
 export function formatMoney(value = {}) {

@@ -109,7 +109,7 @@ function lineRow(line, state, accounts, selectableAccounts, readonly) {
 function totals(summary) {
   return `<div class="scene-trade-totals"><div class="scene-trade-money-row"><span>Einkauf</span><strong>${money(summary.buys)}</strong></div>
     ${summary.sells ? `<div class="scene-trade-money-row"><span>Verkaufserlös</span><strong>${money(summary.sells)}</strong></div>` : ''}
-    ${summary.rows.map(account => `<div class="scene-trade-balance"><div class="scene-trade-money-row"><strong>${html(account.name)}</strong><span>${account.pays ? `zahlt ${money(account.pays)}` : ''}${account.pays && account.receives ? ' · ' : ''}${account.receives ? `erhält ${money(account.receives)}` : ''}${!account.pays && !account.receives ? 'erhält Waren' : ''}</span></div><small>Geld: ${money(account.minor)} → ${money(account.minor - account.pays + account.receives)}</small></div>`).join('')}</div>`;
+    ${summary.rows.map(account => `<div class="scene-trade-balance"><div class="scene-trade-money-row"><strong>${html(account.name)}</strong><span>${account.pays ? `zahlt ${money(account.pays)}` : ''}${account.pays && account.receives ? ' · ' : ''}${account.receives ? `erhält ${money(account.receives)}` : ''}${!account.pays && !account.receives ? 'erhält Waren' : ''}</span></div><small>${account.walletError ? html(account.walletError) : `Geld: ${money(account.minor)} → ${money(account.minor - account.pays + account.receives)}`}</small></div>`).join('')}</div>`;
 }
 function pendingContent(state, data, accounts, request, header, busy) {
   const merchant = data.providers.find(provider => provider.id === request.merchantId)?.title || 'dem gewählten Händler';

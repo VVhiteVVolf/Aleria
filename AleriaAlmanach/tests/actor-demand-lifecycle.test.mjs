@@ -143,7 +143,7 @@ function inlineFixture() {
     document: { body: { style: {} } }, loadSceneActorData: () => demand.promise,
     getPreferredEditorSection: () => ({ key: 'world', tab: 'World', signature: 'World' }),
     createModuleTemplateDraft: () => ({ id: 'new', pages: [{}] }), getSectionPathParts: () => ['world'], ensureModuleNodeForSection: () => 'node',
-    buildModuleExportPayload: () => structuredClone(payload), findCustomSectionByEntryId: () => false,
+    buildModuleExportPayload: () => structuredClone(payload), resolveModuleRecord: () => ({ sourceKind: 'builtin' }),
     sanitizeModuleEntry: entry => structuredClone(entry), getPages: entry => entry.pages,
     renderPage(index) { rendered.push({ index, entry: vm.runInContext('_inlineModuleEdit.draft', context) }); context._modalRenderToken++; },
     activateDialog() {}, showAppStatus: (message, tone) => statuses.push({ message, tone }) }); context.window = context;

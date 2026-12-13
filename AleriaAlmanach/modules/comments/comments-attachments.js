@@ -104,9 +104,6 @@ async function submitAttachmentItem() {
     return;
   }
 
-  errEl.style.display = 'none';
-  btn.disabled = true;
-  btn.textContent = 'Wird gespeichert...';
   const metadata = {
     commentMode: 'attachment',
     commentKind: 'narrator',
@@ -119,34 +116,11 @@ async function submitAttachmentItem() {
     schemaVersion: 4
   };
 
-  let backend = null;
-  try {
-    backend = await getCommentBackend({ timeoutMs: 1200 });
-    await backend.addComment(threadId, 'Erzähler', '', null, text, COMMENT_DELETE_CODE, true, metadata);
-    closeAttachmentForm();
-    await loadCommentsIntoPage(threadId, true, _attachmentInsertAfterId ? {} : { page: 'last' });
-    if (typeof refreshCurrentModuleCommenterHighlights === 'function') refreshCurrentModuleCommenterHighlights();
-    loadSidebarFeed();
-  } catch (error) {
-    if (backend && !backend._localFallback) {
-      try {
-        const localBackend = getLocalCommentBackend();
-        await localBackend.addComment(threadId, 'Erzähler', '', null, text, COMMENT_DELETE_CODE, true, metadata);
-        showCommentFallbackNotice();
-        closeAttachmentForm();
-        await loadCommentsIntoPage(threadId, true, _attachmentInsertAfterId ? {} : { page: 'last' });
-        return;
-      } catch (localError) {
-        console.warn('local attachment fallback save failed:', localError);
-      }
-    }
-    const message = getFriendlyErrorMessage(error, 'Bildanhang konnte nicht gespeichert werden.');
-    errEl.textContent = message;
-    errEl.style.display = 'block';
-    if (typeof showAppStatus === 'function') showAppStatus(message, 'error');
-    btn.disabled = false;
-    btn.textContent = 'Bildanhang einfügen';
-  }
+  return submitNarratorContribution({
+    threadId, text, metadata, insertAfterId: _attachmentInsertAfterId, btn, errEl,
+    onSaved: closeAttachmentForm,
+    failureMessage: 'Bildanhang konnte nicht gespeichert werden.', retryLabel: 'Bildanhang einfügen'
+  });
 }
 
 function openEditAttachmentForm(commentId) {
@@ -206,9 +180,6 @@ async function submitEditAttachment() {
     return;
   }
 
-  errEl.style.display = 'none';
-  btn.disabled = true;
-  btn.textContent = 'Wird gespeichert...';
   const commentId = _editingAttachmentCommentId;
   const metadata = {
     commentMode: 'attachment',
@@ -221,48 +192,7 @@ async function submitEditAttachment() {
     schemaVersion: 4
   };
 
-  let backend = null;
-  try {
-    backend = await getCommentBackend({ timeoutMs: 1200 });
-    await backend.updateComment(commentId, {
-      text,
-      charName: 'Erzähler',
-      charTitle: '',
-      portrait: null,
-      narrator: true,
-      ...metadata
-    });
-    closeAttachmentForm();
-    _editingAttachmentCommentId = null;
-    await loadCommentsIntoPage(threadId, true);
-    if (typeof refreshCurrentModuleCommenterHighlights === 'function') refreshCurrentModuleCommenterHighlights();
-    loadSidebarFeed();
-  } catch (error) {
-    if (backend && !backend._localFallback) {
-      try {
-        const localBackend = getLocalCommentBackend();
-        await localBackend.updateComment(commentId, {
-          text,
-          charName: 'Erzähler',
-          charTitle: '',
-          portrait: null,
-          narrator: true,
-          ...metadata
-        });
-        showCommentFallbackNotice();
-        closeAttachmentForm();
-        _editingAttachmentCommentId = null;
-        await loadCommentsIntoPage(threadId, true);
-        return;
-      } catch (localError) {
-        console.warn('local attachment edit fallback save failed:', localError);
-      }
-    }
-    const message = getFriendlyErrorMessage(error, 'Änderungen konnten nicht gespeichert werden.');
-    errEl.textContent = message;
-    errEl.style.display = 'block';
-    if (typeof showAppStatus === 'function') showAppStatus(message, 'error');
-    btn.disabled = false;
-    btn.textContent = 'Änderungen speichern';
-  }
+  return submitNarratorContribution({
+    threadId, text, metadata, commentId, btn, errEl, onSaved: closeAttachmentForm
+  });
 }

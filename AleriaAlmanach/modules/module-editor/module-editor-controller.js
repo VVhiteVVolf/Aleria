@@ -14,7 +14,9 @@ function collectModuleEditorPayload() {
       desc: document.getElementById('me-new-section-desc')?.value.trim() || '',
       path
     };
-    section.nodeId = ensureModuleNodeForSection(section);
+    // The preview and draft signature run on every keystroke. Only the save
+    // path may materialize missing ancestors in the shared archive.
+    section.nodeId = getModulePathNodeId(section.tab, section.path);
   } else {
     const target = getValidSections().find(item => makeSectionSignature(item) === sectionSelect?.value);
     if (!target) throw new Error('Bitte wähle einen Zielbereich.');
@@ -23,7 +25,7 @@ function collectModuleEditorPayload() {
       tab: target.tab || target.key,
       desc: target.desc || '',
       path: getSectionPathParts(target),
-      nodeId: target.nodeId || ensureModuleNodeForSection(target)
+      nodeId: target.nodeId || getModulePathNodeId(target.tab || target.key, getSectionPathParts(target))
     };
   }
 
@@ -61,6 +63,7 @@ function collectModuleEditorPayload() {
     appendCommentsPage: false,
     ...(document.getElementById('me-entry-id')?.dataset.economyCalculationDeferred === 'true' ? { economyCalculationDeferred: true } : {}),
     ...(document.getElementById('me-entry-id')?.dataset.zitteraaleRevision ? { zitteraaleRevision: document.getElementById('me-entry-id').dataset.zitteraaleRevision } : {}),
+    commentThreadAliases: _moduleEditorContext?.commentThreadAliases,
     enablePageComments: !!document.getElementById('me-page-comments-enabled')?.checked,
     sessionCast: globalCast,
     sessionCastDetails: globalCastDetails,
@@ -133,6 +136,7 @@ function syncModuleJsonPreview() {
 function populateModuleEditor(payload, context, options = {}) {
   _moduleEditorHydrating = true;
   _moduleEditorContext = context;
+  if (context) context.commentThreadAliases = payload.entry?.commentThreadAliases;
   const isSceneCommentModule = applyModuleEditorContextChrome(context);
   const preferredSignature = makeSectionSignature(payload.section || getPreferredEditorSection());
   buildModuleEditorSectionOptions(context?.sectionSignature || preferredSignature);
@@ -251,7 +255,7 @@ function openModuleEditor(payload, context) {
     : { payload, context: { ...context, payload } };
   _moduleEditorContext = { ...recovery.context, payload: recovery.payload };
   applyModuleEditorContextChrome(_moduleEditorContext);
-  _moduleEditorPendingCommentImport = null;
+  _moduleEditorPendingCommentImport = recovery.pendingComments || null;
   clearModuleEditorUndoSnapshot();
   bindModuleEditorLiveSync();
   document.getElementById('me-code').value = '';
@@ -355,7 +359,18 @@ function refreshAfterModuleChange(entryIdToOpen) {
   }
 }
 
+function trackSavedModuleEditorEntry(context, entryId) {
+  const field = document.getElementById('me-entry-id');
+  if (field.value.trim() && field.value.trim() !== entryId) return;
+  context.recoveryIdentity = getModuleEditorDraftIdentity(context);
+  context.mode = 'edit';
+  context.sourceKind = resolveModuleRecord(entryId).sourceKind;
+  context.sourceEntryId = entryId;
+  field.disabled = true;
+}
+
 async function saveModuleFromEditor() {
+  const activeContext = _moduleEditorContext;
   try {
     const payload = collectModuleEditorPayload();
     const context = _moduleEditorContext || { mode: 'new', sourceKind: 'new', sourceEntryId: '' };
@@ -367,54 +382,45 @@ async function saveModuleFromEditor() {
     if (context.mode === 'edit' && context.sourceEntryId) payload.entry.id = context.sourceEntryId;
     const validation = assertValidModulePayload(payload, context);
     const { section, entry } = validation;
-    const builtin = findBuiltinSectionByEntryId(entry.id);
-    const existingCustom = findCustomSectionByEntryId(entry.id);
-
-    if (context.mode === 'edit') {
-      if (context.sourceKind === 'custom') {
-        entry.id = context.sourceEntryId;
-        removeCustomModuleById(context.sourceEntryId);
-        upsertCustomModule(section, entry);
-      } else {
-        entry.id = context.sourceEntryId;
-        _entryOverrides[context.sourceEntryId] = entry;
-        unhideModuleEntry(context.sourceEntryId);
-        setModuleSectionMove(context.sourceEntryId, section);
-      }
-    } else if (builtin) {
-      entry.id = builtin.entry.id;
-      removeCustomModuleById(entry.id);
-      _entryOverrides[entry.id] = entry;
-      unhideModuleEntry(entry.id);
-      setModuleSectionMove(entry.id, section);
-    } else {
-      if (existingCustom && !confirm('Ein eigenes Modul mit dieser ID existiert bereits. Soll es überschrieben werden?')) {
-        return;
-      }
-      if (_entryOverrides[entry.id] && !confirm('Zu dieser ID existiert bereits eine gespeicherte Bearbeitung. Soll sie überschrieben werden?')) {
-        return;
-      }
-      removeCustomModuleById(entry.id);
-      delete _entryOverrides[entry.id];
-      upsertCustomModule(section, entry);
+    const savedSignature = modulePayloadToJson(payload);
+    if (document.getElementById('me-section-select')?.value === '__new__') {
+      section.nodeId = ensureModuleNodeForSection({ ...section, nodeId: '' });
     }
-
-    if (saveModuleStore() === false) return;
-    await moduleStoreLocalPersistence.flush();
-    if (typeof clearModuleEditorRecoveryDraft === 'function') clearModuleEditorRecoveryDraft(context);
     const pendingCommentImport = _moduleEditorPendingCommentImport;
     let importedCommentSummary = null;
     if (pendingCommentImport) {
-      setModuleEditorStatus('Modul gespeichert. Kommentare werden importiert...');
-      importedCommentSummary = await importModuleCommentsBundle(pendingCommentImport, entry.id);
+      importedCommentSummary = await persistModuleImport([{ section, entry, commentBundle: pendingCommentImport }], {
+        onLocalSave() {
+          if (_moduleEditorContext !== activeContext) return;
+          // A retry after an interrupted comment import edits the committed
+          // record. Keep the pending bundle and recovery draft until success.
+          trackSavedModuleEditorEntry(context, entry.id);
+          saveModuleEditorRecoveryDraft(context);
+          setModuleEditorStatus('Modul lokal gespeichert. Kommentare werden ergänzt …');
+        }
+      });
+      if (_moduleEditorContext !== activeContext || _moduleEditorPendingCommentImport !== pendingCommentImport) return;
       _moduleEditorPendingCommentImport = null;
+    } else {
+      storeModuleRecord(section, entry);
+      if (saveModuleStore() === false) return;
+      await moduleStoreLocalPersistence.flush();
     }
+    if (_moduleEditorContext !== activeContext) return;
+    if (getModuleEditorDraftSignature() !== savedSignature) {
+      // Input remained available while the local and online writes completed.
+      // Do not repopulate the form or clear a newer recovery draft.
+      trackSavedModuleEditorEntry(context, entry.id);
+      setModuleEditorDirtyState(true);
+      saveModuleEditorRecoveryDraft(context);
+      setModuleEditorStatus('Der vorherige Stand ist gespeichert. Neuere Änderungen sind noch offen.');
+      return;
+    }
+    if (typeof clearModuleEditorRecoveryDraft === 'function') clearModuleEditorRecoveryDraft(context);
     refreshAfterModuleChange(entry.id);
     const savedPayload = buildModuleExportPayload(entry.id);
     if (savedPayload) {
-      const sourceKind = findCustomSectionByEntryId(entry.id)
-        ? 'custom'
-          : (_entryOverrides[entry.id] ? 'override' : 'builtin');
+      const { sourceKind } = resolveModuleRecord(entry.id);
       populateModuleEditor(savedPayload, {
         mode: 'edit',
         sourceKind,
@@ -423,12 +429,12 @@ async function saveModuleFromEditor() {
       });
     }
     if (importedCommentSummary) {
-      setModuleEditorStatus(`Modul gespeichert ✓ Kommentare importiert: ${importedCommentSummary.commentCount} Kommentare, ${importedCommentSummary.turnCount} Redestab-Stände.`);
-      updateFirebaseSyncStatus('synced', 'Modulpaket importiert.');
+      setModuleEditorStatus(`Modul gespeichert. ${summarizeCommentImport(importedCommentSummary)}`);
     } else {
       setModuleEditorStatus('Modul gespeichert ✓');
     }
   } catch (error) {
+    if (_moduleEditorContext !== activeContext) return;
     setModuleEditorStatus(error.message || 'Modul konnte nicht gespeichert werden.', true);
   }
 }

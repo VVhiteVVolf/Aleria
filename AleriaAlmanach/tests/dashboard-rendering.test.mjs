@@ -37,6 +37,7 @@ function createContext() {
     }]
   }];
   const context = vm.createContext({
+    archiveThumbnailUrl: value => value,
     console,
     Date,
     Intl,

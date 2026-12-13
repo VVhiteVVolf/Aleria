@@ -305,10 +305,9 @@ function chooseImportThread(threads) {
   return threads[index];
 }
 
-function makeImportedThreadCommentId(originalId, sourceThreadId, targetThreadId, fallbackIndex = 0) {
-  const base = String(originalId || '').trim() || `import-${Date.now()}-${fallbackIndex}`;
-  if (String(sourceThreadId || '') === String(targetThreadId || '')) return base;
-  return `${base}__${slugify(targetThreadId || 'thread')}`;
+function summarizeCommentImport(result) {
+  const kept = result.skipped ? ` · ${result.skipped} vorhandene Datensätze beibehalten` : '';
+  return `${result.commentCount} Kommentare, ${result.turnCount} Redestab-Stände ergänzt${kept}${result.localOnly ? ' (nur lokal)' : ''}.`;
 }
 
 async function importCommentThreadPayload(parsed, targetDescriptor, options = {}) {
@@ -325,55 +324,26 @@ async function importCommentThreadPayload(parsed, targetDescriptor, options = {}
   if (!options.skipConfirm) {
     const sourceLabel = getCommentThreadIoLabel(sourceThread);
     const targetLabel = getCommentThreadIoLabel(targetDescriptor);
-    const duplicateNote = sourceThreadId === targetThreadId
-      ? 'Gleiche Kommentar-IDs werden im Ziel ueberschrieben.'
-      : 'Kommentare werden mit neuen IDs in den Zielbereich kopiert.';
+    const duplicateNote = (sourceThreadId === targetThreadId ? '' : 'Kommentare erhalten im Ziel neue IDs. ')
+      + 'Vorhandene Kommentar-IDs und Redestab-Stände bleiben erhalten.';
     if (!confirm(`Kommentar-Session importieren?\n\nQuelle: ${sourceLabel}\nZiel: ${targetLabel}\nKommentare: ${comments.length}\nRedestab-Staende: ${turn ? 1 : 0}\n\n${duplicateNote}`)) {
       return { commentCount: 0, turnCount: 0, cancelled: true };
     }
   }
 
   const backend = await getCommentIoBackend();
-  const importedComments = comments.map((comment, index) => {
-    const oldId = String(comment?.id || '').trim();
-    const newId = makeImportedThreadCommentId(oldId, sourceThreadId, targetThreadId, index + 1);
-    const data = cloneForBackup(comment);
-    data.entryId = targetThreadId;
-    delete data.id;
-    delete data.exportOrder;
-    delete data.threadOrder;
-    return { id: newId, ...data };
+  const { importCommentRecords } = await import('./comment-import.mjs?v=20261213-additive-v1');
+  const result = await importCommentRecords(backend, {
+    comments, turns: turn ? [turn] : [],
+    suffix: sourceThreadId === targetThreadId ? '' : '__' + slugify(targetThreadId),
+    mapThread: () => targetThreadId
   });
-  let commentCount = 0;
-  if (backend.importBackupRecords && importedComments.length) {
-    const result = await backend.importBackupRecords('comments', importedComments);
-    commentCount = Number(result?.imported || importedComments.length);
-  } else {
-    for (const comment of importedComments) {
-      const { id, ...data } = comment;
-      await backend.saveBackupComment(id, data);
-      commentCount += 1;
-    }
-  }
-
-  let turnCount = 0;
-  if (turn && (backend.saveBackupCommentTurn || backend.importBackupRecords)) {
-    const data = cloneForBackup(turn);
-    delete data.id;
-    data.threadId = targetThreadId;
-    if (backend.importBackupRecords) {
-      await backend.importBackupRecords('commentTurns', [{ id: targetThreadId, ...data }]);
-    } else {
-      await backend.saveBackupCommentTurn(targetThreadId, data);
-    }
-    turnCount = 1;
-  }
 
   if (typeof loadCommentsIntoPage === 'function') {
     await loadCommentsIntoPage(targetThreadId, true);
   }
   if (typeof loadSidebarFeed === 'function') loadSidebarFeed();
-  return { commentCount, turnCount, cancelled: false };
+  return { ...result, cancelled: false };
 }
 
 function readCommentThreadImportFile(input, targetDescriptor, options = {}) {
@@ -386,7 +356,7 @@ function readCommentThreadImportFile(input, targetDescriptor, options = {}) {
       const parsed = JSON.parse(String(reader.result || ''));
       const result = await importCommentThreadPayload(parsed, targetDescriptor, options);
       if (!result.cancelled) {
-        setCommentIoStatus(`Kommentar-Session importiert: ${result.commentCount} Kommentare, ${result.turnCount} Redestab-Staende.`);
+        setCommentIoStatus(summarizeCommentImport(result));
       }
     } catch (error) {
       console.error('comment thread import failed:', error);
@@ -543,8 +513,8 @@ async function rescueSelectedModuleEditorCommentThreadFromFirebase() {
     const sourcePayload = buildCommentThreadExportFromCandidate(source, context);
     const result = await importCommentThreadPayload(sourcePayload, target, { skipConfirm: true });
     if (result.cancelled) return;
-    setModuleEditorStatus(`Kommentar-Session gerettet: ${result.commentCount} Kommentare, ${result.turnCount} Redestab-Staende.`);
-    if (typeof updateFirebaseSyncStatus === 'function') updateFirebaseSyncStatus('synced', 'Kommentar-Session gerettet.');
+    setModuleEditorStatus(summarizeCommentImport(result));
+    if (typeof updateFirebaseSyncStatus === 'function') updateFirebaseSyncStatus(result.localOnly ? 'local' : 'synced', summarizeCommentImport(result));
   } catch (error) {
     console.error('comment thread rescue failed:', error);
     setModuleEditorStatus(error.message || 'Kommentar-Session konnte nicht gerettet werden.', true);
@@ -579,8 +549,8 @@ async function rescueCurrentCommentThreadFromFirebaseModal() {
     });
     const result = await importCommentThreadPayload(sourcePayload, target, { skipConfirm: true });
     if (result.cancelled) return;
-    setCommentIoStatus(`Kommentar-Session gerettet: ${result.commentCount} Kommentare, ${result.turnCount} Redestab-Staende.`);
-    if (typeof updateFirebaseSyncStatus === 'function') updateFirebaseSyncStatus('synced', 'Kommentar-Session gerettet.');
+    setCommentIoStatus(summarizeCommentImport(result));
+    if (typeof updateFirebaseSyncStatus === 'function') updateFirebaseSyncStatus(result.localOnly ? 'local' : 'synced', summarizeCommentImport(result));
   } catch (error) {
     console.error('current comment thread rescue failed:', error);
     setCommentIoStatus(error.message || 'Kommentar-Session konnte nicht gerettet werden.', true);

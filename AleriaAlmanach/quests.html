@@ -4,13 +4,14 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Aufträge, Abenteuergruppen und die Chronik ihrer Reisen in Aleria.">
   <title>Quests &amp; Abenteuer · AleriaAlmanach</title>
-  <link rel="stylesheet" href="./modules/quests/quest-book.css">
+  <link rel="stylesheet" href="./modules/quests/quest-book.css?v=20261213-aufbruch">
+  <link rel="stylesheet" href="./modules/quests/quest-guest.css?v=20261213">
   <link rel="stylesheet" href="./modules/quests/quest-story.css">
   <link rel="stylesheet" href="./modules/quests/quest-area.css">
   <link rel="stylesheet" href="./modules/item-builder/item-builder.css">
   <script defer src="./modules/core/aleria-calendar.js"></script>
   <script defer src="../Anzeigetafeln/assets/js/data/authored-notices.js"></script>
-  <script type="module" src="./modules/quests/quest-page.js"></script>
+  <script type="module" src="./modules/quests/quest-page.js?v=20261213-gast"></script>
 </head>
 <body class="quest-body">
   <div data-quest-page>
@@ -29,6 +30,8 @@
       <section class="quest-stats" aria-label="Übersicht" data-quest-stats hidden></section>
       <div class="quest-toolbar"><nav class="quest-tabs" aria-label="Questansicht" data-quest-tabs><button type="button" data-tab="active" aria-pressed="true"><img src="./assets/quests/icons/way.svg" alt="">Auf den Wegen</button><button type="button" data-tab="available" aria-pressed="false"><img src="./assets/quests/icons/letter.svg" alt="">Gesuche &amp; Aufträge</button><button type="button" data-tab="archive" aria-pressed="false"><img src="./assets/quests/icons/book.svg" alt="">Die Chronik</button><button type="button" data-tab="sources" aria-pressed="false"><img src="./assets/quests/icons/compass.svg" alt="">Orte &amp; Geschichten</button></nav><label class="quest-search"><span class="quest-sr">Quest oder Gruppe suchen</span><input type="search" placeholder="In den Seiten stöbern …" data-quest-search></label></div>
       <div class="quest-context" data-quest-context hidden></div>
+      <p class="quest-note" data-quest-catalog-status role="status" hidden></p>
+      <p class="quest-note" data-quest-link-status role="status" hidden></p>
       <div class="quest-section-heading"><div><p class="quest-eyebrow" data-quest-kicker>AUF GEMEINSAMEN PFADEN</p><h2 data-quest-heading>Aktive Abenteuer</h2></div><label class="quest-sort">Sortieren <select data-quest-sort><option value="newest">Neueste zuerst</option><option value="oldest">Älteste zuerst</option><option value="title">Titel A–Z</option></select></label></div>
       <div data-quest-results></div><button type="button" class="quest-more" data-action="more" hidden>Weitere Durchläufe laden</button>
       <footer class="quest-footer"><details><summary>Aus der Schreibstube</summary><span data-quest-status role="status">Die Seiten werden aufgeschlagen …</span><button data-action="create" type="button">Ein neues Gesuch verfassen</button></details><span>❦ Aleria · Geschichten, die bleiben</span></footer>

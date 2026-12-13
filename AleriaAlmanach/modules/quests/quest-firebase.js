@@ -1,5 +1,71 @@
 import { readFirebaseModuleEntry } from '../module-store/module-entry-serialization.js';
+import { normalizeAleriaRole } from '../auth/firebase-auth-session.js';
 import { readQuestBoardSource } from './quest-board-source.js';
+
+function assertQuestIdentity(auth, user, expectedUid) {
+  if (!user?.uid || user.uid !== auth.currentUser?.uid || (expectedUid !== undefined && expectedUid !== user.uid)) {
+    throw Object.assign(new Error('Der Browserzugang hat sich geändert. Bitte öffne den Vorgang erneut.'),
+      { code: 'quest-access-changed' });
+  }
+}
+
+function questAccess({ auth, authSdk, requireUser }) {
+  let guestRequest = null;
+  async function inspect(user) {
+    const token = await user.getIdTokenResult();
+    assertQuestIdentity(auth, user);
+    return { uid: user.uid, role: normalizeAleriaRole(token.claims), anonymous: !!user.isAnonymous };
+  }
+  async function access() {
+    return inspect(await requireUser());
+  }
+  // Only an explicit request to join the shared journal may create a guest.
+  // Recheck the restored account before starting a single shared request.
+  function guestAccess() {
+    if (auth.currentUser) return inspect(auth.currentUser);
+    return guestRequest ||= Promise.resolve().then(async () => {
+      if (auth.currentUser) return inspect(auth.currentUser);
+      const { user } = await authSdk.signInAnonymously(auth).catch(error => {
+        if (error.code !== 'auth/operation-not-allowed' && error.code !== 'auth/admin-restricted-operation') throw error;
+        throw Error('Der anonyme Zugang zum gemeinsamen Journal ist gerade nicht verfügbar. Du kannst die Reise in diesem Browser beginnen.');
+      });
+      assertQuestIdentity(auth, user);
+      return inspect(user);
+    }).finally(() => { guestRequest = null; });
+  }
+  function watchAccess(next, onError) {
+    let active = true, sequence = 0, publishedUid = '';
+    const fail = error => {
+      if (!active) return;
+      sequence++;
+      publishedUid = '';
+      next(null);
+      onError?.(error);
+    };
+    const stop = authSdk.onIdTokenChanged(auth, async user => {
+      if (!active || user?.uid !== auth.currentUser?.uid) return;
+      const current = ++sequence;
+      if (!user || (publishedUid && publishedUid !== user.uid)) {
+        publishedUid = '';
+        next(null);
+      }
+      if (!user) return;
+      let resolved;
+      try { resolved = await inspect(user); }
+      catch (error) {
+        if (current === sequence && auth.currentUser?.uid === user.uid) fail(error);
+        return;
+      }
+      if (active && current === sequence && auth.currentUser?.uid === user.uid) {
+        publishedUid = user.uid;
+        next(resolved);
+      }
+    }, fail);
+    return () => { active = false; sequence++; stop(); };
+  }
+  return { access, guestAccess, watchAccess };
+}
+
 // Owns every Firebase read/write for the quest feature. UI receives this contract.
 export function createQuestRepository({ db, sdk, functions, httpsCallable, requireUser, auth, authSdk }) {
   const commit = httpsCallable(functions, 'commitQuest', { timeout: 60000 });
@@ -7,7 +73,7 @@ export function createQuestRepository({ db, sdk, functions, httpsCallable, requi
   const records = snapshot => snapshot.docs.map(doc => ({ ...doc.data(), id: doc.id }));
   const list = name => sdk.collection(db, name);
   const sourceError = (source, error) => Object.assign(new Error(String(error.code || '').includes('permission-denied')
-    ? 'Das gemeinsame Journal ist für diese Sitzung noch nicht freigegeben. Bitte die Almanach-Anmeldung und Online-Anbindung prüfen.'
+    ? 'Eine gemeinsame Datenquelle ist zurzeit nicht lesbar.'
     : error.message), { source });
   const runQuery = view => sdk.query(list('quest_runs'), sdk.where('status', view === 'archive' ? 'in' : '==', view === 'archive' ? ['completed','abandoned'] : 'active'));
   const sceneQuery = (id, window = {}) => {
@@ -26,9 +92,10 @@ export function createQuestRepository({ db, sdk, functions, httpsCallable, requi
     subscribe(onNext, onError, boards = []) {
       let stopped = false, refreshing = null, refreshedAt = 0;
       const watch = (source, query, project) => sdk.onSnapshot(query, snapshot => {
+        if (stopped) return;
         try { onNext({ ...project(snapshot), source }); }
         catch (error) { onError(sourceError(source, error)); }
-      }, error => onError(sourceError(source, error)));
+      }, error => { if (!stopped) onError(sourceError(source, error)); });
       const stops = [watch('quests', list('quests'), snapshot => ({ quests: records(snapshot) })),
         watch('active', sdk.query(runQuery('active'), sdk.orderBy('updatedAt', 'desc'), sdk.limit(100)), snapshot => ({ activeRuns: records(snapshot), activeCursor: snapshot.size === 100 ? snapshot.docs.at(-1) : null })),
         watch('archive', sdk.query(runQuery('archive'), sdk.orderBy('endedKey', 'desc'), sdk.limit(100)), snapshot => ({ archivedRuns: records(snapshot), archiveCursor: snapshot.size === 100 ? snapshot.docs.at(-1) : null })),
@@ -69,9 +136,12 @@ export function createQuestRepository({ db, sdk, functions, httpsCallable, requi
       for (const id of runIds) watch(`run:${id}`, 'runs', sdk.doc(db, 'quest_runs', id), true);
       return () => stops.forEach(stop => stop());
     },
-    async access() { const user = await requireUser(); return { uid: user.uid, role: (await user.getIdTokenResult()).claims.aleriaRole || 'player' }; },
-    watchAccess(next) { return authSdk.onIdTokenChanged(auth, async user => next(user ? { uid: user.uid, role: (await user.getIdTokenResult()).claims.aleriaRole || 'player' } : null)); },
-    async commit(input) { await requireUser(); return (await commit(input)).data; },
+    ...questAccess({ auth, authSdk, requireUser }),
+    async commit(input, expectedUid = auth.currentUser?.uid) {
+      const user = await requireUser();
+      assertQuestIdentity(auth, user, expectedUid);
+      return (await commit(input)).data;
+    },
     async inventory(input) { await requireUser(); return (await inventory(input)).data; },
     groupAccount(id, next, error) { return sdk.onSnapshot(sdk.doc(db, 'group_quest_accounts', id), snapshot => next(snapshot.exists() ? { ...snapshot.data(), id } : null), error); },
     async more(cursor, view = 'active') { return paged(runQuery(view), cursor, 100, view === 'archive' ? 'endedKey' : 'updatedAt'); },

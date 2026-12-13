@@ -1,5 +1,6 @@
 import { createOwnedItem } from './item-register-model.js?v=20261006-regional-equipment-v2';
-import { moneyState, moneyTotal, toMinor, formatMoney } from './item-register-money.js?v=20260919-shop-v1';
+import { moneyStateFromMinor, toMinor, formatMoney } from './item-register-money.js?v=20260919-shop-v1';
+import { walletMinor } from './item-wallet.js?v=20260919-shop-v1';
 import { synchronizeEquipmentFromInventory } from '../character-equipment/character-equipment-sync.js';
 
 import { attachInventoryEquipment } from '../character-equipment/character-equipment-registration.js';
@@ -20,7 +21,7 @@ export function resalePrice(item, product = null) {
 }
 
 function setWallet(inventory, minor) {
-  inventory.moneyState = moneyState(minor / 100);
+  inventory.moneyState = moneyStateFromMinor(minor);
   inventory.money = formatMoney(inventory.moneyState);
 }
 /** Pure, shared validation. The caller must supply authoritative server records. */
@@ -32,7 +33,7 @@ export function applyRegisterTrade(character, product, input, { instanceId, now,
   const unitMinor = toMinor(input.unitCopper);
   const totalMinor = unitMinor * quantity;
   if (!Number.isSafeInteger(totalMinor)) throw new Error('Der Gesamtpreis ist zu groß.');
-  const wallet = toMinor(moneyTotal(inventory.moneyState || inventory.money));
+  const wallet = walletMinor(inventory.moneyState || inventory.money);
   let stock = product.stock ?? null;
   let item;
   if (product.archived) throw new Error('Dieses Angebot ist nicht mehr verfügbar.');

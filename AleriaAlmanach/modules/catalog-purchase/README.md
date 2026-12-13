@@ -1,8 +1,8 @@
 # Schnellkauf direkt im Güterregister
 
-Die bestehenden Modul-Warentabellen
-und Güterkarten besitzen einen direkten Kaufen-Button. Der kompakte native
-Dialog bietet eine suchbare Käuferwahl, Mengenwahl, Preis und Geldbeutelvorschau.
+In den Warentabellen und Güterkarten der Module öffnet **Kaufen** den
+Kaufdialog. Dort lassen sich Käufer suchen und Mengen wählen. Die Vorschau
+zeigt Preis und Geldbeutel.
 Die kaufende Figur erhält die Ware automatisch. Nur die ausdrückliche Option
 „Für eine andere Figur kaufen“ öffnet eine zusätzliche Warenempfängerwahl.
 Käufer und bestellendes Gruppenmitglied werden pro Anmeldung und Modul gemerkt;
@@ -47,11 +47,16 @@ Kampfsperren, erwartete Revisionen, Unikatbindung und Wiederholschutz gemeinsam.
 Ein Direktkauf erzeugt keinen Szenenkommentar und braucht keine laufende Szene.
 Der Szenenhandel mit Verkauf und vereinbarten Preisen bleibt unverändert.
 
-Intern werden ausschließlich ganze Eisenpfennige gerechnet. Die bestehende
-Währungslogik wechselt die Münzen automatisch und speichert den Restbetrag
-kanonisch. Beispiel: 1 Gold minus 1,01 KT ergibt 9 Silber, 98 Kupfer und
-99 Eisenpfennig. Der Händler benötigt kein persönliches Konto oder Startgeld;
-das vorhandene unbegrenzte Handelsjournal bleibt als Buchungsbeleg erhalten.
+Im lokalen Entwicklungsstand verwendet der Schnellkauf dieselbe
+[Geldbeutelprüfung wie der Szenenhandel](../scene-trade/README.md#geldbeutel).
+Eine gespeicherte Zahlerauswahl mit ungültigem Guthaben wird beim nächsten
+Kauf nicht übernommen. Andere Geldbeutel bleiben auswählbar.
+
+Die Währungslogik rechnet in ganzen Eisenpfennigen, wechselt die Münzen
+automatisch und speichert den Restbetrag. Wer 1,01 Kupfer mit einem Goldtaler
+bezahlt, behält 9 Silber, 98 Kupfer und 99 Eisenpfennig.
+Der Händler benötigt kein persönliches Konto oder Startgeld.
+Das vorhandene unbegrenzte Handelsjournal bleibt als Buchungsbeleg erhalten.
 Vor dem Kauf stehen Istbetrag und geplanter Rest nebeneinander. Nach bestätigtem
 Kauf zeigt der Dialog die Abbuchung und den tatsächlichen Geldbeutel; bei
 nachlieferbarer Ware heißt eine weitere Bestellung ausdrücklich „Noch einmal

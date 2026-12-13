@@ -4,7 +4,7 @@ import test from 'node:test';
 import vm from 'node:vm';
 
 const root = new URL('../', import.meta.url);
-const files = ['core/content-safety.js', 'comments/comments-routing.js', 'archive/archive-card-meta.js', 'archive/archive-scene-preview.js', 'archive/archive-entry-card.js',
+const files = ['core/content-safety.js', 'comments/comments-routing.js', 'archive/archive-card-meta.js', 'archive/archive-thumbnails.generated.js', 'archive/archive-scene-preview.js', 'archive/archive-entry-card.js',
   'archive/archive-register-split.js', 'archive/archive-section-icons.js', 'archive/archive-hierarchy-browser.js', 'archive/archive-dashboard.js'];
 const sources = await Promise.all(files.map(file => readFile(new URL('modules/' + file, root), 'utf8')));
 
@@ -26,6 +26,16 @@ function createContext() {
 function imageAttributes(html) {
   return [...html.matchAll(/<img\b[^>]*\bsrc="([^"]*)"/g)].map(match => match[1]);
 }
+
+test('only registered local tile sources use the web previews', () => {
+  const { archiveThumbnailUrl } = createContext();
+  assert.match(archiveThumbnailUrl('../IconOrdner/ReiterIcons/Charakterbogen%20Archiv.png?v=3'),
+    /^\.\/modules\/archive\/thumbnails\/charakterbogen-archiv\.webp\?v=/);
+  for (const path of ['https://example.test/IconOrdner/ReiterIcons/Markt.png?token=a',
+    '//example.test/IconOrdner/ReiterIcons/Markt.png', './assets/unknown.png', '%broken']) {
+    assert.equal(archiveThumbnailUrl(path), path);
+  }
+});
 
 test('Firebase image query parameters survive the scene card and navigation renderers', () => {
   const context = createContext();

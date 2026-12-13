@@ -1,5 +1,6 @@
 import {
   COMBAT_ATTRIBUTE_DEFINITIONS,
+  COMBAT_PROFILE_ENTRY_LIMIT,
   getAttributeModifier,
   getEffectiveCombatAttribute,
   getEffectiveCombatLevel,
@@ -155,38 +156,23 @@ function appendChange(changes, key, label, before, after) {
   changes.push({ key, label, before, after });
 }
 
-function applyOptionalAdditions(profile, plan, targetLevel, changes) {
-  if (plan.newSkill.name) {
-    profile.skills.push({
-      id: makeUniqueId(profile, profile.skills, 'skill', targetLevel),
-      ...plan.newSkill
-    });
-    changes.push({ key: 'new-skill', label: 'Neue Fertigkeit', before: '—', after: plan.newSkill.name });
+function applyOptionalAdditions(profile, plan, changes, errors) {
+  function add(collection, kind, label, entry) {
+    if (!entry.name) return;
+    if (collection.length >= COMBAT_PROFILE_ENTRY_LIMIT) {
+      errors.push(`${label} „${entry.name}“ hat keinen Platz mehr. Die Liste enthält bereits ${COMBAT_PROFILE_ENTRY_LIMIT} Einträge.`);
+      return;
+    }
+    const id = makeUniqueId(profile, collection, kind, plan.targetLevel);
+    collection.push({ id, ...entry });
+    if (kind === 'spell') profile.magic.enabled = true;
+    changes.push({ key: `new-${kind}`, label, before: '—', after: entry.name });
   }
-
-  if (plan.newAbility.name) {
-    profile.abilities.push({
-      id: makeUniqueId(profile, profile.abilities, 'ability', targetLevel),
-      name: plan.newAbility.name,
-      description: plan.newAbility.description,
-      usesCurrent: plan.newAbility.usesMaximum,
-      usesMaximum: plan.newAbility.usesMaximum,
-      recovery: plan.newAbility.recovery,
-      rollFormula: plan.newAbility.rollFormula,
-      active: true,
-      mechanics: {}
-    });
-    changes.push({ key: 'new-ability', label: 'Neue Fähigkeit', before: '—', after: plan.newAbility.name });
-  }
-
-  if (plan.newSpell.name) {
-    profile.magic.enabled = true;
-    profile.magic.spells.push({
-      id: makeUniqueId(profile, profile.magic.spells, 'spell', targetLevel),
-      ...plan.newSpell
-    });
-    changes.push({ key: 'new-spell', label: 'Neuer Zauber', before: '—', after: plan.newSpell.name });
-  }
+  add(profile.skills, 'skill', 'Neue Fertigkeit', plan.newSkill);
+  add(profile.abilities, 'ability', 'Neue Fähigkeit', {
+    ...plan.newAbility, usesCurrent: plan.newAbility.usesMaximum, active: true, mechanics: {}
+  });
+  add(profile.magic.spells, 'spell', 'Neuer Zauber', plan.newSpell);
 }
 
 function applyResourceIncreases(profile, plan, changes) {
@@ -327,7 +313,6 @@ function previewSingleCharacterLevelUp(profile = {}, planValue = {}) {
     after: feature.name
   }));
 
-  applyOptionalAdditions(classProgression.profile, plan, beforeLevel + 1, changes);
   const finalProfile = sanitizeCharacterCombatProfile(classProgression.profile);
   const afterProficiency = getProficiencyBonus(finalProfile);
   const armorRoutine = getArmorRoutine(finalProfile);
@@ -401,8 +386,7 @@ export function previewCharacterLevelUp(profile = {}, planValue = {}) {
     const finalStep = getEffectiveCombatLevel(next) + 1 === plan.targetLevel;
     last = previewSingleCharacterLevelUp(next, { ...plan,
       attributeIncreases: finalStep ? plan.attributeIncreases : {},
-      resourceIncreases: finalStep ? plan.resourceIncreases : {},
-      newSkill: finalStep ? plan.newSkill : {}, newAbility: finalStep ? plan.newAbility : {}, newSpell: finalStep ? plan.newSpell : {} });
+      resourceIncreases: finalStep ? plan.resourceIncreases : {} });
     next = last.profile;
     changes.push(...last.changes.filter(c => c.key !== 'level'));
     errors.push(...last.errors);
@@ -420,8 +404,9 @@ export function previewCharacterLevelUp(profile = {}, planValue = {}) {
     }
     applyResourceIncreases(next, plan, changes);
     for (const attribute of next.attributes) attribute.score = Math.min(40, attribute.score + (plan.attributeIncreases[attribute.key] || 0));
-    applyOptionalAdditions(next, plan, startLevel, changes);
   }
+  // The normalized destination already includes required skills and class entries.
+  applyOptionalAdditions(next, plan, changes, errors);
   const choices = applyDevelopmentChoices(next, plan);
   const finalProfile = sanitizeCharacterCombatProfile(choices.profile);
   if (finalProfile.hitPoints.current != null) finalProfile.hitPoints.current = Math.min(finalProfile.hitPoints.current, getMaximumHitPoints(finalProfile));

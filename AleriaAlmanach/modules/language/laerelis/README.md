@@ -59,6 +59,20 @@ Die vollständigen Prompts stehen in den gleichnamigen `.prompt.md`-Dateien.
 Beide verwenden die vom Nutzer vorgegebene Frieren/Tales-of-Symphonia-Stilpassage.
 Die Darstellung nutzt `contain` und beschneidet die Szenen nicht.
 
+## Laerelis und Morgar gemeinsam prüfen
+
+Die beiden Sprachmodule verwenden denselben Modulspeicher. Vom Verzeichnis
+`AleriaAlmanach` aus lassen sich die fünf Laerelis-Seiten und die Übernahme
+älterer Morgar-Fassungen gemeinsam prüfen.
+
+```powershell
+node --test tests/laerelis-module.test.mjs tests/morgar-module-store.test.mjs
+```
+
+Im lokalen Prüflauf vom 13. Dezember 2026 bestanden alle zwölf Tests.
+Die vier im September vermerkten Fehler traten dabei nicht mehr auf.
+Der damalige Bericht weiter unten beschreibt den früheren Prüfstand.
+
 ## Prüfung im Browser
 
 `tests/laerelis.browser.mjs` prüft alle fünf Seiten, Navigation, Originalfont,

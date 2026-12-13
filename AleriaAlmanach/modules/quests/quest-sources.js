@@ -1,4 +1,5 @@
 import { moduleMentions } from '../../../Anzeigetafeln/assets/js/links/notice-module-links-model.mjs';
+import { isQuestNotice, questPublication } from '../../../Anzeigetafeln/assets/js/links/notice-quest-links-model.mjs';
 import { normalizeQuest } from './quest-model.js';
 import { AUTHORED_QUEST_PREPARATIONS } from './quest-authored-dossiers.js';
 import { questBoardAvailability } from './quest-board-availability.js';
@@ -15,7 +16,10 @@ export function questsFromBoard(board, state, maps = []) {
     if (!groups.has(id)) groups.set(id, []);
     groups.get(id).push(notice);
   }
-  return [...groups.entries()].filter(([, rows]) => rows.some(row => ['quest', 'steckbrief', 'vermisst', 'hilfsgesuch', 'reise'].includes(row.typ) || row.rewards?.length)).map(([id, rows]) => {
+  return [...groups.entries()].filter(([, rows]) => rows.some(isQuestNotice)).map(([id, candidates]) => {
+    // Keep the historical quest and one-time payout key. Never merge dates
+    // or rewards from a separate publication that still uses the former ID.
+    const { sheets: rows } = questPublication(id, candidates);
     const primary = rows.find(row => row.id === id) || rows[0], summary = questPlainText(primary.text || primary.untertitel);
     const preparation = AUTHORED_QUEST_PREPARATIONS[id];
     const location = board.hierarchy?.at(-1)?.slug;

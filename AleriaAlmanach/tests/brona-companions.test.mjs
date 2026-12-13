@@ -50,7 +50,10 @@ test('unknown combat values remain technical and Brocken receives no authored at
   assert.match(ram.notes, /technische Mindestwerte/);
   assert.match(ram.biography.personality, /störrisch.*Brona.*loyal/);
   for (const key of ['armorItems', 'techniques', 'conditions']) assert.deepEqual(ram.combatProfile[key], []);
-  assert.deepEqual(ram.combatProfile.weapons.map(weapon => [weapon.id, weapon.equipped]), [['default-unarmed-melee', false]]);
+  // The fallback row is automatically selected when nothing else is equipped.
+  // Its empty name and formula must still prevent an actual combat action.
+  assert.deepEqual(ram.combatProfile.weapons.map(weapon => [weapon.id, weapon.weaponType, weapon.equipped]),
+    [['default-unarmed-melee', 'unarmed', true]]);
   assert.deepEqual(ram.combatProfile.weapons.map(weapon => [weapon.name, weapon.damageFormula]), [['', '']]);
   assert.deepEqual(sanitizeCreature(ram).combatProfile.weapons, ram.combatProfile.weapons);
   assert.deepEqual(resolveCombatProfile(sanitizeCreature(ram)).actions.filter(action => action.kind === 'weapon'), []);

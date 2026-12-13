@@ -188,10 +188,14 @@ async function loadCommentsIntoPage(entryId, forceRefresh = false, options = {})
   scroll.dataset.commentThreadId = entryId;
   void window.AleriaCommentPageBundles?.bindThread(entryId);
   let pageTarget = options.page;
-  const withBuiltinTestComments = comments => {
+  const mergeThreadComments = (comments, includeLocal = false) => {
     const incoming = Array.isArray(comments) ? comments : [];
     const builtins = window.AleriaCombatTestScene?.getComments?.(entryId) || [];
-    const localComments = (_commentCache[entryId] || []).filter(comment => comment.localOnly === true);
+    // The local store is authoritative for local-only posts. The previous
+    // rendering may still contain deleted posts or an older edited version.
+    const stored = includeLocal && typeof readLocalCommentStore === 'function'
+      ? readLocalCommentStore()[entryId] : null;
+    const localComments = Array.isArray(stored) ? stored.filter(comment => comment.localOnly === true) : [];
     if (!builtins.length && !localComments.length) return incoming;
     const ids = new Set(incoming.map(comment => String(comment?.id || '')));
     return sortCommentsByTimeline([
@@ -209,9 +213,14 @@ async function loadCommentsIntoPage(entryId, forceRefresh = false, options = {})
     setCommentPageTarget(entryId, pageTarget, globalThis.AleriaSceneRegenerationPolicy?.filterVisible(comments) || comments);
     pageTarget = null;
   };
+  const refreshLocalContributions = () => {
+    const history = _commentCache[entryId].filter(comment => !comment.localOnly);
+    _commentCache[entryId] = mergeThreadComments(history, true);
+  };
 
   // Show cached immediately if available
   if (_commentCache[entryId] && !forceRefresh) {
+    refreshLocalContributions();
     applyPageTarget(_commentCache[entryId]);
     renderCommentsToScroll(scroll, _commentCache[entryId]);
     maybeAutoScrollComments(scroll, _commentCache[entryId]);
@@ -224,6 +233,7 @@ async function loadCommentsIntoPage(entryId, forceRefresh = false, options = {})
     // The existing subscription already receives acknowledged writes. Reusing
     // it avoids reading the entire scene again after each save/edit/delete.
     if (forceRefresh && _commentCache[entryId]) {
+      refreshLocalContributions();
       applyPageTarget(_commentCache[entryId]);
       renderCommentsToScroll(scroll, _commentCache[entryId]);
       maybeAutoScrollComments(scroll, _commentCache[entryId]);
@@ -244,7 +254,7 @@ async function loadCommentsIntoPage(entryId, forceRefresh = false, options = {})
       if (!isCurrent()) return;
       const currentScroll = getCommentsScrollForThread(entryId, { allowUnbound: false });
       if (!isCurrentCommentScroll(currentScroll, entryId)) return;
-      const mergedComments = withBuiltinTestComments(comments);
+      const mergedComments = mergeThreadComments(comments, true);
       _commentCache[entryId] = mergedComments;
       announceCommentThreadUpdate(entryId, mergedComments);
       applyPageTarget(mergedComments);
@@ -268,8 +278,8 @@ async function loadCommentsIntoPage(entryId, forceRefresh = false, options = {})
       const currentScroll = getCommentsScrollForThread(entryId, { allowUnbound: false });
       if (fallbackGeneration !== _commentLoadGeneration || !isCurrentCommentScroll(currentScroll, entryId)) return;
       // Keep acknowledged history visible, along with unsent local contributions.
-      const retained = [...new Map([...(_commentCache[entryId] || []), ...localComments].map(comment => [comment.id, comment])).values()];
-      const comments = withBuiltinTestComments(retained);
+      const retained = (_commentCache[entryId] || []).filter(comment => !comment.localOnly);
+      const comments = mergeThreadComments([...new Map([...localComments, ...retained].map(comment => [comment.id, comment])).values()]);
       _commentCache[entryId] = comments;
       announceCommentThreadUpdate(entryId, comments);
       applyPageTarget(comments);
@@ -283,7 +293,7 @@ async function loadCommentsIntoPage(entryId, forceRefresh = false, options = {})
     return;
   }
 
-  const comments = withBuiltinTestComments(await backend.loadComments(entryId));
+  const comments = mergeThreadComments(await backend.loadComments(entryId), !backend._localFallback);
   if (readGeneration !== _commentLoadGeneration || !isCurrentCommentScroll(scroll, entryId)) return;
   _commentCache[entryId] = comments;
   announceCommentThreadUpdate(entryId, comments);

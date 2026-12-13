@@ -56,6 +56,35 @@ test('explicit Unique markers survive repeated sanitization without guessing fro
   assert.equal(Object.hasOwn(items[2], 'definitionKind'), false);
 });
 
+test('a descriptive availability label and price range survive both editors without projecting a fixed offer', async () => {
+  const context = await editor();
+  const item = context.sanitizeTradeCatalogItems([{
+    id: 'brandlauf', title: 'Brandlauf', status: 'unavailable', unavailableLabel: ' Anfrage beim Gestüt ',
+    priceMin: '35.000', priceMax: '65.000', currencyCode: 'KT', currencyLabel: 'Kupfertaler'
+  }])[0];
+  const host = form(context.buildTradeCatalogItemRows([item]));
+  const collected = context.sanitizeTradeCatalogItems(context.collectTradeCatalogItems(host))[0];
+  assert.equal(collected.unavailableLabel, 'Anfrage beim Gestüt');
+  assert.equal(collected.priceMin, '35.000');
+  assert.equal(collected.priceMax, '65.000');
+  context.draft = { tradeCatalog: { items: [plain(collected)] } };
+  vm.runInContext('function getInlineDraftPage() { return draft; }', context);
+  context.updateInlineTradeCatalogListField({
+    dataset: { tradeList: 'items', tradeIndex: '0', tradeField: 'unavailableLabel' }, value: 'Vorstellung nach Absprache'
+  });
+  const updated = context.draft.tradeCatalog.items[0];
+  assert.equal(updated.unavailableLabel, 'Vorstellung nach Absprache');
+  assert.equal(updated.priceMin, '35.000');
+  assert.equal(updated.priceMax, '65.000');
+  assert.deepEqual(buildModuleOffers([{
+    id: 'gestuet', title: 'Gestüt', pages: [{ tradeCatalogPage: true, tradeCatalog: { items: [updated] } }]
+  }]), []);
+  for (const variant of [{ unavailableLabel: '  ' }, { status: 'available' }]) {
+    const [normalized] = context.sanitizeTradeCatalogItems([{ ...updated, ...variant }]);
+    assert.equal(Object.hasOwn(normalized, 'unavailableLabel'), false);
+  }
+});
+
 test('editing title and category preserves unlinked Unique identity through markup and form collection', async () => {
   const context = await editor();
   const item = context.sanitizeTradeCatalogItems([{ id: 'one-horse', title: 'Abendstern', definitionKind: 'unique',

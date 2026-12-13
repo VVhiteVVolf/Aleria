@@ -5,9 +5,12 @@ let _moduleEditorDraftSaveTimer = null;
 
 function getModuleEditorDraftIdentity(context = _moduleEditorContext) {
   if (!context || context.sourceKind === 'scene-comment-module') return '';
+  if (context.recoveryIdentity) return context.recoveryIdentity;
+  // The import dialog gets a fresh generated module ID every time it opens.
+  // Its unsaved draft must remain reachable on the next visit.
+  if (context.mode === 'new' && !context.sourceEntryId) return 'new-module';
   const sourceId = String(context.sourceEntryId || context.payload?.entry?.id || '').trim();
-  if (sourceId) return `entry:${sourceId}`;
-  return context.mode === 'new' ? 'new-module' : '';
+  return sourceId ? `entry:${sourceId}` : '';
 }
 
 function getModuleEditorDraftStorageKey(context = _moduleEditorContext) {
@@ -38,11 +41,27 @@ function saveModuleEditorRecoveryDraft(context = _moduleEditorContext) {
   if (!key) return;
   try {
     const payload = collectModuleEditorPayload();
-    localStorage.setItem(key, JSON.stringify({
+    const snapshot = {
       version: 1,
       savedAt: Date.now(),
       payload
-    }));
+    };
+    if (_moduleEditorPendingCommentImport) {
+      // The normalized flat lists already contain every thread entry. Avoid
+      // storing the duplicate grouped export or adding it to module exports.
+      const { source, comments, commentTurns } = _moduleEditorPendingCommentImport;
+      snapshot.pendingComments = { source, comments, commentTurns };
+      if (context.mode === 'edit') snapshot.committedEntryId = context.sourceEntryId;
+    }
+    try {
+      localStorage.setItem(key, JSON.stringify(snapshot));
+    } catch (error) {
+      if (!snapshot.pendingComments) throw error;
+      // A large comment bundle must not prevent recovery of the form itself.
+      delete snapshot.pendingComments;
+      snapshot.needsCommentFile = true;
+      localStorage.setItem(key, JSON.stringify(snapshot));
+    }
   } catch {
     // Quota-, Datenschutz- oder private Browsermodi duerfen den Editor nicht blockieren.
   }
@@ -66,6 +85,9 @@ function readModuleEditorRecoveryDraft(context) {
     }
     return {
       savedAt,
+      committedEntryId: parsed.committedEntryId,
+      pendingComments: parsed.pendingComments,
+      needsCommentFile: parsed.needsCommentFile,
       payload: {
         section: parsed.payload.section || context?.payload?.section || {},
         entry: sanitizeModuleEntry(parsed.payload.entry)
@@ -82,12 +104,24 @@ function resolveModuleEditorRecoveryDraft(payload, context = {}) {
   const recovery = readModuleEditorRecoveryDraft(safeContext);
   if (!recovery) return { payload, context: safeContext };
   const savedLabel = new Date(recovery.savedAt).toLocaleString('de-DE');
-  if (!confirm(`Lokalen Entwurf vom ${savedLabel} wiederherstellen?\n\nDer gespeicherte Modulstand bleibt unveraendert, bis du erneut speicherst.`)) {
+  const notice = recovery.needsCommentFile ? '\nDie Kommentare müssen erneut aus der Datei geladen werden.'
+    : recovery.pendingComments ? '\nBeim Speichern werden fehlende Kommentare ergänzt.' : '';
+  if (!confirm(`Lokalen Entwurf vom ${savedLabel} wiederherstellen?\n\nDer gespeicherte Modulstand bleibt unverändert, bis du erneut speicherst.${notice}`)) {
     clearModuleEditorRecoveryDraft(safeContext);
     return { payload, context: safeContext };
   }
+  if (recovery.committedEntryId && recovery.committedEntryId === recovery.payload.entry.id) {
+    const record = resolveModuleRecord(recovery.committedEntryId);
+    if (record && getCanonicalModuleStoreJson(sanitizeModuleEntry(record.entry)) === getCanonicalModuleStoreJson(recovery.payload.entry)) {
+      safeContext.recoveryIdentity = getModuleEditorDraftIdentity(safeContext);
+      safeContext.mode = 'edit';
+      safeContext.sourceKind = record.sourceKind;
+      safeContext.sourceEntryId = recovery.committedEntryId;
+    }
+  }
   return {
     payload: recovery.payload,
+    pendingComments: recovery.pendingComments,
     context: { ...safeContext, recoveryBasePayload: payload, restoredRecoveryDraft: true }
   };
 }

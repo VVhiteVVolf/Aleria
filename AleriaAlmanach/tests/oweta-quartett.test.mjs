@@ -87,7 +87,7 @@ test('the actual hierarchy normalizer and renderer keep the quartet free of unre
   const clean = context.sanitizeHierarchyData(page.hierarchy);
   assert.deepEqual(JSON.parse(JSON.stringify(clean.trees[0].levels.map(level => level.nodes.length))), [1, 3]);
   const rendered = context.buildHierarchyPage(page, entry, 1, 4);
-  assert.equal((rendered.match(/class="hierarchy-node-card"/g) || []).length, 4);
+  assert.equal((rendered.match(/class="hierarchy-node-card(?:\s|")/g) || []).length, 4);
   assert.match(rendered, /Gemeinsam unterwegs/);
   assert.doesNotMatch(rendered, /Wahrheitswaage|Wissen\. Gerechtigkeit\. Balance\./);
 });

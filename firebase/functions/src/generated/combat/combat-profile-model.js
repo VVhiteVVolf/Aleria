@@ -147,7 +147,9 @@ function normalizeId(value, fallback) {
   return normalizeText(value, 120) || fallback;
 }
 
-function sanitizeList(value, sanitizer, maximumLength = 60) {
+export const COMBAT_PROFILE_ENTRY_LIMIT = 60;
+
+function sanitizeList(value, sanitizer, maximumLength = COMBAT_PROFILE_ENTRY_LIMIT) {
   return (Array.isArray(value) ? value : []).slice(0, maximumLength).map(sanitizer);
 }
 
@@ -966,7 +968,7 @@ export function sanitizeCharacterCombatProfile(value = {}, options = {}) {
   const normalizedFocusEnabled = normalizeBoolean(magic.focusEnabled);
   const normalizedFocusResourceId = normalizeText(magic.focusResourceId, 120) || 'focus';
   const sanitizedSpells = (Array.isArray(magic.spells) ? magic.spells : [])
-    .slice(0, 60)
+    .slice(0, COMBAT_PROFILE_ENTRY_LIMIT)
     .map((spell, index) => sanitizeSpell(spell, index, normalizedManaResourceId));
   const configuredSlotResourceIds = sanitizeList(magic.slotResourceIds, item => normalizeText(item, 120), 20).filter(Boolean);
   const normalizedNormalLevel = normalizeNumber(progression.level ?? source.level, 1, 1, 20);
