@@ -7,7 +7,7 @@ Das Stadtwaisenhaus ist im Spielbereich unter **Cenyr › Celtigerns Wacht › L
 - Die [Belegung](waisenhaus-children.mjs) hält zehn Kinderprofile mit eigenem Porträt und zehn freien Plätzen. Die neuen Profile sind Teil des Ortsmoduls.
 - [Pforte und Hof, Lehrstube und Schreibstube](waisenhaus-scenes.mjs) sind offene Spielszenen mit eigenen Kommentarthreads.
 
-[Quellen und Redaktionsentscheidungen](sources/README.md) · [Bildmanifest und Originale](../../docs/art/gwynthor-waisenhaus-20261206)
+Quellen und Redaktionsentscheidungen (nur lokal verfügbar) · Bildmanifest und Originale (nur lokal verfügbar)
 
 Der Builder erzeugt aus derselben Modulquelle den eingebauten Archiveintrag und das [Importpaket](../../../Charakter%20Archiv%20Exporte/Module/Rhoslyn-Draig-Haus/). Nach einer Änderung zuerst den Modulbau und anschließend den Questkatalog aktualisieren. Die folgenden Prüfungen laufen vom Projektstamm aus.
 

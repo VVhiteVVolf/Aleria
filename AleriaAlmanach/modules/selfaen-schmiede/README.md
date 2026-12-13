@@ -6,7 +6,7 @@ Die fünf Werkstattleute der Familie werden in `shared/selfaen/selfaen-family.mj
 
 Originale, Bildreferenzen und die verwendeten Prompts für Wappen, vierzehn
 Familienporträts, Szenen, Waren und Dienstsymbole stehen im
-[Bildmanifest](../../docs/art/gwynthor-forges-20261202/generation.json).
+Bildmanifest (nur lokal verfügbar).
 Die acht Hauswaren sowie Kettenrüstung und Brigantine verwenden quadratische
 Katalogbilder mit echtem PNG-Alphakanal. Preise und Spielwerte der beiden
 Rüstungen stammen aus ihren unveränderten Standardvorlagen im Güterregister.

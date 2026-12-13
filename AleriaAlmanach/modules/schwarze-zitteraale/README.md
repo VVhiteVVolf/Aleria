@@ -98,5 +98,5 @@ node AleriaAlmanach/tests/schwarze-zitteraale.browser.mjs
 176 Bedienfälle und 177 Raster bei 1440, 390 und 320 Pixeln. Alle 112 finalen
 UI-Aufnahmen wurden über 19 Kontaktbögen betrachtet. Details, frühere Fehlversuche,
 Grenzen und Bestandsschutz stehen im
-[Abschlussbeleg](../../../diagnostics/zitteraale-groups-20261116/README.md).
+Abschlussbeleg (nur lokal verfügbar).
 Kein Commit, Push, Deploy oder produktiver Inhaltswrite dieses Auftrags.

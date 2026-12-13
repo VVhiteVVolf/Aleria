@@ -6,7 +6,7 @@ Die Hofakte enthält Geschichte, Lehnsverhältnis, Hofalltag und Stammbaum. Das 
 
 - Redaktion, Originalvorlage und Bildherkunft stehen in [sources](sources).
 - Die 27 gelieferten Motive liegen bytegleich unter [source-art](../../assets/gestuet-caerthwyn/source-art). Die neun bestehenden Stammbaumporträts werden direkt wiederverwendet.
-- Die Szenenbilder, das Hofschild, der Kartenpin, die acht Dienstleistungsicons und die zehn Tierporträts wurden mit dem eingebauten ImageGen erstellt. Originale, tatsächliche Prompts und Bildreferenzen stehen im [Bildarchiv](../../docs/art/gestuet-caerthwyn-20261205).
+- Die Szenenbilder, das Hofschild, der Kartenpin, die acht Dienstleistungsicons und die zehn Tierporträts wurden mit dem eingebauten ImageGen erstellt. Originale, tatsächliche Prompts und Bildreferenzen stehen im Bildarchiv (nur lokal verfügbar).
 - Das [Modulpaket](../../../Charakter%20Archiv%20Exporte/Module/Gest%C3%BCt%20Caerthwyn/gestuet-caerthwyn-2026-12-05.json) und der eingebaute Archiveintrag stammen aus derselben Modulquelle.
 
 ## Lokal prüfen

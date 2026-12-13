@@ -58,7 +58,7 @@ Spalten für bis zu zwölf Szenen.
 
 Die ausgelieferten Illustrationen, Kapitelzeichen und OFL-Schriften liegen in
 `public/assets/archive-handbook/`. Generatororiginale, Prompts und Prüfsummen
-liegen unter [Bildquellen](../../docs/art/almanach-handbuch-20261127/).
+liegen unter Bildquellen (nur lokal verfügbar).
 
 ## Prüfung
 

@@ -3,9 +3,15 @@
 Der Nutzerauftrag vom 8. November 2026 umfasst zwölf Persönlichkeitsicons und
 die beiden in der gelieferten Biografie belegten Tiere Honigwind und Brocken
 einschließlich ihrer Inventarverknüpfungen. Die bestehende Figurenkennung
-`XTL39e7WjIwUtoT9Gxml` bleibt erhalten. Die bytegleiche Quelle liegt unter
-`source/brona-eisenherz-biographie-20261108.json`; Herkunft und SHA-256 stehen
-in `diagnostics/brona-biography-20261108/source-inventory.json`.
+`XTL39e7WjIwUtoT9Gxml` bleibt erhalten. Die Originalquelle unter
+`source/brona-eisenherz-biographie-20261108.json` und der Herkunftsnachweis
+mit SHA-256 unter `diagnostics/brona-biography-20261108/source-inventory.json`
+bleiben lokal.
+
+Die Tests `node --test tests/brona-biography-icons.test.mjs tests/brona-biography-plan.test.mjs`
+im Almanach-Verzeichnis verwenden die lokale Quelle, sofern sie vorhanden ist.
+Im öffentlichen Checkout prüfen sie dieselben Funktionen mit synthetischen
+Testdaten. Lesefehler und ungültiges JSON bleiben sichtbar.
 
 ## Zuständigkeiten
 

@@ -1,10 +1,10 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { readFile } from 'node:fs/promises';
+import { readBronaBiographySource } from './support/brona-biography-source.mjs';
 import { planBronaBiography } from '../modules/brona-biography/brona-biography-plan.mjs';
 import { BRONA_CHARACTER_ID } from '../modules/brona-biography/brona-biography-icons.mjs';
 
-const source = JSON.parse(await readFile(new URL('../modules/brona-biography/source/brona-eisenherz-biographie-20261108.json', import.meta.url), 'utf8'));
+const source = await readBronaBiographySource();
 const now = '2026-11-08T18:10:00.000Z';
 function fixture() {
   return { id: BRONA_CHARACTER_ID, name: 'Brona Eisenherz', portrait: source.biographyModule.biography.portrait,

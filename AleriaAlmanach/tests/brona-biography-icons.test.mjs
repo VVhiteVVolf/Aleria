@@ -1,11 +1,12 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { access, readFile } from 'node:fs/promises';
+import { access } from 'node:fs/promises';
+import { readBronaBiographySource } from './support/brona-biography-source.mjs';
 import { BRONA_CHARACTER_ID, BRONA_PERSONALITY_ICONS, decorateBronaBiography } from '../modules/brona-biography/brona-biography-icons.mjs';
 import { parseBiographyImportPayload } from '../../js/biography/biography-transfer.mjs';
 import { sanitizeCharacterBiographyForFirestore } from '../modules/characters/character-save-guard.js';
 
-const source = JSON.parse(await readFile(new URL('../modules/brona-biography/source/brona-eisenherz-biographie-20261108.json', import.meta.url), 'utf8'));
+const source = await readBronaBiographySource();
 
 function onlineCharacter() {
   const biography = sanitizeCharacterBiographyForFirestore({ biography: parseBiographyImportPayload(source) }).biography;

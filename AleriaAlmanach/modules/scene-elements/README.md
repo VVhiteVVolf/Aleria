@@ -120,7 +120,7 @@ keine neue Verschlüsselung veröffentlichter Ergebnistabellen.
 
 Professionell überarbeiteter Auftrag, lokale Fachtests, Browserbilder,
 Emulatortransaktionen und genaue Grenzen stehen unter
-[`diagnostics/scene-elements-20261113`](../../../diagnostics/scene-elements-20261113/README.md).
+`diagnostics/scene-elements-20261113` (nur lokal verfügbar).
 Eigene Icons, erhaltene Originale und öffentliche Hashes stehen im
 [`art-manifest.json`](../../assets/scene-elements/art-manifest.json);
 vollständige tatsächliche Generatorprompts bleiben im Diagnoseordner.

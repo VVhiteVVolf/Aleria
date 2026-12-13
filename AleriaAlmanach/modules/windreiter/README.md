@@ -89,8 +89,8 @@ in 2:3. Vorhandene Gildenwappen bestimmen Farben und Motive.
 Die Dienstgradseiten verwenden 24 eigene Abzeichen in Petrol, Elfenbein und
 Messing. Die Abzeichen stehen unter `public/assets/windreiter/hierarchy-icons/`.
 Die überlieferten Wappen der Kettensprenger und Hauptbanner zeigen weiterhin die
-jeweiligen Verbände. Der [Kontaktbogen](../../docs/art/windreiter-hierarchy-icons-20261129/kontaktbogen.png)
-zeigt die Abzeichen in zwei Anzeigegrößen. Das [Manifest](../../docs/art/windreiter-hierarchy-icons-20261129/manifest.json)
+jeweiligen Verbände. Der Kontaktbogen (nur lokal verfügbar)
+zeigt die Abzeichen in zwei Anzeigegrößen. Das Manifest (nur lokal verfügbar)
 verknüpft die aktiven PNGs mit den Generatororiginalen und den tatsächlichen Prompts.
 
 ```sh

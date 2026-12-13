@@ -14,7 +14,7 @@ bindet die Hausbio, Maelyrs Profil, die vier Hierarchiegruppen und die drei
 bespielbaren Räume ein. Die Raumkennungen sind für Kommentare und Szenen stabil.
 
 Originale, tatsächlich verwendete Prompts und Bildreferenzen stehen im
-[Bildmanifest](../../docs/art/gwynthor-forges-20261202/generation.json).
+Bildmanifest (nur lokal verfügbar).
 Der Builder erzeugt die Archivregistrierung und das lokale Modul-Importpaket.
 
 ```powershell
