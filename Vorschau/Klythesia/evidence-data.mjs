@@ -45,7 +45,7 @@ export const RELIGION = {
     {
       "id": "waldzirkel-rendered-page",
       "path": "Religionen/religionen/zirkel-des-ewigen-waldes/index.html",
-      "sha256": "9791dc68b35be8661ea0a5a091b911ff84d87f3a001dc3016834ee7ba6244d76",
+      "sha256": "6f600ce04ebe5e4d3e3465d726db23cd74c9585a9dfb5af58312efe942d15798",
       "role": "derived-render",
       "note": "Gerenderte Religionsseite; kein zusätzlicher unabhängiger Beleg."
     },
@@ -1455,7 +1455,7 @@ export const CROSS_SOURCES = {
       "path": "Religionen/religionen/phalantischer-bund/index.html",
       "type": "Religionsarchiv; nur zur Abgrenzung ähnlicher Sprachüberlieferungen",
       "section": "gestalt-logara und Überlieferung / Logara – Gemahlin des Wissens",
-      "sha256": "163e0e6251733a9f3cc6ebe880eca316d1909221d5a5468ace4bdee00a7dae9d"
+      "sha256": "70d9baaa40a1644a2dc646d7ddbe61b3f77c15654f923e7975b57be05bacb839"
     },
     {
       "path": "AleriaAlmanach/modules/language/TIRNARA_LANGUAGE_HISTORY.md",
