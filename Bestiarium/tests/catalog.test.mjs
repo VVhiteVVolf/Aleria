@@ -48,11 +48,11 @@ test('project entry points use the new Bestiarium and the retired page is gone',
   const retiredFiles = ['Bestiarium.html', 'bestiarium-data.js', 'script.js', 'styles.css', 'test.html'];
   await Promise.all(retiredFiles.map(file => assert.rejects(access(new URL(`../${file}`, import.meta.url)))));
 
-  const [directory, portal] = await Promise.all([
-    readFile(new URL('../../index.html', import.meta.url), 'utf8'),
-    readFile(new URL('../../Hauptseite/index.html', import.meta.url), 'utf8')
+  const [directory, registers] = await Promise.all([
+    readFile(new URL('../../SeitenIndex/index.html', import.meta.url), 'utf8'),
+    readFile(new URL('../../AleriaAlmanach/modules/sidebar/sidebar-registers.js', import.meta.url), 'utf8')
   ]);
-  assert(!/Bestiarium\/(?:Bestiarium|test)\.html/i.test(`${directory}\n${portal}`));
-  assert.match(directory, /href="Bestiarium\/index\.html"/);
-  assert.match(portal, /href="\.\.\/Bestiarium\/index\.html"/);
+  assert(!/Bestiarium\/(?:Bestiarium|test)\.html/i.test(`${directory}\n${registers}`));
+  assert.match(directory, /href="\.\.\/Bestiarium\/index\.html"/);
+  assert.match(registers, /href: '\.\.\/Bestiarium\/index\.html'/);
 });

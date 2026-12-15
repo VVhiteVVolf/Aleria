@@ -2,34 +2,45 @@
 
 /* The world atlas is opt-in. Editors, maps and other applications keep their own styles. */
 body.world-codex {
-  --codex-ink: #30291f;
-  --codex-muted: #746451;
-  --codex-rubric: #74372d;
-  --codex-line: #b6a17c;
-  --codex-rule: #d7c9ad;
-  --codex-paper: #f1ead9;
-  --codex-light: #faf6ed;
-  --codex-serif: 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif;
-  --codex-label: Verdana, Arial, sans-serif;
+  --codex-ink: var(--handbook-ink);
+  --codex-muted: var(--handbook-muted);
+  --codex-rubric: #63431e;
+  --codex-line: var(--handbook-page-rule);
+  --codex-rule: #99724150;
+  --codex-paper: var(--handbook-panel);
+  --codex-light: #fff7e5;
+  --codex-serif: var(--handbook-text);
+  --codex-display: var(--handbook-display);
+  --codex-label: var(--handbook-text);
+  --codex-office-font: 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif;
+  --codex-inset: 0 2px 6px #57341517, 4px 5px 0 #8465301c;
   --codex-width: 1280px;
   --codex-gutters: 64px;
   margin: 0;
   color: var(--codex-ink);
-  background: radial-gradient(ellipse at 50% 0, #42392b, transparent 65rem), #201e19;
+  background: var(--hb-paper) fixed;
   font: 17px/1.75 var(--codex-serif);
 }
 
+/* Preserve the inherited metrics of the separately themed office directories. */
+.world-codex :where(.administration-grid, .herrschaft-administration-grid, .territory-council, .house-court, [data-orte-government]):not(:where(.rpg_posting *)),
+.world-codex :where(.administration-dialog, .administration-office-dialog) {
+  font-family: var(--codex-office-font);
+}
+.world-codex :where(.administration-grid, .herrschaft-administration-grid) { color: #30291f; }
+
 .world-codex :is(.kingdom-page, .place-page, .haeuser-page) {
+  box-sizing: border-box;
   width: min(calc(100% - var(--codex-gutters)), var(--codex-width));
-  margin: 0 auto 64px;
+  margin: clamp(18px, 2.2vw, 36px) auto 64px;
   padding: 0 clamp(20px, 3.5vw, 48px) 48px;
-  border: 1px solid #b7a27b;
-  border-top: 4px solid var(--codex-rubric);
+  border: 1px solid var(--handbook-rim);
+  border-image: var(--hb-frame);
+  /* Repeat at the paper's natural ratio even on book-length chronicles. */
   background:
-    radial-gradient(ellipse at 10% 0, #fff9e980, transparent 50rem),
-    linear-gradient(90deg, #b7a07515, transparent 8%, transparent 92%, #b7a07515),
-    var(--codex-paper);
-  box-shadow: 0 18px 65px #0004;
+    linear-gradient(#fff9ead4, #fff7e6cb),
+    var(--hb-paper-image) center top / max(100%, 760px) auto repeat-y var(--codex-paper);
+  box-shadow: 0 3px 14px #482b1429, inset 0 0 36px #a579371c;
 }
 
 .world-codex :is(.place-document, .haeuser-document) { overflow: visible; padding: 0; }
@@ -52,28 +63,33 @@ body.world-codex {
   border: 0;
   border-bottom: 1px solid var(--codex-line);
   background: none !important;
-  color: var(--codex-rubric) !important;
-  font: 700 clamp(23px, 2vw, 29px)/1.25 var(--codex-serif) !important;
-  letter-spacing: -0.025em;
+  color: var(--codex-ink) !important;
+  font: 700 clamp(26px, 2.35vw, 34px)/1.14 var(--codex-display) !important;
+  letter-spacing: -0.018em;
+  overflow-wrap: anywhere;
   scroll-margin-top: 85px;
   text-align: left;
 }
 .world-codex :is(.kingdom-frame, .grossstadt-template-frame) :is(h2, .kingdom-section-heading, .codex-section-heading):not(:where([data-codex-own-headings] *))::after {
-  content: '◆';
+  content: '';
   position: absolute;
   right: 0;
-  bottom: -0.48em;
-  padding-left: 0.6em;
-  color: var(--codex-rubric);
-  background: var(--codex-paper);
-  font-size: 10px;
+  bottom: -10px;
+  width: 40px;
+  height: 20px;
+  background: var(--hb-icon-divider) center right / contain no-repeat;
+  pointer-events: none;
 }
 .world-codex :is(.kingdom-frame, .grossstadt-template-frame) h3:not(:where([data-codex-own-headings] *)) {
   padding: 0;
   border: 0;
   background: none;
   color: var(--codex-rubric);
-  font: 700 20px/1.4 var(--codex-serif);
+  font: 700 23px/1.3 var(--codex-display);
+}
+.world-codex .territory-council h3 {
+  color: #74372d;
+  font: 700 20px/1.4 var(--codex-office-font);
 }
 .world-codex .kingdom-frame :is(.kingdom-section-heading, .codex-section-heading) * {
   color: inherit !important;
@@ -81,11 +97,16 @@ body.world-codex {
 }
 .world-codex :is(.kingdom-frame, .grossstadt-template-frame) hr { border-color: var(--codex-rule); }
 .world-codex :is(.kingdom-frame, .grossstadt-template-frame) hr + hr { margin-top: -0.65rem; }
-.world-codex :is(.kingdom-back-top, .place-back-top) {
-  border: 1px solid #aa936e;
+.world-codex :is(.kingdom-back-top, .place-back-top, .haeuser-back-top, .place-template-toc-toggle) {
+  border: 1px solid var(--handbook-rim);
   border-radius: 0;
-  background: #332c22;
-  color: #f3e7cc;
+  background: var(--hb-key);
+  color: var(--handbook-light);
+  box-shadow: 0 2px 6px #432b1933;
+}
+.world-codex :is(.kingdom-back-top, .place-back-top, .haeuser-back-top, .place-template-toc-toggle):hover {
+  background: var(--hb-key-light);
+  color: var(--codex-ink);
 }
 
 .codex-masthead {
@@ -96,34 +117,69 @@ body.world-codex {
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  width: min(calc(100% - var(--codex-gutters)), var(--codex-width));
-  min-height: 76px;
-  margin: auto;
-  color: #cbb998;
-  background: #2c281f;
+  box-sizing: border-box;
+  min-height: 74px;
+  padding: 10px max(calc(var(--codex-gutters) / 2), (100% - var(--codex-width)) / 2);
+  color: var(--handbook-light);
+  background: var(--hb-cover);
+  border-bottom: 3px double var(--handbook-brass);
+  box-shadow: 0 2px 8px #311b123d;
 }
-.codex-brand { color: #eee2c7; font: 700 24px/1 var(--codex-serif); letter-spacing: 0.18em; text-decoration: none; }
-.codex-brand span { margin-left: 1rem; color: #b9a585; font: 10px var(--codex-label); letter-spacing: 0.16em; }
-.codex-chapters { position: relative; font: 12px/1.5 var(--codex-label); }
-.codex-chapters > summary { padding: 12px 0 12px 16px; cursor: pointer; letter-spacing: 0.06em; }
-.codex-chapters[open] > summary { color: #fff3d8; }
+.codex-brand {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  align-items: center;
+  gap: 0 14px;
+  color: var(--handbook-light);
+  font: 700 26px/1 var(--codex-display);
+  letter-spacing: .12em;
+  text-decoration: none;
+}
+.codex-brand::before, .codex-chapters > summary::before {
+  content: '';
+  width: 30px;
+  height: 30px;
+  background: var(--hb-icon-map) center / contain no-repeat;
+}
+.codex-brand span { color: var(--handbook-brass); font: 600 12px/1.4 var(--codex-label); letter-spacing: .1em; }
+.codex-brand:hover { color: #ffda84; }
+.world-codex .codex-masthead > a:focus-visible, .world-codex .codex-chapters > summary:focus-visible { outline-color: var(--handbook-brass); }
+.codex-chapters { position: relative; font: 15px/1.45 var(--codex-label); }
+.codex-chapters > summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 4px 24px;
+  background: var(--hb-button-dark);
+  color: var(--handbook-light);
+  font-weight: 600;
+  list-style: none;
+  cursor: pointer;
+}
+.codex-chapters > summary::-webkit-details-marker { display: none; }
+.codex-chapters > summary::before { width: 21px; height: 21px; background-image: var(--hb-icon-book); }
+.codex-chapters:is([open], :hover) > summary { color: var(--codex-ink); background: var(--hb-button); }
 .codex-chapter-list {
   position: absolute;
-  top: 100%;
+  top: calc(100% + 6px);
   right: 0;
-  width: min(350px, calc(100vw - 32px));
-  max-height: min(70vh, 620px);
+  width: min(350px, calc(100vw - 48px));
+  box-sizing: border-box;
+  max-height: min(72dvh, 620px);
   overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-color: var(--handbook-rim) var(--codex-paper);
   margin: 0;
   padding: 16px 16px 16px 42px;
   border: 1px solid var(--codex-line);
-  border-top: 3px solid var(--codex-rubric);
-  background: var(--codex-light);
+  border-image: var(--hb-frame);
+  background: var(--hb-sheet);
   box-shadow: 0 12px 28px #0004;
   color: var(--codex-muted);
 }
-.codex-chapter-list a { display: block; padding: 9px 4px; color: var(--codex-ink); text-decoration: none; border-bottom: 1px solid var(--codex-rule); }
-.codex-chapter-list a:hover { color: var(--codex-rubric); background: #e5d7ba; }
+.codex-chapter-list a { display: block; padding: 9px 6px; color: var(--codex-ink); overflow-wrap: anywhere; text-decoration: none; border-bottom: 1px solid var(--codex-rule); }
+.codex-chapter-list a:hover { color: var(--codex-rubric); background: #b68b4030; }
 
 @media screen and (min-width: 100rem) {
   body.world-codex {
@@ -138,11 +194,20 @@ body.world-codex {
 
 @media (max-width: 760px) {
   body.world-codex { font-size: 16px; }
-  .world-codex :is(.kingdom-page, .place-page, .haeuser-page) { width: calc(100% - 20px); padding: 0 18px 32px; margin-bottom: 20px; }
-  .codex-masthead { width: calc(100% - 36px); min-height: 64px; }
-  .codex-brand { font-size: 20px; }
-  .codex-brand span { display: block; margin: 7px 0 0; font-size: 8px; }
-  .codex-chapters { font-size: 11px; }
+  .world-codex :is(.kingdom-page, .place-page, .haeuser-page) { width: calc(100% - 20px); padding: 0 18px 32px; margin-block: 12px 20px; }
+  .world-codex :is(.kingdom-back-top, .place-back-top, .haeuser-back-top) { width: 26px; right: 0; padding: 0; }
+  .codex-masthead { min-height: 64px; padding: 8px 16px; gap: 6px; }
+  .codex-brand { grid-template-columns: auto auto; font-size: 20px; }
+  .codex-brand::before { grid-row: span 2; width: 25px; height: 25px; }
+  .codex-brand span { grid-column: 2; margin-top: 3px; font-size: 11px; letter-spacing: .04em; }
+  .codex-chapters > summary { font-size: 14px; }
+  .codex-chapters > summary { padding-inline: 16px; gap: 5px; }
+}
+@media (max-width: 416px) {
+  .codex-brand::before, .codex-chapters > summary::before { display: none; }
+  .codex-brand { display: block; }
+  .codex-brand span { display: block; }
+  .codex-chapters > summary { padding-inline: 14px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html:has(body.world-codex) { scroll-behavior: auto; }

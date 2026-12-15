@@ -1,0 +1,222 @@
+/* Place prose, annotated scenes and the local map register. */
+.world-codex .orte-place-prose {
+  color: var(--handbook-ink);
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+.world-codex .orte-place-prose__subheading {
+  color: var(--handbook-ink);
+  font: 700 1.35rem/1.3 var(--handbook-display);
+  border-color: var(--handbook-page-rule);
+}
+.world-codex .grossstadt-template .orte-place-prose:is([data-orte-content="military"], [data-orte-content="newspaper"]),
+.world-codex .orte-paired-scroll {
+  scrollbar-color: var(--handbook-rim) transparent;
+}
+.world-codex .orte-flavor-scene {
+  border: 1px solid var(--handbook-page-rule);
+  border-inline-start: 3px double var(--handbook-rim);
+  background: #fffaf047;
+}
+.world-codex .orte-flavor-scene > summary {
+  color: var(--handbook-ink);
+  font: 700 1.3rem/1.3 var(--handbook-display);
+  border-color: var(--handbook-page-rule);
+}
+.world-codex .orte-flavor-scene > summary::marker { color: var(--handbook-rim); }
+.world-codex .orte-flavor-scene > summary:hover { background: #ab814c19; }
+.world-codex .orte-flavor-scene__body { background: transparent; }
+.world-codex .orte-flavor-scene__speaker { color: var(--handbook-wine); }
+.world-codex .orte-flavor-scene__action { color: var(--handbook-muted); }
+
+.world-codex .orte-heraldic-stage .orte-image-slot,
+.world-codex .grossstadt-template [data-orte-image-format="banner"] {
+  min-width: 0;
+  overflow: visible;
+}
+.world-codex .orte-heraldic-stage img,
+.world-codex .grossstadt-template [data-orte-image-format="banner"] img {
+  max-width: 100%;
+  object-fit: contain;
+}
+.world-codex .grossstadt-template .orte-region-table {
+  background: transparent;
+  border-color: var(--handbook-page-rule);
+  color: var(--handbook-ink);
+  font-family: var(--handbook-text);
+}
+.world-codex .grossstadt-template .orte-map-iframe { border-color: var(--handbook-page-rule); }
+.world-codex .grossstadt-template .orte-notice-board-placeholder {
+  border: 1px solid var(--handbook-page-rule);
+  border-radius: 0;
+  background: var(--hb-sheet);
+  color: var(--handbook-muted);
+}
+.world-codex .grossstadt-template .orte-notice-board-placeholder__title {
+  font: 700 1.45rem/1.25 var(--handbook-display);
+}
+.world-codex .place-poi-search {
+  font: 400 .96rem/1.5 var(--handbook-text);
+  color: var(--handbook-ink);
+}
+.world-codex .place-poi-search :is(.place-poi-search__input, .place-poi-search__panel) {
+  border: 1px solid var(--handbook-page-rule);
+  border-radius: 0;
+  color: var(--handbook-ink);
+  background: #fffaf090;
+  scrollbar-color: var(--handbook-rim) transparent;
+}
+.world-codex .place-poi-search__input { font: 1rem/1.45 var(--handbook-text); }
+.world-codex .place-poi-search__input::placeholder,
+.world-codex .place-poi-search :is(.place-poi-search__status, .place-poi-search__meta) {
+  color: var(--handbook-muted);
+}
+.world-codex .place-poi-search__summary:hover { background: #ab814c19; }
+
+/* Heraldic portrait panels keep the three alternating paper tones of the register. */
+.world-codex .grossstadt-template [data-orte-personalities] {
+  --personality-panel: var(--handbook-panel);
+  border: 1px solid var(--handbook-page-rule);
+  font: 1rem/1.6 var(--handbook-text);
+}
+.world-codex [data-orte-personalities] [data-personality-tone] {
+  --personality-panel: #f0dfc0;
+}
+.world-codex [data-orte-personalities] [data-personality-tone="ochre"] { --personality-panel: #e9d2aa; }
+.world-codex [data-orte-personalities] [data-personality-tone="slate"] { --personality-panel: #e9dfcc; }
+.world-codex .grossstadt-template [data-orte-personalities] :is(.pt-s-0068, .sub-header, [data-personality-group] > th) {
+  background: #b28b4d2b;
+  color: var(--handbook-ink);
+  border-color: var(--handbook-page-rule);
+  font: 700 1.3rem/1.35 var(--handbook-display);
+}
+.world-codex .grossstadt-template [data-orte-personalities] .sub-header > th {
+  color: var(--handbook-ink);
+  background: transparent;
+  font: 700 21px/1.35 var(--handbook-display);
+}
+.world-codex .grossstadt-template [data-orte-personalities] .desc-cell {
+  background: #fffaf052;
+  font: 1rem/1.6 var(--handbook-text);
+  color: var(--handbook-ink);
+  hyphens: auto;
+}
+.world-codex .grossstadt-template [data-orte-personalities] .portrait-cell {
+  color: var(--handbook-ink);
+  background: var(--personality-panel);
+  font-family: var(--handbook-display);
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+.world-codex [data-orte-personalities] .orte-personality-start > td { border-top: 1px solid var(--handbook-rim); }
+.world-codex [data-orte-personalities] .orte-personality-spacer > td { background: transparent; }
+
+/* Keep collapsed previews compact. Opening an entry reveals every label in full. */
+.world-codex .merchant-directory {
+  --merchant-line: var(--handbook-page-rule);
+  --merchant-muted: var(--handbook-muted);
+  --merchant-accent: var(--handbook-ink);
+  color: var(--handbook-ink);
+}
+.world-codex .merchant-directory__group .merchant-directory__heading {
+  font: 700 1.45rem/1.3 var(--handbook-display);
+}
+.world-codex .merchant-entry { background: #fffaee70; border-radius: 0; }
+.world-codex .merchant-entry__summary:is(:hover, :focus-visible) { background: #b28b4d1f; }
+.world-codex .merchant-entry[open] :is(.merchant-entry__name, .merchant-entry__trade),
+.world-codex .orte-press-title > :is(strong, small, span) {
+  white-space: normal;
+  overflow: visible;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+.world-codex .merchant-entry__name { font: 700 1.28rem/1.25 var(--handbook-display); }
+.world-codex .merchant-entry__trade,
+.world-codex .merchant-entry__toggle,
+.world-codex .merchant-entry__facts { font-family: var(--handbook-text); }
+.world-codex .merchant-entry__trade { font-size: .9rem; }
+.world-codex .merchant-entry__facts { font-size: .95rem; }
+
+.world-codex .merchant-rating--wealth { color: #745021; }
+.world-codex .merchant-rating--reputation { color: var(--handbook-muted); }
+.world-codex .merchant-rating--influence { color: var(--handbook-wine); }
+
+/* All newspaper editions use the same legible plate and retain their cover artwork. */
+.world-codex .grossstadt-template .orte-press-switcher,
+.world-codex .orte-military-entry {
+  width: min(100%, 30rem);
+  border: 1px solid var(--handbook-page-rule);
+  border-radius: 0;
+  box-shadow: none;
+  background: var(--hb-sheet);
+}
+.world-codex .orte-press-switcher :is(.orte-press-title, .orte-press-cover) {
+  border-color: var(--handbook-page-rule);
+  color: var(--handbook-ink);
+  background: transparent;
+}
+.world-codex .orte-press-switcher .orte-press-title {
+  border: 0;
+  padding-inline: 0;
+}
+.world-codex .orte-press-title strong { font: 700 1.32rem/1.15 var(--handbook-display); }
+.world-codex .orte-press-switcher .orte-press-current-issue > span { color: var(--handbook-muted); }
+.world-codex .orte-press-switcher .orte-press-arrow {
+  border: none;
+  border-radius: 0;
+  color: var(--handbook-ink);
+  background: var(--hb-key-light);
+  align-self: center;
+  height: 44px;
+  padding: 0;
+  font: 700 1.5rem/1 var(--handbook-display);
+}
+.world-codex .orte-military-entry__link {
+  background: transparent;
+  border-color: var(--handbook-page-rule);
+  color: var(--handbook-ink);
+}
+.world-codex .orte-military-entry__link span { color: var(--handbook-muted); }
+.world-codex .orte-military-entry__link strong { font: 700 1.25rem/1.2 var(--handbook-display); }
+.world-codex .orte-military-entry__link:is(:hover, :focus-visible) {
+  background: #b28b4d1f;
+  outline-color: var(--handbook-rim);
+  color: var(--handbook-wine);
+}
+.world-codex .grossstadt-template :is(.orte-personalities-toggle, .orte-press-open, .place-poi-search__open, .place-poi-search__toggle),
+.world-codex .grossstadt-template .orte-map-actions a {
+  min-height: 44px;
+  max-width: 100%;
+  padding: .65rem 1.55rem;
+  border: 0;
+  border-radius: 0;
+  background: var(--hb-button);
+  color: var(--handbook-ink);
+  font: 600 .93rem/1.35 var(--handbook-text);
+  letter-spacing: normal;
+  text-transform: none;
+  text-decoration: none;
+  box-shadow: none;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.world-codex .grossstadt-template :is(.orte-personalities-toggle, .orte-map-actions a, .orte-press-open, .orte-press-arrow, .place-poi-search__open, .place-poi-search__toggle):is(:hover, :focus-visible) {
+  color: var(--handbook-wine);
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+@media (max-width: 520px) {
+  .world-codex .grossstadt-template [data-orte-personalities] .sub-header > :first-child { width: 37%; }
+  .world-codex .grossstadt-template [data-orte-personalities] .portrait-cell {
+    width: 37%;
+    padding: .45rem;
+    font-size: 1rem;
+  }
+  .world-codex .grossstadt-template [data-orte-personalities] .sub-header > th {
+    padding: .55rem;
+    font-size: 1.15rem;
+  }
+  .world-codex .grossstadt-template [data-orte-personalities] .desc-cell { padding: .55rem; }
+  .world-codex .orte-press-switcher { padding: .45rem; }
+  .world-codex .orte-press-navigation { gap: .25rem; }
+}

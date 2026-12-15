@@ -1,17 +1,25 @@
+.world-codex .haeuser-hero { --codex-emblem: var(--hb-icon-crown); }
 .world-codex .haeuser-template-frame > thead > tr > th > p:first-child::before { content: 'WAPPENBUCH · HÄUSER & GESCHLECHTER'; }
-.world-codex .haeuser-template-frame > thead p:has(.haeuser-crest-slot) { grid-column: 2; grid-row: 1 / span 5; align-self: center; }
-.world-codex .haeuser-template-frame .haeuser-crest-slot { width: 180px; min-height: 0; }
+.world-codex .haeuser-template-frame > thead p:has(.haeuser-crest-slot) { grid-column: 2; grid-row: 1 / span 5; align-self: center; margin: 0; }
+.world-codex .haeuser-template-frame .haeuser-crest-slot { width: min(100%, 200px); max-width: 200px; min-height: 0; filter: drop-shadow(2px 6px 4px #33271930); }
 .world-codex .haeuser-crest-slot img { max-height: 205px; }
-.world-codex .haeuser-subtitle { color: var(--codex-muted); font: 11px/1.7 var(--codex-label); letter-spacing: 0.08em; }
-.world-codex .haeuser-quote-source { font-size: 13px; }
-.world-codex .haeuser-page .haeuser-landscape-slot { height: 310px; aspect-ratio: auto; margin: 26px 0; padding: 10px; border: 1px solid var(--codex-line); background: var(--codex-light); }
+.world-codex .haeuser-subtitle { color: var(--codex-rubric); font: italic 1.2rem/1.5 var(--codex-serif); }
+.world-codex .haeuser-quote-source { color: var(--codex-muted); font-size: .9rem; }
+.world-codex .haeuser-page .haeuser-landscape-slot {
+  height: 310px;
+  aspect-ratio: auto;
+  margin: 26px 0;
+  padding: 12px;
+  border: 1px solid var(--codex-line);
+  border-image: var(--hb-frame);
+  background: var(--hb-sheet);
+  box-shadow: var(--codex-inset);
+}
 .world-codex .haeuser-page[data-haeuser-layout='responsive'] .haeuser-landscape-slot { height: 310px; }
-.world-codex .haeuser-template-frame .haeuser-info-table { margin: 26px 0; border: 1px solid var(--codex-line); background: var(--codex-light); font: 12px/1.65 var(--codex-label); }
-.world-codex .haeuser-info-table td { padding: 9px 11px; border: 0; border-bottom: 1px solid var(--codex-rule); background: none; }
-.world-codex .haeuser-info-table :is(.haeuser-info-title, .haeuser-info-subhead) { color: var(--codex-rubric); background: #e8ddc5; text-align: left; font: 700 17px/1.4 var(--codex-serif); }
+.world-codex .haeuser-main-cell > p, .world-codex .haeuser-section-cell > p { max-inline-size: 82ch; }
 .world-codex .haeuser-info-table .haeuser-info-label { color: var(--codex-muted); font-weight: 400; }
 .world-codex .haeuser-info-table .haeuser-info-value { color: var(--codex-ink); }
-.world-codex .haeuser-info-table td:has(.haeuser-banner-slot) { background: var(--codex-light); }
+.world-codex .haeuser-info-table td:has(.haeuser-banner-slot) { background: var(--hb-sheet); }
 .world-codex .haeuser-template-frame .haeuser-banner-slot {
   width: 100%;
   min-height: 0;
@@ -30,10 +38,89 @@
   max-height: none;
   object-fit: contain;
 }
-/* Chapters 4 onward remain separate rows outside the paired reading columns. */
-.world-codex .house-scene { border: 1px solid var(--codex-line); border-left: 3px solid var(--codex-rubric); background: #f8f2e399; }
-.world-codex .house-scene summary { color: var(--codex-rubric); }
+.world-codex .house-scene {
+  padding: 0 1rem;
+  border: 1px solid var(--codex-line);
+  border-inline-start: 3px double var(--handbook-rim);
+  background: #fffaf047;
+}
+.world-codex .house-scene summary { padding-block: .75rem; color: var(--codex-rubric); font: 700 1.32rem/1.3 var(--codex-display); }
+.world-codex .house-scene summary:hover { color: var(--codex-ink); }
+.world-codex .house-warrior-gallery { border: 1px solid var(--codex-line); border-image: var(--hb-frame); background: #fff7e358; color: var(--codex-ink); }
+.world-codex .house-warrior-gallery :is(h2, h3) {
+  border: 0;
+  padding: 0;
+  color: var(--codex-ink);
+  background: none;
+  font: 700 1.35rem/1.2 var(--codex-display);
+}
+.world-codex .house-warrior-gallery h2 { font-size: clamp(1.6rem, 2.35vw, 2.1rem); scroll-margin-top: 6rem; }
+.world-codex .house-warrior-gallery figure { background: var(--hb-sheet); border-color: var(--codex-line); box-shadow: var(--codex-inset); }
+
+/* The historical portrait export forces its own cell fills. Keep that exception
+   local to the history table, separate from court offices and family trees. */
+.world-codex .haeuser-template-frame .haeuser-historical-table {
+  border: 1px solid var(--codex-line);
+  color: var(--codex-ink);
+  background: #fff9eb69;
+  font: 1rem/1.65 var(--codex-serif);
+}
+.world-codex .haeuser-historical-table .haeuser-table-title {
+  padding: 14px;
+  background: var(--hb-sheet);
+  color: var(--codex-ink);
+  font: 700 1.5rem/1.3 var(--codex-display);
+}
+.world-codex .haeuser-historical-table .haeuser-history-header { background: none; }
+.world-codex .haeuser-historical-table :is(.haeuser-history-header td, .haeuser-history-divider, .haeuser-history-role, .haeuser-history-name) {
+  color: var(--codex-ink);
+  background: #f1e4c9 !important;
+  font: 700 1.16rem/1.25 var(--codex-display);
+  hyphens: auto;
+}
+.world-codex .haeuser-historical-table :is(.haeuser-history-desc, .haeuser-history-portrait, .haeuser-table-empty-row) {
+  background: transparent !important;
+  color: var(--codex-ink);
+}
+.world-codex .haeuser-historical-table td.haeuser-history-desc {
+  padding: clamp(12px, 2vw, 24px);
+  height: auto !important; /* Clear the 420px city portrait template inherited by houses. */
+  max-height: none;
+  overflow: visible;
+}
+.world-codex .haeuser-historical-table .haeuser-history-desc > :is(p, .orte-cell-editable) {
+  height: auto;
+  max-height: none;
+  overflow: visible;
+}
+.world-codex .haeuser-historical-table .haeuser-table-empty-row { border: 0; height: 10px; min-height: 0; line-height: 0; }
+@media (max-width: 680px) {
+  /* The portrait, its caption and the chronicle share three exported rows. */
+  .world-codex .haeuser-page .haeuser-historical-table,
+  .world-codex .haeuser-historical-table :is(tbody, tr, td, th) {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+  }
+  .world-codex .haeuser-historical-table tr.haeuser-history-header { display: none; }
+  .world-codex .haeuser-historical-table .haeuser-history-portrait { height: 290px; }
+  .world-codex .haeuser-historical-table td.haeuser-history-desc { min-height: 0; }
+}
 @media (max-width: 520px) {
   .world-codex .haeuser-template-frame > thead p:has(.haeuser-crest-slot) { grid-column: 1; grid-row: auto; margin: 12px 0; }
+  .world-codex .haeuser-template-frame .haeuser-crest-slot { max-width: 155px; }
   .world-codex .haeuser-crest-slot img { max-height: 155px; }
+}
+.world-codex .haeuser-family-tree-frame {
+  box-sizing: border-box;
+  min-height: clamp(28rem, 76dvh, 48rem);
+  border-color: var(--codex-line);
+  background: var(--codex-paper);
+}
+.world-codex .haeuser-family-tree-link a {
+  display: inline-block;
+  padding: .5rem 1rem;
+  background: var(--hb-button);
+  color: var(--codex-ink);
+  font: 600 1rem/1.4 var(--codex-label);
 }

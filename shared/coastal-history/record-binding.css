@@ -1,0 +1,162 @@
+/* Covers and binding for the coastal records, including the read-only source register. */
+.record-masthead, .record-footer {
+  color: var(--handbook-light);
+  background: var(--hb-cover);
+  font-size: .85rem;
+}
+.record-masthead {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px 24px;
+  padding: 16px max(var(--record-gutter), (100% - var(--record-width)) / 2);
+  border-bottom: 3px double var(--handbook-brass);
+  box-shadow: var(--record-shadow);
+}
+.record-masthead > a {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 2px 12px;
+  font: 700 1.35rem/1.1 var(--handbook-display);
+  letter-spacing: .12em;
+  text-decoration: none;
+}
+.record-masthead > a::before {
+  content: '';
+  grid-row: span 2;
+  width: 38px;
+  height: 38px;
+  background: var(--hb-icon-compass) center / contain no-repeat;
+}
+.record-masthead span {
+  color: var(--handbook-light-muted);
+  font: var(--record-label);
+  letter-spacing: .08em;
+}
+.record-masthead nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+.record-masthead nav a, .record-read-link {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  min-height: 40px;
+  padding: 8px 18px;
+  background: var(--hb-button-dark);
+  font: 600 .9rem/1.4 var(--handbook-text);
+  text-decoration: none;
+  box-shadow: var(--record-shadow);
+}
+.record-masthead nav a:is(:hover, :focus-visible), .record-read-link {
+  background: var(--hb-button);
+  color: var(--handbook-ink);
+}
+.record-masthead > a:hover, .record-footer a:hover { color: var(--handbook-brass); }
+.record-footer {
+  text-align: center;
+  padding: 24px var(--record-gutter);
+  border-top: 3px double var(--handbook-brass);
+}
+
+.record-hero, .record-status {
+  width: min(var(--record-width), 100% - 2 * var(--record-gutter));
+  margin-inline: auto;
+}
+.record-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) min(39%, 30rem);
+  gap: clamp(20px, 4vw, 64px);
+  align-items: center;
+  margin-block: clamp(16px, 2.2vw, 32px);
+  padding: clamp(24px, 3vw, 42px);
+  background: var(--hb-sheet);
+  border: 4px solid transparent;
+  border-image: var(--hb-frame);
+  box-shadow: var(--record-shadow);
+}
+.record-hero-text { padding-left: clamp(0px, 1vw, 18px); }
+.record-kicker, .record-status {
+  color: var(--handbook-wine);
+  font: var(--record-label);
+  text-transform: uppercase;
+  letter-spacing: .12em;
+}
+.record-kicker span { color: var(--handbook-sepia); padding-inline: .5em; }
+.record-hero h1 {
+  margin: 18px 0;
+  font: 700 clamp(2.6rem, 5.2vw, 5.25rem)/1.04 var(--handbook-display);
+  letter-spacing: -.025em;
+  text-wrap: balance;
+  hyphens: auto;
+}
+.record-subtitle {
+  margin-bottom: 30px;
+  max-width: 38ch;
+  font-size: clamp(1.05rem, 1.5vw, 1.4rem);
+  font-style: italic;
+  color: var(--handbook-muted);
+  line-height: 1.55;
+}
+.record-read-link { min-height: 46px; padding-inline: 24px; }
+.record-read-link::before {
+  content: '';
+  width: 24px;
+  height: 24px;
+  background: var(--hb-icon-book) center / contain no-repeat;
+}
+.record-read-link:hover { filter: brightness(1.05); }
+
+/* Keep the full illustration and its caption on separate lines, including transparent figures. */
+.record-hero figure {
+  display: grid;
+  justify-items: center;
+  gap: 18px;
+  margin: 0;
+}
+.record-hero img {
+  display: block;
+  width: min(100%, clamp(15rem, 22vw, 20rem));
+  height: auto;
+  border: 6px solid var(--handbook-page);
+  outline: 1px solid var(--handbook-sepia);
+  box-shadow: 6px 7px 0 -2px #dac6a4, 6px 7px 0 -1px var(--handbook-page-rule), var(--record-shadow);
+}
+.record-hero--figure img {
+  border: 0;
+  outline: none;
+  box-shadow: none;
+  filter: drop-shadow(0 6px 5px #4f321c2e);
+}
+.record-hero figcaption {
+  max-width: 46ch;
+  color: var(--handbook-muted);
+  font: italic .82rem/1.55 var(--handbook-text);
+  text-align: center;
+}
+.record-status {
+  padding: 0 0 16px;
+  border-bottom: 3px double var(--handbook-page-rule);
+  color: var(--handbook-muted);
+  text-align: center;
+}
+
+@media (max-width: 850px) {
+  .record-masthead { flex-direction: column; padding-block: 12px; }
+  .record-masthead nav { gap: 6px; }
+  .record-masthead nav a { padding-inline: 15px; font-size: .82rem; }
+}
+@media (max-width: 680px) {
+  .record-hero { grid-template-columns: minmax(0, 1fr); gap: 24px; padding: 24px 16px; }
+  .record-hero-text { padding: 0; text-align: center; }
+  .record-kicker, .record-status { letter-spacing: .06em; }
+  .record-hero h1 { font-size: clamp(2rem, 9.5vw, 3rem); margin-block: 12px; }
+  .record-subtitle { margin: 0 auto 16px; }
+  .record-hero img { width: min(100%, clamp(10rem, 44vw, 15rem)); }
+  .record-hero figcaption { font-size: .78rem; }
+}

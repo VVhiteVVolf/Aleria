@@ -1,0 +1,256 @@
+@import url('../../../shared/handbook/handbook-ornaments.css?v=20261215-weltbuch-v1');
+
+/* The reading desk surrounds the board. Paper documents, seals, the physical
+   calendar and all editing surfaces retain their own styling. */
+body:has(#edit-tools[hidden]) {
+  #topbar, .tafel-board-tools {
+    background: var(--hb-cover);
+    border-color: var(--handbook-rim);
+    color: var(--handbook-light);
+  }
+
+  #topbar::before, #scroll-card::before, #scroll-card::after {
+    height: 3px;
+    background: var(--handbook-rim);
+  }
+
+  #region-icon-wrap:not(:has(img)) {
+    background: var(--hb-icon-scroll) center / 68% no-repeat, var(--hb-key-light);
+    border: 0;
+    border-radius: 0;
+    font-size: 0;
+  }
+
+  .tafel-kicker {
+    font: .75rem/1.3 var(--handbook-text);
+    color: var(--handbook-brass);
+    letter-spacing: .09em;
+  }
+
+  #title {
+    max-width: none;
+    color: var(--handbook-light);
+    font: 700 clamp(1.13rem, 1.5vw, 1.45rem)/1.2 var(--handbook-display);
+    overflow-wrap: anywhere;
+  }
+
+  #topbar .tbtn:not(#btn-edit), .tafel-zoom-controls button {
+    background: linear-gradient(#28161055, #28161055), var(--hb-button-dark);
+    border: 1px solid var(--handbook-rim);
+    color: var(--handbook-light);
+    padding: .5rem 1rem;
+    font: 600 .88rem/1.25 var(--handbook-text);
+    letter-spacing: normal;
+    text-transform: none;
+    text-underline-offset: .15em;
+  }
+
+  #topbar a.tbtn, #scroll-actions a.s-btn {
+    padding-inline: 1.25rem;
+  }
+
+  #topbar #btn-register[aria-expanded="true"] {
+    background: linear-gradient(#fff4d85c, #fff4d85c), var(--hb-button);
+    color: var(--handbook-ink);
+  }
+
+  #topbar .tbtn:not(#btn-edit):hover, .tafel-zoom-controls button:hover {
+    border-color: var(--handbook-brass);
+    box-shadow: inset 0 -2px var(--handbook-brass);
+  }
+
+  .tafel-zoom-controls [data-action^="zoom-board"] {
+    width: 36px;
+    height: 36px;
+    font-size: 0;
+    padding: 0;
+    background: var(--zoom-sign) center / 56% no-repeat, var(--hb-key-light);
+  }
+
+  [data-action="zoom-board-in"] { --zoom-sign: var(--hb-icon-plus); }
+  [data-action="zoom-board-out"] { --zoom-sign: var(--hb-icon-minus); }
+
+  #board-zoom {
+    color: var(--handbook-light);
+    font: 600 .8rem/1.2 var(--handbook-text);
+  }
+
+  .notice-register, .board-date-dialog, .notice-archive-dialog,
+  #notice-publications, #notice-stack-nav, #scroll-actions {
+    background: var(--hb-sheet);
+    border-color: var(--handbook-rim);
+    color: var(--handbook-ink);
+  }
+
+  .notice-register, .board-date-dialog, .notice-archive-dialog {
+    border: 1px solid var(--handbook-rim);
+    border-image: var(--hb-frame);
+    font-family: var(--handbook-text);
+  }
+
+  .notice-register-heading > span {
+    width: 2rem;
+    height: 2rem;
+    font-size: 0;
+    background: var(--hb-icon-list) center / contain no-repeat;
+  }
+
+  .notice-register-heading h1, .notice-archive-dialog h2, .board-date-dialog h2 {
+    color: var(--handbook-ink);
+    font: 700 1.65rem/1.1 var(--handbook-display);
+  }
+
+  .notice-register-heading p, .notice-register-filters label,
+  .notice-register-count, .notice-register-copy small,
+  .notice-register-number, .notice-stack-select > span {
+    color: var(--handbook-muted);
+    font: 600 .76rem/1.4 var(--handbook-text);
+    letter-spacing: .025em;
+  }
+
+  .notice-register-entry:hover, .notice-register-entry:focus-visible {
+    box-shadow: inset 3px 0 var(--handbook-rim);
+    background: #fff9eb96;
+  }
+
+  .notice-register-arrow {
+    width: 1.2rem;
+    height: 1.2rem;
+    font-size: 0;
+    background: var(--hb-icon-arrow) center / contain no-repeat;
+  }
+
+  .notice-register #search-inp, .notice-register select,
+  .notice-archive-tools :is(input, select), .notice-stack-select select {
+    background: #fff9eb;
+    color: var(--handbook-ink);
+    border-color: var(--handbook-page-rule);
+    font: .96rem/1.35 var(--handbook-text);
+    min-height: 38px;
+  }
+
+  .notice-register #search-inp {
+    background: var(--hb-icon-search) .45rem center / 1.1rem no-repeat #fff9eb;
+    padding-left: 1.9rem;
+  }
+
+  .notice-register #search-inp::placeholder {
+    color: var(--handbook-muted);
+  }
+
+  .notice-register #search-inp::-webkit-search-cancel-button {
+    appearance: none;
+  }
+
+  .notice-register #search-clear {
+    background: var(--hb-icon-close) center / 1.25rem no-repeat;
+    width: 1.75rem;
+    height: 1.75rem;
+    right: 3px;
+    opacity: 1;
+    font-size: 0;
+  }
+
+  #scroll-actions .s-btn, .notice-archive-dialog button,
+  .notice-publications button {
+    min-height: 36px;
+    background: linear-gradient(#fff4d85c, #fff4d85c), var(--hb-button);
+    border: 1px solid var(--handbook-rim);
+    color: var(--handbook-ink);
+    font: 600 .89rem/1.3 var(--handbook-text);
+    letter-spacing: normal;
+    text-transform: none;
+    padding: .48rem 1rem;
+    overflow-wrap: anywhere;
+  }
+
+  .notice-publications button {
+    background: #fffaeb66;
+    border-color: var(--handbook-page-rule);
+  }
+
+  .notice-publications button[aria-pressed="true"] {
+    color: var(--handbook-light);
+    background: var(--hb-cover);
+    border-color: var(--handbook-rim);
+    box-shadow: inset 0 -2px var(--handbook-brass);
+  }
+
+  .notice-stack-nav {
+    padding-right: 3.6rem;
+  }
+
+  #notice-publications:not([hidden]) + .notice-stack-nav {
+    padding-right: .8rem;
+  }
+
+  .notice-register-heading button, .scroll-close, .board-date-dialog [data-calendar-close],
+  .notice-archive-dialog header [data-archive-action="close"],
+  .notice-stack-nav > button {
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    font-size: 0;
+    border: 0;
+    border-radius: 0;
+    background: var(--reader-sign, var(--hb-icon-close)) center / 56% no-repeat, var(--hb-key-light);
+  }
+
+  .notice-stack-nav > button span { display: none; }
+  [data-action="notice-stack-previous"] { --reader-sign: var(--hb-icon-back); }
+  [data-action="notice-stack-next"] { --reader-sign: var(--hb-icon-arrow); }
+
+  #scroll-actions {
+    flex-wrap: wrap;
+  }
+
+  #scroll-card button:enabled:hover, #scroll-actions a:hover,
+  .notice-register-heading button:hover, .notice-archive-dialog button:enabled:hover {
+    box-shadow: inset 0 -2px var(--handbook-sepia);
+  }
+
+  :is(#notice-register, #scroll-card, .notice-archive-dialog) :focus-visible {
+    outline: 2px solid var(--handbook-wine);
+    outline-offset: 1px;
+  }
+
+  @media (max-width: 700px) {
+    #topbar button.tbtn:not(#btn-edit) {
+      padding-inline: .8rem;
+      min-height: 44px;
+    }
+
+    #scroll-actions {
+      padding: .55rem;
+      justify-content: center;
+    }
+
+    #scroll-actions button.s-btn {
+      padding-inline: .85rem;
+    }
+
+    .tafel-board-tools {
+      gap: .4rem;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+  }
+
+  @media (max-width: 430px) {
+    .board-date-dialog .ac-picker-nav {
+      grid-template-columns: 30px minmax(0, 1fr) 4rem 30px;
+    }
+
+    .board-date-dialog .ac-picker-popover {
+      padding-inline: .35rem;
+    }
+
+    .notice-archive-tools {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .tafel-board-tools {
+      justify-content: center;
+    }
+  }
+}

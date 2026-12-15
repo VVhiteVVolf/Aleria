@@ -1,3 +1,5 @@
+@import url('./court-chronicles.css') screen;
+
 :is(.cenyr-court, .kingdom-court) {
   --court-paper: #f2e6cb;
   --court-ink: #302518;

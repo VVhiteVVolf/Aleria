@@ -1,0 +1,171 @@
+@import url('../../../shared/handbook/handbook-ornaments.css?v=20261215-weltbuch-v1');
+
+/* The binding and archive belong to the reader. Each newspaper keeps its own
+   paper, type, masthead, articles and seals. */
+@media screen {
+  body:has(.newspaper-page) {
+    background: var(--hb-cover);
+  }
+
+  .newspaper-page[data-newspaper-theme] .newspaper-sheet {
+    border-image: var(--hb-frame);
+  }
+
+  .newspaper-loading,
+  .newspaper-error,
+  .newspaper-page[data-newspaper-theme] .newspaper-archive-navigation {
+    border: 1px solid var(--handbook-rim);
+    border-image: var(--hb-frame);
+    background: var(--hb-sheet);
+    color: var(--handbook-ink);
+    font-family: var(--handbook-text);
+  }
+
+  /* The herald is taller than the round seals. Its feet need to stay
+     inside the edition mark when the masthead stacks. */
+  [data-newspaper-theme="celtigerns-echo"] .newspaper-edition-ink-stamp {
+    position: static;
+    margin: 1.5rem auto 0;
+    transform: rotate(-4deg);
+  }
+
+  [data-newspaper-theme="celtigerns-echo"] .newspaper-masthead h1 {
+    line-height: 1.04;
+  }
+
+  .newspaper-author-visual, .newspaper-author-biography,
+  .newspaper-article-ledger, .newspaper-masthead-center {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    hyphens: auto;
+  }
+
+  .newspaper-archive-picker {
+    min-width: 0;
+  }
+
+  .newspaper-archive-picker > span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .45rem;
+    color: var(--handbook-muted);
+    font: 700 1rem/1.2 var(--handbook-display);
+    font-variant: small-caps;
+    text-transform: none;
+    letter-spacing: .06em;
+  }
+
+  .newspaper-archive-select {
+    min-width: 0;
+    padding: .45rem .6rem;
+    border-color: var(--handbook-rim);
+    color: var(--handbook-ink);
+    background: #fff9eb;
+    font: 600 .95rem/1.3 var(--handbook-text);
+  }
+
+  .newspaper-page[data-newspaper-theme] :is(.newspaper-button, .newspaper-archive-direction, .newspaper-error-retry) {
+    gap: .4rem;
+    padding: .6rem .85rem;
+    border: 1px solid var(--handbook-rim);
+    border-radius: 2px;
+    background: var(--hb-button);
+    color: var(--handbook-ink);
+    box-shadow: none;
+    text-transform: none;
+    font: 600 .92rem/1.25 var(--handbook-text);
+    letter-spacing: normal;
+    text-align: center;
+  }
+
+  .newspaper-page .newspaper-archive-direction.is-disabled {
+    border-color: var(--handbook-page-rule);
+    color: var(--handbook-muted);
+    background: #fffaeb40;
+    opacity: 1;
+  }
+
+  .newspaper-page[data-newspaper-theme] .newspaper-archive-navigation a.newspaper-archive-direction:is(:hover, :focus-visible),
+  .newspaper-page :is(.newspaper-button, .newspaper-error-retry):is(:hover, :focus-visible) {
+    color: var(--handbook-light);
+    background: var(--hb-button-dark);
+    border-color: var(--handbook-rule);
+  }
+
+  .newspaper-page :is(.newspaper-read-link, .newspaper-breadcrumbs a, .newspaper-colophon a, .newspaper-article-footer a) {
+    color: var(--handbook-ink);
+    font: 600 .94rem/1.35 var(--handbook-text);
+    text-transform: none;
+    letter-spacing: normal;
+    text-decoration-color: var(--handbook-rim);
+  }
+
+  .newspaper-page a:is(:hover, :focus-visible) {
+    text-underline-offset: .24em;
+    text-decoration-thickness: 2px;
+  }
+
+  .newspaper-page :is(a, button, select):focus-visible {
+    outline: 2px solid var(--handbook-wine);
+    outline-offset: 2px;
+  }
+
+  .newspaper-archive-picker > span::before,
+  .newspaper-breadcrumbs a:first-child::before,
+  .newspaper-read-link::before,
+  .newspaper-button::before {
+    content: '';
+    display: inline-block;
+    width: 1.25rem;
+    height: 1.25rem;
+    vertical-align: middle;
+    flex-shrink: 0;
+    background: var(--hb-icon-book) center / contain no-repeat;
+  }
+
+  .newspaper-breadcrumbs a:first-child::before {
+    margin-right: .4rem;
+    background-image: var(--hb-icon-map);
+  }
+
+  .newspaper-read-link::before {
+    margin-right: .4rem;
+    background-image: var(--hb-icon-quill);
+  }
+
+  .newspaper-archive-picker > span::before {
+    background-image: var(--hb-icon-scroll);
+  }
+}
+
+@media screen and (max-width: 720px) {
+  body:has(.newspaper-page) {
+    min-width: 0;
+  }
+
+  .newspaper-sheet {
+    overflow-wrap: anywhere;
+    hyphens: auto;
+  }
+
+  .newspaper-archive-navigation {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .55rem;
+    align-items: stretch;
+    padding: .9rem;
+  }
+
+  .newspaper-page .newspaper-archive-navigation .newspaper-archive-direction {
+    justify-content: center;
+    padding: .5rem .3rem;
+    font-size: .85rem;
+  }
+}
+
+/* Long mastheads need a little more room on compact phones. */
+@media screen and (max-width: 430px) {
+  .newspaper-masthead h1 {
+    font-size: 11vw;
+  }
+}

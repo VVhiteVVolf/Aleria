@@ -6,7 +6,9 @@
 
   initHeadingAnchors();
   initTextSpacing();
-  initTemplateToc();
+  // The loader may replace the whole template with the register at DOMContentLoaded.
+  if (document.readyState === "complete") initTemplateToc();
+  else document.addEventListener("DOMContentLoaded", initTemplateToc, { once: true });
   initBackTopButton();
   initPlaceDataBinding();
 
@@ -229,7 +231,7 @@
   function initTemplateToc() {
     const documentContainer = page.querySelector(".place-document");
     const headings = Array.from(page.querySelectorAll(".grossstadt-template-frame h2"));
-    if (!documentContainer || !headings.length || page.querySelector(".place-template-toc")) return;
+    if (!documentContainer || !headings.length || document.getElementById("place-template-toc")) return;
 
     const nav = document.createElement("nav");
     nav.className = "place-template-toc is-collapsed";
@@ -254,9 +256,25 @@
     document.body.appendChild(toggle);
     document.body.appendChild(nav);
 
+    let dismissal;
+    function setOpen(open) {
+      dismissal?.abort();
+      nav.classList.toggle("is-collapsed", !open);
+      toggle.setAttribute("aria-expanded", String(open));
+      if (!open) return;
+      dismissal = new AbortController();
+      document.addEventListener("click", (event) => {
+        if (!nav.contains(event.target) && !toggle.contains(event.target)) setOpen(false);
+      }, { signal: dismissal.signal });
+      document.addEventListener("keydown", (event) => {
+        if (event.key !== "Escape" || event.defaultPrevented) return;
+        setOpen(false);
+        toggle.focus();
+      }, { signal: dismissal.signal });
+    }
+
     toggle.addEventListener("click", () => {
-      const collapsed = nav.classList.toggle("is-collapsed");
-      toggle.setAttribute("aria-expanded", String(!collapsed));
+      setOpen(nav.classList.contains("is-collapsed"));
     });
 
     nav.addEventListener("click", (event) => {
@@ -265,10 +283,11 @@
       const target = document.getElementById(link.dataset.tocLink);
       if (!target) return;
       event.preventDefault();
-      target.scrollIntoView({ block: "start", behavior: "smooth" });
+      setOpen(false);
+      target.setAttribute("tabindex", "-1");
+      target.focus({ preventScroll: true });
+      target.scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
       history.replaceState(null, "", `#${target.id}`);
-      nav.classList.add("is-collapsed");
-      toggle.setAttribute("aria-expanded", "false");
     });
 
     const updateActiveLink = throttle(() => {
@@ -279,6 +298,12 @@
     }, 120);
 
     window.addEventListener("scroll", updateActiveLink, { passive: true });
+    page.addEventListener("aleria:orte:load-error", () => {
+      dismissal?.abort();
+      window.removeEventListener("scroll", updateActiveLink);
+      toggle.remove();
+      nav.remove();
+    }, { once: true });
     updateActiveLink();
   }
 

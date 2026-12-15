@@ -28,7 +28,19 @@ try {
     await page.locator('.kingdom-reference-table').first().waitFor();
     if (mode === 'preview-prefix') {
       assert.ok(await page.locator('.codex-masthead').isVisible(), 'Relative design resources load below a preview root');
-      assert.equal(await page.locator('body').evaluate(node => getComputedStyle(node).getPropertyValue('--codex-paper').trim()), '#f1ead9');
+      const handbook = await page.locator('body').evaluate(node => {
+        const style = getComputedStyle(node);
+        return {
+          panel: style.getPropertyValue('--handbook-panel').trim(),
+          paper: style.getPropertyValue('--codex-paper').trim(),
+          texture: style.backgroundImage,
+          cover: getComputedStyle(node.querySelector('.codex-masthead')).backgroundImage,
+        };
+      });
+      assert.equal(handbook.panel, '#f3e7cd');
+      assert.equal(handbook.paper, handbook.panel, 'Chronicles use the handbook paper tone');
+      assert.match(handbook.texture, /\/preview-root\/AleriaAlmanach\/public\/assets\/archive-handbook\/kartenseite-.*\.webp/);
+      assert.match(handbook.cover, /\/preview-root\/AleriaAlmanach\/public\/assets\/archive-handbook\/einband-.*\.webp/);
     }
     const paintErrors = await page.locator('.kingdom-reference-table :is(td, th)').evaluateAll(cells => {
       const rgb = color => color.match(/[\d.]+/g).slice(0, 3).map(Number);

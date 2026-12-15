@@ -1,4 +1,49 @@
 /* Shared document structure for places, houses and guilds. Source nodes stay in place for editors. */
+.world-codex :is(.place-error, .haeuser-error) {
+  width: 100%;
+  margin: 0;
+  padding: clamp(24px, 4vw, 48px) 0 0;
+  background: none;
+  border: 0;
+  color: var(--codex-ink);
+  font: 1rem/1.55 var(--codex-serif);
+  overflow-wrap: anywhere;
+}
+.world-codex :is(.place-error, .haeuser-error) :is(h1, h2, h3) {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: left;
+  color: var(--codex-ink);
+  font: 700 1.4rem/1.2 var(--codex-display);
+  text-wrap: balance;
+}
+.world-codex :is(.place-error, .haeuser-error) h1 { font-size: clamp(2rem, 5vw, 3.5rem); }
+.world-codex :is(.place-error, .haeuser-error) section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  gap: 12px;
+  padding: 0;
+  margin-top: 2rem;
+  background: none;
+  border: 0;
+}
+.world-codex :is(.place-error, .haeuser-error) h2 {
+  grid-column: 1 / -1;
+  padding-bottom: .5rem;
+  border-bottom: 3px double var(--codex-line);
+  font-size: 1.8rem;
+}
+.world-codex :is(.place-registry-entry, .haeuser-registry-entry) {
+  margin: 0;
+  padding: 1rem;
+  border: 1px solid var(--codex-rule);
+  background: #fffcf57d;
+}
+.world-codex :is(.place-registry-entry, .haeuser-registry-entry) a { color: var(--codex-rubric); text-underline-offset: .15em; }
+.world-codex :is(.place-registry-entry, .haeuser-registry-entry) p { color: var(--codex-muted); font: .9rem/1.5 var(--codex-serif); margin: .6rem 0 0; }
+
 .world-codex .grossstadt-template-frame {
   display: block;
   width: 100% !important; /* Replaces fixed widths in the original table exports. */
@@ -38,22 +83,31 @@
   text-align: left;
   font-weight: 400;
 }
-.world-codex .grossstadt-template-frame > thead p { grid-column: 1; align-self: center; margin: 0 0 10px; }
+.world-codex .grossstadt-template-frame > thead p { grid-column: 1; align-self: center; min-width: 0; margin: 0 0 10px; }
 .world-codex .grossstadt-template-frame > thead > tr > th > p:first-child::before {
   content: 'SIEDLUNGEN · FELDER, WEGE & MAUERN';
   display: block;
-  margin-bottom: 20px;
+  width: fit-content;
+  max-width: 100%;
+  margin-bottom: 1.15rem;
+  padding-left: 2rem;
+  background: var(--codex-emblem, var(--hb-icon-home)) left center / 1.45rem auto no-repeat;
   color: var(--codex-muted);
-  font: 10px/1.5 var(--codex-label);
-  letter-spacing: 0.16em;
+  font: 600 .76rem/2 var(--codex-label);
+  letter-spacing: .14em;
+  text-wrap: balance;
 }
+.world-codex .zunft-hero { --codex-emblem: var(--hb-icon-coin); }
 .world-codex .grossstadt-template-frame > thead :is(.pt-s-0004, .haeuser-title) {
-  color: var(--codex-rubric);
-  font: 700 clamp(34px, 4vw, 54px)/1.1 var(--codex-serif);
-  letter-spacing: -0.04em;
+  color: var(--codex-ink);
+  font: 700 clamp(2.4rem, 4.65vw, 4.6rem)/1.05 var(--codex-display);
+  letter-spacing: -.03em;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+  hyphens: auto;
   text-decoration: none;
 }
-.world-codex .grossstadt-template-frame > thead :is(.pt-s-0005, .haeuser-quote, .zunft-quote) { color: var(--codex-muted); font: italic 17px/1.5 var(--codex-serif); }
+.world-codex .grossstadt-template-frame > thead :is(.pt-s-0005, .haeuser-quote, .zunft-quote) { color: var(--codex-muted); font: italic 18px/1.5 var(--codex-serif); }
 .world-codex .orte-heraldic-stage {
   grid-column: 2;
   grid-row: 1 / span 5;
@@ -64,7 +118,7 @@
   margin: 0;
 }
 .world-codex .orte-heraldic-stage:not(:has(.orte-heraldic-supporter.has-image)) { grid-template-columns: minmax(0, 175px); }
-.world-codex .orte-heraldic-main-crest img { max-height: 190px; }
+.world-codex .orte-heraldic-main-crest img { max-height: 190px; filter: drop-shadow(2px 5px 3px #33271930); }
 .world-codex .orte-heraldic-supporter img { max-height: 145px; }
 .world-codex .place-context-nav {
   width: 100%;
@@ -77,9 +131,10 @@
   background: none;
   box-shadow: none;
   color: var(--codex-muted);
-  font: 11px/1.6 var(--codex-label);
+  font: .85rem/1.6 var(--codex-label);
+  overflow-wrap: anywhere;
 }
-.world-codex .place-context-nav a { color: var(--codex-rubric); }
+.world-codex .place-context-nav a { color: var(--codex-rubric); text-underline-offset: .2em; }
 .world-codex .grossstadt-template .orte-balanced-text-panel--conflicts {
   height: auto;
   min-height: 0;
@@ -87,28 +142,76 @@
   overflow: visible;
   padding: 0;
 }
-.world-codex .orte-introduction-map { height: auto; margin: 28px 0; padding: 9px; border: 1px solid var(--codex-line); background: var(--codex-light); box-shadow: 4px 4px 0 #b6a17c26; }
+.world-codex .orte-introduction-map { height: auto; margin: 28px 0; padding: 11px; border: 1px solid var(--codex-line); border-image: var(--hb-frame); background: var(--hb-sheet); box-shadow: var(--codex-inset); }
 .world-codex .orte-introduction-map .orte-image-slot { min-height: 0; }
-.world-codex .grossstadt-template .pt-s-0024 { margin: 26px 0; border: 1px solid var(--codex-line); background: var(--codex-light); font: 12px/1.6 var(--codex-label); }
-.world-codex .grossstadt-template .pt-s-0024 td { padding: 9px 11px; border: 0; border-bottom: 1px solid var(--codex-rule); background: none; }
-.world-codex .grossstadt-template .pt-s-0024 td[colspan] { background: #e8ddc5; color: var(--codex-rubric); font: 700 17px/1.4 var(--codex-serif); text-align: left; }
+.world-codex .grossstadt-template :is(.pt-s-0024, .haeuser-info-table) {
+  margin: 26px 0;
+  border: 1px solid var(--codex-line);
+  background: #fffaed85;
+  box-shadow: var(--codex-inset);
+  font: .9rem/1.55 var(--codex-label);
+}
+.world-codex .grossstadt-template :is(.pt-s-0024, .haeuser-info-table) td {
+  padding: 9px 12px;
+  border: 0;
+  border-bottom: 1px solid var(--codex-rule);
+  background: none;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+.world-codex .grossstadt-template .pt-s-0024 td[colspan],
+.world-codex .haeuser-info-table td:is(.haeuser-info-title, .haeuser-info-subhead) {
+  background: #b28b4d2b;
+  color: var(--codex-ink);
+  font: 700 1.25rem/1.3 var(--codex-display);
+  text-align: left;
+}
 .world-codex .grossstadt-template .pt-s-0024 td[colspan] :is(span, b) { color: inherit; }
 .world-codex .grossstadt-template .pt-s-0024 .pt-s-0032 { color: var(--codex-muted); }
 .world-codex .grossstadt-template .pt-s-0024 .pt-s-0033 { font-weight: 400; }
-.world-codex .grossstadt-template .pt-s-0024 td:has(.orte-image-slot) { background: var(--codex-light); }
+.world-codex .grossstadt-template .pt-s-0024 td:has(.orte-image-slot) { background: var(--hb-sheet); }
 .world-codex .grossstadt-template .pt-s-0024 [data-orte-image-key] img { max-height: 160px; }
 .world-codex .grossstadt-template-frame > tbody > tr > td { margin-bottom: 20px; }
-.world-codex .place-template-toc-toggle { top: auto; bottom: 18px; left: 18px; border-radius: 0; border: 1px solid var(--codex-line); background: #332c22; color: #f3e7cc; }
-.world-codex .place-template-toc { top: auto; bottom: 66px; left: 18px; max-height: calc(100dvh - 100px); border-radius: 0; border-color: var(--codex-line); background: var(--codex-light); }
-.world-codex .place-template-toc h2 { color: var(--codex-rubric); }
+.world-codex .place-template-toc-toggle {
+  top: auto;
+  bottom: 18px;
+  left: 8px;
+  width: 40px;
+  min-width: 0;
+  min-height: 82px;
+  padding: 12px 0;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font: 600 14px/1.4 var(--codex-label);
+  letter-spacing: .06em;
+}
+.world-codex .place-template-toc {
+  position: fixed;
+  box-sizing: border-box;
+  top: auto;
+  bottom: 18px;
+  left: 54px;
+  width: min(295px, calc(100vw - 112px));
+  max-height: calc(100dvh - 108px);
+  margin: 0;
+  overscroll-behavior: contain;
+  padding: 16px;
+  border: 1px solid var(--codex-line);
+  border-image: var(--hb-frame);
+  background: var(--hb-sheet);
+}
+.world-codex .place-template-toc.is-collapsed { visibility: hidden; }
+.world-codex .place-template-toc h2 { padding: 0 0 8px; border: 0; border-bottom: 3px double var(--codex-line); background: none; color: var(--codex-ink); font: 700 22px/1.2 var(--codex-display); }
+.world-codex .place-template-toc a { padding: 6px 8px; border: 0; border-left: 2px solid transparent; background: none; color: var(--codex-ink); font: 400 .9rem/1.45 var(--codex-label); overflow-wrap: anywhere; }
+.world-codex .place-template-toc a:is(:hover, :focus-visible, .is-active) { color: var(--codex-rubric); background: #b68b4030; border-color: var(--handbook-rim); }
 .world-codex .grossstadt-template :is(.haeuser-genealogy-table, .haeuser-historical-table, .zunft-hierarchy-table) { max-width: 100%; }
 .world-codex .grossstadt-template :is(.orte-image-placeholder, .orte-image-slot:empty)::before,
-.world-codex .grossstadt-template .orte-image-placeholder { background: #e8dfca; color: var(--codex-muted); border-color: var(--codex-line); }
+.world-codex .grossstadt-template .orte-image-placeholder { background: #a1834821; color: var(--codex-muted); border-color: var(--codex-line); font: italic .9rem/1.4 var(--codex-serif); }
 .world-codex .grossstadt-template table.pt-s-0067 { width: 100% !important; min-width: 0; table-layout: fixed; background: var(--codex-light); }
 .world-codex .grossstadt-template .pt-s-0067 .pt-s-0077 { width: auto !important; }
 .world-codex .grossstadt-template .pt-s-0067 :is(td, th) { border-color: var(--codex-rule); }
-.world-codex .orte-region-table td { background: var(--codex-light); border-color: var(--codex-rule); }
-.world-codex .orte-region-table tr:nth-child(2) td { color: var(--codex-rubric); background: #e8ddc5; }
+.world-codex .orte-region-table td { background: #fff9e885; border-color: var(--codex-rule); }
+.world-codex .orte-region-table tr:nth-child(2) td { color: var(--codex-ink); background: #b28b4d2b; }
 .world-codex .orte-region-table tr:nth-child(2) :is(span, b) { color: inherit; background: none; }
 
 @media (max-width: 1050px) {
@@ -120,10 +223,10 @@
   .world-codex .grossstadt-template-frame > thead > tr > th { display: grid; grid-template-columns: minmax(0, 1fr) 210px; gap: 0 14px; }
   .world-codex .grossstadt-template .pt-s-0024 { max-width: 500px; margin-inline: auto; }
   .world-codex .orte-introduction-map { max-width: 520px; margin-inline: auto; }
-  .world-codex .grossstadt-template .pt-s-0067 .portrait-cell { width: 30%; }
-  .world-codex .grossstadt-template .pt-s-0067 img { max-width: 100%; height: auto; }
+  .world-codex .place-page .pt-s-0067 .portrait-cell { width: 30%; }
+  .world-codex .place-page .pt-s-0067 img { max-width: 100%; height: auto; }
   .world-codex .grossstadt-template .pt-s-0067 .pt-s-0077 { font-size: 15px; }
-  .world-codex .orte-region-table { font: 11px/1.6 var(--codex-label); }
+  .world-codex .orte-region-table { font: 14px/1.5 var(--codex-label); }
   .world-codex .orte-region-table :is(span, b) { font-size: inherit; overflow-wrap: anywhere; }
   .world-codex .orte-region-table { display: block; overflow-x: auto; }
   .world-codex .orte-region-table > tbody { display: block; width: 100%; }
@@ -133,9 +236,13 @@
   .world-codex .orte-region-table td[colspan='8'] { grid-column: 1 / -1; }
   .world-codex .orte-region-table .region-map-cell { width: 100%; }
 }
+@media (max-width: 760px) {
+  .world-codex .place-template-toc-toggle { left: 0; width: 26px; }
+  .world-codex .place-template-toc { left: 30px; width: min(295px, calc(100vw - 60px)); }
+}
 @media (max-width: 520px) {
   .world-codex .grossstadt-template-frame > thead > tr > th { grid-template-columns: minmax(0, 1fr); text-align: center; padding: 26px 0; }
-  .world-codex .grossstadt-template-frame > thead > tr > th > p:first-child::before { font-size: 8px; margin-bottom: 14px; }
+  .world-codex .grossstadt-template-frame > thead > tr > th > p:first-child::before { font-size: .75rem; margin: 0 auto 14px; line-height: 1.6; letter-spacing: .08em; }
   .world-codex .orte-heraldic-stage { grid-column: 1; grid-row: auto; margin: 14px auto; }
   .world-codex .orte-heraldic-main-crest img { max-height: 150px; }
   .world-codex .grossstadt-template .pt-s-0024 td { padding: 8px; }

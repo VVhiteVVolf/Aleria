@@ -28,7 +28,7 @@ export function mountCodexNavigation(page) {
   page.before(header);
 
   let frame = 0;
-  let signature = '';
+  let signature = null;
   function refresh() {
     frame = 0;
     markTerritoryHeadings(page);
@@ -38,7 +38,7 @@ export function mountCodexNavigation(page) {
       title.setAttribute('aria-level', '1');
     }
     const headings = [...page.querySelectorAll('h2[id], .kingdom-section-heading[id], .codex-section-heading[id]')]
-      .filter(heading => !heading.closest('[hidden], .is-family-card-source, .is-county-card-source'));
+      .filter(heading => !heading.closest('[hidden], .is-family-card-source, .is-county-card-source, .place-error, .haeuser-error'));
     const nextSignature = headings.map(heading => `${heading.id}:${heading.textContent}`).join('|');
     if (nextSignature === signature) return;
     signature = nextSignature;
@@ -52,6 +52,7 @@ export function mountCodexNavigation(page) {
     });
     list.replaceChildren(...items);
     chapters.hidden = items.length === 0;
+    if (chapters.hidden) chapters.open = false;
   }
   function scheduleRefresh() {
     if (!frame) frame = requestAnimationFrame(refresh);
@@ -66,17 +67,29 @@ export function mountCodexNavigation(page) {
       target.focus({ preventScroll: true });
     }
   });
-  header.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && chapters.open) {
+  function dismissOutside(event) {
+    if (!chapters.contains(event.target)) chapters.open = false;
+  }
+  function dismissWithEscape(event) {
+    if (event.key === 'Escape' && !event.defaultPrevented && chapters.open) {
       chapters.open = false;
       summary.focus();
     }
+  }
+  let dismissal;
+  chapters.addEventListener('toggle', () => {
+    dismissal?.abort();
+    if (!chapters.open || !chapters.isConnected) return;
+    dismissal = new AbortController();
+    document.addEventListener('click', dismissOutside, { signal: dismissal.signal });
+    document.addEventListener('keydown', dismissWithEscape, { signal: dismissal.signal });
   });
   const observer = new MutationObserver(scheduleRefresh);
   observer.observe(page, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['id', 'hidden'] });
   refresh();
   return () => {
     unmountReadingPanels();
+    dismissal?.abort();
     observer.disconnect();
     cancelAnimationFrame(frame);
     header.remove();

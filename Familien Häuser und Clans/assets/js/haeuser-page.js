@@ -161,10 +161,11 @@ import { renderHouseWarriorGallery } from '../../modules/warrior-gallery/house-w
     setText("[data-haeuser-figures-heading]", figures.heading || "12. Historische Figuren");
 
     const rows = [];
-    let currentGroup = null;
+    const tableTitle = figures.tableTitle || "Historische Personen und Figuren des Hauses";
+    let currentGroup = tableTitle.trim();
 
     rows.push(`
-      <tr><th class="haeuser-table-title" colspan="4" data-haeuser-figures-title>${escapeHtml(figures.tableTitle || "Historische Personen und Figuren des Hauses")}</th></tr>
+      <tr><th class="haeuser-table-title" colspan="4" data-haeuser-figures-title>${escapeHtml(tableTitle)}</th></tr>
       <tr><td class="haeuser-table-empty-row" colspan="4">&nbsp;</td></tr>
       <tr class="sub-header haeuser-history-header">
         <td class="haeuser-history-heading-name">Name &amp; Titel</td>
@@ -174,7 +175,7 @@ import { renderHouseWarriorGallery } from '../../modules/warrior-gallery/house-w
     `);
 
     entries.forEach((entry, index) => {
-      const group = entry.group || "Weitere Figuren";
+      const group = entry.group?.trim() || "Weitere Figuren";
       if (group !== currentGroup) {
         rows.push(`<tr><td class="haeuser-history-divider" colspan="4"><b>${escapeHtml(group)}</b></td></tr>`);
         rows.push('<tr><td class="haeuser-table-empty-row" colspan="4">&nbsp;</td></tr>');
@@ -200,21 +201,34 @@ import { renderHouseWarriorGallery } from '../../modules/warrior-gallery/house-w
     target.innerHTML = rows.join("");
   }
 
+  function familyTreeLinks(src) {
+    const tree = new URL(src, document.baseURI);
+    const reader = new URL("../Stammbäume/Stammbaum.html", document.baseURI);
+    if (tree.origin !== reader.origin || tree.pathname !== reader.pathname || tree.searchParams.get("mode") !== "view") {
+      return { frame: src, standalone: src };
+    }
+    tree.searchParams.delete("embed");
+    const standalone = tree.href;
+    tree.searchParams.set("embed", "1");
+    return { frame: tree.href, standalone };
+  }
+
   function renderFamilyTreeEmbed(embed) {
     const target = root.querySelector("[data-haeuser-family-tree-embed]");
     if (!target || !embed?.src) return;
 
     const title = embed.title || "Interaktiver Stammbaum";
+    const { frame, standalone } = familyTreeLinks(embed.src);
     target.hidden = false;
     target.innerHTML = `
       <iframe
         class="haeuser-family-tree-frame"
-        src="${escapeAttr(embed.src)}"
+        src="${escapeAttr(frame)}"
         title="${escapeAttr(title)}"
         loading="lazy"
         referrerpolicy="strict-origin-when-cross-origin"></iframe>
       <p class="haeuser-family-tree-link">
-        <a href="${escapeAttr(embed.src)}" target="_blank" rel="noopener">${escapeHtml(title)} öffnen</a>
+        <a href="${escapeAttr(standalone)}" target="_blank" rel="noopener">${escapeHtml(title)} öffnen</a>
       </p>
     `;
   }

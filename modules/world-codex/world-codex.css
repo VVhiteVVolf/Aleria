@@ -1,6 +1,8 @@
-@import url('./codex-foundation.css?v=20261018a');
-@import url('./codex-territories.css?v=20261018b');
-@import url('./codex-documents.css?v=20261018a');
-@import url('./codex-houses.css?v=20261018a');
-@import url('./codex-guilds.css?v=20260918a');
+@import url('../../shared/handbook/handbook-ornaments.css?v=20261215-weltbuch-v1');
+@import url('./codex-foundation.css?v=20261215-weltbuch-v1');
+@import url('./codex-territories.css?v=20261215-weltbuch-v1');
+@import url('./codex-documents.css?v=20261215-weltbuch-v1');
+@import url('./codex-places.css?v=20261215-weltbuch-v1');
+@import url('./codex-houses.css?v=20261215-weltbuch-v1');
+@import url('./codex-guilds.css?v=20261215-weltbuch-v1');
 @import url('./codex-reading-panels.css?v=20261018c');

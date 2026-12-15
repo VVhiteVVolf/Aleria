@@ -1,15 +1,16 @@
 # Weltatlas: Atlas & Chronik
 
-Gemeinsames Oldschool-Fantasy-Design für Länder, Grafschaften, Herrschaften, Orte/Städte, Zünfte sowie große und kleine Hausseiten. Warmer Papiergrund, dunkle Einfassung, weinrote Rubriken, heraldische Titelköpfe und kleine, beschriftete Infotabellen. Bestehende Karten, Wappen und Portraits bleiben die Bildquellen.
+Länder, Grafschaften, Herrschaften, Orte, Städte, Zünfte sowie große und kleine Häuser verwenden die Handbuchgestaltung. Einband, Papier, Rahmen, Schriften, Tasten und Symbole stammen aus [den gemeinsamen Handbuchmaterialien](../../shared/handbook/handbook-ornaments.css). Bestehende Karten, Wappen und Porträts bleiben die Bildquellen. Die Verwaltung behält ihre eigene Gestaltung.
 
 ## Einbindung und Zuständigkeit
 
 Die aktiven HTML-Einstiege einschließlich ihrer Vorlagen laden `world-codex.css?v=20261018c` und `codex-navigation.mjs?v=20261018c` über dokumentrelative Pfade, damit die Ressourcen auch unter einem Vorschau-Unterpfad erreichbar sind. Die Body-Klasse `world-codex` aktiviert die Gestaltung. Da die vorhandenen Register weiterhin dieselben Vorlagen öffnen, erhalten auch bestehende und künftige Dateneinträge das Design. Die Hausvorlagen unter `_template/` leiten bereits auf die gemeinsam gestalteten Hausseiten weiter. Kontinentübersichten behalten ihre eigene kompakte Atlasgestaltung in `Kontinente/assets/css/kontinente-overview.css`.
 
 - `codex-foundation.css`: Farben, Schrift, Papier, Überschriften, Seiteneinfassung, Kapitelnavigation und Druckansicht.
-- `codex-territories.css`: Länder und Herrschaften einschließlich der ursprünglichen Tabellenstruktur.
-- `codex-documents.css`: gemeinsames Dokumentlayout für Orte, Zünfte und Häuser; Ortsinfoboxen und Register.
-- `codex-houses.css`, `codex-guilds.css`: Besonderheiten der beiden Seitentypen.
+- `codex-territories.css` gestaltet Länder und Herrschaften. `codex-territory-registers.css` ergänzt die Register und ihre Suchfelder.
+- `codex-documents.css` stellt das gemeinsame Dokumentlayout für Orte, Zünfte und Häuser einschließlich der Infotabellen und des seitlichen Inhaltsverzeichnisses bereit.
+- `codex-places.css`, `codex-houses.css` und `codex-guilds.css` gestalten die Fachansichten des jeweiligen Seitentyps. Historische Hausporträts und Beschreibungen stehen bei schmalen Ansichten untereinander.
+- Die eigenständigen Hofchroniken verwenden [court-chronicles.css](../../Kontinente/modules/kingdom-court/court-chronicles.css). Die Ämterverzeichnisse sind davon ausgenommen. Die Ortsansicht der Streitkräfte lädt [military-view.css](../../Orte/modules/military/military-view.css).
 - `codex-navigation.mjs`: zusätzliche Kapitelnavigation außerhalb des bearbeitbaren Inhalts. Native Links und `details`, lokale Listener, keine neuen globalen Zustände.
 - `codex-territory-headings.mjs`: erkennt die bereits im Inhaltsverzeichnis benannten Kapitel älterer Exporte auch nach asynchroner Inhaltsaktualisierung. Ergänzt ausschließlich Klassen, Anker und Überschriftensemantik.
 - `Kontinente/modules/territory-directory/reference-tables.mjs` und `.css`: eigenständige Basisdarstellung sichtbarer Reichs-, Verwaltungs-, Institutions- und Ahnentabellen. Der Landesadapter übernimmt die Aktualisierung, unabhängig von der zusätzlichen Codex-Navigation. Statisch markierte Tabellen sind bereits vor der Skriptausführung lesbar. Haus-, Siedlungs- und Verwaltungsquellen sind ausdrücklich ausgenommen: deren Inline-Merkmale bleiben Metadaten für ihre zuständigen Adapter.
@@ -74,3 +75,16 @@ dies darf nicht davon abhängen, ob vorher ein Scroll-Wrapper vorhanden war.
 `tests/reading-panels.browser.mjs` prüft die gemeldeten vier Fehler einschließlich
 Tastatur, Erreichbarkeit des Textendes, dynamischer Bildhöhe, Kapitelankern,
 Mobil- und Druckansicht sowie verzögertem Aufbau der Herrschaftsseiten.
+
+## Lesemenüs und Stammbäume
+
+Auf Orts- und Zunftseiten hat jedes Inhaltsverzeichnis seinen eigenen Auslöser.
+Ein Klick außerhalb schließt das offene Menü. Escape gibt den Fokus an den
+Auslöser zurück. Bei fehlenden Orts- oder Hausdaten zeigt die Seite das Register
+ohne Kapitelmenü. Die Ortsliste wählt die Vorlage nach dem Typ des Eintrags.
+
+Bei Hausakten setzt der Renderer den Parameter `embed=1` nur für den eingebetteten
+Stammbaum in der Leseansicht. Der Link unter dem Baum öffnet dieselbe Familie in
+der vollständigen Ansicht. Die Quellakten behalten ihre ursprünglichen URLs.
+Die Browserprüfung in `tests/codex.browser.mjs` vergleicht Familienziele und
+Ansichtsmodi sowie die Beschriftung der ersten historischen Figurengruppe.

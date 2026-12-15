@@ -58,8 +58,26 @@ try {
       await Promise.all(images.map(image => image.decode().catch(() => {})));
       await Promise.all(images.map(image => image.decode().catch(() => {})));
     });
-    return page.locator('main').first().evaluate(main => {
+    return page.locator('main').first().evaluate((main, baseline) => {
       const copy = main.cloneNode(true);
+      // Only a repeated first group directly under the headings was removed.
+      const title = copy.querySelector('[data-haeuser-figures-title]');
+      const firstGroup = copy.querySelector('.haeuser-history-header + tr + tr .haeuser-history-divider');
+      if (firstGroup && firstGroup.textContent.trim() === title?.textContent.trim()) {
+        if (!baseline) throw new Error('Doppelte Überschrift vor der ersten Figur');
+        firstGroup.closest('tr').remove();
+      }
+      function treeTarget(element, attribute) {
+        const value = element.getAttribute(attribute);
+        if (!value || !element.matches('.haeuser-family-tree-frame, .haeuser-family-tree-link a')) return value;
+        const url = new URL(value, document.baseURI);
+        if (url.searchParams.get('mode') !== 'view') return value;
+        if (!baseline && url.searchParams.get('embed') !== (attribute === 'src' ? '1' : null)) {
+          throw new Error('Falscher Ansichtsmodus für den Familienstammbaum');
+        }
+        url.searchParams.delete('embed');
+        return url.href;
+      }
       // Register controls are UI; city house fields are compared separately.
       copy.querySelectorAll('.directory-toolbar, .directory-empty, [data-orte-houses]').forEach(node => node.remove());
       // House chapters 4–5 now precede the fact sheet in the same row. Compare
@@ -71,10 +89,10 @@ try {
       return {
       text: copy.textContent.replace(/\s+/g, ' ').trim(),
       cityHouses: window.ORT_DATA?.houses || [],
-      links: [...main.querySelectorAll('a')].filter(a => !a.closest('[data-orte-houses]')).map(a => [a.textContent.trim(), a.getAttribute('href')]),
+      links: [...main.querySelectorAll('a')].filter(a => !a.closest('[data-orte-houses]')).map(a => [a.textContent.trim(), treeTarget(a, 'href')]),
       images: [...main.querySelectorAll('img')].filter(i => !i.closest('[data-orte-houses]')).map(i => [i.getAttribute('src'), i.alt]),
-      controls: [...main.querySelectorAll('button, input, select, textarea, details, iframe')].filter(e => !e.matches('details.orte-flavor-scene') && !e.closest('.directory-toolbar')).map(e => [e.tagName, e.getAttribute('data-action'), e.getAttribute('src'), e.getAttribute('type')]),
-    }; });
+      controls: [...main.querySelectorAll('button, input, select, textarea, details, iframe')].filter(e => !e.matches('details.orte-flavor-scene') && !e.closest('.directory-toolbar')).map(e => [e.tagName, e.getAttribute('data-action'), treeTarget(e, 'src'), e.getAttribute('type')]),
+    }; }, oldDesign);
   }
   const examples = [
     ...manifest.pages.filter(file => file.startsWith('Kontinente/')).map(file => ['/' + file, file]),
@@ -128,15 +146,33 @@ try {
   }
 
   await page.goto(origin + '/Orte/grossstadt.html?ort=gwynthor', { waitUntil: 'networkidle' });
-  await page.locator('.place-template-toc-toggle').click();
-  assert.equal(await page.locator('.place-template-toc-toggle').getAttribute('aria-expanded'), 'true');
+  const contents = page.locator('.place-template-toc-toggle');
+  const chapters = page.locator('.codex-chapters summary');
+  await chapters.click();
+  await contents.click();
+  assert.equal(await page.locator('.codex-chapters[open]').count(), 0);
+  assert.equal(await contents.getAttribute('aria-expanded'), 'true');
+  await page.keyboard.press('Escape');
+  assert.equal(await contents.getAttribute('aria-expanded'), 'false');
+  assert.ok(await contents.evaluate(e => e === document.activeElement));
+  await contents.click();
+  await chapters.click();
+  assert.equal(await contents.getAttribute('aria-expanded'), 'false');
+  await page.mouse.click(15, 80);
+  assert.equal(await page.locator('.codex-chapters[open]').count(), 0);
+  await contents.click();
   await page.locator('.place-template-toc a').first().click();
   assert.equal(await page.locator('.place-template-toc-toggle').getAttribute('aria-expanded'), 'false');
   const pressNext = page.locator('[data-action="next-newspaper"]');
   const beforePress = await page.locator('[data-orte-press-switcher]').textContent();
   await pressNext.click();
   assert.notEqual(await page.locator('[data-orte-press-switcher]').textContent(), beforePress);
-  await page.goto(origin + '/Orte/zunft.html?ort=lysfaen-zunft-pferdezucht-jernigan', { waitUntil: 'networkidle' });
+  await page.goto(origin + '/Orte/grossstadt.html?ort=unbekannt', { waitUntil: 'networkidle' });
+  assert.equal(await contents.isVisible(), false);
+  assert.equal(await chapters.isVisible(), false);
+  await page.locator('.place-registry-entry a[href*="lysfaen-zunft-pferdezucht-jernigan"]').click();
+  await page.waitForLoadState('networkidle');
+  assert.equal(new URL(page.url()).pathname, '/Orte/zunft.html');
   const guildDetails = page.locator('main details').first();
   await guildDetails.locator('summary').click();
   assert.notEqual(await guildDetails.getAttribute('open'), null);

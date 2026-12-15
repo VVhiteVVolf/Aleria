@@ -131,14 +131,14 @@
       ? `Kein Haus mit der ID "${escapeHtml(requestedId)}" gefunden.`
       : "Keine Haus-ID angegeben.";
     targetRoot.innerHTML = `
-      <main class="haeuser-error">
+      <section class="haeuser-error">
         <h1>Haus nicht gefunden</h1>
         <p>${message}</p>
         <section class="haeuser-error-card">
           <h2>Verfügbare Häuser</h2>
           ${registry.map(renderRegistryLink).join("") || "<p>Keine Häuser registriert.</p>"}
         </section>
-      </main>
+      </section>
     `;
   }
 

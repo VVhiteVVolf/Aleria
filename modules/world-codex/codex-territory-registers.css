@@ -1,0 +1,140 @@
+/* Regional links and the two directory views retain the same DOM and filters. */
+.world-codex .territory-directory {
+  --directory-ink: var(--codex-ink);
+  --directory-muted: var(--codex-muted);
+  --directory-line: var(--codex-rule);
+  --directory-accent: var(--codex-rubric);
+  --directory-paper: #fff7e645;
+  font: 0.94rem/1.5 var(--codex-serif);
+}
+
+.world-codex .directory-toolbar {
+  border: 0;
+  border-block: 1px solid var(--codex-line);
+  background: #8659260b;
+}
+
+.world-codex .directory-toolbar :is(input, select) {
+  border-color: var(--codex-line);
+  color: var(--codex-ink);
+  background-color: #fffaf0a6;
+}
+
+.world-codex .directory-toolbar input {
+  padding-left: 2rem;
+  background-image: var(--hb-icon-search);
+  background-position: left 0.6rem center;
+  background-size: 1.05rem auto;
+  background-repeat: no-repeat;
+}
+
+.world-codex :is(.directory-control-label, .directory-toolbar .directory-result-count) {
+  font-size: 0.85rem;
+}
+
+.world-codex :is(.kingdom-domain-card, .kingdom-family-section, .kingdom-county-map-panel) {
+  border-color: var(--codex-rule);
+  border-radius: 0;
+  background: #fff9eb47;
+}
+
+.world-codex .kingdom-county-map-panel {
+  border-image: var(--hb-frame);
+  border-image-width: 15px;
+}
+
+.world-codex :is(.kingdom-domain-title, .directory-section-header, .kingdom-county-map-panel) h3 {
+  color: var(--codex-ink);
+  font: 700 clamp(1.35rem, 2.1vw, 1.85rem)/1.12 var(--codex-display);
+  min-width: 0;
+  hyphens: auto;
+  overflow-wrap: anywhere;
+}
+
+.world-codex .directory-section-header { flex-wrap: wrap; gap: 0.6rem 1rem; }
+.world-codex .kingdom-place-separator { color: var(--codex-rubric); }
+
+.world-codex :is(.kingdom-family-card, .kingdom-place-card, .territory-navigation-card) {
+  border-color: var(--codex-rule);
+  border-radius: 0;
+  color: var(--codex-ink);
+  background: #fff9eb78;
+}
+
+.world-codex .kingdom-family-card.is-family-featured {
+  border: 1px solid var(--codex-line);
+  border-image: var(--hb-frame);
+  border-image-width: 12px;
+  background: #f2deac66;
+}
+
+.world-codex :is(.kingdom-family-card, .kingdom-place-card).is-linked:is(:hover, :focus-within),
+.world-codex .territory-navigation-card:is(:hover, :focus-visible) {
+  border-color: var(--codex-line);
+  background-color: #fff8e6d9;
+}
+
+.world-codex .territory-directory :is(.kingdom-family-name, .kingdom-place-name),
+.world-codex .territory-navigation-card strong {
+  color: var(--codex-ink);
+  font: 700 1.25rem/1.12 var(--codex-display);
+  hyphens: auto;
+  overflow-wrap: anywhere;
+}
+
+.world-codex .territory-navigation-card span span {
+  color: var(--codex-muted);
+  font: 0.88rem/1.4 var(--codex-serif);
+  overflow-wrap: anywhere;
+}
+
+/* Regional, guild and ancestry tables share the manuscript palette.
+   The separate chart of administrative offices retains its own typography. */
+.world-codex .kingdom-reference-table:not(.kingdom-structure-table) {
+  --reference-ink: var(--codex-ink);
+  --reference-paper: #fff8e9;
+  --reference-line: var(--codex-rule);
+  font: 0.94rem/1.5 var(--codex-serif);
+  hyphens: auto;
+  overflow-wrap: anywhere;
+
+  & .codex-table-section { font: 700 1.4rem/1.25 var(--codex-display); }
+}
+
+.world-codex .kingdom-ancestor-table { min-width: 0; }
+.world-codex :is(.cenyr-court-entry, .kingdom-court-entry)[href*="kronfolge.html"] {
+  box-sizing: border-box;
+  min-width: 0;
+  border-color: var(--codex-line);
+  border-image: var(--hb-frame);
+  border-image-width: 12px;
+  color: var(--codex-ink);
+  font: 700 1.4rem/1.2 var(--codex-display);
+  overflow-wrap: anywhere;
+
+  & :is(.cenyr-court-entry-hint, .kingdom-court-entry-hint) { font: 0.88rem/1.5 var(--codex-serif); }
+  &:is(:hover, :focus-visible) { text-decoration: underline; }
+}
+
+.world-codex.alben-page :is(.alben-progress, .alben-label, .alben-open-crest) {
+  color: var(--codex-muted);
+  font: 0.88rem/1.5 var(--codex-serif);
+  overflow-wrap: anywhere;
+}
+
+/* Keep the heading visible before the reader scrolls the wide table. */
+@media (max-width: 760px) {
+  .world-codex .kingdom-reference-table:is(.kingdom-region-table, .kingdom-guild-table) .codex-table-section {
+    text-align: start !important; /* Inline centring on the exported five-column rows. */
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .world-codex .territory-navigation-card { padding: 0.75rem; gap: 0.8rem; }
+  .world-codex .territory-navigation-banner { flex-basis: 3.75rem; width: 3.75rem; height: 5rem; }
+  .world-codex .directory-toolbar { padding-inline: 0.4rem; }
+  .world-codex .directory-toolbar :is(input, select) { font-size: 1rem; }
+  .world-codex .directory-section-header { display: grid; justify-items: start; }
+  .world-codex .directory-details > div { grid-template-columns: minmax(0, 1fr); gap: 0; }
+}

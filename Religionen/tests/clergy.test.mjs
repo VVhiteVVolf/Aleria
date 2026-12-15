@@ -157,7 +157,9 @@ test('divine profiles and active entry points link to the new clergy section', (
     const god = catalog.entries.find(entry => entry.id === profile.godId);
     assert(god.links.some(link => link.href === clergyPagePath(god.id)));
   }
-  for (const path of ['index.html', 'Hauptseite/index.html', 'Religionen/index.html', 'Religionen/pantheons/neun-goettliche/index.html', 'Religionen/religionen/alerische-kirche/index.html']) {
+  const registers = readFileSync(resolve(workspace, 'AleriaAlmanach/modules/sidebar/sidebar-registers.js'), 'utf8');
+  assert(registers.includes('../Religionen/index.html'));
+  for (const path of ['SeitenIndex/index.html', 'Religionen/index.html', 'Religionen/pantheons/neun-goettliche/index.html', 'Religionen/religionen/alerische-kirche/index.html']) {
     const html = readFileSync(resolve(workspace, path), 'utf8');
     assert(!html.includes('AleriaKlerus/AlerischerKlerus.html'), path);
     assert(html.includes('klerus/index.html'), path);

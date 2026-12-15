@@ -1,4 +1,5 @@
 /* Shared presentation for continent overviews; country pages have separate owners. */
-@import url("../../modules/continent-overview/atlas-foundation.css?v=atlas-unified-20261029b");
-@import url("../../modules/continent-overview/atlas-navigation.css?v=atlas-unified-20261029b");
-@import url("../../modules/continent-overview/atlas-cards.css?v=atlas-unified-20261029b");
+@import url("../../../shared/handbook/handbook-ornaments.css?v=20261215-atlas");
+@import url("../../modules/continent-overview/atlas-foundation.css?v=20261215-atlas");
+@import url("../../modules/continent-overview/atlas-navigation.css?v=20261215-atlas");
+@import url("../../modules/continent-overview/atlas-cards.css?v=20261215-atlas");

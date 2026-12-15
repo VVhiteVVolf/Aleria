@@ -1,3 +1,5 @@
+@import url('./codex-territory-registers.css');
+
 /* Only the outer legacy layout table becomes a grid; content tables retain their semantics. */
 .world-codex .kingdom-frame {
   display: grid;
@@ -37,41 +39,137 @@
   margin: 0;
   border: 0;
   background: none;
-  color: var(--codex-rubric);
-  font: 700 clamp(32px, 3.6vw, 52px)/1.12 var(--codex-serif);
-  letter-spacing: -0.045em;
+  min-width: 0;
+  color: var(--codex-ink);
+  font: 700 clamp(2.4rem, 4.65vw, 4.6rem)/1.05 var(--codex-display);
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+  hyphens: auto;
   text-align: left;
   text-shadow: none;
 }
-.world-codex .kingdom-title::before { content: 'ALERISCHE LANDE · ATLAS & CHRONIK'; display: block; margin-bottom: 20px; color: var(--codex-muted); font: 10px/1.5 var(--codex-label); letter-spacing: 0.18em; }
+.world-codex .kingdom-title::before {
+  content: 'Alerische Lande';
+  display: block;
+  width: fit-content;
+  margin-bottom: 1.15rem;
+  padding-left: 2rem;
+  color: var(--codex-muted);
+  background: var(--hb-icon-map) left center / 1.45rem auto no-repeat;
+  font: 600 0.76rem/2 var(--codex-serif);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.world-codex .kingdom-title::after {
+  content: '';
+  display: block;
+  width: min(100%, 17rem);
+  height: 1.4rem;
+  margin-top: 1.15rem;
+  background:
+    var(--hb-icon-divider) center / auto 100% no-repeat,
+    linear-gradient(90deg, transparent, var(--codex-line) 32%, transparent 32% 68%, var(--codex-line) 68%, transparent) center / 100% 1px no-repeat;
+}
 .world-codex .kingdom-title * { font: inherit !important; }
 .world-codex .kingdom-crest-stage { grid-template-columns: minmax(0, 85px) minmax(0, 145px) minmax(0, 85px); gap: 8px; align-items: center; width: 100%; margin: 0 auto; }
 .world-codex :is(.herrschaft-crest-stage, .kingdom-crest-stage--solo) { grid-template-columns: minmax(0, 150px); }
-.world-codex .kingdom-main-crest { width: 145px; height: 160px !important; filter: drop-shadow(2px 5px 3px #33271930); }
-.world-codex .kingdom-heraldic-figure { width: 85px; max-height: 140px; filter: none; }
-.world-codex .herrschaft-breadcrumbs { margin: 0 0 12px; color: var(--codex-muted); font: 11px/1.6 var(--codex-label); }
+.world-codex .kingdom-main-crest { width: min(100%, 145px); height: 160px !important; filter: drop-shadow(2px 5px 3px #33271930); }
+.world-codex .kingdom-heraldic-figure { width: min(100%, 85px); max-height: 140px; filter: none; }
+.world-codex .herrschaft-breadcrumbs { margin: 0 0 12px; color: var(--codex-muted); font: 0.82rem/1.5 var(--codex-serif); overflow-wrap: anywhere; }
 .world-codex .herrschaft-breadcrumbs a { color: var(--codex-rubric); }
-.world-codex .herrschaft-kicker { margin: 12px 0 0 !important; color: var(--codex-muted); font: italic 15px/1.5 var(--codex-serif); }
+.world-codex .herrschaft-kicker { margin: 12px 0 0 !important; color: var(--codex-muted); font: italic 0.95rem/1.5 var(--codex-serif); text-wrap: balance; }
 .world-codex .herrschaft-copy { text-align: start; }
+.world-codex .herrschaft-subheading { color: var(--codex-rubric); font: 700 1.45rem/1.2 var(--codex-display); }
+.world-codex .herrschaft-source-note { color: var(--codex-muted); border-color: var(--codex-line); background: #95673d13; }
+.world-codex .herrschaft-empty-copy {
+  border: 0;
+  border-left: 2px solid var(--codex-line);
+  border-radius: 0;
+  background: transparent;
+  color: var(--codex-muted);
+}
+/* The old exports set fonts inline on both paragraphs and individual words.
+   Only the article's own blocks inherit the book type, never embedded panels. */
+.world-codex :where(.kingdom-frame > tbody > tr > td) > :is(p, ol, ul) {
+  &[style*="font-family" i],
+  & [style*="font-family" i] { font-family: inherit !important; }
+}
 .world-codex .kingdom-toc-scroll { width: 100%; margin: 0; }
 .world-codex .kingdom-frame .kingdom-toc {
   width: 100% !important;
   height: auto !important;
   min-width: 0;
-  border: 0;
-  border-top: 3px double var(--codex-line);
-  border-bottom: 3px double var(--codex-line);
-  border-collapse: collapse;
-  background: #fbf5e53d;
+  border: 1px solid var(--codex-line);
+  border-image: var(--hb-frame);
+  border-image-width: 16px;
+  border-collapse: separate;
+  border-spacing: 0;
+  table-layout: fixed;
+  background: var(--hb-sheet);
 }
-.world-codex .kingdom-toc td { padding: 16px 0 !important; }
-.world-codex .kingdom-toc-title { color: var(--codex-rubric); font: 10px/1.5 var(--codex-label); letter-spacing: 0.17em; }
-.world-codex .kingdom-toc ol { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px 22px; padding-left: 1.5rem; font: 14px/1.65 var(--codex-serif); }
-.world-codex .kingdom-toc li::marker { color: #99704e; font-style: italic; }
-.world-codex .kingdom-toc a { border: 0; }
-.world-codex .kingdom-frame .kingdom-infobox { background: var(--codex-light); border-color: var(--codex-line); box-shadow: 4px 4px 0 #b6a17c26; }
-.world-codex .kingdom-infobox .kingdom-infobox-title { color: var(--codex-rubric); background: #e7dcc3; font-family: var(--codex-serif); }
-.world-codex .kingdom-infobox .kingdom-infobox-section { color: var(--codex-rubric); background: #eee5d0; }
+.world-codex .kingdom-toc td { padding: clamp(1rem, 2vw, 1.6rem) !important; }
+.world-codex .kingdom-toc-title {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: var(--codex-rubric);
+  font: 600 0.78rem/1.5 var(--codex-serif);
+  letter-spacing: 0.12em;
+}
+.world-codex .kingdom-toc-title::before {
+  content: '';
+  width: 1.4rem;
+  height: 1.4rem;
+  background: var(--hb-icon-book) center / contain no-repeat;
+}
+.world-codex .kingdom-toc-title::after {
+  content: '';
+  flex: 1;
+  border-top: 1px solid var(--codex-rule);
+}
+.world-codex .kingdom-toc ol {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.15rem 2.4rem;
+  padding-left: 1.6rem;
+  font: 0.96rem/1.5 var(--codex-serif);
+}
+.world-codex .kingdom-toc li::marker { color: var(--codex-rubric); font-style: italic; }
+.world-codex .kingdom-toc a { display: block; padding: 0.18rem; color: var(--codex-ink); border: 0; hyphens: auto; overflow-wrap: anywhere; }
+.world-codex .kingdom-toc a:is(:hover, :focus-visible) { color: var(--codex-rubric); text-decoration: underline; }
+.world-codex .kingdom-frame .kingdom-infobox {
+  border: 1px solid var(--codex-line);
+  border-collapse: separate;
+  border-spacing: 0;
+  background: var(--hb-sheet);
+  color: var(--codex-ink);
+  box-shadow: 0.2rem 0.2rem 0 #6c461e1c;
+  font: 0.89rem/1.45 var(--codex-serif);
+}
+.world-codex .kingdom-infobox td { border-color: var(--codex-rule); overflow-wrap: anywhere; }
+.world-codex .kingdom-infobox .kingdom-infobox-title {
+  color: var(--codex-ink);
+  font: 700 1.8rem/1.12 var(--codex-display);
+  background: transparent;
+}
+.world-codex .kingdom-infobox .kingdom-infobox-section {
+  color: var(--codex-rubric);
+  background: #95673d13;
+  font: 700 1.22rem/1.18 var(--codex-display);
+}
+.world-codex .kingdom-infobox col:first-child { width: 9.75rem; }
+.world-codex .kingdom-infobox col:last-child { width: auto; }
+.world-codex .kingdom-infobox .kingdom-infobox-label {
+  padding-inline: 0.5rem;
+  color: var(--codex-muted);
+  font-size: 0.84rem;
+}
+.world-codex .kingdom-infobox .kingdom-infobox-value { background: #fffaf047; }
+.world-codex .kingdom-infobox .herrschaft-infobox-house-title {
+  color: var(--codex-rubric);
+  font: 600 0.88rem/1.4 var(--codex-serif);
+}
+.world-codex .kingdom-infobox a { color: var(--codex-rubric); }
 .world-codex .kingdom-frame > tbody > tr:not(:first-child) > td > section { margin-bottom: 2rem; }
 .world-codex .kingdom-table-scroll:has(> .kingdom-frame) { overflow: visible; }
 
@@ -79,16 +177,32 @@
   .world-codex .kingdom-frame { grid-template-columns: minmax(0, 1fr) 260px; gap: 0 20px; }
   .world-codex .kingdom-frame > tbody > tr { grid-template-columns: minmax(0, 1fr); }
   .world-codex .kingdom-sidebar-column { justify-self: center; margin: 20px 0; }
-  .world-codex .kingdom-title { font-size: 36px; }
+  .world-codex .kingdom-title { font-size: clamp(2.3rem, 6vw, 3rem); }
+  .world-codex .kingdom-heraldic-figure { display: block; }
+  .world-codex .kingdom-main-crest { grid-row: auto; }
 }
 @media (max-width: 600px) {
   .world-codex .kingdom-frame { display: block; }
-  .world-codex .kingdom-title { padding: 28px 0 10px; font-size: 34px; text-align: center; }
-  .world-codex .kingdom-title::before { font-size: 8px; margin-bottom: 14px; }
+  .world-codex .kingdom-title { padding: 28px 0 10px; font-size: clamp(2rem, 9.5vw, 2.8rem); text-align: center; }
+  .world-codex .kingdom-title::before { font-size: 0.75rem; margin: 0 auto 0.75rem; letter-spacing: .08em; }
+  .world-codex .kingdom-title::after { display: none; }
   .world-codex .kingdom-frame > tbody > tr:first-child { padding: 12px 0 26px; }
-  .world-codex .kingdom-heraldic-figure { display: block; width: 64px; }
-  .world-codex .kingdom-main-crest { grid-row: auto; height: 130px !important; }
+  .world-codex .kingdom-main-crest { height: 130px !important; }
   .world-codex .kingdom-frame .kingdom-infobox { width: 100% !important; max-width: 100% !important; }
-  .world-codex .kingdom-toc ol { gap: 7px 20px; font-size: 13px; }
+  .world-codex .kingdom-toc ol { gap: 0.3rem 1.9rem; font-size: 0.88rem; }
   .world-codex .kingdom-frame > tbody > tr > td { overflow-x: auto; }
+}
+@media (max-width: 380px) {
+  .world-codex .kingdom-infobox colgroup { display: none; }
+  .world-codex .kingdom-infobox :is(tbody, tr, td) { display: block; }
+  .world-codex .kingdom-infobox td { width: auto !important; } /* Fixed cell widths in Cenyr. */
+  .world-codex .kingdom-infobox .kingdom-infobox-label {
+    border-bottom: 0;
+    padding: 0.5rem 0.7rem 0;
+    font-weight: 600;
+  }
+  .world-codex .kingdom-infobox .kingdom-infobox-value { padding: 0.1rem 0.7rem 0.5rem; }
+}
+@media (max-width: 360px) {
+  .world-codex .kingdom-toc ol { grid-template-columns: minmax(0, 1fr); gap: 0.1rem; }
 }

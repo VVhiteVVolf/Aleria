@@ -123,14 +123,14 @@
       ? `Kein Ort mit der ID "${escapeHtml(requestedId)}" gefunden.`
       : "Keine Orts-ID angegeben.";
     targetRoot.innerHTML = `
-      <main class="place-error">
+      <section class="place-error">
         <h1>Ort nicht gefunden</h1>
         <p>${message}</p>
         <section class="place-card">
           <h2>Verfügbare Orte</h2>
           ${registry.map(renderRegistryLink).join("") || "<p>Keine Orte registriert.</p>"}
         </section>
-      </main>
+      </section>
     `;
   }
 
@@ -138,23 +138,25 @@
     const targetRoot = getRoot();
     if (!targetRoot) return;
 
+    targetRoot.dispatchEvent(new CustomEvent("aleria:orte:load-error"));
     targetRoot.innerHTML = `
-      <main class="place-error">
+      <section class="place-error" role="alert">
         <h1>${escapeHtml(entry.name || "Ort")}</h1>
         <p>Dieser Ort ist registriert, aber die Daten konnten nicht geladen werden.</p>
         <section class="place-card">
           <h2>Fehler</h2>
           <p>${escapeHtml(error.message || "Unbekannter Ladefehler")}</p>
         </section>
-      </main>
+      </section>
     `;
   }
 
   function renderRegistryLink(entry) {
+    const template = entry.type === "zunft" ? "zunft" : "grossstadt";
     const hierarchy = (entry.hierarchy || []).map((item) => item.name).filter(Boolean).join(" / ");
     return `
       <article class="place-registry-entry">
-        <h3><a href="/Orte/grossstadt.html?id=${encodeURIComponent(entry.id)}">${escapeHtml(entry.name || entry.id)}</a></h3>
+        <h3><a href="/Orte/${template}.html?id=${encodeURIComponent(entry.id)}">${escapeHtml(entry.name || entry.id)}</a></h3>
         <p>${escapeHtml(hierarchy || "-")}</p>
       </article>
     `;

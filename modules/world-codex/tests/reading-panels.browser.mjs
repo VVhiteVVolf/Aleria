@@ -60,6 +60,24 @@ try {
   assert.equal(await page.locator('main').textContent(), originalCopy, 'Complete text preserved in print and responsive layouts');
   await page.emulateMedia({ media: 'screen' });
 
+  await page.goto(origin + '/Familien Häuser und Clans/haus.html?haus=haus-draig', { waitUntil: 'networkidle' });
+  const portraits = page.locator('.haeuser-history-portrait-slot img');
+  await portraits.first().waitFor();
+  for (const width of [1360, 768, 390, 320]) {
+    await page.setViewportSize({ width, height: 920 });
+    const clipped = await portraits.evaluateAll(images => images.filter(image => {
+      const frame = image.closest('.haeuser-history-portrait-slot').getBoundingClientRect();
+      const rect = image.getBoundingClientRect();
+      return rect.width < 1 || rect.height < 1 || rect.left < frame.left - 1 || rect.right > frame.right + 1
+        || rect.top < frame.top - 1 || rect.bottom > frame.bottom + 1 || getComputedStyle(image).objectFit !== 'contain';
+    }).map(image => image.alt));
+    assert.deepEqual(clipped, [], 'Historical portraits fit inside their frames at ' + width);
+    if (width <= 390) {
+      const role = page.locator('.haeuser-history-role').first();
+      assert.ok(await role.evaluate(cell => cell.clientWidth >= cell.closest('table').clientWidth - 4), 'Mobile portrait labels use the whole row');
+    }
+  }
+  await page.setViewportSize({ width: 1440, height: 1000 });
   const county = '/Kontinente/Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht/';
   await page.goto(origin + county + 'Herrschaft der Wyrm/Herrschaft der Wyrm.html', { waitUntil: 'networkidle' });
   await page.locator('.kingdom-family-card-view').waitFor();

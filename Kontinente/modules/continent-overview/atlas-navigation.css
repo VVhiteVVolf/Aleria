@@ -1,70 +1,186 @@
 .atlas-continent-nav {
+  grid-area: 1 / 3 / 2 / 4;
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
-  padding: 15px 0 0;
-  font: 12px/1.4 Verdana, Arial, sans-serif;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 0 15px;
 }
 .atlas-continent-nav a {
-  padding: 9px 14px;
-  border: 1px solid transparent;
-  border-radius: 3px;
-  color: var(--continent-muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 8px 18px;
+  background: var(--hb-button-dark);
+  color: var(--handbook-light);
+  font-size: 14px;
+  font-weight: 600;
   text-decoration: none;
 }
-.atlas-continent-nav a:hover { color: var(--continent-green); background: #e8e4d8; }
-.atlas-continent-nav a[aria-current='page'] { color: var(--continent-paper); border-color: var(--continent-green); background: var(--continent-green); }
+.atlas-continent-nav a[aria-current='page'] {
+  background: var(--hb-button);
+  color: var(--handbook-ink);
+}
+.atlas-continent-nav a:hover { filter: brightness(1.13); }
+.atlas-continent-nav a:focus-visible { outline-color: var(--handbook-light); }
+
 .continent-page-header {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 200px;
+  grid-template-columns: minmax(0, 1fr) minmax(200px, 30%);
   align-items: center;
-  gap: 32px;
-  min-height: 280px;
-  padding: 32px 0 36px;
-  text-align: left;
+  gap: 28px;
+  margin-block: 28px 20px;
+  padding: 18px clamp(24px, 3vw, 44px);
+  border: 2px solid var(--handbook-rim);
+  border-image: var(--hb-frame);
+  background: var(--atlas-wash);
+  box-shadow: var(--atlas-shadow);
+  scroll-margin-top: 20px;
 }
-.atlas-title-block { display: grid; justify-items: start; gap: 14px; min-width: 0; }
-.atlas-eyebrow { margin: 0; color: var(--continent-red); font: 700 10px/1.6 Verdana, sans-serif; letter-spacing: .16em; text-transform: uppercase; }
-.continent-page-header h1 { margin: 0; font-size: clamp(44px, 5vw, 72px); font-weight: 500; line-height: 1.05; letter-spacing: -.045em; overflow-wrap: anywhere; }
-.atlas-introduction { max-width: 58ch; margin: 0; color: var(--continent-muted); font-size: 17px; line-height: 1.6; }
-.continent-hero-slot { --atlas-image-height: 206px; position: relative; width: 180px; height: 218px; justify-self: center; }
-.continent-hero-slot::before { content: ''; position: absolute; inset: 7px -11px; z-index: 0; border-radius: 50%; background: url('../../assets/images/atlas-compass.svg') center / contain no-repeat; opacity: .3; pointer-events: none; }
+.atlas-title-block { display: grid; gap: 10px; min-width: 0; }
+.atlas-eyebrow, .atlas-index-label, .atlas-register-heading {
+  color: var(--handbook-wine);
+  font: var(--atlas-label);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.atlas-eyebrow { display: flex; align-items: center; gap: 10px; margin: 0; }
+.atlas-eyebrow::before { content: ''; width: 26px; height: 2px; background: currentColor; }
+.continent-page-header h1 {
+  margin: 0;
+  font: 700 clamp(46px, 5vw, 76px)/1.07 var(--handbook-display);
+  letter-spacing: -.025em;
+  overflow-wrap: anywhere;
+}
+.atlas-introduction {
+  max-width: 58ch;
+  margin: 0;
+  color: var(--handbook-muted);
+  font-size: 17px;
+  text-wrap: pretty;
+}
+.continent-hero-slot {
+  --atlas-image-height: 188px;
+  position: relative;
+  width: 180px;
+  height: 196px;
+  justify-self: center;
+}
+.continent-hero-slot::before, .atlas-volume::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--hb-icon-compass) center / contain no-repeat;
+  opacity: .13;
+  pointer-events: none;
+}
 .continent-hero-slot img { position: relative; }
-.atlas-volume { display: grid; justify-items: center; align-content: center; gap: 10px; height: 190px; border: 1px solid var(--continent-line); outline: 1px solid var(--continent-line-soft); outline-offset: -9px; color: var(--continent-green); }
-.atlas-volume span { font: 10px/1.5 Verdana, sans-serif; letter-spacing: .2em; text-transform: uppercase; }
-.atlas-volume strong { font-size: 64px; font-weight: 400; line-height: 1.1; }
-.atlas-chapter-index { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 18px 0; border-block: 1px solid var(--continent-line-soft); }
-.atlas-index-label { color: var(--continent-muted); font: 10px/1.6 Verdana, sans-serif; letter-spacing: .1em; text-transform: uppercase; align-self: center; }
-.atlas-index-links { display: flex; flex-wrap: wrap; gap: 6px 8px; }
-.atlas-index-links a { display: inline-flex; align-items: center; gap: 9px; padding: 7px 11px; border: 1px solid var(--continent-line-soft); border-radius: 3px; font-size: 13px; text-decoration: none; background: #fffcf54d; }
-.atlas-index-links a:hover { color: var(--continent-green); background: #e9ebdf; border-color: #a8b09b; }
-.atlas-index-links span { color: var(--continent-red); font: 9px/1.5 Verdana, sans-serif; }
-.atlas-register-heading { display: flex; justify-content: space-between; gap: 16px; padding: 16px 0; border-top: 1px solid var(--continent-line); color: var(--continent-muted); font: 10px/1.6 Verdana, sans-serif; letter-spacing: .13em; text-transform: uppercase; }
-.continent-realm-section { margin-top: 32px; counter-increment: chapter; scroll-margin-top: 20px; }
-.continent-detail-page .continent-parchment { counter-reset: chapter; }
-.continent-realm-section > h2 { display: flex; align-items: center; gap: 14px; margin: 0 0 16px; color: var(--continent-green); font-size: 25px; font-weight: 500; line-height: 1.3; }
-.continent-realm-section > h2::before { content: counter(chapter, decimal-leading-zero); padding: 6px 7px; border: 1px solid var(--continent-line-soft); color: var(--continent-red); font: 10px/1 Verdana, sans-serif; }
-.continent-realm-section > h2::after { content: ''; flex: 1; height: 1px; min-width: 12px; background: var(--continent-line-soft); }
-@media (max-width: 760px) {
-  .continent-page-header { grid-template-columns: minmax(0, 1fr) 140px; min-height: 240px; gap: 20px; padding-block: 26px; }
-  .continent-hero-slot { --atlas-image-height: 166px; width: 126px; height: 178px; }
-  .atlas-introduction { font-size: 15px; }
-  .atlas-volume { height: 160px; }
-  .atlas-volume strong { font-size: 48px; }
-  .atlas-chapter-index { grid-template-columns: 1fr; gap: 10px; }
+.continent-hero-slot::before { inset: -2% -10%; }
+.atlas-volume {
+  display: grid;
+  position: relative;
+  justify-items: center;
+  align-content: center;
+  gap: 6px;
+  height: 196px;
+  color: var(--handbook-wine);
 }
-@media (max-width: 520px) {
-  .atlas-continent-nav { gap: 2px; }
-  .atlas-continent-nav a { padding: 9px 10px; font-size: 11px; }
-  .continent-page-header { grid-template-columns: minmax(0, 1fr) 94px; gap: 12px; min-height: 214px; }
-  .continent-page-header h1 { font-size: 42px; }
-  .atlas-title-block { gap: 10px; }
-  .atlas-eyebrow { font-size: 8px; letter-spacing: .1em; }
-  .atlas-introduction { font-size: 14px; }
-  .continent-hero-slot { --atlas-image-height: 132px; width: 88px; height: 146px; }
-  .atlas-volume { height: 132px; gap: 8px; }
-  .atlas-volume span { font-size: 8px; letter-spacing: .1em; }
-  .atlas-volume strong { font-size: 38px; }
-  .atlas-index-links a { padding: 8px 9px; font-size: 12px; }
-  .continent-realm-section > h2 { gap: 10px; font-size: 22px; }
+.atlas-volume span { font: var(--atlas-label); letter-spacing: .18em; text-transform: uppercase; }
+.atlas-volume strong { font: 700 64px/1 var(--handbook-display); }
+
+.atlas-chapter-index {
+  display: flex;
+  align-items: center;
+  gap: 10px 24px;
+  padding: 12px 0;
+  border-block: 1px solid var(--handbook-page-rule);
+}
+.atlas-index-label { flex-shrink: 0; }
+.atlas-index-links { display: flex; flex-wrap: wrap; gap: 6px; }
+.atlas-index-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 10px;
+  border: 1px solid var(--handbook-page-rule);
+  font-size: 13px;
+  text-decoration: none;
+  background: var(--atlas-wash);
+}
+.atlas-index-links a:hover { background: #fff7e2; border-color: var(--handbook-rim); }
+.atlas-index-links span { color: var(--handbook-wine); font-weight: 600; }
+.atlas-register-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 4px 0 16px;
+}
+.atlas-register-heading span:first-child { display: flex; align-items: center; gap: 10px; }
+.atlas-register-heading span:first-child::before {
+  content: '';
+  width: 26px;
+  height: 26px;
+  background: var(--hb-icon-book) center / contain no-repeat;
+}
+.continent-realm-section { margin-top: 26px; counter-increment: chapter; }
+.continent-detail-page .continent-parchment { counter-reset: chapter; }
+.continent-realm-section > h2 {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 0 0 14px;
+  color: var(--handbook-wine);
+  font: 700 30px/1.15 var(--handbook-display);
+  scroll-margin-top: 20px;
+  overflow-wrap: anywhere;
+}
+.continent-realm-section > h2::before {
+  content: counter(chapter, decimal-leading-zero);
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 38px;
+  height: 38px;
+  background: var(--hb-key-light);
+  color: var(--handbook-muted);
+  font: 600 15px/1 var(--handbook-text);
+}
+.continent-realm-section > h2::after { content: ''; flex: 1; border-top: 1px solid var(--handbook-page-rule); }
+@media (max-width: 1240px) {
+  .atlas-chapter-index { flex-wrap: wrap; }
+}
+@media (max-width: 960px) {
+  .atlas-continent-nav { grid-area: 2 / 2 / 3 / 4; justify-content: center; padding-top: 0; }
+  .continent-page-header { margin-top: 18px; }
+  .continent-hero-slot { --atlas-image-height: 158px; width: 154px; height: 166px; }
+  .atlas-volume { height: 166px; }
+  .atlas-volume strong { font-size: 48px; }
+  .atlas-introduction { font-size: 15px; }
+}
+@media (max-width: 680px) {
+  .continent-page-header { grid-template-columns: minmax(0, 1fr) 26%; padding: 20px; gap: 12px; }
+  .continent-hero-slot { --atlas-image-height: 132px; width: 100%; height: auto; }
+  .continent-hero-slot::before { inset: -8%; }
+  .atlas-volume { height: 120px; }
+  .atlas-volume span { letter-spacing: .04em; }
+  .atlas-volume strong { font-size: 36px; }
+  .atlas-eyebrow::before { display: none; }
+  .atlas-eyebrow, .atlas-register-heading { letter-spacing: .05em; }
+  .continent-page-header h1 { font-size: clamp(32px, 10vw, 46px); }
+  .atlas-index-links a { flex: 1 1 135px; min-height: 40px; }
+  .continent-realm-section > h2 { gap: 10px; font-size: 24px; }
+}
+@media (max-width: 480px) {
+  .atlas-continent-nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px; }
+  .atlas-continent-nav a { padding-inline: 14px; }
+  .atlas-volume { display: none; }
+  .continent-start-page .continent-page-header { grid-template-columns: minmax(0, 1fr); }
+  .atlas-register-heading span:last-child { display: none; }
+}
+@media (max-width: 360px) {
+  .continent-page-header { padding: 18px 14px; }
+  .atlas-index-links a { flex-basis: 118px; gap: 5px; padding-inline: 5px; }
 }
