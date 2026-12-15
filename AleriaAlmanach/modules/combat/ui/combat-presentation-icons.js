@@ -1,12 +1,65 @@
 import { escapeCombatHtml as escape, combatTooltipAttributes } from './combat-presentation-markup.js';
+import { getCombatTechniqueIconSource } from '../../combat-styles/combat-technique-icons.js?v=20261215-combat-icons-v1';
+import { getCombatEntryIconPresentation } from '../combat-entry-icons.js?v=20261215-combat-icons-v1';
+import { resolveCombatImageSource } from '../combat-image-sources.js';
+import { getActionWeaponPresentation } from './combat-action-taxonomy.js?v=20261015-scenarios-v2';
 
 const crestFiles = new Set(['bow', 'one-handed', 'spear', 'universal', 'two-handed', 'unarmed', 'shield', 'magic', 'axe', 'dagger', 'mace', 'paired']);
 const statFiles = Object.freeze({ attack: ['roll-d20.png', 'W20'], damage: ['attack-melee.png', 'Schaden'], defense: ['shield.png', 'RK'], hp: ['hit-points.png', 'TP'], save: ['roll-d20.png', 'SG'], effect: ['magic.webp', 'Wirkung'], counter: ['counter.webp', 'Konter'], duration: ['duration.png', 'Dauer'] });
 
-export function renderWeaponCrest(weapon = {}, { withLabel = false } = {}) {
+function crestUrl(weapon = {}) {
   const id = crestFiles.has(weapon.icon) ? weapon.icon : 'universal';
-  const url = new URL(`../../../public/assets/combat-arsenal-icons/${id}.webp`, import.meta.url).href;
-  return `<span class="combat-weapon-badge" ${combatTooltipAttributes(weapon.title || weapon.label || 'Waffenbereich')} aria-label="${escape(weapon.title || weapon.label || 'Waffenbereich')}"><img src="${escape(url)}" width="40" height="40" alt="" loading="lazy" decoding="async">${withLabel ? `<span>${escape(weapon.label)}</span>` : ''}</span>`;
+  return new URL(`../../../public/assets/combat-arsenal-icons/${id}.webp`, import.meta.url).href;
+}
+
+export function combatHandbookIcon(magic) {
+  const file = magic ? 'book-v1.webp' : 'szenenkampf-v1.svg';
+  return new URL(`../../../public/assets/archive-handbook/werkzeuge/${file}`, import.meta.url).href;
+}
+
+export function renderEquipmentIcon(item, kind = item.weaponType) {
+  const image = resolveCombatImageSource(item.image);
+  const fallback = kind === 'mount' ? '' : crestUrl(getActionWeaponPresentation({}, { kind: 'weapon' }, { ...item, weaponType: kind }));
+  if (!image && !fallback) return '';
+  return `<img src="${escape(image || fallback)}" data-combat-weapon-image data-combat-fallback="${escape(image ? fallback : '')}" alt="" decoding="async">`;
+}
+
+function choiceArtwork({ action, entry = action }, actor) {
+  if (action.kind === 'technique') {
+    const motif = getCombatTechniqueIconSource(entry);
+    return { source: resolveCombatImageSource(entry.icon) || motif, fallbackSource: motif };
+  }
+  if (['spell', 'prayer', 'song'].includes(action.kind)) {
+    return getCombatEntryIconPresentation('spell', entry, actor);
+  }
+  if (action.kind === 'ability') return getCombatEntryIconPresentation('ability', entry, actor);
+  return { source: resolveCombatImageSource(entry.image || entry.icon || action.weapon?.image) };
+}
+
+// The list, card and detail view must agree on both the image and the fallback.
+export function renderCombatChoiceIcon(choice, { actor = {}, detail = false } = {}) {
+  const { action, weaponCategory } = choice;
+  const { source, fallbackSource } = choiceArtwork(choice, actor);
+  if (!source) return detail ? '' : renderWeaponCrest(weaponCategory);
+  const fallback = fallbackSource && fallbackSource !== source ? fallbackSource : crestUrl(weaponCategory);
+  const name = action.kind === 'technique' ? 'combat-arsenal-technique-icon' : 'combat-arsenal-entry-icon';
+  return `<img class="${name}${detail ? ` ${name}-detail` : ''}" src="${escape(source)}" data-combat-fallback="${escape(fallback)}" width="40" height="40" alt="" loading="lazy" decoding="async">`;
+}
+
+export function renderWeaponCrest(weapon = {}, { withLabel = false } = {}) {
+  const label = weapon.title || weapon.label || 'Waffenbereich';
+  const fallback = combatHandbookIcon(weapon.icon === 'magic');
+  return `<span class="combat-weapon-badge" ${combatTooltipAttributes(label)} aria-label="${escape(label)}"><img src="${escape(crestUrl(weapon))}" data-combat-fallback="${escape(fallback)}" width="40" height="40" alt="" loading="lazy" decoding="async">${withLabel ? `<span>${escape(weapon.label)}</span>` : ''}</span>`;
+}
+
+// Capture on the owning view, never on document. A failed replacement is
+// removed exactly once, leaving the neighbouring label or cost glyph intact.
+export function handleCombatImageError({ target: image }) {
+  if (!image.matches?.('img[data-combat-fallback], img[data-combat-picker-image], img[data-combat-weapon-image], img.combat-stat-icon')) return;
+  const fallback = image.dataset.combatFallback;
+  if (!fallback || image.src === fallback) return image.remove();
+  image.dataset.combatFallback = '';
+  image.src = fallback;
 }
 
 export function renderCombatStatIcon(kind) {

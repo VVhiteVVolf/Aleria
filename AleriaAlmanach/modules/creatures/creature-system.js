@@ -23,7 +23,7 @@ import {
   isTechniqueCompatibleWithWeapon,
   sanitizeCharacterCombatProfile
 } from '../combat/combat-profile-model.js?v=20260928-equipment-art-v4';
-import { openCombatEntryEditor } from '../combat/ui/combat-entry-editor.js?v=20260928-equipment-art-v4';
+import { openCombatEntryEditor } from '../combat/ui/combat-entry-editor.js?v=20261215-handbuch-v2';
 import { describeCombatAttributeValue } from '../combat/combat-attribute-effects.js';
 import { getSpellManaCost } from '../combat/combat-resource-progression.js';
 import { renderCreatureRuleSummary } from './creature-rule-presentation.js';

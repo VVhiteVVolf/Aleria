@@ -1,9 +1,9 @@
-import { getActionGroups } from './combat-action-card.js?v=20261015-scenarios-v2';
-import { escapeActionHtml as escapeHtml, renderActionCosts as renderCosts, renderActionChoice, filterActionChoices } from './combat-action-choice.js?v=20261015-scenarios-v2';
-import { bindActionTable } from './combat-action-table.js?v=20261015-scenarios-v2';
+import { getActionGroups } from './combat-action-card.js?v=20261215-combat-icons-v1';
+import { escapeActionHtml as escapeHtml, renderActionCosts as renderCosts, renderActionChoice, filterActionChoices } from './combat-action-choice.js?v=20261215-combat-icons-v1';
+import { bindActionTable } from './combat-action-table.js?v=20261215-combat-icons-v1';
 import { getActionWeaponSections } from './combat-action-taxonomy.js?v=20261015-scenarios-v2';
-import { renderWeaponCrest } from './combat-presentation-icons.js?v=20261015-scenarios-v2';
-export { getActionCostPresentation } from './combat-action-choice.js?v=20261015-scenarios-v2';
+import { renderWeaponCrest, handleCombatImageError } from './combat-presentation-icons.js?v=20261215-combat-icons-v1';
+export { getActionCostPresentation } from './combat-action-choice.js?v=20261215-combat-icons-v1';
 
 export function renderActionPicker(actor = {}, selectedId = '', groups = getActionGroups(actor)) {
   const selected = [...groups.values()].flat().find(({ action }) => action.id === selectedId);
@@ -85,7 +85,13 @@ export function bindActionPicker(composer, actor = {}) {
     if (!picker.contains(event.target)) picker.open = false;
   });
   picker.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && picker.open) { event.preventDefault(); close(); return; }
+    if (event.key === 'Escape' && picker.open) {
+      // The first Escape belongs to the list, not the underlying contribution dialog.
+      event.preventDefault();
+      event.stopPropagation();
+      close();
+      return;
+    }
     if (['ArrowDown', 'ArrowUp', 'Home', 'End'].includes(event.key) && (event.target !== search || event.key.startsWith('Arrow'))) {
       event.preventDefault();
       picker.open = true;
@@ -102,7 +108,5 @@ export function bindActionPicker(composer, actor = {}) {
     const opensOverview = event.relatedTarget?.matches?.('[data-action="open-action-table"]');
     if (event.relatedTarget && !picker.contains(event.relatedTarget) && !opensOverview) picker.open = false;
   });
-  picker.addEventListener('error', event => {
-    if (event.target.matches?.('[data-combat-picker-image]')) event.target.remove();
-  }, true);
+  picker.addEventListener('error', handleCombatImageError, true);
 }

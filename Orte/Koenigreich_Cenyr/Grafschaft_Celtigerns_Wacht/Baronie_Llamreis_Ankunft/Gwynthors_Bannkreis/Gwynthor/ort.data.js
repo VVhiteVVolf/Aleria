@@ -8,6 +8,7 @@
   const noticeBoardHref = `/Anzeigetafeln/tafel.html?tafel=${encodeURIComponent(noticeBoardId)}&ui=single-board-20260902b`;
   const mapAssetRoot = "/Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/Kartenbilder";
   const houseRoot = "/Stammbäume/assets/images/houses/Llamreis Ankunft";
+  const branwyddEmblem = `${houseRoot}/haus-branwydd.png`;
   const commonerRoot = `${houseRoot}/Bürgerliche/Gwynthor`;
   const neutralCrest = "/Stammbäume/assets/images/placeholders/neutral-crest.png";
   const establishmentAssetRoot = "/Orte/Koenigreich_Cenyr/Grafschaft_Celtigerns_Wacht/Baronie_Llamreis_Ankunft/Gwynthors_Bannkreis/Gwynthor/assets/etablissements";
@@ -304,6 +305,7 @@
         title: "Bürgerliche Häuser",
         items: Object.freeze([
           commonerHouse("gwyllach", "Gwyllach"),
+          house("haus-branwydd", "Haus Brânwydd", "Bürgerliches Haus", "Gwynthor", "Haus Draig", branwyddEmblem),
           commonerHouse("draenmelyn", "Draenmelyn"),
           commonerHouse("pendrwn", "Pendrwn"),
           commonerHouse("swyll", "Swyll"),
@@ -341,6 +343,11 @@
     ]),
 
     merchants: Object.freeze([
+      Object.freeze({ id: "branwydd-barbierstube", name: "Zum langen Kamm", category: "handwerk",
+        image: "/AleriaAlmanach/assets/barbierstube-branwydd/ladenschild-v1.webp", symbolAlt: "Ladenschild der Barbierstube Zum langen Kamm",
+        trade: "Rasur · Bartpflege · Hausbesuche", owner: "Haus Brânwydd",
+        influence: "Markt und Fuhrhöfe von Gwynthor",
+        description: "In der Barbierstube der Brânwydd am Markt von Gwynthor reichen Ioraths Leute warme Tücher mit einem Hauch Rosenwasser, wie es ihr Ahnherr Artemir aus Ishtaran kannte. Cynogs Familie bedient die Fuhrhöfe. Für einen Hausbesuch wendet man sich an Merfyns Zweig." }),
       Object.freeze({ id: "coeddu-schmiede", name: "Coeddu-Auftragsschmiede", category: "handwerk",
         image: `${commonerRoot}/Coeddu.png`, symbolAlt: "Wappen der Coeddu",
         trade: "Schwerter · maßgefertigte Plattenharnische", owner: "Maelyrs Haushalt · Haus Coeddu",

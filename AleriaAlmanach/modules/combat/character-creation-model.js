@@ -29,7 +29,7 @@ export const CHARACTER_CREATION_STEPS = Object.freeze([
   { id: 'attributes', label: 'Attribute' },
   { id: 'skills', label: 'Fertigkeiten' },
   { id: 'equipment', label: 'Kampfausbildung' },
-  { id: 'development', label: 'Attacken & Traits' },
+  { id: 'development', label: 'Punktekauf' },
   { id: 'resources', label: 'Werte & Vorräte' },
   { id: 'review', label: 'Prüfen & übernehmen' }
 ]);
@@ -394,7 +394,8 @@ export function previewCharacterCreationDraft(profileValue = {}, draft = {}, opt
   if ((draft.skippedSteps || []).includes('development')) {
     const unchanged = createCharacterLevelUpPlan(baseProfile);
     Object.assign(plan, { targetLevel: baseProfile.progression.level + baseProfile.progression.specialLevels,
-      purchaseIds: [], traitIds: unchanged.traitIds, development: unchanged.development, attributeIncreases: {} });
+      purchaseIds: [], spellIds: [], abilityIds: [], skillRanks: {},
+      traitIds: unchanged.traitIds, development: unchanged.development, attributeIncreases: {} });
   }
   if ((draft.skippedSteps || []).includes('resources')) plan.resourceIncreases = {};
   const development = previewCharacterLevelUp(baseProfile, plan);

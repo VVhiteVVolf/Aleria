@@ -1,0 +1,248 @@
+/* One page per passage. Layout tracks the writing column rather than the
+   viewport so moving the preview divider cannot cover a label. */
+#edit-comment-overlay .edit-comment-text-panel { container-type: inline-size; min-width: 0; }
+
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-card {
+  min-width: 0;
+  max-width: 100%;
+  padding: clamp(8px, 1.5cqi, 16px);
+  border: 5px solid var(--section-line);
+  border-image: var(--hb-frame);
+  border-image-width: 16px;
+  border-radius: 0;
+  background: var(--hb-sheet, #fbf3dd);
+  box-shadow: 0 2px 6px #6d481419;
+  color: var(--section-ink);
+}
+
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px 12px;
+  margin-bottom: 10px;
+}
+
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-title {
+  flex: 1 1 auto;
+  min-width: 0;
+  color: var(--section-ink);
+  font: 700 19px/1.1 var(--handbook-display, Georgia, serif);
+  font-variant-caps: small-caps;
+  text-transform: none;
+  letter-spacing: .03em;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-head .comment-segment-remove {
+  width: 34px;
+  height: 34px;
+  padding: 0;
+}
+
+:is(#comment-form-overlay, #edit-comment-overlay) :is(.comment-segment-duration, .comment-segment-image-set-label, .comment-segment-side span, .comment-segment-language-field, .comment-foreign-voice-name) {
+  color: var(--section-ink);
+  font: 600 13px/1.25 var(--section-text);
+  letter-spacing: normal;
+  text-transform: none;
+  min-width: 0;
+}
+
+:is(#comment-form-overlay, #edit-comment-overlay) :is(.comment-segment-duration, .comment-segment-image-set-label) {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin: 0;
+}
+
+:is(#comment-form-overlay, #edit-comment-overlay) :is(.comment-segment-duration input, .comment-foreign-voice-name input, .comment-segment-language-field select) {
+  color: var(--section-ink);
+  background: #fffaf0;
+  border: 1px solid var(--section-line);
+  border-radius: 2px;
+  min-height: 34px;
+  min-width: 0;
+  max-width: 100%;
+  padding: 4px 6px;
+  font: 14px/1.3 var(--section-text);
+}
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-duration input { width: 76px; }
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-language-settings { flex-wrap: wrap; }
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-language-field { max-width: 100%; }
+
+:is(#comment-form-overlay, #edit-comment-overlay) :is(.comment-segment-types, .comment-segment-actions) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 137px), 1fr));
+  min-width: 0;
+  gap: 5px;
+}
+
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-types {
+  order: 1;
+  flex: 1 0 100%;
+  padding-top: 9px;
+  border-top: 1px solid var(--section-line);
+}
+
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-actions {
+  margin-block: 8px;
+  padding-block: 10px;
+  border-block: 1px solid var(--section-line);
+}
+
+:is(#comment-form-overlay, #edit-comment-overlay) :is(.comment-segment-types, .comment-segment-actions) button[data-kind] {
+  width: 100%;
+  padding: 4px 6px;
+  min-height: 39px;
+  text-align: left;
+  justify-content: flex-start;
+}
+
+:is(#comment-form-overlay, #edit-comment-overlay) :is(.comment-segment-types, .comment-segment-actions) button[data-kind] span {
+  min-width: 0;
+  white-space: normal;
+  hyphens: auto;
+  overflow-wrap: anywhere;
+}
+
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-type-icon { width: 23px; height: 23px; filter: none; }
+
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-side,
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-image-set-picker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 8px 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-image-set-option small {
+  color: var(--section-ink);
+  font-size: 12px;
+  background: #6a410e14;
+}
+
+:is(#comment-form-overlay, #edit-comment-overlay) :is(.comment-segment-avatar-row, .comment-foreign-voice-avatars) {
+  width: 100%;
+  min-width: 0;
+  gap: 6px;
+  padding: 6px;
+  border: 1px solid #b79b6d80;
+  border-radius: 2px;
+  background: #8555180b;
+}
+
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-avatar-row {
+  display: grid;
+  max-height: 18rem;
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-foreign-voice-avatars {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 86px), 1fr));
+}
+
+:is(#comment-form-overlay, #edit-comment-overlay) :is(.comment-segment-avatar-row, .comment-foreign-voice-avatars) .comment-segment-avatar {
+  width: 100%;
+  padding: 5px 3px 7px;
+  gap: 4px;
+}
+
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-avatar img {
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+}
+
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-avatar span:not(.comment-segment-avatar-initial) {
+  color: var(--section-ink);
+  font: 600 12px/1.25 var(--section-text);
+  letter-spacing: normal;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-foreign-voice-avatar.active:not(:focus-visible) { outline: none; }
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-note { font: italic 14px/1.45 var(--section-text); color: var(--section-ink); }
+
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-format-toolbar {
+  flex-wrap: wrap;
+  overflow: visible;
+  margin: 10px 0 0;
+  padding: 6px;
+  gap: 4px;
+  border: 1px solid var(--section-line);
+  border-bottom: 0;
+  background: #81551610;
+}
+
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-format-toolbar .fmt-btn { min-width: 32px; padding-inline: 7px; }
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-format-toolbar .fmt-bold { font-weight: 700; }
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-format-toolbar .fmt-italic { font-style: italic; }
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-format-toolbar .fmt-color-row { max-width: 100%; flex-wrap: wrap; }
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-format-toolbar .fmt-color-swatch { width: 20px; height: 20px; }
+
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-textarea {
+  display: block;
+  width: 100%;
+  min-height: 9rem;
+  padding: 12px;
+  color: var(--section-ink);
+  background: #fffcf4;
+  border: 1px solid var(--section-line);
+  border-radius: 0 0 3px 3px;
+  font: 15px/1.6 var(--section-text);
+}
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-textarea::placeholder { color: #665439; opacity: 1; }
+
+:is(#comment-form-overlay, #edit-comment-overlay) :is(.comment-segment-textarea, .comment-segment-format-toolbar button, .comment-segment-language-field select, .comment-foreign-voice-name input):focus-visible {
+  outline: 2px solid #783e19;
+  outline-offset: 1px;
+}
+
+#comment-form-overlay :is(#cf-draft-note, #cf-counter),
+#edit-comment-overlay #ec-counter {
+  font: 13px/1.4 var(--section-text);
+  letter-spacing: normal;
+  text-transform: none;
+  color: var(--section-ink);
+}
+#comment-form-overlay #cf-counter.limit,
+#edit-comment-overlay #ec-counter.limit { color: #862615; }
+
+@container (max-width: 580px) {
+  :is(#comment-form-overlay, #edit-comment-overlay) :is(.comment-segment-types, .comment-segment-actions) {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 94px), 1fr));
+  }
+  :is(#comment-form-overlay, #edit-comment-overlay) :is(.comment-segment-types, .comment-segment-actions) button[data-kind] {
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    font-size: 12px;
+    min-height: 50px;
+    padding: 4px 2px;
+    gap: 3px;
+  }
+  :is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-format-toolbar .fmt-separator { display: none; }
+  :is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-format-toolbar .fmt-color-row { order: 1; }
+  :is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-head { gap: 6px; }
+  :is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-title { font-size: 17px; }
+  :is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-add { position: relative; }
+  :is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-plus {
+    position: absolute;
+    inset: 3px auto auto 7px;
+    font-size: 16px;
+    color: #794616;
+  }
+}
+
+@container (max-width: 355px) {
+  :is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-head.has-remove .comment-segment-duration {
+    order: 1;
+    flex-basis: 100%;
+  }
+}

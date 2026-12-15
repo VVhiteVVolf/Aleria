@@ -1,0 +1,600 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE landscape illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 8 columns × 6 rows = 48 emblems. Canvas aspect ratio 8:6. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 74% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. Vibrations and song. Turquoise jade, teal blue, lapis, coral, gold accents.\nRow 1 left to right: throat oil flask; ear and spark; two singing profiles; rainbow bridge; waves over water; herald horn; three singers; voice over city.\nRow 2 left to right: drop ripples; echoing bricks; wood board; shadow foot; singing fish; spiral sea shell; blindfold; sound labyrinth.\nRow 3 left to right: felt boot; ajar door; hand on mouth; singing jar; silent island; velvet curtain; silenced bell; crescent clock.\nRow 4 left to right: lyric scroll; rowing oars; conductor wand; beaten drum; two facing birds; silver flute; dancing shoes; sunlike lyre.\nRow 5 left to right: crystal note; vibrating tooth; broken string; cracked bowl; cracked circle; burst harp; bronze ingot; mountain with waves.\nRow 6 left to right: whispering pebble; two-tone coin; open songbook; ringing brass bell; wax seal with ear; amber wind chimes; concert hall; infinite ribbon melody.\nCheck exact 8 columns in EACH of the 6 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberzeichen-20261215/originals/toene-v1.png",
+    "sha256": "d366e7ac9484eb8e3c4cb5833c9543d8a1950a001678f8dd9d3a95970a7d8ad1",
+    "width": 1448,
+    "height": 1086
+  },
+  "cols": 8,
+  "rows": 6,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "to01",
+      "motif": "throat oil flask",
+      "file": "Magie/assets/zauberzeichen/toene/to01-v1.webp",
+      "crop": [
+        16,
+        15,
+        168,
+        169
+      ],
+      "sha256": "19dbe124e14fc8cb89d1718b3fec39d214bfefb53d3535648b9c808cd2262510"
+    },
+    {
+      "id": "to02",
+      "motif": "ear and spark",
+      "file": "Magie/assets/zauberzeichen/toene/to02-v1.webp",
+      "crop": [
+        196,
+        15,
+        166,
+        169
+      ],
+      "sha256": "6119a9869a2c3b045d82a79740efc447d3edbc91912191a734dd1075a1a86f04"
+    },
+    {
+      "id": "to03",
+      "motif": "two singing profiles",
+      "file": "Magie/assets/zauberzeichen/toene/to03-v1.webp",
+      "crop": [
+        372,
+        15,
+        169,
+        169
+      ],
+      "sha256": "b87851b5737ed90ea83eee5fd68c119f08333e807fe2cd6d62fdcd9735a39547"
+    },
+    {
+      "id": "to04",
+      "motif": "rainbow bridge",
+      "file": "Magie/assets/zauberzeichen/toene/to04-v1.webp",
+      "crop": [
+        550,
+        15,
+        169,
+        169
+      ],
+      "sha256": "a587f78bff6334ed8ee11853cceace9314f86300e4b1372dc5f9cd0646f04dfd"
+    },
+    {
+      "id": "to05",
+      "motif": "waves over water",
+      "file": "Magie/assets/zauberzeichen/toene/to05-v1.webp",
+      "crop": [
+        728,
+        15,
+        171,
+        169
+      ],
+      "sha256": "700b81169064aaaad62b787530dc43b4ef1676e2630c8b9cd941c077a937f6c0"
+    },
+    {
+      "id": "to06",
+      "motif": "herald horn",
+      "file": "Magie/assets/zauberzeichen/toene/to06-v1.webp",
+      "crop": [
+        908,
+        15,
+        170,
+        169
+      ],
+      "sha256": "c72a4a39bb33a1b5d4e150104459975df3f485a6ca6cf0593ca2532ff65156ff"
+    },
+    {
+      "id": "to07",
+      "motif": "three singers",
+      "file": "Magie/assets/zauberzeichen/toene/to07-v1.webp",
+      "crop": [
+        1086,
+        16,
+        170,
+        168
+      ],
+      "sha256": "3b219b868996c07b5a379e8cbe8978cf21757e73c4958765b3e396744ae75e0e"
+    },
+    {
+      "id": "to08",
+      "motif": "voice over city",
+      "file": "Magie/assets/zauberzeichen/toene/to08-v1.webp",
+      "crop": [
+        1266,
+        16,
+        169,
+        168
+      ],
+      "sha256": "2a0dd9d36ce2b69e973560f23b3b2357d03d1200add3775f395983dbc2703a44"
+    },
+    {
+      "id": "to09",
+      "motif": "drop ripples",
+      "file": "Magie/assets/zauberzeichen/toene/to09-v1.webp",
+      "crop": [
+        16,
+        194,
+        167,
+        169
+      ],
+      "sha256": "3295627d7709e9fbc35d86c2f82a89c503086063a29a85151c59d3b601d547e0"
+    },
+    {
+      "id": "to10",
+      "motif": "echoing bricks",
+      "file": "Magie/assets/zauberzeichen/toene/to10-v1.webp",
+      "crop": [
+        195,
+        194,
+        167,
+        168
+      ],
+      "sha256": "3b7fc7b88c465979a8729246897626aaf13e0efd29069e436fcd256524c328d3"
+    },
+    {
+      "id": "to11",
+      "motif": "wood board",
+      "file": "Magie/assets/zauberzeichen/toene/to11-v1.webp",
+      "crop": [
+        373,
+        194,
+        169,
+        169
+      ],
+      "sha256": "157c7b99ea947b80b290520d42b4fae4972a8d3d9d1c1a28c1fa2a1e3692beef"
+    },
+    {
+      "id": "to12",
+      "motif": "shadow foot",
+      "file": "Magie/assets/zauberzeichen/toene/to12-v1.webp",
+      "crop": [
+        551,
+        194,
+        168,
+        169
+      ],
+      "sha256": "8bbfb0c24f058e81e3f009b0eeeebe54c7688817bd8bc802caeba60375f4da09"
+    },
+    {
+      "id": "to13",
+      "motif": "singing fish",
+      "file": "Magie/assets/zauberzeichen/toene/to13-v1.webp",
+      "crop": [
+        728,
+        194,
+        171,
+        169
+      ],
+      "sha256": "253ee0fda08dd0a6297a865f8dfd325b59c9deac4e79b507f15269f1381d2211"
+    },
+    {
+      "id": "to14",
+      "motif": "spiral sea shell",
+      "file": "Magie/assets/zauberzeichen/toene/to14-v1.webp",
+      "crop": [
+        908,
+        194,
+        169,
+        169
+      ],
+      "sha256": "4961361a2d404d7153f2b15bef25fae4563c8e245688c0fc88eda4b862c4e136"
+    },
+    {
+      "id": "to15",
+      "motif": "blindfold",
+      "file": "Magie/assets/zauberzeichen/toene/to15-v1.webp",
+      "crop": [
+        1086,
+        195,
+        170,
+        168
+      ],
+      "sha256": "2182e9a4acad96fc115ee82c9803cd313c5eb792857edb2f43b06a5947f76401"
+    },
+    {
+      "id": "to16",
+      "motif": "sound labyrinth",
+      "file": "Magie/assets/zauberzeichen/toene/to16-v1.webp",
+      "crop": [
+        1265,
+        195,
+        171,
+        168
+      ],
+      "sha256": "49e7bd2b65f83e075934bd9b6a0bfbef0d0a3e3340f6c4e9f24724d4b5652fea"
+    },
+    {
+      "id": "to17",
+      "motif": "felt boot",
+      "file": "Magie/assets/zauberzeichen/toene/to17-v1.webp",
+      "crop": [
+        17,
+        374,
+        167,
+        169
+      ],
+      "sha256": "240c44b136779cf9b980fd349a08aea5d0d5f8a84a84282602e6a0b9f5bea548"
+    },
+    {
+      "id": "to18",
+      "motif": "ajar door",
+      "file": "Magie/assets/zauberzeichen/toene/to18-v1.webp",
+      "crop": [
+        195,
+        374,
+        167,
+        169
+      ],
+      "sha256": "09d42b2bbd8f0e18bc64c8aebb6c7bf59f234f1f4543da61a0b84e5e3986e050"
+    },
+    {
+      "id": "to19",
+      "motif": "hand on mouth",
+      "file": "Magie/assets/zauberzeichen/toene/to19-v1.webp",
+      "crop": [
+        373,
+        374,
+        169,
+        169
+      ],
+      "sha256": "725d0caec06d740163e1469b424a167b1287b5f67f3c238d534acbff68802c7a"
+    },
+    {
+      "id": "to20",
+      "motif": "singing jar",
+      "file": "Magie/assets/zauberzeichen/toene/to20-v1.webp",
+      "crop": [
+        550,
+        374,
+        170,
+        169
+      ],
+      "sha256": "6cc1f0b51d942b94d3e0e27925ab6f67ec9f9cc3e00ab4d5f6ef4701b9b2937e"
+    },
+    {
+      "id": "to21",
+      "motif": "silent island",
+      "file": "Magie/assets/zauberzeichen/toene/to21-v1.webp",
+      "crop": [
+        729,
+        374,
+        170,
+        169
+      ],
+      "sha256": "5d95e0b61866033fd1682eb3c949403d8d4ca4c23ae98ce0b1b259362744ee35"
+    },
+    {
+      "id": "to22",
+      "motif": "velvet curtain",
+      "file": "Magie/assets/zauberzeichen/toene/to22-v1.webp",
+      "crop": [
+        908,
+        374,
+        169,
+        169
+      ],
+      "sha256": "d730c6699c94fb21e252b495b457f79c81867e406091600cf4f7044ada407ec2"
+    },
+    {
+      "id": "to23",
+      "motif": "silenced bell",
+      "file": "Magie/assets/zauberzeichen/toene/to23-v1.webp",
+      "crop": [
+        1086,
+        374,
+        170,
+        169
+      ],
+      "sha256": "4d9ead9f63b525ea9b7f383be110ccc2caea3e81e15ba16c1e0eef11f38427d8"
+    },
+    {
+      "id": "to24",
+      "motif": "crescent clock",
+      "file": "Magie/assets/zauberzeichen/toene/to24-v1.webp",
+      "crop": [
+        1266,
+        374,
+        170,
+        169
+      ],
+      "sha256": "9eef75643521a0307233d84a33762dc4d00f178855213930a24c8011b58b8f81"
+    },
+    {
+      "id": "to25",
+      "motif": "lyric scroll",
+      "file": "Magie/assets/zauberzeichen/toene/to25-v1.webp",
+      "crop": [
+        16,
+        553,
+        168,
+        170
+      ],
+      "sha256": "5fd18f14217ffe0b75a70a809c477b2950c1dcea7b33b056d9180a8619027566"
+    },
+    {
+      "id": "to26",
+      "motif": "rowing oars",
+      "file": "Magie/assets/zauberzeichen/toene/to26-v1.webp",
+      "crop": [
+        195,
+        553,
+        167,
+        170
+      ],
+      "sha256": "73c8b29bc5f44633af7b88f72dfa35ec6f8830a8c2807bd2d096fa0b9f67a6ef"
+    },
+    {
+      "id": "to27",
+      "motif": "conductor wand",
+      "file": "Magie/assets/zauberzeichen/toene/to27-v1.webp",
+      "crop": [
+        373,
+        553,
+        169,
+        170
+      ],
+      "sha256": "f6194c1707eaddab9b29ec5e679bb4268e301dfdddd307f101b89bbc42b2b031"
+    },
+    {
+      "id": "to28",
+      "motif": "beaten drum",
+      "file": "Magie/assets/zauberzeichen/toene/to28-v1.webp",
+      "crop": [
+        551,
+        553,
+        169,
+        170
+      ],
+      "sha256": "6d3f1589c47888df3921d8063aa1768fed34cd6c86bcf955fdbfda01ce8929fd"
+    },
+    {
+      "id": "to29",
+      "motif": "two facing birds",
+      "file": "Magie/assets/zauberzeichen/toene/to29-v1.webp",
+      "crop": [
+        728,
+        553,
+        172,
+        170
+      ],
+      "sha256": "ba20398aafab3d10ad017abbb223af94b89982373d4c777a3eb8394b811e35c4"
+    },
+    {
+      "id": "to30",
+      "motif": "silver flute",
+      "file": "Magie/assets/zauberzeichen/toene/to30-v1.webp",
+      "crop": [
+        908,
+        553,
+        170,
+        170
+      ],
+      "sha256": "a5d5d1e409ddcfc85d19428f837af27e943100f03f1485f1fbb4b95938cc5877"
+    },
+    {
+      "id": "to31",
+      "motif": "dancing shoes",
+      "file": "Magie/assets/zauberzeichen/toene/to31-v1.webp",
+      "crop": [
+        1088,
+        553,
+        169,
+        171
+      ],
+      "sha256": "7d37d74e92fd38aebf6da10035f22cfbae56ef9b2dea7ac1c3cbf3f039c37971"
+    },
+    {
+      "id": "to32",
+      "motif": "sunlike lyre",
+      "file": "Magie/assets/zauberzeichen/toene/to32-v1.webp",
+      "crop": [
+        1266,
+        553,
+        171,
+        171
+      ],
+      "sha256": "59a6748ba78fd9c9da6d17d958af7bacbc2056c3eaaf53118783866a5004bf4c"
+    },
+    {
+      "id": "to33",
+      "motif": "crystal note",
+      "file": "Magie/assets/zauberzeichen/toene/to33-v1.webp",
+      "crop": [
+        16,
+        732,
+        168,
+        169
+      ],
+      "sha256": "11fe2ff092d0ca9a1e346d1e4dfb693a4eb7e7b18bf82165c8a970e809fbd203"
+    },
+    {
+      "id": "to34",
+      "motif": "vibrating tooth",
+      "file": "Magie/assets/zauberzeichen/toene/to34-v1.webp",
+      "crop": [
+        195,
+        732,
+        167,
+        169
+      ],
+      "sha256": "126e7d56357071786b8cef08d700052713a9a3c1ed9e50fcba705fbd1c4890cf"
+    },
+    {
+      "id": "to35",
+      "motif": "broken string",
+      "file": "Magie/assets/zauberzeichen/toene/to35-v1.webp",
+      "crop": [
+        373,
+        734,
+        169,
+        167
+      ],
+      "sha256": "c7ab8fdde6d525dc24a073569afbc56ac5d8047a8341b5706a6285c18b514b09"
+    },
+    {
+      "id": "to36",
+      "motif": "cracked bowl",
+      "file": "Magie/assets/zauberzeichen/toene/to36-v1.webp",
+      "crop": [
+        551,
+        733,
+        170,
+        168
+      ],
+      "sha256": "fff1924feb7fd90203b92ce3fa5d29889d005c726be5cda630180d3087aab58b"
+    },
+    {
+      "id": "to37",
+      "motif": "cracked circle",
+      "file": "Magie/assets/zauberzeichen/toene/to37-v1.webp",
+      "crop": [
+        729,
+        733,
+        171,
+        168
+      ],
+      "sha256": "12818d414795a6324e3a152628a155bcfb69e144e3a3989e3277ba711cc8d44d"
+    },
+    {
+      "id": "to38",
+      "motif": "burst harp",
+      "file": "Magie/assets/zauberzeichen/toene/to38-v1.webp",
+      "crop": [
+        908,
+        732,
+        170,
+        169
+      ],
+      "sha256": "b0adb6c558e63e7aa0fbd19aac2b6d6d327c19ae06afb88ebb895edffa53bfbc"
+    },
+    {
+      "id": "to39",
+      "motif": "bronze ingot",
+      "file": "Magie/assets/zauberzeichen/toene/to39-v1.webp",
+      "crop": [
+        1087,
+        733,
+        169,
+        168
+      ],
+      "sha256": "affdbe3a53cd489ce549d34bc57cd731336f7867b124594a578f6f37201a4a25"
+    },
+    {
+      "id": "to40",
+      "motif": "mountain with waves",
+      "file": "Magie/assets/zauberzeichen/toene/to40-v1.webp",
+      "crop": [
+        1266,
+        733,
+        170,
+        168
+      ],
+      "sha256": "77cde3a3bd936e7d2c5a7ed0315d52083b5498f6c5dd3d10f21a325fa850f4c8"
+    },
+    {
+      "id": "to41",
+      "motif": "whispering pebble",
+      "file": "Magie/assets/zauberzeichen/toene/to41-v1.webp",
+      "crop": [
+        17,
+        908,
+        167,
+        167
+      ],
+      "sha256": "91e8c96efe67a6132fa28fe03542d66b654cc71e25d13cb101236c5302e689cb"
+    },
+    {
+      "id": "to42",
+      "motif": "two-tone coin",
+      "file": "Magie/assets/zauberzeichen/toene/to42-v1.webp",
+      "crop": [
+        196,
+        908,
+        166,
+        167
+      ],
+      "sha256": "b2539223f0ba103ccd78dec5542e7c7b7a776307d256c134c2adb183211e7694"
+    },
+    {
+      "id": "to43",
+      "motif": "open songbook",
+      "file": "Magie/assets/zauberzeichen/toene/to43-v1.webp",
+      "crop": [
+        374,
+        909,
+        169,
+        167
+      ],
+      "sha256": "9e34bead43134ac81bb377a2a0257c5e5b42ba3ce1a8c2051ef8cfb975bd10f8"
+    },
+    {
+      "id": "to44",
+      "motif": "ringing brass bell",
+      "file": "Magie/assets/zauberzeichen/toene/to44-v1.webp",
+      "crop": [
+        551,
+        908,
+        169,
+        168
+      ],
+      "sha256": "004abdc10b63eb31d13a7caa75b40fff18a37ab19b6a2d9b710a4cc1e87cee93"
+    },
+    {
+      "id": "to45",
+      "motif": "wax seal with ear",
+      "file": "Magie/assets/zauberzeichen/toene/to45-v1.webp",
+      "crop": [
+        728,
+        908,
+        171,
+        168
+      ],
+      "sha256": "0e736b7d5d27845484a0380eb340a3ce70d802eecac7a8fdf2b9be9763629921"
+    },
+    {
+      "id": "to46",
+      "motif": "amber wind chimes",
+      "file": "Magie/assets/zauberzeichen/toene/to46-v1.webp",
+      "crop": [
+        908,
+        908,
+        170,
+        168
+      ],
+      "sha256": "232d3ae2b0f3f22d93624527b949072c22035a55e9752b4f00c7b2626f798c24"
+    },
+    {
+      "id": "to47",
+      "motif": "concert hall",
+      "file": "Magie/assets/zauberzeichen/toene/to47-v1.webp",
+      "crop": [
+        1087,
+        908,
+        170,
+        168
+      ],
+      "sha256": "7574b8bb9004800a0a03ad8d89509d87ab7207f9ac0a77d457902ac5feec6e86"
+    },
+    {
+      "id": "to48",
+      "motif": "infinite ribbon melody",
+      "file": "Magie/assets/zauberzeichen/toene/to48-v1.webp",
+      "crop": [
+        1267,
+        908,
+        169,
+        169
+      ],
+      "sha256": "d99ddfdee54a3b1ae0265e23ab136fda4c3c9534c02f06e20f5a2fc700e39276"
+    }
+  ]
+}

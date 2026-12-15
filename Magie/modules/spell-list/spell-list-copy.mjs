@@ -1,3 +1,5 @@
+import { listSpellCatalogSchools } from '../../../AleriaAlmanach/modules/spell-catalog/spell-catalog-schools.js';
+import { escapeSpellText as escape } from './spell-list-markup.mjs';
 import { getSpellManaCost } from '../../../AleriaAlmanach/modules/combat/combat-resource-progression.js';
 
 const restitution = {
@@ -34,4 +36,36 @@ const elemente = {
   ], pending: []
 };
 
-export function getSpellListCopy(catalog) { return catalog === 'restitution' ? restitution : elemente; }
+const volumes = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI'];
+const mottos = {
+  verwandlung: 'FORMA · PONDUS · MUTATIO',
+  entzauberung: 'NEXUS · VINCULUM · SOLUTIO',
+  beschwoerung: 'VOX · LIMEN · REDITUS',
+  illusion: 'IMAGO · VELUM · UMBRA',
+  verzauberung: 'GEMMA · SIGILLUM · OPUS',
+  'schwarze-magie': 'CINIS · CRUOR · DEBITUM',
+  toene: 'VOX · SONUS · SILENTIUM',
+  erkenntnis: 'OCULUS · VESTIGIUM · SIGNUM',
+  bezauberung: 'COR · ANIMUS · VOLUNTAS'
+};
+
+export function getSpellListCopy(catalog) {
+  if (catalog === 'elemente') return elemente;
+  if (catalog === 'restitution') return restitution;
+  const schools = listSpellCatalogSchools();
+  const index = schools.findIndex(entry => entry.id === catalog);
+  const school = schools[index];
+  if (!school || !mottos[catalog]) throw new Error(`Kein Band für ${catalog}`);
+  return {
+    volume: volumes[index], sigil: mottos[catalog],
+    subtitle: escape(school.subtitle), intro: escape(school.introduction),
+    countLabel: 'Fachgebiete', count: school.sections.length, navigation: 'Fachgebiete',
+    register: 'Die Zahl am Rand nennt die Sprüche eines Fachgebiets. Öffne einen Eintrag, um Grenzen und höhere Formen nachzulesen.',
+    noticeTitle: 'Eine Regel der Schule', notice: escape(school.guidance),
+    conventions: [
+      '<b>Die höhere Form.</b> Wähle den Wirkungsgrad vor dem Wirken. Es gelten die Kosten dieser Zeile. Wo die höhere Form nur eine Angabe ändert, bleiben die übrigen Grenzen des Grundzaubers bestehen.',
+      '<b>Die Spielleitung.</b> Prüft gemeinsam das Ziel, die Voraussetzungen und den Auslöser einer Reaktion. Bei einer geführten Wirkung entscheidet die Spielleitung über die beschriebene Veränderung. Eine Schilderung allein bucht keinen zusätzlichen Schaden.',
+      '<b>Dauer und Bindung.</b> Bei einem Ritual gilt die angegebene Vorbereitungszeit. Haltet Beginn und Ende einer anhaltenden Wirkung im Beitrag fest. Bricht die Konzentration, endet die daran gebundene Wirkung.'
+    ], pending: []
+  };
+}

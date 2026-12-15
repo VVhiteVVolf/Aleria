@@ -5,7 +5,7 @@ import { renderEncounterSummary, escapeEncounterMarkup as escapeMarkup } from '.
 import { renderEncounterActions } from './combat-encounter-panel.js?v=20260928-equipment-art-v4';
 import { renderCombatEncounterStartApplications } from './combat-encounter-start-ui.js';
 
-export const COMBAT_ENCOUNTER_ICON_URL = '../IconOrdner/Buttom Icons/Kampfstarter.png';
+export const COMBAT_ENCOUNTER_ICON_URL = './public/assets/archive-handbook/werkzeuge/szenenkampf-v1.svg';
 
 const options = labels => Object.entries(labels).map(([value, label]) => `<option value="${value}">${label}</option>`).join('');
 

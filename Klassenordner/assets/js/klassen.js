@@ -139,12 +139,17 @@ function initializeClassPage(root) {
   window.addEventListener('hashchange', readLocation);
   window.addEventListener('popstate', readLocation);
 
-  root.addEventListener('error', event => {
-    const image = event.target;
+  function showClassFallback(image) {
     if (image.tagName !== 'IMG' || image.dataset.fallback) return;
     image.dataset.fallback = 'true';
     image.src = '../IconOrdner/ReiterIcons/Klassen.png';
-  }, true);
+  }
+
+  root.addEventListener('error', event => showClassFallback(event.target), true);
+  // Bilder im statischen Register können vor der Modulinitialisierung fehlschlagen.
+  root.querySelectorAll('img').forEach(image => {
+    if (image.complete && !image.naturalWidth) showClassFallback(image);
+  });
 
   appendClassLore(catalog.groups);
   readLocation();

@@ -1,0 +1,600 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE landscape illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 8 columns × 6 rows = 48 emblems. Canvas aspect ratio 8:6. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 74% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. Unbinding. Deep cobalt, silver, gold, contrasting crimson accents.\nRow 1 left to right: hand tugging blue hem; loose thread; needle with spark; finger with missing ring; two yarns; untying knot; shattered seal; empty loop.\nRow 2 left to right: vanishing dot; raised palm; broken musical note; undoing arrow; vanishing syllable from lips; split line; broken ring; shutting book.\nRow 3 left to right: extinguished lamp; step through mirror; cast off skin; head breaking chains; floating weight; sundial; empty bowl; unwoven swirl.\nRow 4 left to right: ash palm; muted thorn; cut shadow; cracked bell; melting wax; broken manacle; blank scroll; hook dissolving.\nRow 5 left to right: fading blue rune; cold jewel; eye above threshold; released crystal; sleeping scroll; locked vessel; backwards etching; crown in shards.\nRow 6 left to right: broken stroke; dotted salt trail; dark lens; foot outside ring; bound telescope; fading spirit; closed portal; quiet horizon.\nCheck exact 8 columns in EACH of the 6 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberzeichen-20261215/originals/entzauberung-v1.png",
+    "sha256": "77ca411fedb3964a664eb27170ab440900eb763a02fca5eb605eeaec27f78947",
+    "width": 1448,
+    "height": 1086
+  },
+  "cols": 8,
+  "rows": 6,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "ez01",
+      "motif": "hand tugging blue hem",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez01-v1.webp",
+      "crop": [
+        19,
+        28,
+        162,
+        168
+      ],
+      "sha256": "578bba3ae78d94ae20ccdd66f6033170596fac1f72c2dbdb7a3deacfc1d56979"
+    },
+    {
+      "id": "ez02",
+      "motif": "loose thread",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez02-v1.webp",
+      "crop": [
+        197,
+        28,
+        164,
+        168
+      ],
+      "sha256": "488856a2f70e38e2115337ae5d2c047a12430fa60effcd9c41177961e8fcc271"
+    },
+    {
+      "id": "ez03",
+      "motif": "needle with spark",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez03-v1.webp",
+      "crop": [
+        375,
+        28,
+        164,
+        169
+      ],
+      "sha256": "b85ad4410eb8d558847efd02bb7d0a2fdbd768d2621bdcd40dc95dbb65c250e3"
+    },
+    {
+      "id": "ez04",
+      "motif": "finger with missing ring",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez04-v1.webp",
+      "crop": [
+        553,
+        28,
+        164,
+        168
+      ],
+      "sha256": "4de7290b8c0bd2a53aef0266d60e78fa6ae72049d6dd26915a2fb3dd458bbaa8"
+    },
+    {
+      "id": "ez05",
+      "motif": "two yarns",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez05-v1.webp",
+      "crop": [
+        731,
+        28,
+        164,
+        168
+      ],
+      "sha256": "d5167da29fd076c2b45065c15bf108665f16785d218f50fb5e316d6677be53e1"
+    },
+    {
+      "id": "ez06",
+      "motif": "untying knot",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez06-v1.webp",
+      "crop": [
+        909,
+        28,
+        164,
+        168
+      ],
+      "sha256": "a1d913750eab21992c871af7caff77fe810057d8a46734bfb5f36fce1ae173ab"
+    },
+    {
+      "id": "ez07",
+      "motif": "shattered seal",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez07-v1.webp",
+      "crop": [
+        1087,
+        28,
+        164,
+        168
+      ],
+      "sha256": "5ef0bdb954d3b19a1de94a861480e878d09c7e5a95ee699e89eb2eb54d684fdd"
+    },
+    {
+      "id": "ez08",
+      "motif": "empty loop",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez08-v1.webp",
+      "crop": [
+        1266,
+        29,
+        163,
+        168
+      ],
+      "sha256": "2842a25bed4e4f70b289f181b442523969b5aa9eae126f3ba1d5fef928cf6c00"
+    },
+    {
+      "id": "ez09",
+      "motif": "vanishing dot",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez09-v1.webp",
+      "crop": [
+        19,
+        212,
+        162,
+        167
+      ],
+      "sha256": "0feb0e2d6ef9f2f7eca4a7946128fb74fc73d898515fc4561d68fcb149b539da"
+    },
+    {
+      "id": "ez10",
+      "motif": "raised palm",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez10-v1.webp",
+      "crop": [
+        197,
+        211,
+        164,
+        168
+      ],
+      "sha256": "a9c2371e19388011582a43a392099c9bed0304ec8056bac10896afc0339f16f3"
+    },
+    {
+      "id": "ez11",
+      "motif": "broken musical note",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez11-v1.webp",
+      "crop": [
+        375,
+        212,
+        164,
+        167
+      ],
+      "sha256": "d884dfcc7431119e476b0dd229b07f2571e798d37366074ac6a29ca4c313f2c3"
+    },
+    {
+      "id": "ez12",
+      "motif": "undoing arrow",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez12-v1.webp",
+      "crop": [
+        552,
+        212,
+        165,
+        167
+      ],
+      "sha256": "f4b46f5464ad44fa3bf72c92b441de7f18e0f62fa2bb0d908e4119d6ca1e45bc"
+    },
+    {
+      "id": "ez13",
+      "motif": "vanishing syllable from lips",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez13-v1.webp",
+      "crop": [
+        731,
+        212,
+        164,
+        167
+      ],
+      "sha256": "b9d1edb85a781d067d5382b5538698a7145036ff76fa92e1d6fdf23812ecc844"
+    },
+    {
+      "id": "ez14",
+      "motif": "split line",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez14-v1.webp",
+      "crop": [
+        909,
+        212,
+        164,
+        167
+      ],
+      "sha256": "23b2d463c3d7cf03ee3428383368f286c49f7aabe1c69a5297e8d11c22d1b365"
+    },
+    {
+      "id": "ez15",
+      "motif": "broken ring",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez15-v1.webp",
+      "crop": [
+        1087,
+        212,
+        164,
+        167
+      ],
+      "sha256": "4a23f5b6f26379dccde7da2c8716c32c5ff1dc8eb0ad4e43a035eda98723166c"
+    },
+    {
+      "id": "ez16",
+      "motif": "shutting book",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez16-v1.webp",
+      "crop": [
+        1265,
+        213,
+        164,
+        166
+      ],
+      "sha256": "1578f07d71227c6e01c12961c0af5960eea92b03a07f2a0fa8753c1ae11af0e4"
+    },
+    {
+      "id": "ez17",
+      "motif": "extinguished lamp",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez17-v1.webp",
+      "crop": [
+        19,
+        394,
+        162,
+        169
+      ],
+      "sha256": "e4bbbe856a258aade4e3f20af63f6400f1917e6555cb83bd0c0216b166e3e858"
+    },
+    {
+      "id": "ez18",
+      "motif": "step through mirror",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez18-v1.webp",
+      "crop": [
+        197,
+        394,
+        164,
+        169
+      ],
+      "sha256": "42469d7860842d67b39da85616fc914ce5d82f8e53b5db8204c2219cff263fd2"
+    },
+    {
+      "id": "ez19",
+      "motif": "cast off skin",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez19-v1.webp",
+      "crop": [
+        375,
+        395,
+        164,
+        168
+      ],
+      "sha256": "fcebc973cdb9453a0246d2a85548e4f134efb0fbfe3fe18458ae0ba1357cae3e"
+    },
+    {
+      "id": "ez20",
+      "motif": "head breaking chains",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez20-v1.webp",
+      "crop": [
+        553,
+        395,
+        164,
+        168
+      ],
+      "sha256": "985ac323b8282d26a0ff7b9bddeb2774174727d47c7efe61bff81b9e95f8616c"
+    },
+    {
+      "id": "ez21",
+      "motif": "floating weight",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez21-v1.webp",
+      "crop": [
+        731,
+        395,
+        164,
+        168
+      ],
+      "sha256": "52d52452a76b89d0ae064d9a72c8640944d0a3f7a850d960834a08754aae8b39"
+    },
+    {
+      "id": "ez22",
+      "motif": "sundial",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez22-v1.webp",
+      "crop": [
+        909,
+        395,
+        164,
+        169
+      ],
+      "sha256": "e8d83e12ddaa7bdd833a0e703c2a3feb0cecb54e18f40c15d8138ee80b9c8752"
+    },
+    {
+      "id": "ez23",
+      "motif": "empty bowl",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez23-v1.webp",
+      "crop": [
+        1087,
+        395,
+        164,
+        169
+      ],
+      "sha256": "312484c77adadb82c84e9c74548c19b08e1d8f173e5fb28053c95218c0243b5f"
+    },
+    {
+      "id": "ez24",
+      "motif": "unwoven swirl",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez24-v1.webp",
+      "crop": [
+        1266,
+        395,
+        163,
+        168
+      ],
+      "sha256": "9c92a8cdc4e92e69e25fde146359d933fc268ed58b068f6e27784b3116725169"
+    },
+    {
+      "id": "ez25",
+      "motif": "ash palm",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez25-v1.webp",
+      "crop": [
+        19,
+        577,
+        162,
+        162
+      ],
+      "sha256": "dcfcfddb7146cb4c6ac54ccf344474cb3848232a70e90e25a65aa6edd8f723d4"
+    },
+    {
+      "id": "ez26",
+      "motif": "muted thorn",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez26-v1.webp",
+      "crop": [
+        197,
+        576,
+        164,
+        163
+      ],
+      "sha256": "8c381579f6f3552d0f973f09d8596e50b8e68f4052edfff8a4292bfda99410ab"
+    },
+    {
+      "id": "ez27",
+      "motif": "cut shadow",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez27-v1.webp",
+      "crop": [
+        375,
+        577,
+        164,
+        162
+      ],
+      "sha256": "4cc68768cf45180af1389ac826a6237bf308988d916a8bb35f70d8189a582192"
+    },
+    {
+      "id": "ez28",
+      "motif": "cracked bell",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez28-v1.webp",
+      "crop": [
+        555,
+        576,
+        163,
+        162
+      ],
+      "sha256": "a3d65268b5dfa4602c007465ed2211b46934e3d76dc373bdfb810939a5be4f39"
+    },
+    {
+      "id": "ez29",
+      "motif": "melting wax",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez29-v1.webp",
+      "crop": [
+        731,
+        577,
+        164,
+        162
+      ],
+      "sha256": "6a226aac179f32ce1851e2dc51c1b6e98da55716ca206f02e90a42fcefd2f7fb"
+    },
+    {
+      "id": "ez30",
+      "motif": "broken manacle",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez30-v1.webp",
+      "crop": [
+        908,
+        576,
+        166,
+        162
+      ],
+      "sha256": "e7e62568525b0fef5446a8794396da9b772557f5551fce2a47265de3f6650ef3"
+    },
+    {
+      "id": "ez31",
+      "motif": "blank scroll",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez31-v1.webp",
+      "crop": [
+        1087,
+        577,
+        164,
+        161
+      ],
+      "sha256": "4bc72074e67f8f6761fa72c3076366899bea93d5500b5065bbf10c2158ea016f"
+    },
+    {
+      "id": "ez32",
+      "motif": "hook dissolving",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez32-v1.webp",
+      "crop": [
+        1267,
+        578,
+        162,
+        161
+      ],
+      "sha256": "91b26b3d70656ebe39a8ca8bba4162549444fe78e8ed141f403b480b9f52d384"
+    },
+    {
+      "id": "ez33",
+      "motif": "fading blue rune",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez33-v1.webp",
+      "crop": [
+        19,
+        747,
+        162,
+        156
+      ],
+      "sha256": "bd5a5609edbe2ceeee5073a7bdb0fcd565518c1b29fd0774a2fd4e4298455e60"
+    },
+    {
+      "id": "ez34",
+      "motif": "cold jewel",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez34-v1.webp",
+      "crop": [
+        197,
+        747,
+        164,
+        157
+      ],
+      "sha256": "d4185d60c5b93f2cef5bd2be9b6456ebb2081c090f2c74128fc6e97279be9809"
+    },
+    {
+      "id": "ez35",
+      "motif": "eye above threshold",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez35-v1.webp",
+      "crop": [
+        375,
+        747,
+        163,
+        156
+      ],
+      "sha256": "bcdb4999b5cb9956a3b2c11155d9d47ada302f4943f77b24d0368441a8d7a66d"
+    },
+    {
+      "id": "ez36",
+      "motif": "released crystal",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez36-v1.webp",
+      "crop": [
+        555,
+        747,
+        161,
+        156
+      ],
+      "sha256": "5c424fd709fa6ab755017954d9dab9ebd33999cc8dc0f4955bb72a1c16a1c678"
+    },
+    {
+      "id": "ez37",
+      "motif": "sleeping scroll",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez37-v1.webp",
+      "crop": [
+        732,
+        747,
+        163,
+        156
+      ],
+      "sha256": "5170c7e6ceec37c28733923cadc5fd13eca494403fbe817d5187c1fb05f70c5e"
+    },
+    {
+      "id": "ez38",
+      "motif": "locked vessel",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez38-v1.webp",
+      "crop": [
+        909,
+        747,
+        163,
+        156
+      ],
+      "sha256": "30635a4b5126264061e8058925a0cdb5766934bfae138e5414719dda7e0aa2f1"
+    },
+    {
+      "id": "ez39",
+      "motif": "backwards etching",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez39-v1.webp",
+      "crop": [
+        1089,
+        748,
+        161,
+        156
+      ],
+      "sha256": "0c5d5d2b06d24a2a96865e23879dcdb647c10cdd748bca795ea2ac7e37411257"
+    },
+    {
+      "id": "ez40",
+      "motif": "crown in shards",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez40-v1.webp",
+      "crop": [
+        1267,
+        748,
+        162,
+        156
+      ],
+      "sha256": "2cffcbd5ea4c0c77e3af8225a505e91bf413a55ea351032b3b6fbac771f324cd"
+    },
+    {
+      "id": "ez41",
+      "motif": "broken stroke",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez41-v1.webp",
+      "crop": [
+        18,
+        912,
+        163,
+        158
+      ],
+      "sha256": "4bee10954276c557f2338ed4ad49bc5b3316d5426144678aec00827020d68240"
+    },
+    {
+      "id": "ez42",
+      "motif": "dotted salt trail",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez42-v1.webp",
+      "crop": [
+        197,
+        913,
+        164,
+        157
+      ],
+      "sha256": "b7735a9c76d495fc53099c468144ba64e49722d93a9095cec57dcf8f106d50a5"
+    },
+    {
+      "id": "ez43",
+      "motif": "dark lens",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez43-v1.webp",
+      "crop": [
+        375,
+        913,
+        164,
+        157
+      ],
+      "sha256": "d192039bded30567579d77e5f6d4347bf7a7a7aa4e5d1b3c3fa77f894b43b5fd"
+    },
+    {
+      "id": "ez44",
+      "motif": "foot outside ring",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez44-v1.webp",
+      "crop": [
+        554,
+        913,
+        163,
+        157
+      ],
+      "sha256": "9713d13d6929b77875e4e25fdec43d34b92347d9c39f754beae1175b053fcf09"
+    },
+    {
+      "id": "ez45",
+      "motif": "bound telescope",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez45-v1.webp",
+      "crop": [
+        732,
+        913,
+        163,
+        157
+      ],
+      "sha256": "4f08941b8462f8b93ea68c7796253223067c6bad2c715a03dbc702066189a1d6"
+    },
+    {
+      "id": "ez46",
+      "motif": "fading spirit",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez46-v1.webp",
+      "crop": [
+        909,
+        913,
+        164,
+        157
+      ],
+      "sha256": "3e628fd9e3eeca2fdb7a02d911d1a984bf0439288574486cc0491565384cfed4"
+    },
+    {
+      "id": "ez47",
+      "motif": "closed portal",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez47-v1.webp",
+      "crop": [
+        1088,
+        914,
+        163,
+        157
+      ],
+      "sha256": "d5dcae416efadff886686029a2f2387dcfc7c76f819a9e0b822cb081f0101690"
+    },
+    {
+      "id": "ez48",
+      "motif": "quiet horizon",
+      "file": "Magie/assets/zauberzeichen/entzauberung/ez48-v1.webp",
+      "crop": [
+        1267,
+        915,
+        163,
+        156
+      ],
+      "sha256": "c5cb9c77a6a901b909ea43fc2ee63e340f0c6356ef7d6535836d9d7cd749fa73"
+    }
+  ]
+}

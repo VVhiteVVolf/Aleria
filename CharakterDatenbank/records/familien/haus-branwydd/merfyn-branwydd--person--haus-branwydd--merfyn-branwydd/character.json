@@ -1,0 +1,401 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--haus-branwydd--merfyn-branwydd",
+  "slug": "merfyn-branwydd",
+  "identity": {
+    "name": "Merfyn Brânwydd",
+    "aliases": [],
+    "worldPersonId": "person--haus-branwydd--merfyn-branwydd"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-branwydd",
+      "label": "Haus Brânwydd"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-branwydd",
+        "familyTitle": "Haus Brânwydd",
+        "personId": "merfyn-branwydd",
+        "worldPersonId": "person--haus-branwydd--merfyn-branwydd",
+        "houseId": "house-branwydd",
+        "houseName": "Haus Brânwydd",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "",
+        "fingerprint": "{\"name\":\"Merfyn Brânwydd\",\"title\":\"Leitung der Hausbesuche\",\"birth\":\"1663\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-branwydd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-branwydd/merfyn-branwydd-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"cyffin-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--cyffin-branwydd\",\"name\":\"Cyffin Brânwydd\"},{\"personId\":\"partner-cyffin-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--partner-cyffin-branwydd\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"partner-merfyn-branwydd\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--partner-merfyn-branwydd\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"unknown-anelen-spouse\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--unknown-anelen-spouse\",\"name\":\"Owain Brânwydd\"},{\"personId\":\"partner-owrell-jernigan\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-jernigan--partner-owrell-jernigan\",\"name\":\"Mairwen Brânwydd\"},{\"personId\":\"aled-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--aled-branwydd\",\"name\":\"Aled Brânwydd\"}]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--haus-branwydd--merfyn-branwydd",
+      "documentIds": [
+        "person--haus-branwydd--merfyn-branwydd"
+      ],
+      "documents": [
+        {
+          "documentId": "person--haus-branwydd--merfyn-branwydd",
+          "createdAt": "2026-12-15T12:00:00.000Z",
+          "updatedAt": "2026-12-15T12:00:00.000Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-branwydd",
+        "personId": "merfyn-branwydd",
+        "worldPersonId": "person--haus-branwydd--merfyn-branwydd",
+        "url": ""
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Barbierstube Branwydd/merfyn-branwydd.json",
+    "sourceExportedAt": "2026-12-15T12:00:00.000Z",
+    "sourceUpdatedAt": "2026-12-15T12:00:00.000Z",
+    "sourceDocumentIds": [
+      "person--haus-branwydd--merfyn-branwydd"
+    ],
+    "contentHash": "e35cac9e378e954beca0bdb8f538c67a179460477a416bec0f37b062393010f2"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "branwydd-barbierstube"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "name": "Merfyn Brânwydd",
+        "title": "Leitung der Hausbesuche",
+        "fraktion": "Haus Brânwydd",
+        "role": "Leitung der Hausbesuche",
+        "status": "active",
+        "relevance": "",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+        "currentLocation": "Zum langen Kamm · Gwynthor-Stadt",
+        "origin": "",
+        "plotNode": "",
+        "profileLink": "",
+        "playerOwner": "",
+        "bio": "Merfyn kennt die älteren Stammgäste und legt die Reihenfolge der Besuche fest.",
+        "aliases": [],
+        "archived": false,
+        "createdAt": "2026-12-15T12:00:00.000Z",
+        "updatedAt": "2026-12-15T12:00:00.000Z",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/merfyn-branwydd-v1.webp",
+        "emotes": [],
+        "emotesOverride": false,
+        "imageSetSchemaVersion": 0,
+        "imageSets": [],
+        "activeImageSetId": "",
+        "imageSetsOverride": false,
+        "inventory": null,
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Merfyn Brânwydd",
+          "stats": [
+            {
+              "label": "Geburtsjahr",
+              "value": "1663"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Leitung der Hausbesuche"
+            },
+            {
+              "label": "Ort",
+              "value": "Zum langen Kamm · Gwynthor-Stadt"
+            }
+          ],
+          "biography": {
+            "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/merfyn-branwydd-v1.webp",
+            "biographyTitle": "Leitung der Hausbesuche",
+            "biographyText": "<p>Merfyn kennt die älteren Stammgäste und legt die Reihenfolge der Besuche fest.</p>",
+            "documentsTitle": "Familie und Barbierstube",
+            "documents": [
+              {
+                "title": "Haus Brânwydd",
+                "text": "Eintrag im Stammbaum.",
+                "link": "../Stammbäume/Stammbaum.html?family=haus-branwydd&mode=view&person=merfyn-branwydd"
+              },
+              {
+                "title": "Zum langen Kamm",
+                "text": "Die Barbierstube am Markt von Gwynthor.",
+                "link": "./AleriaAlmanach.html?entry=branwydd-barbierstube"
+              }
+            ]
+          }
+        },
+        "identity": {
+          "worldPersonId": "person--haus-branwydd--merfyn-branwydd"
+        },
+        "genealogy": {
+          "worldPersonId": "person--haus-branwydd--merfyn-branwydd",
+          "sex": "male",
+          "status": "alive",
+          "birth": "1663",
+          "death": "",
+          "houseId": "house-branwydd",
+          "houseName": "Haus Brânwydd",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "sources": [
+            {
+              "familyId": "haus-branwydd",
+              "personId": "merfyn-branwydd",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-12-15T12:00:00.000Z",
+              "lastSyncedAt": "2026-12-15T12:00:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-branwydd&mode=view&person=merfyn-branwydd",
+              "fingerprint": "{\"name\":\"Merfyn Brânwydd\",\"title\":\"Leitung der Hausbesuche\",\"birth\":\"1663\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-branwydd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-branwydd/merfyn-branwydd-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"cyffin-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--cyffin-branwydd\",\"name\":\"Cyffin Brânwydd\"},{\"personId\":\"partner-cyffin-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--partner-cyffin-branwydd\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"partner-merfyn-branwydd\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--partner-merfyn-branwydd\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"unknown-anelen-spouse\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--unknown-anelen-spouse\",\"name\":\"Owain Brânwydd\"},{\"personId\":\"partner-owrell-jernigan\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-jernigan--partner-owrell-jernigan\",\"name\":\"Mairwen Brânwydd\"},{\"personId\":\"aled-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--aled-branwydd\",\"name\":\"Aled Brânwydd\"}]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "cyffin-branwydd",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-branwydd--cyffin-branwydd",
+                "name": "Cyffin Brânwydd"
+              },
+              {
+                "personId": "partner-cyffin-branwydd",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--family-tree--partner-cyffin-branwydd",
+                "name": "Unbekannte Ehefrau"
+              }
+            ],
+            "partners": [
+              {
+                "personId": "partner-merfyn-branwydd",
+                "type": "marriage",
+                "status": "active",
+                "certainty": "confirmed",
+                "worldPersonId": "person--family-tree--partner-merfyn-branwydd",
+                "name": "Unbekannte Ehefrau"
+              }
+            ],
+            "children": [
+              {
+                "personId": "unknown-anelen-spouse",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--family-tree--unknown-anelen-spouse",
+                "name": "Owain Brânwydd"
+              },
+              {
+                "personId": "partner-owrell-jernigan",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-jernigan--partner-owrell-jernigan",
+                "name": "Mairwen Brânwydd"
+              },
+              {
+                "personId": "aled-branwydd",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-branwydd--aled-branwydd",
+                "name": "Aled Brânwydd"
+              }
+            ]
+          }
+        },
+        "id": "person--haus-branwydd--merfyn-branwydd",
+        "age": 77
+      }
+    ]
+  },
+  "character": {
+    "name": "Merfyn Brânwydd",
+    "title": "Leitung der Hausbesuche",
+    "fraktion": "Haus Brânwydd",
+    "role": "Leitung der Hausbesuche",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Zum langen Kamm · Gwynthor-Stadt",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "Merfyn kennt die älteren Stammgäste und legt die Reihenfolge der Besuche fest.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-15T12:00:00.000Z",
+    "updatedAt": "2026-12-15T12:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/merfyn-branwydd-v1.webp",
+    "emotes": [],
+    "emotesOverride": false,
+    "imageSetSchemaVersion": 0,
+    "imageSets": [],
+    "activeImageSetId": "",
+    "imageSetsOverride": false,
+    "inventory": null,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Merfyn Brânwydd",
+      "stats": [
+        {
+          "label": "Geburtsjahr",
+          "value": "1663"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Leitung der Hausbesuche"
+        },
+        {
+          "label": "Ort",
+          "value": "Zum langen Kamm · Gwynthor-Stadt"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/merfyn-branwydd-v1.webp",
+        "biographyTitle": "Leitung der Hausbesuche",
+        "biographyText": "<p>Merfyn kennt die älteren Stammgäste und legt die Reihenfolge der Besuche fest.</p>",
+        "documentsTitle": "Familie und Barbierstube",
+        "documents": [
+          {
+            "title": "Haus Brânwydd",
+            "text": "Eintrag im Stammbaum.",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-branwydd&mode=view&person=merfyn-branwydd"
+          },
+          {
+            "title": "Zum langen Kamm",
+            "text": "Die Barbierstube am Markt von Gwynthor.",
+            "link": "./AleriaAlmanach.html?entry=branwydd-barbierstube"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--haus-branwydd--merfyn-branwydd"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-branwydd--merfyn-branwydd",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1663",
+      "death": "",
+      "houseId": "house-branwydd",
+      "houseName": "Haus Brânwydd",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-branwydd",
+          "personId": "merfyn-branwydd",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-15T12:00:00.000Z",
+          "lastSyncedAt": "2026-12-15T12:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-branwydd&mode=view&person=merfyn-branwydd",
+          "fingerprint": "{\"name\":\"Merfyn Brânwydd\",\"title\":\"Leitung der Hausbesuche\",\"birth\":\"1663\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-branwydd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-branwydd/merfyn-branwydd-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"cyffin-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--cyffin-branwydd\",\"name\":\"Cyffin Brânwydd\"},{\"personId\":\"partner-cyffin-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--partner-cyffin-branwydd\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"partner-merfyn-branwydd\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--partner-merfyn-branwydd\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"unknown-anelen-spouse\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--unknown-anelen-spouse\",\"name\":\"Owain Brânwydd\"},{\"personId\":\"partner-owrell-jernigan\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-jernigan--partner-owrell-jernigan\",\"name\":\"Mairwen Brânwydd\"},{\"personId\":\"aled-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--aled-branwydd\",\"name\":\"Aled Brânwydd\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "cyffin-branwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-branwydd--cyffin-branwydd",
+            "name": "Cyffin Brânwydd"
+          },
+          {
+            "personId": "partner-cyffin-branwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--partner-cyffin-branwydd",
+            "name": "Unbekannte Ehefrau"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-merfyn-branwydd",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--partner-merfyn-branwydd",
+            "name": "Unbekannte Ehefrau"
+          }
+        ],
+        "children": [
+          {
+            "personId": "unknown-anelen-spouse",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--unknown-anelen-spouse",
+            "name": "Owain Brânwydd"
+          },
+          {
+            "personId": "partner-owrell-jernigan",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-jernigan--partner-owrell-jernigan",
+            "name": "Mairwen Brânwydd"
+          },
+          {
+            "personId": "aled-branwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-branwydd--aled-branwydd",
+            "name": "Aled Brânwydd"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-branwydd--merfyn-branwydd",
+    "age": 77
+  }
+}

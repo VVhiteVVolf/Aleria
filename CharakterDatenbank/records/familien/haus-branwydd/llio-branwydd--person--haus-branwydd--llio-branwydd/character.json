@@ -1,0 +1,333 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--haus-branwydd--llio-branwydd",
+  "slug": "llio-branwydd",
+  "identity": {
+    "name": "Llio Brânwydd",
+    "aliases": [],
+    "worldPersonId": "person--haus-branwydd--llio-branwydd"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-branwydd",
+      "label": "Haus Brânwydd"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-branwydd",
+        "familyTitle": "Haus Brânwydd",
+        "personId": "llio-branwydd",
+        "worldPersonId": "person--haus-branwydd--llio-branwydd",
+        "houseId": "house-branwydd",
+        "houseName": "Haus Brânwydd",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "",
+        "fingerprint": "{\"name\":\"Llio Brânwydd\",\"title\":\"Barbierin\",\"birth\":\"1713\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-branwydd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-branwydd/llio-branwydd-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"rhun-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--rhun-branwydd\",\"name\":\"Rhun Brânwydd\"},{\"personId\":\"partner-rhun-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--partner-rhun-branwydd\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--haus-branwydd--llio-branwydd",
+      "documentIds": [
+        "person--haus-branwydd--llio-branwydd"
+      ],
+      "documents": [
+        {
+          "documentId": "person--haus-branwydd--llio-branwydd",
+          "createdAt": "2026-12-15T12:00:00.000Z",
+          "updatedAt": "2026-12-15T12:00:00.000Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-branwydd",
+        "personId": "llio-branwydd",
+        "worldPersonId": "person--haus-branwydd--llio-branwydd",
+        "url": ""
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Barbierstube Branwydd/llio-branwydd.json",
+    "sourceExportedAt": "2026-12-15T12:00:00.000Z",
+    "sourceUpdatedAt": "2026-12-15T12:00:00.000Z",
+    "sourceDocumentIds": [
+      "person--haus-branwydd--llio-branwydd"
+    ],
+    "contentHash": "51df3335bb87c9ab222eaf97065f708b2c1e9de950f7e4202cee96773d58489d"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "branwydd-barbierstube"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "name": "Llio Brânwydd",
+        "title": "Barbierin",
+        "fraktion": "Haus Brânwydd",
+        "role": "Barbierin",
+        "status": "active",
+        "relevance": "",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+        "currentLocation": "Zum langen Kamm · Gwynthor-Stadt",
+        "origin": "",
+        "plotNode": "",
+        "profileLink": "",
+        "playerOwner": "",
+        "bio": "Llio öffnet vor dem ersten Marktruf und nimmt die frühen Haarschnitte an.",
+        "aliases": [],
+        "archived": false,
+        "createdAt": "2026-12-15T12:00:00.000Z",
+        "updatedAt": "2026-12-15T12:00:00.000Z",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/llio-branwydd-v1.webp",
+        "emotes": [],
+        "emotesOverride": false,
+        "imageSetSchemaVersion": 0,
+        "imageSets": [],
+        "activeImageSetId": "",
+        "imageSetsOverride": false,
+        "inventory": null,
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Llio Brânwydd",
+          "stats": [
+            {
+              "label": "Geburtsjahr",
+              "value": "1713"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Barbierin"
+            },
+            {
+              "label": "Ort",
+              "value": "Zum langen Kamm · Gwynthor-Stadt"
+            }
+          ],
+          "biography": {
+            "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/llio-branwydd-v1.webp",
+            "biographyTitle": "Barbierin",
+            "biographyText": "<p>Llio öffnet vor dem ersten Marktruf und nimmt die frühen Haarschnitte an.</p>",
+            "documentsTitle": "Familie und Barbierstube",
+            "documents": [
+              {
+                "title": "Haus Brânwydd",
+                "text": "Eintrag im Stammbaum.",
+                "link": "../Stammbäume/Stammbaum.html?family=haus-branwydd&mode=view&person=llio-branwydd"
+              },
+              {
+                "title": "Zum langen Kamm",
+                "text": "Die Barbierstube am Markt von Gwynthor.",
+                "link": "./AleriaAlmanach.html?entry=branwydd-barbierstube"
+              }
+            ]
+          }
+        },
+        "identity": {
+          "worldPersonId": "person--haus-branwydd--llio-branwydd"
+        },
+        "genealogy": {
+          "worldPersonId": "person--haus-branwydd--llio-branwydd",
+          "sex": "female",
+          "status": "alive",
+          "birth": "1713",
+          "death": "",
+          "houseId": "house-branwydd",
+          "houseName": "Haus Brânwydd",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "sources": [
+            {
+              "familyId": "haus-branwydd",
+              "personId": "llio-branwydd",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-12-15T12:00:00.000Z",
+              "lastSyncedAt": "2026-12-15T12:00:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-branwydd&mode=view&person=llio-branwydd",
+              "fingerprint": "{\"name\":\"Llio Brânwydd\",\"title\":\"Barbierin\",\"birth\":\"1713\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-branwydd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-branwydd/llio-branwydd-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"rhun-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--rhun-branwydd\",\"name\":\"Rhun Brânwydd\"},{\"personId\":\"partner-rhun-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--partner-rhun-branwydd\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "rhun-branwydd",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-branwydd--rhun-branwydd",
+                "name": "Rhun Brânwydd"
+              },
+              {
+                "personId": "partner-rhun-branwydd",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--family-tree--partner-rhun-branwydd",
+                "name": "Unbekannte Ehefrau"
+              }
+            ],
+            "partners": [],
+            "children": []
+          }
+        },
+        "id": "person--haus-branwydd--llio-branwydd",
+        "age": 27
+      }
+    ]
+  },
+  "character": {
+    "name": "Llio Brânwydd",
+    "title": "Barbierin",
+    "fraktion": "Haus Brânwydd",
+    "role": "Barbierin",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Zum langen Kamm · Gwynthor-Stadt",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "Llio öffnet vor dem ersten Marktruf und nimmt die frühen Haarschnitte an.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-15T12:00:00.000Z",
+    "updatedAt": "2026-12-15T12:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/llio-branwydd-v1.webp",
+    "emotes": [],
+    "emotesOverride": false,
+    "imageSetSchemaVersion": 0,
+    "imageSets": [],
+    "activeImageSetId": "",
+    "imageSetsOverride": false,
+    "inventory": null,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Llio Brânwydd",
+      "stats": [
+        {
+          "label": "Geburtsjahr",
+          "value": "1713"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Barbierin"
+        },
+        {
+          "label": "Ort",
+          "value": "Zum langen Kamm · Gwynthor-Stadt"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/llio-branwydd-v1.webp",
+        "biographyTitle": "Barbierin",
+        "biographyText": "<p>Llio öffnet vor dem ersten Marktruf und nimmt die frühen Haarschnitte an.</p>",
+        "documentsTitle": "Familie und Barbierstube",
+        "documents": [
+          {
+            "title": "Haus Brânwydd",
+            "text": "Eintrag im Stammbaum.",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-branwydd&mode=view&person=llio-branwydd"
+          },
+          {
+            "title": "Zum langen Kamm",
+            "text": "Die Barbierstube am Markt von Gwynthor.",
+            "link": "./AleriaAlmanach.html?entry=branwydd-barbierstube"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--haus-branwydd--llio-branwydd"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-branwydd--llio-branwydd",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1713",
+      "death": "",
+      "houseId": "house-branwydd",
+      "houseName": "Haus Brânwydd",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-branwydd",
+          "personId": "llio-branwydd",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-15T12:00:00.000Z",
+          "lastSyncedAt": "2026-12-15T12:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-branwydd&mode=view&person=llio-branwydd",
+          "fingerprint": "{\"name\":\"Llio Brânwydd\",\"title\":\"Barbierin\",\"birth\":\"1713\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-branwydd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-branwydd/llio-branwydd-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"rhun-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--rhun-branwydd\",\"name\":\"Rhun Brânwydd\"},{\"personId\":\"partner-rhun-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--partner-rhun-branwydd\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "rhun-branwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-branwydd--rhun-branwydd",
+            "name": "Rhun Brânwydd"
+          },
+          {
+            "personId": "partner-rhun-branwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--partner-rhun-branwydd",
+            "name": "Unbekannte Ehefrau"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--haus-branwydd--llio-branwydd",
+    "age": 27
+  }
+}

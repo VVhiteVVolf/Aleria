@@ -1,5 +1,6 @@
 import { normalizeDevelopment } from '../character-development/development-state.js';
 import { projectCombatRuntimeConditions } from './combat-runtime-condition-projection.js';
+import { applyManaVolume } from './combat-mana-volume.js';
 import { reconcileDevelopmentTraitRevision } from '../character-development/development-trait-revisions.js';
 import { getRetiredDevelopmentTrait } from '../character-development/development-retired-traits.js';
 import { isHealthTraitMechanicallyActive, resolveHealthWalkingMovement } from '../character-health/health-trait-policy.js';
@@ -388,6 +389,8 @@ function sanitizeResource(value = {}, index = 0) {
     name: normalizeText(source.name, 100),
     current: normalizeNumber(source.current, 0, -9999, 9999),
     maximum: normalizeNumber(source.maximum, 0, 0, 9999),
+    ...(source.id === 'mana-focus' && source.manaVolumeAdjustment
+      ? { manaVolumeAdjustment: normalizeNumber(source.manaVolumeAdjustment, 0, -99, 99) } : {}),
     recovery: RECOVERY_TYPES.has(recovery) ? recovery : 'manual',
     scope: RESOURCE_SCOPES.has(scope) ? scope : 'persistent',
     category: normalizeText(source.category, 40),
@@ -556,6 +559,8 @@ function sanitizeAbility(value = {}, index = 0) {
   const resolutionType = normalizeText(source.resolutionType, 30);
   return {
     id: normalizeId(source.id, `ability-${index + 1}`),
+    ...(source.catalogAbilityId || source.sourceAbilityId
+      ? { catalogAbilityId: normalizeId(source.catalogAbilityId || source.sourceAbilityId, '') } : {}),
     ...(sanitizeRegeneration(source.regeneration) ? { regeneration: sanitizeRegeneration(source.regeneration) } : {}),
     name: normalizeText(source.name, 120),
     description: normalizeText(source.description, 1600),
@@ -989,19 +994,24 @@ export function sanitizeCharacterCombatProfile(value = {}, options = {}) {
     }
   );
   const sanitizedResources = sanitizeList(resourceSources, sanitizeResource, 100);
+  const sanitizedQuirks = sanitizeList(source.quirks || source.traits, sanitizeQuirk, 120);
   const auraFocus = sanitizedResources.find(resource => resource.id === 'aura-focus');
   if (auraFocus) {
     const spent = Math.max(0, auraFocus.maximum - auraFocus.current);
     auraFocus.maximum = getAuraFocusMaximum(normalizedNormalLevel, normalizedSpecialLevels);
     auraFocus.current = Math.max(0, auraFocus.maximum - spent);
   }
+  const casterManaMaximum = magicEnabled && normalizedManaResourceId !== PACT_POINTS_RESOURCE_ID
+    ? getCasterManaMaximum(normalizedCasterTier, normalizedNormalLevel, normalizedSpecialLevels) : 0;
+  applyManaVolume(sanitizedResources, normalizedManaResourceId === 'mana-focus' ? casterManaMaximum : 0, sanitizedQuirks);
   if (magicEnabled) {
     // Paktpunkte (Hexer) replace Mana entirely rather than growing like a full/half caster
     // pool - they deliberately follow the smaller Celestial/Infernal-style curve for now.
-    const manaMaximum = normalizedManaResourceId === PACT_POINTS_RESOURCE_ID
-      ? getPactPointsMaximum(normalizedNormalLevel, normalizedSpecialLevels)
-      : getCasterManaMaximum(normalizedCasterTier, normalizedNormalLevel, normalizedSpecialLevels);
-    applyLevelDerivedResourceCeiling(sanitizedResources, normalizedManaResourceId, manaMaximum);
+    if (normalizedManaResourceId !== 'mana-focus') {
+      const maximum = normalizedManaResourceId === PACT_POINTS_RESOURCE_ID
+        ? getPactPointsMaximum(normalizedNormalLevel, normalizedSpecialLevels) : casterManaMaximum;
+      applyLevelDerivedResourceCeiling(sanitizedResources, normalizedManaResourceId, maximum);
+    }
     // Grades no longer gate casts by consuming a limited slot count - mana does - but the
     // slot resources stay as a simple "is this grade unlocked yet" flag (maximum >= 1),
     // which is also what the composer UI already checks to enable higher spell grades.
@@ -1110,7 +1120,7 @@ export function sanitizeCharacterCombatProfile(value = {}, options = {}) {
     // Keep a separate bounded budget for class techniques and personal moves.
     techniques: sanitizeList(source.techniques, sanitizeTechnique, 256),
     classTraining: sanitizeClassTraining(source.classTraining),
-    quirks: sanitizeList(source.quirks || source.traits, sanitizeQuirk, 120),
+    quirks: sanitizedQuirks,
     conditions: sanitizeList(source.conditions, sanitizeCondition),
     damageAffinities: sanitizeList(source.damageAffinities, normalizeDamageAffinity, 100),
     ...(source.equipmentPassiveEffects?.length

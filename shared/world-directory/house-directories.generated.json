@@ -372,6 +372,15 @@
             "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-gwyllach"
           },
           {
+            "familyId": "haus-branwydd",
+            "name": "Haus Brânwydd",
+            "rank": "Bürgerliches Haus",
+            "seat": "Gwynthor",
+            "liege": "Haus Draig",
+            "emblem": "/Stammb%C3%A4ume/assets/images/houses/Llamreis%20Ankunft/haus-branwydd.png",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-branwydd"
+          },
+          {
             "familyId": "haus-draenmelyn",
             "name": "Haus Draenmelyn",
             "rank": "Bürgerliches Haus",
@@ -7091,6 +7100,18 @@
             "seat": "Gwynthor",
             "liege": "Draig",
             "rank": "",
+            "featured": false,
+            "featuredLabel": ""
+          },
+          {
+            "id": "haus-branwydd",
+            "name": "Brânwydd",
+            "imageSrc": "/Stammbäume/assets/images/houses/Llamreis Ankunft/haus-branwydd.png",
+            "imageAlt": "Wappen Haus Brânwydd",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-branwydd",
+            "seat": "Gwynthor",
+            "liege": "Draig",
+            "rank": "Bürgerliches Haus",
             "featured": false,
             "featuredLabel": ""
           },

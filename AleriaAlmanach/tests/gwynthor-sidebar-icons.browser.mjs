@@ -20,6 +20,9 @@ const cityEntries = [
   [coedduId, '/AleriaAlmanach/assets/coeddu-schmiede/schild.webp'],
   ['selfaen-schmiede', '/AleriaAlmanach/assets/selfaen-schmiede/ladenschild-v1.webp'],
   [glynmorId, '/AleriaAlmanach/assets/glynmor/ladenschild-v1.webp'],
+  ['glynnaer-gruene-sehne', '/AleriaAlmanach/assets/gwynthor-handwerksfamilien/glynnaer-shop/ladenschild.webp'],
+  ['llethwyn-bunte-stube', '/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-toys/branding/schild.webp'],
+  ['llethwyn-drei-saiten', '/AleriaAlmanach/assets/gwynthor-handwerksfamilien/llethwyn-instruments/branding/schild.webp'],
   ['gwynthor-stadtzentrum', placeIcon('gwynthor-stadtzentrum')],
   ['gwynthor-osttor', placeIcon('gwynthor-osttor')],
   ['gwynthor-westtor', placeIcon('gwynthor-westtor')],
@@ -138,6 +141,7 @@ try {
     await preview.decodeImages('.archive-hierarchy-tree img');
     const captures = [await captureTree(row(coedduId), `city-forges-${width}`),
       await captureTree(row(glynmorId), `city-chandlery-${width}`),
+      await captureTree(row('llethwyn-bunte-stube'), `city-handwerksfamilien-${width}`),
       await captureTree(row('gwynthor-stadtzentrum'), `city-places-${width}`),
       await captureTree(row('gwynthor-zum-kleinen-durst'), `city-shop-sign-${width}`)];
 

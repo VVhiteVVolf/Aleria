@@ -45,8 +45,8 @@
   function formatPrice(animal) {
     const same = animal.price.min === animal.price.max;
     const amount = same ? animal.price.min : animal.price.min + ' - ' + animal.price.max;
-    const icon = animal.price.unit === 'G' ? data.currency.goldIcon : data.currency.copperIcon;
-    return '<span class="price">' + amount + ' <img src="' + icon + '" alt="' + animal.price.unit + '"></span>';
+    const unit = animal.price.unit === 'G' ? 'Gold' : 'Kupfer';
+    return '<span class="price">' + amount + ' <span class="currency" data-unit="' + animal.price.unit + '">' + unit + '</span></span>';
   }
 
   function searchText(animal) {
@@ -99,7 +99,7 @@
       '      <div class="tag-row">' + animal.tags.map(tag => '<span class="tag">' + tag + '</span>').join('') + '</div>',
       '      <div class="actions">',
       '        <button type="button" data-action="detail" data-id="' + animal.id + '">Details</button>',
-      '        <button type="button" class="secondary" data-action="compare" data-id="' + animal.id + '">' + (selected ? 'Entfernen' : 'Vergleichen') + '</button>',
+      '        <button type="button" class="secondary' + (selected ? ' active' : '') + '" data-action="compare" data-id="' + animal.id + '">' + (selected ? 'Entfernen' : 'Vergleichen') + '</button>',
       '      </div>',
       '    </div>',
       '    <aside class="profile-panel">',
@@ -241,7 +241,7 @@
       ['Unterhalt', a.upkeep, b.upkeep]
     ].concat(profileRows);
     els.compareContent.innerHTML = [
-      '<h2 id="compareTitle" style="padding:28px 28px 0;margin:0">Vergleich</h2>',
+      '<h2 id="compareTitle">Vergleich</h2>',
       '<table class="compare-table">',
       '<thead><tr><th>Merkmal</th><th>' + a.name + '</th><th>' + b.name + '</th></tr></thead>',
       '<tbody>',

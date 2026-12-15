@@ -76,7 +76,7 @@ function renderTopicBoardTravelStopover(stopover = {}, index = 0) {
     <label class="topic-board-field"><span>Entfernung ab Start</span><input name="travelStopDistance" type="number" min="0" max="1000000" step="0.1" value="${normalized.distanceFromStart ?? ''}" placeholder="160"></label>
     <label class="topic-board-field"><span>Aufenthalt in Tagen</span><input name="travelStopDays" type="number" min="0" max="3650" step="1" value="${normalized.stayDays || ''}" placeholder="1"></label>
     <label class="topic-board-field topic-board-travel-stop-note"><span>Grund / Notiz</span><input name="travelStopNote" type="text" maxlength="360" value="${topicBoardTravelEscape(normalized.note)}" placeholder="Vorräte aufnehmen"></label>
-    <button type="button" data-topic-board-action="remove-travel-stop" aria-label="Zwischenstopp entfernen">×</button>
+    <button type="button" data-topic-board-action="remove-travel-stop" aria-label="Zwischenstopp entfernen"><span data-topic-sign="close" aria-hidden="true"></span></button>
   </div>`;
 }
 

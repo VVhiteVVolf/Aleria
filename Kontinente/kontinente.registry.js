@@ -20526,8 +20526,8 @@ window.KONTINENTE_REGISTRY = [
     name: "Grafschaft Celtigerns Wacht - Gwyl Celtigern",
     type: "Grafschaft",
     page: "Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht/Grafschaft Celtigerns Wacht.html",
-    data: "Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht/grafschaft.data.js?v=20261210-passorte",
-    contentSource: "Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht/celtigerns-wacht-grafschaft.inline-export.json?v=20261210-passorte",
+    data: "Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht/grafschaft.data.js?v=20261215-branwydd",
+    contentSource: "Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht/celtigerns-wacht-grafschaft.inline-export.json?v=20261215-branwydd",
     contentPolicy: {
       blockedLinkHosts: ["animexx.de"],
       linkReplacements: {

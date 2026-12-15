@@ -1,4 +1,4 @@
-.events-calendar-window { margin-top: 56px; padding: 27px 30px; background: #e6dcc77d; border: 1px solid var(--events-line); border-top: 3px solid var(--events-wine); }
+.events-calendar-window { margin-top: 56px; padding: 27px 30px; background: var(--hb-sheet); border: 1px solid var(--events-line); border-top: 3px solid var(--events-wine); }
 .events-calendar-window > header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; }
 .events-calendar-window h2 { font-size: 31px; margin-top: 4px; }
 .events-calendar-today { margin: 17px 0 15px; padding-bottom: 17px; border-bottom: 1px solid var(--events-line); color: var(--events-muted); font-size: 12px; }

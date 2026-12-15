@@ -1,0 +1,145 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-15T12:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Barbierstube Branwydd/unknown-anelen-spouse.json",
+  "source": {
+    "familyId": "haus-branwydd",
+    "personId": "unknown-anelen-spouse"
+  },
+  "character": {
+    "name": "Owain Brânwydd",
+    "title": "Barbier",
+    "fraktion": "Haus Brânwydd",
+    "role": "Barbier",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Zum langen Kamm · Gwynthor-Stadt",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "Owain übernimmt die festen Termine in den Häusern der Stadt.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-15T12:00:00.000Z",
+    "updatedAt": "2026-12-15T12:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/owain-branwydd-v1.webp",
+    "emotes": [],
+    "emotesOverride": false,
+    "imageSetSchemaVersion": 0,
+    "imageSets": [],
+    "activeImageSetId": "",
+    "imageSetsOverride": false,
+    "inventory": null,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Owain Brânwydd",
+      "stats": [
+        {
+          "label": "Geburtsjahr",
+          "value": "1692"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Barbier"
+        },
+        {
+          "label": "Ort",
+          "value": "Zum langen Kamm · Gwynthor-Stadt"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/owain-branwydd-v1.webp",
+        "biographyTitle": "Barbier",
+        "biographyText": "<p>Owain übernimmt die festen Termine in den Häusern der Stadt.</p>",
+        "documentsTitle": "Familie und Barbierstube",
+        "documents": [
+          {
+            "title": "Haus Brânwydd",
+            "text": "Eintrag im Stammbaum.",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-branwydd&mode=view&person=unknown-anelen-spouse"
+          },
+          {
+            "title": "Zum langen Kamm",
+            "text": "Die Barbierstube am Markt von Gwynthor.",
+            "link": "./AleriaAlmanach.html?entry=branwydd-barbierstube"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--family-tree--unknown-anelen-spouse"
+    },
+    "genealogy": {
+      "worldPersonId": "person--family-tree--unknown-anelen-spouse",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1692",
+      "death": "",
+      "houseId": "house-branwydd",
+      "houseName": "Haus Brânwydd",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-branwydd",
+          "personId": "unknown-anelen-spouse",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-15T12:00:00.000Z",
+          "lastSyncedAt": "2026-12-15T12:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-branwydd&mode=view&person=unknown-anelen-spouse",
+          "fingerprint": "{\"name\":\"Owain Brânwydd\",\"title\":\"Barbier\",\"birth\":\"1692\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-branwydd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-branwydd/owain-branwydd-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"merfyn-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--merfyn-branwydd\",\"name\":\"Merfyn Brânwydd\"},{\"personId\":\"partner-merfyn-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--partner-merfyn-branwydd\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"anelen-gwyllach\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gwyllach--anelen-gwyllach\",\"name\":\"Anelen Gwyllach\"}],\"children\":[{\"personId\":\"teilo-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--teilo-branwydd\",\"name\":\"Teilo Brânwydd\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "merfyn-branwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-branwydd--merfyn-branwydd",
+            "name": "Merfyn Brânwydd"
+          },
+          {
+            "personId": "partner-merfyn-branwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--partner-merfyn-branwydd",
+            "name": "Unbekannte Ehefrau"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "anelen-gwyllach",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-gwyllach--anelen-gwyllach",
+            "name": "Anelen Gwyllach"
+          }
+        ],
+        "children": [
+          {
+            "personId": "teilo-branwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-branwydd--teilo-branwydd",
+            "name": "Teilo Brânwydd"
+          }
+        ]
+      }
+    },
+    "id": "person--family-tree--unknown-anelen-spouse",
+    "age": 48
+  }
+}

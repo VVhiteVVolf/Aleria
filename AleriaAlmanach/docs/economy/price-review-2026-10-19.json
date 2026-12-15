@@ -4,12 +4,12 @@
   "moneyUnit": "Kupfertaler",
   "method": "Interne Konsistenzprüfung einer fiktiven Wirtschaft. Vergleichsskala: 24 KT sparsamer Vierpersonenbedarf + 3 KT freie Mittel; 27 KT Hafenlohn bei sechs Diensttagen. Keine historische Preisstatistik.",
   "summary": {
-    "rows": 1772,
+    "rows": 1778,
     "adjusted": 139,
-    "retained": 1416,
+    "retained": 1422,
     "notOffered": 205,
     "unavailable": 12,
-    "eligibleVenues": 30,
+    "eligibleVenues": 31,
     "horseAndLivestockPriceChanges": 0
   },
   "limitations": [
@@ -258,6 +258,34 @@
       "reason": "Begehbarer Verkaufsort mit Güterangebot."
     },
     {
+      "id": "gwynthor-kerzenmacherei-glynmor",
+      "title": "Kerzenmacherei Glynmor",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Gwynthor-Stadt"
+      ],
+      "eligible": false,
+      "reason": "Kein konkret erwerbbares Güter- oder Badeangebot."
+    },
+    {
+      "id": "branwydd-barbierstube",
+      "title": "Zum langen Kamm",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Gwynthor-Stadt"
+      ],
+      "eligible": true,
+      "reason": "Begehbarer Dienstleistungsbetrieb mit eigener Kalkulation."
+    },
+    {
       "id": "glynnaer-gruene-sehne",
       "title": "Zur Grünen Sehne",
       "tab": "Völker & Kulturen",
@@ -298,20 +326,6 @@
       ],
       "eligible": true,
       "reason": "Begehbarer Verkaufsort mit Güterangebot."
-    },
-    {
-      "id": "gwynthor-kerzenmacherei-glynmor",
-      "title": "Kerzenmacherei Glynmor",
-      "tab": "Völker & Kulturen",
-      "path": [
-        "Cenyr",
-        "Celtigerns Wacht",
-        "Llamreis Ankunft",
-        "Bannkreis Gwynthor",
-        "Gwynthor-Stadt"
-      ],
-      "eligible": false,
-      "reason": "Kein konkret erwerbbares Güter- oder Badeangebot."
     },
     {
       "id": "der-sternenfang-aurdden",
@@ -23539,6 +23553,144 @@
       "after": [
         3,
         3
+      ],
+      "decision": "beibehalten",
+      "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
+    },
+    {
+      "source": "Zum langen Kamm",
+      "moduleId": "branwydd-barbierstube",
+      "id": "service-0",
+      "name": "Rasur",
+      "unit": "Eine Rasur in der Stube oder am Fuhrhof",
+      "price": {
+        "minCopper": 2,
+        "maxCopper": 2
+      },
+      "category": "Dienstleistung",
+      "unchangedService": true,
+      "before": [
+        2,
+        2
+      ],
+      "after": [
+        2,
+        2
+      ],
+      "decision": "beibehalten",
+      "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
+    },
+    {
+      "source": "Zum langen Kamm",
+      "moduleId": "branwydd-barbierstube",
+      "id": "service-1",
+      "name": "Bartschnitt",
+      "unit": "Ein Bartschnitt samt Schnurrbart",
+      "price": {
+        "minCopper": 3,
+        "maxCopper": 3
+      },
+      "category": "Dienstleistung",
+      "unchangedService": true,
+      "before": [
+        3,
+        3
+      ],
+      "after": [
+        3,
+        3
+      ],
+      "decision": "beibehalten",
+      "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
+    },
+    {
+      "source": "Zum langen Kamm",
+      "moduleId": "branwydd-barbierstube",
+      "id": "service-2",
+      "name": "Haarschnitt",
+      "unit": "Ein Haarschnitt für eine Person",
+      "price": {
+        "minCopper": 3,
+        "maxCopper": 3
+      },
+      "category": "Dienstleistung",
+      "unchangedService": true,
+      "before": [
+        3,
+        3
+      ],
+      "after": [
+        3,
+        3
+      ],
+      "decision": "beibehalten",
+      "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
+    },
+    {
+      "source": "Zum langen Kamm",
+      "moduleId": "branwydd-barbierstube",
+      "id": "service-3",
+      "name": "Bartpflege nach ishtaranischer Art",
+      "unit": "Eine Bartpflege mit warmem Tuch und Rosenwasser",
+      "price": {
+        "minCopper": 4,
+        "maxCopper": 4
+      },
+      "category": "Dienstleistung",
+      "unchangedService": true,
+      "before": [
+        4,
+        4
+      ],
+      "after": [
+        4,
+        4
+      ],
+      "decision": "beibehalten",
+      "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
+    },
+    {
+      "source": "Zum langen Kamm",
+      "moduleId": "branwydd-barbierstube",
+      "id": "service-4",
+      "name": "Hausbesuch mit Rasur",
+      "unit": "Ein Besuch in Gwynthor einschließlich Rasur",
+      "price": {
+        "minCopper": 6,
+        "maxCopper": 6
+      },
+      "category": "Dienstleistung",
+      "unchangedService": true,
+      "before": [
+        6,
+        6
+      ],
+      "after": [
+        6,
+        6
+      ],
+      "decision": "beibehalten",
+      "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."
+    },
+    {
+      "source": "Zum langen Kamm",
+      "moduleId": "branwydd-barbierstube",
+      "id": "service-5",
+      "name": "Rosenwasser nachfüllen",
+      "unit": "Eine Füllung für einen kleinen, sauberen Flakon",
+      "price": {
+        "minCopper": 1,
+        "maxCopper": 1
+      },
+      "category": "Dienstleistung",
+      "unchangedService": true,
+      "before": [
+        1,
+        1
+      ],
+      "after": [
+        1,
+        1
       ],
       "decision": "beibehalten",
       "reason": "Dienstleistung bleibt erhalten; Umfang, enthaltene Kammer, Zeit und mögliche Anrechnung werden in der Betriebskalkulation getrennt behandelt."

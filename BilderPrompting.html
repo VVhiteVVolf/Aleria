@@ -6,20 +6,17 @@
 <link rel="stylesheet" href="shared/layout/responsive-widths.css">
 <title>BilderPrompting</title>
 <style>
+@import url("shared/handbook/handbook-ornaments.css");
+
 :root {
-  --ink: #15120f;
-  --muted: #6e6256;
-  --paper: #fffaf0;
-  --panel: rgba(255, 252, 245, 0.96);
-  --panel-strong: #fffefd;
-  --line: #dac8ad;
-  --line-strong: #b59562;
-  --red: #8f2f28;
-  --red-dark: #5d1715;
-  --teal: #1b6f75;
-  --gold: #bd8630;
-  --shadow: 0 18px 42px rgba(31, 20, 12, 0.16);
-  --radius: 8px;
+  --ink: var(--handbook-ink);
+  --muted: var(--handbook-muted);
+  --panel: var(--hb-sheet);
+  --line: var(--handbook-page-rule);
+  --line-strong: var(--handbook-rim);
+  --rubric: var(--handbook-wine);
+  --shadow: 0 7px 22px #301c1233;
+  --radius: 0;
 }
 
 * {
@@ -33,24 +30,9 @@ html {
 body {
   margin: 0;
   color: var(--ink);
-  background:
-    linear-gradient(90deg, rgba(143, 47, 40, 0.05), transparent 28%, rgba(27, 111, 117, 0.06) 72%, transparent),
-    radial-gradient(circle at 12% 12%, rgba(189, 134, 48, 0.16), transparent 28rem),
-    linear-gradient(180deg, #f7efe2 0%, #efe1cc 100%);
-  font-family: Georgia, "Times New Roman", serif;
+  background: var(--hb-paper) fixed;
+  font-family: var(--handbook-text);
   line-height: 1.58;
-}
-
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  opacity: 0.32;
-  background-image:
-    linear-gradient(rgba(21, 18, 15, 0.035) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(21, 18, 15, 0.025) 1px, transparent 1px);
-  background-size: 32px 32px, 32px 32px;
 }
 
 button,
@@ -67,7 +49,7 @@ button {
 .prompt-layout,
 .toast,
 .image-lightbox {
-  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-family: var(--handbook-text);
 }
 
 .page-hero {
@@ -83,26 +65,17 @@ button {
   display: grid;
   gap: 18px;
   grid-template-columns: minmax(0, 1fr) auto;
-  align-items: end;
+  align-items: center;
   padding: clamp(22px, 4vw, 38px);
-  color: #fff9ec;
-  background:
-    linear-gradient(135deg, rgba(42, 20, 16, 0.95), rgba(93, 23, 21, 0.9) 52%, rgba(21, 76, 81, 0.92)),
-    url("https://i.imgur.com/zkVG0s9.png") center 24% / cover;
-  background-blend-mode: multiply;
-  border: 1px solid rgba(255, 249, 236, 0.22);
+  color: var(--handbook-light);
+  background: var(--hb-cover);
+  border: 5px solid transparent;
   border-radius: var(--radius);
   box-shadow: var(--shadow);
   min-height: 245px;
   overflow: hidden;
-}
-
-.hero-panel::after {
-  content: "";
-  position: absolute;
-  inset: auto clamp(16px, 4vw, 44px) 18px;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(255, 249, 236, 0.36), transparent);
+  border-image: var(--hb-frame);
+  position: relative;
 }
 
 .hero-copy {
@@ -111,19 +84,22 @@ button {
 
 .hero-kicker {
   margin: 0 0 10px;
-  color: #f0cf8d;
+  color: var(--handbook-brass);
   font-size: 0.78rem;
   font-weight: 800;
   text-transform: uppercase;
+  letter-spacing: .16em;
 }
 
 .hero-title {
   margin: 0;
-  color: #fff1cf;
-  font-size: clamp(2.25rem, 6vw, 5.2rem);
+  color: var(--handbook-light);
+  font-size: clamp(2rem, 5.5vw, 4.65rem);
   line-height: 0.95;
-  font-weight: 900;
-  text-shadow: 0 5px 24px rgba(0, 0, 0, 0.56);
+  font-weight: 700;
+  text-shadow: 0 2px 6px #160903;
+  font-family: var(--handbook-display);
+  border-bottom: 0;
 }
 
 .hero-subtitle {
@@ -135,24 +111,29 @@ button {
 
 .hero-stats {
   display: grid;
-  grid-template-columns: repeat(3, minmax(86px, 1fr));
-  gap: 10px;
-  min-width: min(360px, 100%);
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 6px;
+  min-width: min(310px,100%);
 }
 
 .hero-stat {
-  padding: 14px;
-  background: rgba(255, 249, 236, 0.1);
-  border: 1px solid rgba(255, 249, 236, 0.16);
+  padding: 8px 0;
+  background: transparent;
+  border: 0;
   border-radius: var(--radius);
-  backdrop-filter: blur(8px);
+  text-align: center;
 }
 
 .hero-stat strong {
   display: block;
-  color: #fff;
-  font-size: 1.55rem;
+  color: var(--handbook-brass);
+  font-size: 2.1rem;
   line-height: 1;
+  background: transparent;
+  border: 0;
+  padding: 8px 0;
+  text-align: center;
+  font-family: var(--handbook-display);
 }
 
 .hero-stat span {
@@ -169,31 +150,30 @@ button {
   top: 0;
   z-index: 20;
   display: grid;
-  grid-template-columns: minmax(220px, 1fr) auto auto auto auto;
-  gap: 10px;
+  grid-template-columns: minmax(150px,1fr) repeat(4,auto);
+  gap: 7px;
   max-width: 1440px;
   margin: 0 auto;
   padding: 10px clamp(16px, 4vw, 44px);
-  background: rgba(247, 239, 226, 0.84);
-  border-bottom: 1px solid rgba(181, 149, 98, 0.42);
-  backdrop-filter: blur(14px);
+  background: var(--hb-sheet);
+  border-block: 3px double var(--line);
 }
 
 .prompt-search {
   min-width: 0;
   width: 100%;
-  padding: 12px 14px;
+  padding: 11px 12px 11px 42px;
   color: var(--ink);
-  background: rgba(255, 254, 253, 0.92);
-  border: 1px solid var(--line);
+  background: var(--hb-icon-search) left 10px center / 22px no-repeat, var(--hb-paper);
+  border: 1px solid var(--line-strong);
   border-radius: var(--radius);
   outline: none;
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.75);
 }
 
 .prompt-search:focus {
-  border-color: var(--teal);
-  box-shadow: 0 0 0 3px rgba(27, 111, 117, 0.16);
+  border-color: var(--rubric);
+  box-shadow: 0 0 0 3px #71422633;
 }
 
 .toolbar-button,
@@ -206,22 +186,24 @@ button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
+  gap: .4em;
   min-height: 42px;
-  padding: 0 14px;
-  color: #fff9ec;
-  background: linear-gradient(180deg, var(--red), var(--red-dark));
-  border: 1px solid rgba(93, 23, 21, 0.52);
+  padding: .55rem 1.35rem;
+  color: var(--handbook-light);
+  background: var(--hb-button-dark);
+  border: 1px solid transparent;
   border-radius: var(--radius);
-  box-shadow: 0 8px 18px rgba(93, 23, 21, 0.18);
+  font-weight: 600;
+  font-size: .94rem;
 }
 
 .toolbar-button.secondary,
+.toolbar-button[data-tool="copy"],
 .copy-button,
 .edit-button,
 .editor-action.secondary {
   color: var(--ink);
-  background: linear-gradient(180deg, #fffefd, #f4e6cf);
+  background: var(--hb-sheet);
   border-color: var(--line);
   box-shadow: none;
 }
@@ -247,15 +229,16 @@ button {
 
 .prompt-nav {
   position: sticky;
-  top: 74px;
+  top: 78px;
   align-self: start;
   max-height: calc(100vh - 94px);
   overflow: auto;
-  padding: 14px;
-  background: var(--panel);
-  border: 1px solid var(--line);
+  padding: 16px;
+  background: var(--hb-sheet);
+  border: 5px solid transparent;
   border-radius: var(--radius);
   box-shadow: 0 12px 30px rgba(31, 20, 12, 0.1);
+  border-image: var(--hb-frame);
 }
 
 .prompt-nav-title {
@@ -270,15 +253,15 @@ button {
   display: block;
   padding: 8px 9px;
   color: var(--ink);
-  border-radius: 6px;
   text-decoration: none;
   font-size: 0.9rem;
+  border-bottom: 1px solid var(--line);
 }
 
 .prompt-nav a:hover,
 .prompt-nav a.is-active {
-  color: var(--red-dark);
-  background: rgba(189, 134, 48, 0.14);
+  color: var(--rubric);
+  background: var(--hb-button-gold);
 }
 
 main {
@@ -319,8 +302,9 @@ td > p:has(> br:only-child) {
 h1,
 h2 {
   scroll-margin-top: 96px;
-  color: var(--red-dark);
+  color: var(--rubric);
   line-height: 1.15;
+  font-family: var(--handbook-display);
 }
 
 h1 {
@@ -359,7 +343,7 @@ p:has(> b[style*="font-size:18px"]),
 p:has(> b > span[style*="font-size:20px"]),
 p:has(> span[style*="font-size:18px"] > b) {
   margin: 34px 0 14px;
-  color: var(--red-dark);
+  color: var(--rubric);
   font-size: 1.35rem;
   line-height: 1.2;
 }
@@ -390,24 +374,23 @@ p:has(> img) {
 blockquote {
   position: relative;
   margin: 18px 0 32px;
-  padding: 58px clamp(18px, 3vw, 30px) 24px;
+  padding: 68px clamp(18px, 3vw, 30px) 24px;
   color: #211b16;
-  background:
-    linear-gradient(180deg, rgba(255, 254, 253, 0.98), rgba(255, 250, 240, 0.98));
-  border: 1px solid var(--line);
-  border-left: 5px solid var(--red);
+  background: var(--hb-sheet);
+  border: 5px solid transparent;
   border-radius: var(--radius);
   box-shadow: var(--shadow);
   overflow: hidden;
+  border-image: var(--hb-frame);
 }
 
 blockquote::before {
   content: "";
   position: absolute;
   inset: 0 0 auto;
-  height: 42px;
-  background: linear-gradient(90deg, rgba(143, 47, 40, 0.1), rgba(189, 134, 48, 0.14), rgba(27, 111, 117, 0.1));
-  border-bottom: 1px solid rgba(218, 200, 173, 0.76);
+  height: 52px;
+  background: var(--hb-paper);
+  border-bottom: 1px solid var(--line);
 }
 
 blockquote p {
@@ -417,16 +400,18 @@ blockquote p {
 blockquote span[style*="background-color:#FFFFFF"],
 blockquote span[style*="background-color: #FFFFFF"],
 blockquote span[style*="background-color:rgb(255,255,255)"],
-blockquote span[style*="background-color: rgb(255,255,255)"] {
+blockquote span[style*="background-color: rgb(255,255,255)"],
+blockquote span[style*="background-color: rgb(255, 255, 255)"] {
   background: transparent !important;
 }
 
 blockquote span[style*="background-color:#FF0000"],
-blockquote span[style*="background-color:rgb(255,0,0)"] {
+blockquote span[style*="background-color:rgb(255,0,0)"],
+blockquote span[style*="background-color: rgb(255, 0, 0)"] {
   display: inline;
   padding: 1px 5px;
   color: #fff !important;
-  background: var(--red) !important;
+  background: var(--handbook-wine) !important;
   border-radius: 4px;
 }
 
@@ -435,26 +420,26 @@ blockquote span[style*="background-color:rgb(255,0,0)"] {
   top: 8px;
   right: 10px;
   z-index: 2;
-  min-height: 30px;
-  padding: 0 10px;
-  font-size: 0.78rem;
-  font-weight: 800;
+  min-height: 34px;
+  padding: .33rem .75rem;
+  font-size: .8rem;
+  font-weight: 600;
 }
 
 .edit-button {
   position: absolute;
   top: 8px;
-  right: 148px;
+  right: 172px;
   z-index: 2;
-  min-height: 30px;
-  padding: 0 10px;
-  font-size: 0.78rem;
-  font-weight: 800;
+  min-height: 34px;
+  padding: .33rem .75rem;
+  font-size: .8rem;
+  font-weight: 600;
 }
 
 .prompt-title {
   margin: 34px 0 14px;
-  color: var(--red-dark);
+  color: var(--rubric);
   font-size: 1.35rem;
   line-height: 1.2;
   font-weight: 800;
@@ -484,8 +469,7 @@ blockquote span[style*="background-color:rgb(255,0,0)"] {
   min-height: 30px;
   padding: 0 10px;
   color: #fff9ec;
-  background: rgba(93, 23, 21, 0.92);
-  border-color: rgba(255, 249, 236, 0.3);
+  background: var(--hb-button-dark);
   box-shadow: 0 8px 18px rgba(31, 20, 12, 0.18);
 }
 
@@ -510,10 +494,11 @@ blockquote span[style*="background-color:rgb(255,0,0)"] {
   overflow: auto;
   padding: clamp(18px, 3vw, 28px);
   color: var(--ink);
-  background: var(--panel-strong);
-  border: 1px solid var(--line);
+  background: var(--hb-paper);
+  border: 5px solid transparent;
   border-radius: var(--radius);
   box-shadow: var(--shadow);
+  border-image: var(--hb-frame);
 }
 
 .editor-header {
@@ -526,8 +511,9 @@ blockquote span[style*="background-color:rgb(255,0,0)"] {
 
 .editor-title {
   margin: 0;
-  color: var(--red-dark);
-  font-size: 1.35rem;
+  color: var(--rubric);
+  font-size: 1.9rem;
+  font-family: var(--handbook-display);
 }
 
 .editor-close {
@@ -558,7 +544,7 @@ blockquote span[style*="background-color:rgb(255,0,0)"] {
   width: 100%;
   padding: 11px 12px;
   color: var(--ink);
-  background: #fffefd;
+  background: var(--hb-sheet);
   border: 1px solid var(--line);
   border-radius: var(--radius);
   font: inherit;
@@ -621,13 +607,14 @@ blockquote span[style*="background-color:rgb(255,0,0)"] {
   max-width: min(360px, calc(100vw - 36px));
   padding: 12px 14px;
   color: #fff9ec;
-  background: rgba(21, 18, 15, 0.94);
+  background: var(--hb-cover);
   border: 1px solid rgba(255, 249, 236, 0.18);
   border-radius: var(--radius);
   box-shadow: var(--shadow);
   opacity: 0;
   transform: translateY(10px);
   transition: opacity 160ms ease, transform 160ms ease;
+  border-color: var(--line-strong);
 }
 
 .toast.is-visible {
@@ -667,6 +654,43 @@ blockquote span[style*="background-color:rgb(255,0,0)"] {
   font-size: 1.35rem;
 }
 
+.editor-field input[type="file"]::file-selector-button {
+  background: var(--hb-button);
+  border: 1px solid transparent;
+  color: var(--ink);
+  padding: .5rem 1rem;
+  font: 600 .9rem var(--handbook-text);
+  cursor: pointer;
+}
+
+/* Buchzeichen und Werkzeuge */
+.hero-stat::before, .prompt-nav-title::before, button::before {
+  content: "";
+  display: inline-block;
+  flex: none;
+  width: 1.24em;
+  height: 1.24em;
+  vertical-align: middle;
+  background: var(--tool-icon) center / contain no-repeat;
+}
+.hero-stat::before { width: 2.8rem; height: 2.8rem; }
+.hero-stat:first-child { --tool-icon: var(--hb-icon-scroll); }
+.hero-stat:nth-child(2) { --tool-icon: var(--hb-icon-compass); }
+.hero-stat:last-child { --tool-icon: var(--hb-icon-book); }
+.prompt-nav-title { --tool-icon: var(--hb-icon-book); }
+.prompt-nav-title::before { margin-inline-end: .6rem; width: 2.35em; height: 2.35em; }
+.toolbar-button[data-tool="new"] { --tool-icon: var(--hb-icon-plus); }
+.toolbar-button[data-tool="copy"], .copy-button { --tool-icon: url("shared/handbook/authoring/copy.svg"); }
+.toolbar-button[data-tool="fold"] { --tool-icon: var(--hb-icon-scroll); }
+.toolbar-button[data-tool="reset"] { --tool-icon: var(--hb-icon-back); }
+.edit-button { --tool-icon: var(--hb-icon-quill); }
+.editor-close, .close-lightbox { --tool-icon: var(--hb-icon-close); background: var(--hb-key); min-width: 38px; min-height: 38px; padding: 0; }
+.image-remove-button, .editor-action[data-action="delete"] { --tool-icon: url("shared/handbook/authoring/discard.svg"); }
+.editor-action[data-action="add-image"] { --tool-icon: url("shared/handbook/authoring/image.svg"); }
+.editor-action[data-action="cancel"] { --tool-icon: var(--hb-icon-back); }
+.editor-action[type="submit"] { --tool-icon: var(--hb-icon-save); }
+:focus-visible { outline: 3px double var(--handbook-sepia); outline-offset: 3px; }
+
 @media screen and (min-width: 100rem) {
   :is(.page-hero, .prompt-toolbar, .prompt-layout) {
     max-width: var(--aleria-directory-width);
@@ -677,7 +701,7 @@ blockquote span[style*="background-color:rgb(255,0,0)"] {
   }
 }
 
-@media (max-width: 960px) {
+@media (max-width: 1140px) {
   .hero-panel {
     grid-template-columns: 1fr;
   }
@@ -711,9 +735,17 @@ blockquote span[style*="background-color:rgb(255,0,0)"] {
     padding: 20px;
   }
 
-  .hero-stats {
-    grid-template-columns: 1fr;
-  }
+  .hero-stats { min-width: 0; }
+  .hero-stat span { font-size: .64rem; letter-spacing: .03em; }
+  .hero-title { font-size: clamp(1.65rem, 9.5vw, 3rem); }
+  .prompt-toolbar { position: static; }
+  .copy-button, .edit-button { padding-inline:10px; font-size:.72rem; }
+  .edit-button { right: 151px; }
+  .prompt-nav { max-height:180px; }
+  .toolbar-button { min-height:40px; }
+  .editor-actions { justify-content:stretch; }
+  .editor-action { flex:auto; }
+  .toolbar-button { padding-inline:28px; }
 
   .prompt-toolbar {
     grid-template-columns: 1fr;
@@ -724,7 +756,7 @@ blockquote span[style*="background-color:rgb(255,0,0)"] {
   }
 
   blockquote {
-    padding: 56px 14px 18px;
+    padding: 64px 14px 18px;
   }
 }
 </style>
@@ -3621,7 +3653,8 @@ blockquote span[style*="background-color:rgb(255,0,0)"] {
 
   const lightbox = make("div", "image-lightbox");
   const lightboxImage = make("img");
-  const closeLightbox = make("button", "close-lightbox", "x");
+  const closeLightbox = make("button", "close-lightbox", "");
+  closeLightbox.setAttribute("aria-label", "Bildvorschau schließen");
   closeLightbox.type = "button";
   lightbox.append(lightboxImage, closeLightbox);
   document.body.append(lightbox);
@@ -3701,6 +3734,10 @@ blockquote span[style*="background-color:rgb(255,0,0)"] {
   const resetButton = toolbarButtons.find((button) => button.textContent.includes("Zuruecksetzen")) || toolbarButtons[2];
   const newPromptButton = make("button", "toolbar-button", "Neuer Prompt");
   newPromptButton.type = "button";
+  newPromptButton.dataset.tool = "new";
+  copyAllButton.dataset.tool = "copy";
+  expandButton.dataset.tool = "fold";
+  resetButton.dataset.tool = "reset";
   toolbar.insertBefore(newPromptButton, copyAllButton);
   resetButton.textContent = "Suche zuruecksetzen";
 
@@ -3967,7 +4004,7 @@ blockquote span[style*="background-color:rgb(255,0,0)"] {
     <div class="editor-panel" role="dialog" aria-modal="true" aria-labelledby="prompt-editor-title">
       <div class="editor-header">
         <h2 class="editor-title" id="prompt-editor-title">Prompt bearbeiten</h2>
-        <button class="editor-close" type="button" aria-label="Editor schliessen">x</button>
+        <button class="editor-close" type="button" aria-label="Editor schließen"></button>
       </div>
       <form class="editor-form">
         <div class="editor-field">

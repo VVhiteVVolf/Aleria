@@ -42,11 +42,11 @@ function dice(total = 8) {
   };
 }
 
-test('Restitution has 46 independent spells, 18 complete forms and existing optional icons', async () => {
+test('Restitution has 46 independent spells, 18 complete forms and a full set of illustrated icons', async () => {
   assert.equal(entries.length, 46);
   assert.equal(new Set(entries.map(entry => entry.id)).size, 46);
   assert.equal(entries.reduce((sum, entry) => sum + entry.forms.length, 0), 18);
-  assert.equal(entries.filter(entry => entry.iconPath).length, 21);
+  assert.equal(entries.filter(entry => entry.iconPath).length, 46);
   assert.equal(listSpellCatalogEntries().length, 120, 'legacy default is still Elemente');
   assert.equal(listSpellCatalogEntries({ catalog: 'elemente', revision: 1 }).length, 72);
   assert.deepEqual(listSpellCatalogEntries({ catalog: 'restitution', revision: 2 }), []);

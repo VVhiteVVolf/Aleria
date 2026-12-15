@@ -24,6 +24,8 @@ const LOCAL_PORTRAIT_IDS = Object.freeze([
 ]);
 
 export const HOUSE_GWYLLACH_PORTRAITS = Object.freeze({
+  'eirlys-gwyllach': `${PORTRAIT_ROOT}/eirlys-gwyllach-v1.webp`,
+  'gethin-gwyllach': `${PORTRAIT_ROOT}/gethin-gwyllach-v1.webp`,
   ...Object.fromEntries(LOCAL_PORTRAIT_IDS.map(personId => [personId, `${PORTRAIT_ROOT}/${personId}.jpg`])),
   'talyfer-gwyllach': `${PORTRAIT_ROOT}/talyfer-gwyllach-v2.webp`
 });

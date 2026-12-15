@@ -8,7 +8,7 @@ export function renderBusinessLedger(scenario, result, examples, calendar, contr
   const t = result.totals;
   const costRows = [row('Wareneinsatz einschließlich Verlusten', t.materials), row('Geldlöhne', t.payroll), row('Verpflegung und Schlafplätze', t.board, 'Zusätzlich zum Geldlohn; zu Selbstkosten.')].join('')
     + result.overheads.map(item => row(item.label, item.amount, item.note)).join('')
-    + row('Boden- oder Raumpacht', t.rent) + row('Fester Gildenbeitrag', t.guild) + row('Schank- und Marktabgabe', t.levy, 'Auf tatsächlich vereinnahmten Umsatz.')
+    + row('Boden- oder Raumpacht', t.rent) + row('Fester Gildenbeitrag', t.guild) + row('Betriebliche Abgabe', t.levy, 'Auf tatsächlich vereinnahmten Umsatz.')
     + row('Kreditzinsen', t.interest) + row('Kirchlicher Beitrag', t.church, controls.churchEnabled ?? scenario.churchEnabled ? 'Frei wählbare Modellannahme; Bemessungsgrundlage steht bei den Annahmen.' : 'Ausgeschaltet.')
     + row('Laufende Zahlungen insgesamt', t.expenses + t.church, '', true);
   const max = Math.max(t.gross, 1);
@@ -25,7 +25,7 @@ export function renderBusinessLedger(scenario, result, examples, calendar, contr
     ${result.warnings.length ? `<ul class="economy-warnings">${result.warnings.map(warning => `<li>${escape(warning)}</li>`).join('')}</ul>` : ''}
     ${chart}
     <div class="economy-ledger-columns"><section><h3>Laufende Ausgaben · neun Tage</h3>${table(['Posten', 'Betrag'], costRows, 'Betriebliche Ausgaben')}</section>
-      <section><h3>Vom Umsatz zur freien Kasse</h3>${table(['Rechenschritt', 'Betrag'], row('Verkaufte Leistungen', t.gross) + row('Nicht eingegangene Zechen', -t.badDebt) + row('Tatsächliche Einnahmen', t.receipts, '', true)
+      <section><h3>Vom Umsatz zur freien Kasse</h3>${table(['Rechenschritt', 'Betrag'], row('Verkaufte Leistungen', t.gross) + row('Zahlungsausfälle', -t.badDebt) + row('Tatsächliche Einnahmen', t.receipts, '', true)
         + row('Laufende Zahlungen samt Kirche', -(t.expenses + t.church)) + row('Kasse vor Tilgung und Entnahmen', t.operatingCash - t.church, '', true)
         + row('Schuldentilgung', -t.principal, 'Vermindert Schulden; keine Betriebsausgabe.') + row('Erneuerungsrücklage', -t.replacement, 'Gebundenes Geld für künftigen Ersatz, einmal abgezogen.')
         + row('Privater Familienunterhalt', -t.household, 'Entnahme der Inhaber; keine zweite Personalzahlung.') + row('Verbleibende Kasse', t.freeCash, '', true), 'Zahlungsfluss')}
@@ -33,7 +33,7 @@ export function renderBusinessLedger(scenario, result, examples, calendar, contr
         ${result.demandBreakEven == null ? info('Bei bis zu dreifacher Modellnachfrage wird kein ausgeglichener Geldfluss erreicht; Kapazitätsgrenzen bleiben wirksam.') : info(`Schwelle für einen ausgeglichenen Geldfluss: etwa ${numberText(result.demandBreakEven * 100)} % der gewöhnlichen Modellnachfrage, bei unveränderten Preisen und Verträgen.`)}
         ${result.cashRunwayMonths != null ? info(`Die angenommene Anfangskasse deckt dieses Defizit etwa ${numberText(result.cashRunwayMonths)} Monate; neue Kredite sind nicht unterstellt.`) : ''}
       </section></div>
-    <section><h3>Schwache und gute Wochen</h3>${table(['Nachfrage', 'Besuche', 'Umsatz', 'Frei bleibendes Geld'], cases.map(c => `<tr><th scope="row">${escape(c.label)}</th><td>${numberText(c.visits)}</td><td>${money(c.totals.gross)}</td><td class="${signedClass(c.totals.freeCash)}">${money(c.totals.freeCash)}</td></tr>`).join(''), 'Nachfrageszenarien')}${info('Die Nachfrage verändert auch Zimmer und Zusatzbuchungen. Kapazitäten und seltene Angebote bleiben begrenzt. Das sind keine garantierten Jahreseinnahmen.')}</section>
+    <section><h3>Schwache und gute Wochen</h3>${table(['Nachfrage', 'Besuche', 'Umsatz', 'Frei bleibendes Geld'], cases.map(c => `<tr><th scope="row">${escape(c.label)}</th><td>${numberText(c.visits)}</td><td>${money(c.totals.gross)}</td><td class="${signedClass(c.totals.freeCash)}">${money(c.totals.freeCash)}</td></tr>`).join(''), 'Nachfrageszenarien')}${info('Die Nachfrage verändert die Auslastung. Bestehende Kapazitätsgrenzen gelten auch in guten Wochen. Das sind keine garantierten Jahreseinnahmen.')}</section>
     <section><h3>Kalenderhochrechnung</h3>${table(['Zeitraum', 'Umsatz', 'Betriebsgewinn', 'Freie Kasse', 'Restschuld'], projections.map(p => `<tr><th scope="row">${p.label}</th><td>${money(p.totals.gross)}</td><td>${money(p.totals.profit)}</td><td class="${signedClass(p.totals.freeCash)}">${money(p.totals.freeCash)}</td><td>${money(p.debtEnd)}</td></tr>`).join(''), 'Monats- und Jahresdurchschnitt')}${info('Gleichmäßiger Durchschnitt, keine Umsatzgarantie. Restschuld und Zinsen sinken mit der Tilgung; nach Abzahlung endet der Schuldendienst. Wetter, Ausfälle, Festtage und zusätzliche Ruhetage verändern den wirklichen Verlauf.')}</section>
     ${examples.length ? `<details><summary>Die drei Häuser im Vergleich · unveränderte Ausgangsannahmen</summary>${table(['Betrieb', 'Tätige', 'Umsatz / Woche', 'Geldlohn + Kost', 'Freie Kasse'], comparison, 'Vergleich der drei Tavernen')}</details>` : ''}`;
 }

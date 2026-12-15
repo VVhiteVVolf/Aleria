@@ -7,7 +7,7 @@ function getSceneDiceService() {
 function buildSceneDiceControl(threadId = '') {
   return `
     <button class="scene-dice-toggle" type="button" data-scene-dice-action="open" data-comment-thread-id="${escapeHtml(threadId)}" aria-label="3D-Würfel öffnen" title="Würfel">
-      <img src="${escapeHtml(getSceneDiceIcon(20))}" alt="" decoding="async">
+      <img src="./public/assets/archive-handbook/werkzeuge/dice-v1.webp" alt="" decoding="async">
     </button>`;
 }
 

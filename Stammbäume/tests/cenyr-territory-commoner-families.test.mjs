@@ -43,7 +43,11 @@ test('the six reviewed Llysfaen pedigrees retain source ownership, founders and 
     const record = FAMILY_REGISTRY.find(row => row.id === id);
     const { family } = record;
     assert.equal(family.document.houseProfile.seat, 'Llysfaen', id);
-    assert.equal(family.extensions.sourceRevision, 9, id);
+    const marriages = { 'haus-jernigan': 2, 'haus-talfryn': 1 };
+    const alliances = family.partnerships.filter(entry =>
+      entry.extensions?.crossFamilyRelationship?.counterpartFamilyId === 'haus-branwydd');
+    assert.equal(alliances.length, marriages[id] ?? 0, id);
+    assert.equal(family.extensions.sourceRevision, marriages[id] ? 10 : 9, id);
     assert.equal(family.extensions.registryManagedEntitySourceRevision, 5, id);
     assert.equal(family.extensions.blankFamily, false, id);
     assert.ok(family.persons.length >= review.personMinimum, id + ': total people');

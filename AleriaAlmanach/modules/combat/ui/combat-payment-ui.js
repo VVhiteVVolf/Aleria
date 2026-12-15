@@ -1,4 +1,4 @@
-import { getCombatResourceIconPresentation } from '../combat-resource-icons.js?v=20260803-composer-design-v1';
+import { getCombatResourceIconPresentation } from '../combat-resource-icons.js?v=20261215-combat-icons-v1';
 import { COMBAT_ACTION_RESOURCE_DEFINITIONS } from '../combat-action-economy.js?v=20260905-resource-balance-v2';
 import { getSpellSlotLevel, isSpellSlotResource as isConfiguredSpellSlotResource } from '../combat-spell-slots.js?v=20260803-character-creation-v1';
 

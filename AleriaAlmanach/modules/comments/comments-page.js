@@ -1,18 +1,18 @@
 // Comment page and embedded comment shell builders.
-const COMMENT_ACTION_ICONS = {
-  comment: 'https://i.imgur.com/II1nzyS.png',
-  object: 'https://i.imgur.com/4o2fpMy.png',
-  module: '../IconOrdner/Buttom Icons/Modulicon.png',
-  attachment: 'https://i.imgur.com/JAKyimG.png',
-  transition: 'https://i.imgur.com/MHOEe96.png',
-  time: 'https://i.imgur.com/Q9FVnjc.png',
-  rest: '../IconOrdner/Buttom Icons/Rasten.png',
-  encounter: '../IconOrdner/Buttom Icons/Kampfstarter.png',
-  poll: 'https://i.imgur.com/jeMqIr7.png',
-  herausforderung: './assets/scene-elements/icons/web/challenge-v1.webp',
-  phase: './public/assets/combat-phase-counter/counter-v1.webp',
-  fazit: '../IconOrdner/Buttom Icons/Fazit.png'
-};
+const COMMENT_ACTION_ICONS = Object.freeze({
+  comment: './public/assets/archive-handbook/werkzeuge/quill-v1.webp',
+  object: './public/assets/archive-handbook/werkzeuge/bag-v1.webp',
+  module: './public/assets/archive-handbook/werkzeuge/book-v1.webp',
+  attachment: './public/assets/archive-handbook/werkzeuge/bildtafel-v1.svg',
+  transition: './public/assets/archive-handbook/werkzeuge/path-v1.svg',
+  time: './public/assets/archive-handbook/werkzeuge/clock-v1.webp',
+  rest: './public/assets/archive-handbook/werkzeuge/leaf-v1.webp',
+  encounter: './public/assets/archive-handbook/werkzeuge/szenenkampf-v1.svg',
+  poll: './public/assets/archive-handbook/werkzeuge/check-v1.svg',
+  herausforderung: './public/assets/archive-handbook/werkzeuge/forderung-v1.svg',
+  phase: './public/assets/archive-handbook/werkzeuge/spielphase-v1.svg',
+  fazit: './public/assets/archive-handbook/werkzeuge/scroll-v1.webp'
+});
 
 function buildCommentActionIcon(iconKey) {
   const src = COMMENT_ACTION_ICONS[iconKey] || '';
@@ -115,13 +115,17 @@ function buildSessionPage(page, entry, pageIndex, total) {
     : 'clamp(380px, 36vw, 560px)';
   const threadId = getSessionThreadId(entry.id, getPageCommentThreadKey(page, pageIndex));
   const bubblePreference = window.AleriaCommentBubbles;
+  // Built-in scenes use site-root paths. Keep a locally mounted Almanach in its own directory.
+  const sceneImage = String(page.image || 'https://i.imgur.com/pEuJo6v.png');
+  const sceneSource = globalThis.location?.pathname?.includes('/AleriaAlmanach/')
+    ? sceneImage.replace(/^\/AleriaAlmanach\//, './') : sceneImage;
   const imageSettings = page.imageFit || page.imagePosition
     ? buildModuleImageElementAttrs(page, 'cover', 'center center') : '';
   return `
     ${nav}
     <div class="session-page${focusMode ? ' session-focus-mode' : ''}" data-animated-bubbles="${bubblePreference?.isEnabled() === true}">
       <div class="session-art-col" id="modal-img-col-el" style="width:${imgW};">
-        <img src="${sanitizeImageSrc(page.image || 'https://i.imgur.com/pEuJo6v.png')}" alt="${escapeHtml(entry.title)}" loading="eager" decoding="async" fetchpriority="high"${imageSettings}>
+        <img src="${sanitizeImageSrc(sceneSource)}" alt="${escapeHtml(entry.title)}" loading="eager" decoding="async" fetchpriority="high"${imageSettings}>
         <div class="session-art-overlay"></div>
         <div class="session-art-stamp">${escapeHtml(entry.stamp)}</div>
       </div>

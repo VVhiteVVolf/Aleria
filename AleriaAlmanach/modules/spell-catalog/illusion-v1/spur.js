@@ -1,0 +1,161 @@
+export const spur = [
+  {
+    "section": "spur",
+    "sourceId": "IL09",
+    "slug": "klopfgeist",
+    "name": "Klopfgeist",
+    "level": 0,
+    "actions": "B",
+    "role": "Ablenkung",
+    "summary": "Ein Klopfzeichen auf der anderen Seite",
+    "range": "6 m · eine sichtbare Fläche",
+    "duration": "Sofort.",
+    "requirements": "Mit einem Knöchel auf den Daumen tippen.",
+    "effect": "Du klopfst mit dem Knöchel gegen deinen Daumen. An der Rückseite der gewählten Fläche antwortet dein Klopfen im selben Takt. Ein verabredetes Türzeichen lässt sich so vom Treppenabsatz aus geben.",
+    "limits": "Höchstens sechs Schläge in einem Atemzug. Nur der Klang entsteht. Riegel, die auf Erschütterung ansprechen, bleiben zu.",
+    "manualResolution": "Gib den Takt vor. Der Klang trägt so weit wie gewöhnliches Klopfen von Hand."
+  },
+  {
+    "section": "spur",
+    "sourceId": "IL10",
+    "slug": "duft-des-warmen-brotes",
+    "name": "Duft des warmen Brotes",
+    "level": 0,
+    "actions": "A",
+    "role": "Duftbild",
+    "summary": "Eine vertraute Speise weist den Weg zu einem Versteck",
+    "range": "3 m · eine handgroße Stelle",
+    "duration": "5 Minuten.",
+    "requirements": "Einen vertrauten Duft aus dem Gedächtnis wählen.",
+    "effect": "Aus der bezeichneten Stelle steigt der Duft einer Speise, die du gut kennst. Selbst in einer Gasse voller Gerüche erkennt ein Eingeweihter aus drei Schritten Entfernung, hinter welchem Fenster es nach dem Kümmelbrot seiner Kindheit riecht.",
+    "limits": "Alle in der Nähe können den Duft bemerken. Er überdeckt keine Spuren und stillt keinen Hunger. Starker Wind trägt ihn fort.",
+    "manualResolution": "Bestimme den Duft und bezeichne die Stelle. Auf einem beweglichen Gegenstand reist der Duft mit."
+  },
+  {
+    "section": "spur",
+    "sourceId": "IL11",
+    "slug": "schritte-im-staub",
+    "name": "Schritte im Staub",
+    "level": 1,
+    "actions": "A",
+    "role": "Fährte",
+    "summary": "Sechs falsche Fußabdrücke",
+    "range": "9 m · lockerer Boden",
+    "duration": "10 Minuten.",
+    "requirements": "Ein Abdruck als Vorbild.",
+    "effect": "Sechs weitere Abdrücke setzen die Spur in eine gewählte Richtung fort. Das Auge sieht selbst die kleinen Steine in der Sohle.",
+    "limits": "Die Erde bleibt glatt. Wer die Spur abtastet, durchschaut sie.",
+    "manualResolution": "Zeige, wo die falsche Spur abzweigt. Echte Abdrücke auf dem anderen Weg bleiben sichtbar.",
+    "forms": [
+      {
+        "level": 3,
+        "actions": "A+R",
+        "summary": "Achtzehn Abdrücke",
+        "changes": "Die Spur darf aus bis zu 18 Abdrücken bestehen",
+        "effect": "Bis zu achtzehn weitere Abdrücke setzen die Spur in eine gewählte Richtung fort. Das Auge sieht selbst die kleinen Steine in der Sohle."
+      }
+    ]
+  },
+  {
+    "section": "spur",
+    "sourceId": "IL12",
+    "slug": "die-stimme-hinterm-vorhang",
+    "name": "Die Stimme hinterm Vorhang",
+    "level": 2,
+    "actions": "A",
+    "role": "Stimmenbild",
+    "summary": "Ein kurzer Satz an fremdem Ort",
+    "range": "12 m · ein sichtbarer Punkt",
+    "duration": "Einmalig.",
+    "requirements": "Die eigene Stimme muss hörbar flüstern können.",
+    "effect": "Was du in die Hand flüsterst, erklingt am gewählten Punkt als ein kurzer Ruf in deiner eigenen Stimme. Du kannst einen Gruß aus einem leeren Fenster schicken oder vom falschen Ende des Gangs aus antworten.",
+    "limits": "Keine Stimmkopie. Der Satz übermittelt weder einen Zauber noch ein Befehlswort für ein Artefakt.",
+    "manualResolution": "Gib den Ruf wörtlich wieder. Nahe bei dir kann man noch das ursprüngliche Flüstern hören.",
+    "forms": [
+      {
+        "level": 4,
+        "actions": "A+R",
+        "summary": "Eine Stimme aus 24 m",
+        "changes": "Die Reichweite steigt auf 24 m",
+        "range": "24 m · ein sichtbarer Punkt"
+      }
+    ]
+  },
+  {
+    "section": "spur",
+    "sourceId": "IL13",
+    "slug": "spur-des-hirsches",
+    "name": "Spur des Hirsches",
+    "level": 3,
+    "actions": "A+R",
+    "role": "Fährte",
+    "summary": "Eine Duftspur von 30 m",
+    "range": "Berührung · bis zu 30 m selbst gegangener Weg",
+    "duration": "1 Stunde.",
+    "requirements": "Ein Haar, eine Stofffaser oder ein anderes frisches Duftmuster.",
+    "effect": "Du streichst mit der Duftprobe über deine Sohlen. Auf dem Weg, den du jetzt zurücklegst, wittert eine feine Nase den Urheber der Probe. An einer Weggabelung kannst du so eine zweite Fährte vom Rastplatz wegführen.",
+    "limits": "Der eigene Geruch bleibt bestehen. Kreuzende Wasserläufe und starker Regen unterbrechen die falsche Fährte.",
+    "manualResolution": "Zeichne den Teil des Weges ein, auf dem du die Fährte legst. Einmal unterbrochen, lässt sie sich nur jenseits der Lücke wieder aufnehmen.",
+    "forms": [
+      {
+        "level": 5,
+        "actions": "A+R",
+        "summary": "Eine Duftspur von 90 m",
+        "changes": "Der begangene Pfad darf bis zu 90 m lang sein",
+        "range": "Berührung · bis zu 90 m selbst gegangener Weg"
+      }
+    ]
+  },
+  {
+    "section": "spur",
+    "sourceId": "IL14",
+    "slug": "fehlgelaeut",
+    "name": "Fehlgeläut",
+    "level": 4,
+    "actions": "R+B",
+    "role": "Gegenbild",
+    "summary": "Ein zweites, versetztes Signal",
+    "range": "18 m · ein wahrgenommenes Rufzeichen",
+    "duration": "Ein Echo im selben Zug.",
+    "requirements": "Das Signal muss hörbar und sein Ursprung erkennbar sein.",
+    "effect": "Ein zweiter Glockenschlag oder Hornruf erklingt täuschend echt am gewählten Punkt. Nur du hörst am leichten Zittern des letzten Tons, welcher Ruf von dir stammt.",
+    "limits": "Der erste Ruf bleibt hörbar. Ein magischer Befehl, eine Botschaft und ihr regeltechnischer Effekt werden nicht kopiert.",
+    "manualResolution": "Beide Richtungen angeben. Eingeweihte können den zuerst gehörten Ruf verfolgen.",
+    "trigger": "Unmittelbar nach einem kurzen Hornruf oder Glockenschlag."
+  },
+  {
+    "section": "spur",
+    "sourceId": "IL15",
+    "slug": "der-reiter-ohne-ross",
+    "name": "Der Reiter ohne Ross",
+    "level": 5,
+    "actions": "A+R+B",
+    "role": "Sinnestäuschung",
+    "summary": "Eine Reiterschar wird um die nächste Biegung hörbar",
+    "range": "24 m · ein Weg von höchstens 30 m Länge",
+    "duration": "3 Runden.",
+    "requirements": "Ein durchgehend sichtbarer Weg und ein Hufeisen.",
+    "effect": "Hufschläge, Zaumzeug und das Schnauben von bis zu sechs Pferden sind auf dem Weg zu hören. Auf trockenem Boden steigt Staub auf. Du bestimmst, ob der kleine Trupp heranprescht, am Tor anhält oder sich entfernt.",
+    "limits": "Wer zwischen die Staubwirbel blicken kann, sieht den leeren Weg. Der Staub verdeckt niemanden und die Hufe hinterlassen keine Abdrücke.",
+    "manualResolution": "Lege Startpunkt und Richtung fest. Der Klang wandert bis zu 10 m je Runde. Ein Halt lässt die Pferde auf der Stelle scharren.",
+    "concentration": true
+  },
+  {
+    "section": "spur",
+    "sourceId": "IL16",
+    "slug": "heimkehr-der-flotte",
+    "name": "Heimkehr der Flotte",
+    "level": 8,
+    "actions": "A+S+R",
+    "role": "Schauspiel",
+    "summary": "Bis zu sechs Schiffe laufen scheinbar in den Hafen ein",
+    "range": "90 m · ein Uferabschnitt von 30 m",
+    "duration": "10 Minuten.",
+    "requirements": "Freier Blick auf offenes Wasser und ein Stück Tauwerk.",
+    "effect": "Bis zu sechs Segel kommen in Sicht. Du bestimmst ihre Farben, die Flaggen und die Reihenfolge, in der die Schiffe auf die Reede ziehen. Über das Wasser tragen Ruder und die Rufe der Mannschaften. Zum Schluss fällt unter lautem Kettenrasseln der Anker.",
+    "limits": "Die Bilder bewegen sich nur auf dem Wasser vor dem bezeichneten Ufer. Kein Kiel zieht eine Furche. Ein Boot, das einen Rumpf durchquert, lässt dieses Schiff samt Stimmen zerfallen.",
+    "manualResolution": "Lege für jedes Schiff den Ankerplatz und einen Ruf an die Hafenwache fest. Auf eine Rückfrage weiß die Mannschaft keine Antwort.",
+    "concentration": true,
+    "ritual": "Fünf Minuten lang für jedes der höchstens sechs vermeintlichen Schiffe einen Knoten ins Tau schlagen."
+  }
+];

@@ -1,4 +1,4 @@
-function renderCommentSegmentList() {
+﻿function renderCommentSegmentList() {
   const list = document.getElementById('cf-segment-list');
   if (!list) return;
   if (!_commentSegments.length) _commentSegments = [makeCommentSegment('speech')];
@@ -12,12 +12,7 @@ function renderCommentSegmentList() {
     const textareaId = getCommentSegmentTextareaId(segment, false);
     return `
       <div class="comment-segment-card comment-segment-${segment.kind}" data-segment-id="${segment.id}">
-        <div class="comment-segment-head${canRemove ? ' has-remove' : ''}">
-          <div class="comment-segment-title">Abschnitt ${idx + 1}${twins ? ' · Zwillingsdialog' : ''}</div>
-          ${getCommentSegmentDurationControl(segment, false)}
-          ${twins ? '' : `<div class="comment-segment-types">${getSegmentTypeButtons(segment)}</div>`}
-          ${canRemove ? `<button type="button" class="comment-segment-remove" data-action="remove-comment-segment" data-segment-id="${escapeHtml(segment.id)}" title="Abschnitt entfernen">x</button>` : ''}
-        </div>
+        ${buildCommentSegmentHeader(segment, idx, { canRemove })}
         ${twins ? AleriaCommentTwins.renderEditor(segment) : segment.kind === 'sceneitem' ? window.AleriaSceneItems?.renderComposer?.(segment) || '' : `
         ${getCommentSegmentActorControl(segment, false)}
         ${getSegmentSideControl(segment, false)}

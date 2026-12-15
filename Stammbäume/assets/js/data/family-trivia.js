@@ -28,6 +28,7 @@ export const REVISED_FAMILY_TRIVIA = [
 ];
 
 export const NEW_FAMILY_TRIVIA = [
+  { id: 'haus-branwydd-chronik-01', houseId: 'haus-branwydd', text: 'Der Barbier Artemir Korugan, Gründer des Hauses Brânwydd, wurde 123 Jahre alt. Als er längst blind war und am Stock ging, erkannte er seinen alten Reisegefährten Myrddin Draig noch am Schritt.' },
   { id: 'angor-chronik-01', houseId: 'angor', text: 'Huw Saethwyr ernannte Kynwrig Angor zunächst zum Hauptmann von Caer Gwaunhir. Später übertrug er ihm dort das Amt des Lehenswarts auf Lebenszeit.' },
   { id: 'gorwel-1-chronik-01', houseId: 'gorwel-1', text: 'Die Gorwel betreiben in Morfaen eine Seefahrtschule. Dort lernen auch junge Angehörige der Saethwyr, auf See zu navigieren.' },
   { id: 'tymestl-chronik-01', houseId: 'tymestl', text: 'Am befestigten Stammsitz der Tymestl bei Morfaen liegen ein eigener Hafen und eine kleine Werft. Dort baut und repariert die Familie Schiffe.' },

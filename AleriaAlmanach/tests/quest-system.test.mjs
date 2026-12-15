@@ -216,3 +216,43 @@ test('legacy boards decode their actual serialized data field when no published 
   const result=await readQuestBoardSource({id:'board'},{readPublished:async()=>null,readLegacy:async()=>({data:'{"zettel":[{"id":"legacy"}]}'})});
   assert.equal(result.state.zettel[0].id,'legacy');
 });
+
+test('a guest can load authored notices alongside live board updates when the initial board has no readable legacy document', async t => {
+  const boards = [{ id: 'initial' }, { id: 'live' }];
+  const authored = { zettel: [{ id: 'paper', typ: 'quest', title: 'Aus dem Katalog' }] };
+  const scope = vm.createContext({ window: {} });
+  vm.runInContext(await readFile(new URL('../../Anzeigetafeln/assets/js/data/authored-notices.js', import.meta.url), 'utf8'), scope);
+  const store = createQuestStore({ boards, quests: questsFromBoard(boards[0], authored) }, {
+    mergeBoard: (board, state) => questsFromBoard(board, board.id === 'initial'
+      ? scope.window.TafelAuthoredNotices.merge(state, authored) : state)
+  });
+  t.after(() => store.destroy());
+  let update;
+  store.connect({ subscribe(next) { update = next; return () => {}; }, watchAccess() { return () => {}; } });
+  for (const [title, code] of [['Erster Stand', 'permission-denied'], ['Aktualisiert', null]]) {
+    const rows = await Promise.all(boards.map(board => readQuestBoardSource(board, {
+      readPublished: async () => board.id === 'initial' ? { revision: 0, state: null }
+        : { revision: 1, state: { zettel: [{ id: 'online', typ: 'quest', title }] } },
+      async readLegacy() {
+        if (code) throw Object.assign(Error('Altbestand gesperrt'), { code });
+        return null;
+      }
+    })));
+    await update({ boards: rows, source: 'boards' });
+    assert.equal(store.snapshot().error, '');
+    assert.deepEqual(store.snapshot().quests.map(row => row.title), ['Aus dem Katalog', title]);
+  }
+});
+
+test('a revision-zero placeholder still accepts readable legacy data and reports real source errors', async () => {
+  const initial = { revision: 0, state: null };
+  const read = (published, readLegacy) => readQuestBoardSource({ id: 'board' }, { readPublished: async () => published, readLegacy });
+  const state = { zettel: [{ id: 'legacy' }] };
+  assert.deepEqual((await read(initial, async () => ({ data: JSON.stringify(state) }))).state, state);
+  await assert.rejects(read(initial, async () => ({ data: '{' })), SyntaxError);
+  await assert.rejects(read(initial, async () => { throw Error('offline'); }), /offline/);
+  const denied = Object.assign(Error('Altbestand gesperrt'), { code: 'permission-denied' });
+  for (const published of [null, { revision: 0 }, { state: null }, { revision: 1, state: null }]) {
+    await assert.rejects(read(published, async () => { throw denied; }), denied);
+  }
+});

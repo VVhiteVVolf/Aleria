@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" stroke="#422417" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5">
+  <circle cx="100" cy="100" r="95" fill="#d5ab60"/>
+  <circle cx="100" cy="100" r="91" fill="#733d28" stroke-width="1.4"/>
+  <circle cx="100" cy="100" r="86" fill="none" stroke="#efcc82" stroke-width="3.5" stroke-dasharray="1 9"/>
+  <circle cx="100" cy="100" r="80" fill="#efd29c"/>
+  <circle cx="100" cy="100" r="76" fill="none" stroke="#9e7034" stroke-width="1.5" stroke-dasharray="2 3"/>
+  <g fill="#cfaa6c" stroke="#a07947" stroke-width="1">
+    <path d="M100 24L108 92L176 100L108 108L100 176L92 108L24 100L92 92Z"/>
+    <path d="M47 48L100 92L153 48L108 100L153 152L100 108L47 152L92 100Z"/>
+  </g>
+  <g id="horn" stroke-width="2.1">
+    <path d="M92 57Q59 50 42 21Q40 55 74 75L102 81" fill="#d5aa5e"/>
+    <path d="M84 67Q53 51 46 32Q53 55 78 71" fill="#663520"/>
+    <path d="M80 76Q55 62 31 73Q43 99 77 91L84 77" fill="#be9254"/>
+    <path d="M76 84Q52 72 39 76L57 85Q68 84 78 89" fill="#482419"/>
+  </g><use href="#horn" transform="translate(200) scale(-1 1)"/>
+  <path d="M99 48Q74 37 65 67L71 96L85 127L80 146Q100 163 120 146L115 127L129 96L135 67Q126 37 99 48Z" fill="#b88148"/>
+  <g id="cheek" stroke-width="1.6">
+    <path d="M97 53L88 67L75 68L93 85L96 119L87 123L79 99L69 89L73 70Z" fill="#54291d"/>
+    <path d="M71 80L90 91L74 88Z" fill="#f3d288"/>
+    <path d="M88 94L80 95L90 103M86 106L91 117M92 64L98 59M95 69L100 82" fill="none"/>
+  </g><use href="#cheek" transform="translate(200) scale(-1 1)"/>
+  <path d="M84 122Q100 117 116 122L121 136L117 147Q100 151 83 147L79 136Z" fill="#ebc47a"/>
+  <path d="M92 138Q78 133 86 128Q93 126 92 138ZM108 138Q122 133 114 128Q107 126 108 138Z" fill="#4d291d"/>
+  <path d="M92 136A11 11 0 1 0 108 136" fill="none" stroke="#57361b" stroke-width="6"/><path d="M92 136A11 11 0 1 0 108 136" fill="none" stroke="#f8d77f" stroke-width="3"/>
+</svg>

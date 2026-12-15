@@ -1,0 +1,163 @@
+export const nachhall = [
+  {
+    "section": "nachhall",
+    "sourceId": "ER33",
+    "slug": "letzte-waerme",
+    "name": "Letzte Wärme",
+    "level": 0,
+    "actions": "A",
+    "role": "Befund",
+    "summary": "Die letzte Wärme einer Berührung sichtbar machen",
+    "range": "Berührung · ein Gegenstand",
+    "duration": "Sofort.",
+    "requirements": "Die Oberfläche liegt frei.",
+    "effect": "Ein matter Glanz zeichnet nach, wo der Gegenstand in den letzten zehn Minuten zuletzt erwärmt wurde. Auf einem eben abgestellten Krug kann noch der Umriss einer Hand leuchten, auf der Bank ein verlassener Sitzplatz.",
+    "limits": "Feuer, Hände und Sonne können dieselbe Wärme hinterlassen. Die jüngste Erwärmung überdeckt die älteren. Fingerabdrücke und Namen lassen sich nicht ablesen.",
+    "manualResolution": "Beschreibe nur Größe und Lage der letzten belegten Wärmespur. Fehlt sie, bleibt der Gegenstand matt."
+  },
+  {
+    "section": "nachhall",
+    "sourceId": "ER34",
+    "slug": "staub-der-schwelle",
+    "name": "Staub der Schwelle",
+    "level": 1,
+    "actions": "A",
+    "role": "Spurensuche",
+    "summary": "Eine Bewegungsrichtung an der Schwelle",
+    "range": "Berührung · eine Türschwelle",
+    "duration": "Einmaliger Befund.",
+    "requirements": "Staub, Feuchtigkeit oder eine andere ungestörte Trittspur.",
+    "effect": "Ein Schimmer folgt dem letzten erkennbaren Schritt aus der vergangenen Stunde. Du erkennst, ob er hineinführte oder hinaus.",
+    "limits": "Keine Anzahl oder Identität. Verwischte und einander überlagernde Spuren können unlesbar sein.",
+    "manualResolution": "Die Richtung des letzten belegten Tritts nennen.",
+    "forms": [
+      {
+        "level": 3,
+        "actions": "A+R",
+        "summary": "Eine ältere Trittspur",
+        "changes": "Das Zeitfenster reicht bis zu sechs Stunden zurück",
+        "effect": "Ein Schimmer folgt dem letzten erkennbaren Schritt der vergangenen sechs Stunden. Du erkennst, ob er hineinführte oder hinaus."
+      }
+    ]
+  },
+  {
+    "section": "nachhall",
+    "sourceId": "ER35",
+    "slug": "kerbe-im-tisch",
+    "name": "Kerbe im Tisch",
+    "level": 2,
+    "actions": "A",
+    "role": "Befund",
+    "summary": "Das Alter einer Beschädigung eingrenzen",
+    "range": "Berührung · ein Riss oder eine Kerbe",
+    "duration": "Einmaliger Befund.",
+    "requirements": "Unveränderte Bruchränder an Holz, Glas oder Stein.",
+    "effect": "Der Rand leuchtet weiß, gelb oder grau. Du erkennst, ob die Beschädigung in der letzten Stunde, am letzten Tag oder in der letzten Woche entstand.",
+    "limits": "Bei älteren oder nachbearbeiteten Stellen bleibt die Farbe aus. Kein Rückschluss auf Absicht oder Verursacher.",
+    "manualResolution": "Das engste zutreffende Zeitfenster nennen."
+  },
+  {
+    "section": "nachhall",
+    "sourceId": "ER36",
+    "slug": "der-klang-im-krug",
+    "name": "Der Klang im Krug",
+    "level": 3,
+    "actions": "A+R",
+    "role": "Nachhall",
+    "summary": "Den lautesten Augenblick in einem Tonkrug nachhören",
+    "range": "Berührung · ein leerer Tonkrug",
+    "duration": "Einmalig, höchstens 3 Sekunden.",
+    "requirements": "Ein offenes, unbeschädigtes Tongefäß stand die letzte Stunde unbewegt am selben Platz.",
+    "effect": "Hältst du das Gefäß ans Ohr, hörst du den lautesten Augenblick der letzten Stunde und die angrenzenden Geräusche noch einmal. So hörst du etwa, ob vor dem Klirren der Scheibe bereits ein Türschloss schnappte. Stimmen bleiben ein Gemurmel.",
+    "limits": "Gleich laute Geräusche überlagern sich. Der Krug gibt seinen Nachhall nur einmal preis.",
+    "manualResolution": "Bestimme den lautesten belegten Klang am Standort des Krugs und gib den Ausschnitt in der richtigen Reihenfolge wieder.",
+    "forms": [
+      {
+        "level": 5,
+        "actions": "A+S",
+        "summary": "Neun Sekunden Nachhall mit verständlichen Worten",
+        "changes": "Der Nachhall dauert bis zu 9 Sekunden und gibt hörbare Worte im ursprünglichen Wortlaut wieder",
+        "duration": "Einmalig, höchstens 9 Sekunden.",
+        "effect": "Im Tonkrug hörst du den lautesten Augenblick der letzten Stunde samt den Geräuschen unmittelbar davor und danach. Auch Worte, die man am Platz des Kruges verstehen konnte, erklingen deutlich in der Sprache des Sprechers."
+      }
+    ]
+  },
+  {
+    "section": "nachhall",
+    "sourceId": "ER37",
+    "slug": "haende-am-ring",
+    "name": "Hände am Ring",
+    "level": 4,
+    "actions": "A+R",
+    "role": "Vergleich",
+    "summary": "Den letzten Träger mit einer Probe vergleichen",
+    "range": "Berührung · ein Schmuckstück",
+    "duration": "Einmaliger Befund.",
+    "requirements": "Ein zweites Stück, dessen Träger sicher bekannt ist.",
+    "effect": "Beide Schmuckstücke fühlen sich gleich warm an, wenn sie in den letzten drei Tagen zuletzt von derselben Person getragen wurden. Bei sicheren unterschiedlichen Trägern bleibt eines kühl.",
+    "limits": "Kurze Berührung zählt nicht. Unklare oder fehlende Spuren lassen beide Stücke kalt. Kein fremder Name wird offenbart.",
+    "manualResolution": "Nur tatsächliches Tragen für wenigstens eine Stunde vergleichen."
+  },
+  {
+    "section": "nachhall",
+    "sourceId": "ER38",
+    "slug": "erinnerung-im-wasser",
+    "name": "Erinnerung im Wasser",
+    "level": 5,
+    "actions": "A+R+B",
+    "role": "Erinnerung",
+    "summary": "Ein Erinnerungsbild festhalten und abzeichnen",
+    "range": "Berührung · eine willige Person",
+    "duration": "1 Minute.",
+    "requirements": "Die Person beugt sich über eine ruhige Wasserschale.",
+    "effect": "Eine erlebte Szene des letzten Tages spiegelt sich im Wasser. Das Ziel kann das Bild anhalten, um ein gesehenes Gesicht abzuzeichnen oder den Verlauf eines Wegs nachzufahren. Auf eine Probe zur Erinnerung an ein einzelnes Detail erhält es Vorteil.",
+    "limits": "Nur was das Ziel damals wahrnahm, erscheint im Wasser. Irrtümer und Täuschungen bleiben erhalten. Andere sehen allein die Zeichnung, die es anfertigt.",
+    "manualResolution": "Die Frage vorab festlegen. Pro Szene ein Versuch.",
+    "concentration": true,
+    "forms": [
+      {
+        "level": 7,
+        "actions": "A+S",
+        "summary": "Eine Erinnerung der letzten Woche",
+        "changes": "Die gewählte Szene darf bis zu sieben Tage zurückliegen",
+        "effect": "Eine erlebte Szene der letzten sieben Tage spiegelt sich im Wasser. Das Ziel kann das Bild anhalten, um ein gesehenes Gesicht abzuzeichnen oder den Verlauf eines Wegs nachzufahren. Auf eine Probe zur Erinnerung an ein einzelnes Detail erhält es Vorteil."
+      }
+    ]
+  },
+  {
+    "section": "nachhall",
+    "sourceId": "ER39",
+    "slug": "die-letzte-wache",
+    "name": "Die letzte Wache",
+    "level": 8,
+    "actions": "A+S",
+    "role": "Nachhall",
+    "summary": "Drei Ereignisse einer vergangenen Wache nacherleben",
+    "range": "Berührung · ein fester Beobachtungsplatz",
+    "duration": "3 Minuten.",
+    "requirements": "Die Stelle und eine bestimmte Stunde der letzten Nacht benennen.",
+    "effect": "Der Stein wirft die Schatten derer an die Wand, die den Posten hielten. Du kannst drei Augenblicke der gewählten Stunde aufrufen, etwa das Eintreffen der Ablösung, die Übergabe eines Schlüssels und den Abgang des ersten Wächters. Jeder Schatten spielt eine Minute lang seine damaligen Bewegungen nach.",
+    "limits": "Nur der Posten und die ersten sechs Schritte der Wege dorthin sind zu sehen. Stimmen und Gesichter fehlen. Ein Vorgang außerhalb des Blickfelds des Postens bleibt verborgen.",
+    "manualResolution": "Benenne eine Uhrzeit oder eine am Posten erkennbare Handlung je Bild. Zeige das erste passende Ereignis. Fehlt ein Nachweis, bleibt das Bild trüb. Ein belegter leerer Posten erscheint deutlich.",
+    "concentration": true,
+    "ritual": "Am gleichen Platz zehn Minuten einen Wachstein in der Hand wärmen."
+  },
+  {
+    "section": "nachhall",
+    "sourceId": "ER40",
+    "slug": "ein-tag-im-bernstein",
+    "name": "Ein Tag im Bernstein",
+    "level": 10,
+    "actions": "A+S+R",
+    "role": "Nachhall",
+    "summary": "Drei Augenblicke eines Tages im Bernstein festhalten",
+    "range": "Berührung · eine ortsfeste Fläche bis 3 m Breite",
+    "duration": "3 Minuten.",
+    "requirements": "Ein Stück Bernstein und ein benannter Tag innerhalb des letzten Monats.",
+    "effect": "Im Bernstein erscheinen nacheinander drei stumme Bilder dessen, was sich unmittelbar vor der Fläche befand. Du kannst den Blick in jedem Bild auf ein sichtbares Gesicht, einen Gegenstand oder eine offen liegende Zeile lenken. So kannst du den Gast wiedererkennen, der den Siegelring beim Aufbruch noch trug.",
+    "limits": "Der Blick reicht 3 m vor die Fläche. Verhüllungen und Trugbilder erscheinen so, wie sie an jenem Tag zu sehen waren. Pro Tag und Fläche nur ein Versuch.",
+    "manualResolution": "Wähle die drei Zeitpunkte vor dem ersten Bild. Gib je einen Augenblick samt gewähltem Detail wieder. Wo der damalige Vorgang nicht feststeht, bleibt der Bernstein milchig.",
+    "concentration": true,
+    "ritual": "Eine volle Stunde lang die Fläche durch den Bernstein betrachten."
+  }
+];

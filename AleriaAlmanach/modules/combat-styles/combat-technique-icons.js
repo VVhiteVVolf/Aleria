@@ -1,3 +1,5 @@
+import { resolveCombatImageSource } from '../combat/combat-image-sources.js';
+
 // Presentation only. Stable catalogue identity also resolves icons for older
 // character copies without migrating a profile or a historical combat receipt.
 const ROOT = '/AleriaAlmanach/public/assets/combat-technique-icons';
@@ -53,5 +55,5 @@ export function getCombatTechniqueIconMotif(entry = {}) {
 
 export function getCombatTechniqueIconSource(entry = {}) {
   const motif = getCombatTechniqueIconMotif(entry);
-  return motif ? `${ROOT}/${motif}.png` : '';
+  return motif ? resolveCombatImageSource(`${ROOT}/${motif}.png`) : '';
 }

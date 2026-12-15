@@ -1,3 +1,5 @@
+import { MAGIC_TRAIT_GROUPS, normalizeMagicTraitSelection } from '../character-development/development-magic-traits.js';
+import { parseSceneEffectSeconds } from '../scene-time/scene-effect-duration.js';
 import {
   COMBAT_ATTRIBUTE_DEFINITIONS,
   COMBAT_PROFILE_ENTRY_LIMIT,
@@ -19,6 +21,7 @@ import { applyCenyrClassLevelProgression } from '../classes/cenyr/cenyr-class-co
 import { getActionPoolChoiceGroups, fillActionPoolChoices, normalizeActionPoolChoices, ACTION_POOL_LABELS } from './combat-action-progression.js?v=20260905-resource-balance-v2';
 import { normalizeDevelopment } from '../character-development/development-state.js';
 import { applyDevelopmentChoices } from '../character-development/development-purchases.js';
+import { normalizeLearningPlan } from '../character-development/development-learning-purchases.js';
 import { DEVELOPMENT_TRAITS } from '../character-development/development-traits.js';
 import { getDevelopmentTraitId } from '../character-development/development-entry-reference.js';
 import { getRetiredDevelopmentTrait } from '../character-development/development-retired-traits.js';
@@ -103,10 +106,10 @@ function normalizePlan(profile, value = {}) {
     purchaseClass: value.purchaseClass == null ? 'own' : text(value.purchaseClass, 120),
     purchaseSearch: text(value.purchaseSearch, 120),
     traitSearch: text(value.traitSearch, 120),
-    traitGroup: ['all','selected','normal','body','unique','aptitude','bloodline','family','general','spiritual','expansion-talents','expansion-quirks','expansion-abilities','therianthropy','symbiosis','affliction','fever','addiction','tolerance','psychological','positive','negative'].includes(value.traitGroup) ? value.traitGroup : 'all',
-    development: normalizeDevelopment({ ...profile.progression.development, ...value.development }),
+    traitGroup: [...Object.keys(MAGIC_TRAIT_GROUPS),'all','selected','normal','body','unique','aptitude','bloodline','family','general','spiritual','expansion-talents','expansion-quirks','expansion-abilities','therianthropy','symbiosis','affliction','fever','addiction','tolerance','psychological','positive','negative'].includes(value.traitGroup) ? value.traitGroup : 'all',
+    ...normalizeLearningPlan(profile, value),
     purchaseIds: [...new Set((Array.isArray(value.purchaseIds)?value.purchaseIds:[]).map(id => text(id, 400)))].slice(0, 256),
-    traitIds: normalizeSpiritualTraitSelection([...new Set((Array.isArray(value.traitIds)?value.traitIds:profile.quirks.filter(q => q.active !== false && (DEVELOPMENT_TRAITS.some(t => t.id === getDevelopmentTraitId(q)) || getRetiredDevelopmentTrait(q))).map(getDevelopmentTraitId)).map(id => text(id, 120)))]),
+    traitIds: normalizeMagicTraitSelection(normalizeSpiritualTraitSelection([...new Set((Array.isArray(value.traitIds)?value.traitIds:profile.quirks.filter(q => q.active !== false && (DEVELOPMENT_TRAITS.some(t => t.id === getDevelopmentTraitId(q)) || getRetiredDevelopmentTrait(q))).map(getDevelopmentTraitId)).map(id => text(id, 120)))])),
     experience: boundedInteger(value.experience, profile.progression.experience, 0, 999999999),
     nextLevelExperience: optionalInteger(value.nextLevelExperience, 1, 999999999),
     hitPointMode: HIT_POINT_MODES.has(hpMode) ? hpMode : 'recommended',
@@ -136,6 +139,7 @@ function normalizePlan(profile, value = {}) {
     newAbility: {
       name: text(newAbility.name, 120),
       description: text(newAbility.description, 1600),
+      duration: text(newAbility.duration, 160),
       usesMaximum: boundedInteger(newAbility.usesMaximum, 0, 0, 999),
       recovery: text(newAbility.recovery, 20) || 'none',
       rollFormula: text(newAbility.rollFormula, 40)
@@ -146,6 +150,7 @@ function normalizePlan(profile, value = {}) {
       manaCost: boundedInteger(newSpell.manaCost, 0, 0, 999),
       rollFormula: text(newSpell.rollFormula, 40),
       description: text(newSpell.description, 1600),
+      duration: text(newSpell.duration, 160),
       prepared: newSpell.prepared !== false
     }
   };
@@ -156,6 +161,16 @@ function appendChange(changes, key, label, before, after) {
   changes.push({ key, label, before, after });
 }
 
+// A custom timed entry needs an action even without dice. The narrative effect
+// gives the scene clock a target without creating damage or a stat modifier.
+function withTimedAction(entry, kind) {
+  if (!parseSceneEffectSeconds(entry.duration)) return entry;
+  const timed = kind === 'ability' ? { ...entry, combatUsable: true } : entry;
+  if (entry.rollFormula) return timed;
+  return { ...timed, resolutionType: 'automatic',
+    effects: [{ type: 'narrative', target: 'target', on: 'always', notes: entry.description || entry.name }] };
+}
+
 function applyOptionalAdditions(profile, plan, changes, errors) {
   function add(collection, kind, label, entry) {
     if (!entry.name) return;
@@ -164,7 +179,7 @@ function applyOptionalAdditions(profile, plan, changes, errors) {
       return;
     }
     const id = makeUniqueId(profile, collection, kind, plan.targetLevel);
-    collection.push({ id, ...entry });
+    collection.push({ id, ...(kind === 'skill' ? entry : withTimedAction(entry, kind)) });
     if (kind === 'spell') profile.magic.enabled = true;
     changes.push({ key: `new-${kind}`, label, before: '—', after: entry.name });
   }

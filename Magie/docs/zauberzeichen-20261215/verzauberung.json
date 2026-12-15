@@ -1,0 +1,504 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE landscape illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 8 columns × 6 rows = 48 emblems. Canvas aspect ratio 8:6. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 74% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. Object enchantments. Rich ultramarine blue intertwined with honey gold, ruby and glistening opals.\nRow 1 left to right: gold ink nib; double bell; wax seal; blue inkwell; ringing thread; notched candle; two halves of seal; door with eye.\nRow 2 left to right: jewel loupe; caught spark; amber drop; ring setting; linked gems; last droplet; double cup; midnight sapphire.\nRow 3 left to right: burning wick; compass needle; leather strap; whispering sea shell; hourglass; chalk markings; storm knot; tent with moon.\nRow 4 left to right: white pearl; gold clasp; embroidered hem; gold ring; smoky crystal brooch; belt; wind cloak; star diadem.\nRow 5 left to right: glowing handle; sealed chest; white threshold; brass handbell; echoing pillar; sleeping latch; four corners; arched gate.\nRow 6 left to right: magic stylus; sewing needle; spindle; conductor baton; master key; open book; singing crystals; clockwork gears.\nCheck exact 8 columns in EACH of the 6 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberzeichen-20261215/originals/verzauberung-v1.png",
+    "sha256": "f859f3ac44f1769f4ef88fea23ea57d62a8e6a3c30d453a63795c9ca206a6e96",
+    "width": 1448,
+    "height": 1086
+  },
+  "cols": 8,
+  "rows": 6,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "vz01",
+      "motif": "gold ink nib",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz01-v1.webp",
+      "crop": [
+        8,
+        25,
+        163,
+        161
+      ],
+      "sha256": "ff36acd0348280c9510707fd88311ec47a3a9e1f29359ad767a4fa1a9ebf640e"
+    },
+    {
+      "id": "vz02",
+      "motif": "double bell",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz02-v1.webp",
+      "crop": [
+        190,
+        25,
+        162,
+        161
+      ],
+      "sha256": "9b8286f78ed47b000e670bfb7b28db4751672629a6eb810023c511ded5300a1b"
+    },
+    {
+      "id": "vz03",
+      "motif": "wax seal",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz03-v1.webp",
+      "crop": [
+        370,
+        26,
+        162,
+        161
+      ],
+      "sha256": "fb2984635f44c06b70da1a101af24b2b38502186ee9958f6c6fff60b73729e1f"
+    },
+    {
+      "id": "vz04",
+      "motif": "blue inkwell",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz04-v1.webp",
+      "crop": [
+        551,
+        25,
+        162,
+        162
+      ],
+      "sha256": "876616c3a8c3b2cc59460553cc3bf31b625e761e093bab52c7aadecb8432de3e"
+    },
+    {
+      "id": "vz05",
+      "motif": "ringing thread",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz05-v1.webp",
+      "crop": [
+        733,
+        25,
+        162,
+        162
+      ],
+      "sha256": "9d7125fe14f8f1bfae2ebafa1abcca9a5839b9e8d379afbc6f2428f8aead91f0"
+    },
+    {
+      "id": "vz06",
+      "motif": "notched candle",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz06-v1.webp",
+      "crop": [
+        914,
+        26,
+        161,
+        161
+      ],
+      "sha256": "1165b17c7a10b6c373f0dc771f76a177a8fe0f6ce64334ad7fb4d89bed03c8a6"
+    },
+    {
+      "id": "vz07",
+      "motif": "two halves of seal",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz07-v1.webp",
+      "crop": [
+        1094,
+        25,
+        162,
+        162
+      ],
+      "sha256": "da580c5dfc21cddf13f101ba1049bd88d1925ff5e1ec39321674c15027cb6c13"
+    },
+    {
+      "id": "vz08",
+      "motif": "door with eye",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz08-v1.webp",
+      "crop": [
+        1275,
+        25,
+        162,
+        162
+      ],
+      "sha256": "6c1a4ce14bfe83045d1f8ff2cae96135908d112bd2a8957ea3de550d1ab8f44e"
+    },
+    {
+      "id": "vz09",
+      "motif": "jewel loupe",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz09-v1.webp",
+      "crop": [
+        9,
+        207,
+        161,
+        160
+      ],
+      "sha256": "a3c42e24f270d617ef5086ff290bbd22800ee17a0a5758e949c0b115e3d82c48"
+    },
+    {
+      "id": "vz10",
+      "motif": "caught spark",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz10-v1.webp",
+      "crop": [
+        190,
+        208,
+        161,
+        159
+      ],
+      "sha256": "91abf0af67a5ba4de0a966792011106f2ce85035ba6238b5a4a33c8e61616752"
+    },
+    {
+      "id": "vz11",
+      "motif": "amber drop",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz11-v1.webp",
+      "crop": [
+        371,
+        208,
+        161,
+        159
+      ],
+      "sha256": "1faba26b6289ebb518b81150c32463e5f213c210f5bab6e6de99533b63c15f53"
+    },
+    {
+      "id": "vz12",
+      "motif": "ring setting",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz12-v1.webp",
+      "crop": [
+        552,
+        208,
+        161,
+        159
+      ],
+      "sha256": "4184d09c11cc38e0d9bfa33fbc7e867273e0379af0a589a9e2ee506463264d64"
+    },
+    {
+      "id": "vz13",
+      "motif": "linked gems",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz13-v1.webp",
+      "crop": [
+        733,
+        208,
+        161,
+        159
+      ],
+      "sha256": "013745c57c8e6944d1afecbf87be2adcd23c5e9d9b30e211e7d3379a01877f54"
+    },
+    {
+      "id": "vz14",
+      "motif": "last droplet",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz14-v1.webp",
+      "crop": [
+        914,
+        208,
+        161,
+        159
+      ],
+      "sha256": "380dc19a0c01a70590f44cf7969e8a02050fbb8248eb46f30104307cfb1211ec"
+    },
+    {
+      "id": "vz15",
+      "motif": "double cup",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz15-v1.webp",
+      "crop": [
+        1095,
+        208,
+        161,
+        159
+      ],
+      "sha256": "a16273c4e83d0ab9108716a917b0986b9b764bc6180073422ced5edc93824581"
+    },
+    {
+      "id": "vz16",
+      "motif": "midnight sapphire",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz16-v1.webp",
+      "crop": [
+        1276,
+        208,
+        161,
+        159
+      ],
+      "sha256": "e7da2cfc3cb6ec8c4ddcebaddf92feeebcfb6bb8b9c7ce1abda30972b93cd31a"
+    },
+    {
+      "id": "vz17",
+      "motif": "burning wick",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz17-v1.webp",
+      "crop": [
+        9,
+        389,
+        162,
+        160
+      ],
+      "sha256": "d6f1079bfc26e7061cdc8bccb0955e783c49a91a2d3d04cbaf51491706db4033"
+    },
+    {
+      "id": "vz18",
+      "motif": "compass needle",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz18-v1.webp",
+      "crop": [
+        190,
+        389,
+        162,
+        160
+      ],
+      "sha256": "8cdc33e8da354ce1706b98a306aec9ac5cf6861b69f5a5803f0892fda8c1a841"
+    },
+    {
+      "id": "vz19",
+      "motif": "leather strap",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz19-v1.webp",
+      "crop": [
+        370,
+        389,
+        162,
+        160
+      ],
+      "sha256": "c6fded28f858aff8d72643ebd1d32f1baaa90f0f1524ccb2dd0785b6906599d8"
+    },
+    {
+      "id": "vz20",
+      "motif": "whispering sea shell",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz20-v1.webp",
+      "crop": [
+        552,
+        389,
+        161,
+        160
+      ],
+      "sha256": "81dc5c91c4f0997bb99df5385f738ef5e0153a9e90ca5d09f3e1b9a251dc7260"
+    },
+    {
+      "id": "vz21",
+      "motif": "hourglass",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz21-v1.webp",
+      "crop": [
+        733,
+        389,
+        161,
+        160
+      ],
+      "sha256": "e670c2f5e3e5f420dd033df1b574ff8efb107a1251ae40af02bd5dbfa345a841"
+    },
+    {
+      "id": "vz22",
+      "motif": "chalk markings",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz22-v1.webp",
+      "crop": [
+        914,
+        389,
+        161,
+        160
+      ],
+      "sha256": "599baa54de6299e428662c76d8e4c8108b4b07dc10073adfbfd83a87ad9fd92a"
+    },
+    {
+      "id": "vz23",
+      "motif": "storm knot",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz23-v1.webp",
+      "crop": [
+        1094,
+        389,
+        162,
+        160
+      ],
+      "sha256": "fb34fa949928dce6a3920ca140180211d1742d41528384d94ca3cdf9bcbc52c3"
+    },
+    {
+      "id": "vz24",
+      "motif": "tent with moon",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz24-v1.webp",
+      "crop": [
+        1275,
+        389,
+        163,
+        160
+      ],
+      "sha256": "c1db826132ffbf8a79d7bc355cf8364b0e3d963a075e0e55b6c41351937e17bc"
+    },
+    {
+      "id": "vz25",
+      "motif": "white pearl",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz25-v1.webp",
+      "crop": [
+        9,
+        570,
+        161,
+        160
+      ],
+      "sha256": "418b0607ec7ee986a05e52a3139f44743e3e42899c1a27e3153bc42c0c8a49d6"
+    },
+    {
+      "id": "vz26",
+      "motif": "gold clasp",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz26-v1.webp",
+      "crop": [
+        190,
+        570,
+        162,
+        159
+      ],
+      "sha256": "fa843b72a27798656853f15fcdde141a1c9b975ab74bea11a1bc77862137610b"
+    },
+    {
+      "id": "vz27",
+      "motif": "embroidered hem",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz27-v1.webp",
+      "crop": [
+        371,
+        570,
+        161,
+        159
+      ],
+      "sha256": "2f9259b1f224d03fcafb2f83fe8d91e610ef8c2feee11c66257ae9bf34f6c385"
+    },
+    {
+      "id": "vz28",
+      "motif": "gold ring",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz28-v1.webp",
+      "crop": [
+        551,
+        570,
+        161,
+        160
+      ],
+      "sha256": "836a7ceee3b7c8a4fd4f2f2e4284b5ff79cf84786e9eaa81cd6e6e6b8943b342"
+    },
+    {
+      "id": "vz29",
+      "motif": "smoky crystal brooch",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz29-v1.webp",
+      "crop": [
+        733,
+        570,
+        161,
+        160
+      ],
+      "sha256": "4a42c6b57464a6b635a31e8394394811d972f2afee6bf860389aca8086b45871"
+    },
+    {
+      "id": "vz30",
+      "motif": "belt",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz30-v1.webp",
+      "crop": [
+        914,
+        570,
+        161,
+        160
+      ],
+      "sha256": "197ac395c2eca82daf784a6a3863842c1e824ff6ec71019930071c8bc3ea77bf"
+    },
+    {
+      "id": "vz31",
+      "motif": "wind cloak",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz31-v1.webp",
+      "crop": [
+        1095,
+        570,
+        161,
+        160
+      ],
+      "sha256": "3a56a9c76ff72a6f4e72b7dfb2f832d7e549f64a41554511218cc9ff055ff35c"
+    },
+    {
+      "id": "vz32",
+      "motif": "star diadem",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz32-v1.webp",
+      "crop": [
+        1276,
+        570,
+        161,
+        160
+      ],
+      "sha256": "aa69da262baf80a1b8bd317a3efe6d10d45a14bc55d992b218c23fe94a28182d"
+    },
+    {
+      "id": "vz33",
+      "motif": "glowing handle",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz33-v1.webp",
+      "crop": [
+        9,
+        751,
+        161,
+        159
+      ],
+      "sha256": "e0d228b42d15c258e47fcca49c7d0e9f6fdc87fce5bc5838753b47fd0ead40d3"
+    },
+    {
+      "id": "vz34",
+      "motif": "sealed chest",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz34-v1.webp",
+      "crop": [
+        190,
+        751,
+        161,
+        159
+      ],
+      "sha256": "1c50ec33885dd8a0617278da8ab33a6934e264275813044c859a5d453bfa8350"
+    },
+    {
+      "id": "vz35",
+      "motif": "white threshold",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz35-v1.webp",
+      "crop": [
+        370,
+        751,
+        162,
+        159
+      ],
+      "sha256": "df80705e2cd8017d716bfd6be681e323dcf580ac2cbd0297c1ad8692a3828383"
+    },
+    {
+      "id": "vz36",
+      "motif": "brass handbell",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz36-v1.webp",
+      "crop": [
+        551,
+        751,
+        162,
+        159
+      ],
+      "sha256": "b1c8965b48977a282fd0ef065f328f5f83e917a258f48f83741a08fe4589f823"
+    },
+    {
+      "id": "vz37",
+      "motif": "echoing pillar",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz37-v1.webp",
+      "crop": [
+        733,
+        751,
+        161,
+        159
+      ],
+      "sha256": "377c521417613b2a8541a690c697d6dda7bea945dcad32417699f0c2e37ddc17"
+    },
+    {
+      "id": "vz38",
+      "motif": "sleeping latch",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz38-v1.webp",
+      "crop": [
+        914,
+        751,
+        161,
+        159
+      ],
+      "sha256": "2967683984cdff3300a4ad6d78b593017d66638d768a4b932dd9a0f67cfaa71a"
+    },
+    {
+      "id": "vz39",
+      "motif": "four corners",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz39-v1.webp",
+      "crop": [
+        1095,
+        751,
+        161,
+        159
+      ],
+      "sha256": "66767d954415f7d05231fb58582f25c70901724ff80816bdbcaffaf6aa798392"
+    },
+    {
+      "id": "vz40",
+      "motif": "arched gate",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz40-v1.webp",
+      "crop": [
+        1275,
+        751,
+        163,
+        159
+      ],
+      "sha256": "1e878e202a6d2956dafcc3df53e1dccf3f9f74278efd359abb44fa9f404484ec"
+    }
+  ]
+}

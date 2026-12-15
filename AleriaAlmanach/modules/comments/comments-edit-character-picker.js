@@ -74,8 +74,11 @@ function selectEditChar(id, options = {}) {
   _editManualMode = false;
   _editPortraitUrl = null;
   document.getElementById('ec-portrait-url').value = '';
-  document.querySelectorAll('#ec-char-picker .cf-char-option').forEach(el =>
-    el.classList.toggle('selected', el.dataset.id === id));
+  document.querySelectorAll('#ec-char-picker .cf-char-option').forEach(el => {
+    const selected = el.dataset.id === id;
+    el.classList.toggle('selected', selected);
+    el.setAttribute('aria-pressed', String(selected));
+  });
   document.getElementById('ec-manual-fields').style.display = 'none';
   document.getElementById('ec-manual-toggle').textContent = '+ Manuell';
   document.getElementById('ec-portrait-preview').style.display = 'none';
@@ -93,15 +96,18 @@ function renderEditCharPicker() {
     : c.entityType !== 'creature').forEach(c => {
     const safeName = escapeHtml(c.name);
     const portraitSrc = sanitizeImageSrc(c.portrait);
-    const opt = document.createElement('div');
+    const opt = document.createElement('button');
+    opt.type = 'button';
+    opt.setAttribute('aria-pressed', String(_editSelectedCharId === c.id));
+    opt.setAttribute('aria-label', c.name);
     opt.className = 'cf-char-option' + (_editSelectedCharId === c.id ? ' selected' : '');
     opt.dataset.id = c.id;
     opt.dataset.action = 'select-edit-character';
     opt.innerHTML = `
       ${portraitSrc
         ? `<img src="${portraitSrc}" alt="${safeName}" loading="lazy" decoding="async">`
-        : `<div class="cf-char-option-placeholder">${getInitialChar(c.name)}</div>`}
-      <div class="cf-char-option-name">${safeName}</div>`;
+        : `<span class="cf-char-option-placeholder">${getInitialChar(c.name)}</span>`}
+      <span class="cf-char-option-name">${safeName}</span>`;
     picker.appendChild(opt);
   });
   applyEditCharacterFilter();
@@ -113,7 +119,10 @@ function toggleEditManualMode() {
   _editSelectedCharId = null;
   _editSelectedEmoteIdx = null;
   _editSelectedImageSetId = CHARACTER_IMAGE_SET_DEFAULT_ID;
-  document.querySelectorAll('#ec-char-picker .cf-char-option').forEach(el => el.classList.remove('selected'));
+  document.querySelectorAll('#ec-char-picker .cf-char-option').forEach(el => {
+    el.classList.remove('selected');
+    el.setAttribute('aria-pressed', 'false');
+  });
   document.getElementById('ec-manual-fields').style.display = _editManualMode ? 'block' : 'none';
   document.getElementById('ec-manual-toggle').textContent = _editManualMode ? '<- Charakter waehlen' : '+ Manuell';
   document.getElementById('ec-selected-name').textContent = '';

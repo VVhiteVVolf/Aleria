@@ -1,0 +1,153 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-15T12:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Barbierstube Branwydd/cynog-branwydd.json",
+  "source": {
+    "familyId": "haus-branwydd",
+    "personId": "cynog-branwydd"
+  },
+  "character": {
+    "name": "Cynog Brânwydd",
+    "title": "Leitung der Fuhrhöfe",
+    "fraktion": "Haus Brânwydd",
+    "role": "Leitung der Fuhrhöfe",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Zum langen Kamm · Gwynthor-Stadt",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "Cynog richtet die Arbeit nach den Abfahrten. Er kennt die Kutscher seit ihrer Lehrzeit.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-15T12:00:00.000Z",
+    "updatedAt": "2026-12-15T12:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/cynog-branwydd-v1.webp",
+    "emotes": [],
+    "emotesOverride": false,
+    "imageSetSchemaVersion": 0,
+    "imageSets": [],
+    "activeImageSetId": "",
+    "imageSetsOverride": false,
+    "inventory": null,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Cynog Brânwydd",
+      "stats": [
+        {
+          "label": "Geburtsjahr",
+          "value": "1658"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Leitung der Fuhrhöfe"
+        },
+        {
+          "label": "Ort",
+          "value": "Zum langen Kamm · Gwynthor-Stadt"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/cynog-branwydd-v1.webp",
+        "biographyTitle": "Leitung der Fuhrhöfe",
+        "biographyText": "<p>Cynog richtet die Arbeit nach den Abfahrten. Er kennt die Kutscher seit ihrer Lehrzeit.</p>",
+        "documentsTitle": "Familie und Barbierstube",
+        "documents": [
+          {
+            "title": "Haus Brânwydd",
+            "text": "Eintrag im Stammbaum.",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-branwydd&mode=view&person=cynog-branwydd"
+          },
+          {
+            "title": "Zum langen Kamm",
+            "text": "Die Barbierstube am Markt von Gwynthor.",
+            "link": "./AleriaAlmanach.html?entry=branwydd-barbierstube"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--haus-branwydd--cynog-branwydd"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-branwydd--cynog-branwydd",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1658",
+      "death": "",
+      "houseId": "house-branwydd",
+      "houseName": "Haus Brânwydd",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-branwydd",
+          "personId": "cynog-branwydd",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-15T12:00:00.000Z",
+          "lastSyncedAt": "2026-12-15T12:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-branwydd&mode=view&person=cynog-branwydd",
+          "fingerprint": "{\"name\":\"Cynog Brânwydd\",\"title\":\"Leitung der Fuhrhöfe\",\"birth\":\"1658\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-branwydd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-branwydd/cynog-branwydd-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"cyffin-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--cyffin-branwydd\",\"name\":\"Cyffin Brânwydd\"},{\"personId\":\"partner-cyffin-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--partner-cyffin-branwydd\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"partner-cynog-branwydd\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--partner-cynog-branwydd\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"unknown-talaneth-spouse\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--unknown-talaneth-spouse\",\"name\":\"Emlyn Brânwydd\"},{\"personId\":\"partner-ilar-jernigan\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-jernigan--partner-ilar-jernigan\",\"name\":\"Gwenfron Brânwydd\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "cyffin-branwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-branwydd--cyffin-branwydd",
+            "name": "Cyffin Brânwydd"
+          },
+          {
+            "personId": "partner-cyffin-branwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--partner-cyffin-branwydd",
+            "name": "Unbekannte Ehefrau"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-cynog-branwydd",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--partner-cynog-branwydd",
+            "name": "Unbekannte Ehefrau"
+          }
+        ],
+        "children": [
+          {
+            "personId": "unknown-talaneth-spouse",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--unknown-talaneth-spouse",
+            "name": "Emlyn Brânwydd"
+          },
+          {
+            "personId": "partner-ilar-jernigan",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-jernigan--partner-ilar-jernigan",
+            "name": "Gwenfron Brânwydd"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-branwydd--cynog-branwydd",
+    "age": 82
+  }
+}

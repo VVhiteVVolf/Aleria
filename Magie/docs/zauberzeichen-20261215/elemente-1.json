@@ -1,0 +1,600 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE landscape illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 8 columns × 6 rows = 48 emblems. Canvas aspect ratio 8:6. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 74% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. Rows one and two fire in vermillion, tangerine. Third row changes from flames to water. Fourth and fifth water and ice in ultramarine and teal. Sixth row wind in sky blue and pearl.\nRow 1 left to right: small flying ember; warm hearth; hand guiding flame; fiery pointed beam; ashy fangs; flame seal; smothered flame; hot anvil.\nRow 2 left to right: orange fireball; flame cloak; field of ash; alley of fire; ember trail; crown of fire; burning bridge; roaring fire avenue.\nRow 3 left to right: wall of flame; immense blazing comet; great three peaked flame crown; circle of fire; hand with droplet; icy finger; spring fountain; clear water chalice.\nRow 4 left to right: blue water lash; ice skate; bubble breath; riding wave; wave shield; whirlpool hand; ice crystal spike; rushing water.\nRow 5 left to right: hailstorm; blue ice breastplate; wall of ice; crystal fan; bridge of water; great icicle; river with crown; tidal wave.\nRow 6 left to right: wind fingertip; whispering ear; falling feather; piercing air streak; swirling wind shield; gust of wind; rising feather; bubble of air.\nCheck exact 8 columns in EACH of the 6 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberzeichen-20261215/originals/elemente-1-v1.png",
+    "sha256": "9f30d9bf9b354fd952aa7eb7f28c23e573f607e54c89519e1d748ff0d116f62e",
+    "width": 1448,
+    "height": 1086
+  },
+  "cols": 8,
+  "rows": 6,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "f01",
+      "motif": "small flying ember",
+      "file": "Magie/assets/zauberzeichen/elemente/f01-v1.webp",
+      "crop": [
+        18,
+        35,
+        163,
+        162
+      ],
+      "sha256": "eeeb5203c4193880af1757a2f53e1b90ccf99b5c71ed90b35a68f6251dcfc24a"
+    },
+    {
+      "id": "f02",
+      "motif": "warm hearth",
+      "file": "Magie/assets/zauberzeichen/elemente/f02-v1.webp",
+      "crop": [
+        198,
+        35,
+        164,
+        162
+      ],
+      "sha256": "762e1d71007bf3a381211c28f006ce234f782a5efdbc0c3a8030790c3cb34679"
+    },
+    {
+      "id": "f03",
+      "motif": "hand guiding flame",
+      "file": "Magie/assets/zauberzeichen/elemente/f03-v1.webp",
+      "crop": [
+        375,
+        36,
+        162,
+        161
+      ],
+      "sha256": "aae16c670ca48482d7a972ff224bcdb1f1e455157ec480d0e071c75fe064b276"
+    },
+    {
+      "id": "f04",
+      "motif": "fiery pointed beam",
+      "file": "Magie/assets/zauberzeichen/elemente/f04-v1.webp",
+      "crop": [
+        553,
+        36,
+        164,
+        161
+      ],
+      "sha256": "cd7356caaf31ae389aa3e67578807974a36ee9bff1854e10a1b4ec9cdb6120a3"
+    },
+    {
+      "id": "f05",
+      "motif": "ashy fangs",
+      "file": "Magie/assets/zauberzeichen/elemente/f05-v1.webp",
+      "crop": [
+        732,
+        36,
+        163,
+        161
+      ],
+      "sha256": "e2c1562117a76b39eaad06af8fbcf74e04e7be719cc8197153fdf147110ffebb"
+    },
+    {
+      "id": "f06",
+      "motif": "flame seal",
+      "file": "Magie/assets/zauberzeichen/elemente/f06-v1.webp",
+      "crop": [
+        911,
+        36,
+        162,
+        161
+      ],
+      "sha256": "c810a80a1d0a42e09039b3da4ea2ff4f45a7c3b302d4273ee0e8d5307df5a9df"
+    },
+    {
+      "id": "f07",
+      "motif": "smothered flame",
+      "file": "Magie/assets/zauberzeichen/elemente/f07-v1.webp",
+      "crop": [
+        1090,
+        36,
+        161,
+        160
+      ],
+      "sha256": "821aa8cfec2ede5dc68f994cd8a51a2c27821bd095ec11326e53d218aebddef6"
+    },
+    {
+      "id": "f08",
+      "motif": "hot anvil",
+      "file": "Magie/assets/zauberzeichen/elemente/f08-v1.webp",
+      "crop": [
+        1269,
+        36,
+        160,
+        161
+      ],
+      "sha256": "dd9b55da0f4cf5d6eeb0dc2c1fe21c2aa44ead7b38792ea83757e70d4b085c57"
+    },
+    {
+      "id": "f15",
+      "motif": "orange fireball",
+      "file": "Magie/assets/zauberzeichen/elemente/f15-v1.webp",
+      "crop": [
+        19,
+        214,
+        162,
+        161
+      ],
+      "sha256": "16efd94a4f2959b29b030ba2da3bcf8342662b2d3d106edb506e516174d90b52"
+    },
+    {
+      "id": "f19",
+      "motif": "flame cloak",
+      "file": "Magie/assets/zauberzeichen/elemente/f19-v1.webp",
+      "crop": [
+        198,
+        214,
+        164,
+        161
+      ],
+      "sha256": "02a9522383d03e270f27c25bc82378f6527f7df35011c9b850a330ffa7713c49"
+    },
+    {
+      "id": "f11",
+      "motif": "field of ash",
+      "file": "Magie/assets/zauberzeichen/elemente/f11-v1.webp",
+      "crop": [
+        376,
+        214,
+        161,
+        161
+      ],
+      "sha256": "60ef279b2fb991dc210017bd354089d9a0f00fb7d9cba6dcc1b55452292ba5c1"
+    },
+    {
+      "id": "f16",
+      "motif": "alley of fire",
+      "file": "Magie/assets/zauberzeichen/elemente/f16-v1.webp",
+      "crop": [
+        552,
+        214,
+        165,
+        161
+      ],
+      "sha256": "51464e517fbeba19153dc17231396f7f6d9fefadd41b42da46e67a18a7c1cc80"
+    },
+    {
+      "id": "f17",
+      "motif": "ember trail",
+      "file": "Magie/assets/zauberzeichen/elemente/f17-v1.webp",
+      "crop": [
+        733,
+        214,
+        163,
+        161
+      ],
+      "sha256": "2aa14777630edbbceaac204b949cfbe6796d183447c7029afab18d7ba522556f"
+    },
+    {
+      "id": "f18",
+      "motif": "crown of fire",
+      "file": "Magie/assets/zauberzeichen/elemente/f18-v1.webp",
+      "crop": [
+        911,
+        214,
+        163,
+        161
+      ],
+      "sha256": "1f04857ad9d6cb48535d18c8d263be16b36dc08daf45ebb2d529dc5501c3be34"
+    },
+    {
+      "id": "f20",
+      "motif": "burning bridge",
+      "file": "Magie/assets/zauberzeichen/elemente/f20-v1.webp",
+      "crop": [
+        1090,
+        214,
+        163,
+        161
+      ],
+      "sha256": "356d641510daf4fa1c52ed394af50f8165d4916d042db0bafc81ee9b05589e77"
+    },
+    {
+      "id": "f10",
+      "motif": "roaring fire avenue",
+      "file": "Magie/assets/zauberzeichen/elemente/f10-v1.webp",
+      "crop": [
+        1268,
+        214,
+        162,
+        161
+      ],
+      "sha256": "4a3e4aabcb4fd962da85548a4b5e77257796e4570852c6a5a4e9b7a7a1c28121"
+    },
+    {
+      "id": "f12",
+      "motif": "wall of flame",
+      "file": "Magie/assets/zauberzeichen/elemente/f12-v1.webp",
+      "crop": [
+        19,
+        394,
+        162,
+        158
+      ],
+      "sha256": "05bf941663b9ef19c4308552fc5c2ec50dbf7df5afc194f1d2b66248cc444c02"
+    },
+    {
+      "id": "f09",
+      "motif": "immense blazing comet",
+      "file": "Magie/assets/zauberzeichen/elemente/f09-v1.webp",
+      "crop": [
+        198,
+        394,
+        164,
+        158
+      ],
+      "sha256": "759ebfce95afc773141aa44480baa6663f2f11511afa3c69710984435a5328fc"
+    },
+    {
+      "id": "f13",
+      "motif": "great three peaked flame crown",
+      "file": "Magie/assets/zauberzeichen/elemente/f13-v1.webp",
+      "crop": [
+        377,
+        394,
+        162,
+        158
+      ],
+      "sha256": "3a1cee7515467d0ae1cffcaa3460f615aca799dbf96f2efdc098a37d75299806"
+    },
+    {
+      "id": "f14",
+      "motif": "circle of fire",
+      "file": "Magie/assets/zauberzeichen/elemente/f14-v1.webp",
+      "crop": [
+        554,
+        394,
+        164,
+        158
+      ],
+      "sha256": "a0ae0712b25a4dd9548ff8c5f7bb24d9b209286f24472af44e74705a202a5448"
+    },
+    {
+      "id": "w01",
+      "motif": "hand with droplet",
+      "file": "Magie/assets/zauberzeichen/elemente/w01-v1.webp",
+      "crop": [
+        732,
+        394,
+        164,
+        158
+      ],
+      "sha256": "693856f6a1ef6f9060a495910833c281990323fdcf2812b565fd8b145071e84d"
+    },
+    {
+      "id": "w02",
+      "motif": "icy finger",
+      "file": "Magie/assets/zauberzeichen/elemente/w02-v1.webp",
+      "crop": [
+        912,
+        394,
+        162,
+        158
+      ],
+      "sha256": "fd00f921c757904e2e9fa23bcefb5b0245afb7873287e6d1caca1e0ed20ef704"
+    },
+    {
+      "id": "w03",
+      "motif": "spring fountain",
+      "file": "Magie/assets/zauberzeichen/elemente/w03-v1.webp",
+      "crop": [
+        1089,
+        394,
+        164,
+        158
+      ],
+      "sha256": "0b941944959ad305ede9f6ec6f2337b8b2f70a7ed90d5291e13681a2786945b5"
+    },
+    {
+      "id": "w04",
+      "motif": "clear water chalice",
+      "file": "Magie/assets/zauberzeichen/elemente/w04-v1.webp",
+      "crop": [
+        1269,
+        395,
+        164,
+        157
+      ],
+      "sha256": "0b48f5950fd0fa9a74e2952477a1d7a4360dc3306bcf3b0bb4e698108946d7d2"
+    },
+    {
+      "id": "w05",
+      "motif": "blue water lash",
+      "file": "Magie/assets/zauberzeichen/elemente/w05-v1.webp",
+      "crop": [
+        19,
+        565,
+        162,
+        153
+      ],
+      "sha256": "f1f3d7fd0bceaef22873ba9d6c4136e2b4149c8b17103e645aa953b3cb0c0964"
+    },
+    {
+      "id": "w06",
+      "motif": "ice skate",
+      "file": "Magie/assets/zauberzeichen/elemente/w06-v1.webp",
+      "crop": [
+        198,
+        566,
+        163,
+        150
+      ],
+      "sha256": "4834f757a5c04adb9c9decec1c51f174da6ee79a437d52a6a4a2c648eee232b1"
+    },
+    {
+      "id": "w07",
+      "motif": "bubble breath",
+      "file": "Magie/assets/zauberzeichen/elemente/w07-v1.webp",
+      "crop": [
+        376,
+        566,
+        161,
+        152
+      ],
+      "sha256": "0b732bc005f2070373d2f1fba9f09db4547c8b382989822e1c39336c34d8cb1c"
+    },
+    {
+      "id": "w08",
+      "motif": "riding wave",
+      "file": "Magie/assets/zauberzeichen/elemente/w08-v1.webp",
+      "crop": [
+        552,
+        566,
+        165,
+        152
+      ],
+      "sha256": "4e83ad0de01c3fff74aaedfe76309d82b983237abefc65204c6c8979cba7eaf6"
+    },
+    {
+      "id": "w09",
+      "motif": "wave shield",
+      "file": "Magie/assets/zauberzeichen/elemente/w09-v1.webp",
+      "crop": [
+        733,
+        566,
+        163,
+        152
+      ],
+      "sha256": "c6f62d1bb12cae80d972accb30fe48aa4c35ed63d7b6e5e2c25642cc1671edd7"
+    },
+    {
+      "id": "w10",
+      "motif": "whirlpool hand",
+      "file": "Magie/assets/zauberzeichen/elemente/w10-v1.webp",
+      "crop": [
+        912,
+        565,
+        163,
+        152
+      ],
+      "sha256": "cd75878e727cea2404f8ab2c118826bc987043725bad5487b99449ab6c1c1cb5"
+    },
+    {
+      "id": "w15",
+      "motif": "ice crystal spike",
+      "file": "Magie/assets/zauberzeichen/elemente/w15-v1.webp",
+      "crop": [
+        1091,
+        566,
+        162,
+        152
+      ],
+      "sha256": "380af5b38ea6bcc0f60a6a0ca33ae9609803083e1b2c06db84e978e07fc3db52"
+    },
+    {
+      "id": "w16",
+      "motif": "rushing water",
+      "file": "Magie/assets/zauberzeichen/elemente/w16-v1.webp",
+      "crop": [
+        1270,
+        566,
+        163,
+        151
+      ],
+      "sha256": "eebc8e2974f46bd5a9ccbf11b87c33ef80d8eccffb7f0cc5661d0f4d3dcff5da"
+    },
+    {
+      "id": "w17",
+      "motif": "hailstorm",
+      "file": "Magie/assets/zauberzeichen/elemente/w17-v1.webp",
+      "crop": [
+        18,
+        727,
+        163,
+        155
+      ],
+      "sha256": "edf3c4fd9537262fd8ad23fdd38f6854194228c7166654aebd2144fe86d6aed2"
+    },
+    {
+      "id": "w19",
+      "motif": "blue ice breastplate",
+      "file": "Magie/assets/zauberzeichen/elemente/w19-v1.webp",
+      "crop": [
+        197,
+        729,
+        165,
+        153
+      ],
+      "sha256": "280ff9d975ac6b7614d9a20a87356a6ee529ac80f0fb20b23c55ace47aad9935"
+    },
+    {
+      "id": "w12",
+      "motif": "wall of ice",
+      "file": "Magie/assets/zauberzeichen/elemente/w12-v1.webp",
+      "crop": [
+        376,
+        730,
+        162,
+        151
+      ],
+      "sha256": "677797619b7424caa5db94c44e2fbcff739affb9f27340437b2c4526b6169ef4"
+    },
+    {
+      "id": "w18",
+      "motif": "crystal fan",
+      "file": "Magie/assets/zauberzeichen/elemente/w18-v1.webp",
+      "crop": [
+        553,
+        729,
+        165,
+        153
+      ],
+      "sha256": "24bf9067d0fe498b5e59302e835e512618669c5a893b11e6eadb5e6f0ebb08b2"
+    },
+    {
+      "id": "w20",
+      "motif": "bridge of water",
+      "file": "Magie/assets/zauberzeichen/elemente/w20-v1.webp",
+      "crop": [
+        734,
+        730,
+        163,
+        151
+      ],
+      "sha256": "6a1d28ce72f6cc5cec619b416fbaf563b1e0d0e00d6fd0e3671704903132f37e"
+    },
+    {
+      "id": "w11",
+      "motif": "great icicle",
+      "file": "Magie/assets/zauberzeichen/elemente/w11-v1.webp",
+      "crop": [
+        913,
+        729,
+        161,
+        153
+      ],
+      "sha256": "b32383c6053677edc60e224f0ce74fce7089cec024c450079c7f9c3a5b81eaaa"
+    },
+    {
+      "id": "w14",
+      "motif": "river with crown",
+      "file": "Magie/assets/zauberzeichen/elemente/w14-v1.webp",
+      "crop": [
+        1090,
+        730,
+        164,
+        152
+      ],
+      "sha256": "17bed0b4da01bb954c629b32f9fea6b13b5ce8233434ee67ec8ca69f5e1f625b"
+    },
+    {
+      "id": "w13",
+      "motif": "tidal wave",
+      "file": "Magie/assets/zauberzeichen/elemente/w13-v1.webp",
+      "crop": [
+        1269,
+        730,
+        164,
+        152
+      ],
+      "sha256": "8fadb1148f97b1f7081667d6ead4b667f15ffd791d5937dca41e13e97315a1fd"
+    },
+    {
+      "id": "l01",
+      "motif": "wind fingertip",
+      "file": "Magie/assets/zauberzeichen/elemente/l01-v1.webp",
+      "crop": [
+        17,
+        896,
+        164,
+        160
+      ],
+      "sha256": "c2a9a178d3b39bdc82598881992d93340abab352628fd58af952b7b4a2790987"
+    },
+    {
+      "id": "l02",
+      "motif": "whispering ear",
+      "file": "Magie/assets/zauberzeichen/elemente/l02-v1.webp",
+      "crop": [
+        197,
+        896,
+        165,
+        160
+      ],
+      "sha256": "778d7a1d44a29b41e16dc2607ba8e3e51876d124bf1b10a19d4be375516aa603"
+    },
+    {
+      "id": "l03",
+      "motif": "falling feather",
+      "file": "Magie/assets/zauberzeichen/elemente/l03-v1.webp",
+      "crop": [
+        376,
+        897,
+        162,
+        159
+      ],
+      "sha256": "f65f110d0efee1d033781598d522f70df3cd8f19c3e36beab9307378f19c6333"
+    },
+    {
+      "id": "l04",
+      "motif": "piercing air streak",
+      "file": "Magie/assets/zauberzeichen/elemente/l04-v1.webp",
+      "crop": [
+        553,
+        897,
+        165,
+        158
+      ],
+      "sha256": "ee556cd8d711126e31537061d85e10b187e20d073d227a63f982ce13815233e2"
+    },
+    {
+      "id": "l05",
+      "motif": "swirling wind shield",
+      "file": "Magie/assets/zauberzeichen/elemente/l05-v1.webp",
+      "crop": [
+        732,
+        897,
+        163,
+        159
+      ],
+      "sha256": "de8a9c476da79f976b5f5d114222bb318878098b7376c78142ff6b3fe5a08bf7"
+    },
+    {
+      "id": "l06",
+      "motif": "gust of wind",
+      "file": "Magie/assets/zauberzeichen/elemente/l06-v1.webp",
+      "crop": [
+        911,
+        897,
+        163,
+        158
+      ],
+      "sha256": "d7ed21cdd01e4af37fcbd96fa56f16a7ca8a9cc3e0fd1ca6d77d74a615ff9753"
+    },
+    {
+      "id": "l07",
+      "motif": "rising feather",
+      "file": "Magie/assets/zauberzeichen/elemente/l07-v1.webp",
+      "crop": [
+        1090,
+        898,
+        163,
+        158
+      ],
+      "sha256": "b48c4e353c6d42206d1a166e293be12a3e0dd55a9832676458a48c0f5de9261f"
+    },
+    {
+      "id": "l08",
+      "motif": "bubble of air",
+      "file": "Magie/assets/zauberzeichen/elemente/l08-v1.webp",
+      "crop": [
+        1269,
+        898,
+        163,
+        158
+      ],
+      "sha256": "120faf5c3189171b78280f52dc3bf2a414cb5da26b961c7d1f0fa0464321ddba"
+    }
+  ]
+}

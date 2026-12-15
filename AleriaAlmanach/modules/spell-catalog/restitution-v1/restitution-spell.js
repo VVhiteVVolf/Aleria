@@ -1,11 +1,11 @@
 // Compact authoring for this edition; no mana or combat rules are duplicated here.
-const actions = { A: 'action', B: 'bonus-action', R: 'reaction', S: 'special-action' };
+import { decodeSpellActions } from '../spell-action-codes.js';
 const schoolLimits = 'Nur behandelbare lebende körperliche Ziele; Selbstheilung ist möglich. Keine Wiederbelebung, Heilung des Arkanistenfiebers oder automatische Auffüllung von Mana und Aktionen.';
 
 function formData(source, base) {
   const form = { ...base, ...source };
   const healing = form.healing;
-  return { ...form, actionIds: form.actions.split('+').map(id => actions[id]), damage: [], protectionRoll: '',
+  return { ...form, actionIds: decodeSpellActions(form.actions), damage: [], protectionRoll: '',
     effects: healing ? [{ type: 'healing', ...(typeof healing === 'number' ? { amount: healing } : { formula: healing }),
       on: 'always', magical: true, target: form.maximumTargets > 1 ? 'selected' : 'target' }] : [],
     outcome: { kind: form.outcomeKind || (healing ? 'healing' : 'treatment'),

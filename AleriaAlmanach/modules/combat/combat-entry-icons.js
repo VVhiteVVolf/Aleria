@@ -1,4 +1,5 @@
-import { getCombatTechniqueIconSource } from '../combat-styles/combat-technique-icons.js';
+import { getCombatTechniqueIconSource } from '../combat-styles/combat-technique-icons.js?v=20261215-combat-icons-v1';
+import { resolveCombatImageSource } from './combat-image-sources.js';
 import { getCharacterAbilityIconSource } from '../character-archive/character-archive-ability-icons.js';
 import { getCombatConditionIconId, getCombatConditionIconSource } from '../combat-status/combat-condition-icons.js';
 
@@ -131,7 +132,7 @@ function getDamageAssetKey(damageType, fallback = 'Force') {
 function getAutomaticEntryIconSource(kind, entry = {}, ownerContext = {}) {
   if (kind === 'ability') {
     const abilityIcon = getCharacterAbilityIconSource(entry, ownerContext);
-    if (abilityIcon) return abilityIcon;
+    if (abilityIcon) return resolveCombatImageSource(abilityIcon);
   }
   if (kind === 'technique' || kind === 'ability') {
     const techniqueIcon = getCombatTechniqueIconSource(entry);
@@ -154,11 +155,11 @@ function getAutomaticEntryIconSource(kind, entry = {}, ownerContext = {}) {
 }
 
 export function getCombatEntryIconPresentation(kind, entry = {}, ownerContext = {}) {
+  const customSource = resolveCombatImageSource(entry.icon);
   if (kind === 'spell' && entry.catalogReference) {
-    return { source: String(entry.icon || ''), fallbackSource: '', custom: Boolean(entry.icon) };
+    return { source: customSource, fallbackSource: '', custom: Boolean(customSource) };
   }
   const fallbackSource = getAutomaticEntryIconSource(kind, entry, ownerContext);
-  const customSource = String(entry.icon || '').trim();
   return {
     source: customSource || fallbackSource,
     fallbackSource,

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Regelwerkstatt · Alerias Vorbereitungen</title>
+  <link rel="icon" href="../../Magie/assets/zauberzeichen/schulen/magie-v1.webp" type="image/webp">
+  <link rel="stylesheet" href="../../shared/cenyr-administration/administration-materials.css">
+  <link rel="stylesheet" href="workshop.css">
+  <link rel="stylesheet" href="editor.css">
+  <link rel="stylesheet" href="effects.css">
+  <link rel="stylesheet" href="icons.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#blatt">Zum Entwurf</a>
+  <div class="volume" data-workshop>
+    <header class="binding">
+      <nav class="crumbs" aria-label="Aleria"><a href="../index.html">← Vorbereitungen</a>
+        <a href="../../AleriaAlmanach/AleriaAlmanach.html">Aleria Almanach ↗</a></nav>
+      <div class="mast">
+        <div class="brand"><img src="../../Magie/assets/zauberzeichen/schulen/magie-v1.webp" alt="" width="68" height="68">
+          <div><h1>Regelwerkstatt</h1><p>Zauber, Attacken, Fähigkeiten und Eigenschaften</p></div>
+        </div>
+        <div class="transfer">
+          <div class="actions">
+            <button type="button" data-action="import"><img alt="" src="../../shared/cenyr-administration/assets/icons/import.webp">Importieren</button>
+            <button type="button" class="brass" data-action="export-all" disabled><img alt="" src="../../shared/cenyr-administration/assets/icons/export.webp">Mappe exportieren</button>
+          </div>
+          <input type="file" accept=".json,application/json" hidden data-file>
+          <p role="status" data-save>Entwürfe bleiben in diesem Browser.</p>
+        </div>
+      </div>
+    </header>
+    <div class="desk">
+      <aside class="shelf" aria-label="Entwurfsmappe">
+        <div class="shelf-heading"><h2>Entwurfsmappe</h2><button type="button" data-action="new">+ Neuer Entwurf</button></div>
+        <div data-filters hidden>
+          <label>In der Mappe suchen<input type="search" data-filter="query" placeholder="Name, Schule, Wirkung …"></label>
+          <div class="filter-options"><select aria-label="Art filtern" data-filter="kind"></select>
+            <select aria-label="Stand filtern" data-filter="phase"></select></div>
+        </div>
+        <div data-list></div>
+      </aside>
+      <main id="blatt" tabindex="-1">
+        <noscript>Bitte aktiviere JavaScript, um Regeln zu entwerfen und Dateien zu öffnen.</noscript>
+        <div data-loading>Die Werkstatt wird geöffnet …</div>
+      </main>
+    </div>
+    <dialog data-dialog aria-labelledby="dialog-heading"></dialog>
+  </div>
+</body>
+</html>

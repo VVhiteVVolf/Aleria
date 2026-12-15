@@ -47,7 +47,9 @@ function renderCharPickerInForm() {
     const isPlayerBlocked = !creatureMode && !playerFilter && typeof isCommentCharacterAllowedForActivePlayer === 'function'
       ? !isCommentCharacterAllowedForActivePlayer(c)
       : false;
-    const opt = document.createElement('div');
+    const opt = document.createElement('button');
+    opt.type = 'button';
+    opt.setAttribute('aria-pressed', String(_selectedCharId === c.id));
     opt.className = 'cf-char-option'
       + (_selectedCharId === c.id ? ' selected' : '')
       + (hasCommented ? ' has-commented' : '')
@@ -55,16 +57,17 @@ function renderCharPickerInForm() {
     opt.dataset.id = c.id;
     opt.dataset.action = 'select-comment-character';
     if (isPlayerBlocked) {
+      opt.disabled = true;
       opt.setAttribute('aria-disabled', 'true');
       opt.title = `${c.name} wird von ${playerOwnerLabel} gespielt.`;
     }
     opt.innerHTML = `
       ${portraitSrc
-        ? `<img src="${portraitSrc}" alt="${safeName}" loading="lazy" decoding="async">`
-        : `<div class="cf-char-option-placeholder">${getInitialChar(c.name)}</div>`}
-      <div class="cf-char-option-name">${safeName}</div>
-      ${playerOwnerLabel ? `<div class="cf-char-player-badge">${escapeHtml(playerOwnerLabel)}</div>` : ''}
-      ${hasCommented ? '<div class="cf-char-commented-badge">aktiv</div>' : ''}`;
+        ? `<img src="${portraitSrc}" alt="" loading="lazy" decoding="async">`
+        : `<span class="cf-char-option-placeholder">${getInitialChar(c.name)}</span>`}
+      <span class="cf-char-option-name">${safeName}</span>
+      ${playerOwnerLabel ? `<span class="cf-char-player-badge">${escapeHtml(playerOwnerLabel)}</span>` : ''}
+      ${hasCommented ? '<span class="cf-char-commented-badge">aktiv</span>' : ''}`;
     fragment.appendChild(opt);
   };
 
@@ -122,8 +125,9 @@ function selectCharForComment(id, options = {}) {
     });
   }
   _manualMode = false;
-  document.querySelectorAll('.cf-char-option').forEach(el => {
+  document.querySelectorAll('#cf-char-picker .cf-char-option').forEach(el => {
     el.classList.toggle('selected', el.dataset.id === selectedId);
+    el.setAttribute('aria-pressed', String(el.dataset.id === selectedId));
   });
   document.getElementById('cf-manual-fields').style.display = 'none';
   document.getElementById('cf-selected-name').textContent = c ? `Als ${c.name} kommentieren` : '';
@@ -153,7 +157,10 @@ function toggleManualMode(options = {}) {
   _selectedCharId = null;
   _selectedEmoteIdx = null;
   _selectedImageSetId = CHARACTER_IMAGE_SET_DEFAULT_ID;
-  document.querySelectorAll('.cf-char-option').forEach(el => el.classList.remove('selected'));
+  document.querySelectorAll('#cf-char-picker .cf-char-option').forEach(el => {
+    el.classList.remove('selected');
+    el.setAttribute('aria-pressed', 'false');
+  });
   document.getElementById('cf-manual-fields').style.display = _manualMode ? 'block' : 'none';
   document.getElementById('cf-selected-name').textContent = _manualMode ? '' : '';
   document.getElementById('cf-manual-toggle').textContent = _manualMode

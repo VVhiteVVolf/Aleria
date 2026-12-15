@@ -1,99 +1,215 @@
+/* The writing column is independently resizable. All controls here belong to
+   the two editors. The draft library and insertion tools are composer-only. */
+@import url("./comment-segment-card.css?v=20261215-handbuch-v1");
+
+#comment-form-overlay .comment-content-section,
+#edit-comment-overlay .edit-comment-text-panel {
+  --section-ink: var(--handbook-ink, #302619);
+  --section-line: #b79b6d;
+  --section-text: var(--handbook-text, Georgia, serif);
+  --section-face: linear-gradient(#fff9eaab, #fff4d882), var(--hb-paper, #f8ecd0);
+  --section-selected: linear-gradient(#ffefc452, #f5cd7747), var(--hb-paper, #efd49d);
+}
+
 #comment-form-overlay :is(.comment-draft-library, .comment-section-templates, .comment-section-feedback, .comment-section-controls, .comment-section-gap, .comment-saved-draft-actions) {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.4rem;
+  gap: 6px;
   min-width: 0;
+  color: var(--section-ink);
+  font: 14px/1.4 var(--section-text);
+  overflow-wrap: anywhere;
 }
 
-#comment-form-overlay :is(.comment-draft-library, .comment-section-templates, .comment-section-feedback) {
-  margin-block: 0.65rem;
-}
-
-#comment-form-overlay :is(.comment-section-templates, .comment-section-feedback, [data-action="restore-comment-section"])[hidden] {
-  display: none;
-}
-
-#comment-form-overlay :is(.comment-section-templates, .comment-section-feedback, .comment-section-controls, .comment-section-gap, .comment-draft-library) :is(button, select, summary) {
-  min-height: 2rem;
-  max-width: 100%;
-  padding: 0.25rem 0.6rem;
-  border: 1px solid var(--compose-line, #c9b794);
-  border-radius: 5px;
-  background: var(--compose-paper, #fbf6e9);
-  color: #4c3924;
-  font: inherit;
-  font-size: 0.86rem;
-  cursor: pointer;
-}
-
-#comment-form-overlay :is(.comment-section-templates, .comment-section-feedback, .comment-section-controls, .comment-section-gap, .comment-draft-library) button:disabled {
-  opacity: 0.4;
-  cursor: default;
-}
-
+#comment-form-overlay :is(.comment-section-templates, .comment-section-feedback, [data-action="restore-comment-section"])[hidden],
 #comment-form-overlay .comment-section-feedback:has(span:empty + [hidden] + span:empty),
 #comment-form-overlay .comment-section-status:empty {
   display: none;
 }
 
-#comment-form-overlay .comment-section-feedback,
-#comment-form-overlay .comment-section-status {
-  color: #614c33;
-  font-size: 0.88rem;
+/* Shared button states. Leave formatting colours and game controls alone. */
+#comment-form-overlay :is(.comment-section-templates, .comment-section-feedback, .comment-section-controls, .comment-section-gap, .comment-draft-library) :is(button, select, summary),
+:is(#comment-form-overlay, #edit-comment-overlay) :is(.comment-segment-type, .comment-segment-add, .comment-segment-remove, .comment-segment-image-set-option, .comment-segment-side button, .comment-segment-avatar, :where(.comment-segment-format-toolbar) .fmt-btn) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 34px;
+  min-width: 0;
+  max-width: 100%;
+  padding: 5px 9px;
+  cursor: pointer;
+  border: 1px solid var(--section-line);
+  border-radius: 3px;
+  background: var(--section-face);
+  color: var(--section-ink);
+  font: 600 13px/1.25 var(--section-text);
+  letter-spacing: normal;
+  text-transform: none;
+  text-shadow: none;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  box-shadow: none;
 }
 
-#comment-form-overlay .comment-section-controls {
-  margin-top: 0.15rem;
+#comment-form-overlay :is(.comment-section-templates, .comment-section-feedback, .comment-section-controls, .comment-section-gap, .comment-draft-library) :is(button, select, summary):hover:not(:disabled),
+:is(#comment-form-overlay, #edit-comment-overlay) :is(.comment-segment-type, .comment-segment-add, .comment-segment-remove, .comment-segment-image-set-option, .comment-segment-side button, .comment-segment-avatar, .comment-segment-format-toolbar .fmt-btn):hover:not(:disabled, .active) {
+  background: #fff6dc;
+  border-color: #835523;
+  color: #442b13;
+  transform: none;
 }
 
-#comment-form-overlay .comment-section-controls input[type="checkbox"] {
-  width: 1.05rem;
-  height: 1.05rem;
-  margin-inline: 0.1rem;
-  accent-color: #876735;
+:is(#comment-form-overlay, #edit-comment-overlay) :is(.comment-segment-type, .comment-segment-image-set-option, .comment-segment-side button, .comment-segment-avatar).active {
+  border-color: #86541d;
+  background: var(--section-selected);
+  color: #381e09;
+  box-shadow: inset 0 -3px #8f5a1f;
+}
+
+#comment-form-overlay .comment-section-controls button:disabled,
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-type:disabled:not(.active) {
+  background: #ede3ce;
+  color: #665842;
+  border-color: #d3c3a6;
+  cursor: not-allowed;
+  opacity: 1;
+}
+
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-type:disabled img,
+#comment-form-overlay .comment-section-controls button:disabled::before { filter: grayscale(1); opacity: .65; }
+
+:is(#comment-form-overlay, #edit-comment-overlay) :is(.comment-section-templates, .comment-section-feedback, .comment-section-controls, .comment-section-gap, .comment-draft-library, .comment-segment-actions, .comment-segment-head, .comment-segment-side, .comment-segment-image-set-options, .comment-segment-avatar-row) :focus-visible {
+  outline: 2px solid #783e19;
+  outline-offset: 2px;
+}
+
+/* The icons supplement the accessible action names. */
+#comment-form-overlay [data-template="short"] { --section-symbol: var(--hb-icon-quill); }
+#comment-form-overlay [data-template="long"] { --section-symbol: var(--hb-icon-scroll); }
+#comment-form-overlay [data-template="combat"] { --section-symbol: url("../public/assets/archive-handbook/werkzeuge/szenenkampf-v1.svg"); }
+#comment-form-overlay [data-action="restore-comment-section"] { --section-symbol: var(--hb-icon-undo); }
+#comment-form-overlay [data-action="save-comment-to-library"] { --section-symbol: var(--hb-icon-save); }
+#comment-form-overlay [data-action="load-saved-comment-draft"] { --section-symbol: var(--hb-icon-book); }
+#comment-form-overlay [data-action="delete-saved-comment-draft"] { --section-symbol: var(--hb-icon-close); }
+#comment-form-overlay [data-action="move-comment-section"] { --section-symbol: var(--hb-icon-arrow); }
+#comment-form-overlay [data-action="split-comment-section"] { --section-symbol: var(--hb-icon-divider); }
+#comment-form-overlay .comment-draft-library summary { --section-symbol: var(--hb-icon-list); }
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-duration { --section-symbol: var(--hb-icon-clock); }
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-remove { --section-symbol: var(--hb-icon-close); }
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-image-set-label { --section-symbol: url("../public/assets/archive-handbook/werkzeuge/bildtafel-v1.svg"); }
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-side [data-side="left"] { --section-symbol: var(--hb-icon-left); }
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-side [data-side="right"] { --section-symbol: var(--hb-icon-right); }
+
+:is(#comment-form-overlay, #edit-comment-overlay) :is(.comment-section-templates, .comment-section-feedback, .comment-section-controls, .comment-draft-library, .comment-segment-side) :is(button, summary)::before,
+:is(#comment-form-overlay, #edit-comment-overlay) :is(.comment-segment-duration, .comment-segment-image-set-label, .comment-segment-remove)::before {
+  content: "";
+  flex: none;
+  width: 20px;
+  height: 20px;
+  background: var(--section-symbol) center / contain no-repeat;
+}
+
+#comment-form-overlay [data-comment-section-step="up"]::before { transform: rotate(-90deg); }
+#comment-form-overlay [data-comment-section-step="down"]::before { transform: rotate(90deg); }
+
+#comment-form-overlay .comment-section-templates { margin-block: 8px; }
+#comment-form-overlay .comment-section-templates button { min-height: 38px; }
+#comment-form-overlay .comment-section-feedback { margin-block: 6px; }
+#comment-form-overlay .comment-section-feedback span:empty { display: none; }
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-segment-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+
+#comment-form-overlay .comment-section-gap {
+  padding-block: 4px;
+  justify-content: center;
+  border-block: 1px solid transparent;
+}
+
+#comment-form-overlay .comment-section-gap::before,
+#comment-form-overlay .comment-section-gap::after {
+  content: "";
+  flex: 1;
+  border-top: 1px solid var(--section-line);
+}
+
+#comment-form-overlay .comment-section-gap select { width: auto; }
+#comment-form-overlay .comment-section-drop-target { outline: 2px dashed #8a6128; background: #f0dfb9; }
+#comment-form-overlay .comment-section-marked { outline: 2px solid #794616; outline-offset: -2px; }
+#comment-form-overlay .comment-section-controls { margin-top: 6px; }
+
+#comment-form-overlay .comment-section-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font: 13px/1.3 var(--section-text);
+  color: var(--section-ink);
+  text-transform: none;
+  letter-spacing: normal;
+  cursor: pointer;
+  margin: 0 4px 0 0;
+}
+
+#comment-form-overlay .comment-section-mark input {
+  width: 17px;
+  height: 17px;
+  accent-color: #795121;
+  margin: 0;
 }
 
 #comment-form-overlay .comment-section-grip {
   display: grid;
   place-items: center;
-  width: 1.6rem;
-  height: 2rem;
+  width: 24px;
+  height: 34px;
   color: #755939;
+  font-size: 19px;
   cursor: grab;
   user-select: none;
 }
 
 #comment-form-overlay .comment-section-grip:active { cursor: grabbing; }
-#comment-form-overlay .comment-section-marked { outline: 2px solid #9e793c; outline-offset: -2px; }
-#comment-form-overlay .comment-section-gap { gap: 0.35rem; padding: 0.25rem; border-radius: 6px; }
-#comment-form-overlay .comment-section-gap select { width: auto; }
-#comment-form-overlay .comment-section-drop-target { outline: 2px dashed #8a6128; background: #f0dfb9; }
-#comment-form-overlay .comment-draft-library details {
-  min-width: 0;
-  max-width: 100%;
-}
+#comment-form-overlay .comment-section-controls [data-comment-section-step] { padding-inline: 6px; }
+:is(#comment-form-overlay, #edit-comment-overlay) .comment-duration-total { padding: 0; color: var(--section-ink); font: 14px/1.4 var(--section-text); }
 
+#comment-form-overlay .comment-draft-library { margin-block: 10px; }
+#comment-form-overlay .comment-draft-library details { min-width: 0; max-width: 100%; }
 #comment-form-overlay .comment-draft-library details[open] { flex: 1 0 100%; }
-#comment-form-overlay .comment-draft-library summary { width: fit-content; }
-#comment-form-overlay .comment-draft-library [data-comment-saved-draft-list] { margin: 0.4rem 0 0; padding: 0; list-style: none; }
-
+#comment-form-overlay .comment-draft-library summary { width: fit-content; list-style: none; }
+#comment-form-overlay .comment-draft-library summary::after {
+  content: "";
+  width: 15px;
+  height: 15px;
+  background: var(--hb-icon-arrow) center / contain no-repeat;
+}
+#comment-form-overlay .comment-draft-library [open] summary::after { transform: rotate(90deg); }
+#comment-form-overlay .comment-draft-library [data-comment-saved-draft-list] { margin: 6px 0 0; padding: 0; list-style: none; }
 #comment-form-overlay .comment-saved-draft {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 0.4rem 0.75rem;
-  padding: 0.55rem;
-  border-bottom: 1px solid var(--compose-line, #c9b794);
-  overflow-wrap: anywhere;
+  gap: 5px 10px;
+  padding: 10px;
+  background: var(--section-face);
+  border-bottom: 1px solid var(--section-line);
 }
 
+#comment-form-overlay .comment-saved-draft > div:first-child { flex: 1 1 16rem; min-width: 0; }
 #comment-form-overlay .comment-saved-draft :is(small, strong) { display: block; }
-#comment-form-overlay .comment-saved-draft p { margin: 0.2rem 0; }
+#comment-form-overlay .comment-saved-draft small { font-size: 12px; }
+#comment-form-overlay .comment-saved-draft p { margin: 3px 0; }
 #comment-form-overlay .comment-section-status { margin: 0; }
+
+@container (max-width: 440px) {
+  #comment-form-overlay .comment-section-templates { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; gap: 4px; }
+  #comment-form-overlay .comment-section-templates button { flex-direction: column; justify-content: flex-start; font-size: 12px; padding: 5px 2px; gap: 2px; letter-spacing: -.015em; }
+  #comment-form-overlay .comment-section-gap::before,
+  #comment-form-overlay .comment-section-gap::after { display: none; }
+  #comment-form-overlay .comment-section-gap :is(select, button) { padding-inline: 4px; font-size: 12px; }
+}
 
 @media (pointer: coarse) {
   #comment-form-overlay .comment-section-grip { display: none; }
-  #comment-form-overlay :is(.comment-section-controls, .comment-section-gap, .comment-draft-library) :is(button, select, summary) { min-height: 2.5rem; }
+  #comment-form-overlay :is(.comment-section-controls, .comment-section-gap, .comment-draft-library) :is(button, select, summary) { min-height: 40px; }
 }

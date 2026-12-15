@@ -10,7 +10,7 @@ const recommendation = preview => `Empfehlung für den Aufstieg: ${preview.attri
 
 export function renderCreationDevelopmentStep(preview) {
   const { plan } = preview;
-  return `<section class="cp-setup-step"><header><span>Schritt 5 · Dein Weg</span><h3>Stufen, Attacken &amp; Traits</h3><p>Stufe 1 als Grundlage oder mehrere Stufen auf einmal. Jede Attacke bestimmst du selbst; Klassen verteilen keine Ausrüstung.</p></header>
+  return `<section class="cp-setup-step"><header><span>Schritt 5 · Dein Weg</span><h3>Stufen &amp; Ausbildung</h3><p>Wähle die Zielstufe und deine Ausbildung. Der Punkterahmen ist eine Empfehlung. <button type="button" data-learning-jump>Zum Punktekauf ↓</button></p></header>
     <div class="cp-level-up-fields">
       <label><span>Ziel-Gesamtstufe</span><input type="number" min="${preview.before.level}" max="30" data-level-up-path="targetLevel" value="${plan.targetLevel}"></label>
       <label><span>TP beim Aufstieg</span><select data-level-up-path="hitPointMode"><option value="recommended"${selected(plan.hitPointMode,'recommended')}>Empfohlene Ableitung</option><option value="manual"${selected(plan.hitPointMode,'manual')}>Manueller Zuwachs</option><option value="unchanged"${selected(plan.hitPointMode,'unchanged')}>Maximum beibehalten</option></select></label>
@@ -40,7 +40,7 @@ export function renderCreationResourcesStep(draft, preview) {
 }
 
 export function renderCreationDevelopmentReview(preview) {
-  return `<div class="development-review"><h4>Gewählte Entwicklung · Gesamtstufe ${preview.after.level}</h4><p>${preview.profile.techniques.length} Attacken im Arsenal · keine automatischen Startattacken oder Ausrüstungspakete.</p>${renderDevelopmentSelections(preview.plan)}</div>`;
+  return `<div class="development-review"><h4>Gewählte Entwicklung · Gesamtstufe ${preview.after.level}</h4><p>Attacken ${preview.profile.techniques.length} · Zauber ${preview.profile.magic.spells.length} · Fähigkeiten ${preview.profile.abilities.length}</p>${renderDevelopmentSelections(preview.plan, preview.baseProfile)}</div>`;
 }
 
 export function refreshCreationDevelopment(root, preview, target) {

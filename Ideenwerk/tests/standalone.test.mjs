@@ -13,3 +13,15 @@ test('Die einzelne HTML-Datei enthält alle Laufzeitressourcen und syntaktisch g
   assert.match(html,/data:image\/svg\+xml;base64,/);
   assert.ok(!/from\s+['"]\.\.?\//.test(script));
 });
+
+test('Handbuch-Rahmen, Tasten, Icons und Schriften funktionieren ohne Projektserver',async()=>{
+  const html=await readFile(new URL('../Ideenwerk.html',import.meta.url),'utf8');
+  const styles=[...html.matchAll(/<style>([\s\S]*?)<\/style>/g)].map(([,css])=>css).join('\n');
+  assert.ok(!styles.includes('@import'),'Die Einzeldatei darf keine Stylesheets nachladen.');
+  const resources=styles.replace(/initial-value:\s*url\(""\);/g,'');
+  assert.ok(!/url\((?!["']?data:)/.test(resources),'Alle lokalen CSS-Ressourcen müssen eingebettet sein.');
+  for(const name of ['frame-image','button-image','button-dark-image','key-light-image','icon-book']){
+    assert.ok(styles.includes('--hb-'+name+': url("data:image/'),name);
+  }
+  assert.ok(styles.includes('data:font/woff2;base64,'));
+});

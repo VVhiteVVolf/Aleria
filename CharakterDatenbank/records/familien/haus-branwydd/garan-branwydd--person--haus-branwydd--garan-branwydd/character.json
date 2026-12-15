@@ -1,0 +1,333 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--haus-branwydd--garan-branwydd",
+  "slug": "garan-branwydd",
+  "identity": {
+    "name": "Garan Brânwydd",
+    "aliases": [],
+    "worldPersonId": "person--haus-branwydd--garan-branwydd"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-branwydd",
+      "label": "Haus Brânwydd"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-branwydd",
+        "familyTitle": "Haus Brânwydd",
+        "personId": "garan-branwydd",
+        "worldPersonId": "person--haus-branwydd--garan-branwydd",
+        "houseId": "house-branwydd",
+        "houseName": "Haus Brânwydd",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "",
+        "fingerprint": "{\"name\":\"Garan Brânwydd\",\"title\":\"Barbiergeselle\",\"birth\":\"1719\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-branwydd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-branwydd/garan-branwydd-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"rhun-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--rhun-branwydd\",\"name\":\"Rhun Brânwydd\"},{\"personId\":\"partner-rhun-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--partner-rhun-branwydd\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--haus-branwydd--garan-branwydd",
+      "documentIds": [
+        "person--haus-branwydd--garan-branwydd"
+      ],
+      "documents": [
+        {
+          "documentId": "person--haus-branwydd--garan-branwydd",
+          "createdAt": "2026-12-15T12:00:00.000Z",
+          "updatedAt": "2026-12-15T12:00:00.000Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-branwydd",
+        "personId": "garan-branwydd",
+        "worldPersonId": "person--haus-branwydd--garan-branwydd",
+        "url": ""
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Barbierstube Branwydd/garan-branwydd.json",
+    "sourceExportedAt": "2026-12-15T12:00:00.000Z",
+    "sourceUpdatedAt": "2026-12-15T12:00:00.000Z",
+    "sourceDocumentIds": [
+      "person--haus-branwydd--garan-branwydd"
+    ],
+    "contentHash": "7336b6aba14bfc7e15c7201d3e095c4bf07ea8484a60dc537689272f6b6b61da"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "branwydd-barbierstube"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "name": "Garan Brânwydd",
+        "title": "Barbiergeselle",
+        "fraktion": "Haus Brânwydd",
+        "role": "Barbiergeselle",
+        "status": "active",
+        "relevance": "",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+        "currentLocation": "Zum langen Kamm · Gwynthor-Stadt",
+        "origin": "",
+        "plotNode": "",
+        "profileLink": "",
+        "playerOwner": "",
+        "bio": "Garan kennt die Barttracht der auswärtigen Kaufleute und probiert neue Formen zuerst an seinem Bruder aus.",
+        "aliases": [],
+        "archived": false,
+        "createdAt": "2026-12-15T12:00:00.000Z",
+        "updatedAt": "2026-12-15T12:00:00.000Z",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/garan-branwydd-v1.webp",
+        "emotes": [],
+        "emotesOverride": false,
+        "imageSetSchemaVersion": 0,
+        "imageSets": [],
+        "activeImageSetId": "",
+        "imageSetsOverride": false,
+        "inventory": null,
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Garan Brânwydd",
+          "stats": [
+            {
+              "label": "Geburtsjahr",
+              "value": "1719"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Barbiergeselle"
+            },
+            {
+              "label": "Ort",
+              "value": "Zum langen Kamm · Gwynthor-Stadt"
+            }
+          ],
+          "biography": {
+            "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/garan-branwydd-v1.webp",
+            "biographyTitle": "Barbiergeselle",
+            "biographyText": "<p>Garan kennt die Barttracht der auswärtigen Kaufleute und probiert neue Formen zuerst an seinem Bruder aus.</p>",
+            "documentsTitle": "Familie und Barbierstube",
+            "documents": [
+              {
+                "title": "Haus Brânwydd",
+                "text": "Eintrag im Stammbaum.",
+                "link": "../Stammbäume/Stammbaum.html?family=haus-branwydd&mode=view&person=garan-branwydd"
+              },
+              {
+                "title": "Zum langen Kamm",
+                "text": "Die Barbierstube am Markt von Gwynthor.",
+                "link": "./AleriaAlmanach.html?entry=branwydd-barbierstube"
+              }
+            ]
+          }
+        },
+        "identity": {
+          "worldPersonId": "person--haus-branwydd--garan-branwydd"
+        },
+        "genealogy": {
+          "worldPersonId": "person--haus-branwydd--garan-branwydd",
+          "sex": "male",
+          "status": "alive",
+          "birth": "1719",
+          "death": "",
+          "houseId": "house-branwydd",
+          "houseName": "Haus Brânwydd",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "sources": [
+            {
+              "familyId": "haus-branwydd",
+              "personId": "garan-branwydd",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-12-15T12:00:00.000Z",
+              "lastSyncedAt": "2026-12-15T12:00:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-branwydd&mode=view&person=garan-branwydd",
+              "fingerprint": "{\"name\":\"Garan Brânwydd\",\"title\":\"Barbiergeselle\",\"birth\":\"1719\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-branwydd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-branwydd/garan-branwydd-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"rhun-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--rhun-branwydd\",\"name\":\"Rhun Brânwydd\"},{\"personId\":\"partner-rhun-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--partner-rhun-branwydd\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "rhun-branwydd",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-branwydd--rhun-branwydd",
+                "name": "Rhun Brânwydd"
+              },
+              {
+                "personId": "partner-rhun-branwydd",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--family-tree--partner-rhun-branwydd",
+                "name": "Unbekannte Ehefrau"
+              }
+            ],
+            "partners": [],
+            "children": []
+          }
+        },
+        "id": "person--haus-branwydd--garan-branwydd",
+        "age": 21
+      }
+    ]
+  },
+  "character": {
+    "name": "Garan Brânwydd",
+    "title": "Barbiergeselle",
+    "fraktion": "Haus Brânwydd",
+    "role": "Barbiergeselle",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Zum langen Kamm · Gwynthor-Stadt",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "Garan kennt die Barttracht der auswärtigen Kaufleute und probiert neue Formen zuerst an seinem Bruder aus.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-15T12:00:00.000Z",
+    "updatedAt": "2026-12-15T12:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/garan-branwydd-v1.webp",
+    "emotes": [],
+    "emotesOverride": false,
+    "imageSetSchemaVersion": 0,
+    "imageSets": [],
+    "activeImageSetId": "",
+    "imageSetsOverride": false,
+    "inventory": null,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Garan Brânwydd",
+      "stats": [
+        {
+          "label": "Geburtsjahr",
+          "value": "1719"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Barbiergeselle"
+        },
+        {
+          "label": "Ort",
+          "value": "Zum langen Kamm · Gwynthor-Stadt"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/garan-branwydd-v1.webp",
+        "biographyTitle": "Barbiergeselle",
+        "biographyText": "<p>Garan kennt die Barttracht der auswärtigen Kaufleute und probiert neue Formen zuerst an seinem Bruder aus.</p>",
+        "documentsTitle": "Familie und Barbierstube",
+        "documents": [
+          {
+            "title": "Haus Brânwydd",
+            "text": "Eintrag im Stammbaum.",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-branwydd&mode=view&person=garan-branwydd"
+          },
+          {
+            "title": "Zum langen Kamm",
+            "text": "Die Barbierstube am Markt von Gwynthor.",
+            "link": "./AleriaAlmanach.html?entry=branwydd-barbierstube"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--haus-branwydd--garan-branwydd"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-branwydd--garan-branwydd",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1719",
+      "death": "",
+      "houseId": "house-branwydd",
+      "houseName": "Haus Brânwydd",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-branwydd",
+          "personId": "garan-branwydd",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-15T12:00:00.000Z",
+          "lastSyncedAt": "2026-12-15T12:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-branwydd&mode=view&person=garan-branwydd",
+          "fingerprint": "{\"name\":\"Garan Brânwydd\",\"title\":\"Barbiergeselle\",\"birth\":\"1719\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-branwydd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-branwydd/garan-branwydd-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"rhun-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--rhun-branwydd\",\"name\":\"Rhun Brânwydd\"},{\"personId\":\"partner-rhun-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--partner-rhun-branwydd\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "rhun-branwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-branwydd--rhun-branwydd",
+            "name": "Rhun Brânwydd"
+          },
+          {
+            "personId": "partner-rhun-branwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--partner-rhun-branwydd",
+            "name": "Unbekannte Ehefrau"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--haus-branwydd--garan-branwydd",
+    "age": 21
+  }
+}

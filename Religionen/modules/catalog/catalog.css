@@ -25,8 +25,8 @@
 .chapter-heading div > p:last-child { font-size: 12px; line-height: 1.75; margin-top: 8px; color: var(--faith-muted); }
 .chapter-count { margin-left: auto; font-size: 27px; line-height: 1.1; color: var(--faith-gold); opacity: .8; padding-top: 10px; }
 .faith-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
-.faith-card { position: relative; min-width: 0; background: #fcf8ed6b; border: 1px solid var(--faith-line); transition: background .18s, box-shadow .18s, border-color .18s; }
-.faith-card:hover { background: #fcf8ef; border-color: var(--faith-gold); box-shadow: 0 7px 18px #41331e10; }
+.faith-card { position: relative; min-width: 0; background: var(--hb-sheet); border: 5px solid transparent; border-image: var(--hb-frame); border-image-width: 14px; transition: background .18s, box-shadow .18s, border-color .18s; }
+.faith-card:hover { filter: brightness(1.04); box-shadow: 0 7px 18px #41331e10; }
 .faith-card-link { display: flex; height: 100%; flex-direction: column; padding: 20px 18px 16px; text-align: center; text-decoration: none; }
 .faith-symbol { height: 130px; display: grid; place-items: center; position: relative; margin-bottom: 16px; }
 .faith-symbol img { width: 112px; height: 112px; filter: drop-shadow(0 4px 3px #382c2220); }
@@ -43,8 +43,8 @@
     grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
   }
 }
-.pantheon-grid .faith-card:first-child { background: linear-gradient(130deg, #fff9e6b3, #dfc47b20); border-top: 3px solid var(--faith-gold); }
-.pantheon-grid .faith-card:last-child { background: linear-gradient(130deg, #f7eee2a3, #9c3d3320); border-top: 3px solid var(--faith-rust); }
+.pantheon-grid .faith-card:first-child { background: var(--hb-sheet); border-top: 3px solid var(--faith-gold); }
+.pantheon-grid .faith-card:last-child { background: linear-gradient(130deg, #f7eee257, #9c3d331f), var(--hb-paper); border-top: 3px solid var(--faith-rust); }
 .pantheon-grid .faith-card-link { display: grid; grid-template-columns: 105px minmax(0, 1fr); gap: 18px; text-align: left; padding: 23px 20px; }
 .pantheon-grid .faith-symbol { margin-bottom: 0; height: 120px; align-self: center; }
 .pantheon-grid .faith-symbol img { width: 105px; height: 105px; }
@@ -57,8 +57,8 @@
 .unwritten-note { display: flex; gap: 22px; align-items: center; padding: 18px 24px; background: #dcc8a220; border-left: 2px solid var(--faith-line); }
 .unwritten-note > span { color: var(--faith-gold); font-size: 28px; }
 .unwritten-note p { font-size: 13px; color: var(--faith-muted); }
-.further-reading { display: flex; align-items: center; gap: 22px; padding: 27px; background: #263e3508; border: 1px solid var(--faith-line); margin-top: 42px; text-decoration: none; }
-.further-reading:hover { background: #263e3510; }
+.further-reading { display: flex; align-items: center; gap: 22px; padding: 27px; background: var(--hb-sheet); border: 1px solid var(--faith-line); margin-top: 42px; text-decoration: none; }
+.further-reading:hover { background: var(--hb-paper); }
 .reading-mark { color: var(--faith-gold); font-size: 42px; }
 .further-reading h2 { margin-top: 5px; font-size: 25px; color: var(--faith-green); }
 .further-reading div > p:last-child { margin-top: 8px; font-size: 12px; color: var(--faith-muted); }

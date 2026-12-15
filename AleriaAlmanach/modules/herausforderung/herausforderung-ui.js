@@ -14,11 +14,15 @@ import { renderChallengeSceneImageEditor, renderChallengeSceneImage, refreshChal
 import { renderSceneElementTypeEditor } from '../scene-elements/scene-element-authoring-ui.js';
 import { getSceneElementType } from '../scene-elements/scene-element-model.js';
 import { getSceneElementCompletion, renderSceneElementReaction } from '../scene-elements/scene-element-view.js';
-import { getSceneElementIconUrl, renderSceneElementIcon } from '../scene-elements/scene-element-icon-view.js';
+import { getHandbookSceneIconUrl, renderSceneElementIcon } from '../scene-elements/scene-element-icon-view.js';
 
-const ASSET_ROOT = './public/assets/herausforderung/';
-export const HERAUSFORDERUNG_ICON_URL = getSceneElementIconUrl('challenge');
-const ICONS = { challenge: HERAUSFORDERUNG_ICON_URL, approach: `${ASSET_ROOT}challenge-v1.png`, insight: `${ASSET_ROOT}insight-v1.png`, attempt: `${ASSET_ROOT}attempt-v1.png` };
+export const HERAUSFORDERUNG_ICON_URL = getHandbookSceneIconUrl('challenge');
+const ICONS = {
+  challenge: HERAUSFORDERUNG_ICON_URL,
+  approach: './public/assets/archive-handbook/werkzeuge/path-v1.svg',
+  insight: './public/assets/archive-handbook/werkzeuge/lantern-v1.webp',
+  attempt: './public/assets/archive-handbook/werkzeuge/dice-v1.webp'
+};
 const DIFFICULTIES = [{ value: 5, label: 'Leicht' }, { value: 10, label: 'Normal' }, { value: 15, label: 'Anspruchsvoll' }, { value: 20, label: 'Schwer' }, { value: 25, label: 'Sehr schwer' }];
 const SKILL_GROUPS = [{ label: 'Gesellschaft', ids: ['persuasion', 'intimidation', 'deception', 'performance', 'insight', 'seduction'] }, { label: 'Wissen & Wildnis', ids: ['perception', 'investigation', 'religion', 'arcane-kunde', 'history', 'nature', 'survival', 'animal-handling', 'medicine'] }, { label: 'Geschick & Körper', ids: ['sleight-of-hand', 'acrobatics', 'stealth', 'athletics', 'body-control'] }, { label: 'Attributswürfe · ohne Übungsbonus', ids: ATTRIBUTE_CHECK_DEFINITIONS.map(check => check.id) }, { label: 'Rettungswürfe · eigene Ausbildung', ids: SAVING_THROW_DEFINITIONS.map(check => check.id) }];
 

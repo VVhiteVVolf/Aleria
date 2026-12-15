@@ -42,7 +42,7 @@
   border-color: var(--modal-accent, #7b622f);
 }
 .modal-navigation :is(button, summary, select):focus-visible { outline: 2px solid var(--modal-accent, #7b622f); outline-offset: 3px; }
-.modal-navigation :disabled { opacity: 0.42; cursor: default; }
+.modal-navigation :disabled { color: #705e46; border-style: dashed; cursor: default; }
 .modal-focus-toggle { background: transparent; }
 .modal-focus-toggle [data-focus-icon] { font: 1.2rem/1 sans-serif; }
 .modal-tools-menu { flex: 0 0 auto; }
@@ -76,8 +76,59 @@
 .modal-menu-panel .modal-menu-primary { color: #fffaf0; background: var(--module-bronze, #735d36); border-color: var(--module-bronze, #735d36); }
 .modal-menu-panel .modal-menu-primary:hover { background: #59482b; }
 .modal-menu-panel .modal-menu-danger { color: #853d35; }
-.modal-page-tabs { position: relative; grid-column: 1 / -1; display: flex; gap: 6px; min-width: 0; overflow-x: auto; padding: 3px 2px 6px; scrollbar-width: thin; scrollbar-color: var(--module-line, #d8cdb7) transparent; }
-.modal-page-tab { display: block; flex: 0 0 auto; min-height: 32px; max-width: 290px; padding: 7px 10px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 0.66rem; background: transparent; border-color: transparent; }
+.modal-page-tabs {
+  position: relative;
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 6px;
+  min-width: 0;
+  max-height: 7rem;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 3px 2px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--module-line, #d8cdb7) transparent;
+}
+.modal-page-tab {
+  flex: 0 0 auto;
+  min-height: 32px;
+  max-width: min(100%, 24rem);
+  padding: 7px 10px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  font-size: .73rem;
+  background: transparent;
+  border-color: transparent;
+}
+.modal-page-tabs .modal-page-tab:focus-visible { outline-offset: -2px; }
+.modal-navigation:has(+ .session-page) :is(.modal-page-btn, .modal-page-tab, .modal-page-tool:not(.modal-menu-toggle)) {
+  font: 600 .78rem/1.26 var(--handbook-text);
+  letter-spacing: 0;
+}
+@container module-shell (max-width: 1000px) {
+  .modal-page-tabs {
+    --visible-tabs: 4;
+    flex-wrap: nowrap;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 2px;
+  }
+  .modal-page-tabs .modal-page-tab {
+    flex-basis: calc((100% + 6px) / var(--visible-tabs) - 6px);
+    min-width: 0;
+    max-width: none;
+    scroll-snap-align: start;
+  }
+}
+@container module-shell (max-width: 720px) {
+  .modal-page-tabs { --visible-tabs: 3; }
+}
+@container module-shell (max-width: 540px) {
+  .modal-page-tabs { --visible-tabs: 2; }
+}
+@container module-shell (max-width: 355px) {
+  .modal-page-tabs { --visible-tabs: 1; }
+}
 .modal-page-tab.active { border-color: var(--modal-accent, #7b622f); background: var(--module-paper-soft, #eee6d6); box-shadow: inset 0 -2px var(--modal-accent, #7b622f); }
 .modal-menu-field { display: grid; gap: 5px; margin-bottom: 12px; font: 0.91rem/1.4 'EB Garamond', serif; }
 .modal-menu-field select { display: block; appearance: auto; min-width: 0; }
@@ -90,13 +141,15 @@
 @container module-shell (max-width: 640px) {
   .modal-navigation { min-height: 102px; padding: 10px 12px; grid-template-columns: minmax(0, 1fr) auto; gap: 9px; }
   .modal-page-summary { grid-column: 1 / -1; margin-right: 42px; }
+  /* The current chapter and the scene both carry the same title on a phone. */
+  .modal-navigation:has(+ .session-page):has(.modal-page-tabs) .modal-page-summary { display: none; }
   .modal-page-eyebrow { display: none; }
   .modal-page-title { font-size: 0.94rem; }
   .modal-page-nav { grid-column: 1 / -1; min-width: 0; gap: 5px; }
   .modal-page-actions { grid-column: 1 / -1; justify-content: flex-end; flex-wrap: wrap; gap: 6px; }
   .modal-page-btn { padding-inline: 8px; flex: 1; font-size: 0.68rem; }
   .modal-page-btn, .modal-page-tool { min-height: 42px; }
-  .modal-page-tab { min-height: 38px; max-width: 240px; }
+  .modal-page-tab { min-height: 38px; }
   .modal-page-indicator { min-width: 38px; font-size: 0.75rem; }
   .modal-page-count-divider { margin-inline: 1px; }
   .modal-menu-panel { right: 10px; width: calc(100% - 20px); }

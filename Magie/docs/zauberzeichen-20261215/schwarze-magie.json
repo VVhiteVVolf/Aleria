@@ -1,0 +1,600 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE landscape illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 8 columns × 6 rows = 48 emblems. Canvas aspect ratio 8:6. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 74% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. Curses. Mulberry, wine red, violet, black and ivory. Symbolic and poetic.\nRow 1 left to right: ash fingerprint; coin with blinded eye; three raven heads; broken stair; black knotted cord; beggars bowl; cracked seal; ledger book.\nRow 2 left to right: pale lips; leaden boot; mildewed leaf; shivering hand; rust rose; grey lungs; winter moth; wilted roses.\nRow 3 left to right: purple kiss; moon with red drop; clutching hand; ruby chalice; black maw; crimson thorn wreath; dry spring; empty black plate.\nRow 4 left to right: knotted tongue; black mirror; tipped scales; spiky pillow; echoing mouth; cursed glove; sealed parchment; crown of thorns.\nRow 5 left to right: grave candle; bone hourglass; fading portrait; white bone finger; mourning veil; coffin; open gravestone; city with skull.\nRow 6 left to right: soot coin; notched shadow; halved heart; crow feather; scales with red drops; black sundial; chain circle; single copper penny.\nCheck exact 8 columns in EACH of the 6 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberzeichen-20261215/originals/schwarze-magie-v1.png",
+    "sha256": "c32ffbec301701f0c4ed68bf8f1270854dccda9cc4d41f43a905a8db9e8d32c5",
+    "width": 1448,
+    "height": 1086
+  },
+  "cols": 8,
+  "rows": 6,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "sm01",
+      "motif": "ash fingerprint",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm01-v1.webp",
+      "crop": [
+        19,
+        24,
+        164,
+        173
+      ],
+      "sha256": "48cb825f1c3ce77057965ee7aff24fde8dcede96895043cc8c4dc5665dd514ee"
+    },
+    {
+      "id": "sm02",
+      "motif": "coin with blinded eye",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm02-v1.webp",
+      "crop": [
+        197,
+        24,
+        165,
+        173
+      ],
+      "sha256": "14bea1d03488709b7f60e4c20a2ed2313243e526420aa9624aa3975b9ed6ce56"
+    },
+    {
+      "id": "sm03",
+      "motif": "three raven heads",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm03-v1.webp",
+      "crop": [
+        375,
+        24,
+        167,
+        173
+      ],
+      "sha256": "6b41ee0ec850d1fd3bdf791b576c06d01b0b0125069892bd23a5bb8c28e47a71"
+    },
+    {
+      "id": "sm04",
+      "motif": "broken stair",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm04-v1.webp",
+      "crop": [
+        553,
+        25,
+        167,
+        172
+      ],
+      "sha256": "c50ebd7dfcbab07eeb25ded5df2bbd99af64fdd665e5e62c42ecd915d70d957a"
+    },
+    {
+      "id": "sm05",
+      "motif": "black knotted cord",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm05-v1.webp",
+      "crop": [
+        731,
+        25,
+        168,
+        172
+      ],
+      "sha256": "d5d163fb6415663630ea9ec1562ce10ee8b4c9ca7ec27e1ef07138469b891812"
+    },
+    {
+      "id": "sm06",
+      "motif": "beggars bowl",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm06-v1.webp",
+      "crop": [
+        909,
+        25,
+        168,
+        172
+      ],
+      "sha256": "2b6da1a9e813a5a0ef47713a156646032e05f2b480447afef6d28451c4686747"
+    },
+    {
+      "id": "sm07",
+      "motif": "cracked seal",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm07-v1.webp",
+      "crop": [
+        1087,
+        25,
+        168,
+        172
+      ],
+      "sha256": "fb54661a131a7ad3dfc885b4eb16fa51eb2a2a08a982399bd8d418d9bcb7602b"
+    },
+    {
+      "id": "sm08",
+      "motif": "ledger book",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm08-v1.webp",
+      "crop": [
+        1267,
+        25,
+        165,
+        172
+      ],
+      "sha256": "0286b5046d49b2402fd780e171810ea36cd9e611a1ee618d6ef671f62f1dd05d"
+    },
+    {
+      "id": "sm09",
+      "motif": "pale lips",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm09-v1.webp",
+      "crop": [
+        20,
+        207,
+        163,
+        170
+      ],
+      "sha256": "f60b857de0ae1c74c9c21de1d43d4d1f3d530cca4a5ebcb5a067ef10465c9a5a"
+    },
+    {
+      "id": "sm10",
+      "motif": "leaden boot",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm10-v1.webp",
+      "crop": [
+        197,
+        206,
+        165,
+        171
+      ],
+      "sha256": "eae2f578b8a281ea3a35350d3e88b3e79d11526549e76d13ce672b758d626327"
+    },
+    {
+      "id": "sm11",
+      "motif": "mildewed leaf",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm11-v1.webp",
+      "crop": [
+        375,
+        207,
+        167,
+        170
+      ],
+      "sha256": "9b82ed97df681fe97d451dd7149ad16dd743d5036b804c80862a759dbf9b9226"
+    },
+    {
+      "id": "sm12",
+      "motif": "shivering hand",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm12-v1.webp",
+      "crop": [
+        553,
+        207,
+        167,
+        170
+      ],
+      "sha256": "f77e7001da3cd098a70512d104f662f1ee842ba5eabbe430fac43325c8ffbc21"
+    },
+    {
+      "id": "sm13",
+      "motif": "rust rose",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm13-v1.webp",
+      "crop": [
+        731,
+        207,
+        167,
+        170
+      ],
+      "sha256": "8cc5e1c8ca53e2b0455fd9b0c534a4c7031f3763184af7e522aecc7058551d5a"
+    },
+    {
+      "id": "sm14",
+      "motif": "grey lungs",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm14-v1.webp",
+      "crop": [
+        909,
+        207,
+        168,
+        170
+      ],
+      "sha256": "ce7d7aa8fc48563143b2b5a71ace4ebe4224460910a2f4aa09ac64c19912fea5"
+    },
+    {
+      "id": "sm15",
+      "motif": "winter moth",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm15-v1.webp",
+      "crop": [
+        1087,
+        207,
+        168,
+        170
+      ],
+      "sha256": "0b48e2e369f217a8e8f3c04f00b62a1fae2a13951097f64316a9b721356bf21f"
+    },
+    {
+      "id": "sm16",
+      "motif": "wilted roses",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm16-v1.webp",
+      "crop": [
+        1266,
+        207,
+        166,
+        170
+      ],
+      "sha256": "35049fd5f52ea1a50d6385a0387ae5b8a20d76a394c6d61de39008ac7c92ac03"
+    },
+    {
+      "id": "sm17",
+      "motif": "purple kiss",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm17-v1.webp",
+      "crop": [
+        20,
+        386,
+        164,
+        170
+      ],
+      "sha256": "9b7194d9f4e0f2ada4348fc98367b68e89a6323dc8fe2792dc8bfa9846d55dad"
+    },
+    {
+      "id": "sm18",
+      "motif": "moon with red drop",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm18-v1.webp",
+      "crop": [
+        197,
+        386,
+        165,
+        170
+      ],
+      "sha256": "0357a79205a8ad397d24396fce389cb9aa583c921504108cf641741485bf37d1"
+    },
+    {
+      "id": "sm19",
+      "motif": "clutching hand",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm19-v1.webp",
+      "crop": [
+        375,
+        386,
+        167,
+        171
+      ],
+      "sha256": "9fd08aaa2c7248131449c51d9380f7b528e505a3e8863f762c3d7b561ddcedaf"
+    },
+    {
+      "id": "sm20",
+      "motif": "ruby chalice",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm20-v1.webp",
+      "crop": [
+        553,
+        386,
+        167,
+        171
+      ],
+      "sha256": "672738ebc79d9538c72fcbbf40c662efffb70123dde0f2ee33a3663cd014d001"
+    },
+    {
+      "id": "sm21",
+      "motif": "black maw",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm21-v1.webp",
+      "crop": [
+        731,
+        386,
+        167,
+        171
+      ],
+      "sha256": "b9e61c5b9841f2c4921e7298758b9ab2abdf173ce0a19a1143bf493de81df35f"
+    },
+    {
+      "id": "sm22",
+      "motif": "crimson thorn wreath",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm22-v1.webp",
+      "crop": [
+        910,
+        386,
+        167,
+        171
+      ],
+      "sha256": "1d6dbbdbd7bdc9a25e5ec0993d50549a193258833a6dc716608fae1fe9156a54"
+    },
+    {
+      "id": "sm23",
+      "motif": "dry spring",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm23-v1.webp",
+      "crop": [
+        1088,
+        386,
+        168,
+        171
+      ],
+      "sha256": "9bbfb08a1192edc2c7992331810ee60f34ed45170880bb50dfe3ac508db9a25a"
+    },
+    {
+      "id": "sm24",
+      "motif": "empty black plate",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm24-v1.webp",
+      "crop": [
+        1267,
+        387,
+        166,
+        170
+      ],
+      "sha256": "85042ebe22b114e584c4fd010e17d7febeafdf8b2fe9e2db183cbf2c226fdebc"
+    },
+    {
+      "id": "sm25",
+      "motif": "knotted tongue",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm25-v1.webp",
+      "crop": [
+        19,
+        566,
+        165,
+        170
+      ],
+      "sha256": "b4acfa79f0efb1beebb3c1fb1189ea1ca702e46ec45b38aa4034e83c380ae2b8"
+    },
+    {
+      "id": "sm26",
+      "motif": "black mirror",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm26-v1.webp",
+      "crop": [
+        197,
+        566,
+        165,
+        170
+      ],
+      "sha256": "03c6a3c262491c809b0492071150a823d0299a3a031c62802a82f98176de286e"
+    },
+    {
+      "id": "sm27",
+      "motif": "tipped scales",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm27-v1.webp",
+      "crop": [
+        375,
+        566,
+        167,
+        170
+      ],
+      "sha256": "292e876af303bedbaca08ad702f8a1a7fb3d5f89a0794eb4a180d8e7feada995"
+    },
+    {
+      "id": "sm28",
+      "motif": "spiky pillow",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm28-v1.webp",
+      "crop": [
+        553,
+        566,
+        167,
+        170
+      ],
+      "sha256": "0b85c18e24914e4f1524c998324c20f56827196e39d68e66ec59d6b438c5a9e9"
+    },
+    {
+      "id": "sm29",
+      "motif": "echoing mouth",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm29-v1.webp",
+      "crop": [
+        731,
+        567,
+        167,
+        169
+      ],
+      "sha256": "406cbf275a49fcf1fd0f06974f489583793a133554893235c57d133c713327b4"
+    },
+    {
+      "id": "sm30",
+      "motif": "cursed glove",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm30-v1.webp",
+      "crop": [
+        909,
+        566,
+        168,
+        170
+      ],
+      "sha256": "2565951fa85420567f09ef94d7c57424fc3ec936867f0d041de7d5b4de1dc4c7"
+    },
+    {
+      "id": "sm31",
+      "motif": "sealed parchment",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm31-v1.webp",
+      "crop": [
+        1088,
+        566,
+        168,
+        170
+      ],
+      "sha256": "8c632270cb35005418f879a4da9560dbcac0d64602a2f5c57ad2b518b4044919"
+    },
+    {
+      "id": "sm32",
+      "motif": "crown of thorns",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm32-v1.webp",
+      "crop": [
+        1267,
+        567,
+        166,
+        169
+      ],
+      "sha256": "8ee37f896cc89423c2ed13c4b365a23c65a868983726d26d8526a7f211a64176"
+    },
+    {
+      "id": "sm33",
+      "motif": "grave candle",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm33-v1.webp",
+      "crop": [
+        19,
+        745,
+        165,
+        166
+      ],
+      "sha256": "69bdabf6df3291b8a89b00586bd3ec605aa53a36c237c201aa4a733099be384c"
+    },
+    {
+      "id": "sm34",
+      "motif": "bone hourglass",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm34-v1.webp",
+      "crop": [
+        198,
+        744,
+        164,
+        167
+      ],
+      "sha256": "d9fa52dc16addd179a3cde4b7615e84ab0b97b56243815547b02c0d9f0a8fe37"
+    },
+    {
+      "id": "sm35",
+      "motif": "fading portrait",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm35-v1.webp",
+      "crop": [
+        376,
+        745,
+        166,
+        166
+      ],
+      "sha256": "b761f3a84da04af0fff1d0d78fcf92877df0fedc159ec6cb76203801b8475944"
+    },
+    {
+      "id": "sm36",
+      "motif": "white bone finger",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm36-v1.webp",
+      "crop": [
+        554,
+        744,
+        166,
+        166
+      ],
+      "sha256": "a0df46907788475a41dde5148c514623f915cb763e91bd13b2e9a8cd4932adca"
+    },
+    {
+      "id": "sm37",
+      "motif": "mourning veil",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm37-v1.webp",
+      "crop": [
+        731,
+        745,
+        166,
+        166
+      ],
+      "sha256": "61f4ae2dcc651e3e39bb6c589a4b36c5e7ebfea05e703d28e782a712dc66f963"
+    },
+    {
+      "id": "sm38",
+      "motif": "coffin",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm38-v1.webp",
+      "crop": [
+        909,
+        745,
+        167,
+        166
+      ],
+      "sha256": "8dee90597d491ad5659bc39510783384545154500296c5989c76b3f9834bf7c6"
+    },
+    {
+      "id": "sm39",
+      "motif": "open gravestone",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm39-v1.webp",
+      "crop": [
+        1088,
+        745,
+        167,
+        166
+      ],
+      "sha256": "85d877d9f15da9297c4a89b999bbed9fcc5e55266df291f2f15967a2909fa709"
+    },
+    {
+      "id": "sm40",
+      "motif": "city with skull",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm40-v1.webp",
+      "crop": [
+        1267,
+        746,
+        166,
+        164
+      ],
+      "sha256": "69be829d2aac18a86414fcdadf45efea4a9649cdde4c8b6af699c8b8d1d1aa6e"
+    },
+    {
+      "id": "sm41",
+      "motif": "soot coin",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm41-v1.webp",
+      "crop": [
+        21,
+        913,
+        163,
+        167
+      ],
+      "sha256": "6b9a89a9da9d7d72b9614959f9b97d37292664f68e63cfdea04824ad1ee1194b"
+    },
+    {
+      "id": "sm42",
+      "motif": "notched shadow",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm42-v1.webp",
+      "crop": [
+        197,
+        913,
+        165,
+        166
+      ],
+      "sha256": "fb31d580e69f65d68a111bb5a96dbf4b93136e3ec74f49c7aac7ebaaefe86300"
+    },
+    {
+      "id": "sm43",
+      "motif": "halved heart",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm43-v1.webp",
+      "crop": [
+        376,
+        913,
+        166,
+        166
+      ],
+      "sha256": "a6bacad6fbebc1484c2c2a4089033ce2586d24cd64cefdde952377b23c2b93d4"
+    },
+    {
+      "id": "sm44",
+      "motif": "crow feather",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm44-v1.webp",
+      "crop": [
+        554,
+        913,
+        166,
+        167
+      ],
+      "sha256": "0f510b86d8c9f848eeccf3e579d1b76748b115fbcd141b127936360ac916bb64"
+    },
+    {
+      "id": "sm45",
+      "motif": "scales with red drops",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm45-v1.webp",
+      "crop": [
+        731,
+        913,
+        168,
+        166
+      ],
+      "sha256": "1829ac23113a06540896c9f04cbef335a1ed1540ac1fe10305e71875351f53d0"
+    },
+    {
+      "id": "sm46",
+      "motif": "black sundial",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm46-v1.webp",
+      "crop": [
+        911,
+        913,
+        166,
+        168
+      ],
+      "sha256": "804d8004e8da24882892aa046acd02dc27d3d1af7483b29f384fea99de54f1e4"
+    },
+    {
+      "id": "sm47",
+      "motif": "chain circle",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm47-v1.webp",
+      "crop": [
+        1088,
+        913,
+        167,
+        167
+      ],
+      "sha256": "247b138b41a5ade1d22f938a282d83af242d7cf570456d67b4560551b21d8434"
+    },
+    {
+      "id": "sm48",
+      "motif": "single copper penny",
+      "file": "Magie/assets/zauberzeichen/schwarze-magie/sm48-v1.webp",
+      "crop": [
+        1267,
+        914,
+        166,
+        166
+      ],
+      "sha256": "a040ae63621db4f2fbbc09826c6987dcaf7f2de3f43aac3a1fbacf9f68ed91f9"
+    }
+  ]
+}

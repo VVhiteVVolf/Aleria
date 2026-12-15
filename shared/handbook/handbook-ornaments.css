@@ -1,0 +1,122 @@
+/* The artwork belongs to the archive handbook. Importing this sheet never styles a control globally. */
+@import url("./handbook-foundation.css?v=20261205-handbook-v1");
+
+/* Typed URLs are resolved here, even when a nested feature stylesheet consumes them. */
+@property --hb-paper-image { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-cover-image { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-frame-image { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-key-image { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-key-light-image { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-key-gold-image { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-key-wood-image { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-button-image { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-button-dark-image { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-button-gold-image { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-book { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-map { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-quill { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-compass { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-clock { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-people { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-coin { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-bag { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-scroll { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-star { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-lantern { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-gear { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-crown { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-leaf { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-dice { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-sun { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-list { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-divider { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-left { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-right { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-center { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-search { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-plus { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-minus { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-close { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-check { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-arrow { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-back { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-play { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-pause { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-sound { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-mute { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-heart { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-calendar { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-key { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-filter { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-home { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-save { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-undo { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-redo { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-bottle { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-icon-path { syntax: "<url>"; inherits: true; initial-value: url(""); }
+
+:root {
+  --hb-paper-image: url("../../AleriaAlmanach/public/assets/archive-handbook/kartenseite-v1.webp");
+  --hb-cover-image: url("../../AleriaAlmanach/public/assets/archive-handbook/einband-v1.webp");
+  --hb-frame-image: url("../../AleriaAlmanach/public/assets/archive-handbook/einfassung-v1.webp");
+  --hb-key-image: url("../../AleriaAlmanach/public/assets/archive-handbook/platte-leder-v1.webp");
+  --hb-key-light-image: url("../../AleriaAlmanach/public/assets/archive-handbook/platte-pergament-v1.webp");
+  --hb-key-gold-image: url("../../AleriaAlmanach/public/assets/archive-handbook/platte-messing-v1.webp");
+  --hb-key-wood-image: url("../../AleriaAlmanach/public/assets/archive-handbook/platte-holz-v1.webp");
+  --hb-button-image: url("../../AleriaAlmanach/public/assets/archive-handbook/taste-pergament-v1.webp");
+  --hb-button-dark-image: url("../../AleriaAlmanach/public/assets/archive-handbook/taste-leder-v1.webp");
+  --hb-button-gold-image: url("../../AleriaAlmanach/public/assets/archive-handbook/taste-messing-v1.webp");
+  --hb-paper: var(--hb-paper-image) center / cover no-repeat var(--handbook-page);
+  --hb-sheet: linear-gradient(#fff9eb85, #fff5dd6b), var(--hb-paper);
+  --hb-cover: var(--hb-cover-image) center / 520px auto repeat var(--handbook-cover);
+  --hb-frame: var(--hb-frame-image) 22% 15% / 22px / 0 stretch;
+  --hb-key: var(--hb-key-image) center / 100% 100% no-repeat border-box #362015;
+  --hb-key-light: var(--hb-key-light-image) center / 100% 100% no-repeat border-box #f6deb1;
+  --hb-key-gold: var(--hb-key-gold-image) center / 100% 100% no-repeat border-box #dca449;
+  --hb-key-wood: var(--hb-key-wood-image) center / 100% 100% no-repeat border-box #362015;
+  --hb-button: var(--hb-button-image) center / 100% 100% no-repeat border-box #f6deb1;
+  --hb-button-dark: var(--hb-button-dark-image) center / 100% 100% no-repeat border-box #362015;
+  --hb-button-gold: var(--hb-button-gold-image) center / 100% 100% no-repeat border-box #dca449;
+  --hb-icon-book: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/book-v1.webp");
+  --hb-icon-map: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/map-v1.webp");
+  --hb-icon-quill: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/quill-v1.webp");
+  --hb-icon-compass: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/compass-v1.webp");
+  --hb-icon-clock: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/clock-v1.webp");
+  --hb-icon-people: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/people-v1.webp");
+  --hb-icon-coin: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/coin-v1.webp");
+  --hb-icon-bag: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/bag-v1.webp");
+  --hb-icon-scroll: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/scroll-v1.webp");
+  --hb-icon-star: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/star-v1.webp");
+  --hb-icon-lantern: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/lantern-v1.webp");
+  --hb-icon-gear: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/gear-v1.webp");
+  --hb-icon-crown: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/crown-v1.webp");
+  --hb-icon-leaf: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/leaf-v1.webp");
+  --hb-icon-dice: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/dice-v1.webp");
+  --hb-icon-sun: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/sun-v1.webp");
+  --hb-icon-list: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/list-v1.svg");
+  --hb-icon-divider: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/divider-v1.svg");
+  --hb-icon-left: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/left-v1.svg");
+  --hb-icon-right: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/right-v1.svg");
+  --hb-icon-center: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/center-v1.svg");
+  --hb-icon-search: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/search-v1.svg");
+  --hb-icon-plus: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/plus-v1.svg");
+  --hb-icon-minus: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/minus-v1.svg");
+  --hb-icon-close: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/close-v1.svg");
+  --hb-icon-check: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/check-v1.svg");
+  --hb-icon-arrow: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/arrow-v1.svg");
+  --hb-icon-back: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/back-v1.svg");
+  --hb-icon-play: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/play-v1.svg");
+  --hb-icon-pause: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/pause-v1.svg");
+  --hb-icon-sound: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/sound-v1.svg");
+  --hb-icon-mute: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/mute-v1.svg");
+  --hb-icon-heart: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/heart-v1.svg");
+  --hb-icon-calendar: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/calendar-v1.svg");
+  --hb-icon-key: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/key-v1.svg");
+  --hb-icon-filter: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/filter-v1.svg");
+  --hb-icon-home: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/home-v1.svg");
+  --hb-icon-save: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/save-v1.svg");
+  --hb-icon-undo: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/undo-v1.svg");
+  --hb-icon-redo: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/redo-v1.svg");
+  --hb-icon-bottle: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/bottle-v1.svg");
+  --hb-icon-path: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/path-v1.svg");
+}

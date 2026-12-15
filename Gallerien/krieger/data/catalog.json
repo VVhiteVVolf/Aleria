@@ -18666,6 +18666,22 @@
         "bild-43db7b39f43966f3"
       ],
       "missingNote": ""
+    },
+    {
+      "id": "haus-branwydd",
+      "name": "Haus Brânwydd",
+      "kind": "registered",
+      "region": "Cenyr",
+      "location": "Cenyr · Celtigerns Wacht · Llamreis Ankunft · Gwynthor",
+      "rank": "Bürgerfamilie",
+      "tree": "Stammbäume/Stammbaum.html?family=haus-branwydd&mode=view",
+      "sources": [
+        "haus-branwydd"
+      ],
+      "illustrationIds": [
+        "bild-92595722c20bebf4"
+      ],
+      "missingNote": ""
     }
   ],
   "illustrations": [
@@ -53809,6 +53825,27 @@
       ],
       "copies": [
         "Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Clawdd/assets/hausmotiv.webp"
+      ],
+      "note": ""
+    },
+    {
+      "id": "bild-92595722c20bebf4",
+      "name": "Haus Brânwydd · Hausdarstellung",
+      "category": "Bürgerliche Hausdarstellung",
+      "affiliation": "",
+      "image": "Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Branwydd/assets/hausfigur.png",
+      "sha256": "92595722c20bebf404f928ae6a14c429faf7e1ec1542ef06234934c6eeaf33c3",
+      "houseIds": [
+        "haus-branwydd"
+      ],
+      "sources": [
+        {
+          "path": "Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Branwydd/haus.content.mjs",
+          "original": ""
+        }
+      ],
+      "copies": [
+        "Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Branwydd/assets/hausfigur.png"
       ],
       "note": ""
     }

@@ -79,9 +79,10 @@
   margin:1.2rem 0
 }
 .arsenal-library {
-  border:1px solid #b5aa8b;
-  border-radius:10px;
-  background:var(--card);
+  border:5px solid transparent;
+  border-image:var(--hb-frame);
+  border-image-width:16px;
+  background:var(--hb-sheet);
   overflow:hidden;
   box-shadow:var(--shadow)
 }
@@ -89,7 +90,7 @@
   display:grid;
   grid-template-columns:1.5fr 1fr 1fr;
   gap:1rem;
-  background:var(--ink);
+  background:var(--hb-cover);
   color:#e8dec4;
   padding:1.2rem 1.5rem
 }
@@ -104,11 +105,11 @@
 .arsenal-toolbar input,.arsenal-toolbar select,.loadout-label select {
   width:100%;
   min-width:0;
-  border:1px solid #728674;
+  border:1px solid var(--handbook-page-rule);
   border-radius:4px;
   padding:.6rem .7rem;
   font-size:.79rem;
-  background:#fcf7eb;
+  background:var(--hb-sheet);
   color:var(--ink)
 }
 .arsenal-workspace {
@@ -119,7 +120,7 @@
 .arsenal-list {
   min-width:0;
   border-right:1px solid var(--line);
-  background:#f5eedc;
+  background:var(--hb-sheet);
   align-self:stretch
 }
 .library-count {
@@ -144,7 +145,7 @@
   font:700 .65rem/1.5 'Segoe UI',sans-serif;
   text-transform:uppercase;
   letter-spacing:.05em;
-  background:#e6dcc5;
+  background:var(--hb-paper);
   padding:.7rem 1rem;
   margin:0;
   color:#706044;
@@ -177,15 +178,14 @@
   background:#eee3c7
 }
 .arsenal-group button[aria-pressed=true] {
-  background:#dce7d4;
-  border-left-color:#3b683d
+  background:var(--hb-paper);
+  border-left-color:var(--handbook-wine)
 }
 .arsenal-group button>.icon {
   width:43px;
   height:43px;
-  padding:5px;
-  background:#28473b;
-  border-radius:5px
+  padding:6px;
+  background:var(--hb-key-gold);
 }
 .arsenal-row-name {
   flex:1;
@@ -199,7 +199,7 @@
 .arsenal-row-name small {
   display:block;
   font-size:.67rem;
-  color:#65735e;
+  color:var(--muted);
   margin-top:.3rem
 }
 .row-costs {
@@ -223,10 +223,9 @@
 .preview-heading .entry-icon {
   width:68px;
   height:68px;
-  padding:5px;
-  background:#28473b;
-  border:1px solid #b99b61;
-  border-radius:8px
+  padding:7px;
+  background:var(--hb-key-gold);
+  border:1px solid transparent;
 }
 .preview-heading h3 {
   font-size:1.65rem;
@@ -323,7 +322,7 @@
   margin:.4rem 0
 }
 .tactical-note {
-  background:#eaf0e3;
+  background:var(--hb-sheet);
   border-left:3px solid #7a956b;
   padding:1rem;
   margin:1.2rem 0

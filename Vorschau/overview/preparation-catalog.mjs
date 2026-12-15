@@ -28,8 +28,14 @@ export const PREPARATIONS = Object.freeze([
   {
     id:'figurenwerkstatt',name:'Entwurfswerkstatt',folder:'Figurenwerkstatt',group:'concepts',
     kind:'Sechs Vorlagen',image:'../IconOrdner/ReiterIcons/Vorbereitungen-v2.webp',
-    summary:'Figuren, Häuser, Orte, Fraktionen, Kreaturen und Gegenstände in einer Mappe entwerfen. Bildvarianten vergleichen, Entwürfe verknüpfen und Entscheidungen festhalten. Mit sechs Musterentwürfen und dem Orts-Pitch für Caer Ysgellfor.',
-    keywords:'Charakter Persönlichkeit Traits Haus Familie Wappen Gefährten Ortswerkstatt Fraktionswerkstatt Kreaturenwerkstatt Gegenstandsentwurf Item Planung Caer Ysgellfor Orts-Pitch'
+    summary:'Figuren, Häuser, Orte, Fraktionen, Kreaturen und Gegenstände in einer Mappe entwerfen. Bildvarianten vergleichen, Entwürfe verknüpfen und Entscheidungen festhalten.',
+    keywords:'Charakter Persönlichkeit Traits Haus Familie Wappen Gefährten Ortswerkstatt Fraktionswerkstatt Kreaturenwerkstatt Gegenstandsentwurf Item Planung'
+  },
+  {
+    id:'regelwerkstatt',name:'Regelwerkstatt',folder:'Regelwerkstatt',group:'concepts',
+    kind:'Attacken, Fähigkeiten, Zauber & Eigenschaften',image:'../Magie/assets/zauberzeichen/schulen/magie-v1.webp',
+    summary:'Eigene Regeln schreiben, Proben und Wirkungen festlegen und die Entwürfe mit Icon und Zuordnung als Datei austauschen.',
+    keywords:'Angriffe Kampfsystem Magie Zauberliste Zaubersprüche Spells Skills Traits Marotten Fertigkeiten Würfel Schaden Zustände Kampfaktionen'
   },
   {
     id:'partnerwahl',name:'Partnerwahl',folder:'Partnerwahl',group:'concepts',

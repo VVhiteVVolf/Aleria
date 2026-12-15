@@ -7,11 +7,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Creepster&family=Eagle+Lake&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Fredericka+the+Great&family=Homemade+Apple&family=IM+Fell+English+SC&family=Macondo&family=MedievalSharp&family=Pirata+One&family=Rock+Salt&family=Shadows+Into+Light&family=Special+Elite&family=Uncial+Antiqua&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/handbook/handbook-ornaments.css?v=20261215-buchkunst-v1">
 <link rel="stylesheet" href="DokumentenWerkstatt/css/werkstatt.css">
 <link rel="stylesheet" href="../Bestiarium/modules/book-reader/book-reader.css">
 <link rel="stylesheet" href="DokumentenWerkstatt/css/document.css">
 <link rel="stylesheet" href="../shared/layout/responsive-widths.css?v=20261205-responsive-v1">
-<link rel="stylesheet" href="DokumentenWerkstatt/css/workshop-studio.css?v=20261205-responsive-v1">
+<link rel="stylesheet" href="DokumentenWerkstatt/css/workshop-studio.css?v=20261215-buchkunst-v1">
 </head>
 <body>
 <div class="app">
@@ -25,7 +26,7 @@
       <button class="btn" type="button" data-workshop-action="new-document">Neu</button>
       <button class="btn" type="button" data-collection-action="save">In Sammlung speichern</button>
       <button class="btn" type="button" data-collection-action="queue">Für Upload vormerken</button>
-      <button class="btn primary" type="button" data-enhance-action="export-png">PNG exportieren ↗</button>
+      <button class="btn primary" type="button" data-enhance-action="export-png">PNG exportieren</button>
     </div>
   </header>
 
@@ -322,16 +323,16 @@
               <option value="h3">Zwischenruf</option>
               <option value="blockquote">Zitat</option>
             </select>
-            <button class="icon-btn" type="button" title="Rückgängig" data-workshop-action="format-text" data-command="undo">↶</button>
-            <button class="icon-btn" type="button" title="Wiederholen" data-workshop-action="format-text" data-command="redo">↷</button>
+            <button class="icon-btn" type="button" title="Rückgängig" data-workshop-action="format-text" data-command="undo" aria-label="Rückgängig"></button>
+            <button class="icon-btn" type="button" title="Wiederholen" data-workshop-action="format-text" data-command="redo" aria-label="Wiederholen"></button>
             <button class="icon-btn" type="button" title="Fett" data-workshop-action="format-text" data-command="bold"><b>F</b></button>
             <button class="icon-btn" type="button" title="Kursiv" data-workshop-action="format-text" data-command="italic"><i>I</i></button>
             <button class="icon-btn" type="button" title="Unterstrichen" data-workshop-action="format-text" data-command="underline"><u>U</u></button>
-            <button class="icon-btn" type="button" title="Liste" data-workshop-action="format-text" data-command="insertUnorderedList">•</button>
-            <button class="icon-btn" type="button" title="Links" data-workshop-action="format-text" data-command="justifyLeft">↤</button>
-            <button class="icon-btn" type="button" title="Mitte" data-workshop-action="format-text" data-command="justifyCenter">↔</button>
-            <button class="icon-btn" type="button" title="Rechts" data-workshop-action="format-text" data-command="justifyRight">↦</button>
-            <button class="icon-btn" type="button" title="Trenner" data-workshop-action="insert-divider">―</button>
+            <button class="icon-btn" type="button" title="Liste" data-workshop-action="format-text" data-command="insertUnorderedList" aria-label="Liste"></button>
+            <button class="icon-btn" type="button" title="Links" data-workshop-action="format-text" data-command="justifyLeft" aria-label="Links"></button>
+            <button class="icon-btn" type="button" title="Mitte" data-workshop-action="format-text" data-command="justifyCenter" aria-label="Mitte"></button>
+            <button class="icon-btn" type="button" title="Rechts" data-workshop-action="format-text" data-command="justifyRight" aria-label="Rechts"></button>
+            <button class="icon-btn" type="button" title="Trenner" data-workshop-action="insert-divider" aria-label="Trenner"></button>
             <button class="btn" type="button" data-workshop-action="insert-link">Link</button>
             <button class="btn" type="button" data-workshop-action="clear-formatting">Format entfernen</button>
             <button class="btn" type="button" id="add-page-btn" data-workshop-action="add-book-page">+ Seite</button>
@@ -349,7 +350,7 @@
           </div>
           <div class="export-feature"><span class="studio-eyebrow">Bereit für deine Spielrunde</span><h3>Ein Fundstück zum Mitnehmen.</h3><p>Hochauflösende PNGs mit echten transparenten Papierkanten. Bücher auch als Paket aller gesetzten Seiten mit Einband.</p>
             <div class="grid"><div class="field"><label for="png-scale">Auflösung</label><select id="png-scale"><option value="1">1× · Vorschau</option><option value="2">2× · Hoch</option><option value="3" selected>3× · Sehr hoch</option><option value="4">4× · Maximal</option></select></div><div class="field"><label for="png-pages">Buchumfang</label><select id="png-pages"><option value="current">Aktuelle Buchseite</option><option value="all">Alle Buchseiten (ZIP)</option></select></div></div>
-            <label class="check-label"><input id="png-readable" type="checkbox"> PNG in lesbarer Schrift</label><p class="hint" data-role="png-size"></p><button class="btn primary" type="button" data-enhance-action="export-png">PNG exportieren ↗</button>
+            <label class="check-label"><input id="png-readable" type="checkbox"> PNG in lesbarer Schrift</label><p class="hint" data-role="png-size"></p><button class="btn primary" type="button" data-enhance-action="export-png">PNG exportieren</button>
           </div><div class="export-grid">
             <button class="btn" type="button" data-workshop-action="save-draft">Entwurf speichern</button>
             <button class="btn" type="button" data-workshop-action="load-draft">Entwurf laden</button>
@@ -372,7 +373,7 @@
           <p class="hint">1. In der Sammlung speichern · 2. Für Upload vormerken · 3. Gemeinsam veröffentlichen</p>
           <div class="export-grid"><button class="btn" data-library-action="save">Aktuelles Dokument speichern</button><button class="btn primary" data-library-action="save-queue">Speichern & vormerken</button></div>
           <div class="library-search"><label for="library-search">Sammlung durchsuchen</label><input id="library-search" type="search" data-role="library-search" placeholder="Titel, Kategorie oder Dateiname …"><label for="library-filter">Anzeigen</label><select id="library-filter" data-role="library-filter"><option value="all">Alle Dokumente</option><option value="local">Lokal gespeichert</option><option value="queued">Für Upload vorgemerkt</option><option value="published">Veröffentlicht</option></select></div>
-          <div class="queue-bar"><strong data-role="queue-count">0 vorgemerkt</strong><button class="btn primary" data-library-action="publish" data-role="publish-batch" disabled>Gemeinsam hochladen ↗</button></div>
+          <div class="queue-bar"><strong data-role="queue-count">0 vorgemerkt</strong><button class="btn primary" data-library-action="publish" data-role="publish-batch" disabled>Gemeinsam hochladen</button></div>
           <p class="hint" data-role="library-message" role="status"></p>
           <h3 class="library-heading">Auf diesem Gerät</h3><div data-role="local-documents"></div>
           <div class="section-head"><h3 class="library-heading">Im veröffentlichten Register</h3><button class="btn subtle" data-library-action="refresh">Aktualisieren</button></div><div data-role="published-documents"></div>
@@ -389,9 +390,9 @@
           <div><span class="preview-label">Live-Vorschau</span><span class="document-metrics" data-role="document-metrics"></span></div>
           <button class="btn translate-btn" type="button" data-enhance-action="translate" aria-expanded="false" aria-controls="reading-panel">Übersetzen ↔</button>
           <div class="preview-zoom">
-            <button class="icon-btn" type="button" title="Verkleinern" data-workshop-action="set-preview-zoom" data-delta="-0.1">-</button>
+            <button class="icon-btn" type="button" title="Verkleinern" data-workshop-action="set-preview-zoom" data-delta="-0.1" aria-label="Verkleinern"></button>
             <button class="btn" type="button" data-workshop-action="reset-preview-zoom">Fit</button>
-            <button class="icon-btn" type="button" title="Vergroessern" data-workshop-action="set-preview-zoom" data-delta="0.1">+</button>
+            <button class="icon-btn" type="button" title="Vergrößern" data-workshop-action="set-preview-zoom" data-delta="0.1" aria-label="Vergrößern"></button>
           </div>
         </div>
         <aside id="reading-panel" class="reading-panel" data-role="reading-panel" hidden><span class="studio-eyebrow">Übersetzung · lesbare Fassung</span><div class="reading-text"></div></aside>

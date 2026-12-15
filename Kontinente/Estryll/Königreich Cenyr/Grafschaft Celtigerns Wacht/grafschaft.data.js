@@ -62,6 +62,7 @@
       family("haus-aelgorn", "Aelgorn", "Llamreis Ankunft/Bürgerliche/Gwynthor/Aelgorn/aelgorn-emblem.png", { seat: "Gwynthor", liege: "Draig", rank: "Bürgerliches Haus" }),
       family("haus-bradrhith", "Bradrhith", "Llamreis Ankunft/Bürgerliche/Gwynthor/Bradrhith.png", {"seat": "Bradrhith Hof", "liege": "Awenydd"}),
       family("haus-gwyllach", "Gwyllach", "Llamreis Ankunft/haus-gwyllach.png", { seat: "Gwynthor", liege: "Draig" }),
+      family("haus-branwydd", "Brânwydd", "Llamreis Ankunft/haus-branwydd.png", { seat: "Gwynthor", liege: "Draig", rank: "Bürgerliches Haus" }),
       family("haus-sgrechiwr", "Sgrechiwr", "Llamreis Ankunft/haus-sgrechiwr.png", { seat: "Lynthor", liege: "Draig" }),
       family("haus-draenmelyn", "Draenmelyn", "Llamreis Ankunft/Bürgerliche/Gwynthor/Draenmelyn.png", { seat: "Gwynthor", liege: "Draig" }),
       family("haus-pendrwn", "Pendrwn", "Llamreis Ankunft/Bürgerliche/Gwynthor/Pendrwn.png", { seat: "Gwynthor", liege: "Draig" }),

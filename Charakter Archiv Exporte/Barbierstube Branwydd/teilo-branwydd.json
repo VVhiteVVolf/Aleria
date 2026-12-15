@@ -1,0 +1,127 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-15T12:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Barbierstube Branwydd/teilo-branwydd.json",
+  "source": {
+    "familyId": "haus-branwydd",
+    "personId": "teilo-branwydd"
+  },
+  "character": {
+    "name": "Teilo Brânwydd",
+    "title": "Lehrling",
+    "fraktion": "Haus Brânwydd",
+    "role": "Lehrling",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Zum langen Kamm · Gwynthor-Stadt",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "Teilo richtet vor dem Aufbruch die Tasche mit Kämmen, Seife und frischen Tüchern.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-15T12:00:00.000Z",
+    "updatedAt": "2026-12-15T12:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/teilo-branwydd-v1.webp",
+    "emotes": [],
+    "emotesOverride": false,
+    "imageSetSchemaVersion": 0,
+    "imageSets": [],
+    "activeImageSetId": "",
+    "imageSetsOverride": false,
+    "inventory": null,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Teilo Brânwydd",
+      "stats": [
+        {
+          "label": "Geburtsjahr",
+          "value": "1723"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Lehrling"
+        },
+        {
+          "label": "Ort",
+          "value": "Zum langen Kamm · Gwynthor-Stadt"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/teilo-branwydd-v1.webp",
+        "biographyTitle": "Lehrling",
+        "biographyText": "<p>Teilo richtet vor dem Aufbruch die Tasche mit Kämmen, Seife und frischen Tüchern.</p>",
+        "documentsTitle": "Familie und Barbierstube",
+        "documents": [
+          {
+            "title": "Haus Brânwydd",
+            "text": "Eintrag im Stammbaum.",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-branwydd&mode=view&person=teilo-branwydd"
+          },
+          {
+            "title": "Zum langen Kamm",
+            "text": "Die Barbierstube am Markt von Gwynthor.",
+            "link": "./AleriaAlmanach.html?entry=branwydd-barbierstube"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--haus-branwydd--teilo-branwydd"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-branwydd--teilo-branwydd",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1723",
+      "death": "",
+      "houseId": "house-branwydd",
+      "houseName": "Haus Brânwydd",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-branwydd",
+          "personId": "teilo-branwydd",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-15T12:00:00.000Z",
+          "lastSyncedAt": "2026-12-15T12:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-branwydd&mode=view&person=teilo-branwydd",
+          "fingerprint": "{\"name\":\"Teilo Brânwydd\",\"title\":\"Lehrling\",\"birth\":\"1723\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-branwydd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-branwydd/teilo-branwydd-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"anelen-gwyllach\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gwyllach--anelen-gwyllach\",\"name\":\"Anelen Gwyllach\"},{\"personId\":\"unknown-anelen-spouse\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--unknown-anelen-spouse\",\"name\":\"Owain Brânwydd\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "anelen-gwyllach",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-gwyllach--anelen-gwyllach",
+            "name": "Anelen Gwyllach"
+          },
+          {
+            "personId": "unknown-anelen-spouse",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--unknown-anelen-spouse",
+            "name": "Owain Brânwydd"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--haus-branwydd--teilo-branwydd",
+    "age": 17
+  }
+}

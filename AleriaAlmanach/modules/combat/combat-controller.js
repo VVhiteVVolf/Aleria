@@ -21,7 +21,7 @@ import { hasCreatureContribution, withCreatureContribution } from './combat-crea
 import { CREATURE_TURN_END_ID, getEscapeActionId, getHeldCondition, rollCreatureEscape } from './combat-creature-actions.js';
 import { COMBAT_WAIT_ACTION } from './combat-wait-action.js';
 import { reconcileConcentrationConditions } from './combat-condition-lifecycle.js';
-import { prioritizeCombatTargets } from './ui/combat-target-picker.js?v=20260928-equipment-art-v4';
+import { prioritizeCombatTargets } from './ui/combat-target-picker.js?v=20261215-handbuch-v2';
 import { narrateCombatResolution } from './combat-narration-service.js?v=20260806-agency-v1';
 import {
   CombatProfileResolver,
@@ -63,7 +63,7 @@ import { consumeCombatRuleAbilityUses } from './combat-rule-consumption.js?v=202
 import { getSceneRecoveryDayKey } from '../scene-time/scene-recovery-day.js';
 import { previewZornkappeSegment } from '../inventory-use/zornkappe-effects.js';
 import { previewSubstanceItem } from '../character-health/substance-preview.js';
-import { advanceSubstanceStateMap } from '../character-health/substance-state.js';
+import { advanceTimedCombatState } from './combat-scene-effects.js';
 import { getSceneConditionClock, sceneClockBeforeSegment } from '../scene-time/scene-condition-clock.js';
 import { deriveSceneItems, applySceneItemEvent, applyDroppedWeaponsToStates } from '../scene-items/scene-items-model.js';
 import { applySceneItemInteraction } from '../scene-items/scene-item-interaction.js?v=20260928-equipment-art-v4';
@@ -72,8 +72,8 @@ import {
   mountCombatComposer,
   renderCombatEvaluation,
   setCombatResolutionStatus
-} from './ui/combat-ui.js?v=20261015-ledger-layout-v3';
-import { filterCombatTargets } from './ui/combat-composer-view-state.js?v=20260928-equipment-art-v4';
+} from './ui/combat-ui.js?v=20261215-combat-icons-v1';
+import { filterCombatTargets } from './ui/combat-composer-view-state.js?v=20261215-combat-icons-v1';
 import {
   collectCombatTriggerRules,
   deriveCombatRuleFrequencyKeys
@@ -367,7 +367,7 @@ function closeResolutionDialog() {
 }
 
 function previewConsumedItem(segment, characters, fallbackActorId, workingStates, storedStates, options = {}) {
-  advanceSubstanceStateMap(workingStates, options.sceneClockSeconds, options.sceneId);
+  advanceTimedCombatState(workingStates, options.sceneClockSeconds, options.sceneId);
   if (!['consume', 'interact'].includes(String(segment.kind || segment.commentKind))) return;
   const actorId = String(segment.actorId || segment.sceneActorId || segment.inventoryUse?.actorId || fallbackActorId || '');
   const character = characters.find(entry => String(entry.id) === actorId);
@@ -800,6 +800,8 @@ async function resolveCombatTarget(segment, characters, index, total, fallbackAc
     rollMode: segment.combatRollMode
   }, {
     container: stage,
+    sceneId: stateContext.sceneId,
+    sceneClockSeconds: stateContext.sceneClockSeconds,
     encounter: stateContext.encounter,
     relationship: getCombatRelationship(actorCharacter, targetCharacter),
     distanceMeters: segment.combatDistanceMeters,
@@ -979,8 +981,10 @@ async function handleSubmission(submission = {}) {
   const combatSegments = segments.filter(isCombatSegment);
   if (!combatSegments.length) return { handled: false, published: false };
   const encounterId = encounter?.encounterId || '';
+  const conditionClock = getSceneConditionClock(cachedComments);
   const stateContext = {
     encounter,
+    sceneId: submission.threadId || submission.entryId,
     sceneItems: deriveSceneItems(cachedComments),
     storedStates,
     escapePreviews,
@@ -1034,10 +1038,11 @@ async function handleSubmission(submission = {}) {
       }
     };
     for (const [segmentIndex, segment] of segments.entries()) {
+      stateContext.sceneClockSeconds = sceneClockBeforeSegment(conditionClock, segments, segmentIndex);
       previewConsumedItem(segment, characters, submission.characterId, stateContext.workingStates, stateContext.storedStates,
         { sceneItems: stateContext.sceneItems, resourceResetActors: stateContext.commentResourceResetActors, recoveryDayKey: stateContext.recoveryDayKey,
           phaseClock: stateContext.phaseClock,
-          sceneClockSeconds: sceneClockBeforeSegment(getSceneConditionClock(cachedComments), segments, segmentIndex), sceneId: submission.threadId });
+          sceneClockSeconds: stateContext.sceneClockSeconds, sceneId: stateContext.sceneId });
       if (String(segment.mechanicMode) === 'skill') {
         if (!globalThis.AleriaSkillChecks?.resolveDraftSegment) throw Error('Die Fertigkeitsauswertung ist noch nicht geladen.');
         skillContext.usedRuleFrequencyKeys = stateContext.usedRuleFrequencyKeys;

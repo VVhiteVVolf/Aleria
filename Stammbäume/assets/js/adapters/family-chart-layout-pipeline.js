@@ -26,7 +26,7 @@ import { applyFamilyChartReferenceSpacing } from './family-chart-reference-spaci
 import { createFamilyChartAppearanceLayout } from './family-chart-appearance-layout.js';
 import { applyFamilyChartBranchCompaction } from './family-chart-branch-compaction.js';
 import { compactFamilyChartGaps } from './family-chart-gap-compaction.js';
-import { alignFamilyChartSerialOrigin } from './family-chart-serial-origin-alignment.js';
+import { alignFamilyChartFounderOriginHouse, alignFamilyChartSerialOrigin } from './family-chart-serial-origin-alignment.js';
 
 /**
  * Owns the order of every post-library layout pass.
@@ -108,6 +108,7 @@ export function applyFamilyChartLayoutPipeline({
   ];
   const gapCompaction = compactFamilyChartGaps({ tree, orientation, alignedGroups });
   if (!partnerPlan.lineageOriginRoute) alignFamilyChartSerialOrigin({ tree, family: layoutFamily, orientation });
+  else if (lineageOriginAlignment) alignFamilyChartFounderOriginHouse({ tree, family: layoutFamily, orientation });
   const referenceSpacing = applyFamilyChartReferenceSpacing({ tree, family: layoutFamily, orientation });
   const bounds = updateFamilyChartLayoutBounds(tree);
 

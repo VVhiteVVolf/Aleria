@@ -124,7 +124,11 @@ export function normalizeCharacterArchiveEntry(value = {}) {
   const id = String(value.id || '').trim() || (canonicalKey ? `${kind}--${canonicalKey}` : makeCharacterArchiveId(kind, name));
   const iconAssignmentVersion = Number(value.iconAssignmentVersion) === CHARACTER_ARCHIVE_ICON_ASSIGNMENT_VERSION ? CHARACTER_ARCHIVE_ICON_ASSIGNMENT_VERSION : 0;
   const resetSpellIcon = kind === 'spell' && !iconAssignmentVersion;
-  if (resetSpellIcon) delete data.icon;
+  // Resolving catalogue rules supplies default artwork again. A saved empty
+  // choice belongs to the archive and must survive subsequent normalization.
+  const clearedCatalogIcon = kind === 'spell' && data.catalogReference && data.userAuthored === true
+    && value.icon === '' && !value.iconOverride;
+  if (resetSpellIcon || clearedCatalogIcon) delete data.icon;
   const iconOverride = resetSpellIcon ? '' : String(value.iconOverride || '').trim();
   const equipmentKind = ['attack', 'register-waffen', 'register-ruestungen'].includes(kind);
   let equipmentIcon = '';

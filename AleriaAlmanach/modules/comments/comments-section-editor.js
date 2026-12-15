@@ -194,9 +194,12 @@ const commentSectionEditor = (() => {
     const label = `Abschnitt ${index + 1}`;
     return `<div class="comment-section-controls">
       <span class="comment-section-grip" draggable="true" data-comment-section-grip aria-hidden="true" title="Abschnitt ziehen">⠿</span>
-      <input type="checkbox" data-action="mark-comment-section" data-segment-id="${id}" aria-label="${label} markieren"${selected.has(segment.id) ? ' checked' : ''}>
-      <button type="button" data-action="move-comment-section" data-comment-section-step="up" aria-label="${label} nach oben verschieben" title="Nach oben verschieben">↑</button>
-      <button type="button" data-action="move-comment-section" data-comment-section-step="down" aria-label="${label} nach unten verschieben" title="Nach unten verschieben">↓</button>
+      <label class="comment-section-mark">
+        <input type="checkbox" data-action="mark-comment-section" data-segment-id="${id}" aria-label="${label} markieren"${selected.has(segment.id) ? ' checked' : ''}>
+        Markieren
+      </label>
+      <button type="button" data-action="move-comment-section" data-comment-section-step="up" aria-label="${label} nach oben verschieben" title="Nach oben verschieben"></button>
+      <button type="button" data-action="move-comment-section" data-comment-section-step="down" aria-label="${label} nach unten verschieben" title="Nach unten verschieben"></button>
       ${['sceneitem', 'twins'].includes(segment.kind) ? '' : '<button type="button" data-action="split-comment-section" title="Text am Cursor teilen">Teilen</button>'}
       ${segment.templateVoiceChoice && ['speech', 'thought'].includes(segment.kind) ? `<select data-action="choose-comment-section-voice" aria-label="${label} · Rede oder Gedanke">
         <option value="speech"${segment.kind === 'speech' ? ' selected' : ''}>Rede</option>

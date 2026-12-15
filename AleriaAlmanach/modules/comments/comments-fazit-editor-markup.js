@@ -38,15 +38,15 @@ const FAZIT_BLOCK_TYPES = Object.freeze([
 ]);
 
 const FAZIT_REPORT_SECTIONS = Object.freeze({
-  events: { title: 'Was geschehen ist', kind: 'text', icon: '../IconOrdner/Fazit Icons/Dokument.png' },
-  decisions: { title: 'Ergebnisse & Entscheidungen', kind: 'list', icon: '../IconOrdner/Fazit Icons/Vereinbarung.png' },
-  people: { title: 'Beteiligte & Beziehungen', kind: 'tokens', icon: '../IconOrdner/Fazit Icons/Handschlag.png' },
-  questions: { title: 'Offene Fragen & nächste Schritte', kind: 'list', icon: '../IconOrdner/Fazit Icons/Schlüssel.png' }
+  events: { title: 'Was geschehen ist', kind: 'text', icon: '../IconOrdner/Fazit Icons/Dokument.png', buttonIcon: './public/assets/archive-handbook/werkzeuge/scroll-v1.webp' },
+  decisions: { title: 'Ergebnisse & Entscheidungen', kind: 'list', icon: '../IconOrdner/Fazit Icons/Vereinbarung.png', buttonIcon: './public/assets/archive-handbook/werkzeuge/quill-v1.webp' },
+  people: { title: 'Beteiligte & Beziehungen', kind: 'tokens', icon: '../IconOrdner/Fazit Icons/Handschlag.png', buttonIcon: './public/assets/archive-handbook/werkzeuge/people-v1.webp' },
+  questions: { title: 'Offene Fragen & nächste Schritte', kind: 'list', icon: '../IconOrdner/Fazit Icons/Schlüssel.png', buttonIcon: './public/assets/archive-handbook/werkzeuge/key-v1.svg' }
 });
 
 function renderFazitReportStarters() {
   return `<div class="fazit-report-starters" aria-label="Berichtsabschnitt ergänzen">${Object.entries(FAZIT_REPORT_SECTIONS).map(([key, section]) =>
-    `<button type="button" data-action="add-fazit-report-section" data-report-section="${key}"><img src="${escapeHtml(section.icon)}" alt=""><span>${section.title}</span></button>`).join('')}</div>`;
+    `<button type="button" data-action="add-fazit-report-section" data-report-section="${key}"><img src="${escapeHtml(section.buttonIcon)}" alt=""><span>${section.title}</span></button>`).join('')}</div>`;
 }
 
 function getFazitLineKindMeta(kind) {

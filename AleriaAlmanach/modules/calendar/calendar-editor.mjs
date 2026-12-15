@@ -76,6 +76,17 @@ export function createCalendarEditor({ store, calendar = globalThis.AleriaCalend
     preview(); renderPeople(); loadPeople(revision);
     globalThis.activateDialog(overlay.id, { initialFocus: '[name="title"]' });
   }
+  // Keep the open date grid inside the scrollable form above the actions.
+  overlay.addEventListener('toggle', event => {
+    const details = event.target;
+    if (!details.open || !details.matches('.ac-picker > details')) return;
+    const body = details.closest('.calendar-editor-body');
+    if (!body) return;
+    const viewport = body.getBoundingClientRect();
+    const picker = details.getBoundingClientRect();
+    const hidden = picker.bottom - viewport.bottom + 8;
+    if (hidden > 0) body.scrollTop += Math.min(hidden, picker.top - viewport.top);
+  }, true);
   overlay.addEventListener('input', event => {
     if (event.target.name === 'personSearch') renderPeople(); else preview();
   });

@@ -1,7 +1,6 @@
 import {escapeHtml as h} from '../ui/html.mjs';
 import {icon} from '../ui/icons.mjs';
 import {edgeGeometry} from './mindmap-geometry.mjs';
-const fill={peach:'#f6dfd1',sage:'#dfe9d7',lavender:'#e5e0f1',sand:'#eee3ce',rose:'#eedbe0',butter:'#f5edc6'};
 export function renderMapSvg(map,{mini=false,selected=null,connecting=null}={}) {
   const nodes=new Map(map.nodes.map(node=>[node.id,node]));
   const left=Math.min(0,...map.nodes.map(node=>node.x-50)),top=Math.min(0,...map.nodes.map(node=>node.y-50));
@@ -9,8 +8,8 @@ export function renderMapSvg(map,{mini=false,selected=null,connecting=null}={}) 
   return `<svg viewBox="${box}" ${mini?'aria-hidden="true"':'role="group" aria-label="Mindmap: Knoten auswählen oder verschieben"'} class="mindmap-svg">${map.edges.map(edge=>{
     const from=nodes.get(edge.from),to=nodes.get(edge.to);if(!from||!to)return '';
     const geometry=edgeGeometry(from,to);
-    return `<g class="map-edge" ${mini?'':`data-edge="${h(edge.id)}" tabindex="0" role="button" aria-label="Verbindung ${h(edge.label||'ohne Beschriftung')} bearbeiten"`}>${mini?'':`<path class="edge-hit" d="${geometry.path}" fill="none" stroke="transparent" stroke-width="24"/>`}<path class="edge-line" d="${geometry.path}" fill="none" stroke="#b9afcc" stroke-width="${mini?5:3}"/><text x="${geometry.labelX}" y="${geometry.labelY}" text-anchor="middle" fill="#9686ab" font-size="15">${h(edge.label)}</text></g>`;
-  }).join('')}${map.nodes.map(node=>`<g class="map-node ${selected===node.id?'selected':''} ${connecting===node.id?'connecting':''}" transform="translate(${node.x},${node.y})" ${mini?'':`data-node="${h(node.id)}" tabindex="0" role="button" aria-label="${h(node.text)}: auswählen; mit Pfeiltasten verschieben"`}><rect width="150" height="56" rx="12" fill="${fill[node.color]}" stroke="${selected===node.id?'#315e4b':'#ffffff'}" stroke-width="${selected===node.id?3:2}"/><text x="75" y="33" text-anchor="middle" fill="#665e70" font-family="Segoe UI, sans-serif" font-size="${mini?20:16}">${h(node.text.length>19?`${node.text.slice(0,18)}…`:node.text)}</text></g>`).join('')}</svg>`;
+    return `<g class="map-edge" ${mini?'':`data-edge="${h(edge.id)}" tabindex="0" role="button" aria-label="Verbindung ${h(edge.label||'ohne Beschriftung')} bearbeiten"`}>${mini?'':`<path class="edge-hit" d="${geometry.path}" fill="none" stroke="transparent" stroke-width="24"/>`}<path class="edge-line" d="${geometry.path}" fill="none" stroke="var(--handbook-sepia)" stroke-width="${mini?5:3}"/><text x="${geometry.labelX}" y="${geometry.labelY}" text-anchor="middle" fill="var(--handbook-muted)" font-size="15">${h(edge.label)}</text></g>`;
+  }).join('')}${map.nodes.map(node=>`<g class="map-node ${selected===node.id?'selected':''} ${connecting===node.id?'connecting':''}" transform="translate(${node.x},${node.y})" ${mini?'':`data-node="${h(node.id)}" tabindex="0" role="button" aria-label="${h(node.text)}: auswählen; mit Pfeiltasten verschieben"`}><rect width="150" height="56" rx="2" fill="var(--${h(node.color)})" stroke="${selected===node.id?'var(--handbook-wine)':'var(--handbook-rim)'}" stroke-width="${selected===node.id?3:2}"/><text x="75" y="33" text-anchor="middle" fill="var(--handbook-ink)" font-size="${mini?20:16}">${h(node.text.length>19?`${node.text.slice(0,18)}…`:node.text)}</text></g>`).join('')}</svg>`;
 }
 export function renderMindmap(map,state) {
   const selected=map.nodes.find(node=>node.id===state.selected);

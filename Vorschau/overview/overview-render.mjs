@@ -38,7 +38,7 @@ export function renderOverview(groups, entries) {
           <a href="../Kontinente/index.html">Kontinentatlas ↗</a>
         </nav>
         <div class="overview-hero">
-          <div><h1>Alerias Vorbereitungen</h1><p>Entwurfswerkstatt, Ländervorbereitungen und Herrschaftsplanung.</p></div>
+          <div><h1>Alerias Vorbereitungen</h1><p>Entwürfe und Spielregeln, Partnerwahl, Länder und Herrschaften.</p></div>
           <p class="overview-total"><strong>${entries.length}</strong><span>Vorbereitungsseiten</span></p>
         </div>
       </header>

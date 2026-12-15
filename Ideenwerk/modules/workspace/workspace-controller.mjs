@@ -48,7 +48,7 @@ export function mountWorkspace({store,autosave}) {
   }
   const transfer=createProjectTransfer({input:find('import-file'),store,ask,toast,onImported:id=>{activeId=id;query='';type='all';find('search').value='';find('type-filter').value='all';render();}});
   mountIcons();
-  find('template-nav').innerHTML=TEMPLATES.map(template=>`<button data-action="create-idea" data-template="${template.id}">${icon(template.icon)}${h(template.name)}<span>＋</span></button>`).join('');
+  find('template-nav').innerHTML=TEMPLATES.map(template=>`<button data-action="create-idea" data-template="${template.id}">${icon(template.icon)}${h(template.name)}<span>${icon('plus')}</span></button>`).join('');
   find('type-filter').insertAdjacentHTML('beforeend',TEMPLATES.map(template=>`<option value="${template.id}">${h(template.name)}</option>`).join(''));
   find('help-dialog').innerHTML=`<div class="modal-top"><div><div class="eyebrow">WILLKOMMEN IN DEINER WERKSTATT</div><h2 id="help-title">Von einem Funken zur Geschichte.</h2></div>${closeButton()}</div><div class="help-steps">${[
     ['Eine Idee festhalten.','Klicke auf „Idee hinzufügen“ und wähle eine Vorlage. Schreibe auf der Karte, was du sammeln möchtest. Du kannst jederzeit weiterarbeiten.'],

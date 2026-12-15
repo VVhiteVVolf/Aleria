@@ -27,7 +27,7 @@
   top:1.5rem;
   border:1px solid #cbbd99;
   border-radius:8px;
-  background:#eae2cf;
+  background:var(--hb-sheet);
   padding:1.1rem
 }
 .directory-nav h2 {
@@ -53,6 +53,7 @@
   float:right;
   font-size:.67rem;
   background:#d6ccb4;
+  color:var(--handbook-ink);
   border-radius:20px;
   min-width:20px;
   text-align:center;
@@ -64,25 +65,26 @@
   font-size:.78rem;
   line-height:1.5;
   border:0;
-  padding:.55rem .5rem;
+  padding:.55rem 1.2rem;
   text-align:left;
   width:100%;
   border-radius:4px
 }
 .directory-nav button[aria-pressed=true] {
-  background:var(--ink);
+  background:var(--hb-button-dark);
   color:#eee5cf
 }
 .directory-nav button:hover {
   background:#dcd0b4
 }
 .directory-nav button[aria-pressed=true]:hover {
-  background:#335344
+  background:var(--hb-button-dark);
+  filter:brightness(1.12)
 }
 .directory-nav .directory-reset {
   border:1px solid #bead87;
   margin-bottom:1rem;
-  background:#f6efde;
+  background:var(--hb-button);
   font-weight:600
 }
 .directory-modes {
@@ -107,7 +109,7 @@
 }
 .directory-search input {
   width:100%;
-  background:#fffaf0;
+  background:var(--hb-sheet);
   border:1px solid #c8b891;
   border-radius:5px;
   padding:.85rem 1rem;
@@ -130,7 +132,7 @@
   min-width:0;
   border:1px solid #bca77a;
   border-radius:10px;
-  background:#fffbf1;
+  background:var(--hb-sheet);
   overflow:hidden;
   text-decoration:none;
   box-shadow:var(--shadow);
@@ -143,7 +145,7 @@
 .index-art {
   height:300px;
   position:relative;
-  background:linear-gradient(#e8dfc8,#f5ecd9);
+  background:var(--hb-paper);
   overflow:hidden
 }
 .index-art>img:first-child {

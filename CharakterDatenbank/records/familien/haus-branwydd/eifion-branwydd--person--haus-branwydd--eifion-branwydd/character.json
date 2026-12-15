@@ -1,0 +1,333 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--haus-branwydd--eifion-branwydd",
+  "slug": "eifion-branwydd",
+  "identity": {
+    "name": "Eifion Brânwydd",
+    "aliases": [],
+    "worldPersonId": "person--haus-branwydd--eifion-branwydd"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-branwydd",
+      "label": "Haus Brânwydd"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-branwydd",
+        "familyTitle": "Haus Brânwydd",
+        "personId": "eifion-branwydd",
+        "worldPersonId": "person--haus-branwydd--eifion-branwydd",
+        "houseId": "house-branwydd",
+        "houseName": "Haus Brânwydd",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "",
+        "fingerprint": "{\"name\":\"Eifion Brânwydd\",\"title\":\"Fuhrknecht\",\"birth\":\"1720\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-branwydd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-branwydd/eifion-branwydd-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"talaneth-gwyllach\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gwyllach--talaneth-gwyllach\",\"name\":\"Talaneth Gwyllach\"},{\"personId\":\"unknown-talaneth-spouse\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--unknown-talaneth-spouse\",\"name\":\"Emlyn Brânwydd\"}],\"partners\":[],\"children\":[]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--haus-branwydd--eifion-branwydd",
+      "documentIds": [
+        "person--haus-branwydd--eifion-branwydd"
+      ],
+      "documents": [
+        {
+          "documentId": "person--haus-branwydd--eifion-branwydd",
+          "createdAt": "2026-12-15T12:00:00.000Z",
+          "updatedAt": "2026-12-15T12:00:00.000Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-branwydd",
+        "personId": "eifion-branwydd",
+        "worldPersonId": "person--haus-branwydd--eifion-branwydd",
+        "url": ""
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Barbierstube Branwydd/eifion-branwydd.json",
+    "sourceExportedAt": "2026-12-15T12:00:00.000Z",
+    "sourceUpdatedAt": "2026-12-15T12:00:00.000Z",
+    "sourceDocumentIds": [
+      "person--haus-branwydd--eifion-branwydd"
+    ],
+    "contentHash": "cfdd6fb9b295ffb599a7c861985259cbb8e5abd62351f5c4611df77128ee9fae"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "branwydd-barbierstube"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "name": "Eifion Brânwydd",
+        "title": "Fuhrknecht",
+        "fraktion": "Haus Brânwydd",
+        "role": "Fuhrknecht",
+        "status": "active",
+        "relevance": "",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+        "currentLocation": "Zum langen Kamm · Gwynthor-Stadt",
+        "origin": "",
+        "plotNode": "",
+        "profileLink": "",
+        "playerOwner": "",
+        "bio": "Eifion begleitet die Wagen und bringt die Körbe mit dem frischen Leinen zum Fuhrhof.",
+        "aliases": [],
+        "archived": false,
+        "createdAt": "2026-12-15T12:00:00.000Z",
+        "updatedAt": "2026-12-15T12:00:00.000Z",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/eifion-branwydd-v1.webp",
+        "emotes": [],
+        "emotesOverride": false,
+        "imageSetSchemaVersion": 0,
+        "imageSets": [],
+        "activeImageSetId": "",
+        "imageSetsOverride": false,
+        "inventory": null,
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Eifion Brânwydd",
+          "stats": [
+            {
+              "label": "Geburtsjahr",
+              "value": "1720"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Fuhrknecht"
+            },
+            {
+              "label": "Ort",
+              "value": "Zum langen Kamm · Gwynthor-Stadt"
+            }
+          ],
+          "biography": {
+            "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/eifion-branwydd-v1.webp",
+            "biographyTitle": "Fuhrknecht",
+            "biographyText": "<p>Eifion begleitet die Wagen und bringt die Körbe mit dem frischen Leinen zum Fuhrhof.</p>",
+            "documentsTitle": "Familie und Barbierstube",
+            "documents": [
+              {
+                "title": "Haus Brânwydd",
+                "text": "Eintrag im Stammbaum.",
+                "link": "../Stammbäume/Stammbaum.html?family=haus-branwydd&mode=view&person=eifion-branwydd"
+              },
+              {
+                "title": "Zum langen Kamm",
+                "text": "Die Barbierstube am Markt von Gwynthor.",
+                "link": "./AleriaAlmanach.html?entry=branwydd-barbierstube"
+              }
+            ]
+          }
+        },
+        "identity": {
+          "worldPersonId": "person--haus-branwydd--eifion-branwydd"
+        },
+        "genealogy": {
+          "worldPersonId": "person--haus-branwydd--eifion-branwydd",
+          "sex": "male",
+          "status": "alive",
+          "birth": "1720",
+          "death": "",
+          "houseId": "house-branwydd",
+          "houseName": "Haus Brânwydd",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "sources": [
+            {
+              "familyId": "haus-branwydd",
+              "personId": "eifion-branwydd",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-12-15T12:00:00.000Z",
+              "lastSyncedAt": "2026-12-15T12:00:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-branwydd&mode=view&person=eifion-branwydd",
+              "fingerprint": "{\"name\":\"Eifion Brânwydd\",\"title\":\"Fuhrknecht\",\"birth\":\"1720\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-branwydd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-branwydd/eifion-branwydd-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"talaneth-gwyllach\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gwyllach--talaneth-gwyllach\",\"name\":\"Talaneth Gwyllach\"},{\"personId\":\"unknown-talaneth-spouse\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--unknown-talaneth-spouse\",\"name\":\"Emlyn Brânwydd\"}],\"partners\":[],\"children\":[]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "talaneth-gwyllach",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-gwyllach--talaneth-gwyllach",
+                "name": "Talaneth Gwyllach"
+              },
+              {
+                "personId": "unknown-talaneth-spouse",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--family-tree--unknown-talaneth-spouse",
+                "name": "Emlyn Brânwydd"
+              }
+            ],
+            "partners": [],
+            "children": []
+          }
+        },
+        "id": "person--haus-branwydd--eifion-branwydd",
+        "age": 20
+      }
+    ]
+  },
+  "character": {
+    "name": "Eifion Brânwydd",
+    "title": "Fuhrknecht",
+    "fraktion": "Haus Brânwydd",
+    "role": "Fuhrknecht",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Zum langen Kamm · Gwynthor-Stadt",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "Eifion begleitet die Wagen und bringt die Körbe mit dem frischen Leinen zum Fuhrhof.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-15T12:00:00.000Z",
+    "updatedAt": "2026-12-15T12:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/eifion-branwydd-v1.webp",
+    "emotes": [],
+    "emotesOverride": false,
+    "imageSetSchemaVersion": 0,
+    "imageSets": [],
+    "activeImageSetId": "",
+    "imageSetsOverride": false,
+    "inventory": null,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Eifion Brânwydd",
+      "stats": [
+        {
+          "label": "Geburtsjahr",
+          "value": "1720"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Fuhrknecht"
+        },
+        {
+          "label": "Ort",
+          "value": "Zum langen Kamm · Gwynthor-Stadt"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/eifion-branwydd-v1.webp",
+        "biographyTitle": "Fuhrknecht",
+        "biographyText": "<p>Eifion begleitet die Wagen und bringt die Körbe mit dem frischen Leinen zum Fuhrhof.</p>",
+        "documentsTitle": "Familie und Barbierstube",
+        "documents": [
+          {
+            "title": "Haus Brânwydd",
+            "text": "Eintrag im Stammbaum.",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-branwydd&mode=view&person=eifion-branwydd"
+          },
+          {
+            "title": "Zum langen Kamm",
+            "text": "Die Barbierstube am Markt von Gwynthor.",
+            "link": "./AleriaAlmanach.html?entry=branwydd-barbierstube"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--haus-branwydd--eifion-branwydd"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-branwydd--eifion-branwydd",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1720",
+      "death": "",
+      "houseId": "house-branwydd",
+      "houseName": "Haus Brânwydd",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-branwydd",
+          "personId": "eifion-branwydd",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-15T12:00:00.000Z",
+          "lastSyncedAt": "2026-12-15T12:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-branwydd&mode=view&person=eifion-branwydd",
+          "fingerprint": "{\"name\":\"Eifion Brânwydd\",\"title\":\"Fuhrknecht\",\"birth\":\"1720\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-branwydd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-branwydd/eifion-branwydd-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"talaneth-gwyllach\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gwyllach--talaneth-gwyllach\",\"name\":\"Talaneth Gwyllach\"},{\"personId\":\"unknown-talaneth-spouse\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--unknown-talaneth-spouse\",\"name\":\"Emlyn Brânwydd\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "talaneth-gwyllach",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-gwyllach--talaneth-gwyllach",
+            "name": "Talaneth Gwyllach"
+          },
+          {
+            "personId": "unknown-talaneth-spouse",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--unknown-talaneth-spouse",
+            "name": "Emlyn Brânwydd"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--haus-branwydd--eifion-branwydd",
+    "age": 20
+  }
+}

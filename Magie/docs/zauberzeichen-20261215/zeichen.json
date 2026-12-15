@@ -1,0 +1,216 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE landscape illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 4 rows = 16 emblems. Canvas aspect ratio 4:4. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 74% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. Utility sigils for action points, duration, defense and dice. FIRST ROW IS EXACTLY ONE plain solid green circle, ONE orange triangle, ONE purple diamond and ONE gold five-point star in bronze collars. Remaining rows blue, old gold and ivory. Polyhedral jewel dice without numerals.\nRow 1 left to right: forest green circle bead; ochre upward triangle; violet diamond; gold five point star.\nRow 2 left to right: turquoise faceted mana droplet; gold measuring compass; hourglass; silver shield and light.\nRow 3 left to right: tetrahedral die; cube die; octahedral die; two joined pentagonal pyramid die.\nRow 4 left to right: dodecahedron gem; icosahedron gem; gaze with central light; candle over chalk circle.\nCheck exact 4 columns in EACH of the 4 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberzeichen-20261215/originals/zeichen-v1.png",
+    "sha256": "c1f219a4c8612c850a6b475a634eeb300d3384515029a7b86187258ce0fafc1b",
+    "width": 1254,
+    "height": 1254
+  },
+  "cols": 4,
+  "rows": 4,
+  "dimension": 192,
+  "files": [
+    {
+      "id": "action",
+      "motif": "forest green circle bead",
+      "file": "Magie/assets/zauberzeichen/zeichen/action-v1.webp",
+      "crop": [
+        19,
+        26,
+        273,
+        271
+      ],
+      "sha256": "c500f3174a4177253f16d5acdbee46c563831c2da51112eab082cfb9cee7b431"
+    },
+    {
+      "id": "bonus-action",
+      "motif": "ochre upward triangle",
+      "file": "Magie/assets/zauberzeichen/zeichen/bonus-action-v1.webp",
+      "crop": [
+        333,
+        26,
+        273,
+        271
+      ],
+      "sha256": "d89123241d9520248cb20fd39146fe41ac3f9792b50bc638c870e7e67e619960"
+    },
+    {
+      "id": "reaction",
+      "motif": "violet diamond",
+      "file": "Magie/assets/zauberzeichen/zeichen/reaction-v1.webp",
+      "crop": [
+        647,
+        26,
+        272,
+        271
+      ],
+      "sha256": "617725a9c769cce5c07adffb7a89e94b92064e87835a7bb4ca18f98f2221951b"
+    },
+    {
+      "id": "special-action",
+      "motif": "gold five point star",
+      "file": "Magie/assets/zauberzeichen/zeichen/special-action-v1.webp",
+      "crop": [
+        961,
+        26,
+        273,
+        271
+      ],
+      "sha256": "67a8c3e4648562bd87739d28879c3c011b506bfe35605412887d5418ee0bd5d3"
+    },
+    {
+      "id": "mana",
+      "motif": "turquoise faceted mana droplet",
+      "file": "Magie/assets/zauberzeichen/zeichen/mana-v1.webp",
+      "crop": [
+        19,
+        340,
+        273,
+        271
+      ],
+      "sha256": "4bdc23051cd667947fa13a56c1ddf37c570ef5950b8bcb10a2b1a8c915330261"
+    },
+    {
+      "id": "range",
+      "motif": "gold measuring compass",
+      "file": "Magie/assets/zauberzeichen/zeichen/range-v1.webp",
+      "crop": [
+        333,
+        340,
+        273,
+        271
+      ],
+      "sha256": "5572b57780bb4af17fcbf5ba8d81185d2bc985f1729add1f339c0f54e8f49aa9"
+    },
+    {
+      "id": "duration",
+      "motif": "hourglass",
+      "file": "Magie/assets/zauberzeichen/zeichen/duration-v1.webp",
+      "crop": [
+        647,
+        340,
+        273,
+        271
+      ],
+      "sha256": "66b514c0b48b76876fb1aba1b44571e6db23d3c611f261130cec18c77875d4c1"
+    },
+    {
+      "id": "saving-throw",
+      "motif": "silver shield and light",
+      "file": "Magie/assets/zauberzeichen/zeichen/saving-throw-v1.webp",
+      "crop": [
+        961,
+        340,
+        273,
+        271
+      ],
+      "sha256": "ee572dc15c3117beaec2f1287b1a5c609638af3e06c236873764ebc26c7cee82"
+    },
+    {
+      "id": "d4",
+      "motif": "tetrahedral die",
+      "file": "Magie/assets/zauberzeichen/zeichen/d4-v1.webp",
+      "crop": [
+        19,
+        653,
+        273,
+        271
+      ],
+      "sha256": "70c73857c7b862dcbf9d6420f8dc48f66da21721f9f43304f09e2d86e60a3387"
+    },
+    {
+      "id": "d6",
+      "motif": "cube die",
+      "file": "Magie/assets/zauberzeichen/zeichen/d6-v1.webp",
+      "crop": [
+        333,
+        653,
+        273,
+        271
+      ],
+      "sha256": "c41910eb927a5da4a0fb833b14910afc9e13664525282e186bd2384ae3d64f58"
+    },
+    {
+      "id": "d8",
+      "motif": "octahedral die",
+      "file": "Magie/assets/zauberzeichen/zeichen/d8-v1.webp",
+      "crop": [
+        647,
+        654,
+        272,
+        270
+      ],
+      "sha256": "16c819f31eb488df6c8acc21fcebf3efe05f58d23a7c009089dc345b7df81acc"
+    },
+    {
+      "id": "d10",
+      "motif": "two joined pentagonal pyramid die",
+      "file": "Magie/assets/zauberzeichen/zeichen/d10-v1.webp",
+      "crop": [
+        961,
+        653,
+        272,
+        271
+      ],
+      "sha256": "4da796b370531232fff90aa6f5c31c362f401c01a6880e3373842395e8a4adc3"
+    },
+    {
+      "id": "d12",
+      "motif": "dodecahedron gem",
+      "file": "Magie/assets/zauberzeichen/zeichen/d12-v1.webp",
+      "crop": [
+        20,
+        967,
+        272,
+        271
+      ],
+      "sha256": "2b2ef3350b6d41c6e16143961d223889b79648c2cfc8bdfa788bbd37a7eb7bef"
+    },
+    {
+      "id": "d20",
+      "motif": "icosahedron gem",
+      "file": "Magie/assets/zauberzeichen/zeichen/d20-v1.webp",
+      "crop": [
+        333,
+        967,
+        273,
+        271
+      ],
+      "sha256": "65e13eacb52d12b418cd9a10485371296dd6a63114ed6272298150c44bc70607"
+    },
+    {
+      "id": "concentration",
+      "motif": "gaze with central light",
+      "file": "Magie/assets/zauberzeichen/zeichen/concentration-v1.webp",
+      "crop": [
+        647,
+        967,
+        272,
+        271
+      ],
+      "sha256": "a0e4f4153d591e1b26986770c789cfadca96aff5bf02a744ed8fc0627a561c8a"
+    },
+    {
+      "id": "ritual",
+      "motif": "candle over chalk circle",
+      "file": "Magie/assets/zauberzeichen/zeichen/ritual-v1.webp",
+      "crop": [
+        961,
+        967,
+        273,
+        271
+      ],
+      "sha256": "a778b063d79f01d388b7454ae051f9e10bc34caae2b8021c95eb4fdc39b4b6de"
+    }
+  ]
+}

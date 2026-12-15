@@ -1,18 +1,20 @@
+@import url('../../../shared/handbook/handbook-ornaments.css');
+@import url('../../../shared/handbook/handbook-volumes.css');
 @import url('../../../shared/layout/responsive-widths.css');
 
 :root {
   color-scheme: light;
-  --faction-paper: #f1e8d5;
-  --faction-light: #fcf6e8;
-  --faction-ink: #362e27;
-  --faction-muted: #71614c;
-  --faction-line: #cfbd99;
-  --faction-gold: #96743f;
-  --faction-burgundy: #492e32;
+  --faction-paper: var(--handbook-page);
+  --faction-light: var(--handbook-light);
+  --faction-ink: var(--handbook-ink);
+  --faction-muted: var(--handbook-muted);
+  --faction-line: var(--handbook-page-rule);
+  --faction-gold: var(--handbook-sepia);
+  --faction-burgundy: var(--handbook-wine);
   scroll-behavior: smooth;
   scroll-padding-top: 26px;
 }
-.factions-page { margin: 0; color: var(--faction-ink); background: radial-gradient(ellipse at 45% 0, #fff9e9bb, transparent 900px), repeating-linear-gradient(96deg, #71604404 0 1px, transparent 1px 4px), var(--faction-paper); font: 16px/1.65 Georgia, 'Times New Roman', serif; }
+.factions-page { margin: 0; color: var(--faction-ink); background: var(--hb-paper) fixed; font: 16px/1.65 var(--handbook-text); --volume-sign: var(--hb-icon-people); }
 .factions-page *, .factions-page *::before, .factions-page *::after { box-sizing: border-box; }
 .factions-page :where(h1, h2, h3, h4, h5, h6, p, figure) { margin: 0; }
 .factions-page :where(h1, h2, h3, h4, h5, h6) { font-weight: normal; line-height: 1.2; }
@@ -26,7 +28,7 @@
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .skip-link { position: fixed; z-index: 20; top: -100px; left: 16px; padding: 12px 18px; background: var(--faction-light); }
 .skip-link:focus { top: 12px; }
-.site-header { background: var(--faction-burgundy); color: #f6ebd1; border-bottom: 3px solid var(--faction-gold); }
+.site-header { }
 .header-inner { width: min(1440px, 100% - 80px); min-height: 66px; margin: auto; display: flex; justify-content: space-between; align-items: center; gap: 24px; }
 .site-brand { display: flex; gap: 20px; align-items: center; text-decoration: none; }
 .site-brand > span { text-transform: uppercase; font-size: 11px; letter-spacing: .16em; }
@@ -36,9 +38,7 @@
 .site-header nav a:hover { color: #e9cc8e; text-decoration: underline; }
 .faction-book { width: min(1400px, 100% - 96px); margin-inline: auto; }
 .eyebrow { color: var(--faction-muted); font-size: 10px; line-height: 1.8; text-transform: uppercase; letter-spacing: .14em; }
-.ink-button { display: inline-flex; align-items: center; justify-content: center; gap: 28px; min-height: 46px; padding: 12px 20px; border: 1px solid var(--faction-burgundy); background: var(--faction-burgundy); color: var(--faction-light); text-decoration: none; font-size: 13px; box-shadow: inset 0 0 0 3px #f9edca0d; }
-.factions-page .ink-button { color: var(--faction-light); }
-.ink-button:hover { background: #644247; }
+.ink-button { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; }
 .text-button { min-height: 40px; padding: 8px 0; border: 0; background: none; font-size: 12px; text-decoration: underline; text-underline-offset: 4px; }
 .book-layout { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: clamp(28px, 4vw, 62px); margin-top: 58px; }
 .chapter-register { border-right: 1px solid var(--faction-line); padding-right: 24px; }

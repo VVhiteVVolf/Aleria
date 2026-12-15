@@ -1,0 +1,600 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE landscape illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 8 columns × 6 rows = 48 emblems. Canvas aspect ratio 8:6. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 78% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. Conjuration. Jade green, turquoise, moonlit ivory, indigo and amber.\nRow 1 left to right: tiny ink creature; winged brass bell; white silk hand; wax figure in doorway; grey pack mule; two quills; flying crow; tiny caravan.\nRow 2 left to right: floating lantern; crescent glass hook; ornate key; empty chalice; threaded spindle; folded map; ivory bridge; tower with feet.\nRow 3 left to right: blue moth; guard dog; white raised palm; blue cloak; herald's trumpet; cluster of shields; giant silhouette; castle gate.\nRow 4 left to right: silver coin; empty chair; shop awning; two facing profiles; pawn gem; three windows; watching eye; arched hall and clock.\nRow 5 left to right: scarlet thread; two exchanged bags; white footprints; twisting arrows; double door; ghost boat; walking through arch; parade of banners.\nRow 6 left to right: chalk circle; looped rein; hollow spiral; anchor; hourglass; rolled scroll; shattered goblet; padlocked gate.\nCheck exact 8 columns in EACH of the 6 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberzeichen-20261215/originals/beschwoerung-v1.png",
+    "sha256": "66cd3646c898de72f7360ff225ee643e8ee83dfa8dc46e97d431d7bde0e2aa65",
+    "width": 1448,
+    "height": 1086
+  },
+  "cols": 8,
+  "rows": 6,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "be01",
+      "motif": "tiny ink creature",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be01-v1.webp",
+      "crop": [
+        19,
+        15,
+        168,
+        168
+      ],
+      "sha256": "4c2217fb7d65df958ab832c698eb4b5822431fc54861a1e4e8c5ae5dee966b40"
+    },
+    {
+      "id": "be02",
+      "motif": "winged brass bell",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be02-v1.webp",
+      "crop": [
+        197,
+        15,
+        168,
+        169
+      ],
+      "sha256": "a67f43b2fe02f27a4b00b4b41f91dc2f667753427d8b2bacb882d6e0f9b837ac"
+    },
+    {
+      "id": "be03",
+      "motif": "white silk hand",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be03-v1.webp",
+      "crop": [
+        375,
+        15,
+        168,
+        168
+      ],
+      "sha256": "7b0deb3b28ecb11977dce8920f26199c769a41285f5a75d2f63ff74bcc2ea6f4"
+    },
+    {
+      "id": "be04",
+      "motif": "wax figure in doorway",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be04-v1.webp",
+      "crop": [
+        554,
+        16,
+        167,
+        167
+      ],
+      "sha256": "69ccb5ac9faa26eeb0777070fbfc6dc9c498b6eaee06bd901728a6fadf87d7d5"
+    },
+    {
+      "id": "be05",
+      "motif": "grey pack mule",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be05-v1.webp",
+      "crop": [
+        730,
+        15,
+        169,
+        168
+      ],
+      "sha256": "cb9dc1d8debeb8d35cee665ef0c6ed478e9e650a3feceb7be2639cb0517b1aff"
+    },
+    {
+      "id": "be06",
+      "motif": "two quills",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be06-v1.webp",
+      "crop": [
+        907,
+        16,
+        169,
+        167
+      ],
+      "sha256": "c52c2c74538d47fe21ab02d3e267d29cce676ac56e307368eae3d1acb043e254"
+    },
+    {
+      "id": "be07",
+      "motif": "flying crow",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be07-v1.webp",
+      "crop": [
+        1083,
+        16,
+        171,
+        168
+      ],
+      "sha256": "e07cb6ac933773c4b51d85d1412d6cbf0e6ee06fbf79ca71fab73d25fb9de7a1"
+    },
+    {
+      "id": "be08",
+      "motif": "tiny caravan",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be08-v1.webp",
+      "crop": [
+        1263,
+        16,
+        169,
+        167
+      ],
+      "sha256": "a142fbd6be3ad966d25f913a4b123fb13a6e120aef69a9932206ff9a0a49846b"
+    },
+    {
+      "id": "be09",
+      "motif": "floating lantern",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be09-v1.webp",
+      "crop": [
+        19,
+        193,
+        169,
+        168
+      ],
+      "sha256": "7bab2c94ea5bb1e5150dd9a804267029e77d459b87f1dd6b904c38988a50f6d0"
+    },
+    {
+      "id": "be10",
+      "motif": "crescent glass hook",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be10-v1.webp",
+      "crop": [
+        197,
+        193,
+        169,
+        168
+      ],
+      "sha256": "8a5789bf7315d5408d9942c689220dbd44851204573344c939a6fbb00d885500"
+    },
+    {
+      "id": "be11",
+      "motif": "ornate key",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be11-v1.webp",
+      "crop": [
+        375,
+        193,
+        168,
+        168
+      ],
+      "sha256": "b58c16e48ce5f1287c548e5f144ab06e9482ef5d89dfc9c0c7a7977b2e2a2904"
+    },
+    {
+      "id": "be12",
+      "motif": "empty chalice",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be12-v1.webp",
+      "crop": [
+        552,
+        193,
+        170,
+        168
+      ],
+      "sha256": "d76fc55031e22a460d195356b69edf84062a6869ad0ac17197a2aa9c3b06b665"
+    },
+    {
+      "id": "be13",
+      "motif": "threaded spindle",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be13-v1.webp",
+      "crop": [
+        731,
+        193,
+        168,
+        168
+      ],
+      "sha256": "fcd83cb32b1c85b24377f29a62da8f15f428bac86ae954217e2004ab2e06b99b"
+    },
+    {
+      "id": "be14",
+      "motif": "folded map",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be14-v1.webp",
+      "crop": [
+        907,
+        193,
+        171,
+        168
+      ],
+      "sha256": "bb2c9afed9cde3fcdb0e132881e6946b7ab9e70270e661bc5c58b72dddc5290b"
+    },
+    {
+      "id": "be15",
+      "motif": "ivory bridge",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be15-v1.webp",
+      "crop": [
+        1086,
+        193,
+        170,
+        168
+      ],
+      "sha256": "97f35ebc313138e9948d069c24e142faf3297111e5a510f1dba01f10e4f14f4a"
+    },
+    {
+      "id": "be16",
+      "motif": "tower with feet",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be16-v1.webp",
+      "crop": [
+        1264,
+        193,
+        170,
+        169
+      ],
+      "sha256": "98f6e1be1951964a9ec8261c7839e7693418df90105b8989f7e40740d2b55f6a"
+    },
+    {
+      "id": "be17",
+      "motif": "blue moth",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be17-v1.webp",
+      "crop": [
+        18,
+        371,
+        170,
+        169
+      ],
+      "sha256": "401103457b4cdd02c8f59c5fb350286e2580bd2cfe4c7de5e26ae070276ad72d"
+    },
+    {
+      "id": "be18",
+      "motif": "guard dog",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be18-v1.webp",
+      "crop": [
+        197,
+        371,
+        168,
+        170
+      ],
+      "sha256": "8cb2f4cf832b5becd4e8b243f57e9b7e4fb79fada38c3bdeab628adbc832bc32"
+    },
+    {
+      "id": "be19",
+      "motif": "white raised palm",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be19-v1.webp",
+      "crop": [
+        375,
+        371,
+        168,
+        169
+      ],
+      "sha256": "4353fa73f8117b18b25f1a200522d22c313f13d331a7ffbbf662fb78102b5cdf"
+    },
+    {
+      "id": "be20",
+      "motif": "blue cloak",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be20-v1.webp",
+      "crop": [
+        552,
+        371,
+        171,
+        169
+      ],
+      "sha256": "cf56b008f4f3bb160683912d8249453a20e0205591ef37a417e2c113419390d3"
+    },
+    {
+      "id": "be21",
+      "motif": "herald's trumpet",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be21-v1.webp",
+      "crop": [
+        731,
+        371,
+        168,
+        169
+      ],
+      "sha256": "6dbb004aa3ac617ca96311dc080b55d5db70a787aff17d7b024191028af3cb70"
+    },
+    {
+      "id": "be22",
+      "motif": "cluster of shields",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be22-v1.webp",
+      "crop": [
+        907,
+        372,
+        170,
+        168
+      ],
+      "sha256": "0e64040c0e458b76e924f100601c8e7b256c8babce9dd0ef0e273544e2280180"
+    },
+    {
+      "id": "be23",
+      "motif": "giant silhouette",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be23-v1.webp",
+      "crop": [
+        1086,
+        371,
+        169,
+        169
+      ],
+      "sha256": "ad90949e1d009ec60a863dc7a937b2cf03b2501542e53ac6fe2d24a70e14a684"
+    },
+    {
+      "id": "be24",
+      "motif": "castle gate",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be24-v1.webp",
+      "crop": [
+        1263,
+        371,
+        171,
+        170
+      ],
+      "sha256": "25f65788c50e81ecc26dccc895a94de48818fc2eaca5255f5af65e9c28231384"
+    },
+    {
+      "id": "be25",
+      "motif": "silver coin",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be25-v1.webp",
+      "crop": [
+        18,
+        550,
+        170,
+        169
+      ],
+      "sha256": "867381a79d27b186a3d57e100f215de620a05301aa4952b358ed1106fbc2f12e"
+    },
+    {
+      "id": "be26",
+      "motif": "empty chair",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be26-v1.webp",
+      "crop": [
+        197,
+        550,
+        168,
+        169
+      ],
+      "sha256": "dba8aa9dea5585c806e1271d393960b063c3f4526dafc6b7eaef586952626b3a"
+    },
+    {
+      "id": "be27",
+      "motif": "shop awning",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be27-v1.webp",
+      "crop": [
+        375,
+        550,
+        168,
+        169
+      ],
+      "sha256": "5e34789de396f182d0d02f755ed0417eda62a849344b35fddf629aab4c29274d"
+    },
+    {
+      "id": "be28",
+      "motif": "two facing profiles",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be28-v1.webp",
+      "crop": [
+        552,
+        550,
+        171,
+        168
+      ],
+      "sha256": "81910a6f4f34d9af7265cf3c7ca7e1f21d316bc7d2362631f83d748b175676fb"
+    },
+    {
+      "id": "be29",
+      "motif": "pawn gem",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be29-v1.webp",
+      "crop": [
+        732,
+        550,
+        168,
+        169
+      ],
+      "sha256": "6d7090659d4cb03982efc07535ece3dfcf2580a34b1e0956b21c06b2ab97f846"
+    },
+    {
+      "id": "be30",
+      "motif": "three windows",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be30-v1.webp",
+      "crop": [
+        907,
+        550,
+        170,
+        169
+      ],
+      "sha256": "8d901963cf49dcec34142f99455c952dd6e030016b155f089085eaa760f685fd"
+    },
+    {
+      "id": "be31",
+      "motif": "watching eye",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be31-v1.webp",
+      "crop": [
+        1086,
+        550,
+        170,
+        169
+      ],
+      "sha256": "7901f098db88411fffc4c4e1fdf37f77f7ff7e5f192b9533c7da1796a0bd8eab"
+    },
+    {
+      "id": "be32",
+      "motif": "arched hall and clock",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be32-v1.webp",
+      "crop": [
+        1264,
+        550,
+        171,
+        169
+      ],
+      "sha256": "b3451c770f2b5f6623cd9e69b8d44eef80a0f00c172f844cb1d8d75127dbf0b7"
+    },
+    {
+      "id": "be33",
+      "motif": "scarlet thread",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be33-v1.webp",
+      "crop": [
+        18,
+        729,
+        169,
+        168
+      ],
+      "sha256": "1caa29c73a50841e6e20ac50d1877341bb67724a4866ccdadfb74a3a332d88f4"
+    },
+    {
+      "id": "be34",
+      "motif": "two exchanged bags",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be34-v1.webp",
+      "crop": [
+        197,
+        729,
+        169,
+        170
+      ],
+      "sha256": "a92950a1ce55e61c3c6c2855f2251cd8cf834c5633e040d1bf969324ea89c48f"
+    },
+    {
+      "id": "be35",
+      "motif": "white footprints",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be35-v1.webp",
+      "crop": [
+        377,
+        729,
+        166,
+        172
+      ],
+      "sha256": "433f658ab61582b5708ef293127a3c3ec1b05ec2618e87a6e498acab9b8d4431"
+    },
+    {
+      "id": "be36",
+      "motif": "twisting arrows",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be36-v1.webp",
+      "crop": [
+        553,
+        729,
+        169,
+        169
+      ],
+      "sha256": "1c7a04e3eec456b268c1f08db09e33f59b420174ea32f13158b317e9db281ed6"
+    },
+    {
+      "id": "be37",
+      "motif": "double door",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be37-v1.webp",
+      "crop": [
+        730,
+        729,
+        170,
+        169
+      ],
+      "sha256": "8c602568676452a3d958334fec84cb59b607e6630b9b5024d0bbded051ae978d"
+    },
+    {
+      "id": "be38",
+      "motif": "ghost boat",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be38-v1.webp",
+      "crop": [
+        908,
+        729,
+        170,
+        169
+      ],
+      "sha256": "b25a4a668cd25448388e29bff0d3f8eebbba314992d40bee87ef0be0c14cd945"
+    },
+    {
+      "id": "be39",
+      "motif": "walking through arch",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be39-v1.webp",
+      "crop": [
+        1086,
+        729,
+        170,
+        168
+      ],
+      "sha256": "a125f298c94238a80f2db21ddee4955727f63300761e700631075b55db297e8e"
+    },
+    {
+      "id": "be40",
+      "motif": "parade of banners",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be40-v1.webp",
+      "crop": [
+        1264,
+        729,
+        171,
+        170
+      ],
+      "sha256": "401ac37a6b225d3833c346e17e2536f62714592ad95780b1e091b83f6e4ea64c"
+    },
+    {
+      "id": "be41",
+      "motif": "chalk circle",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be41-v1.webp",
+      "crop": [
+        18,
+        909,
+        170,
+        169
+      ],
+      "sha256": "03f4b4d359231b936d9cc4a94ece75014f43c6a5e33ebceaa2fc7e89f53601fc"
+    },
+    {
+      "id": "be42",
+      "motif": "looped rein",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be42-v1.webp",
+      "crop": [
+        198,
+        909,
+        167,
+        169
+      ],
+      "sha256": "3bbc897da5e4d447f4540ba5f0d1023c55c1ea4cfacddcc14fd349b73a1675fd"
+    },
+    {
+      "id": "be43",
+      "motif": "hollow spiral",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be43-v1.webp",
+      "crop": [
+        375,
+        909,
+        168,
+        169
+      ],
+      "sha256": "8069c9284863b6e973dda267eaf12432cbc9bee0d27b59d9fea22bdca1901ac7"
+    },
+    {
+      "id": "be44",
+      "motif": "anchor",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be44-v1.webp",
+      "crop": [
+        554,
+        910,
+        169,
+        168
+      ],
+      "sha256": "c52b99a1173701af3a09ae4a634491b6c4dd8c044caa586c3bc3657826949b39"
+    },
+    {
+      "id": "be45",
+      "motif": "hourglass",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be45-v1.webp",
+      "crop": [
+        731,
+        909,
+        169,
+        169
+      ],
+      "sha256": "f9427aec0d1c9ebf9fc252f97250d8c82d5e76237948359490eb4dab5095dcc6"
+    },
+    {
+      "id": "be46",
+      "motif": "rolled scroll",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be46-v1.webp",
+      "crop": [
+        908,
+        909,
+        170,
+        169
+      ],
+      "sha256": "5dc4924532354b5bc35eb6129432c058ce4313ed5137501942703e0efc26ea50"
+    },
+    {
+      "id": "be47",
+      "motif": "shattered goblet",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be47-v1.webp",
+      "crop": [
+        1087,
+        909,
+        169,
+        169
+      ],
+      "sha256": "9fe0aec2c0e05e54d5783fa429b700c53d3ef2b1e2fdda4e1f6d0589a4a7fbaf"
+    },
+    {
+      "id": "be48",
+      "motif": "padlocked gate",
+      "file": "Magie/assets/zauberzeichen/beschwoerung/be48-v1.webp",
+      "crop": [
+        1264,
+        909,
+        171,
+        169
+      ],
+      "sha256": "f3031fa0b427c7a9bc4a249ad232dea77c19fdca610970a0bacaebc81014bc89"
+    }
+  ]
+}

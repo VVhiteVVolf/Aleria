@@ -1,0 +1,600 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE landscape illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 8 columns × 6 rows = 48 emblems. Canvas aspect ratio 8:6. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 74% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. Illusion. Sapphire, indigo, violet-pink, icy pearl with gold.\nRow 1 left to right: floating wick; false coin; moon inkwell; raindrops on flame; empty pedestal; window in stone; red sky over houses; glass deer.\nRow 2 left to right: knocking fist; warm loaf; dusty footprints; curtain and lips; stag hoof; ringing bells; floating saddle; sails returning.\nRow 3 left to right: painted face; velvet ribbon; double crest; mask of a stranger; patchwork cloak; old face; guild of hats; pair of ballroom masks.\nRow 4 left to right: pebbles; moss patch; shadowed scroll; purple cloak; invisible man; veiled wagon; vanishing doorway; line of ghost footprints.\nRow 5 left to right: face in mirror; double silhouettes; rippled shadow; mirror spirit; sidestep; triple faces; dancer; cluster of mirrors.\nRow 6 left to right: tiny stage; leaf carpet; long corridor; feast; deserted house; stars in cave; inverted castle; glass skyline.\nCheck exact 8 columns in EACH of the 6 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberzeichen-20261215/originals/illusion-v1.png",
+    "sha256": "c5b42b673ec2f694a1deb6fd813cbdf690f3f293a5c2a7feb091704b81f36fd4",
+    "width": 1448,
+    "height": 1086
+  },
+  "cols": 8,
+  "rows": 6,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "il01",
+      "motif": "floating wick",
+      "file": "Magie/assets/zauberzeichen/illusion/il01-v1.webp",
+      "crop": [
+        12,
+        17,
+        164,
+        162
+      ],
+      "sha256": "6fab964b31a8096180d148b2ab9106a85e7e356144270214fa4b4e0c94b86f6d"
+    },
+    {
+      "id": "il02",
+      "motif": "false coin",
+      "file": "Magie/assets/zauberzeichen/illusion/il02-v1.webp",
+      "crop": [
+        193,
+        17,
+        164,
+        162
+      ],
+      "sha256": "780ae122fd1452fc25b9cd87d246fe9b9c7d73630ce757e4df0f43fd1ddaa206"
+    },
+    {
+      "id": "il03",
+      "motif": "moon inkwell",
+      "file": "Magie/assets/zauberzeichen/illusion/il03-v1.webp",
+      "crop": [
+        374,
+        17,
+        164,
+        162
+      ],
+      "sha256": "b35c1c90fc98c8a77cad2321758fc5101c7910978722fbb475a94d6c54f6129f"
+    },
+    {
+      "id": "il04",
+      "motif": "raindrops on flame",
+      "file": "Magie/assets/zauberzeichen/illusion/il04-v1.webp",
+      "crop": [
+        555,
+        17,
+        163,
+        163
+      ],
+      "sha256": "78316c01971c99190480f18d7bccebaf360a38b177ab6b6325089ed14405614d"
+    },
+    {
+      "id": "il05",
+      "motif": "empty pedestal",
+      "file": "Magie/assets/zauberzeichen/illusion/il05-v1.webp",
+      "crop": [
+        736,
+        17,
+        164,
+        162
+      ],
+      "sha256": "5d4a07090a21ceb9018344f2f8c01fb85f678e4432623b2c2fffe06cc8cc98f0"
+    },
+    {
+      "id": "il06",
+      "motif": "window in stone",
+      "file": "Magie/assets/zauberzeichen/illusion/il06-v1.webp",
+      "crop": [
+        917,
+        17,
+        164,
+        162
+      ],
+      "sha256": "23c89cae94c04055b6de0f80e8fb05377d45fd0c30eab858fd93571f96c5aed3"
+    },
+    {
+      "id": "il07",
+      "motif": "red sky over houses",
+      "file": "Magie/assets/zauberzeichen/illusion/il07-v1.webp",
+      "crop": [
+        1098,
+        17,
+        164,
+        162
+      ],
+      "sha256": "650eacf69f9bbfcc03cf6e4da8eead8ad9d190970b5c1b46b6154c3f51797b39"
+    },
+    {
+      "id": "il08",
+      "motif": "glass deer",
+      "file": "Magie/assets/zauberzeichen/illusion/il08-v1.webp",
+      "crop": [
+        1279,
+        17,
+        163,
+        163
+      ],
+      "sha256": "c0f018301d0e8fd5c86ca61cca26a4acb3a288b093eb2c26341f3862530fb0ac"
+    },
+    {
+      "id": "il09",
+      "motif": "knocking fist",
+      "file": "Magie/assets/zauberzeichen/illusion/il09-v1.webp",
+      "crop": [
+        12,
+        198,
+        164,
+        162
+      ],
+      "sha256": "b8ed091c92679885b683ddf50c221ff949f4605805ffb446f314ae20a6bf09bb"
+    },
+    {
+      "id": "il10",
+      "motif": "warm loaf",
+      "file": "Magie/assets/zauberzeichen/illusion/il10-v1.webp",
+      "crop": [
+        193,
+        198,
+        164,
+        162
+      ],
+      "sha256": "4b41acdc9071088f5304dac3e77f23b3d54f6077b1cd14a526b82af255a5e5b7"
+    },
+    {
+      "id": "il11",
+      "motif": "dusty footprints",
+      "file": "Magie/assets/zauberzeichen/illusion/il11-v1.webp",
+      "crop": [
+        374,
+        198,
+        164,
+        162
+      ],
+      "sha256": "bcc400c485b0be117afc3fecb06d3ab14c393cdc9ffc129192e7f3b81abafd04"
+    },
+    {
+      "id": "il12",
+      "motif": "curtain and lips",
+      "file": "Magie/assets/zauberzeichen/illusion/il12-v1.webp",
+      "crop": [
+        555,
+        198,
+        163,
+        162
+      ],
+      "sha256": "66fe35d07c3532c20e9ecb08a4a06dd0a41e76b4b12d06b4acebf7461c3e353e"
+    },
+    {
+      "id": "il13",
+      "motif": "stag hoof",
+      "file": "Magie/assets/zauberzeichen/illusion/il13-v1.webp",
+      "crop": [
+        736,
+        198,
+        164,
+        162
+      ],
+      "sha256": "a7df99e2ec60e6917388e8ba5e9553f3ad24239be8ac509559f88cacf9ed7ee0"
+    },
+    {
+      "id": "il14",
+      "motif": "ringing bells",
+      "file": "Magie/assets/zauberzeichen/illusion/il14-v1.webp",
+      "crop": [
+        917,
+        198,
+        164,
+        162
+      ],
+      "sha256": "7500ddc06eec469cf836670894b23eeca527019e6e3d50dda569214e243f977d"
+    },
+    {
+      "id": "il15",
+      "motif": "floating saddle",
+      "file": "Magie/assets/zauberzeichen/illusion/il15-v1.webp",
+      "crop": [
+        1098,
+        198,
+        164,
+        162
+      ],
+      "sha256": "ca4200722b6761af3af50b6d7bddc8dd8cca0e032fd4ea77db1a17a308a9eb15"
+    },
+    {
+      "id": "il16",
+      "motif": "sails returning",
+      "file": "Magie/assets/zauberzeichen/illusion/il16-v1.webp",
+      "crop": [
+        1280,
+        198,
+        162,
+        162
+      ],
+      "sha256": "67dde980cdb8574af53056a60995aa0f7f369c654f213f41d8d91fa3b35aed23"
+    },
+    {
+      "id": "il17",
+      "motif": "painted face",
+      "file": "Magie/assets/zauberzeichen/illusion/il17-v1.webp",
+      "crop": [
+        12,
+        379,
+        164,
+        162
+      ],
+      "sha256": "ec233f3f5634ebdee599111d5eea36ff97b14671e114690b3ab8dbfb15efd139"
+    },
+    {
+      "id": "il18",
+      "motif": "velvet ribbon",
+      "file": "Magie/assets/zauberzeichen/illusion/il18-v1.webp",
+      "crop": [
+        193,
+        379,
+        164,
+        162
+      ],
+      "sha256": "c565a9561e2f401020b537247aed8ca2d79cef4477916e18c81709b854d26f65"
+    },
+    {
+      "id": "il19",
+      "motif": "double crest",
+      "file": "Magie/assets/zauberzeichen/illusion/il19-v1.webp",
+      "crop": [
+        374,
+        379,
+        164,
+        162
+      ],
+      "sha256": "21765b959ecdb666e01e53f8e5ab21819bea1348655450dc8d76e4fb5f83f55a"
+    },
+    {
+      "id": "il20",
+      "motif": "mask of a stranger",
+      "file": "Magie/assets/zauberzeichen/illusion/il20-v1.webp",
+      "crop": [
+        555,
+        379,
+        163,
+        162
+      ],
+      "sha256": "b1dd7aea0a46a99954e9a79995f769cf3fbf178f5c1d79b9133bbe6693f191f1"
+    },
+    {
+      "id": "il21",
+      "motif": "patchwork cloak",
+      "file": "Magie/assets/zauberzeichen/illusion/il21-v1.webp",
+      "crop": [
+        736,
+        379,
+        164,
+        162
+      ],
+      "sha256": "7d0261a0d141b2247e89ea3a47637433b79caedf0a0462debeccc45d36a46640"
+    },
+    {
+      "id": "il22",
+      "motif": "old face",
+      "file": "Magie/assets/zauberzeichen/illusion/il22-v1.webp",
+      "crop": [
+        917,
+        379,
+        164,
+        162
+      ],
+      "sha256": "dbd690012a5b9fafa87493ecfead1b702c3836b80c73c140efdcb896bdd99b86"
+    },
+    {
+      "id": "il23",
+      "motif": "guild of hats",
+      "file": "Magie/assets/zauberzeichen/illusion/il23-v1.webp",
+      "crop": [
+        1098,
+        379,
+        164,
+        162
+      ],
+      "sha256": "f6ea60da0800aa7978584f63eed23af685aaf477438b2a907f18ac3fe15fe0a8"
+    },
+    {
+      "id": "il24",
+      "motif": "pair of ballroom masks",
+      "file": "Magie/assets/zauberzeichen/illusion/il24-v1.webp",
+      "crop": [
+        1279,
+        379,
+        163,
+        162
+      ],
+      "sha256": "300418bf835612298803cceec78ef5396f53492bdc24570f252b2ac45bdb534d"
+    },
+    {
+      "id": "il25",
+      "motif": "pebbles",
+      "file": "Magie/assets/zauberzeichen/illusion/il25-v1.webp",
+      "crop": [
+        12,
+        559,
+        164,
+        163
+      ],
+      "sha256": "3061ccd9e419d063ac1709bb991e8fae97b4e3f26c05f751267d5b56df5fc074"
+    },
+    {
+      "id": "il26",
+      "motif": "moss patch",
+      "file": "Magie/assets/zauberzeichen/illusion/il26-v1.webp",
+      "crop": [
+        193,
+        559,
+        164,
+        163
+      ],
+      "sha256": "5499eb81412171574df2723fd660084d0ade3c572b3834f2a89519cb23828fdf"
+    },
+    {
+      "id": "il27",
+      "motif": "shadowed scroll",
+      "file": "Magie/assets/zauberzeichen/illusion/il27-v1.webp",
+      "crop": [
+        374,
+        559,
+        164,
+        163
+      ],
+      "sha256": "560f4894d9be13b2116990a21c63d4dfe42b2b2aa0d8fa53562d3442385a53bb"
+    },
+    {
+      "id": "il28",
+      "motif": "purple cloak",
+      "file": "Magie/assets/zauberzeichen/illusion/il28-v1.webp",
+      "crop": [
+        555,
+        559,
+        163,
+        163
+      ],
+      "sha256": "d16bf44328740bd7bb65d207c40b6c419262cf9886b8068f495d77098f85e6ab"
+    },
+    {
+      "id": "il29",
+      "motif": "invisible man",
+      "file": "Magie/assets/zauberzeichen/illusion/il29-v1.webp",
+      "crop": [
+        736,
+        559,
+        164,
+        163
+      ],
+      "sha256": "02b83b0c656ed05953979c8ba610db1de666184a25113c243fc6cdf3189c82ba"
+    },
+    {
+      "id": "il30",
+      "motif": "veiled wagon",
+      "file": "Magie/assets/zauberzeichen/illusion/il30-v1.webp",
+      "crop": [
+        917,
+        559,
+        164,
+        163
+      ],
+      "sha256": "eeb752cbeac853dd247ea0a2f78e795487d1ea95470a8911f92043b055c3b6e5"
+    },
+    {
+      "id": "il31",
+      "motif": "vanishing doorway",
+      "file": "Magie/assets/zauberzeichen/illusion/il31-v1.webp",
+      "crop": [
+        1098,
+        559,
+        164,
+        163
+      ],
+      "sha256": "b6d55d5c87e0c8f4d7a0e3ca96468122256524eade22bdb9d8dff92b1853451f"
+    },
+    {
+      "id": "il32",
+      "motif": "line of ghost footprints",
+      "file": "Magie/assets/zauberzeichen/illusion/il32-v1.webp",
+      "crop": [
+        1279,
+        559,
+        164,
+        163
+      ],
+      "sha256": "6c2d8c90b8b59c824f7c82c5e93191616fa08c11774fac63e76c57fe7d254d16"
+    },
+    {
+      "id": "il33",
+      "motif": "face in mirror",
+      "file": "Magie/assets/zauberzeichen/illusion/il33-v1.webp",
+      "crop": [
+        12,
+        740,
+        164,
+        163
+      ],
+      "sha256": "142f34a8b40df4d111ea74ebed106eaf377172d21319c8e490badfb938fe4b3a"
+    },
+    {
+      "id": "il34",
+      "motif": "double silhouettes",
+      "file": "Magie/assets/zauberzeichen/illusion/il34-v1.webp",
+      "crop": [
+        193,
+        740,
+        164,
+        163
+      ],
+      "sha256": "3aaefef286b6538b299e94faf3c5df0a9d8bf9aaa6fe939352f78ffe0cabc719"
+    },
+    {
+      "id": "il35",
+      "motif": "rippled shadow",
+      "file": "Magie/assets/zauberzeichen/illusion/il35-v1.webp",
+      "crop": [
+        374,
+        740,
+        164,
+        163
+      ],
+      "sha256": "5860a593794614ea482d426582e4d6208b2aab43d74e63175ddd7a50eafd9c3d"
+    },
+    {
+      "id": "il36",
+      "motif": "mirror spirit",
+      "file": "Magie/assets/zauberzeichen/illusion/il36-v1.webp",
+      "crop": [
+        555,
+        740,
+        163,
+        163
+      ],
+      "sha256": "13d0ea3cceac04cbd6f9f8779353498dc433c474fa8fe745c5351a82d4497ae8"
+    },
+    {
+      "id": "il37",
+      "motif": "sidestep",
+      "file": "Magie/assets/zauberzeichen/illusion/il37-v1.webp",
+      "crop": [
+        736,
+        740,
+        164,
+        163
+      ],
+      "sha256": "0e2cb091e192626b45c235c38fcb597c55e5d3577babc5268078769ca31e3b7c"
+    },
+    {
+      "id": "il38",
+      "motif": "triple faces",
+      "file": "Magie/assets/zauberzeichen/illusion/il38-v1.webp",
+      "crop": [
+        917,
+        740,
+        164,
+        163
+      ],
+      "sha256": "fe48a9b6583824b3326c7a7d49df42888eae4fafe0097d28e06f7eb8c4d3cb9c"
+    },
+    {
+      "id": "il39",
+      "motif": "dancer",
+      "file": "Magie/assets/zauberzeichen/illusion/il39-v1.webp",
+      "crop": [
+        1098,
+        740,
+        164,
+        163
+      ],
+      "sha256": "e5d125f163e694bc498f77be81bf8856930a9ffad36b4a075593bf9f2e160401"
+    },
+    {
+      "id": "il40",
+      "motif": "cluster of mirrors",
+      "file": "Magie/assets/zauberzeichen/illusion/il40-v1.webp",
+      "crop": [
+        1279,
+        740,
+        164,
+        163
+      ],
+      "sha256": "32ed057f53bb2b52ba32d5f1ae61d409d0f819106d3e5b11e59895cc2f6e8449"
+    },
+    {
+      "id": "il41",
+      "motif": "tiny stage",
+      "file": "Magie/assets/zauberzeichen/illusion/il41-v1.webp",
+      "crop": [
+        12,
+        921,
+        164,
+        163
+      ],
+      "sha256": "25456d222926a020d920816a0689102a649a9f6ffce46f8925518992a0494191"
+    },
+    {
+      "id": "il42",
+      "motif": "leaf carpet",
+      "file": "Magie/assets/zauberzeichen/illusion/il42-v1.webp",
+      "crop": [
+        193,
+        922,
+        164,
+        162
+      ],
+      "sha256": "4cf979a68b11c91a44175ff52cb18ef5595ef9173ba8ff23520ca97efc866e24"
+    },
+    {
+      "id": "il43",
+      "motif": "long corridor",
+      "file": "Magie/assets/zauberzeichen/illusion/il43-v1.webp",
+      "crop": [
+        374,
+        922,
+        164,
+        162
+      ],
+      "sha256": "5eedff8f0e7298ea80ffd13ae5ef7f0659d03ee0a0cd673e8058d004696b0119"
+    },
+    {
+      "id": "il44",
+      "motif": "feast",
+      "file": "Magie/assets/zauberzeichen/illusion/il44-v1.webp",
+      "crop": [
+        555,
+        922,
+        163,
+        162
+      ],
+      "sha256": "8c802fe6053586be96136105d7154dcd68ae2b1855aae995e0190533601f5523"
+    },
+    {
+      "id": "il45",
+      "motif": "deserted house",
+      "file": "Magie/assets/zauberzeichen/illusion/il45-v1.webp",
+      "crop": [
+        736,
+        922,
+        164,
+        161
+      ],
+      "sha256": "9062b2b5f2b418875d562b69c655853b1efb69485e29c689d51a942e004c3e54"
+    },
+    {
+      "id": "il46",
+      "motif": "stars in cave",
+      "file": "Magie/assets/zauberzeichen/illusion/il46-v1.webp",
+      "crop": [
+        917,
+        922,
+        164,
+        162
+      ],
+      "sha256": "c6ef6f80edef63e546b7aac4f45cb28806afc675109f0de807fc07ed9fd692f3"
+    },
+    {
+      "id": "il47",
+      "motif": "inverted castle",
+      "file": "Magie/assets/zauberzeichen/illusion/il47-v1.webp",
+      "crop": [
+        1098,
+        922,
+        164,
+        162
+      ],
+      "sha256": "1593f5eb8bbc3d5e1fd19440b0eab870f75d9d78d91b0fb3840516c54154b604"
+    },
+    {
+      "id": "il48",
+      "motif": "glass skyline",
+      "file": "Magie/assets/zauberzeichen/illusion/il48-v1.webp",
+      "crop": [
+        1279,
+        922,
+        164,
+        162
+      ],
+      "sha256": "8b8be92ae5515e9c00db9408e806d659d3b28d9f72bc36e53da20d0ffe3889f6"
+    }
+  ]
+}

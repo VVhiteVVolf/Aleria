@@ -3,7 +3,7 @@
 .search-field { flex: 1; min-width: 0; }
 .group-field { flex: 0 1 230px; min-width: 0; }
 .filter-row label { display: block; font-size: 12px; margin-bottom: 6px; color: var(--muted); }
-.filter-row input, .filter-row select { width: 100%; min-height: 44px; padding: 9px 12px; border: 1px solid var(--border); border-radius: 3px; background: var(--paper-light); color: var(--ink); font-size: 14px; }
+.filter-row input, .filter-row select { width: 100%; min-height: 44px; padding: 9px 12px; border: 1px solid var(--border); border-radius: 0; background: var(--hb-sheet); box-shadow: var(--volume-field); color: var(--ink); font-size: 14px; }
 .catalog-toolbar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin: 16px 0 20px; }
 .catalog-toolbar p { margin: 0; font-size: 13px; color: var(--muted); }
 .random-tools { display: flex; align-items: center; gap: 16px; }
@@ -29,15 +29,16 @@
   align-items: center;
   min-height: 215px;
   padding: 18px 12px 16px;
-  border: 1px solid var(--border);
-  border-radius: 3px;
-  background: linear-gradient(160deg, var(--paper-light), #efe4d0);
+  border: 5px solid transparent;
+  border-image: var(--hb-frame);
+  border-image-width: 14px;
+  background: var(--hb-sheet);
   box-shadow: 0 2px 3px #48331608;
   text-align: center;
   text-decoration: none;
   transition: border-color .16s ease, box-shadow .16s ease;
 }
-.class-card::after { content: '→'; position: absolute; top: 8px; right: 10px; font: 13px Georgia, serif; color: var(--gold); }
+.class-card::after { content: ""; position: absolute; top: 9px; right: 9px; width: 18px; height: 18px; background: var(--hb-icon-arrow) center/contain no-repeat; }
 .class-card:hover { border-color: var(--gold); box-shadow: 0 4px 14px #4833161a; }
 .class-card img { width: 90px; height: 92px; object-fit: contain; margin-bottom: 12px; }
 .class-name { font-size: 17px; line-height: 1.25; color: var(--green); }
@@ -46,7 +47,7 @@
 .class-lore summary { padding: 10px 0; text-underline-offset: 3px; }
 .class-lore summary:hover { color: var(--green); }
 .class-lore[open] summary { margin-bottom: 12px; }
-.lore-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; padding: 24px; background: #e9deca80; border: 1px solid var(--border); }
+.lore-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; padding: 24px; background: var(--hb-sheet); border: 1px solid var(--border); }
 .lore-columns > :last-child { grid-column: 1 / -1; }
 .lore-columns h3 { margin-top: 0; font-size: 18px; color: var(--green); }
 .lore-columns dl { margin: 0; display: grid; grid-template-columns: minmax(150px, 1fr) 3fr; gap: 10px 24px; }
@@ -55,6 +56,27 @@
 .planned-groups { margin-top: 40px; padding: 25px 28px; border: 1px dashed var(--border); }
 .planned-groups h2 { font-size: 23px; margin-bottom: 12px; }
 .planned-groups > p:last-child { font-size: 15px; color: var(--muted); margin-bottom: 0; }
+
+/* Nur Platzhalter nach einem Ladefehler. Vorhandene Klassenillustrationen bleiben vorrangig. */
+.class-card[data-class-id="reiter"] { --class-sign: url('./signs/horse.svg'); }
+.class-card[data-class-id="alchemist"] { --class-sign: var(--hb-icon-bottle); }
+.class-card[data-class-id="magier"] { --class-sign: var(--hb-icon-book); }
+.class-card[data-class-id="asket"] { --class-sign: var(--hb-icon-sun); }
+.class-card[data-class-id="druide"] { --class-sign: var(--hb-icon-leaf); }
+.class-card[data-class-id="schurke"] { --class-sign: var(--hb-icon-key); }
+.class-card[data-class-id="barde"] { --class-sign: url('./signs/lyre.svg'); }
+.class-card[data-class-id="pakttrager"] { --class-sign: var(--hb-icon-scroll); }
+.class-card[data-class-id="kleriker"] { --class-sign: var(--hb-icon-star); }
+.class-card[data-class-id="eidgeschworener"] { --class-sign: var(--hb-icon-crown); }
+.class-card[data-class-id="waldlaufer"] { --class-sign: var(--hb-icon-path); }
+.class-card[data-class-id="seefahrer"] { --class-sign: var(--hb-icon-compass); }
+.class-card[data-class-id="schamane"] { --class-sign: var(--hb-icon-lantern); }
+.class-card img[data-fallback] { content: var(--class-sign, normal); padding: 6px; filter: drop-shadow(0 2px 2px #4e291c26); }
+.search-field input {
+  background: var(--hb-icon-search) left 13px center / 20px 20px no-repeat, var(--hb-sheet);
+  padding-left: 42px;
+}
+
 @media (max-width: 1050px) {
   .class-grid { grid-template-columns: repeat(auto-fill, minmax(145px, 1fr)); }
   .filter-row { flex-wrap: wrap; }

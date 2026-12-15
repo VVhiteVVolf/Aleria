@@ -1,0 +1,216 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE square illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 4 rows = 16 emblems. Canvas aspect ratio 4:4. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 68% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. IMPORTANT Every icon shall have space around it, generous transparent margin at every canvas edge, especially the bottom. NO cutoff anywhere. First two rows vibrant honey, blue sapphire and ivory, last two rows gold, dusty rose and crimson. Exactly FOUR rows of FOUR images.\nRow 1 left to right: floating ink stylus; needle with thread; wooden spindle; conductors baton.\nRow 2 left to right: magical master key; memory book; choir of blue crystals; clockwork gears.\nRow 3 left to right: white knotted handkerchief; profile wearing red forehead gem; heart holding a singing mouth; ruby lips and gold spark.\nRow 4 left to right: silk reins; calling white birds; profile with gold crown; sunlit courtyard.\nCheck exact 4 columns in EACH of the 4 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberzeichen-20261215/originals/werkstatt-und-wille-v1.png",
+    "sha256": "e97c09d96d17ea822416a3f03f47bf089cac3ef48c76de4b6850df0a5406e530",
+    "width": 1254,
+    "height": 1254
+  },
+  "cols": 4,
+  "rows": 4,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "vz41",
+      "motif": "floating ink stylus",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz41-v1.webp",
+      "crop": [
+        35,
+        48,
+        258,
+        260
+      ],
+      "sha256": "f651e89d5137d49df75a3c51ce0f741aa15bdc27f66f2bd82a4e257fa3f41513"
+    },
+    {
+      "id": "vz42",
+      "motif": "needle with thread",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz42-v1.webp",
+      "crop": [
+        338,
+        48,
+        261,
+        260
+      ],
+      "sha256": "d1bb39f94abc51dbfe1d71f07792340887bceb9d132cedc1ab7ca9a8dc19d6bb"
+    },
+    {
+      "id": "vz43",
+      "motif": "wooden spindle",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz43-v1.webp",
+      "crop": [
+        643,
+        48,
+        261,
+        260
+      ],
+      "sha256": "7b2a44bb9608d3d3ae4389fa7bcfa97b9b4622e536870a988b613047cfc84942"
+    },
+    {
+      "id": "vz44",
+      "motif": "conductors baton",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz44-v1.webp",
+      "crop": [
+        947,
+        48,
+        264,
+        258
+      ],
+      "sha256": "74be570c593dc8d4935d10400a693b22bf0ec2d07c3c17386c21875496c75e44"
+    },
+    {
+      "id": "vz45",
+      "motif": "magical master key",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz45-v1.webp",
+      "crop": [
+        33,
+        338,
+        261,
+        266
+      ],
+      "sha256": "f1ea30da442ec9639f8631026c8e24b057e1ced50bc1c6a03dbe74ea0e2b57a8"
+    },
+    {
+      "id": "vz46",
+      "motif": "memory book",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz46-v1.webp",
+      "crop": [
+        339,
+        339,
+        262,
+        267
+      ],
+      "sha256": "c4d709180c8deb88534453c132274dfc675e41a23636b8a0c728bd082dc10ac6"
+    },
+    {
+      "id": "vz47",
+      "motif": "choir of blue crystals",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz47-v1.webp",
+      "crop": [
+        645,
+        339,
+        261,
+        264
+      ],
+      "sha256": "0f4581d529058c6e7a6b5a9d21f6a9d153c773080906ed7092cdb11460d16ead"
+    },
+    {
+      "id": "vz48",
+      "motif": "clockwork gears",
+      "file": "Magie/assets/zauberzeichen/verzauberung/vz48-v1.webp",
+      "crop": [
+        947,
+        339,
+        266,
+        265
+      ],
+      "sha256": "c46d159ffee8ba61f365a615d20325e37d9bec5f66786f3b2d25762d50be3dc0"
+    },
+    {
+      "id": "bz41",
+      "motif": "white knotted handkerchief",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz41-v1.webp",
+      "crop": [
+        36,
+        643,
+        258,
+        263
+      ],
+      "sha256": "9d38ed90cdaa732a832c59f4f7453f9c1ededed3957cd763332404333d95ca01"
+    },
+    {
+      "id": "bz42",
+      "motif": "profile wearing red forehead gem",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz42-v1.webp",
+      "crop": [
+        336,
+        642,
+        268,
+        262
+      ],
+      "sha256": "0f7e320658e43ce57fd8c21f8221781857be217fbc1321caaf8934d1f8121fda"
+    },
+    {
+      "id": "bz43",
+      "motif": "heart holding a singing mouth",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz43-v1.webp",
+      "crop": [
+        642,
+        643,
+        267,
+        263
+      ],
+      "sha256": "91b3477645c94857f30c5ad7a8a0c4b70efd0b3605e890cf82e1add00eab294a"
+    },
+    {
+      "id": "bz44",
+      "motif": "ruby lips and gold spark",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz44-v1.webp",
+      "crop": [
+        949,
+        644,
+        268,
+        262
+      ],
+      "sha256": "79ddd007ccc6ac75f6f7a1ce180eb2cbac99feac77a01a86e2117c5b0c71310e"
+    },
+    {
+      "id": "bz45",
+      "motif": "silk reins",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz45-v1.webp",
+      "crop": [
+        34,
+        943,
+        262,
+        262
+      ],
+      "sha256": "11704fab0bc17a10430d790f17d2468344d595b12be1fcf5497bc76ea0d56ef7"
+    },
+    {
+      "id": "bz46",
+      "motif": "calling white birds",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz46-v1.webp",
+      "crop": [
+        337,
+        944,
+        265,
+        261
+      ],
+      "sha256": "704ff86a72e362f3b7dc3d5808f974fde814efdd01052ff47e62bb9f3ece2719"
+    },
+    {
+      "id": "bz47",
+      "motif": "profile with gold crown",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz47-v1.webp",
+      "crop": [
+        645,
+        944,
+        261,
+        262
+      ],
+      "sha256": "26f6c6440907bf35b24ff5d747d73aaa39f8b6dffa4faf49d91806cca6f97ba0"
+    },
+    {
+      "id": "bz48",
+      "motif": "sunlit courtyard",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz48-v1.webp",
+      "crop": [
+        949,
+        945,
+        265,
+        261
+      ],
+      "sha256": "7f9efebb83404cca1f5a051797454578e6fb3266b81947781da8c5cfc6c0ee96"
+    }
+  ]
+}

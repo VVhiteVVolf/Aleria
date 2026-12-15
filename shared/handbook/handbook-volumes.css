@@ -1,0 +1,234 @@
+/* Gemeinsame Buchseiten von Weltchronik, Glaubenswelten, Magie, Klassen und Spielregeln.
+   Layout, Mobilansicht und Druck bleiben bei den einzelnen Verzeichnissen. */
+@media screen {
+  :is(.events-page, .wedding-page, .factions-page, .religion-page, .magic-page, [data-class-page], [data-guide]) {
+    box-shadow: inset 0 0 32px #6337081f;
+    --volume-dark-ochre: #69411e;
+    --volume-sign: var(--hb-icon-book);
+    --volume-field: inset 0 1px 5px #64441e24, 0 1px 0 #fff6cf87;
+    --volume-relief: 0 2px 3px #3e210e36, 0 6px 12px #4c331512;
+  }
+
+  /* Für Beschriftungen auf hellem Papier ist das Gold der Schmucklinien zu blass. */
+  .religion-page :is(summary, .clergy-caste-tabs a:not([aria-selected=true])) {
+    --faith-gold: var(--volume-dark-ochre);
+  }
+  .magic-page summary { --magic-gold: var(--volume-dark-ochre); }
+  [data-guide] summary { --gold: var(--volume-dark-ochre); }
+
+  :is(.religion-page, .factions-page, [data-guide], [data-class-page]) > .site-header,
+  body > :is(.magic-masthead, .events-header, .wedding-site-header) {
+    background: var(--hb-cover);
+    border-bottom: 3px double var(--handbook-brass);
+    box-shadow: inset 0 -7px 12px #17080533, 0 3px 8px #3617064d;
+    color: var(--handbook-light);
+    text-shadow: 0 1px 2px #1f0805;
+  }
+
+  body > :is(.site-header, .magic-masthead, .events-header, .wedding-site-header) nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: .45rem;
+    padding-block: .4rem;
+  }
+
+  body > :is(.site-header, .magic-masthead, .events-header, .wedding-site-header) nav :is(a, button) {
+    background: var(--hb-button-dark);
+    border: 1px solid transparent;
+    color: var(--handbook-light);
+    font: 600 clamp(.78rem, 1vw, .93rem)/1.4 var(--handbook-text);
+    padding: .56rem 1.12rem;
+    text-decoration: none;
+    text-align: center;
+    box-shadow: 0 1px 3px #180b0973;
+  }
+
+  body > :is(.site-header, .magic-masthead, .events-header, .wedding-site-header) nav :is(a, button):is(:hover, [aria-current]) {
+    background: var(--hb-button);
+    color: var(--handbook-ink);
+    text-decoration: none;
+    text-shadow: 0 1px #fff3c788;
+  }
+
+  :is(.religion-page, .factions-page) .site-brand,
+  body :is(.events-brand, .magic-brand, .almanach-link),
+  body .wedding-site-header > a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .65rem;
+    line-height: 1.4;
+    font-weight: 600;
+    color: var(--handbook-light);
+  }
+
+  :is(.religion-page, .factions-page) .site-brand::before,
+  body :is(.events-brand, .magic-brand, .almanach-link)::before,
+  body .wedding-site-header > a::before {
+    content: "";
+    width: 2rem;
+    height: 2rem;
+    flex: none;
+    background: var(--hb-icon-book) center/contain no-repeat;
+    filter: drop-shadow(0 1px 2px #160700b3);
+  }
+
+  .religion-page .site-brand > span:first-child,
+  .almanach-link > span[aria-hidden] {
+    display: none;
+  }
+
+  :is(.religion-page, .factions-page, .events-page, .magic-page, .wedding-page, [data-class-page], [data-guide]) :is(h1, h2, h3) {
+    font-family: var(--handbook-display);
+    font-weight: 700;
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+  }
+
+  :is(.religion-page, .factions-page, .events-page, .magic-page)
+  :is(.codex-cover, .events-cover, .faction-cover, .magic-cover, .spell-cover) {
+    position: relative;
+    isolation: isolate;
+    margin-block: clamp(1rem, 2.2vw, 2rem);
+    padding: clamp(1.65rem, 3.7vw, 3.4rem) clamp(1rem, 3vw, 2.6rem);
+  }
+
+  :is(.codex-cover, .events-cover, .faction-cover, .magic-cover, .spell-cover)::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: var(--hb-sheet);
+    border: 5px solid transparent;
+    border-image: var(--hb-frame);
+    box-shadow: var(--volume-relief);
+    pointer-events: none;
+  }
+
+  body :is(.magic-register-title, .register-heading, .events-register-title, .register-title) > span:first-child[aria-hidden] {
+    display: inline-block;
+    font-size: 0;
+    width: 1.7rem;
+    height: 1.7rem;
+    flex-shrink: 0;
+    background: var(--hb-icon-scroll) center/contain no-repeat;
+  }
+
+  :is(.codex-cover, .clergy-cover, .profile-cover, .pantheon-cover, .events-cover, .faction-cover, .magic-cover, .spell-cover, .catalog-hero, .hero) h1 {
+    text-shadow: 0 1px 1px #fff4cea6;
+  }
+
+  :is(.religion-page, .factions-page, .events-page, .magic-page, .wedding-page, [data-class-page], [data-guide])
+  :is(.eyebrow, .events-eyebrow, .magic-eyebrow, .wedding-eyebrow) {
+    font-family: var(--handbook-text);
+    font-weight: 600;
+    letter-spacing: .13em;
+  }
+
+  :is(.religion-page, .factions-page, .events-page, .magic-page, .wedding-page, [data-guide], [data-class-page])
+  :is(.ink-button, .events-button, .magic-button, .wedding-button, .button) {
+    max-width: 100%;
+    border: 1px solid transparent;
+    border-radius: 0;
+    background: var(--hb-button);
+    color: var(--handbook-ink);
+    box-shadow: var(--volume-relief);
+    font: 600 .93rem/1.45 var(--handbook-text);
+    text-shadow: 0 1px #fff0c480;
+    text-align: center;
+    text-decoration: none;
+    padding: .75rem clamp(2rem, 3.2vw, 2.55rem);
+    gap: .65rem;
+  }
+
+  :is(.religion-page, .factions-page, .events-page, .magic-page, .wedding-page, [data-class-page], [data-guide])
+  :is(.text-button, .events-text-button, .wedding-small-button, .wedding-workbar button,
+      .wedding-dialog-actions button, .spell-result-bar button, .spell-card-footer button,
+      .magic-search-status button, .filters button) {
+    background: var(--hb-button);
+    border: 1px solid transparent;
+    border-radius: 0;
+    color: var(--handbook-ink);
+    box-shadow: var(--volume-relief);
+    padding: .55rem 1.35rem;
+    font: 600 .8rem/1.5 var(--handbook-text);
+    text-decoration: none;
+  }
+
+  :is(.events-page, .wedding-page, .factions-page, .religion-page, .magic-page, [data-class-page], [data-guide])
+  :is(.text-button, .events-text-button, .wedding-workbar button, .wedding-dialog-actions button,
+      .spell-result-bar button, .spell-card-footer button, .magic-search-status button, .filters button):is(:hover, [aria-pressed=true]):enabled {
+    background: var(--hb-button-dark);
+    color: var(--handbook-light);
+  }
+
+  body :is(.ink-button, .events-button, .magic-button, .wedding-button) > span[aria-hidden] {
+    display: none;
+  }
+
+  :is(.ink-button, .events-button, .magic-button, .wedding-button, [data-guide] .button, [data-action="random-class"])::before {
+    content: "";
+    display: inline-block;
+    width: 1.48rem;
+    height: 1.48rem;
+    flex-shrink: 0;
+    vertical-align: middle;
+    background: var(--volume-sign) center/contain no-repeat;
+  }
+
+  :is(.religion-page, .factions-page, .events-page, .magic-page, .wedding-page, [data-class-page], [data-guide])
+  :is(.ink-button, .events-button, .magic-button, .wedding-button, .button, .wedding-small-button):hover:not(:disabled) {
+    filter: brightness(1.09);
+    box-shadow: 0 2px 6px #37180457;
+  }
+
+  body :is(.catalog-search, .events-search, .wedding-search) > span:first-child[aria-hidden] {
+    display: block;
+    font-size: 0;
+    width: 1.55rem;
+    height: 1.55rem;
+    flex-shrink: 0;
+    background: var(--hb-icon-search) center/contain no-repeat;
+  }
+
+  :is(.religion-page, .factions-page, .events-page, .magic-page, .wedding-page, [data-class-page], [data-guide])
+  :is(input:not([type=checkbox], [type=radio]), select, textarea) {
+    accent-color: var(--handbook-wine);
+    color: var(--handbook-ink);
+    font-family: var(--handbook-text);
+  }
+
+  :is(.religion-page, .factions-page, .events-page, .magic-page, .wedding-page, [data-class-page], [data-guide])
+  :is(input, textarea)::placeholder {
+    color: var(--handbook-muted);
+    opacity: .9;
+  }
+}
+
+@media screen and (max-width: 48rem) {
+  body > :is(.site-header, .magic-masthead, .events-header, .wedding-site-header) nav :is(a, button) {
+    padding: .47rem .75rem;
+    font-size: .75rem;
+  }
+
+  body > :is(.site-header, .magic-masthead, .events-header, .wedding-site-header) nav {
+    gap: .24rem;
+  }
+
+  :is(.religion-page, .factions-page, .events-page, .magic-page)
+  :is(.codex-cover, .events-cover, .faction-cover, .magic-cover, .spell-cover) {
+    padding-inline: 1.25rem;
+  }
+
+  body > :is(.events-header, .magic-masthead) nav:has(a:nth-child(4)) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: min(100%, 22rem);
+  }
+
+  .religion-page .header-inner, .factions-page .header-inner, .events-page .events-header-inner {
+    flex-direction: column;
+    padding-block: .6rem;
+    gap: .35rem;
+  }
+}

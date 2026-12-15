@@ -62,7 +62,9 @@ export function getCombatConditionIconId(condition = {}) {
   return identified || { buff: 'advantage', debuff: 'disadvantage' }[condition.statusKind] || 'condition';
 }
 
-export const getCombatConditionIconSource = condition => `${iconRoot}${getCombatConditionIconId(condition)}.webp`;
+export const getCombatConditionIconSource = condition => condition?.timedAction
+  ? condition.icon || '../Magie/assets/zauberzeichen/zeichen/duration-v1.webp'
+  : `${iconRoot}${getCombatConditionIconId(condition)}.webp`;
 export const getCombatResourceDiamond = resource => {
   const id = resourceIcons[resource?.id] || (String(resource?.id || '').startsWith('spell-slot-') ? 'mana' : '');
   return id ? `${iconRoot}${id}.webp` : '';

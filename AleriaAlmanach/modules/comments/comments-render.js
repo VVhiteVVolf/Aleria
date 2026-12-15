@@ -51,10 +51,29 @@ const COMMENT_KIND_ICONS = {
   combataction: '../IconOrdner/Buttom Icons/Kampfhandlung.PNG'
 };
 
-// Editor buttons may use a different glyph than the decorative icon rendered on the published bubble.
+// The editor uses handbook artwork independently of the published bubbles.
 const COMMENT_KIND_BUTTON_ICONS = {
-  ...COMMENT_KIND_ICONS,
-  performance: './public/assets/comment-icons/performance-button.png?v=20260803-schauspiel-button-v1'
+  speech: 'rede-v1.svg',
+  action: 'handlung-v1.svg',
+  sceneitem: 'bag-v1.webp',
+  interact: 'interagieren-v1.svg',
+  consume: 'konsumieren-v1.svg',
+  thought: 'gedanke-v1.svg',
+  whisper: 'fluestern-v1.svg',
+  shout: 'rufen-v1.svg',
+  performance: 'schauspiel-v1.svg',
+  combataction: 'szenenkampf-v1.svg',
+  foreign: 'fremdsprache-v1.svg',
+  song: 'gesang-v1.svg',
+  telepathy: 'telepathie-v1.svg',
+  animal: 'tiersprache-v1.svg',
+  spell: 'zauber-v1.svg',
+  prayer: 'gebet-v1.svg',
+  flirt: 'heart-v1.svg',
+  madness: 'wahnsinn-v1.svg',
+  secretaction: 'geheim-v1.svg',
+  foreignvoice: 'fremde-stimme-v1.svg',
+  twins: 'people-v1.webp'
 };
 
 const COMMENT_KIND_ALIASES = {
@@ -123,9 +142,9 @@ function getCommentKindIconMarkup(kind, className = 'comment-kind-icon') {
 }
 
 function getCommentKindButtonIconMarkup(kind, className = 'comment-kind-icon') {
-  const src = COMMENT_KIND_BUTTON_ICONS[normalizeCommentKind(kind)] || '';
-  return src
-    ? `<img class="${escapeHtml(className)}" src="${sanitizeImageSrc(src)}" alt="" loading="lazy" decoding="async">`
+  const file = COMMENT_KIND_BUTTON_ICONS[normalizeCommentKind(kind)];
+  return file
+    ? `<img class="${escapeHtml(className)}" src="./public/assets/archive-handbook/werkzeuge/${file}" alt="" loading="lazy" decoding="async">`
     : '';
 }
 

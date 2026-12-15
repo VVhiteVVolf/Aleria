@@ -1,0 +1,53 @@
+.effect-list {
+  display: grid;
+  gap: .75rem;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.effect-panel {
+  background: rgba(253, 247, 228, .42);
+  border: 1px solid rgba(123, 86, 39, .28);
+  padding: clamp(.65rem, 1.4vw, 1rem);
+  min-width: 0;
+}
+
+.effect-line,
+.effect-create {
+  display: flex;
+  gap: .5rem;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.effect-line {
+  padding-bottom: .45rem;
+  margin-bottom: .7rem;
+  border-bottom: 1px solid rgba(123, 86, 39, .22);
+}
+
+.effect-line strong {
+  color: #604225;
+  font-variant: small-caps;
+  letter-spacing: .04em;
+}
+
+.effect-panel .effect-rule {
+  margin: 0;
+  padding-inline-start: .7rem;
+  border-inline-start: 2px solid #aa814b;
+}
+
+.effect-create select {
+  min-width: 0;
+  max-width: 100%;
+  flex: 1 1 12rem;
+}
+
+.effect-create button {
+  flex: 1 0 auto;
+  max-width: 100%;
+}
+.dice-bar .actions button { padding:.28rem .55rem; background:#fff4db80; font-size:.82rem; }
+.dice-bar .hint { margin-bottom:0; }

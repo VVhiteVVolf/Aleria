@@ -1,0 +1,481 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--haus-branwydd--rhun-branwydd",
+  "slug": "rhun-branwydd",
+  "identity": {
+    "name": "Rhun Brânwydd",
+    "aliases": [],
+    "worldPersonId": "person--haus-branwydd--rhun-branwydd"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-branwydd",
+      "label": "Haus Brânwydd"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-branwydd",
+        "familyTitle": "Haus Brânwydd",
+        "personId": "rhun-branwydd",
+        "worldPersonId": "person--haus-branwydd--rhun-branwydd",
+        "houseId": "house-branwydd",
+        "houseName": "Haus Brânwydd",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "",
+        "fingerprint": "{\"name\":\"Rhun Brânwydd\",\"title\":\"Leitung der Marktstube\",\"birth\":\"1684\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-branwydd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-branwydd/rhun-branwydd-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"mablen-gwyllach\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gwyllach--mablen-gwyllach\",\"name\":\"Mablen Gwyllach\"},{\"personId\":\"unknown-mablen-spouse\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--unknown-mablen-spouse\",\"name\":\"Iorath Brânwydd\"}],\"partners\":[{\"personId\":\"partner-rhun-branwydd\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--partner-rhun-branwydd\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"llio-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--llio-branwydd\",\"name\":\"Llio Brânwydd\"},{\"personId\":\"madog-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--madog-branwydd\",\"name\":\"Madog Brânwydd\"},{\"personId\":\"arianell-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--arianell-branwydd\",\"name\":\"Arianell Brânwydd\"},{\"personId\":\"sioned-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--sioned-branwydd\",\"name\":\"Sioned Brânwydd\"},{\"personId\":\"garan-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--garan-branwydd\",\"name\":\"Garan Brânwydd\"},{\"personId\":\"elenid-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--elenid-branwydd\",\"name\":\"Elenid Brânwydd\"},{\"personId\":\"catrin-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--catrin-branwydd\",\"name\":\"Catrin Brânwydd\"},{\"personId\":\"dyfan-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--dyfan-branwydd\",\"name\":\"Dyfan Brânwydd\"}]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--haus-branwydd--rhun-branwydd",
+      "documentIds": [
+        "person--haus-branwydd--rhun-branwydd"
+      ],
+      "documents": [
+        {
+          "documentId": "person--haus-branwydd--rhun-branwydd",
+          "createdAt": "2026-12-15T12:00:00.000Z",
+          "updatedAt": "2026-12-15T12:00:00.000Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-branwydd",
+        "personId": "rhun-branwydd",
+        "worldPersonId": "person--haus-branwydd--rhun-branwydd",
+        "url": ""
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Barbierstube Branwydd/rhun-branwydd.json",
+    "sourceExportedAt": "2026-12-15T12:00:00.000Z",
+    "sourceUpdatedAt": "2026-12-15T12:00:00.000Z",
+    "sourceDocumentIds": [
+      "person--haus-branwydd--rhun-branwydd"
+    ],
+    "contentHash": "969b39ab7fc44502b4dbd10c2c0d9016005c2a8d48967e1adc6c243aa2af42ec"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "branwydd-barbierstube"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "name": "Rhun Brânwydd",
+        "title": "Leitung der Marktstube",
+        "fraktion": "Haus Brânwydd",
+        "role": "Leitung der Marktstube",
+        "status": "active",
+        "relevance": "",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+        "currentLocation": "Zum langen Kamm · Gwynthor-Stadt",
+        "origin": "",
+        "plotNode": "",
+        "profileLink": "",
+        "playerOwner": "",
+        "bio": "Rhun teilt die Stühle ein und entscheidet, wer heute am Fenster arbeitet.",
+        "aliases": [],
+        "archived": false,
+        "createdAt": "2026-12-15T12:00:00.000Z",
+        "updatedAt": "2026-12-15T12:00:00.000Z",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/rhun-branwydd-v1.webp",
+        "emotes": [],
+        "emotesOverride": false,
+        "imageSetSchemaVersion": 0,
+        "imageSets": [],
+        "activeImageSetId": "",
+        "imageSetsOverride": false,
+        "inventory": null,
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Rhun Brânwydd",
+          "stats": [
+            {
+              "label": "Geburtsjahr",
+              "value": "1684"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Leitung der Marktstube"
+            },
+            {
+              "label": "Ort",
+              "value": "Zum langen Kamm · Gwynthor-Stadt"
+            }
+          ],
+          "biography": {
+            "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/rhun-branwydd-v1.webp",
+            "biographyTitle": "Leitung der Marktstube",
+            "biographyText": "<p>Rhun teilt die Stühle ein und entscheidet, wer heute am Fenster arbeitet.</p>",
+            "documentsTitle": "Familie und Barbierstube",
+            "documents": [
+              {
+                "title": "Haus Brânwydd",
+                "text": "Eintrag im Stammbaum.",
+                "link": "../Stammbäume/Stammbaum.html?family=haus-branwydd&mode=view&person=rhun-branwydd"
+              },
+              {
+                "title": "Zum langen Kamm",
+                "text": "Die Barbierstube am Markt von Gwynthor.",
+                "link": "./AleriaAlmanach.html?entry=branwydd-barbierstube"
+              }
+            ]
+          }
+        },
+        "identity": {
+          "worldPersonId": "person--haus-branwydd--rhun-branwydd"
+        },
+        "genealogy": {
+          "worldPersonId": "person--haus-branwydd--rhun-branwydd",
+          "sex": "male",
+          "status": "alive",
+          "birth": "1684",
+          "death": "",
+          "houseId": "house-branwydd",
+          "houseName": "Haus Brânwydd",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "sources": [
+            {
+              "familyId": "haus-branwydd",
+              "personId": "rhun-branwydd",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-12-15T12:00:00.000Z",
+              "lastSyncedAt": "2026-12-15T12:00:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-branwydd&mode=view&person=rhun-branwydd",
+              "fingerprint": "{\"name\":\"Rhun Brânwydd\",\"title\":\"Leitung der Marktstube\",\"birth\":\"1684\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-branwydd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-branwydd/rhun-branwydd-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"mablen-gwyllach\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gwyllach--mablen-gwyllach\",\"name\":\"Mablen Gwyllach\"},{\"personId\":\"unknown-mablen-spouse\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--unknown-mablen-spouse\",\"name\":\"Iorath Brânwydd\"}],\"partners\":[{\"personId\":\"partner-rhun-branwydd\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--partner-rhun-branwydd\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"llio-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--llio-branwydd\",\"name\":\"Llio Brânwydd\"},{\"personId\":\"madog-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--madog-branwydd\",\"name\":\"Madog Brânwydd\"},{\"personId\":\"arianell-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--arianell-branwydd\",\"name\":\"Arianell Brânwydd\"},{\"personId\":\"sioned-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--sioned-branwydd\",\"name\":\"Sioned Brânwydd\"},{\"personId\":\"garan-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--garan-branwydd\",\"name\":\"Garan Brânwydd\"},{\"personId\":\"elenid-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--elenid-branwydd\",\"name\":\"Elenid Brânwydd\"},{\"personId\":\"catrin-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--catrin-branwydd\",\"name\":\"Catrin Brânwydd\"},{\"personId\":\"dyfan-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--dyfan-branwydd\",\"name\":\"Dyfan Brânwydd\"}]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "mablen-gwyllach",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-gwyllach--mablen-gwyllach",
+                "name": "Mablen Gwyllach"
+              },
+              {
+                "personId": "unknown-mablen-spouse",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--family-tree--unknown-mablen-spouse",
+                "name": "Iorath Brânwydd"
+              }
+            ],
+            "partners": [
+              {
+                "personId": "partner-rhun-branwydd",
+                "type": "marriage",
+                "status": "active",
+                "certainty": "confirmed",
+                "worldPersonId": "person--family-tree--partner-rhun-branwydd",
+                "name": "Unbekannte Ehefrau"
+              }
+            ],
+            "children": [
+              {
+                "personId": "llio-branwydd",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-branwydd--llio-branwydd",
+                "name": "Llio Brânwydd"
+              },
+              {
+                "personId": "madog-branwydd",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-branwydd--madog-branwydd",
+                "name": "Madog Brânwydd"
+              },
+              {
+                "personId": "arianell-branwydd",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-branwydd--arianell-branwydd",
+                "name": "Arianell Brânwydd"
+              },
+              {
+                "personId": "sioned-branwydd",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-branwydd--sioned-branwydd",
+                "name": "Sioned Brânwydd"
+              },
+              {
+                "personId": "garan-branwydd",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-branwydd--garan-branwydd",
+                "name": "Garan Brânwydd"
+              },
+              {
+                "personId": "elenid-branwydd",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-branwydd--elenid-branwydd",
+                "name": "Elenid Brânwydd"
+              },
+              {
+                "personId": "catrin-branwydd",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-branwydd--catrin-branwydd",
+                "name": "Catrin Brânwydd"
+              },
+              {
+                "personId": "dyfan-branwydd",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-branwydd--dyfan-branwydd",
+                "name": "Dyfan Brânwydd"
+              }
+            ]
+          }
+        },
+        "id": "person--haus-branwydd--rhun-branwydd",
+        "age": 56
+      }
+    ]
+  },
+  "character": {
+    "name": "Rhun Brânwydd",
+    "title": "Leitung der Marktstube",
+    "fraktion": "Haus Brânwydd",
+    "role": "Leitung der Marktstube",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Zum langen Kamm · Gwynthor-Stadt",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "Rhun teilt die Stühle ein und entscheidet, wer heute am Fenster arbeitet.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-15T12:00:00.000Z",
+    "updatedAt": "2026-12-15T12:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/rhun-branwydd-v1.webp",
+    "emotes": [],
+    "emotesOverride": false,
+    "imageSetSchemaVersion": 0,
+    "imageSets": [],
+    "activeImageSetId": "",
+    "imageSetsOverride": false,
+    "inventory": null,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Rhun Brânwydd",
+      "stats": [
+        {
+          "label": "Geburtsjahr",
+          "value": "1684"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Leitung der Marktstube"
+        },
+        {
+          "label": "Ort",
+          "value": "Zum langen Kamm · Gwynthor-Stadt"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/rhun-branwydd-v1.webp",
+        "biographyTitle": "Leitung der Marktstube",
+        "biographyText": "<p>Rhun teilt die Stühle ein und entscheidet, wer heute am Fenster arbeitet.</p>",
+        "documentsTitle": "Familie und Barbierstube",
+        "documents": [
+          {
+            "title": "Haus Brânwydd",
+            "text": "Eintrag im Stammbaum.",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-branwydd&mode=view&person=rhun-branwydd"
+          },
+          {
+            "title": "Zum langen Kamm",
+            "text": "Die Barbierstube am Markt von Gwynthor.",
+            "link": "./AleriaAlmanach.html?entry=branwydd-barbierstube"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--haus-branwydd--rhun-branwydd"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-branwydd--rhun-branwydd",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1684",
+      "death": "",
+      "houseId": "house-branwydd",
+      "houseName": "Haus Brânwydd",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-branwydd",
+          "personId": "rhun-branwydd",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-15T12:00:00.000Z",
+          "lastSyncedAt": "2026-12-15T12:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-branwydd&mode=view&person=rhun-branwydd",
+          "fingerprint": "{\"name\":\"Rhun Brânwydd\",\"title\":\"Leitung der Marktstube\",\"birth\":\"1684\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-branwydd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-branwydd/rhun-branwydd-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"mablen-gwyllach\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gwyllach--mablen-gwyllach\",\"name\":\"Mablen Gwyllach\"},{\"personId\":\"unknown-mablen-spouse\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--unknown-mablen-spouse\",\"name\":\"Iorath Brânwydd\"}],\"partners\":[{\"personId\":\"partner-rhun-branwydd\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--partner-rhun-branwydd\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"llio-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--llio-branwydd\",\"name\":\"Llio Brânwydd\"},{\"personId\":\"madog-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--madog-branwydd\",\"name\":\"Madog Brânwydd\"},{\"personId\":\"arianell-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--arianell-branwydd\",\"name\":\"Arianell Brânwydd\"},{\"personId\":\"sioned-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--sioned-branwydd\",\"name\":\"Sioned Brânwydd\"},{\"personId\":\"garan-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--garan-branwydd\",\"name\":\"Garan Brânwydd\"},{\"personId\":\"elenid-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--elenid-branwydd\",\"name\":\"Elenid Brânwydd\"},{\"personId\":\"catrin-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--catrin-branwydd\",\"name\":\"Catrin Brânwydd\"},{\"personId\":\"dyfan-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--dyfan-branwydd\",\"name\":\"Dyfan Brânwydd\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "mablen-gwyllach",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-gwyllach--mablen-gwyllach",
+            "name": "Mablen Gwyllach"
+          },
+          {
+            "personId": "unknown-mablen-spouse",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--unknown-mablen-spouse",
+            "name": "Iorath Brânwydd"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-rhun-branwydd",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--partner-rhun-branwydd",
+            "name": "Unbekannte Ehefrau"
+          }
+        ],
+        "children": [
+          {
+            "personId": "llio-branwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-branwydd--llio-branwydd",
+            "name": "Llio Brânwydd"
+          },
+          {
+            "personId": "madog-branwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-branwydd--madog-branwydd",
+            "name": "Madog Brânwydd"
+          },
+          {
+            "personId": "arianell-branwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-branwydd--arianell-branwydd",
+            "name": "Arianell Brânwydd"
+          },
+          {
+            "personId": "sioned-branwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-branwydd--sioned-branwydd",
+            "name": "Sioned Brânwydd"
+          },
+          {
+            "personId": "garan-branwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-branwydd--garan-branwydd",
+            "name": "Garan Brânwydd"
+          },
+          {
+            "personId": "elenid-branwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-branwydd--elenid-branwydd",
+            "name": "Elenid Brânwydd"
+          },
+          {
+            "personId": "catrin-branwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-branwydd--catrin-branwydd",
+            "name": "Catrin Brânwydd"
+          },
+          {
+            "personId": "dyfan-branwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-branwydd--dyfan-branwydd",
+            "name": "Dyfan Brânwydd"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-branwydd--rhun-branwydd",
+    "age": 56
+  }
+}

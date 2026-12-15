@@ -1,10 +1,9 @@
 import { getWeaponReferenceArchiveEntryForKind } from './character-archive-weapon-reference-projection.js';
 import { getCharacterArchiveViewId, groupCharacterArchiveViewFamilies } from './character-archive-view-projection.js';
-import { createCharacterArchiveIndex, queryCharacterArchive } from './character-archive-query.js?v=20260928-equipment-art-v4';
+import { createCharacterArchiveIndex, queryCharacterArchive, resolveArchiveCatalogLink } from './character-archive-query.js?v=20261215-magie-v1';
 import { renderArchiveShell, renderKindNavigation, renderStats, renderEntryDescription, renderEntryMeta, renderEntryReferenceLinks } from './character-archive-view.js?v=20260928-equipment-art-v4';
-import { openCombatEntryEditor } from '../combat/ui/combat-entry-editor.js?v=20260928-equipment-art-v4';
-import { getSpellCatalogEntry, getSpellCatalogPageHref } from '../spell-catalog/spell-catalog.js';
-import { getSpellCatalogSchool } from '../spell-catalog/spell-catalog-schools.js';
+import { openCombatEntryEditor } from '../combat/ui/combat-entry-editor.js?v=20261215-handbuch-v2';
+import { getSpellCatalogPageHref } from '../spell-catalog/spell-catalog.js';
 import { getCharacterArchiveEntryIconPresentation } from './character-archive-icons.js?v=20260928-equipment-art-v4';
 import { getCharacterArchiveWeaponGroups } from './character-archive-weapon-groups.js?v=20260928-equipment-art-v4';
 import { getCharacterArchiveClassGroups, getCharacterArchiveHorseGroups } from './character-archive-classification.js?v=20260928-equipment-art-v4';
@@ -41,6 +40,7 @@ const state = {
   open: false,
   loading: false,
   search: '',
+  catalogEditions: null,
   kind: 'all',
   source: 'all',
   sort: 'name',
@@ -87,13 +87,6 @@ function getLiveRecords() {
 function refreshLiveEntries() {
   const { characters, creatures } = getLiveRecords();
   setCharacterArchiveLiveRecords(characters, creatures);
-}
-
-function getVisibleEntries() {
-  const entries = queryCharacterArchive(state.entryIndex, state);
-  const catalogEntry = getSpellCatalogEntry(state.search);
-  return catalogEntry ? entries.filter(entry => entry.data?.catalogReference?.id === catalogEntry.id
-    && entry.data.catalogReference.revision === catalogEntry.revision) : entries;
 }
 
 function renderSourceBadges(entry) {
@@ -207,7 +200,7 @@ function renderArchiveResults({ preserveGroups = true } = {}) {
   const root = archiveElement('results');
   if (!root) return;
   const groups = new Map(preserveGroups ? [...root.querySelectorAll('[data-archive-group]')].map(node => [node.dataset.archiveGroup, node.open]) : []);
-  const visible = getVisibleEntries();
+  const visible = queryCharacterArchive(state.entryIndex, state);
   const selectedKind = state.picker?.kind || state.kind;
   archiveElement('category-title').textContent = selectedKind === 'all' ? 'Gesamtarchiv' : getCharacterArchiveKind(selectedKind).label;
   const familyCount = groupCharacterArchiveViewFamilies(visible).length;
@@ -215,7 +208,9 @@ function renderArchiveResults({ preserveGroups = true } = {}) {
     : `${familyCount} ${familyCount === 1 ? 'Vorlage' : 'Vorlagen'}${visible.length > familyCount ? ` · ${visible.length} Fassungen` : ''}`;
   root.setAttribute('aria-busy', String(state.loading));
   const filtered = state.search || state.source !== 'all';
-  archiveElement('filter-summary').textContent = filtered ? 'Suche und Quellenfilter sind aktiv.' : 'Vorlagen entdecken und eigene Fassungen anlegen.';
+  archiveElement('filter-summary').textContent = state.catalogEditions
+    ? `Zauberverzeichnis · ${state.search}`
+    : filtered ? 'Suche und Quellenfilter sind aktiv.' : 'Vorlagen entdecken und eigene Fassungen anlegen.';
   document.querySelector('#character-archive-overlay [data-character-archive-action="reset-filters"]').hidden = !filtered;
   const empty = state.loadError ? `<strong>Archiv konnte nicht vollständig geladen werden</strong><span>${escapeHtml(state.loadError)}</span><button type="button" data-character-archive-action="retry-load">Erneut laden</button>`
     : state.loading ? '<strong>Archiv wird geladen …</strong><span>Vorlagen und Bögen werden zusammengeführt.</span>'
@@ -403,6 +398,7 @@ async function openArchive(options = {}) {
   state.kind = state.picker?.kind || options.kind || 'all';
   state.source = 'all';
   state.search = options.search || '';
+  state.catalogEditions = options.catalogEditions || null;
   state.visibleLimit = 48;
   state.loadError = '';
   state.loading = true;
@@ -447,6 +443,7 @@ function handleClick(event) {
   else if (action === 'close') closeArchive();
   else if (action === 'set-kind') {
     state.kind = trigger.dataset.kind || 'all';
+    if (state.kind !== 'spell') state.catalogEditions = null;
     state.visibleLimit = 48;
     ensureOverlay().querySelectorAll('[data-character-archive-action="set-kind"]').forEach(button => {
       button.classList.toggle('active', button.dataset.kind === state.kind);
@@ -466,13 +463,14 @@ function handleClick(event) {
   }
   else if (action === 'reset-filters') {
     state.search = ''; state.source = 'all'; state.visibleLimit = 48;
+    state.catalogEditions = null;
     const search = ensureOverlay().querySelector('[data-character-archive-field="search"]');
     search.value = '';
     ensureOverlay().querySelector('[data-character-archive-field="source"]').value = 'all';
     renderArchiveResults({ preserveGroups: false });
     search.focus({ preventScroll: true });
   }
-  else if (action === 'retry-load') openArchive({ kind: state.kind, picker: state.picker, search: state.search });
+  else if (action === 'retry-load') openArchive({ kind: state.kind, picker: state.picker, search: state.search, catalogEditions: state.catalogEditions });
   else if (action === 'new-entry') openEntryEditor();
   else if (action === 'edit-entry') openEntryEditor(findEntry(trigger.dataset.entryId));
   else if (action === 'open-register-item') {
@@ -506,6 +504,7 @@ function handleInput(event) {
   if (!event.target?.closest?.('#character-archive-overlay')) return;
   if (event.target.dataset.characterArchiveField === 'search') {
     state.search = event.target.value || '';
+    state.catalogEditions = null;
     state.visibleLimit = 48;
     renderArchiveResults({ preserveGroups: false });
   }
@@ -522,8 +521,12 @@ function handleChange(event) {
   if (!event.target?.closest?.('#character-archive-overlay')) return;
   const field = event.target.dataset.characterArchiveField;
   if (field === 'source') state.source = event.target.value || 'all';
-  if (field === 'sort') state.sort = event.target.value || 'name';
-  if (field) { state.visibleLimit = 48; renderArchiveResults({ preserveGroups: false }); }
+  else if (field === 'sort') state.sort = event.target.value || 'name';
+  // Search results already update on input. Replacing them again on blur
+  // would remove the pressed picker's button before its click event.
+  else return;
+  state.visibleLimit = 48;
+  renderArchiveResults({ preserveGroups: false });
 }
 
 function handleIconSelected(event) {
@@ -580,9 +583,9 @@ globalThis.AleriaCharacterArchive = Object.freeze({
   refresh: handleRecordsChanged
 });
 
-const requestedCatalogSpell = new URLSearchParams(globalThis.location?.search || '').get('zauberkatalog');
-if (requestedCatalogSpell === 'elementarismus' || getSpellCatalogSchool(requestedCatalogSpell) || getSpellCatalogEntry(requestedCatalogSpell)) {
-  const openRequestedCatalog = () => openArchive({ kind: 'spell', search: requestedCatalogSpell === 'elementarismus' ? 'elemente' : requestedCatalogSpell });
+const catalogLink = resolveArchiveCatalogLink(new URLSearchParams(globalThis.location?.search || '').get('zauberkatalog'));
+if (catalogLink) {
+  const openRequestedCatalog = () => openArchive(catalogLink);
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', openRequestedCatalog, { once: true });
   else queueMicrotask(openRequestedCatalog);
 }

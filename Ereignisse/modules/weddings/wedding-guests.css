@@ -1,16 +1,16 @@
-.wedding-guest-tools { padding:22px 26px; background:#fffaf0; border:1px solid var(--w-line); display:flex; justify-content:space-between; flex-wrap:wrap; gap:18px 30px; align-items:center; }
+.wedding-guest-tools { padding:22px 26px; background:var(--hb-sheet); border:5px solid transparent; border-image:var(--hb-frame); border-image-width:17px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:18px 30px; align-items:center; }
 .wedding-search { display:flex; gap:13px; align-items:center; border-bottom:1px solid var(--w-line); flex:1 1 280px; }
 .wedding-search > span:first-child { color:var(--w-gold); font-size:30px; }
 .wedding-search input { min-width:0; width:100%; border:0; background:none; padding:8px 0 12px; font-size:14px; }
 .wedding-guest-tools > div { display:flex; flex-wrap:wrap; gap:18px; }
 .wedding-guest-tools > div label { font-size:10px; color:var(--w-muted); }
-.wedding-guest-tools select { margin-left:8px; padding:10px; border:1px solid var(--w-line); background:var(--w-cream); font-size:12px; max-width:100%; }
+.wedding-guest-tools select { margin-left:8px; padding:10px; border:1px solid var(--w-line); background:var(--hb-sheet); font-size:12px; max-width:100%; }
 .wedding-result-count { font:10px/1.6 system-ui,sans-serif; color:var(--w-muted); padding:16px 0 8px; }
 .wedding-guest-group { margin-top:28px; }
 .wedding-guest-group > h3 { display:flex; align-items:center; justify-content:space-between; gap:20px; font-size:29px; color:var(--w-wine); padding:20px 0; border-top:1px solid var(--w-line); }
 .wedding-guest-group > h3 small { font:10px/1.5 system-ui,sans-serif; color:var(--w-muted); letter-spacing:.08em; white-space:nowrap; }
 .wedding-guest-cards { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px; }
-.wedding-guest-card { display:flex; flex-direction:column; min-width:0; padding:26px; background:var(--w-cream); border:1px solid var(--w-line); border-top:3px solid #a99565; box-shadow:0 6px 18px #54390c07; }
+.wedding-guest-card { display:flex; flex-direction:column; min-width:0; padding:26px; background:var(--hb-sheet); border:1px solid var(--w-line); border-top:3px solid #a99565; box-shadow:0 6px 18px #54390c07; }
 .wedding-guest-group[data-guest-group=house-one] .wedding-guest-card { border-top-color:#813e34; }
 .wedding-guest-group[data-guest-group=house-two] .wedding-guest-card { border-top-color:#527461; }
 .wedding-guest-card > header { display:flex; justify-content:space-between; align-items:center; gap:15px; margin-bottom:18px; }

@@ -288,16 +288,20 @@ function coerceCommentSegmentsForMode(edit = false) {
 
 const COMMENT_SEGMENT_COMPACT_LABELS = Object.freeze({
   whisper: 'Flüstern',
+  secretaction: 'Geheim\u00ADaktion',
   combataction: 'Kampf\u00ADbeschreibung'
 });
 
 function buildCommentSegmentKindButton(kind, { action, segmentId = '', active = false, add = false, disabled = false } = {}) {
-  const segmentAttr = segmentId ? ` data-segment-id="${segmentId}"` : '';
   const label = COMMENT_SEGMENT_COMPACT_LABELS[kind] || getCommentKindLabel(kind);
+  const spokenLabel = escapeHtml(label.replace('\u00AD', ''));
+  const actionAttrs = add
+    ? ` aria-label="${spokenLabel} hinzufügen"`
+    : ` data-segment-id="${segmentId}" aria-label="${spokenLabel}" aria-pressed="${active}"`;
   return `
-    <button type="button" class="${add ? 'comment-segment-add' : 'comment-segment-type'}${active ? ' active' : ''}" data-action="${action}"${segmentAttr} data-kind="${kind}" title="${escapeHtml(getCommentKindLabel(kind))}"${disabled ? ' disabled aria-disabled="true"' : ''}>
+    <button type="button" class="${add ? 'comment-segment-add' : 'comment-segment-type'}${active ? ' active' : ''}" data-action="${action}"${actionAttrs} data-kind="${kind}" title="${escapeHtml(getCommentKindLabel(kind))}"${disabled ? ' disabled aria-disabled="true"' : ''}>
       ${getCommentKindButtonIconMarkup(kind, 'comment-segment-type-icon')}
-      <span>${add ? '+ ' : ''}${escapeHtml(label)}</span>
+      <span>${add ? '<span class="comment-segment-plus">+ </span>' : ''}${escapeHtml(label)}</span>
     </button>`;
 }
 
@@ -323,6 +327,19 @@ function getSegmentTypeButtons(segment, edit = false) {
     active: challengeDisguised ? kind === 'speech' : segment.kind === kind,
     disabled: challengeDisguised || !isCommentSegmentKindAllowedForMechanicMode(segment, kind, edit)
   })).join('');
+}
+
+function buildCommentSegmentHeader(segment, index, { edit = false, canRemove }) {
+  const twins = segment.kind === 'twins';
+  const label = `Abschnitt ${index + 1}`;
+  const remove = edit ? 'remove-edit-comment-segment' : 'remove-comment-segment';
+  return `
+    <div class="comment-segment-head${canRemove ? ' has-remove' : ''}">
+      <div class="comment-segment-title">${label}${twins ? ' · Zwillingsdialog' : ''}</div>
+      ${getCommentSegmentDurationControl(segment, edit)}
+      ${twins ? '' : `<div class="comment-segment-types">${getSegmentTypeButtons(segment, edit)}</div>`}
+      ${canRemove ? `<button type="button" class="comment-segment-remove" data-action="${remove}" data-segment-id="${escapeHtml(segment.id)}" aria-label="${label} entfernen" title="Abschnitt entfernen"></button>` : ''}
+    </div>`;
 }
 
 function getCommentSegmentActor(segment, edit = false) {
@@ -474,8 +491,8 @@ function getSegmentSideControl(segment, edit = false) {
   return `
     <div class="comment-segment-side" aria-label="Sprechseite">
       <span>Seite</span>
-      <button type="button" class="${side === 'left' ? 'active' : ''}" data-action="${action}" data-segment-id="${segmentId}" data-side="left">Links</button>
-      <button type="button" class="${side === 'right' ? 'active' : ''}" data-action="${action}" data-segment-id="${segmentId}" data-side="right">Rechts</button>
+      <button type="button" class="${side === 'left' ? 'active' : ''}" data-action="${action}" data-segment-id="${segmentId}" data-side="left" aria-pressed="${side === 'left'}">Links</button>
+      <button type="button" class="${side === 'right' ? 'active' : ''}" data-action="${action}" data-segment-id="${segmentId}" data-side="right" aria-pressed="${side === 'right'}">Rechts</button>
     </div>`;
 }
 

@@ -1,10 +1,30 @@
-import { cardRectangle, cardStepForAxis, FAMILY_CHART_CARD_GAP, rectanglesOverlap, shiftNodeAlongCrossAxis } from './family-chart-collision-geometry.js';
+import { cardRectangle, cardStepForAxis, FAMILY_CHART_CARD_GAP, rectanglesOverlap, shiftedCollisionCount, shiftNodeAlongCrossAxis } from './family-chart-collision-geometry.js';
 
 const idOf = node => node.data?.id;
 const kindOf = node => node.data?.data?.nodeKind;
 const parentsOf = node => node.data?.rels?.parents || [];
 const childrenOf = node => node.data?.rels?.children || [];
 const hasOnlyChild = (node, id) => childrenOf(node).length === 1 && childrenOf(node)[0] === id;
+
+/** After the founding pair moves, keep a directly attached origin crest above its one founder. */
+export function alignFamilyChartFounderOriginHouse({ tree, family, orientation = 'vertical' }) {
+  const origin = family?.lineage?.originHouse;
+  if (!origin?.enabled || origin.timeGap?.enabled || origin.childIds?.length !== 1) return;
+  const [childId] = origin.childIds;
+  const pair = family.partnerships?.find(entry => entry.id === family.lineage.founderPartnershipId);
+  if (pair?.participantIds?.length !== 2 || !pair.participantIds.includes(childId)) return;
+
+  const nodes = (tree?.data || []).filter(node => Number.isFinite(node.x) && Number.isFinite(node.y));
+  const crest = nodes.find(node => kindOf(node) === 'house-origin' && hasOnlyChild(node, childId));
+  if (!crest) return;
+  const children = nodes.filter(node => idOf(node) === childId && parentsOf(node).includes(idOf(crest)));
+  if (children.length !== 1) return;
+
+  const axis = orientation === 'horizontal' ? 'y' : 'x';
+  const delta = children[0][axis] - crest[axis];
+  if (!delta || shiftedCollisionCount([crest], nodes.filter(node => node !== crest), axis, delta)) return;
+  shiftNodeAlongCrossAxis(crest, axis, delta);
+}
 
 /** Align a self-contained founding block over its first documented branches. */
 export function alignFamilyChartSerialOrigin({ tree, family, orientation = 'vertical' }) {

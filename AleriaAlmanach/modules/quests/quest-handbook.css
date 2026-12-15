@@ -1,0 +1,118 @@
+@layer quest {
+  /* Illustration, type and navigation belong to the book, never to the quest data. */
+  .quest-breadcrumb, .quest-breadcrumb a, .quest-footer, .quest-footer summary { color: var(--handbook-muted); }
+  .quest-main { border: 4px solid transparent; border-image: var(--hb-frame); }
+  .quest-panorama { padding: 0; border: 0; }
+  .quest-panorama::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    border: 4px solid transparent;
+    border-image: var(--hb-frame);
+    border-image-width: clamp(24px, 5vw, 56px);
+  }
+  .quest-panorama figcaption { bottom: 1.1rem; }
+  .quest-rail { border-right: 3px double var(--handbook-rim); overflow-y: auto; scrollbar-width: thin; }
+  .quest-rail-entry {
+    color: var(--handbook-light);
+    background: transparent;
+    padding-block: 8px;
+    border: 1px solid transparent;
+    flex-shrink: 0;
+  }
+  .quest-rail-entry:hover { background: #fff2cc16; border-color: var(--handbook-rim); }
+  .quest-rail-entry.is-current { background: var(--hb-sheet); color: var(--handbook-ink); border-color: var(--handbook-brass); }
+  .quest-rail-entry small { font-size: 11px; line-height: 1.16; margin: 0 auto; }
+  .quest-rail-return { padding: .7rem; color: var(--handbook-light); }
+  .quest-body :is(h1,h2,h3), .quest-brand { font-family: var(--handbook-display); font-weight: 700; }
+  .quest-title-flourish, .quest-pinned-invitation > span, .quest-letter-seal,
+  .quest-empty > span[aria-hidden] {
+    display: block;
+    height: 2rem;
+    min-width: 2rem;
+    background: var(--hb-icon-leaf) center / contain no-repeat;
+  }
+  .quest-title-flourish { background-image: var(--hb-icon-quill); }
+  .quest-empty > span[aria-hidden] { background-image: var(--hb-icon-compass); }
+  .quest-letter-seal { background-image: var(--hb-icon-crown); }
+  .quest-dialog {
+    border: 5px solid transparent;
+    border-image: var(--hb-frame);
+    border-image-width: 32px;
+    border-radius: 0;
+  }
+  .quest-body .quest-close {
+    flex: none;
+    width: 40px;
+    height: 40px;
+    border: 0;
+    border-radius: 0;
+    background: var(--hb-icon-close) center / 46% auto no-repeat, var(--hb-key);
+  }
+  .quest-toolbar { flex-wrap: wrap; align-items: center; padding-bottom: .85rem; }
+  .quest-tabs { flex-wrap: wrap; gap: .38rem; }
+  .quest-tabs button, .quest-body :is(.quest-more, .quest-footer button,
+    .quest-actions > button:not(.quest-primary), .quest-form-actions > button:not(.quest-primary),
+    .quest-allocation-tools button, .quest-reward-tools button, .quest-reward-row > button) {
+    justify-content: center;
+    min-height: 42px;
+    max-width: 100%;
+    padding: .55rem 1.35rem;
+    border: 1px solid transparent;
+    border-radius: 0;
+    background: var(--hb-button);
+    font: 600 .85rem/1.3 var(--handbook-text);
+    color: var(--handbook-ink);
+    text-decoration: none;
+    white-space: normal;
+  }
+  .quest-tabs button { background: #fff8e960; color: var(--handbook-ink); border-color: #95764960; padding-inline: .85rem; }
+  .quest-tabs button:hover { background: #fff6df; }
+  .quest-tabs button[aria-pressed=true] { background: #f2dfbe; box-shadow: inset 0 -2px #815730; }
+  .quest-body .quest-primary {
+    border: 1px solid transparent;
+    background: var(--hb-button-dark);
+    color: var(--handbook-light);
+    box-shadow: none;
+    min-height: 46px;
+    padding: .75rem 1.65rem;
+    font: 600 .95rem/1.25 var(--handbook-text);
+    border-radius: 0;
+  }
+  .quest-body button:enabled:hover, .quest-rail-entry:hover { filter: brightness(1.09); }
+  .quest-body :is(button,a,summary,input,select,textarea):focus-visible {
+    outline: 3px solid #aa742e;
+    outline-offset: 2px;
+  }
+  .quest-card { border: 4px solid transparent; border-image: var(--hb-frame); }
+  .quest-search input { padding: .7rem 1rem .7rem 2.4rem; border: 1px solid var(--handbook-page-rule); background: var(--hb-icon-search) .6rem center / 1.2rem no-repeat, var(--hb-sheet); }
+  .quest-sort select { background: var(--hb-sheet); }
+  /* Inline links in titles and indices retain wrapping at narrow widths. */
+  .quest-body :is(.quest-event-location, .quest-rail-return, .quest-pinned-invitation button, .quest-card h3 button)::before,
+  .quest-body :is(a[target="_blank"], .quest-context button, .quest-source-panel button, .quest-card-footer button)::after {
+    content: "";
+    display: inline-block;
+    width: 1.15em;
+    height: 1.15em;
+    margin-inline: .25em;
+    background: var(--hb-icon-arrow) center / contain no-repeat;
+    vertical-align: text-bottom;
+  }
+  .quest-body .quest-rail-return::before { background-image: var(--hb-icon-back); }
+  .quest-body .quest-event-location::before { background-image: var(--hb-icon-map); }
+  .quest-body :is(.quest-pinned-invitation button,.quest-card h3 button)::before { background-image: var(--hb-icon-scroll); }
+  .quest-body a[target="_blank"]::after { transform: rotate(-45deg); }
+  @media (max-width: 720px) {
+    .quest-rail-entry small { font-size: 10px; letter-spacing: 0; }
+    .quest-breadcrumb { flex-wrap: wrap; gap: .3rem; padding: 16px 3px 11px; }
+    .quest-rail-return { padding-inline: 1px; }
+    .quest-tabs { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); width: 100%; }
+    .quest-tabs button { font-size: .73rem; padding: 7px 12px; gap: .2rem; }
+    .quest-tabs img { flex: none; width: 17px; height: 17px; }
+    .quest-dialog-head { padding: 14px; gap: 8px; }
+    .quest-pinned-invitation > span { display: none; }
+    .quest-panorama figcaption { position: static; color: var(--handbook-ink); padding: 8px 24px; background: var(--hb-sheet); }
+    .quest-body .quest-primary { font-size: .82rem; padding-inline: 1.25rem; }
+  }
+}

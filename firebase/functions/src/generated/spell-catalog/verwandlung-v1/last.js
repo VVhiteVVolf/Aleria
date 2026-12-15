@@ -1,0 +1,180 @@
+export const spells = [
+  {
+    "section": "last",
+    "sourceId": "VW01",
+    "slug": "flaum-im-ranzen",
+    "name": "Flaum im Ranzen",
+    "level": 0,
+    "actions": "B",
+    "role": "Reise",
+    "summary": "Einen Ranzen ruhig am Seil führen und um bis zu 2 kg erleichtern",
+    "range": "Berührung · ein Gepäckstück",
+    "duration": "Zehn Minuten.",
+    "effect": "Am Riemen wiegt der Ranzen bis zu 2 kg weniger. Solange er frei hängt, pendelt er selbst bei Wind nicht. So lässt sich ein Bündel mit Glasflaschen an der Felswand zu einem Gefährten hinablassen, der auf einem schmalen Vorsprung wartet.",
+    "limits": "Der Ranzen steigt nie von selbst. Zieht das Seil ihn gegen die Wand, kann der Inhalt zu Bruch gehen. Öffnen oder Abstellen beendet den Zauber.",
+    "requirements": "Ein geschlossenes Gepäckstück am Riemen oder Seil.",
+    "manualResolution": "Ziehe höchstens das Gewicht des gepackten Ranzens ab. Die Wirkung bleibt auch dann bestehen, wenn jemand anderes das Seil übernimmt.",
+    "forms": [
+      {
+        "level": 2,
+        "actions": "A+R",
+        "summary": "Bis zu 8 kg weniger Last und kein Pendeln am Seil",
+        "changes": "Die Entlastung steigt auf 8 kg",
+        "effect": "Am Riemen wiegt der Ranzen bis zu 8 kg weniger. Solange er frei hängt, pendelt er selbst bei Wind nicht. So lässt sich ein Bündel mit Glasflaschen an der Felswand zu einem Gefährten hinablassen, der auf einem schmalen Vorsprung wartet."
+      }
+    ]
+  },
+  {
+    "section": "last",
+    "sourceId": "VW02",
+    "slug": "federsturz",
+    "name": "Federsturz",
+    "level": 1,
+    "actions": "R",
+    "role": "Rettung",
+    "summary": "6 m Fallhöhe abfangen",
+    "range": "9 m · ein sichtbarer Fallender",
+    "duration": "Bis zur nächsten Landung in diesem Beitrag.",
+    "effect": "Die Kleider füllen sich wie Segel. Bei der Landung zählen die ersten 6 m des Falls nicht.",
+    "limits": "Kein Lenken und kein Schutz vor Hindernissen auf dem Weg.",
+    "requirements": "Freie Sicht auf ein williges Ziel einschließlich der eigenen Person.",
+    "manualResolution": "Nur den Höhenrest für die Landung werten.",
+    "trigger": "Nach Beginn des Falls und vor der Landung.",
+    "forms": [
+      {
+        "level": 4,
+        "actions": "R+B",
+        "summary": "15 m Fallhöhe abfangen",
+        "changes": "Die ersten 15 m der Fallhöhe bleiben außer Ansatz",
+        "effect": "Die Kleider füllen sich wie Segel. Bei der Landung zählen die ersten 15 m des Falls nicht."
+      }
+    ]
+  },
+  {
+    "section": "last",
+    "sourceId": "VW03",
+    "slug": "ankertritt",
+    "name": "Ankertritt",
+    "level": 2,
+    "actions": "R+B",
+    "role": "Stand",
+    "summary": "3 m Verdrängung abfangen",
+    "range": "6 m · eine willige Person",
+    "duration": "Genau ein Stoß.",
+    "effect": "Die Fersen haben für einen Schlag das Gewicht einer Glocke. Erzwungene Bewegung am Boden sinkt um bis zu 3 m.",
+    "limits": "Kein Halt auf brechendem Grund. Andere Trefferfolgen bleiben.",
+    "requirements": "Beide Füße auf tragendem Boden.",
+    "manualResolution": "Reststrecke in ursprünglicher Richtung ausführen.",
+    "trigger": "Wenn ein Stoß das Ziel zu verschieben droht, vor der Bewegung.",
+    "forms": []
+  },
+  {
+    "section": "last",
+    "sourceId": "VW04",
+    "slug": "wandel-ueber-wasser",
+    "name": "Wandel über Wasser",
+    "level": 3,
+    "actions": "A+R",
+    "role": "Reise",
+    "summary": "Über ruhendes Wasser schreiten",
+    "range": "Berührung · eine willige Person",
+    "duration": "Fünf Minuten.",
+    "effect": "Unter jedem Fuß wölbt sich die Oberfläche einer ruhigen Wasserfläche. Das Ziel kann sie im Schritt überqueren.",
+    "limits": "Eine brechende Welle oder ein Sprint lässt es einsinken und beendet die Wirkung.",
+    "requirements": "Ufer oder flaches Wasser, freie Füße.",
+    "manualResolution": "Die Strecke bei gewöhnlichem Schritttempo berechnen. Bricht die Wirkung auf halbem Weg ab, liegt das Ziel dort im Wasser.",
+    "concentration": true,
+    "forms": [
+      {
+        "level": 5,
+        "actions": "A+R+B",
+        "summary": "Viertelstündiger Wassergang",
+        "changes": "Die Dauer steigt auf fünfzehn Minuten",
+        "duration": "Fünfzehn Minuten.",
+        "effect": "Auch eine breite, ruhige Wasserfläche trägt das Ziel nun eine Viertelstunde lang im Schritttempo."
+      }
+    ]
+  },
+  {
+    "section": "last",
+    "sourceId": "VW05",
+    "slug": "sprung-der-sieben-stufen",
+    "name": "Sprung der sieben Stufen",
+    "level": 2,
+    "actions": "A+B",
+    "role": "Bewegung",
+    "summary": "3 m weiter springen",
+    "range": "Selbst",
+    "duration": "Bis zum Ende des nächsten eigenen Beitrags.",
+    "effect": "Wie eine gespannte Feder geben die Sohlen beim Absprung nach. Ein waagerechter Sprung reicht bis zu 3 m weiter.",
+    "limits": "Die Strecke zählt zur Bewegung. Sprunghöhe und Fallschaden bleiben gleich.",
+    "requirements": "Fester Absprungpunkt und Platz zum Landen.",
+    "manualResolution": "Sprung samt Anlauf in die Bewegungsstrecke einrechnen.",
+    "forms": []
+  },
+  {
+    "section": "last",
+    "sourceId": "VW06",
+    "slug": "bleierne-sohlen",
+    "name": "Bleierne Sohlen",
+    "level": 3,
+    "actions": "A+R",
+    "role": "Hemmung",
+    "summary": "3 m weniger Bewegung",
+    "range": "12 m · eine sichtbare Person",
+    "duration": "Zwei folgende Zielbeiträge.",
+    "effect": "Bei misslungener KON-Rettung sinken die Sohlen bei jedem Schritt bleischwer nieder. Dem Ziel fehlen 3 m Bodenbewegung pro Beitrag, mindestens 1 m bleibt.",
+    "limits": "Am Ende jedes Zielbeitrags löst eine erfolgreiche neue KON-Rettung die Last. Fliegen bleibt möglich.",
+    "requirements": "Sicht auf die Füße eines körperlichen Ziels.",
+    "manualResolution": "Bewegungsabzug und erneute Rettungen nachhalten.",
+    "resolutionType": "saving-throw",
+    "saveAttribute": "constitution",
+    "concentration": true,
+    "forms": []
+  },
+  {
+    "section": "last",
+    "sourceId": "VW07",
+    "slug": "gang-durch-die-luft",
+    "name": "Gang durch die Luft",
+    "level": 5,
+    "actions": "A+S",
+    "role": "Bewegung",
+    "summary": "Schweben bis 6 m Höhe",
+    "range": "Selbst",
+    "duration": "Drei folgende eigene Beiträge.",
+    "effect": "Wie auf unsichtbaren Stufen gehst du bis zu 6 m pro Beitrag in beliebiger Richtung, höchstens 6 m über dem Grund.",
+    "limits": "Die Strecke ersetzt den normalen Gang. Ohne Konzentration beginnt ein gewöhnlicher Fall.",
+    "requirements": "Freier Luftraum und höchstens übliche Traglast.",
+    "manualResolution": "Nach jedem Schritt Höhe und verbleibende Zeit festhalten.",
+    "concentration": true,
+    "forms": [
+      {
+        "level": 7,
+        "actions": "A+S+R",
+        "summary": "Schweben bis 12 m Höhe",
+        "changes": "Die zulässige Höhe über Grund steigt auf 12 m",
+        "effect": "Wie auf unsichtbaren Stufen gehst du bis zu 6 m pro Beitrag in beliebiger Richtung, höchstens 12 m über dem Grund."
+      }
+    ]
+  },
+  {
+    "section": "last",
+    "sourceId": "VW08",
+    "slug": "das-umgekehrte-gewoelbe",
+    "name": "Das umgekehrte Gewölbe",
+    "level": 8,
+    "actions": "A+S+R",
+    "role": "Bewegung",
+    "summary": "Unter der Decke gehen",
+    "range": "Berührung · bis zu drei Willige",
+    "duration": "Vier folgende eigene Beiträge.",
+    "effect": "Ein silberner Faden dreht sich im Lot. Bis zu drei Willige folgen Wand und Decke eines Raums, als lägen sie unter ihren Füßen.",
+    "limits": "Nur zusammenhängende Flächen. Wer den Halt verliert, fällt zum wirklichen Boden. Lose Dinge bleiben der Schwere unterworfen.",
+    "requirements": "Alle Beteiligten berühren dieselbe Wand eines geschlossenen Raums.",
+    "manualResolution": "Standorte und freie Wege zurück zum Boden vermerken.",
+    "maximumTargets": 3,
+    "concentration": true,
+    "forms": []
+  }
+];

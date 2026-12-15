@@ -16,7 +16,7 @@ const ALMANACH_LEFT_REGISTER_ITEMS = [
   {
     key: 'vorbereitungen',
     label: 'Vorbereitungen',
-    note: 'Entwurfswerkstatt, Länder und Herrschaften',
+    note: 'Entwürfe, Spielregeln, Partnerwahl und Länder',
     icon: 'Vorbereitungen-v2.webp',
     href: '../Vorschau/index.html'
   },

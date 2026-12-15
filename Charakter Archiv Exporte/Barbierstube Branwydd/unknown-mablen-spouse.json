@@ -1,0 +1,161 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-15T12:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Barbierstube Branwydd/unknown-mablen-spouse.json",
+  "source": {
+    "familyId": "haus-branwydd",
+    "personId": "unknown-mablen-spouse"
+  },
+  "character": {
+    "name": "Iorath Brânwydd",
+    "title": "Oberhaupt des Hauses",
+    "fraktion": "Haus Brânwydd",
+    "role": "Oberhaupt des Hauses",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Zum langen Kamm · Gwynthor-Stadt",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "Iorath begrüßt den ersten Gast des Tages. Bei einer Beschwerde lässt er sich von beiden Seiten erzählen, wie es dazu kam.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-15T12:00:00.000Z",
+    "updatedAt": "2026-12-15T12:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/iorath-branwydd-v1.webp",
+    "emotes": [],
+    "emotesOverride": false,
+    "imageSetSchemaVersion": 0,
+    "imageSets": [],
+    "activeImageSetId": "",
+    "imageSetsOverride": false,
+    "inventory": null,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Iorath Brânwydd",
+      "stats": [
+        {
+          "label": "Geburtsjahr",
+          "value": "1654"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Oberhaupt des Hauses"
+        },
+        {
+          "label": "Ort",
+          "value": "Zum langen Kamm · Gwynthor-Stadt"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/iorath-branwydd-v1.webp",
+        "biographyTitle": "Oberhaupt des Hauses",
+        "biographyText": "<p>Iorath begrüßt den ersten Gast des Tages. Bei einer Beschwerde lässt er sich von beiden Seiten erzählen, wie es dazu kam.</p>",
+        "documentsTitle": "Familie und Barbierstube",
+        "documents": [
+          {
+            "title": "Haus Brânwydd",
+            "text": "Eintrag im Stammbaum.",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-branwydd&mode=view&person=unknown-mablen-spouse"
+          },
+          {
+            "title": "Zum langen Kamm",
+            "text": "Die Barbierstube am Markt von Gwynthor.",
+            "link": "./AleriaAlmanach.html?entry=branwydd-barbierstube"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--family-tree--unknown-mablen-spouse"
+    },
+    "genealogy": {
+      "worldPersonId": "person--family-tree--unknown-mablen-spouse",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1654",
+      "death": "",
+      "houseId": "house-branwydd",
+      "houseName": "Haus Brânwydd",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-branwydd",
+          "personId": "unknown-mablen-spouse",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-15T12:00:00.000Z",
+          "lastSyncedAt": "2026-12-15T12:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-branwydd&mode=view&person=unknown-mablen-spouse",
+          "fingerprint": "{\"name\":\"Iorath Brânwydd\",\"title\":\"Oberhaupt des Hauses\",\"birth\":\"1654\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-branwydd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-branwydd/iorath-branwydd-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"cyffin-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--cyffin-branwydd\",\"name\":\"Cyffin Brânwydd\"},{\"personId\":\"partner-cyffin-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--partner-cyffin-branwydd\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"mablen-gwyllach\",\"type\":\"marriage\",\"status\":\"ended\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gwyllach--mablen-gwyllach\",\"name\":\"Mablen Gwyllach\"}],\"children\":[{\"personId\":\"rhun-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--rhun-branwydd\",\"name\":\"Rhun Brânwydd\"},{\"personId\":\"meinir-branwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-branwydd--meinir-branwydd\",\"name\":\"Meinir Brânwydd\"},{\"personId\":\"partner-elisedd-talfryn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-talfryn--partner-elisedd-talfryn\",\"name\":\"Tangwen Brânwydd\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "cyffin-branwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-branwydd--cyffin-branwydd",
+            "name": "Cyffin Brânwydd"
+          },
+          {
+            "personId": "partner-cyffin-branwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--partner-cyffin-branwydd",
+            "name": "Unbekannte Ehefrau"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "mablen-gwyllach",
+            "type": "marriage",
+            "status": "ended",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-gwyllach--mablen-gwyllach",
+            "name": "Mablen Gwyllach"
+          }
+        ],
+        "children": [
+          {
+            "personId": "rhun-branwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-branwydd--rhun-branwydd",
+            "name": "Rhun Brânwydd"
+          },
+          {
+            "personId": "meinir-branwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-branwydd--meinir-branwydd",
+            "name": "Meinir Brânwydd"
+          },
+          {
+            "personId": "partner-elisedd-talfryn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-talfryn--partner-elisedd-talfryn",
+            "name": "Tangwen Brânwydd"
+          }
+        ]
+      }
+    },
+    "id": "person--family-tree--unknown-mablen-spouse",
+    "age": 86
+  }
+}

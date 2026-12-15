@@ -100,7 +100,7 @@ function buildFamilyTreeEmbedModuleEditorFields(page = {}) {
       <div class="module-editor-grid">
         <div class="module-editor-field wide">
           <div class="module-editor-kicker">Eigenständige Stammbaum-Anwendung</div>
-          <div class="module-editor-help">Dieses Template verändert die Anwendung unter <code>E:\Aleria\Stammbäume</code> nicht. Es stellt eine ausgewählte Familienakte ausschließlich im schreibgeschützten Ansichtsmodus dar.</div>
+          <div class="module-editor-help">Dieses Template zeigt die ausgewählte Familienakte schreibgeschützt an. Die eigenständige Stammbaum-Anwendung bleibt unverändert.</div>
         </div>
         <div class="module-editor-field wide">
           <label>Stammbaum aus der Registry</label>

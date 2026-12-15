@@ -1,18 +1,21 @@
+@import url('../../../shared/handbook/handbook-ornaments.css');
+@import url('../../../shared/handbook/handbook-volumes.css');
 @import url('../../../shared/layout/responsive-widths.css');
 
 .magic-page {
-  --magic-paper: #f3eddf;
-  --magic-light: #fcf8ed;
-  --magic-ink: #303b35;
-  --magic-muted: #736754;
-  --magic-line: #cbbc9d;
-  --magic-gold: #967342;
-  --magic-green: #293b38;
+  --magic-paper: var(--handbook-page);
+  --magic-light: var(--handbook-light);
+  --magic-ink: var(--handbook-ink);
+  --magic-muted: var(--handbook-muted);
+  --magic-line: var(--handbook-page-rule);
+  --magic-gold: var(--handbook-sepia);
+  --magic-green: var(--handbook-wine);
   margin: 0;
   color: var(--magic-ink);
-  background: radial-gradient(ellipse at 70% 0, #fff9eabf, transparent 60%), repeating-linear-gradient(98deg, #76582c04 0 1px, transparent 1px 5px), var(--magic-paper);
-  font: 16px/1.75 Georgia, 'Times New Roman', serif;
+  background: var(--hb-paper) fixed;
+  font: 16px/1.75 var(--handbook-text);
   color-scheme: light;
+  --volume-sign: var(--hb-icon-sun);
 }
 html:has(.magic-page) { scroll-behavior: smooth; scroll-padding-top: 24px; }
 .magic-page *, .magic-page *::before, .magic-page *::after { box-sizing: border-box; }
@@ -27,7 +30,7 @@ html:has(.magic-page) { scroll-behavior: smooth; scroll-padding-top: 24px; }
 .magic-page ::selection { background: #dcc496; color: #24352f; }
 .magic-skip { position: fixed; z-index: 10; top: -100px; left: 16px; padding: 12px 20px; background: var(--magic-light); }
 .magic-skip:focus { top: 12px; }
-.magic-masthead { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 66px; padding: 10px max(32px, calc((100vw - 1360px) / 2)); background: var(--magic-green); border-bottom: 3px solid var(--magic-gold); color: #f8eed8; }
+.magic-masthead { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 66px; padding: 10px max(32px, calc((100vw - 1360px) / 2)); }
 .magic-brand { display: flex; align-items: center; gap: 15px; font-size: 12px; letter-spacing: .12em; white-space: nowrap; text-decoration: none; }
 .magic-brand i, .magic-footer i { margin-inline: 12px; color: #bda16f; font-style: normal; }
 .magic-masthead nav { display: flex; gap: 25px; font-size: 12px; }
@@ -41,9 +44,7 @@ html:has(.magic-page) { scroll-behavior: smooth; scroll-padding-top: 24px; }
 .magic-cover h1 > span { display: block; font-size: 20px; font-style: italic; line-height: 1.5; letter-spacing: 0; margin-bottom: 16px; color: var(--magic-muted); }
 .magic-cover h1 em { display: block; font-weight: normal; color: var(--magic-gold); }
 .magic-cover-intro { max-width: 450px; font-size: 17px; line-height: 1.8; }
-.magic-button { display: inline-flex; align-items: center; justify-content: center; gap: 36px; margin-top: 27px; padding: 12px 22px; border: 1px solid var(--magic-green); background: var(--magic-green); text-decoration: none; font-size: 13px; }
-.magic-page .magic-button { color: var(--magic-light); }
-.magic-button:hover { background: #40534a; }
+.magic-button { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; margin-top: 27px; }
 .magic-colophon { margin-top: 20px; font-size: 11px; color: var(--magic-muted); }
 .magic-colophon span { margin-inline: 10px; color: var(--magic-gold); }
 .magic-cover-art { width: min(100%, 422px); justify-self: center; transform: rotate(2deg); }

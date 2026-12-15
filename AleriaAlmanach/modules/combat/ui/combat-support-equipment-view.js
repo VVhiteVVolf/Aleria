@@ -1,11 +1,11 @@
 import { canCarryCombatShield, getCombatMounts, getCombatSupportEquipment } from '../combat-support-equipment.js';
 import { describeEquipmentStats } from '../../character-equipment/equipment-stat-description.js';
+import { renderEquipmentIcon } from './combat-presentation-icons.js?v=20261215-combat-icons-v1';
 const escape = value => String(value ?? '').replace(/[&<>"']/g, char => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' })[char]);
 function slot(item, kind, selected, disabled = false, freeEquipment = false) {
-  const image = /^(?:https?:\/\/|\/(?!\/)|\.\.?\/)/i.test(item.image || '') ? item.image : '';
   const label = kind === 'mount' ? (selected ? 'Beritten' : 'Unberitten · Aufsteigen') : (selected ? 'Links · Schild geführt' : 'Schild + Einhandwaffe');
   return `<button type="button" class="combat-weapon-slot combat-support-slot" data-state="${selected ? 'active' : 'stowed'}" data-combat-controller-action="select-${kind}" data-equipment-id="${escape(item.id)}" aria-pressed="${selected}"${disabled ? ' disabled' : ''}>
-    <span class="combat-weapon-slot-icon" aria-hidden="true"><span>${kind === 'mount' ? '♞' : '⬙'}</span>${image ? `<img src="${escape(image)}" data-combat-weapon-image alt="" decoding="async">` : ''}</span>
+    <span class="combat-weapon-slot-icon" aria-hidden="true"><span>${kind === 'mount' ? '♞' : '⬙'}</span>${renderEquipmentIcon(item, kind)}</span>
     <span class="combat-weapon-slot-copy"><strong>${escape(item.name)}</strong><small>${escape(label)}</small>${kind === 'shield' ? `<small>${escape(describeEquipmentStats(item).join(' · '))}</small>${freeEquipment && !selected ? '<small>Startaufstellung: kostenlos</small>' : ''}` : ''}</span></button>`;
 }
 export function renderCombatSupportEquipment(actor, loadout, { freeEquipment = false } = {}) {

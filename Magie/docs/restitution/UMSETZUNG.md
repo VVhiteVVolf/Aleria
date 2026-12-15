@@ -2,6 +2,8 @@
 
 Stand: 12. September 2026. Lokal umgesetzt; kein Push oder Firebase-Deployment.
 
+**Nachtrag vom 15. Dezember 2026.** Alle 46 spielbaren Zauber tragen jetzt [eigene Zeichen](../zauberzeichen-20261215/README.md). Die folgende Beschreibung der früheren Bildbelegung dokumentiert den Septemberstand.
+
 ## Verzeichnis und Daten
 
 - Die gelehrte Schule ist unter `Magie/restitution/index.html` erreichbar und auf der Magieseite unter „Die gelehrten Schulen“ verlinkt.

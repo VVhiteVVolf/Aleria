@@ -2,7 +2,7 @@
 .catalog-heading h2 { font-size: clamp(27px, 2.7vw, 37px); margin: 6px 0 11px; }
 .catalog-heading > p:last-child { color: var(--faction-muted); font-size: 14px; }
 .catalog-tools { margin-bottom: 25px; }
-.catalog-search { display: flex; align-items: center; gap: 14px; min-height: 53px; background: #fcf6e888; border: 1px solid var(--faction-line); padding: 0 17px; }
+.catalog-search { display: flex; align-items: center; gap: 14px; min-height: 53px; background: var(--hb-sheet); box-shadow: var(--volume-field); border: 1px solid var(--faction-line); padding: 0 17px; }
 .catalog-search > span:first-child { color: var(--faction-gold); font-size: 30px; line-height: 1; }
 .catalog-search input { width: 100%; min-width: 0; padding: 14px 0; border: 0; background: transparent; outline-offset: 3px; font-size: 14px; }
 .catalog-search input::placeholder { color: #82725c; }
@@ -42,8 +42,8 @@
 .deity-symbol { flex: 0 0 70px; }
 .deity-symbol img { width: 70px; height: 70px; }
 .faction-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
-.faction-card { display: flex; flex-direction: column; position: relative; min-width: 0; padding: 20px 16px 16px; background: #fcf6e865; border: 1px solid #ccba975c; border-bottom-color: var(--faction-line); scroll-margin-top: 32px; }
-.faction-card:hover { background: #fff9edb0; border-color: var(--faction-line); }
+.faction-card { display: flex; flex-direction: column; position: relative; min-width: 0; padding: 20px 16px 16px; background: var(--hb-sheet); border: 5px solid transparent; border-image: var(--hb-frame); border-image-width: 13px; scroll-margin-top: 32px; }
+.faction-card:hover { filter: brightness(1.035); border-color: var(--faction-line); }
 .faction-card:target { outline: 2px solid var(--faction-gold); outline-offset: 4px; }
 .faction-emblem { display: flex; align-items: center; justify-content: center; height: 115px; margin-bottom: 17px; }
 .faction-emblem img { width: 112px; height: 112px; filter: drop-shadow(0 2px 2px #523c171a); }
@@ -65,8 +65,8 @@
 .faction-card--wide .faction-copy { align-items: flex-start; text-align: left; }
 .faction-card--wide .faction-name { font-size: 24px; }
 .faction-card--wide .faction-source { margin-top: 0; }
-.faction-group--cult .faction-card--wide { background: #efe0d345; }
-.faction-bundle { grid-column: 1 / -1; min-width: 0; border: 1px solid var(--faction-line); border-top: 3px solid var(--chapter-accent); background: #fcf6e850; }
+.faction-group--cult .faction-card--wide { background: var(--hb-paper); }
+.faction-bundle { grid-column: 1 / -1; min-width: 0; border: 1px solid var(--faction-line); border-top: 3px solid var(--chapter-accent); background: var(--hb-sheet); }
 .faction-card--leader { border: 0; border-bottom: 1px solid var(--faction-line); background: #d4bd922b; }
 .faction-card--leader .faction-name { color: var(--chapter-accent); }
 .faction-bundle-content { padding: 20px; }

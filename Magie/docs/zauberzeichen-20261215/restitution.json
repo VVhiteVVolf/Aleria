@@ -1,0 +1,576 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE landscape illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 8 columns × 6 rows = 48 emblems. Canvas aspect ratio 8:6. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 74% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. Healing magic. Pearl, warm vermillion, ruby, gold and green. No medical realism.\nRow 1 left to right: heart pulse; closed red cut; healing fingers; gold hand; heart with sound; silver pulse; blood drop tied with ribbon; healing stitch.\nRow 2 left to right: gold thread; joined bone; flame and new skin; heart stitched; tissue bridge; sprouting hand; eye with sun; whole golden figure.\nRow 3 left to right: bitter vial; toxin and droplet; fever sun; herb sprig; nerve branches; bright eye; purifying spring; gold panacea.\nRow 4 left to right: soothing hand; swirling breath; rising sun; renewing fist; spiral heart; crescent sleep; lotus; glowing human.\nRow 5 left to right: heart cushion; heart with circular arrows; pure red stream; gripping hands; heart with eye; healing star; protected scar; moon shield.\nRow 6 left to right: linked hands; ring of hearts; wandering light; tent with sun; radiating heart held by palms; river of light; wilted leaf; empty silver cradle.\nCheck exact 8 columns in EACH of the 6 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberzeichen-20261215/originals/restitution-v1.png",
+    "sha256": "157fe353f0e242f5abffda1b3778a312ee0bd4a896149438170f698118a68027",
+    "width": 1448,
+    "height": 1086
+  },
+  "cols": 8,
+  "rows": 6,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "r01",
+      "motif": "heart pulse",
+      "file": "Magie/assets/zauberzeichen/restitution/r01-v1.webp",
+      "crop": [
+        19,
+        24,
+        172,
+        170
+      ],
+      "sha256": "f30ae1c4e9e7f31a9e4fb06f755448153a747a95221a4d9c21157369ddbbe5f7"
+    },
+    {
+      "id": "r02",
+      "motif": "closed red cut",
+      "file": "Magie/assets/zauberzeichen/restitution/r02-v1.webp",
+      "crop": [
+        200,
+        25,
+        167,
+        169
+      ],
+      "sha256": "7ad6288be3ddee703ed629fadc187f7de3b1b05adc2fb76793a374f911e97458"
+    },
+    {
+      "id": "r03",
+      "motif": "healing fingers",
+      "file": "Magie/assets/zauberzeichen/restitution/r03-v1.webp",
+      "crop": [
+        375,
+        26,
+        168,
+        168
+      ],
+      "sha256": "9a122aa911a682fc85ee1f218dca27cdbdab5a04344bfb0b0fbbef45f8e3fb7f"
+    },
+    {
+      "id": "r04",
+      "motif": "gold hand",
+      "file": "Magie/assets/zauberzeichen/restitution/r04-v1.webp",
+      "crop": [
+        551,
+        27,
+        169,
+        167
+      ],
+      "sha256": "29d056076dcbc0eb563486699b85c6d0716f3f6d9c99c0290a3e82931f725948"
+    },
+    {
+      "id": "r05",
+      "motif": "heart with sound",
+      "file": "Magie/assets/zauberzeichen/restitution/r05-v1.webp",
+      "crop": [
+        727,
+        24,
+        171,
+        170
+      ],
+      "sha256": "24da962c839e22c5e5ab45567c09763d50ad19d8105024478d73626e1cc25567"
+    },
+    {
+      "id": "r06",
+      "motif": "silver pulse",
+      "file": "Magie/assets/zauberzeichen/restitution/r06-v1.webp",
+      "crop": [
+        905,
+        25,
+        170,
+        169
+      ],
+      "sha256": "78a344309d856e574654e19768eadd49be8b0079b5fac73875ee5d396e04e112"
+    },
+    {
+      "id": "r07",
+      "motif": "blood drop tied with ribbon",
+      "file": "Magie/assets/zauberzeichen/restitution/r07-v1.webp",
+      "crop": [
+        1082,
+        26,
+        169,
+        169
+      ],
+      "sha256": "1ab8e315bc6c1860e7a9048feb71da922569ec484624443efc6c426dfe5142e0"
+    },
+    {
+      "id": "r08",
+      "motif": "healing stitch",
+      "file": "Magie/assets/zauberzeichen/restitution/r08-v1.webp",
+      "crop": [
+        1259,
+        25,
+        166,
+        169
+      ],
+      "sha256": "0d0da749122ef0a4032a271848bf3de0a16856282f5a02df624600a1dea4661f"
+    },
+    {
+      "id": "r09",
+      "motif": "gold thread",
+      "file": "Magie/assets/zauberzeichen/restitution/r09-v1.webp",
+      "crop": [
+        21,
+        205,
+        170,
+        168
+      ],
+      "sha256": "f8d4c5816685685f798b9cc8e8f5f0dd011e2e2dca04112ed24859d60f4a98f9"
+    },
+    {
+      "id": "r10",
+      "motif": "joined bone",
+      "file": "Magie/assets/zauberzeichen/restitution/r10-v1.webp",
+      "crop": [
+        200,
+        205,
+        168,
+        167
+      ],
+      "sha256": "33fc6dbc007a2ce67ef9eeb02ae53ef60bd7e9fc3cdf2c2fcd3ff36b490e6937"
+    },
+    {
+      "id": "r11",
+      "motif": "flame and new skin",
+      "file": "Magie/assets/zauberzeichen/restitution/r11-v1.webp",
+      "crop": [
+        376,
+        205,
+        167,
+        167
+      ],
+      "sha256": "77d4f5756b2c36fbbff369e46e3c20fd21d577bc999d7864f331bf96abe3ea13"
+    },
+    {
+      "id": "r12",
+      "motif": "heart stitched",
+      "file": "Magie/assets/zauberzeichen/restitution/r12-v1.webp",
+      "crop": [
+        551,
+        205,
+        170,
+        167
+      ],
+      "sha256": "316295495b437d1d5b7afaf5bc4079f8952b6813d06abe10bbfb2b11b07e44a4"
+    },
+    {
+      "id": "r13",
+      "motif": "tissue bridge",
+      "file": "Magie/assets/zauberzeichen/restitution/r13-v1.webp",
+      "crop": [
+        728,
+        205,
+        170,
+        167
+      ],
+      "sha256": "9944c3787d06436c60d863d82d276ec7315cbc252e6fe19d1f7602b6f508071a"
+    },
+    {
+      "id": "r14",
+      "motif": "sprouting hand",
+      "file": "Magie/assets/zauberzeichen/restitution/r14-v1.webp",
+      "crop": [
+        906,
+        205,
+        170,
+        167
+      ],
+      "sha256": "7e9e5c97196a42bf648479d26534e197d909234e9f9682db794e5099cdf85119"
+    },
+    {
+      "id": "r15",
+      "motif": "eye with sun",
+      "file": "Magie/assets/zauberzeichen/restitution/r15-v1.webp",
+      "crop": [
+        1086,
+        205,
+        167,
+        167
+      ],
+      "sha256": "2fef5484e11882d36dd8d9f98b16bf19b5d70319a9147d410733d2d716342ecd"
+    },
+    {
+      "id": "r16",
+      "motif": "whole golden figure",
+      "file": "Magie/assets/zauberzeichen/restitution/r16-v1.webp",
+      "crop": [
+        1259,
+        205,
+        167,
+        167
+      ],
+      "sha256": "a4ce790e341415f518169ee9fa537b36534448474ebb178bc2483208230c8221"
+    },
+    {
+      "id": "r17",
+      "motif": "bitter vial",
+      "file": "Magie/assets/zauberzeichen/restitution/r17-v1.webp",
+      "crop": [
+        23,
+        380,
+        170,
+        167
+      ],
+      "sha256": "a2cee2ed20370e925d1a7fb6bc3d871d7ec5739343c9db974d2b62bb37ca2c45"
+    },
+    {
+      "id": "r18",
+      "motif": "toxin and droplet",
+      "file": "Magie/assets/zauberzeichen/restitution/r18-v1.webp",
+      "crop": [
+        201,
+        381,
+        167,
+        166
+      ],
+      "sha256": "7ff80f61650510d839000cfbdb670c0b8480d00b2246dfb66c4ee66905b9d730"
+    },
+    {
+      "id": "r19",
+      "motif": "fever sun",
+      "file": "Magie/assets/zauberzeichen/restitution/r19-v1.webp",
+      "crop": [
+        377,
+        380,
+        166,
+        167
+      ],
+      "sha256": "4b0cd34c77eef67fcbd8dd8fccbd3172689ba349fa0110a658e3d88b1ba2250b"
+    },
+    {
+      "id": "r20",
+      "motif": "herb sprig",
+      "file": "Magie/assets/zauberzeichen/restitution/r20-v1.webp",
+      "crop": [
+        553,
+        380,
+        169,
+        166
+      ],
+      "sha256": "37ec9eea59843d3f122fc976972b007429ef67f776e3719efef503ad84629fc2"
+    },
+    {
+      "id": "r21",
+      "motif": "nerve branches",
+      "file": "Magie/assets/zauberzeichen/restitution/r21-v1.webp",
+      "crop": [
+        729,
+        380,
+        171,
+        167
+      ],
+      "sha256": "1a549daf93e14ff11e8dd7df9e17fb258225fd595fd9043f7bfd06322e3d2cdf"
+    },
+    {
+      "id": "r22",
+      "motif": "bright eye",
+      "file": "Magie/assets/zauberzeichen/restitution/r22-v1.webp",
+      "crop": [
+        908,
+        380,
+        168,
+        167
+      ],
+      "sha256": "aaac39d8242917fe90cf3276c46d45f7040a3d700ba44803a133c0906023cb1a"
+    },
+    {
+      "id": "r23",
+      "motif": "purifying spring",
+      "file": "Magie/assets/zauberzeichen/restitution/r23-v1.webp",
+      "crop": [
+        1083,
+        380,
+        171,
+        166
+      ],
+      "sha256": "e78c144b473e25f7487e7dfca940d2e60e88578136b2a458b178dce1b7a22707"
+    },
+    {
+      "id": "r24",
+      "motif": "gold panacea",
+      "file": "Magie/assets/zauberzeichen/restitution/r24-v1.webp",
+      "crop": [
+        1261,
+        380,
+        166,
+        167
+      ],
+      "sha256": "f5bf32d2e57f0bf4a94377b7811c790d8f5caff20ebb04830dceca694101468b"
+    },
+    {
+      "id": "r25",
+      "motif": "soothing hand",
+      "file": "Magie/assets/zauberzeichen/restitution/r25-v1.webp",
+      "crop": [
+        22,
+        554,
+        172,
+        165
+      ],
+      "sha256": "ffed5ac3a16150753dcdbaad21356d77e2a9d88493d5eef74ff73b57340e9f8b"
+    },
+    {
+      "id": "r26",
+      "motif": "swirling breath",
+      "file": "Magie/assets/zauberzeichen/restitution/r26-v1.webp",
+      "crop": [
+        202,
+        554,
+        167,
+        166
+      ],
+      "sha256": "5fa16ed9b5bb2b5a026ac9aeb8739fe7d19a5f57bc557d82fdf41b576ecc1900"
+    },
+    {
+      "id": "r27",
+      "motif": "rising sun",
+      "file": "Magie/assets/zauberzeichen/restitution/r27-v1.webp",
+      "crop": [
+        377,
+        553,
+        166,
+        166
+      ],
+      "sha256": "227a8932a1c6e52e45de9a0810b4f2443507992cae0e8ba6238f89d4628dcd5f"
+    },
+    {
+      "id": "r28",
+      "motif": "renewing fist",
+      "file": "Magie/assets/zauberzeichen/restitution/r28-v1.webp",
+      "crop": [
+        552,
+        553,
+        169,
+        166
+      ],
+      "sha256": "c54b1e53625f8fb1f83a795b3e7b75c1256bc8d9c508eca32f21641971dc4387"
+    },
+    {
+      "id": "r29",
+      "motif": "spiral heart",
+      "file": "Magie/assets/zauberzeichen/restitution/r29-v1.webp",
+      "crop": [
+        728,
+        554,
+        171,
+        165
+      ],
+      "sha256": "5989bae8e8824a5f89ad10fcdd3427e3e0167f3358bb88599544033423d1e530"
+    },
+    {
+      "id": "r30",
+      "motif": "crescent sleep",
+      "file": "Magie/assets/zauberzeichen/restitution/r30-v1.webp",
+      "crop": [
+        908,
+        554,
+        168,
+        165
+      ],
+      "sha256": "8ff47830819dbfd913ab09dc80ac15159c60f742ec041ef45c6b7f59ba572ab3"
+    },
+    {
+      "id": "r31",
+      "motif": "lotus",
+      "file": "Magie/assets/zauberzeichen/restitution/r31-v1.webp",
+      "crop": [
+        1086,
+        554,
+        166,
+        166
+      ],
+      "sha256": "63f315c6aafc5fe735ce17e68a5f279a448737312748893a64cc45ebd7678806"
+    },
+    {
+      "id": "r32",
+      "motif": "glowing human",
+      "file": "Magie/assets/zauberzeichen/restitution/r32-v1.webp",
+      "crop": [
+        1260,
+        553,
+        166,
+        166
+      ],
+      "sha256": "269fca5bb13a587ed6ae122b377a0448dd4d3b3a988671f9c1491575177ee006"
+    },
+    {
+      "id": "r33",
+      "motif": "heart cushion",
+      "file": "Magie/assets/zauberzeichen/restitution/r33-v1.webp",
+      "crop": [
+        22,
+        726,
+        172,
+        162
+      ],
+      "sha256": "70612bb948c6abfb1fb08cec55815b0c3f197f27d97bc77962093a4a67466def"
+    },
+    {
+      "id": "r34",
+      "motif": "heart with circular arrows",
+      "file": "Magie/assets/zauberzeichen/restitution/r34-v1.webp",
+      "crop": [
+        203,
+        727,
+        165,
+        161
+      ],
+      "sha256": "248c5ce2a026770f9b787ef8226db3525fd83378f938f6d755369596e531d905"
+    },
+    {
+      "id": "r35",
+      "motif": "pure red stream",
+      "file": "Magie/assets/zauberzeichen/restitution/r35-v1.webp",
+      "crop": [
+        378,
+        727,
+        166,
+        161
+      ],
+      "sha256": "4c4f5366f9434bde838c07f4d178e3357e37e83f9fc678a501a3aff1ba618182"
+    },
+    {
+      "id": "r36",
+      "motif": "gripping hands",
+      "file": "Magie/assets/zauberzeichen/restitution/r36-v1.webp",
+      "crop": [
+        552,
+        726,
+        169,
+        161
+      ],
+      "sha256": "a139edf12ccc75c1fcdce5ba8adbdbf99b44749350b46e5a71528efff3f8d418"
+    },
+    {
+      "id": "r37",
+      "motif": "heart with eye",
+      "file": "Magie/assets/zauberzeichen/restitution/r37-v1.webp",
+      "crop": [
+        729,
+        726,
+        170,
+        161
+      ],
+      "sha256": "99cd0770ee16ba308e4c5681096d4430f5690d457e94ae9ed027b07899732975"
+    },
+    {
+      "id": "r38",
+      "motif": "healing star",
+      "file": "Magie/assets/zauberzeichen/restitution/r38-v1.webp",
+      "crop": [
+        907,
+        726,
+        169,
+        162
+      ],
+      "sha256": "514b5be9305bc7a7fa1e87d30f53dab3a82ce17852fce03acd29fc31268120df"
+    },
+    {
+      "id": "r39",
+      "motif": "protected scar",
+      "file": "Magie/assets/zauberzeichen/restitution/r39-v1.webp",
+      "crop": [
+        1082,
+        727,
+        171,
+        161
+      ],
+      "sha256": "fba42fcb5158a9a05c1708247a7c713cb256565a0eab076aeba0ec7fc0bdbe26"
+    },
+    {
+      "id": "r40",
+      "motif": "moon shield",
+      "file": "Magie/assets/zauberzeichen/restitution/r40-v1.webp",
+      "crop": [
+        1262,
+        727,
+        165,
+        162
+      ],
+      "sha256": "ff10eb0e1c7b7a27d4f84b3ba6102b2da8de74a7c326dc334ea63a216419a56d"
+    },
+    {
+      "id": "r41",
+      "motif": "linked hands",
+      "file": "Magie/assets/zauberzeichen/restitution/r41-v1.webp",
+      "crop": [
+        22,
+        897,
+        171,
+        165
+      ],
+      "sha256": "af3160e00f6318076719c7e9767b5cb9090ebbac512873ecff273f9c369ff1c3"
+    },
+    {
+      "id": "r42",
+      "motif": "ring of hearts",
+      "file": "Magie/assets/zauberzeichen/restitution/r42-v1.webp",
+      "crop": [
+        202,
+        896,
+        166,
+        167
+      ],
+      "sha256": "4bbbbf1212b5a9b47c6d728f347df0420176bf3367174f60c50207389f00e2f8"
+    },
+    {
+      "id": "r43",
+      "motif": "wandering light",
+      "file": "Magie/assets/zauberzeichen/restitution/r43-v1.webp",
+      "crop": [
+        377,
+        897,
+        167,
+        166
+      ],
+      "sha256": "a824348731c7ed60c7239905277f60ccd13c378d4dabea8acbb94595264df93f"
+    },
+    {
+      "id": "r44",
+      "motif": "tent with sun",
+      "file": "Magie/assets/zauberzeichen/restitution/r44-v1.webp",
+      "crop": [
+        550,
+        896,
+        172,
+        167
+      ],
+      "sha256": "ec4675c341d46b8fc8f866d7aaad67b61e72d2c33f9ff1cabed180896dafbf87"
+    },
+    {
+      "id": "r45",
+      "motif": "radiating heart held by palms",
+      "file": "Magie/assets/zauberzeichen/restitution/r45-v1.webp",
+      "crop": [
+        728,
+        896,
+        171,
+        167
+      ],
+      "sha256": "f3999c107bc8a69ca0c7c785d7240207a3ca2e70a321b36818fd1312f0031182"
+    },
+    {
+      "id": "r46",
+      "motif": "river of light",
+      "file": "Magie/assets/zauberzeichen/restitution/r46-v1.webp",
+      "crop": [
+        906,
+        897,
+        172,
+        166
+      ],
+      "sha256": "a8f4a056264c716759e585b355f5c94e237a52d82c45ab278560526cdcf6282a"
+    }
+  ]
+}

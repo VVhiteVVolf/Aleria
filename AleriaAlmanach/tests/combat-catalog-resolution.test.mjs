@@ -6,6 +6,7 @@ import { resolveCombatProfile } from '../modules/combat/combat-profile-resolver.
 import { CombatResolutionService } from '../modules/combat/combat-resolution-service.js';
 import { getCombatDamagePreview } from '../modules/combat/combat-action-estimates.js';
 import { isSelfTargetAction } from '../modules/combat/combat-action-targeting.js';
+import { listSpellCatalogSchools } from '../modules/spell-catalog/spell-catalog-schools.js';
 import { listSpellCatalogEntries, createCatalogSpell } from '../modules/spell-catalog/spell-catalog.js';
 
 // This is an effect/dice contract test. Eligibility, class grants and real
@@ -100,7 +101,7 @@ test('all form techniques: hit, miss, critical, costs, support and damage previe
 });
 
 test('all current spell catalog forms: dice, normal/save/critical outcomes and costs', async () => {
-  const spells = ['elemente', 'restitution'].flatMap(catalog => listSpellCatalogEntries({ catalog }))
+  const spells = listSpellCatalogSchools().flatMap(({ id: catalog }) => listSpellCatalogEntries({ catalog }))
     .flatMap(entry => [entry.level, ...entry.forms.map(form => form.level)].filter((level, index, list) => list.indexOf(level) === index)
       .map(level => createCatalogSpell(entry.id, { level })));
   let checked = 0;
@@ -111,5 +112,6 @@ test('all current spell catalog forms: dice, normal/save/critical outcomes and c
     assert.equal(seen.size, 1, spell.name);
     checked++;
   }
-  assert.ok(checked > 100);
+  assert.equal(checked, spells.length);
+  assert.ok(checked >= 953);
 });

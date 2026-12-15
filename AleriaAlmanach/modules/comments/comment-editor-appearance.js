@@ -35,8 +35,25 @@
     });
   }
 
+  // A missing remote portrait must not hide a speaker's name or break the preview.
+  function showPortraitFallback(event) {
+    const image = event.target;
+    if (!image?.matches?.('.cf-char-option img, .comment-portrait, .comment-live-preview-avatar, .comment-segment-avatar img, .cf-emote-option img')) return;
+    if (image.closest('.cf-char-option')) {
+      const initial = document.createElement('span');
+      initial.className = 'cf-char-option-placeholder';
+      initial.setAttribute('aria-hidden', 'true');
+      initial.textContent = image.closest('.cf-char-option').querySelector('.cf-char-option-name')?.textContent?.trim().charAt(0) || '?';
+      image.replaceWith(initial);
+      return;
+    }
+    const fallback = new URL('./public/assets/archive-handbook/werkzeuge/people-v1.webp', document.baseURI).href;
+    if (image.src !== fallback) image.src = fallback;
+  }
+
   sizes = readSizes();
   roots.forEach(root => {
+    root.addEventListener('error', showPortraitFallback, true);
     root.querySelectorAll('[data-comment-avatar-control]').forEach(slot => {
       const key = slot.dataset.commentAvatarControl, setting = settings[key];
       if (!setting) return;

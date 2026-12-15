@@ -2,7 +2,7 @@ import { getSpellLevelLabel } from '../combat-spell-slots.js?v=20260803-characte
 import { withCombatActionWeaponAvailability } from '../combat-weapon-availability.js';
 import { getCombatDamagePreview, getExplicitAttackSequencePreview, getPreparedCounterPreview } from '../combat-action-estimates.js?v=20260928-equipment-art-v4';
 import { getActionCategoryPresentation, compareArsenalChoices, getActionWeaponSections, getArsenalClassIds } from './combat-action-taxonomy.js?v=20261015-scenarios-v2';
-import { renderCombatStatIcon } from './combat-presentation-icons.js?v=20261015-scenarios-v2';
+import { renderCombatStatIcon } from './combat-presentation-icons.js?v=20261215-combat-icons-v1';
 import { combatTooltipAttributes } from './combat-presentation-markup.js';
 
 function escapeHtml(value) {
@@ -10,7 +10,7 @@ function escapeHtml(value) {
     .replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
 }
 
-export { renderWeaponLoadout, bindWeaponImageFallback } from './combat-weapon-loadout-view.js?v=20260928-equipment-art-v4';
+export { renderWeaponLoadout, bindWeaponImageFallback } from './combat-weapon-loadout-view.js?v=20261215-combat-icons-v1';
 
 function signedNumber(value) {
   const number = Number(value) || 0;

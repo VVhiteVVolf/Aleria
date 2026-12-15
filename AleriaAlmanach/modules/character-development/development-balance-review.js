@@ -1,3 +1,4 @@
+import { reviewMagicTraitCosts } from './development-magic-traits.js';
 import { getSkillIdentity } from '../skill-checks/skill-definitions.js';
 import { getDevelopmentTraitId } from './development-entry-reference.js';
 import { getBloodlineTraitOrigin } from './development-bloodline-traits.js';
@@ -59,6 +60,7 @@ export function reviewDevelopmentTraitBalance(profile,traits) {
   const groups=new Map();
   const warnings=[...healthSelectionWarnings(selectedTraits), ...psychologicalSelectionWarnings(selectedTraits), ...familySelectionWarnings(selectedTraits, profile)];
   let nominalCost=traits.reduce((sum,t)=>sum+t.cost,0),traitCost=nominalCost;
+  traitCost -= reviewMagicTraitCosts(profile, traits, warnings);
   for(const trait of traits)for(const part of nonStackingParts(trait)){
     if(!groups.has(part.key))groups.set(part.key,{...part,owners:[]});
     groups.get(part.key).owners.push(trait.name);

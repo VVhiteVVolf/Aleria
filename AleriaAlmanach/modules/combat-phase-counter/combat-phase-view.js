@@ -1,16 +1,14 @@
 import { sceneElementEscape as escape } from '../scene-elements/scene-element-markup.js';
 import { getCombatConditionIconSource } from '../combat-status/combat-condition-icons.js';
 
-const root = '/AleriaAlmanach/public/assets/combat-phase-counter/';
-export const PHASE_COUNTER_ICON = `${root}counter-v1.webp`;
+export const PHASE_COUNTER_ICON = './public/assets/archive-handbook/werkzeuge/spielphase-v1.svg';
 
 export function renderPhaseDiamond(phase) {
   const digits = String(phase);
   const valid = /^[0-9]{1,2}$/.test(digits);
   if (!valid) return '';
   return `<span class="combat-phase-diamond" aria-hidden="true">
-    <img class="combat-phase-diamond-frame" src="${root}diamond-v1.webp" alt="" decoding="async">
-    <span class="combat-phase-digits" data-digits="${digits.length}">${[...digits].map(digit => `<img src="${root}digit-${digit}-v1.webp" alt="" decoding="async">`).join('')}</span>
+    <span class="combat-phase-digits" data-digits="${digits.length}">${digits}</span>
   </span>`;
 }
 

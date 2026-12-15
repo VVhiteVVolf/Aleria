@@ -5,7 +5,7 @@
 .wedding-preview a { color:inherit; text-underline-offset:4px; }
 .wedding-preview > header a,.wedding-preview-calendar { font-size:12px; }
 .wedding-preview-list { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr)); gap:16px; }
-.wedding-preview-list article { display:flex; gap:17px; align-items:flex-start; padding:20px; border:1px solid #d8c7a6; background:#fff9ed; }
+.wedding-preview-list article { display:flex; gap:17px; align-items:flex-start; padding:20px; border:1px solid #d8c7a6; background:var(--hb-sheet); }
 .wedding-preview-icon { flex:0 0 62px; }
 .wedding-preview-icon img { width:62px; height:62px; object-fit:contain; }
 .wedding-preview-list article > div { min-width:0; }

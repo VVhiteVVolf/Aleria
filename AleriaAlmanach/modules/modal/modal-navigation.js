@@ -112,13 +112,27 @@ function initModalNavigation(scope) {
   const active = tabs?.querySelector('[aria-current="page"]');
   if (!active) return;
   // openModal renders before revealing the dialog; measure once it is visible.
-  requestAnimationFrame(() => {
+  const revealChapter = () => {
     if (!tabs.isConnected) return;
+    const top = active.offsetTop;
+    const bottom = top + active.offsetHeight;
+    if (bottom > tabs.scrollTop + tabs.clientHeight) tabs.scrollTop = bottom - tabs.clientHeight;
+    else if (top < tabs.scrollTop) tabs.scrollTop = top;
     const left = active.offsetLeft;
     const right = left + active.offsetWidth;
     if (right > tabs.scrollLeft + tabs.clientWidth) tabs.scrollLeft = right - tabs.clientWidth;
     else if (left < tabs.scrollLeft) tabs.scrollLeft = left;
-  });
+  };
+  requestAnimationFrame(revealChapter);
+  if (document.fonts?.status === 'loading') document.fonts.ready.then(revealChapter);
+  // A chapter strip can switch from wrapped rows to paged scrolling while open.
+  if (typeof ResizeObserver === 'function') {
+    const observer = new ResizeObserver(() => {
+      if (!tabs.isConnected) observer.disconnect();
+      else revealChapter();
+    });
+    observer.observe(tabs);
+  }
 }
 
 function closeModalNavigationMenu({ restoreFocus = false } = {}) {

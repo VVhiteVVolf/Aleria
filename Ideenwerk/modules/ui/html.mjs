@@ -1,3 +1,5 @@
+import {icon} from './icons.mjs';
+
 export function escapeHtml(value = '') {
   return String(value).replace(/[&<>"']/g, character => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[character]));
 }
@@ -5,7 +7,7 @@ export function escapeHtml(value = '') {
 export const uid = () => crypto.randomUUID();
 
 export function closeButton() {
-  return '<button type="button" class="icon-button close-button" data-action="close" aria-label="Schließen">✕</button>';
+  return `<button type="button" class="icon-button close-button" data-action="close" aria-label="Schließen">${icon('close')}</button>`;
 }
 
 export function imageSource(value) {

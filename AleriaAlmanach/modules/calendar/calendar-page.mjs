@@ -2,7 +2,7 @@ import { getCalendarStore } from './calendar-store.mjs';
 import { createCalendarEventModel } from './calendar-events-model.mjs';
 import { renderCalendarMonth, escapeCalendarText as e } from './calendar-date-picker.mjs?v=20260919-play-days-v1';
 import { renderCalendarPreview, bindCalendarImageFallback } from './calendar-preview.mjs';
-import { createCalendarEditor } from './calendar-editor.mjs?v=20260919-play-days-v1';
+import { createCalendarEditor } from './calendar-editor.mjs?v=20261215-handbook-v2';
 import { renderCalendarChronicle } from './calendar-chronicle.mjs';
 import { calendarChronicleSelection } from '../../../Ereignisse/modules/catalog/events-model.mjs';
 import { createWeddingPreview } from '../../../Ereignisse/modules/weddings/wedding-preview.mjs';

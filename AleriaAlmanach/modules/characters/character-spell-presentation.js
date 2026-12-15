@@ -1,3 +1,4 @@
+import { affinityManaCost, spellManaDiscount } from '../character-development/spell-affinities.js';
 import { getCombatDamagePreview } from '../combat/combat-action-estimates.js?v=20260928-equipment-art-v4';
 import { getUniversalDamageBonus } from '../combat/combat-profile-model.js?v=20260928-equipment-art-v4';
 import { getDefaultActivationCosts, normalizeCombatResourceCosts } from '../combat/combat-action-economy.js';
@@ -28,16 +29,18 @@ function damagePresentation(spell, profile, entry) {
 }
 
 export function getCharacterSpellPresentation(spell, profile = {}, manaName = 'Mana') {
+  const discount = spellManaDiscount(profile)(spell);
+  const price = base => `${affinityManaCost(base, discount)} ${manaName}${discount ? ' (Affinität)' : ''}`;
   const reference = spell.catalogReference;
   const entry = reference ? getSpellCatalogEntry(reference.id, reference.revision) : null;
   const manaResourceId = profile.magic?.manaResourceId || 'mana-focus';
   return {
-    costs: `${actionLabel(spell, manaResourceId)} · ${spell.manaCost} ${manaName}`,
+    costs: `${actionLabel(spell, manaResourceId)} · ${price(spell.manaCost)}`,
     damage: damagePresentation(spell, profile, entry),
     catalogHref: getSpellCatalogPageHref(reference),
     higherForms: entry ? entry.forms.map(form => {
       const higher = createCatalogSpell(entry.id, { revision: entry.revision, level: form.level, manaResourceId });
-      return `Grad ${form.level}: ${actionLabel(higher, manaResourceId)} · ${higher.manaCost} ${manaName} · ${damagePresentation(higher, profile, entry).label}${form.changes ? ` · ${form.changes}` : ''}`;
+      return `Grad ${form.level}: ${actionLabel(higher, manaResourceId)} · ${price(higher.manaCost)} · ${damagePresentation(higher, profile, entry).label}${form.changes ? ` · ${form.changes}` : ''}`;
     }) : []
   };
 }

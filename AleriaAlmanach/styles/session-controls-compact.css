@@ -3,33 +3,58 @@
 .modal-navigation:has(+ .session-page) :is(.modal-page-btn,.modal-page-tool) { min-height:28px; padding:5px 8px; font-size:.64rem; }
 .modal-navigation:has(+ .session-page) .modal-menu-toggle { width:30px; padding:0 0 4px; font-size:1.25rem; }
 .modal-navigation:has(+ .session-page) .modal-page-tab { min-height:25px; padding:4px 7px; font-size:.6rem; }
-.session-page .comments-scroll { min-height:0; }
+.session-page .session-content, .session-page .comments-scroll { background: var(--hb-paper); color: var(--handbook-ink); }
+.session-page .comments-scroll { min-height: 0; }
+.session-page :is(.comment-empty, .comment-empty-sub) { color: #503a24; opacity: 1; }
+.session-page .comment-empty { height: auto; min-height: max-content; flex: 1 0 auto; }
+.session-page :is(.session-stage-bar, .comments-form-bar, .comment-pagination, .comment-turn-bar) { background: var(--hb-sheet); }
+.session-page .session-stage-title { font-family: var(--handbook-display); font-weight: 700; color: var(--handbook-ink); }
+.session-page .session-art-col { border: 5px solid transparent; border-image: var(--hb-frame); box-sizing: border-box; }
+.session-page .session-art-stamp:not(:empty) {
+  width: fit-content;
+  max-width: calc(100% - 1.6rem);
+  box-sizing: border-box;
+  background: var(--hb-sheet, #f8edda);
+  color: #281b0c;
+  border: 1px solid var(--handbook-rim);
+  padding: 5px 10px;
+  font: 700 .8rem/1.35 var(--handbook-display);
+  letter-spacing: .06em;
+}
+.session-page .scene-comment-time {
+  background: var(--hb-sheet, #f8edda);
+  color: #2f1e0e;
+  opacity: 1;
+  border: 1px solid var(--handbook-rim);
+  border-radius: 0;
+  padding: .22rem .65rem;
+  font: 600 .8rem/1.4 var(--handbook-text);
+  letter-spacing: .01em;
+}
+.session-page :is(.scene-time-event-meta, .scene-time-event-kicker, .scene-time-event-body, .scene-clock-copy strong, .scene-clock-label, .scene-clock-date) {
+  color: #3e2916;
+  opacity: 1;
+}
 .session-page .session-stage-bar { padding:8px 12px 6px; }
 .session-page .session-stage-head { gap:8px; align-items:center; margin-bottom:5px; }
 .session-page .session-stage-kicker { font-size:.55rem; line-height:1.2; letter-spacing:.1em; }
-.session-page .session-stage-title { margin-top:2px; font-size:.85rem; line-height:1.2; }
+.session-page .session-stage-title { margin-top:2px; font-size:1.04rem; line-height:1.2; }
 .session-page .session-stage-actions { gap:5px; }
-.session-page .session-stage-actions button { min-width:26px; width:26px; min-height:26px; height:26px; padding:3px; font-size:.8rem; }
 .session-page .session-stage-actions button img { width:20px; height:20px; }
-.session-page .scene-clock { gap:5px; padding:0; }
+.session-page .scene-clock { gap:5px; padding:0; white-space:normal; overflow-wrap:anywhere; }
 .session-page .scene-clock-icon { width:25px; height:31px; }
 .session-page .scene-clock-icon img { max-width:25px; max-height:31px; }
-.session-page .scene-clock-label { font-size:.47rem; line-height:1.1; }
+.session-page .scene-clock-label { font-size:.68rem; line-height:1.1; }
 .session-page .scene-clock-copy strong { font-size:.75rem; line-height:1.2; }
 .session-page .scene-clock-date { font-size:.55rem; line-height:1.2; }
-.session-page .scene-clock > button { width:21px; min-width:21px; min-height:21px; height:21px; padding:1px; }
 .session-page .comment-view-controls { gap:5px; padding:4px 7px; min-height:0; margin-block:4px; }
-.session-page .comment-view-controls button { min-height:24px; padding:4px 8px; font-size:.63rem; }
 .session-page .comment-view-controls > span { font-size:.55rem; }
 .session-page .session-intro { margin-top:3px; }
-.session-page .session-intro-toggle { min-height:22px; padding:4px 0; font-size:.65rem; }
 .session-page .session-stage-copy { margin-top:4px; font-size:.8rem; line-height:1.4; }
 .session-page .session-footer { flex-shrink:0; }
 .session-page .comment-quick-tools { gap:4px 7px; padding:5px 10px; }
-.session-page .comment-jump-search { flex:0 1 210px; width:210px; gap:4px; align-items:center; }
 .session-page .comment-jump-field { gap:2px; font-size:.65rem; }
 .session-page .comment-jump-input { min-height:25px; height:25px; padding:2px 6px; border-radius:4px; font-size:.8rem; }
-.session-page .comment-jump-btn, .session-page .comment-scroll-btn, .session-page .comment-reader-reset { min-height:25px; height:25px; min-width:25px; padding:3px 6px; font-size:.65rem; border-radius:4px; }
 .session-page .comment-reader-controls { gap:5px; }
 .session-page .comment-reader-control { gap:2px; font-size:.62rem; }
 .session-page .comment-reader-control input { width:70px; height:12px; }
@@ -39,35 +64,225 @@
 .session-page .comment-turn-kicker { font-size:.55rem; }
 .session-page .comment-turn-state { font-size:.75rem; }
 .session-page .comment-turn-actions { gap:4px; }
-.session-page .comment-turn-btn { min-height:25px; padding:3px 8px; font-size:.66rem; border-radius:4px; }
-.session-page .comments-form-bar { gap:5px; padding:6px 10px; align-items:center; }
+.session-page .comments-form-bar { position:static; box-shadow:none; gap:5px; padding:6px 10px; align-items:center; }
 .session-page .comments-add-btn.comments-action-icon-btn { flex:0 0 28px; width:28px; height:28px; min-width:28px; min-height:28px; padding:2px; }
 .session-page .comments-action-icon { width:22px; height:22px; }
 .session-page .comments-form-hint { font-size:.65rem; line-height:1.25; }
 .session-page .comment-insert-control { gap:4px; padding:5px 0; margin-block:5px; }
-.session-page .comment-insert-control button { padding:4px 7px; min-height:23px; font-size:.65rem; }
 .session-page .comment-pagination { padding:5px; gap:4px; }
-.session-page .comment-pagination button { min-width:25px; min-height:25px; padding:3px 6px; font-size:.7rem; }
 .session-page .comment-divider { margin-block:14px; }
 @media (max-width:760px) {
   .modal-navigation:has(+ .session-page) { padding:5px 48px 5px 8px; }
   .session-page .session-stage-bar { padding:6px 8px 4px; }
   .session-page .session-stage-head { flex-direction:row; flex-wrap:wrap; gap:5px; }
-  .session-page .session-stage-heading { flex:1 1 100px; }
   .session-page .session-stage-actions { gap:4px; flex-wrap:wrap; }
   .session-page .scene-clock-label { display:none; }
   .session-page .scene-clock-icon { width:21px; height:27px; }
   .session-page .scene-clock-date { font-size:.5rem; }
   .session-page .comment-quick-tools { gap:4px; padding:4px 8px; }
-  .session-page .comment-jump-search { flex:1 1 140px; width:auto; max-width:none; }
   .session-page .comment-jump-field { font-size:.6rem; }
   .session-page .comment-reader-control input { width:52px; }
   .session-page .comment-reader-controls { flex:0 1 auto; }
   .session-page .comment-turn-bar { padding:4px 8px; }
   .session-page .comments-form-bar { padding:5px 8px; gap:4px; flex-wrap:wrap; }
-  .session-page .comments-add-btn.comments-action-icon-btn { width:27px; height:27px; min-width:27px; min-height:27px; flex-basis:27px; }
   .session-page .comments-form-hint { flex-basis:100%; margin:0; }
 }
-@container module-content (max-width:760px) {
+@container module-content (max-width:860px) {
   .session-page:not(.session-focus-mode) .session-art-col { height:clamp(64px,10dvh,90px); }
+}
+
+/* Controls have the colour of the paper. Keep illustration and actor colours intact. */
+.session-page {
+  --session-line: #896f495e;
+  --session-ink: #32200f;
+  --session-tint: #fffcf373;
+  --session-active: #8c5a26;
+}
+.session-page :is(.comment-view-controls, .comments-form-bar, .session-stage-actions, .comment-pagination) {
+  font-family: var(--handbook-text);
+}
+.session-page :is(.session-stage-head, .comment-view-controls, .comment-turn-actions, .comment-quick-tools, .comment-reader-controls, .comment-insert-control, .comment-narrator-actions, .comment-pagination, .comments-form-bar) {
+  flex-wrap: wrap;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+  gap: 5px 7px;
+}
+.session-page .session-stage-heading { flex: 1 1 12rem; overflow-wrap: anywhere; }
+.session-page .session-stage-actions { flex-wrap: wrap; min-width: 0; gap: 4px; }
+.session-page .comment-view-controls { background: transparent; padding-inline: 0; }
+.session-page :is(.comment-view-controls, .comment-pagination, .comment-insert-control, .comment-narrator-actions) button,
+.session-page :is(.comment-delete-btn, .comment-jump-btn, .comment-turn-btn, .session-intro-toggle) {
+  min-height: 28px;
+  max-width: 100%;
+  height: auto;
+  box-sizing: border-box;
+  padding: 4px 10px;
+  background: var(--session-tint);
+  border: 1px solid var(--session-line);
+  border-radius: 3px;
+  font: 600 .8rem/1.3 var(--handbook-text);
+  color: var(--session-ink);
+  white-space: normal;
+  overflow-wrap: anywhere;
+  opacity: 1;
+  box-shadow: none;
+  text-shadow: none;
+  letter-spacing: 0;
+  cursor: pointer;
+  transition: background-color .15s, border-color .15s;
+}
+.session-page .comment-pagination .comment-pagination-page { min-width: 30px; }
+.session-page .comment-view-controls .comment-tools-toggle:is(.active, [aria-pressed="true"]),
+.session-page .comment-pagination .comment-pagination-page:is(.active, [aria-current="page"]),
+.session-page .comment-turn-bar .comment-turn-btn.active {
+  background: #e7d5b456;
+  color: #28190c;
+  border-color: var(--session-line);
+  border-bottom-color: var(--session-active);
+  box-shadow: inset 0 -1px #8c5a2666;
+}
+.session-page .comment-pagination .comment-pagination-page.active:not([data-comment-bundle-id]) {
+  font-size: .95rem;
+  padding: 3px 8px;
+  font-weight: 700;
+}
+.session-page :is(.comment-insert-control, .comment-narrator-actions, .comment-pagination-summary) button,
+.session-page :is(.comment-delete-btn, .session-intro-toggle) {
+  padding-inline: 6px;
+  background: transparent;
+  border-color: transparent;
+  border-bottom-color: var(--session-line);
+  border-radius: 0;
+}
+.session-page :is(.comment-narrator-actions, .comment-entry) button[data-action="open-delete-confirm"],
+.session-page button[data-action="undo-mechanical-comment"] { color: #641912; }
+.session-page :is(.comment-pagination, .comment-view-controls, .comment-insert-control, .comment-narrator-actions) button:disabled,
+.session-page :is(.comment-jump-btn, .comment-delete-btn, .comment-turn-btn):disabled {
+  opacity: 1;
+  background: #decfb031;
+  color: #64523d;
+  border: 1px dashed #97836380;
+  box-shadow: none;
+  cursor: default;
+}
+.session-page :is(.comment-jump-input, .comment-pagination-select) {
+  color: #24180c;
+  opacity: 1;
+  font: .81rem/1.25 var(--handbook-text);
+  min-height: 29px;
+}
+.session-page .comment-jump-input::placeholder { opacity: 1; color: #564531; }
+.session-page :is(.comment-view-controls-label, .comment-jump-field, .comment-pagination-summary, .comment-reader-controls label, .comment-turn-kicker) {
+  color: #402c18;
+  font-size: .73rem;
+  letter-spacing: .015em;
+  opacity: 1;
+}
+.session-page .comment-jump-input {
+  background: #fffaf0a6;
+  border-color: #9c805c;
+  border-radius: 2px;
+  box-sizing: border-box;
+}
+.session-page .comment-jump-search { flex: 1 1 275px; max-width: 320px; align-items: flex-end; gap: 6px; }
+.session-page .comment-jump-btn { flex-shrink: 0; min-height: 29px; }
+.session-page .comment-jump-status { font: .73rem/1.3 var(--handbook-text); color: #48301a; overflow-wrap: anywhere; }
+.session-page .comment-turn-bar { display: flex; }
+.session-page :is(.comment-quick-tools, .comment-turn-actions) { overflow: visible; }
+.session-page .comments-form-hint { overflow-wrap: anywhere; min-width: 0; }
+.session-page input[type="range"] { accent-color: var(--handbook-wine); }
+.session-page .comments-add-btn.comments-action-icon-btn, .session-page .session-stage-actions button,
+.session-page .comment-scroll-btn, .session-page .comment-reader-reset {
+  min-width: 28px;
+  width: 28px;
+  height: 28px;
+  min-height: 28px;
+  padding: 2px;
+  box-sizing: border-box;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  color: var(--session-ink);
+  box-shadow: none;
+}
+.session-page .comments-action-icon { object-fit: contain; }
+.session-page .session-stage-actions .session-focus-toggle,
+.session-page .comment-reader-reset, .session-page .comment-scroll-btn {
+  display: inline-grid;
+  place-items: center;
+  font: 600 18px/1 "Segoe UI Symbol", system-ui, sans-serif;
+  padding: 0;
+}
+.session-page :is(.comment-pagination, .comment-view-controls, .comment-insert-control, .comment-narrator-actions, .comments-form-bar, .comment-quick-tools, .session-stage-actions, .comment-turn-actions) button:enabled:hover,
+.session-page :is(.comment-delete-btn:enabled, .session-intro-toggle):hover {
+  background: #e6d3ac75;
+  color: #24170c;
+  border-color: #88683f99;
+  box-shadow: none;
+  filter: none;
+  transform: none;
+}
+.session-page :is(.comment-pagination, .comment-view-controls, .comment-insert-control, .comment-narrator-actions, .comments-form-bar, .comment-quick-tools, .session-stage-actions, .comment-turn-actions) :is(button,input,select):focus-visible,
+.session-page :is(.comment-delete-btn, .session-intro-toggle):focus-visible {
+  outline: 2px solid #754d1d;
+  outline-offset: 1px;
+}
+.session-page .scene-time-event-meta span {
+  color: #2e1b0c;
+  background: #f7e6c6;
+  border-color: #9e7c49;
+  font: 600 .8rem/1.3 var(--handbook-text);
+  letter-spacing: .01em;
+}
+.session-page .scene-time-event-kicker { font-size: .73rem; }
+.session-page .comment-pagination-summary { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .3rem; }
+.session-page .session-status-grid > div {
+  padding: .5rem .65rem;
+  background: var(--session-tint);
+  border-color: var(--session-line);
+  box-shadow: none;
+}
+@container session-content (max-width: 560px) {
+  .session-page .session-stage-head { position: relative; }
+  .session-page :is(.session-status, .session-stage-actions) { position: static; }
+  .session-page .session-status-panel {
+    position: absolute;
+    inset: calc(100% + .35rem) 0 auto auto;
+    width: min(390px, 100%);
+    max-height: 45dvh;
+    box-sizing: border-box;
+    overflow-y: auto;
+  }
+  .session-page .session-status-panel::before { display: none; }
+  .session-page .session-stage-actions .session-focus-toggle { flex-basis: 28px; }
+  .session-page .scene-time-event-panel {
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 5px 10px;
+    padding: 8px 10px;
+  }
+  .session-page .scene-time-event-actions { grid-column: 1 / -1; justify-self: end; }
+  .session-page .scene-time-event-icon { width: 36px; height: 36px; }
+  .session-page .comment-view-controls { justify-content: flex-start; gap: 5px; }
+  .session-page .comment-view-controls-label { position: absolute; clip-path: inset(50%); }
+  .session-page .comment-view-controls button { flex: 0 1 auto; padding: 4px 8px; font-size: .77rem; }
+  .session-page .comment-pagination-summary .comment-pagination-btn { font-size: .75rem; padding: 4px 6px; }
+  .session-page .comment-jump-search { flex-basis: min(230px, 100%); max-width: none; }
+  .session-page .comment-turn-bar { justify-content: center; }
+  .session-page .comments-form-bar { gap: 3px; justify-content: center; }
+  .session-page.session-focus-mode .comments-form-bar { padding-inline: 8px; }
+}
+@container session-content (max-width: 430px) {
+  .session-page .scene-clock { flex-basis: 100%; }
+}
+@container session-content (max-width: 388px) {
+  .session-page .comment-jump-search { flex-basis: 100%; }
+  .session-page .comment-reader-controls { flex: 1 1 170px; }
+  .session-page .comment-jump-status { flex-basis: 100%; }
+  .session-page .comments-form-bar {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    justify-items: center;
+  }
+  .session-page .comments-form-hint { grid-column: 1 / -1; }
 }

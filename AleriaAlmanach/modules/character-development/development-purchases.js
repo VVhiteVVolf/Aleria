@@ -1,3 +1,4 @@
+import { normalizeMagicTraitSelection } from './development-magic-traits.js';
 import { getCenyrClassDefinitions } from '../classes/cenyr/cenyr-class-registry.js';
 import { getCenyrClassProgression } from '../classes/cenyr/cenyr-class-progression.js';
 import { getAldrimarClassDefinitions } from '../classes/aldrimar/aldrimar-class-registry.js';
@@ -11,6 +12,7 @@ import { getCharacterClassIds } from './character-training-state.js';
 import { getDevelopmentTraitId, getDevelopmentTechniqueId } from './development-entry-reference.js';
 import { getRetiredDevelopmentTrait, getOwnedRetiredDevelopmentTraits } from './development-retired-traits.js';
 import { normalizeSpiritualTraitSelection } from './development-spiritual-traits.js';
+import { applyLearningPurchases, getPlannedDevelopment } from './development-learning-purchases.js';
 
 let catalog;
 export function getDevelopmentAttackCatalog() {
@@ -51,7 +53,7 @@ export function getDevelopmentSummary(profile) {
 }
 export function applyDevelopmentChoices(profile, plan) {
   const next = structuredClone(profile), errors = [], changes = [];
-  const development = normalizeDevelopment({ ...next.progression?.development, ...plan.development });
+  const development = getPlannedDevelopment(next, plan.development);
   next.progression.development = development;
   const known = new Set(next.techniques.map(getDevelopmentTechniqueId));
   const level = next.progression.level + next.progression.specialLevels;
@@ -70,7 +72,8 @@ export function applyDevelopmentChoices(profile, plan) {
     known.add(entry.technique.id);
     changes.push({ key: `purchase-${entry.technique.id}`, label: `Attackenkauf · ${entry.className}`, before: '—', after: `${entry.technique.name} (${cost} Punkte)` });
   }
-  const selected = new Set(normalizeSpiritualTraitSelection(plan.traitIds || []));
+  applyLearningPurchases(next, plan, changes, errors);
+  const selected = new Set(normalizeMagicTraitSelection(normalizeSpiritualTraitSelection(plan.traitIds || [])));
   const managed = new Set(DEVELOPMENT_TRAITS.map(t => t.id));
   const ownedRetired = new Set(getOwnedRetiredDevelopmentTraits(profile).map(trait=>trait.id));
   for(const id of selected)if(!managed.has(id)&&!ownedRetired.has(id))errors.push(`Unbekannter Trait: ${id}`);

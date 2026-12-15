@@ -1,0 +1,127 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-15T12:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Barbierstube Branwydd/beda-branwydd.json",
+  "source": {
+    "familyId": "haus-branwydd",
+    "personId": "beda-branwydd"
+  },
+  "character": {
+    "name": "Beda Brânwydd",
+    "title": "Barbierin",
+    "fraktion": "Haus Brânwydd",
+    "role": "Barbierin",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Zum langen Kamm · Gwynthor-Stadt",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "Beda nimmt die nächste Kundschaft auf der Bank neben ihrer Schwester in Empfang.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-15T12:00:00.000Z",
+    "updatedAt": "2026-12-15T12:00:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/beda-branwydd-v1.webp",
+    "emotes": [],
+    "emotesOverride": false,
+    "imageSetSchemaVersion": 0,
+    "imageSets": [],
+    "activeImageSetId": "",
+    "imageSetsOverride": false,
+    "inventory": null,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Beda Brânwydd",
+      "stats": [
+        {
+          "label": "Geburtsjahr",
+          "value": "1718"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Barbierin"
+        },
+        {
+          "label": "Ort",
+          "value": "Zum langen Kamm · Gwynthor-Stadt"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/beda-branwydd-v1.webp",
+        "biographyTitle": "Barbierin",
+        "biographyText": "<p>Beda nimmt die nächste Kundschaft auf der Bank neben ihrer Schwester in Empfang.</p>",
+        "documentsTitle": "Familie und Barbierstube",
+        "documents": [
+          {
+            "title": "Haus Brânwydd",
+            "text": "Eintrag im Stammbaum.",
+            "link": "../Stammbäume/Stammbaum.html?family=haus-branwydd&mode=view&person=beda-branwydd"
+          },
+          {
+            "title": "Zum langen Kamm",
+            "text": "Die Barbierstube am Markt von Gwynthor.",
+            "link": "./AleriaAlmanach.html?entry=branwydd-barbierstube"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--haus-branwydd--beda-branwydd"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-branwydd--beda-branwydd",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1718",
+      "death": "",
+      "houseId": "house-branwydd",
+      "houseName": "Haus Brânwydd",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-branwydd",
+          "personId": "beda-branwydd",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-15T12:00:00.000Z",
+          "lastSyncedAt": "2026-12-15T12:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-branwydd&mode=view&person=beda-branwydd",
+          "fingerprint": "{\"name\":\"Beda Brânwydd\",\"title\":\"Barbierin\",\"birth\":\"1718\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-branwydd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-branwydd/beda-branwydd-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"talaneth-gwyllach\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gwyllach--talaneth-gwyllach\",\"name\":\"Talaneth Gwyllach\"},{\"personId\":\"unknown-talaneth-spouse\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--unknown-talaneth-spouse\",\"name\":\"Emlyn Brânwydd\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "talaneth-gwyllach",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-gwyllach--talaneth-gwyllach",
+            "name": "Talaneth Gwyllach"
+          },
+          {
+            "personId": "unknown-talaneth-spouse",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--family-tree--unknown-talaneth-spouse",
+            "name": "Emlyn Brânwydd"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--haus-branwydd--beda-branwydd",
+    "age": 22
+  }
+}

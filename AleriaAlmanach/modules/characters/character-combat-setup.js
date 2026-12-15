@@ -1,6 +1,7 @@
+import { refreshLearningBrowser } from '../character-development/learning-browser.js';
 import { renderDevelopmentOverview, handleDevelopmentAction } from '../character-development/development-overview.js';
 import { getDevelopmentAttributePreview } from '../character-development/development-attribute-preview.js';
-import { updateDevelopmentPlan } from '../character-development/development-plan-input.js';
+import { isCommittedDevelopmentSearch, updateDevelopmentPlan } from '../character-development/development-plan-input.js';
 import { renderCreationSkillsStep, renderCreationClassStep, renderCreationClassOptions, getCreationProficiencyLabel } from '../character-development/creation-training-ui.js';
 import { updateCreationTrainingChoice, acceptCreationSkillSuggestions, acceptCreationClassSuggestions, getSelectedCreationClasses, createCreationTrainingChoices } from '../character-development/creation-training-model.js';
 import { renderCreationDevelopmentStep, renderCreationResourcesStep, renderCreationDevelopmentReview,
@@ -161,7 +162,7 @@ function renderReviewStep(draft, preview) {
     <div class="cp-setup-review-grid">
       <article><span>Ausgang</span><strong>${escapeHtml(ancestry?.label || '—')} · ${escapeHtml(background?.label || '—')} · ${escapeHtml(getSelectedCreationClasses(draft).map(c=>c.label).join(' / ') || '—')}</strong><small>${skipped.has('templates') ? 'Herkunft wird nicht angewandt.' : 'Herkunft und gewählte Ausbildungen werden verknüpft.'}</small></article>
       <article><span>Wirksame Attribute</span><strong>${attributes.map(attribute => `${attribute.shortLabel} ${attribute.score}`).join(' · ')}</strong><small>Nach Steigerungen, aktiven Merkmalen und Obergrenzen. ${skipped.has('attributes') ? 'Vorhandene Grundwerte bleiben bestehen.' : CHARACTER_CREATION_METHODS.find(method => method.id === draft.attributeMethod)?.label}</small></article>
-      <article><span>Fertigkeiten</span><strong>${Object.values(draft.skillChoices).filter(value=>value!=='none').length} manuell gewählte Fertigkeiten</strong><small>${skipped.has('skills') ? 'Vorhandene Ausbildung bleibt bestehen.' : 'Nur deine Auswahl wird angewandt.'}</small></article>
+      <article><span>Fertigkeiten</span><strong>${preview.profile.skills.filter(skill => skill.proficiency !== 'none').length} mit Ausbildung oder Expertise</strong><small>${skipped.has('skills') ? 'Vorhandene Ausbildung bleibt bestehen.' : 'Nur deine Auswahl wird angewandt.'}</small></article>
       <article><span>Kampf & Ressourcen</span><strong>${escapeHtml(getSelectedCreationClasses(draft).map(c=>c.label).join(' / ')||'Freie Ausbildung')} · Gesamtstufe ${preview.after.level}</strong><small>Die Ausrüstung bleibt individuell. ${draft.resetLevelOne && !skipped.has('resources') ? 'Frische Grundlage mit gewähltem Aufstieg.' : 'Vorhandene Grundressourcen mit gewählten Anpassungen.'}</small></article>
     </div>
     ${renderCreationDevelopmentReview(preview)}
@@ -205,6 +206,7 @@ function renderSetup({preservePosition=false}={}) {
       </div>
     </footer>
   </section>`;
+  refreshLearningBrowser(activeSetup.root, preview.baseProfile, preview.plan);
   activeSetup.root.querySelector('.cp-setup-body').scrollTop=previousScroll;
   for(const details of activeSetup.root.querySelectorAll('details'))if(previousDetails.has(details.querySelector('summary')?.textContent))details.open=previousDetails.get(details.querySelector('summary').textContent);
   if(focusSelector)activeSetup.root.querySelector(focusSelector)?.focus({preventScroll:true});
@@ -236,6 +238,7 @@ function markCurrentStepIncluded() {
 function handleChange(event) {
   if (!activeSetup || activeSetup.rendering || !activeSetup.root.contains(event.target)) return;
   const target = event.target;
+  if (event.type === 'change' && isCommittedDevelopmentSearch(activeSetup.draft.developmentPlan, target)) return;
   if (updateDevelopmentPlan(activeSetup.draft.developmentPlan, target)) {
     const stepId = CHARACTER_CREATION_STEPS[activeSetup.draft.stepIndex].id;
     if (stepId !== 'review') markCurrentStepIncluded();

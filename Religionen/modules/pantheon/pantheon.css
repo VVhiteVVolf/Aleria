@@ -4,7 +4,7 @@
 .pantheon-cover h1 { color: var(--faith-green); font-size: clamp(38px, 4.8vw, 66px); letter-spacing: -.04em; margin: 15px 0 22px; }
 .pantheon-lead { max-width: 660px; font-size: 17px; color: var(--faith-muted); line-height: 1.85; }
 .pantheon-cover .ink-button { margin-top: 25px; }
-.pantheon-cover figure { text-align: center; padding: 22px; border: 1px solid var(--faith-line); outline: 1px solid var(--faith-line); outline-offset: -7px; background: #fbf6e380; }
+.pantheon-cover figure { text-align: center; padding: 22px; border: 1px solid var(--faith-line); outline: 1px solid var(--faith-line); outline-offset: -7px; background: var(--hb-sheet); }
 .pantheon-cover img { width: 225px; height: 225px; margin: auto; filter: drop-shadow(0 8px 8px #49382420); }
 .pantheon-cover figcaption { font-size: 11px; color: var(--faith-muted); font-style: italic; margin-top: 15px; }
 .pantheon-counts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-block: 3px double var(--faith-line); }

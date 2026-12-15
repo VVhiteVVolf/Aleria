@@ -15,12 +15,7 @@ function renderEditCommentSegmentList() {
     const textareaId = getCommentSegmentTextareaId(segment, true);
     return `
       <div class="comment-segment-card comment-segment-${segment.kind}" data-segment-id="${segment.id}">
-        <div class="comment-segment-head${canRemove ? ' has-remove' : ''}">
-          <div class="comment-segment-title">Abschnitt ${idx + 1}${twins ? ' · Zwillingsdialog' : ''}</div>
-          ${getCommentSegmentDurationControl(segment, true)}
-          ${twins ? '' : `<div class="comment-segment-types">${getSegmentTypeButtons(segment, true)}</div>`}
-          ${canRemove ? `<button type="button" class="comment-segment-remove" data-action="remove-edit-comment-segment" data-segment-id="${escapeHtml(segment.id)}" title="Abschnitt entfernen">&times;</button>` : ''}
-        </div>
+        ${buildCommentSegmentHeader(segment, idx, { canRemove, edit: true })}
         ${twins ? AleriaCommentTwins.renderEditor(segment, true) : `
         ${getCommentSegmentActorControl(segment, true)}
         ${getSegmentSideControl(segment, true)}

@@ -21,7 +21,12 @@ export function evaluateVenueScope(entry, section) {
   const scenes = entry.pages.some(page => page.sessionPage);
   if (!scenes) return { eligible: false, reason: 'Keine begehbare interaktive Szene vorhanden.' };
   if (hasPurchasableGoods(entry)) return { eligible: true, reason: 'Begehbarer Verkaufsort mit Güterangebot.' };
-  if (/badehaus/i.test(entry.title || '') && entry.pages.some(page => page.guildServices?.services?.some(service => /\d[\d.,]*\s+(?:Kupfertaler|Pfennig|Silbertaler|Goldtaler)/i.test(service.terms || ''))))
+  const pricedServices = entry.pages.some(page => page.guildServices?.services?.some(service =>
+    /\d[\d.,]*\s+(?:Kupfertaler|Pfennig|Silbertaler|Goldtaler)/i.test(service.terms || '')));
+  if (pricedServices && /badehaus/i.test(entry.title || ''))
     return { eligible: true, reason: 'Begehbares Badehaus mit konkret bepreisten Leistungen.' };
+  // Ein eigener Dienstleistungsbetrieb liefert sein Szenario mit den Preisen und der Besetzung.
+  if (pricedServices && entry.pages.some(page => page.economyCalculationPage && page.economyCalculation?.scenario?.channels?.length))
+    return { eligible: true, reason: 'Begehbarer Dienstleistungsbetrieb mit eigener Kalkulation.' };
   return { eligible: false, reason: 'Kein konkret erwerbbares Güter- oder Badeangebot.' };
 }

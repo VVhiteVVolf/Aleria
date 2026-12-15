@@ -5,14 +5,14 @@
   align-items: center;
   gap: 0.5rem;
   padding: 0.65rem 0.85rem;
-  color: var(--ink-faded);
+  color: var(--compose-muted, var(--ink-faded));
   font-size: 0.75rem;
 }
 
 [data-comment-editor-appearance] .comment-avatar-size-control input {
   width: 100%;
   min-width: 0;
-  accent-color: var(--gold);
+  accent-color: var(--compose-brass, var(--gold));
   cursor: pointer;
 }
 
@@ -71,4 +71,47 @@
   [data-comment-editor-appearance] .comment-avatar-size-control label {
     grid-column: 1 / -1;
   }
+}
+
+[data-comment-editor-appearance] .comment-narrator-guidance {
+  margin-inline: auto;
+  max-width: 46rem;
+  font: italic .93rem/1.5 var(--handbook-text);
+  color: var(--compose-muted);
+}
+[data-comment-editor-appearance] .comment-avatar-size-control label {
+  font: 500 .85rem/1.35 var(--handbook-text);
+  text-transform: none;
+  color: var(--compose-muted);
+  letter-spacing: 0;
+  margin: 0;
+}
+[data-comment-editor-appearance] .comment-avatar-size-control output { font: 500 .83rem/1.3 var(--handbook-text); }
+[data-comment-editor-appearance] .comment-preview-panel-head .comment-preview-panel-btn {
+  display: grid;
+  place-items: center;
+  width: 32px; height: 32px;
+  padding: 0;
+  font-size: 0;
+  background: #fff7e99e;
+  border: 1px solid var(--compose-line);
+  border-radius: 2px;
+}
+[data-comment-editor-appearance] .comment-preview-panel-btn::before {
+  content: "";
+  width: 18px; height: 18px;
+  background: var(--panel-mark) center / contain no-repeat;
+}
+[data-comment-editor-appearance] [data-comment-preview-collapse] { --panel-mark: var(--hb-icon-back); }
+[data-comment-editor-appearance] [data-comment-preview-collapse].active { --panel-mark: var(--hb-icon-arrow); }
+[data-comment-editor-appearance] [data-comment-preview-maximize] { --panel-mark: url("../public/assets/archive-handbook/werkzeuge/aufziehen-v1.svg"); }
+[data-comment-editor-appearance] [data-comment-preview-maximize].active { --panel-mark: url("../public/assets/archive-handbook/werkzeuge/einklappen-v1.svg"); }
+[data-comment-editor-appearance] .comment-preview-panel-head .comment-preview-panel-btn:hover { border-color: var(--compose-brass); }
+[data-comment-editor-appearance] .preview-collapsed [data-comment-avatar-control="preview"],
+[data-comment-editor-appearance] .preview-collapsed .comment-live-preview-kicker { display: none; }
+#comment-form-overlay .preview-collapsed .comment-preview-panel-head { padding: .5rem; }
+#comment-form-overlay .preview-collapsed .comment-preview-panel-actions { flex-direction: column; }
+@media (max-width: 860px) {
+  #comment-form-overlay .preview-collapsed .comment-preview-panel-actions { flex-direction: row; }
+  #comment-form-overlay .preview-collapsed .comment-compose-preview { min-height: 0; }
 }

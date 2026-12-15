@@ -14,7 +14,14 @@ export function groupPortrait(src, name, className = 'group-member-portrait') {
   return safe ? `<img class="${className}" src="${html(safe)}" alt="${html(name)}" loading="lazy" decoding="async">` : `<span class="${className} group-initial" aria-hidden="true">${html(name?.slice(0, 1) || '·')}</span>`;
 }
 
+const defaultGroupSigns = Object.freeze({
+  '♟': 'people', '◷': 'clock', '⚑': 'book', '⚒': 'bag', '✎': 'quill', '⌖': 'map', '◇': 'star'
+});
+
 export function groupIcon(value, fallback = '◇') {
+  if (!value && Object.hasOwn(defaultGroupSigns, fallback)) {
+    return `<span class="group-icon" data-group-sign="${defaultGroupSigns[fallback]}" aria-hidden="true"></span>`;
+  }
   const safe = imageSource(value);
   return `<span class="group-icon" aria-hidden="true">${safe ? `<img src="${html(safe)}" alt="" loading="lazy">` : html(value || fallback)}</span>`;
 }

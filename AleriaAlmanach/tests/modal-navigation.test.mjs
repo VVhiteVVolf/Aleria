@@ -138,3 +138,28 @@ test('page navigation reveals an active chapter outside the visible strip', () =
   context.initModalNavigation({ querySelector: () => tabs });
   assert.equal(tabs.scrollLeft, 280);
 });
+
+test('chapter navigation keeps the active page visible when rows collapse into a strip', () => {
+  const { context } = navigation();
+  const active = { offsetTop: 104, offsetHeight: 28, offsetLeft: 0, offsetWidth: 140 };
+  const tabs = {
+    isConnected: true, clientHeight: 90, clientWidth: 340, scrollLeft: 0, scrollTop: 0,
+    querySelector: () => active
+  };
+  let resize;
+  let disconnected = false;
+  context.ResizeObserver = class {
+    constructor(callback) { resize = callback; }
+    observe(element) { assert.equal(element, tabs); }
+    disconnect() { disconnected = true; }
+  };
+  context.initModalNavigation({ querySelector: () => tabs });
+  assert.equal(tabs.scrollTop, 42);
+  Object.assign(active, { offsetTop: 0, offsetLeft: 680 });
+  resize();
+  assert.equal(tabs.scrollTop, 0);
+  assert.equal(tabs.scrollLeft, 480);
+  tabs.isConnected = false;
+  resize();
+  assert.ok(disconnected);
+});

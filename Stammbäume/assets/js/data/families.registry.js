@@ -7,7 +7,9 @@ import { HOUSE_DRAIG_FAMILY } from './house-draig-family.js?v=20261104-lore-fixe
 import { HOUSE_HALENRHYD_FAMILY, HOUSE_CAEFFYN_FAMILY } from './gwynthor-horse-studs/stud-families.mjs';
 import { HOUSE_RUDDGRAEN_FAMILY } from './gwynthor-horse-resale/resale-family.mjs';
 import { HOUSE_GARRAEL_FAMILY } from './house-garrael-family.js';
-import { HOUSE_GWYLLACH_FAMILY } from './house-gwyllach-family.js';
+import { HOUSE_GWYLLACH_FAMILY } from './house-gwyllach-family.js?v=20261215-korugan';
+import { HOUSE_BRANWYDD_FAMILY } from './house-branwydd-family.js?v=20261215-toechter';
+import { withBranwyddWives } from './branwydd-llysfaen-marriages.js';
 import { HOUSE_SGRECHIWR_FAMILY } from './house-sgrechiwr-family.js';
 import { HOUSE_HAMNETT_FAMILY } from './house-hamnett-family.js';
 import { HOUSE_GWEFRYDD_FAMILY } from './house-gwefrydd-family.js?v=hausbio-20260911c';
@@ -220,7 +222,7 @@ export const FAMILY_REGISTRY = Object.freeze([
   })),
   familyRecord({id:'haus-hamnett',title:'Haus Hamnett',family:HOUSE_HAMNETT_FAMILY,type:'commoner'}),
   ...CENYR_TERRITORY_COMMONER_FAMILIES.map(family => familyRecord({
-    id: family.document.id, title: family.document.title, family, type: 'commoner'
+    id: family.document.id, title: family.document.title, family: withBranwyddWives(family), type: 'commoner'
   })),
   ...ACCEPTED_REALM_FAMILIES.map(family => familyRecord({ id: family.document.id, title: family.document.title, family })),
   familyRecord({
@@ -431,6 +433,7 @@ export const FAMILY_REGISTRY = Object.freeze([
       ? 'commoner'
       : family.document.houseProfile.rankId === 'laird' ? 'lower-nobility' : 'dynasty'
   })),
+  familyRecord({ id: HOUSE_BRANWYDD_FAMILY.document.id, title: HOUSE_BRANWYDD_FAMILY.document.title, family: HOUSE_BRANWYDD_FAMILY, type: 'commoner' }),
   familyRecord({
     id: 'haus-gwyllach',
     title: 'Haus Gwyllach',

@@ -2,7 +2,7 @@ import { prepareCombatEquipment, reserveCombatEquipment } from '../generated/com
 import { normalizeCombatDistance } from '../generated/combat/combat-rule-distance.js';
 import { withClassPassivePeriods } from '../generated/classes/combat-passives/class-passive-periods.js';
 import { getSceneConditionClock, sceneClockBeforeSegment } from '../generated/scene-time/scene-condition-clock.js';
-import { advanceSubstanceStateMap } from '../generated/character-health/substance-state.js';
+import { advanceTimedCombatState } from '../generated/combat/combat-scene-effects.js';
 import { readItemDefinitionIndex, hydrateItemRecord, prepareUniqueItemClaims } from '../items/item-definition-repository.js';
 import { transferredEquipmentProfile } from '../items/item-transfer-equipment.js';
 import { removeTransferredSceneEquipment } from '../generated/scene-items/scene-item-equipment.js';
@@ -304,7 +304,11 @@ export async function commitCombatCommentOperation(request, {
 
     const workingStates = new Map(historyStates);
     const conditionClock = getSceneConditionClock(allHistory.filter(isTrustedSceneContributionComment));
-    const advanceSubstancesToSegment = index => advanceSubstanceStateMap(workingStates, sceneClockBeforeSegment(conditionClock, metadata.commentSegments, index), entryId);
+    const advanceToSegment = index => {
+      const seconds = sceneClockBeforeSegment(conditionClock, metadata.commentSegments, index);
+      advanceTimedCombatState(workingStates, seconds, entryId);
+      return seconds;
+    };
     const workingInventories = new Map();
     const persistentUpdates = new Map();
     const phaseClock = getCombatPhaseClock(getLatestCombatPhase(contributionHistory));
@@ -323,7 +327,7 @@ export async function commitCombatCommentOperation(request, {
     const uniqueItemMoves = [];
     const locallyClaimedSkills = new Set();
     const resolveSkillEntry = async entry => {
-      advanceSubstancesToSegment(entry.index);
+      advanceToSegment(entry.index);
       const validated = await validateSkillCommentSegments({ database, transaction, request,
         metadata: { ...metadata, commentSegments: enhancedSegments }, history: trustedHistory, sceneClock: conditionClock,
         challengeHistory: allHistory.filter(comment => isTrustedSkillChallengeComment(comment) || isTrustedHerausforderungComment(comment)),
@@ -335,7 +339,7 @@ export async function commitCombatCommentOperation(request, {
     };
 
     const resolveInventoryEntry = async entry => {
-      advanceSubstancesToSegment(entry.index);
+      advanceToSegment(entry.index);
       const descriptor = inventoryDescriptor(entry);
       const recordKey = `${descriptor.persistence.kind}:${descriptor.persistence.recordId}`;
       const record = records.get(recordKey);
@@ -464,7 +468,7 @@ export async function commitCombatCommentOperation(request, {
       while (nextPrecedingEntry < precedingEntries.length && precedingEntries[nextPrecedingEntry].index <= index) {
         await resolvePreceding(precedingEntries[nextPrecedingEntry++]);
       }
-      advanceSubstancesToSegment(index);
+      const sceneClockSeconds = advanceToSegment(index);
       if (primary) {
         const runtime = { beforeStates: historyStates, afterStates: workingStates };
         const error = getEncounterActionValidationError({ ...segment.combatAction, actorId: submitted.actorId }, encounter, runtime);
@@ -576,6 +580,8 @@ export async function commitCombatCommentOperation(request, {
         ruleSources,
         rulePeriods,
         usedRuleFrequencyKeys,
+        sceneId: entryId,
+        sceneClockSeconds,
         startedAction: primary ? null : startedAreaActions.get(index),
         skipResourceCosts: !primary,
         skipAmmunition: !primary,

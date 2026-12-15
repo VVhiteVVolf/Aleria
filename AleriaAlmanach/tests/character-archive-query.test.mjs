@@ -1,6 +1,9 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { createCharacterArchiveIndex, queryCharacterArchive, matchesArchiveSource } from '../modules/character-archive/character-archive-query.js';
+import { createCharacterArchiveIndex, queryCharacterArchive, matchesArchiveSource, resolveArchiveCatalogLink } from '../modules/character-archive/character-archive-query.js';
+import { buildSpellCatalogArchiveEntries } from '../modules/spell-catalog/spell-catalog-archive.js';
+import { listSpellCatalogSchools } from '../modules/spell-catalog/spell-catalog-schools.js';
+import { listSpellCatalogEntries } from '../modules/spell-catalog/spell-catalog.js';
 
 const entries = [
   { id: 'fire-10', kind: 'spell', name: 'Feuer 10', builtin: true, description: 'Flamme', sources: [{ kind: 'character', name: 'Rhiannon' }, { kind: 'creature', name: 'Drache' }], data: { school: 'Elemente' } },
@@ -10,6 +13,31 @@ const entries = [
 ];
 const index = createCharacterArchiveIndex(entries);
 const ids = options => queryCharacterArchive(index, options).map(entry => entry.id);
+
+test('Magieseiten öffnen nur die aktuelle Schulfassung, auch bei Umlauten und ähnlichen Begriffen', () => {
+  const personal = { id: 'my-spell', name: 'Eine Illusion', kind: 'spell', data: { school: 'Illusion' } };
+  const entries = buildSpellCatalogArchiveEntries();
+  const archive = createCharacterArchiveIndex([...entries, personal]);
+  for (const school of listSpellCatalogSchools()) {
+    const filter = resolveArchiveCatalogLink(school.id);
+    assert.equal(filter.search, school.name);
+    const results = queryCharacterArchive(archive, filter);
+    const expected = listSpellCatalogEntries({ catalog: school.id });
+    assert.deepEqual(results.map(entry => entry.data.catalogReference.id).sort(), expected.map(entry => entry.id).sort());
+    assert.deepEqual(queryCharacterArchive(archive, { ...filter, source: 'custom' }), []);
+  }
+  assert.ok(queryCharacterArchive(archive, { kind: 'spell', search: 'Illusion' }).includes(personal));
+  assert.deepEqual(resolveArchiveCatalogLink('elementarismus'), resolveArchiveCatalogLink('elemente'));
+  for (const value of [null, '', 'fremde-schule']) assert.equal(resolveArchiveCatalogLink(value), null);
+});
+
+test('Ein einzelner Zauberlink überspringt ältere gelernte Fassungen mit derselben ID', () => {
+  const current = buildSpellCatalogArchiveEntries().find(entry => entry.data.catalogReference.revision > 1);
+  const old = structuredClone(current);
+  old.data.catalogReference.revision--;
+  const archive = createCharacterArchiveIndex([old, current]);
+  assert.deepEqual(queryCharacterArchive(archive, resolveArchiveCatalogLink(current.data.catalogReference.id)), [current]);
+});
 
 test('a shared template appears under every applicable source instead of only the first', () => {
   assert.deepEqual(ids({ source: 'character' }), ['fire-2', 'fire-10']);

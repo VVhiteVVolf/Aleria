@@ -1,13 +1,15 @@
+@import url('../../shared/handbook/handbook-ornaments.css');
+@import url('../../shared/handbook/handbook-volumes.css');
 @import url('../../shared/layout/responsive-widths.css');
 
 :root {
   color-scheme:light;
-  --paper:#f6f1e5;
+  --paper:var(--handbook-page);
   --card:#fffcf4;
-  --ink:#233b32;
-  --muted:#657268;
-  --gold:#9b702e;
-  --line:#daceb4;
+  --ink:var(--handbook-ink);
+  --muted:var(--handbook-muted);
+  --gold:var(--handbook-sepia);
+  --line:var(--handbook-page-rule);
   --green:#216438;
   --damage:#a73d29;
   --save:#535799;
@@ -23,9 +25,9 @@ html {
 }
 body {
   margin:0;
-  background:radial-gradient(ellipse at 95% 0,#e7ddc3 0,transparent 34rem),var(--paper);
+  background: var(--hb-paper) fixed;
   color:var(--ink);
-  font:16px/1.65 'Segoe UI',Arial,sans-serif
+  font:16px/1.65 var(--handbook-text)
 }
 a {
   color:inherit
@@ -48,7 +50,7 @@ img {
   height:auto
 }
 h1,h2,h3 {
-  font-family:Georgia,'Times New Roman',serif;
+  font-family:var(--handbook-display);
   font-weight:400;
   line-height:1.15
 }
@@ -102,9 +104,9 @@ small {
   top:1rem
 }
 .site-header {
-  max-width:1440px;
+  max-width:none;
   margin:auto;
-  padding:1.15rem 3rem;
+  padding:1rem max(3rem, (100% - 1344px) / 2);
   display:flex;
   align-items:center;
   justify-content:space-between;
@@ -116,7 +118,7 @@ small {
   align-items:center;
   gap:.85rem;
   text-decoration:none;
-  font:1.35rem/1.2 Georgia,serif
+  font:700 1.55rem/1.2 var(--handbook-display)
 }
 .brand img {
   width:54px;
@@ -125,9 +127,9 @@ small {
 }
 .brand small {
   display:block;
-  font:600 .59rem/1.5 'Segoe UI',sans-serif;
+  font:600 .61rem/1.5 var(--handbook-text);
   letter-spacing:.2em;
-  color:var(--gold);
+  color:var(--handbook-brass);
   margin-bottom:.3rem
 }
 .site-header nav {
@@ -214,19 +216,14 @@ main {
   margin:1.8rem 0
 }
 .button {
-  display:inline-block;
-  background:var(--ink);
-  color:#f6edd5;
+  display:inline-flex;
+  align-items:center;
+  --volume-sign:var(--hb-icon-compass);
   padding:.85rem 1.25rem;
-  border:1px solid #42614e;
-  border-radius:4px;
+  border:1px solid transparent;
   text-decoration:none;
   font-size:.84rem;
-  font-weight:600;
-  box-shadow:0 4px 0 #193126
-}
-.button:hover {
-  background:#345641
+  font-weight:600
 }
 .text-link {
   font-size:.85rem;
@@ -240,7 +237,7 @@ main {
   border:1px solid #b99c62;
   border-radius:180px 180px 12px 12px;
   box-shadow:var(--shadow);
-  background:#e9dfc8
+  background:var(--hb-sheet)
 }
 .hero-art img {
   display:block;
@@ -339,7 +336,7 @@ main {
   position:relative;
   padding:1.5rem;
   border-top:2px solid #b09660;
-  background:linear-gradient(140deg,#fffcf4,#f0e8d5);
+  background:var(--hb-sheet);
   border-radius:0 0 8px 8px
 }
 .decision-number {
@@ -358,8 +355,8 @@ main {
   display:grid;
   grid-template-columns:1.45fr 1fr;
   gap:2rem;
-  background:#e9eee3;
-  border:1px solid #b9c9b0;
+  background:var(--hb-sheet);
+  border:1px solid var(--line);
   border-radius:8px;
   padding:1.6rem;
   margin:1.5rem 0
@@ -454,7 +451,7 @@ main {
 .combo {
   display:flex;
   flex-direction:column;
-  background:var(--card);
+  background:var(--hb-sheet);
   border:1px solid var(--line);
   border-top:3px solid #a88d57;
   padding:1.65rem;
@@ -568,7 +565,7 @@ main {
 }
 .weapon-card {
   text-align:center;
-  background:#ede5d3;
+  background:var(--hb-paper);
   border:1px solid var(--line);
   border-radius:8px;
   padding:1rem
@@ -596,7 +593,7 @@ main {
   grid-template-columns:200px minmax(0,1fr);
   gap:2rem;
   border:1px solid var(--line);
-  background:var(--card);
+  background:var(--hb-sheet);
   padding:1.8rem;
   border-radius:8px;
   margin:1.5rem 0;
@@ -652,11 +649,11 @@ main {
   font-size:.86rem
 }
 .guide-conclusion {
-  background:var(--ink);
-  color:var(--paper);
+  background:var(--hb-cover);
+  color:var(--handbook-light);
   padding:2.5rem;
-  border-radius:8px;
-  border:1px solid #b29256
+  border:5px solid transparent;
+  border-image:var(--hb-frame)
 }
 .guide-conclusion .eyebrow {
   color:#d7b879

@@ -1,5 +1,3 @@
-import { ACCOUNT_BUTTON_ART } from './account-avatar-catalog.js';
-
 export function renderAccountAccess(root, dialog, access, readyToEdit = true) {
   const find = role => dialog.querySelector(`[data-role="${role}"]`);
   const ready = !!access?.authenticated;
@@ -27,8 +25,6 @@ export function renderAccountMode(form, dialog) {
   dialog.querySelector('[data-role="registration-profile"]').hidden = login;
   dialog.querySelector('[data-role="verification-choice"]').hidden = login;
   for (const input of dialog.querySelectorAll('[data-role="registration-profile"] input')) input.disabled = login;
-  dialog.querySelector('[data-role="account-submit"]').setAttribute('aria-label', login ? 'Zurück ans Lagerfeuer' : 'Gildenpass anlegen');
-  dialog.querySelector('[data-role="account-submit-image"]').src = login ? ACCOUNT_BUTTON_ART.login : ACCOUNT_BUTTON_ART.register;
-  dialog.querySelector('[data-role="account-submit-image"]').alt = login ? 'Anmelden' : 'Registrieren';
+  dialog.querySelector('[data-role="account-submit"]').textContent = login ? 'Zurück ans Lagerfeuer' : 'Gildenpass anlegen';
   dialog.querySelector('[data-role="account-hint"]').textContent = login ? 'Du wechselst zu einem bestehenden Konto. Sichere deinen bisherigen Browserzugang zuerst, wenn du seine Nutzer-ID und Rechte behalten möchtest. Konten werden nicht automatisch zusammengeführt.' : 'E-Mail und Passwort sichern deinen bisherigen Browserzugang. Deine Nutzer-ID und vorhandenen Rechte bleiben erhalten.';
 }

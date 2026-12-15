@@ -92,30 +92,30 @@ function getTopicBoardExcerpt(value, maximum = 165) {
 function renderTopicBoardSummaryMeta(proposal) {
   const travel = proposal.travel || {};
   const items = [
-    proposal.timeframe ? { icon: '◷', value: proposal.timeframe } : null,
-    proposal.location ? { icon: '⌖', value: proposal.location } : null,
+    proposal.timeframe ? { icon: 'clock', value: proposal.timeframe } : null,
+    proposal.location ? { icon: 'map', value: proposal.location } : null,
     travel.enabled && travel.totalDays !== null
-      ? { icon: '⌛', value: `${travel.totalDays} ${travel.totalDays === 1 ? 'Tag' : 'Tage'} Reise` }
-      : (proposal.duration ? { icon: '⌛', value: proposal.duration } : null),
-    proposal.vehicle ? { icon: '❖', value: proposal.vehicle } : null
+      ? { icon: 'calendar', value: `${travel.totalDays} ${travel.totalDays === 1 ? 'Tag' : 'Tage'} Reise` }
+      : (proposal.duration ? { icon: 'calendar', value: proposal.duration } : null),
+    proposal.vehicle ? { icon: 'path', value: proposal.vehicle } : null
   ].filter(Boolean).slice(0, 3);
   if (!items.length) return '<span class="topic-board-summary-meta-empty">Planung noch offen</span>';
-  return items.map(item => `<span><i aria-hidden="true">${item.icon}</i>${topicBoardEscape(item.value)}</span>`).join('');
+  return items.map(item => `<span><i data-topic-sign="${item.icon}" aria-hidden="true"></i>${topicBoardEscape(item.value)}</span>`).join('');
 }
 
 function renderTopicBoardMeta(proposal) {
   const items = [
-    proposal.timeframe ? { icon: '◷', label: 'Zeit', value: proposal.timeframe } : null,
-    proposal.duration ? { icon: '⌛', label: 'Dauer', value: proposal.duration } : null,
-    proposal.location ? { icon: '⌖', label: 'Ort', value: proposal.location } : null
+    proposal.timeframe ? { icon: 'clock', label: 'Zeit', value: proposal.timeframe } : null,
+    proposal.duration ? { icon: 'calendar', label: 'Dauer', value: proposal.duration } : null,
+    proposal.location ? { icon: 'map', label: 'Ort', value: proposal.location } : null
   ].filter(Boolean);
   if (!items.length && !proposal.vehicle) return '';
   return `<div class="topic-board-meta">
-    ${items.map(item => `<div class="topic-board-meta-item"><span aria-hidden="true">${item.icon}</span><div><small>${item.label}</small><strong>${topicBoardEscape(item.value)}</strong></div></div>`).join('')}
+    ${items.map(item => `<div class="topic-board-meta-item"><span data-topic-sign="${item.icon}" aria-hidden="true"></span><div><small>${item.label}</small><strong>${topicBoardEscape(item.value)}</strong></div></div>`).join('')}
     ${proposal.vehicle ? `<div class="topic-board-meta-item topic-board-vehicle">
       ${topicBoardImage(proposal.vehicleIconUrl)
         ? `<img src="${topicBoardImage(proposal.vehicleIconUrl)}" alt="" loading="lazy" decoding="async">`
-        : '<span aria-hidden="true">❖</span>'}
+        : '<span data-topic-sign="path" aria-hidden="true"></span>'}
       <div><small>Vehikel</small><strong>${topicBoardEscape(proposal.vehicle)}</strong></div>
     </div>` : ''}
   </div>`;
@@ -134,13 +134,13 @@ function renderTopicBoardProposalCard(input, options = {}) {
   const description = topicBoardEscape(proposal.description || 'Noch keine nähere Beschreibung.')
     .replace(/\n/g, '<br>');
   const actions = preview ? '' : `<div class="topic-board-card-actions is-persistent">
-    ${archived ? `<span class="topic-board-vote-history">✦ ${proposal.voteCount} ${proposal.voteCount === 1 ? 'gemeinsame Stimme' : 'gemeinsame Stimmen'}</span>` : `<button type="button" data-topic-board-action="vote" data-topic-board-id="${topicBoardEscape(proposal.id)}" aria-pressed="${viewerVoted}" aria-label="${viewerVoted ? 'Stimme zurücknehmen' : 'Für diesen Play stimmen'}">
-      <span class="topic-board-vote-seal" aria-hidden="true">${viewerVoted ? '✓' : '✦'}</span>
+    ${archived ? `<span class="topic-board-vote-history"><span data-topic-sign="star" aria-hidden="true"></span> ${proposal.voteCount} ${proposal.voteCount === 1 ? 'gemeinsame Stimme' : 'gemeinsame Stimmen'}</span>` : `<button type="button" data-topic-board-action="vote" data-topic-board-id="${topicBoardEscape(proposal.id)}" aria-pressed="${viewerVoted}" aria-label="${viewerVoted ? 'Stimme zurücknehmen' : 'Für diesen Play stimmen'}">
+      <span class="topic-board-vote-seal" data-topic-sign="${viewerVoted ? 'check' : 'star'}" aria-hidden="true"></span>
       <span>${viewerVoted ? 'Deine Stimme' : 'Würde ich gern spielen'}</span>
       <strong>${proposal.voteCount}</strong>
     </button>`}
     <button type="button" data-topic-board-action="edit" data-topic-board-id="${topicBoardEscape(proposal.id)}">Bearbeiten</button>
-    <button type="button" data-topic-board-action="${archived ? 'restore' : 'archive'}" data-topic-board-id="${topicBoardEscape(proposal.id)}">${archived ? 'Wieder öffnen' : 'Gespielt ✓'}</button>
+    <button type="button" data-topic-board-action="${archived ? 'restore' : 'archive'}" data-topic-board-id="${topicBoardEscape(proposal.id)}">${archived ? 'Wieder öffnen' : 'Gespielt <span data-topic-sign="check" aria-hidden="true"></span>'}</button>
   </div>`;
   const summaryTag = preview ? 'div' : 'button';
   const summaryAttributes = preview
@@ -162,7 +162,7 @@ function renderTopicBoardProposalCard(input, options = {}) {
       </span>
       ${globalThis.AleriaTopicBoardScheduleUI.renderBadge(proposal.schedule, { archived })}
       <span class="topic-board-summary-cast">${renderTopicBoardPortraits(proposal.participants, { compact: true })}${proposal.participants.length ? `<span class="topic-board-cast-count">${proposal.participants.length} ${proposal.participants.length === 1 ? 'Figur' : 'Figuren'}</span>` : ''}</span>
-      ${preview ? '' : `<span class="topic-board-summary-chevron" aria-hidden="true">⌄</span>`}
+      ${preview ? '' : `<span class="topic-board-summary-chevron" data-topic-sign="arrow" aria-hidden="true"></span>`}
     </${summaryTag}>
     <div class="topic-board-card-details" id="${detailId}" data-topic-board-details${expanded ? '' : ' hidden'}>
       <div class="topic-board-description">${description}</div>
@@ -211,7 +211,7 @@ function renderTopicBoardList() {
   }
   const filtered = globalThis.AleriaTopicBoardListState.hasFilters();
   list.innerHTML = `<div class="topic-board-empty">
-    <span aria-hidden="true">${filtered ? '⌕' : (state.view === TOPIC_BOARD_STATUS_ARCHIVED ? '⌂' : '✦')}</span>
+    <span data-topic-sign="${filtered ? 'search' : (state.view === TOPIC_BOARD_STATUS_ARCHIVED ? 'book' : 'quill')}" aria-hidden="true"></span>
     <h3>${filtered ? 'Keine passenden Plays' : (state.view === TOPIC_BOARD_STATUS_ARCHIVED ? 'Eure Geschichten warten noch' : 'Euer nächstes Kapitel wartet')}</h3>
     <p>${filtered ? 'Passe die Filter an oder setze sie zurück.' : (state.view === TOPIC_BOARD_STATUS_ARCHIVED ? 'Gespielte Plays erscheinen später hier.' : 'Haltet eine Idee für euren nächsten gemeinsamen Play fest.')}</p>
     ${filtered
@@ -244,11 +244,11 @@ function renderTopicBoardIconField(kind, label, iconUrl) {
   const safeIcon = topicBoardImage(iconUrl);
   return `<div class="topic-board-icon-field">
     <div class="topic-board-icon-preview" data-topic-board-icon-preview="${kind}">
-      ${safeIcon ? `<img src="${safeIcon}" alt="" loading="lazy" decoding="async">` : '<span aria-hidden="true">✦</span>'}
+      ${safeIcon ? `<img src="${safeIcon}" alt="" loading="lazy" decoding="async">` : '<span data-topic-sign="star" aria-hidden="true"></span>'}
     </div>
     <div><strong>${topicBoardEscape(label)}</strong><small>${safeIcon ? 'Icon gewählt' : 'Noch kein Icon gewählt'}</small></div>
     <button type="button" data-topic-board-action="pick-icon" data-topic-board-icon-target="${kind}">Iconverzeichnis</button>
-    ${safeIcon ? `<button class="topic-board-icon-clear" type="button" data-topic-board-action="clear-icon" data-topic-board-icon-target="${kind}" aria-label="${topicBoardEscape(label)} entfernen">×</button>` : ''}
+    ${safeIcon ? `<button class="topic-board-icon-clear" type="button" data-topic-board-action="clear-icon" data-topic-board-icon-target="${kind}" aria-label="${topicBoardEscape(label)} entfernen"><span data-topic-sign="close" aria-hidden="true"></span></button>` : ''}
   </div>`;
 }
 
@@ -344,7 +344,7 @@ function openTopicBoardEditor(proposalId = '') {
   editor.innerHTML = `<form class="topic-board-form" data-topic-board-form>
     <header>
       <div><small>${proposal ? 'Gemeinsamen Play überarbeiten' : 'Ein neues Kapitel'}</small><h3>${proposal ? 'Play bearbeiten' : 'Was möchtet ihr spielen?'}</h3></div>
-      <button type="button" data-topic-board-action="close-editor" aria-label="Editor schließen">×</button>
+      <button type="button" data-topic-board-action="close-editor" aria-label="Editor schließen"><span data-topic-sign="close" aria-hidden="true"></span></button>
     </header>
       <nav class="topic-board-editor-sections" role="tablist" aria-label="Bearbeitungsbereiche">
         <button type="button" role="tab" id="topic-tab-content" aria-controls="topic-panel-content" data-topic-board-action="scroll-editor-section" data-topic-board-editor-section-target="content">Inhalt</button>

@@ -108,6 +108,26 @@
     "Charakter Archiv Exporte/Avatarsets-20261129/caer-ysgellfor/tegan-maesren.json",
     "Charakter Archiv Exporte/Avatarsets-20261129/caer-ysgellfor/tegid.json",
     "Charakter Archiv Exporte/Avatarsets-20261129/caer-ysgellfor/thalen.json",
+    "Charakter Archiv Exporte/Barbierstube Branwydd/aled-branwydd.json",
+    "Charakter Archiv Exporte/Barbierstube Branwydd/alwen-branwydd.json",
+    "Charakter Archiv Exporte/Barbierstube Branwydd/arianell-branwydd.json",
+    "Charakter Archiv Exporte/Barbierstube Branwydd/beda-branwydd.json",
+    "Charakter Archiv Exporte/Barbierstube Branwydd/catrin-branwydd.json",
+    "Charakter Archiv Exporte/Barbierstube Branwydd/cynog-branwydd.json",
+    "Charakter Archiv Exporte/Barbierstube Branwydd/dyfan-branwydd.json",
+    "Charakter Archiv Exporte/Barbierstube Branwydd/eifion-branwydd.json",
+    "Charakter Archiv Exporte/Barbierstube Branwydd/elenid-branwydd.json",
+    "Charakter Archiv Exporte/Barbierstube Branwydd/enid-branwydd.json",
+    "Charakter Archiv Exporte/Barbierstube Branwydd/garan-branwydd.json",
+    "Charakter Archiv Exporte/Barbierstube Branwydd/llio-branwydd.json",
+    "Charakter Archiv Exporte/Barbierstube Branwydd/madog-branwydd.json",
+    "Charakter Archiv Exporte/Barbierstube Branwydd/merfyn-branwydd.json",
+    "Charakter Archiv Exporte/Barbierstube Branwydd/rhun-branwydd.json",
+    "Charakter Archiv Exporte/Barbierstube Branwydd/sioned-branwydd.json",
+    "Charakter Archiv Exporte/Barbierstube Branwydd/teilo-branwydd.json",
+    "Charakter Archiv Exporte/Barbierstube Branwydd/unknown-anelen-spouse.json",
+    "Charakter Archiv Exporte/Barbierstube Branwydd/unknown-mablen-spouse.json",
+    "Charakter Archiv Exporte/Barbierstube Branwydd/unknown-talaneth-spouse.json",
     "Charakter Archiv Exporte/Bestätigte Bogenrevisionen 2026-11-02/6atOllMA637Z2VNAZAxf.json",
     "Charakter Archiv Exporte/Bestätigte Bogenrevisionen 2026-11-02/FKiXsSWVoV74rTgmpPip.json",
     "Charakter Archiv Exporte/Bestätigte Bogenrevisionen 2026-11-02/HjDXMMexahez1G0rJrBE.json",
@@ -1381,8 +1401,8 @@
     "Charakter Archiv Exporte/zitteraale-schlickzahn-2026-10-21.json",
     "Charakter Archiv Exporte/zitteraale-schwarzer-zitteraal-2026-10-21.json"
   ],
-  "sourceExportedAt": "2026-12-08T12:00:00.000Z",
-  "count": 948,
+  "sourceExportedAt": "2026-12-15T12:00:00.000Z",
+  "count": 968,
   "records": [
     {
       "recordId": "character--kCmUm4WvMZDYetqrSWQ0",
@@ -56748,6 +56768,1206 @@
           }
         }
       }
+    },
+    {
+      "recordId": "character--person--family-tree--unknown-mablen-spouse",
+      "name": "Iorath Brânwydd",
+      "aliases": [],
+      "worldPersonId": "person--family-tree--unknown-mablen-spouse",
+      "firestoreDocumentId": "person--family-tree--unknown-mablen-spouse",
+      "firestoreDocumentIds": [
+        "person--family-tree--unknown-mablen-spouse"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-branwydd",
+        "label": "Haus Brânwydd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-branwydd/iorath-branwydd--person--family-tree--unknown-mablen-spouse/character.json",
+      "contentHash": "fbe7b51dc94c1c622be2ff1d58adb946439631c49ebb8d0abaf8723d568f4d10",
+      "directory": {
+        "sourceHash": "fbe7b51dc94c1c622be2ff1d58adb946439631c49ebb8d0abaf8723d568f4d10",
+        "fields": {
+          "name": "Iorath Brânwydd",
+          "title": "Oberhaupt des Hauses",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/iorath-branwydd-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Brânwydd",
+          "role": "Oberhaupt des Hauses",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zum langen Kamm · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-15T12:00:00.000Z",
+          "updatedAt": "2026-12-15T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--family-tree--unknown-mablen-spouse"
+          },
+          "genealogy": {
+            "worldPersonId": "person--family-tree--unknown-mablen-spouse",
+            "houseId": "house-branwydd",
+            "houseName": "Haus Brânwydd",
+            "birth": "1654",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-branwydd",
+                "personId": "unknown-mablen-spouse"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--family-tree--unknown-mablen-spouse"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-branwydd--rhun-branwydd",
+      "name": "Rhun Brânwydd",
+      "aliases": [],
+      "worldPersonId": "person--haus-branwydd--rhun-branwydd",
+      "firestoreDocumentId": "person--haus-branwydd--rhun-branwydd",
+      "firestoreDocumentIds": [
+        "person--haus-branwydd--rhun-branwydd"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-branwydd",
+        "label": "Haus Brânwydd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-branwydd/rhun-branwydd--person--haus-branwydd--rhun-branwydd/character.json",
+      "contentHash": "969b39ab7fc44502b4dbd10c2c0d9016005c2a8d48967e1adc6c243aa2af42ec",
+      "directory": {
+        "sourceHash": "969b39ab7fc44502b4dbd10c2c0d9016005c2a8d48967e1adc6c243aa2af42ec",
+        "fields": {
+          "name": "Rhun Brânwydd",
+          "title": "Leitung der Marktstube",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/rhun-branwydd-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Brânwydd",
+          "role": "Leitung der Marktstube",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zum langen Kamm · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-15T12:00:00.000Z",
+          "updatedAt": "2026-12-15T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-branwydd--rhun-branwydd"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-branwydd--rhun-branwydd",
+            "houseId": "house-branwydd",
+            "houseName": "Haus Brânwydd",
+            "birth": "1684",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-branwydd",
+                "personId": "rhun-branwydd"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-branwydd--rhun-branwydd"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-branwydd--llio-branwydd",
+      "name": "Llio Brânwydd",
+      "aliases": [],
+      "worldPersonId": "person--haus-branwydd--llio-branwydd",
+      "firestoreDocumentId": "person--haus-branwydd--llio-branwydd",
+      "firestoreDocumentIds": [
+        "person--haus-branwydd--llio-branwydd"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-branwydd",
+        "label": "Haus Brânwydd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-branwydd/llio-branwydd--person--haus-branwydd--llio-branwydd/character.json",
+      "contentHash": "51df3335bb87c9ab222eaf97065f708b2c1e9de950f7e4202cee96773d58489d",
+      "directory": {
+        "sourceHash": "51df3335bb87c9ab222eaf97065f708b2c1e9de950f7e4202cee96773d58489d",
+        "fields": {
+          "name": "Llio Brânwydd",
+          "title": "Barbierin",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/llio-branwydd-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Brânwydd",
+          "role": "Barbierin",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zum langen Kamm · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-15T12:00:00.000Z",
+          "updatedAt": "2026-12-15T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-branwydd--llio-branwydd"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-branwydd--llio-branwydd",
+            "houseId": "house-branwydd",
+            "houseName": "Haus Brânwydd",
+            "birth": "1713",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-branwydd",
+                "personId": "llio-branwydd"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-branwydd--llio-branwydd"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-branwydd--madog-branwydd",
+      "name": "Madog Brânwydd",
+      "aliases": [],
+      "worldPersonId": "person--haus-branwydd--madog-branwydd",
+      "firestoreDocumentId": "person--haus-branwydd--madog-branwydd",
+      "firestoreDocumentIds": [
+        "person--haus-branwydd--madog-branwydd"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-branwydd",
+        "label": "Haus Brânwydd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-branwydd/madog-branwydd--person--haus-branwydd--madog-branwydd/character.json",
+      "contentHash": "e043ab77340e3da1677191d906785c575e45f9f73c0d7ee293c994f30ef70bad",
+      "directory": {
+        "sourceHash": "e043ab77340e3da1677191d906785c575e45f9f73c0d7ee293c994f30ef70bad",
+        "fields": {
+          "name": "Madog Brânwydd",
+          "title": "Barbier",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/madog-branwydd-v2.webp",
+          "aliases": [],
+          "fraktion": "Haus Brânwydd",
+          "role": "Barbier",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zum langen Kamm · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-15T12:00:00.000Z",
+          "updatedAt": "2026-12-15T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-branwydd--madog-branwydd"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-branwydd--madog-branwydd",
+            "houseId": "house-branwydd",
+            "houseName": "Haus Brânwydd",
+            "birth": "1715",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-branwydd",
+                "personId": "madog-branwydd"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-branwydd--madog-branwydd"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-branwydd--sioned-branwydd",
+      "name": "Sioned Brânwydd",
+      "aliases": [],
+      "worldPersonId": "person--haus-branwydd--sioned-branwydd",
+      "firestoreDocumentId": "person--haus-branwydd--sioned-branwydd",
+      "firestoreDocumentIds": [
+        "person--haus-branwydd--sioned-branwydd"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-branwydd",
+        "label": "Haus Brânwydd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-branwydd/sioned-branwydd--person--haus-branwydd--sioned-branwydd/character.json",
+      "contentHash": "97f1f0304f059041dcc56a4f2c23d851413806e21134c96b6d4938f23aafe6cb",
+      "directory": {
+        "sourceHash": "97f1f0304f059041dcc56a4f2c23d851413806e21134c96b6d4938f23aafe6cb",
+        "fields": {
+          "name": "Sioned Brânwydd",
+          "title": "Barbierin",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/sioned-branwydd-v3.webp",
+          "aliases": [],
+          "fraktion": "Haus Brânwydd",
+          "role": "Barbierin",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zum langen Kamm · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-15T12:00:00.000Z",
+          "updatedAt": "2026-12-15T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-branwydd--sioned-branwydd"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-branwydd--sioned-branwydd",
+            "houseId": "house-branwydd",
+            "houseName": "Haus Brânwydd",
+            "birth": "1717",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-branwydd",
+                "personId": "sioned-branwydd"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-branwydd--sioned-branwydd"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-branwydd--garan-branwydd",
+      "name": "Garan Brânwydd",
+      "aliases": [],
+      "worldPersonId": "person--haus-branwydd--garan-branwydd",
+      "firestoreDocumentId": "person--haus-branwydd--garan-branwydd",
+      "firestoreDocumentIds": [
+        "person--haus-branwydd--garan-branwydd"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-branwydd",
+        "label": "Haus Brânwydd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-branwydd/garan-branwydd--person--haus-branwydd--garan-branwydd/character.json",
+      "contentHash": "7336b6aba14bfc7e15c7201d3e095c4bf07ea8484a60dc537689272f6b6b61da",
+      "directory": {
+        "sourceHash": "7336b6aba14bfc7e15c7201d3e095c4bf07ea8484a60dc537689272f6b6b61da",
+        "fields": {
+          "name": "Garan Brânwydd",
+          "title": "Barbiergeselle",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/garan-branwydd-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Brânwydd",
+          "role": "Barbiergeselle",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zum langen Kamm · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-15T12:00:00.000Z",
+          "updatedAt": "2026-12-15T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-branwydd--garan-branwydd"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-branwydd--garan-branwydd",
+            "houseId": "house-branwydd",
+            "houseName": "Haus Brânwydd",
+            "birth": "1719",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-branwydd",
+                "personId": "garan-branwydd"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-branwydd--garan-branwydd"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-branwydd--arianell-branwydd",
+      "name": "Arianell Brânwydd",
+      "aliases": [],
+      "worldPersonId": "person--haus-branwydd--arianell-branwydd",
+      "firestoreDocumentId": "person--haus-branwydd--arianell-branwydd",
+      "firestoreDocumentIds": [
+        "person--haus-branwydd--arianell-branwydd"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-branwydd",
+        "label": "Haus Brânwydd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-branwydd/arianell-branwydd--person--haus-branwydd--arianell-branwydd/character.json",
+      "contentHash": "240b1732ff83314bb76825d00543e81ba28d9218c12e15b1986ea7f744539cb6",
+      "directory": {
+        "sourceHash": "240b1732ff83314bb76825d00543e81ba28d9218c12e15b1986ea7f744539cb6",
+        "fields": {
+          "name": "Arianell Brânwydd",
+          "title": "Verkauf",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/arianell-branwydd-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Brânwydd",
+          "role": "Verkauf",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zum langen Kamm · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-15T12:00:00.000Z",
+          "updatedAt": "2026-12-15T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-branwydd--arianell-branwydd"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-branwydd--arianell-branwydd",
+            "houseId": "house-branwydd",
+            "houseName": "Haus Brânwydd",
+            "birth": "1716",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-branwydd",
+                "personId": "arianell-branwydd"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-branwydd--arianell-branwydd"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-branwydd--catrin-branwydd",
+      "name": "Catrin Brânwydd",
+      "aliases": [],
+      "worldPersonId": "person--haus-branwydd--catrin-branwydd",
+      "firestoreDocumentId": "person--haus-branwydd--catrin-branwydd",
+      "firestoreDocumentIds": [
+        "person--haus-branwydd--catrin-branwydd"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-branwydd",
+        "label": "Haus Brânwydd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-branwydd/catrin-branwydd--person--haus-branwydd--catrin-branwydd/character.json",
+      "contentHash": "775b8c1591eebdd583f0aec7e820162711a90b8e990be91d5f922ea833b6d7a8",
+      "directory": {
+        "sourceHash": "775b8c1591eebdd583f0aec7e820162711a90b8e990be91d5f922ea833b6d7a8",
+        "fields": {
+          "name": "Catrin Brânwydd",
+          "title": "Gehilfin",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/catrin-branwydd-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Brânwydd",
+          "role": "Gehilfin",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zum langen Kamm · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-15T12:00:00.000Z",
+          "updatedAt": "2026-12-15T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-branwydd--catrin-branwydd"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-branwydd--catrin-branwydd",
+            "houseId": "house-branwydd",
+            "houseName": "Haus Brânwydd",
+            "birth": "1721",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-branwydd",
+                "personId": "catrin-branwydd"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-branwydd--catrin-branwydd"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-branwydd--dyfan-branwydd",
+      "name": "Dyfan Brânwydd",
+      "aliases": [],
+      "worldPersonId": "person--haus-branwydd--dyfan-branwydd",
+      "firestoreDocumentId": "person--haus-branwydd--dyfan-branwydd",
+      "firestoreDocumentIds": [
+        "person--haus-branwydd--dyfan-branwydd"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-branwydd",
+        "label": "Haus Brânwydd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-branwydd/dyfan-branwydd--person--haus-branwydd--dyfan-branwydd/character.json",
+      "contentHash": "276c35521a902448c12734127ca501a6cf33a7f667ed63bbe65287291473fe6e",
+      "directory": {
+        "sourceHash": "276c35521a902448c12734127ca501a6cf33a7f667ed63bbe65287291473fe6e",
+        "fields": {
+          "name": "Dyfan Brânwydd",
+          "title": "Lehrling",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/dyfan-branwydd-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Brânwydd",
+          "role": "Lehrling",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zum langen Kamm · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-15T12:00:00.000Z",
+          "updatedAt": "2026-12-15T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-branwydd--dyfan-branwydd"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-branwydd--dyfan-branwydd",
+            "houseId": "house-branwydd",
+            "houseName": "Haus Brânwydd",
+            "birth": "1724",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-branwydd",
+                "personId": "dyfan-branwydd"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-branwydd--dyfan-branwydd"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-branwydd--cynog-branwydd",
+      "name": "Cynog Brânwydd",
+      "aliases": [],
+      "worldPersonId": "person--haus-branwydd--cynog-branwydd",
+      "firestoreDocumentId": "person--haus-branwydd--cynog-branwydd",
+      "firestoreDocumentIds": [
+        "person--haus-branwydd--cynog-branwydd"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-branwydd",
+        "label": "Haus Brânwydd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-branwydd/cynog-branwydd--person--haus-branwydd--cynog-branwydd/character.json",
+      "contentHash": "8475f5f45b2f9235c0c8e17284658d537ab4d1d44e1b282a17ad44a6d883ab45",
+      "directory": {
+        "sourceHash": "8475f5f45b2f9235c0c8e17284658d537ab4d1d44e1b282a17ad44a6d883ab45",
+        "fields": {
+          "name": "Cynog Brânwydd",
+          "title": "Leitung der Fuhrhöfe",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/cynog-branwydd-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Brânwydd",
+          "role": "Leitung der Fuhrhöfe",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zum langen Kamm · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-15T12:00:00.000Z",
+          "updatedAt": "2026-12-15T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-branwydd--cynog-branwydd"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-branwydd--cynog-branwydd",
+            "houseId": "house-branwydd",
+            "houseName": "Haus Brânwydd",
+            "birth": "1658",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-branwydd",
+                "personId": "cynog-branwydd"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-branwydd--cynog-branwydd"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--family-tree--unknown-talaneth-spouse",
+      "name": "Emlyn Brânwydd",
+      "aliases": [],
+      "worldPersonId": "person--family-tree--unknown-talaneth-spouse",
+      "firestoreDocumentId": "person--family-tree--unknown-talaneth-spouse",
+      "firestoreDocumentIds": [
+        "person--family-tree--unknown-talaneth-spouse"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-branwydd",
+        "label": "Haus Brânwydd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-branwydd/emlyn-branwydd--person--family-tree--unknown-talaneth-spouse/character.json",
+      "contentHash": "ec02a619e23f2b0b3906a2ef1dfb7c842fd68d299bc1a0d0af14cbb21ecf13cf",
+      "directory": {
+        "sourceHash": "ec02a619e23f2b0b3906a2ef1dfb7c842fd68d299bc1a0d0af14cbb21ecf13cf",
+        "fields": {
+          "name": "Emlyn Brânwydd",
+          "title": "Barbier",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/emlyn-branwydd-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Brânwydd",
+          "role": "Barbier",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zum langen Kamm · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-15T12:00:00.000Z",
+          "updatedAt": "2026-12-15T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--family-tree--unknown-talaneth-spouse"
+          },
+          "genealogy": {
+            "worldPersonId": "person--family-tree--unknown-talaneth-spouse",
+            "houseId": "house-branwydd",
+            "houseName": "Haus Brânwydd",
+            "birth": "1688",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-branwydd",
+                "personId": "unknown-talaneth-spouse"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--family-tree--unknown-talaneth-spouse"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-branwydd--beda-branwydd",
+      "name": "Beda Brânwydd",
+      "aliases": [],
+      "worldPersonId": "person--haus-branwydd--beda-branwydd",
+      "firestoreDocumentId": "person--haus-branwydd--beda-branwydd",
+      "firestoreDocumentIds": [
+        "person--haus-branwydd--beda-branwydd"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-branwydd",
+        "label": "Haus Brânwydd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-branwydd/beda-branwydd--person--haus-branwydd--beda-branwydd/character.json",
+      "contentHash": "c8477ced6cec3e8a8d3bf3036d47eae3d9aa9741d3cc394e878bfc2c51f0083e",
+      "directory": {
+        "sourceHash": "c8477ced6cec3e8a8d3bf3036d47eae3d9aa9741d3cc394e878bfc2c51f0083e",
+        "fields": {
+          "name": "Beda Brânwydd",
+          "title": "Barbierin",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/beda-branwydd-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Brânwydd",
+          "role": "Barbierin",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zum langen Kamm · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-15T12:00:00.000Z",
+          "updatedAt": "2026-12-15T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-branwydd--beda-branwydd"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-branwydd--beda-branwydd",
+            "houseId": "house-branwydd",
+            "houseName": "Haus Brânwydd",
+            "birth": "1718",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-branwydd",
+                "personId": "beda-branwydd"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-branwydd--beda-branwydd"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-branwydd--alwen-branwydd",
+      "name": "Alwen Brânwydd",
+      "aliases": [],
+      "worldPersonId": "person--haus-branwydd--alwen-branwydd",
+      "firestoreDocumentId": "person--haus-branwydd--alwen-branwydd",
+      "firestoreDocumentIds": [
+        "person--haus-branwydd--alwen-branwydd"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-branwydd",
+        "label": "Haus Brânwydd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-branwydd/alwen-branwydd--person--haus-branwydd--alwen-branwydd/character.json",
+      "contentHash": "7dd6763f539037341ba6c7f03be0dad749fd92587734e112db4a48846f8c8753",
+      "directory": {
+        "sourceHash": "7dd6763f539037341ba6c7f03be0dad749fd92587734e112db4a48846f8c8753",
+        "fields": {
+          "name": "Alwen Brânwydd",
+          "title": "Schreiberin",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/alwen-branwydd-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Brânwydd",
+          "role": "Schreiberin",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zum langen Kamm · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-15T12:00:00.000Z",
+          "updatedAt": "2026-12-15T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-branwydd--alwen-branwydd"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-branwydd--alwen-branwydd",
+            "houseId": "house-branwydd",
+            "houseName": "Haus Brânwydd",
+            "birth": "1718",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-branwydd",
+                "personId": "alwen-branwydd"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-branwydd--alwen-branwydd"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-branwydd--eifion-branwydd",
+      "name": "Eifion Brânwydd",
+      "aliases": [],
+      "worldPersonId": "person--haus-branwydd--eifion-branwydd",
+      "firestoreDocumentId": "person--haus-branwydd--eifion-branwydd",
+      "firestoreDocumentIds": [
+        "person--haus-branwydd--eifion-branwydd"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-branwydd",
+        "label": "Haus Brânwydd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-branwydd/eifion-branwydd--person--haus-branwydd--eifion-branwydd/character.json",
+      "contentHash": "cfdd6fb9b295ffb599a7c861985259cbb8e5abd62351f5c4611df77128ee9fae",
+      "directory": {
+        "sourceHash": "cfdd6fb9b295ffb599a7c861985259cbb8e5abd62351f5c4611df77128ee9fae",
+        "fields": {
+          "name": "Eifion Brânwydd",
+          "title": "Fuhrknecht",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/eifion-branwydd-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Brânwydd",
+          "role": "Fuhrknecht",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zum langen Kamm · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-15T12:00:00.000Z",
+          "updatedAt": "2026-12-15T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-branwydd--eifion-branwydd"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-branwydd--eifion-branwydd",
+            "houseId": "house-branwydd",
+            "houseName": "Haus Brânwydd",
+            "birth": "1720",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-branwydd",
+                "personId": "eifion-branwydd"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-branwydd--eifion-branwydd"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-branwydd--enid-branwydd",
+      "name": "Enid Brânwydd",
+      "aliases": [],
+      "worldPersonId": "person--haus-branwydd--enid-branwydd",
+      "firestoreDocumentId": "person--haus-branwydd--enid-branwydd",
+      "firestoreDocumentIds": [
+        "person--haus-branwydd--enid-branwydd"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-branwydd",
+        "label": "Haus Brânwydd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-branwydd/enid-branwydd--person--haus-branwydd--enid-branwydd/character.json",
+      "contentHash": "1554118cda183c4ce8ee728050be90d90ec71ff15059e7cb73dd3a57247d72eb",
+      "directory": {
+        "sourceHash": "1554118cda183c4ce8ee728050be90d90ec71ff15059e7cb73dd3a57247d72eb",
+        "fields": {
+          "name": "Enid Brânwydd",
+          "title": "Gehilfin",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/enid-branwydd-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Brânwydd",
+          "role": "Gehilfin",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zum langen Kamm · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-15T12:00:00.000Z",
+          "updatedAt": "2026-12-15T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-branwydd--enid-branwydd"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-branwydd--enid-branwydd",
+            "houseId": "house-branwydd",
+            "houseName": "Haus Brânwydd",
+            "birth": "1722",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-branwydd",
+                "personId": "enid-branwydd"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-branwydd--enid-branwydd"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-branwydd--merfyn-branwydd",
+      "name": "Merfyn Brânwydd",
+      "aliases": [],
+      "worldPersonId": "person--haus-branwydd--merfyn-branwydd",
+      "firestoreDocumentId": "person--haus-branwydd--merfyn-branwydd",
+      "firestoreDocumentIds": [
+        "person--haus-branwydd--merfyn-branwydd"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-branwydd",
+        "label": "Haus Brânwydd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-branwydd/merfyn-branwydd--person--haus-branwydd--merfyn-branwydd/character.json",
+      "contentHash": "e35cac9e378e954beca0bdb8f538c67a179460477a416bec0f37b062393010f2",
+      "directory": {
+        "sourceHash": "e35cac9e378e954beca0bdb8f538c67a179460477a416bec0f37b062393010f2",
+        "fields": {
+          "name": "Merfyn Brânwydd",
+          "title": "Leitung der Hausbesuche",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/merfyn-branwydd-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Brânwydd",
+          "role": "Leitung der Hausbesuche",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zum langen Kamm · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-15T12:00:00.000Z",
+          "updatedAt": "2026-12-15T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-branwydd--merfyn-branwydd"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-branwydd--merfyn-branwydd",
+            "houseId": "house-branwydd",
+            "houseName": "Haus Brânwydd",
+            "birth": "1663",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-branwydd",
+                "personId": "merfyn-branwydd"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-branwydd--merfyn-branwydd"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--family-tree--unknown-anelen-spouse",
+      "name": "Owain Brânwydd",
+      "aliases": [],
+      "worldPersonId": "person--family-tree--unknown-anelen-spouse",
+      "firestoreDocumentId": "person--family-tree--unknown-anelen-spouse",
+      "firestoreDocumentIds": [
+        "person--family-tree--unknown-anelen-spouse"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-branwydd",
+        "label": "Haus Brânwydd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-branwydd/owain-branwydd--person--family-tree--unknown-anelen-spouse/character.json",
+      "contentHash": "4849dc846034dd0ce506be4085ef29f021592b511de4e111c019fc0ae748ceb2",
+      "directory": {
+        "sourceHash": "4849dc846034dd0ce506be4085ef29f021592b511de4e111c019fc0ae748ceb2",
+        "fields": {
+          "name": "Owain Brânwydd",
+          "title": "Barbier",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/owain-branwydd-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Brânwydd",
+          "role": "Barbier",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zum langen Kamm · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-15T12:00:00.000Z",
+          "updatedAt": "2026-12-15T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--family-tree--unknown-anelen-spouse"
+          },
+          "genealogy": {
+            "worldPersonId": "person--family-tree--unknown-anelen-spouse",
+            "houseId": "house-branwydd",
+            "houseName": "Haus Brânwydd",
+            "birth": "1692",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-branwydd",
+                "personId": "unknown-anelen-spouse"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--family-tree--unknown-anelen-spouse"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-branwydd--aled-branwydd",
+      "name": "Aled Brânwydd",
+      "aliases": [],
+      "worldPersonId": "person--haus-branwydd--aled-branwydd",
+      "firestoreDocumentId": "person--haus-branwydd--aled-branwydd",
+      "firestoreDocumentIds": [
+        "person--haus-branwydd--aled-branwydd"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-branwydd",
+        "label": "Haus Brânwydd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-branwydd/aled-branwydd--person--haus-branwydd--aled-branwydd/character.json",
+      "contentHash": "a1e901b71488cbb421283598142b66a713fa8353b8e177d3f444abeabc11a814",
+      "directory": {
+        "sourceHash": "a1e901b71488cbb421283598142b66a713fa8353b8e177d3f444abeabc11a814",
+        "fields": {
+          "name": "Aled Brânwydd",
+          "title": "Barbier",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/aled-branwydd-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Brânwydd",
+          "role": "Barbier",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zum langen Kamm · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-15T12:00:00.000Z",
+          "updatedAt": "2026-12-15T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-branwydd--aled-branwydd"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-branwydd--aled-branwydd",
+            "houseId": "house-branwydd",
+            "houseName": "Haus Brânwydd",
+            "birth": "1708",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-branwydd",
+                "personId": "aled-branwydd"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-branwydd--aled-branwydd"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-branwydd--elenid-branwydd",
+      "name": "Elenid Brânwydd",
+      "aliases": [],
+      "worldPersonId": "person--haus-branwydd--elenid-branwydd",
+      "firestoreDocumentId": "person--haus-branwydd--elenid-branwydd",
+      "firestoreDocumentIds": [
+        "person--haus-branwydd--elenid-branwydd"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-branwydd",
+        "label": "Haus Brânwydd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-branwydd/elenid-branwydd--person--haus-branwydd--elenid-branwydd/character.json",
+      "contentHash": "11451f465312df9c46d2266fddbadf2fd2eac963dffa164d3a908c1724676dfe",
+      "directory": {
+        "sourceHash": "11451f465312df9c46d2266fddbadf2fd2eac963dffa164d3a908c1724676dfe",
+        "fields": {
+          "name": "Elenid Brânwydd",
+          "title": "Barbiergesellin",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/elenid-branwydd-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Brânwydd",
+          "role": "Barbiergesellin",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zum langen Kamm · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-15T12:00:00.000Z",
+          "updatedAt": "2026-12-15T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-branwydd--elenid-branwydd"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-branwydd--elenid-branwydd",
+            "houseId": "house-branwydd",
+            "houseName": "Haus Brânwydd",
+            "birth": "1719",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-branwydd",
+                "personId": "elenid-branwydd"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-branwydd--elenid-branwydd"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-branwydd--teilo-branwydd",
+      "name": "Teilo Brânwydd",
+      "aliases": [],
+      "worldPersonId": "person--haus-branwydd--teilo-branwydd",
+      "firestoreDocumentId": "person--haus-branwydd--teilo-branwydd",
+      "firestoreDocumentIds": [
+        "person--haus-branwydd--teilo-branwydd"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-branwydd",
+        "label": "Haus Brânwydd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-branwydd/teilo-branwydd--person--haus-branwydd--teilo-branwydd/character.json",
+      "contentHash": "b0793c717012d1fe8bd2a28e6c2e31ad0a5d89048c6fe510cff31eb625dd1e70",
+      "directory": {
+        "sourceHash": "b0793c717012d1fe8bd2a28e6c2e31ad0a5d89048c6fe510cff31eb625dd1e70",
+        "fields": {
+          "name": "Teilo Brânwydd",
+          "title": "Lehrling",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-branwydd/teilo-branwydd-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Brânwydd",
+          "role": "Lehrling",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Zum langen Kamm · Gwynthor-Stadt",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-15T12:00:00.000Z",
+          "updatedAt": "2026-12-15T12:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-branwydd--teilo-branwydd"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-branwydd--teilo-branwydd",
+            "houseId": "house-branwydd",
+            "houseName": "Haus Brânwydd",
+            "birth": "1723",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-branwydd",
+                "personId": "teilo-branwydd"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-branwydd--teilo-branwydd"
+            ]
+          }
+        }
+      }
     }
   ],
   "directoryVersion": 1,
@@ -57240,7 +58460,27 @@
         "person--haus-glynnaer--rhydan-glynnaer",
         "person--haus-llethwyn--seren-llethwyn",
         "person--haus-llethwyn--tegwen-llethwyn",
-        "person--haus-glynnaer--ynyran-glynnaer"
+        "person--haus-glynnaer--ynyran-glynnaer",
+        "person--family-tree--unknown-mablen-spouse",
+        "person--haus-branwydd--rhun-branwydd",
+        "person--haus-branwydd--llio-branwydd",
+        "person--haus-branwydd--madog-branwydd",
+        "person--haus-branwydd--sioned-branwydd",
+        "person--haus-branwydd--garan-branwydd",
+        "person--haus-branwydd--arianell-branwydd",
+        "person--haus-branwydd--catrin-branwydd",
+        "person--haus-branwydd--dyfan-branwydd",
+        "person--haus-branwydd--cynog-branwydd",
+        "person--family-tree--unknown-talaneth-spouse",
+        "person--haus-branwydd--beda-branwydd",
+        "person--haus-branwydd--alwen-branwydd",
+        "person--haus-branwydd--eifion-branwydd",
+        "person--haus-branwydd--enid-branwydd",
+        "person--haus-branwydd--merfyn-branwydd",
+        "person--family-tree--unknown-anelen-spouse",
+        "person--haus-branwydd--aled-branwydd",
+        "person--haus-branwydd--elenid-branwydd",
+        "person--haus-branwydd--teilo-branwydd"
       ],
       "Dun Athar": [
         "2bCru7S3YGrzjFnYpnN9",

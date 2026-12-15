@@ -6530,21 +6530,22 @@ test('liefert für Haus Garrael alle 15 belegten Portraits lokal aus', async () 
   assert.deepEqual([...camruisgeBanner.subarray(0, 4)], [0x89, 0x50, 0x4e, 0x47]);
 });
 
-test('bildet das bürgerliche Haus Gwyllach mit wechselnder Kopfschaft und vier Wegverheiratungen ab', () => {
+test('bildet das bürgerliche Haus Gwyllach mit wechselnder Kopfschaft und fünf Wegverheiratungen ab', () => {
   const family = assertValidFamily(HOUSE_GWYLLACH_FAMILY).family;
   const graph = createFamilyGraph(family);
   const converted = toFamilyChartData(family);
 
-  assert.equal(family.persons.length, 33);
-  assert.equal(family.partnerships.length, 12);
-  assert.equal(family.parentages.length, 20);
-  assert.equal(family.cadetBranches.length, 4);
-  assert.equal(family.timeJumps.length, 0);
+  assert.equal(family.persons.length, 37);
+  assert.equal(family.partnerships.length, 14);
+  assert.equal(family.parentages.length, 22);
+  assert.equal(family.cadetBranches.length, 5);
+  assert.equal(family.timeJumps.length, 1);
   assert.equal(family.lineage.founderPartnershipId, 'marriage-maelgoran-spouse');
   assert.equal(family.lineage.crestFrame, 'iron', 'Bürgerliche Häuser führen den eisernen Wappenrahmen.');
-  assert.equal(family.lineage.timeGap.enabled, true);
-  assert.equal(family.lineage.timeGap.fromYear, '????');
-  assert.equal(family.lineage.timeGap.toYear, '1627');
+  assert.equal(family.lineage.timeGap.enabled, false);
+  assert.equal(family.timeJumps[0].parentPartnershipId, 'marriage-gethin-gwyllach-spouse');
+  assert.equal(family.timeJumps[0].fromYear, '1199');
+  assert.equal(family.timeJumps[0].toYear, '1627');
   assert.equal(family.document.houseProfile.rankId, 'commoner');
   assert.equal(family.document.houseProfile.liegeHouseId, 'haus-draig');
   assert.equal(family.document.houseProfile.liegeHouseName, 'Haus Draig');
@@ -6576,7 +6577,8 @@ test('bildet das bürgerliche Haus Gwyllach mit wechselnder Kopfschaft und vier 
 
   // Die Kopfschaft wechselt zwischen Tewrigs und Odriths Linien (Rhydderch/Rhovan sind Cousins).
   const expectedChildren = new Map([
-    ['maelgoran-gwyllach', ['odrith-gwyllach', 'tewrig-gwyllach', 'unbekannte-tochter-gwyllach']],
+    ['maelgoran-gwyllach', ['eirlys-gwyllach', 'gethin-gwyllach']],
+    ['gethin-gwyllach', ['odrith-gwyllach', 'tewrig-gwyllach', 'unbekannte-tochter-gwyllach']],
     ['tewrig-gwyllach', ['mablen-gwyllach', 'rhydderch-gwyllach']],
     ['odrith-gwyllach', ['rhovan-gwyllach']],
     ['rhydderch-gwyllach', ['efael-gwyllach', 'meredydd-gwyllach', 'talaneth-gwyllach']],
@@ -6590,11 +6592,16 @@ test('bildet das bürgerliche Haus Gwyllach mit wechselnder Kopfschaft und vier 
   });
 
   const founderParentages = family.parentages.filter(parentage => parentage.partnershipId === 'marriage-maelgoran-spouse');
-  assert.equal(founderParentages.length, 3);
-  assert.ok(founderParentages.every(parentage => parentage.type === 'claimed' && parentage.certainty === 'probable'));
+  assert.equal(founderParentages.length, 2);
+  assert.ok(founderParentages.every(parentage => parentage.type === 'biological'));
+  const gap = family.timeJumps[0];
+  const gapParentages = family.parentages.filter(parentage => parentage.partnershipId === gap.parentPartnershipId);
+  assert.deepEqual(gapParentages.map(entry => entry.childId), gap.childIds);
+  assert.ok(gapParentages.every(entry => entry.type === 'claimed' && entry.certainty === 'probable'
+    && entry.extensions.timeJumpId === gap.id));
 
-  // Rückwirkend/vorwärts berechnete Altersabstände zu den drei überlieferten Ankerjahren bleiben plausibel.
-  family.parentages.forEach(parentage => {
+  // Der Abstand über die Überlieferungslücke ist kein biologisches Elternalter.
+  family.parentages.filter(parentage => parentage.type === 'biological').forEach(parentage => {
     const childBirth = Number(graph.getPerson(parentage.childId)?.birth);
     if (!Number.isInteger(childBirth)) return;
     parentage.parentIds.forEach(parentId => {
@@ -6607,8 +6614,7 @@ test('bildet das bürgerliche Haus Gwyllach mit wechselnder Kopfschaft und vier 
 
   const peopleWithUnknownPartners = [
     'tewrig-gwyllach', 'unbekannte-tochter-gwyllach', 'odrith-gwyllach', 'rhydderch-gwyllach',
-    'mablen-gwyllach', 'rhovan-gwyllach', 'efael-gwyllach', 'talaneth-gwyllach',
-    'meredydd-gwyllach', 'drystan-gwyllach', 'anelen-gwyllach'
+    'rhovan-gwyllach', 'efael-gwyllach', 'meredydd-gwyllach', 'drystan-gwyllach'
   ];
   const unknownPartners = peopleWithUnknownPartners.map(personId => {
     const partners = graph.getPartners(personId);
@@ -6617,7 +6623,7 @@ test('bildet das bürgerliche Haus Gwyllach mit wechselnder Kopfschaft und vier 
     assert.equal(partners[0].familyRole, 'married');
     return partners[0];
   });
-  assert.equal(new Set(unknownPartners.map(person => person.id)).size, 11);
+  assert.equal(new Set(unknownPartners.map(person => person.id)).size, 8);
 
   // Cyrelle (Maelgorans Frau) ist namentlich überliefert, bleibt aber ohne Portrait.
   const cyrelle = graph.getPerson('cyrelle-gwyllach');
@@ -6631,17 +6637,21 @@ test('bildet das bürgerliche Haus Gwyllach mit wechselnder Kopfschaft und vier 
   ];
   assert.ok(unpartneredPeople.every(personId => graph.getPartners(personId).length === 0));
 
-  // Vier kinderlose Kernfrauen mit unbenanntem Partner gelten als wegverheiratet.
-  const branchByPartnership = new Map(family.cadetBranches.map(branch => [branch.parentPartnershipId, branch]));
-  ['marriage-tochter-spouse', 'marriage-mablen-spouse', 'marriage-talaneth-spouse', 'marriage-anelen-spouse'].forEach(partnershipId => {
-    const branch = branchByPartnership.get(partnershipId);
-    assert.equal(branch.name, 'Unbekanntes Haus');
+  // Nur die Schwester Tewrigs und Odriths hat weiterhin ein unbekanntes Zielhaus.
+  const unknown = family.cadetBranches.find(branch => branch.parentPartnershipId === 'marriage-tochter-spouse');
+  assert.equal(unknown.name, 'Unbekanntes Haus');
+  assert.equal(unknown.crestFrame, 'gold');
+  const alliances = family.cadetBranches.filter(branch => branch.targetFamilyId === 'haus-branwydd');
+  assert.equal(alliances.length, 4);
+  for (const branch of alliances) {
     assert.equal(branch.linkType, 'married-away');
-    assert.equal(branch.crestFrame, 'gold');
-  });
+    assert.equal(branch.crestFrame, 'iron');
+    assert.equal(branch.houseId, 'house-branwydd');
+  }
 
-  assert.equal(converted.data.filter(entry => entry.data.nodeKind === 'time-gap').length, 1);
-  assert.equal(converted.data.filter(entry => entry.data.nodeKind === 'cadet-house').length, 4);
+  assert.equal(converted.data.filter(entry => entry.data.nodeKind === 'time-gap').length, 0);
+  assert.equal(converted.data.filter(entry => entry.data.nodeKind === 'time-jump').length, 1);
+  assert.equal(converted.data.filter(entry => entry.data.nodeKind === 'cadet-house').length, 5);
   const crest = converted.data.find(entry => entry.data.nodeKind === 'house-crest');
   assert.match(crest.data.crestFrameAsset, /crest-iron\.png$/, 'Der Wappenknoten nutzt den eisernen Rahmen.');
 
@@ -6664,19 +6674,19 @@ test('führt Meirawen und Morwella als junge Zwillinge mit stimmiger Elterngener
   const family = assertValidFamily(HOUSE_GWYLLACH_FAMILY).family;
   const byId = new Map(family.persons.map(person => [person.id, person]));
   const sisters = ['meirawen-gwyllach', 'morwella-gwyllach'].map(id => byId.get(id));
-  assert.deepEqual(sisters.map(person => person.birth), ['1716', '1716']);
-  assert.ok(sisters.every(person => 1740 - Number(person.birth) === 24 && person.tags.includes('Zwillinge')));
+  assert.deepEqual(sisters.map(person => person.birth), ['1721', '1721']);
+  assert.ok(sisters.every(person => 1740 - Number(person.birth) === 19 && person.tags.includes('Zwillinge')));
   const father = byId.get('efael-gwyllach');
   const mother = byId.get('unknown-efael-spouse');
-  assert.equal(1740 - Number(father.birth), 48);
-  assert.equal(mother.birth, '1694');
+  assert.equal(1740 - Number(father.birth), 42);
+  assert.equal(mother.birth, '1700');
   assert.equal(mother.status, 'unknown');
   assert.equal(mother.name, 'Unbekannte Ehefrau');
   assert.equal(byId.get('rhydderch-gwyllach').birth, '1653');
-  assert.equal(Number(father.birth) - Number(byId.get('rhydderch-gwyllach').birth), 39);
+  assert.equal(Number(father.birth) - Number(byId.get('rhydderch-gwyllach').birth), 45);
   sisters.forEach(sister => {
-    assert.equal(Number(sister.birth) - Number(father.birth), 24);
-    assert.equal(Number(sister.birth) - Number(mother.birth), 22);
+    assert.equal(Number(sister.birth) - Number(father.birth), 23);
+    assert.equal(Number(sister.birth) - Number(mother.birth), 21);
     const origin = family.parentages.find(parentage => parentage.childId === sister.id);
     assert.deepEqual(origin.parentIds, [father.id, mother.id]);
     assert.equal(origin.partnershipId, 'marriage-efael-spouse');
@@ -6702,7 +6712,7 @@ test('aktualisiert Gwyllachs alte Altersangaben ohne Verlust eigener Ergänzunge
     person.extensions.personalNote = 'Behalten';
   });
   const upgraded = resolveRegisteredFamilyUpgrade(current, previous);
-  assert.equal(upgraded.extensions.sourceRevision, 2);
+  assert.equal(upgraded.extensions.sourceRevision, current.extensions.sourceRevision);
   assert.equal(upgraded.document.motto, 'Eigene Ergänzung');
   assert.equal(upgraded.extensions.sourceNote, current.extensions.sourceNote);
   for (const expected of current.persons.filter(person => oldYears.has(person.id))) {
@@ -6722,7 +6732,7 @@ test('aktualisiert Gwyllachs alte Altersangaben ohne Verlust eigener Ergänzunge
   assertValidFamily(upgraded);
 });
 
-test('liefert für Haus Gwyllach alle 19 belegten Portraits lokal aus', async () => {
+test('liefert die eigenen und geteilten Porträts von Haus Gwyllach lokal aus', async () => {
   const family = assertValidFamily(HOUSE_GWYLLACH_FAMILY).family;
   const picturedPeople = family.persons.filter(person => person.portrait);
   const placeholderPeople = family.persons.filter(person => !person.portrait);
@@ -6731,21 +6741,27 @@ test('liefert für Haus Gwyllach alle 19 belegten Portraits lokal aus', async ()
     'utf8'
   ));
 
-  assert.equal(Object.keys(HOUSE_GWYLLACH_PORTRAITS).length, 19);
-  assert.equal(Object.keys(sourceManifest).length, 19);
-  assert.equal(picturedPeople.length, 19);
-  assert.equal(placeholderPeople.length, 14);
-  assert.ok(Object.keys(sourceManifest).every(personId => HOUSE_GWYLLACH_PORTRAITS[personId]));
+  assert.equal(Object.keys(HOUSE_GWYLLACH_PORTRAITS).length, 21);
+  assert.deepEqual(Object.keys(sourceManifest).sort(), Object.keys(HOUSE_GWYLLACH_PORTRAITS).sort());
+  assert.equal(picturedPeople.length, 25);
+  assert.equal(placeholderPeople.length, 12);
   assert.ok(Object.values(sourceManifest).every(source => !/7yB9PR6|51CghpL/.test(source)));
   assert.ok(placeholderPeople.every(person => person.portraitPlaceholder === 'auto'));
+  for (const [personId, portrait] of Object.entries(HOUSE_GWYLLACH_PORTRAITS)) {
+    assert.equal(family.persons.find(person => person.id === personId)?.portrait, portrait, personId);
+  }
 
-  await Promise.all(Object.entries(HOUSE_GWYLLACH_PORTRAITS).map(async ([personId, portrait]) => {
-    const person = family.persons.find(entry => entry.id === personId);
-    assert.ok(person, `Portraitzuordnung ohne Gwyllach-Person: ${personId}`);
-    assert.equal(person.portrait, portrait);
+  await Promise.all(picturedPeople.map(async ({ portrait, name }) => {
     const image = await readFile(new URL(`../${portrait}`, import.meta.url));
-    assert.ok(image.length > 100, `Portraitdatei für ${person.name} ist leer.`);
-    assert.deepEqual([...image.subarray(0, 3)], [0xff, 0xd8, 0xff]);
+    assert.ok(image.length > 100, `Portraitdatei für ${name} ist leer.`);
+    if (portrait.endsWith('.webp')) {
+      assert.equal(image.toString('ascii', 0, 4), 'RIFF');
+      assert.equal(image.toString('ascii', 8, 12), 'WEBP');
+    } else if (portrait.endsWith('.png')) {
+      assert.deepEqual([...image.subarray(0, 4)], [0x89, 0x50, 0x4e, 0x47]);
+    } else {
+      assert.deepEqual([...image.subarray(0, 3)], [0xff, 0xd8, 0xff]);
+    }
   }));
 
   const emblem = await readFile(new URL('../assets/images/houses/Llamreis Ankunft/haus-gwyllach.png', import.meta.url));

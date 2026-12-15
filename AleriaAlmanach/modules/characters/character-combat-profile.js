@@ -1,3 +1,4 @@
+import { refreshLearningBrowser } from '../character-development/learning-browser.js';
 import { renderAttributeIcon } from '../skill-checks/attribute-icon-registry.js?v=20261015-check-options-v1';
 import { renderCombatSheetHeader, renderCombatSheetPages } from '../combat-sheet/combat-sheet-pages.js';
 import { renderCombatConditionPresetOptions, selectCombatConditionPreset } from '../combat-status/combat-condition-authoring.js';
@@ -12,7 +13,7 @@ import { describeCombatTriggerRule } from '../combat/ui/combat-rule-presentation
 const SKILL_PROFICIENCY_LABELS={none:'Ungeübt',trained:'Geübt',expertise:'Expertise'};
 import { renderDevelopmentShop, refreshDevelopmentShop } from '../character-development/development-ui.js';
 import { findDevelopmentArchiveDuplicate } from '../character-development/development-entry-reference.js';
-import { updateDevelopmentPlan } from '../character-development/development-plan-input.js';
+import { isCommittedDevelopmentSearch, updateDevelopmentPlan } from '../character-development/development-plan-input.js';
 import { renderDevelopmentOverview, handleDevelopmentAction } from '../character-development/development-overview.js';
 import { describeConditionalEquipmentDefense } from '../character-equipment/equipment-stat-description.js';
 import {
@@ -34,7 +35,7 @@ import {
   resolveCharacterCombatProfile,
   sanitizeCharacterCombatProfile
 } from '../combat/combat-profile-model.js?v=20260928-equipment-art-v4';
-import { openCombatEntryEditor } from '../combat/ui/combat-entry-editor.js?v=20260928-equipment-art-v4';
+import { openCombatEntryEditor } from '../combat/ui/combat-entry-editor.js?v=20261215-handbuch-v2';
 import { getCharacterSpellPresentation } from './character-spell-presentation.js?v=20260928-equipment-art-v4';
 import { renderEquipmentArtwork } from '../character-equipment/equipment-artwork-view.js?v=20260928-equipment-art-v4';
 import { projectEquipmentArtwork } from '../character-equipment/equipment-artwork.js?v=20260928-equipment-art-v4';
@@ -323,7 +324,7 @@ function renderLevelUpDialog(profile) {
   return `<div class="cp-level-up-backdrop" data-level-up-role="backdrop">
     <section class="cp-level-up-dialog development-window" role="dialog" aria-modal="true" aria-labelledby="cp-level-up-title">
       <header>
-        <div><span>Individuelle Entwicklung</span><h3 id="cp-level-up-title">Stufen, Attacken &amp; Traits</h3></div>
+        <div><span>Individuelle Entwicklung</span><h3 id="cp-level-up-title">Stufen &amp; Ausbildung</h3></div>
         <button type="button" class="cp-level-up-close" data-combat-action="close-level-up" aria-label="Stufenaufstieg schließen">×</button>
       </header>
       ${renderDevelopmentOverview(preview)}
@@ -332,7 +333,7 @@ function renderLevelUpDialog(profile) {
           <div><small>Aktuell</small><strong>Stufe ${preview.before?.level ?? 30}</strong></div>
           <span aria-hidden="true">→</span>
           <div><small>Danach</small><strong data-development-role="target-level">${preview.after ? (preview.after.levelKind === 'special' ? `Gesamt ${preview.after.level} · Sonder ${preview.after.specialLevels}` : `Stufe ${preview.after.level}`) : 'Maximum erreicht'}</strong></div>
-          <p>Der Vorgang ändert zunächst nur den Entwurf. Dauerhaft wird er erst über <b>Figur speichern</b>.</p>
+          <p>Der Vorgang ändert zunächst nur den Entwurf. Dauerhaft wird er erst über <b>Figur speichern</b>. <button type="button" data-learning-jump>Zum Punktekauf ↓</button></p>
         </section>
 
         <section class="cp-level-up-section">
@@ -376,6 +377,7 @@ function renderLevelUpDialog(profile) {
               <label><span>Nutzungen</span><input type="number" min="0" max="999" data-level-up-path="newAbility.usesMaximum" value="${plan.newAbility.usesMaximum}"></label>
               <label><span>Erholung</span><select data-level-up-path="newAbility.recovery"><option value="none"${selected(plan.newAbility.recovery, 'none')}>Keine</option><option value="short-rest"${selected(plan.newAbility.recovery, 'short-rest')}>Kurze Rast</option><option value="long-rest"${selected(plan.newAbility.recovery, 'long-rest')}>Lange Rast</option><option value="scene"${selected(plan.newAbility.recovery, 'scene')}>Szene</option><option value="day"${selected(plan.newAbility.recovery, 'day')}>Tag</option><option value="manual"${selected(plan.newAbility.recovery, 'manual')}>Manuell</option></select></label>
               <label><span>Würfelformel</span><input data-level-up-path="newAbility.rollFormula" value="${escapeMarkup(plan.newAbility.rollFormula.toUpperCase().replace(/D/g, 'W'))}" maxlength="40"></label>
+              <label><span>Wirkdauer</span><input data-level-up-path="newAbility.duration" placeholder="z. B. zehn Minuten" value="${escapeMarkup(plan.newAbility.duration)}" maxlength="160"></label>
               <label class="wide"><span>Beschreibung</span><textarea data-level-up-path="newAbility.description" maxlength="1600">${escapeMarkup(plan.newAbility.description)}</textarea></label>
             </div></details>
             <details><summary>Neuer Zauber</summary><div class="cp-level-up-fields">
@@ -384,6 +386,7 @@ function renderLevelUpDialog(profile) {
               <label><span>Manakosten</span><input type="number" min="0" max="999" data-level-up-path="newSpell.manaCost" value="${plan.newSpell.manaCost}"></label>
               <label><span>Würfelformel</span><input data-level-up-path="newSpell.rollFormula" value="${escapeMarkup(plan.newSpell.rollFormula.toUpperCase().replace(/D/g, 'W'))}" maxlength="40"></label>
               <label class="cp-level-up-check"><input type="checkbox" data-level-up-path="newSpell.prepared"${checked(plan.newSpell.prepared)}> Sofort vorbereitet</label>
+              <label><span>Wirkdauer</span><input data-level-up-path="newSpell.duration" placeholder="z. B. zehn Minuten" value="${escapeMarkup(plan.newSpell.duration)}" maxlength="160"></label>
               <label class="wide"><span>Beschreibung</span><textarea data-level-up-path="newSpell.description" maxlength="1600">${escapeMarkup(plan.newSpell.description)}</textarea></label>
             </div></details>
           </div>
@@ -917,6 +920,7 @@ function renderSheet() {
     ${renderCombatSheetPages(pages)}
     ${renderLevelUpDialog(profile)}
   </div>`;
+  if (levelUpState) refreshLearningBrowser(root, profile, levelUpState.plan);
   sheetWorkspace.mount(root);
   activateResourceIconFallbacks(root);
   mountCharacterCombatStatus(activeCharacter);
@@ -1303,6 +1307,7 @@ document.addEventListener('input', event => {
 document.addEventListener('change', event => {
   const target = event.target;
   if (!target?.closest?.('#cp-tab-combat')) return;
+  if (isCommittedDevelopmentSearch(levelUpState?.plan, target)) return;
   if (target.matches('[data-combat-condition-preset]')) {
     const id = target.dataset.combatConditionPreset;
     const index = draftProfile.conditions.findIndex(condition => condition.id === id);

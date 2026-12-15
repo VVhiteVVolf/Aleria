@@ -95,7 +95,7 @@ export function renderFactionPage(catalog) {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#492e32">
+  <meta name="theme-color" content="#2a1c1c">
   <meta name="description" content="Die Fraktionen Alerias: Gilden, Orden, Organisationen, dunkle Gilden und Kulte. Ein Wappenregister ihrer Zugehörigkeiten und Hierarchien.">
   <title>Fraktionen von Aleria · Bünde & Banner</title>
   <link rel="icon" href="../IconOrdner/ReiterIcons/Fraktionen.svg?v=20260913-pergament-v1" type="image/svg+xml">

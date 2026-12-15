@@ -26,7 +26,7 @@ const expected = ['gwynthor-zum-kleinen-durst', 'modul-1781474092957', 'celtiger
   'nadel-und-faden-gwniwr', 'naht-und-siegel', 'die-goldene-fassung', 'der-sternenfang-aurdden',
   'zum-silberhalm-halenrhyd', 'rhosmeres-roesser-gwynthor', 'zum-schiefen-nagel-ruddgraen',
   'caer-ysgellfor-herberge', 'caer-ysgellfor-schmiede', 'caer-ysgellfor-kraemerladen', 'selfaen-schmiede',
-  'glynnaer-gruene-sehne', 'llethwyn-bunte-stube', 'llethwyn-drei-saiten'];
+  'glynnaer-gruene-sehne', 'llethwyn-bunte-stube', 'llethwyn-drei-saiten', 'branwydd-barbierstube'];
 
 test('only the actual culture-tab sales locations qualify, including legacy Story-tagged shops', () => {
   assert.deepEqual(eligible.map(row => row.entry.id).sort(), expected.sort());

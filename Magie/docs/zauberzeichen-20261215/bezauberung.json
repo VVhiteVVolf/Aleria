@@ -1,0 +1,504 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE landscape illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 8 columns × 6 rows = 48 emblems. Canvas aspect ratio 8:6. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 74% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. Enchantment of emotion. Dusty rose, crimson, jade and gold.\nRow 1 left to right: smiling cup; open palm; gatekeeper key; door with heart; double coins; empty chair; scales with rose; handshake.\nRow 2 left to right: folded blanket; breath spiral; lowered fist; poppy seed; safe harbor; pearl circle; sleeping rose; quiet clock.\nRow 3 left to right: gold feather; hand on rail; twin hearts; torch in darkness; two profiles together; flame in wind; brave banner; dawn gate.\nRow 4 left to right: frozen iron; sinister eye; boot over gap; chill on neck; black hound; dreadful door; panicked crowd; dark crown.\nRow 5 left to right: red thread; falling counting beads; magpie; portrait eye; dice; open bird cage; moth spiral; pendulum.\nRow 6 left to right: knotted handkerchief; gem in forehead; paired voices; lips with gold spark; red silk reins; calling birds; profile with crown; open courtyard.\nCheck exact 8 columns in EACH of the 6 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberzeichen-20261215/originals/bezauberung-v1.png",
+    "sha256": "eac4c1fc5d130e1c748f49089d2eb8f6b1312197b78e150c5b290784f6568f29",
+    "width": 1448,
+    "height": 1086
+  },
+  "cols": 8,
+  "rows": 6,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "bz01",
+      "motif": "smiling cup",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz01-v1.webp",
+      "crop": [
+        9,
+        26,
+        164,
+        162
+      ],
+      "sha256": "df62e75059925de3b5a5a2722786c1fe6d453a34972ffab27df94c4349d6758f"
+    },
+    {
+      "id": "bz02",
+      "motif": "open palm",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz02-v1.webp",
+      "crop": [
+        190,
+        25,
+        165,
+        162
+      ],
+      "sha256": "fe0f2c80fc733a41a7db268ce88632aca0e6deddf5c65842573c4419996a320e"
+    },
+    {
+      "id": "bz03",
+      "motif": "gatekeeper key",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz03-v1.webp",
+      "crop": [
+        371,
+        26,
+        165,
+        161
+      ],
+      "sha256": "f444388700976117b80840a01b5489b91c743aae91cedbdda798ba4d6b0db987"
+    },
+    {
+      "id": "bz04",
+      "motif": "door with heart",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz04-v1.webp",
+      "crop": [
+        552,
+        26,
+        164,
+        162
+      ],
+      "sha256": "a146afde3d42c93f6123ca6146ad56eca3d965bbe92dd24a07c23d34166e067a"
+    },
+    {
+      "id": "bz05",
+      "motif": "double coins",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz05-v1.webp",
+      "crop": [
+        734,
+        26,
+        163,
+        162
+      ],
+      "sha256": "e725aa310c503a72d8e1866018dc05ac772209b183cb8b75b9360725029a0d4f"
+    },
+    {
+      "id": "bz06",
+      "motif": "empty chair",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz06-v1.webp",
+      "crop": [
+        915,
+        25,
+        164,
+        163
+      ],
+      "sha256": "f5059108580bc04e580839ae8157b3891214747ca379ffe1bdae889681b3b469"
+    },
+    {
+      "id": "bz07",
+      "motif": "scales with rose",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz07-v1.webp",
+      "crop": [
+        1095,
+        25,
+        165,
+        162
+      ],
+      "sha256": "8acb2171433d415e21374546264c88ce1f3f43302e0529a3ae723510b19cea28"
+    },
+    {
+      "id": "bz08",
+      "motif": "handshake",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz08-v1.webp",
+      "crop": [
+        1276,
+        25,
+        165,
+        163
+      ],
+      "sha256": "48c75aac84752a552438808cbfdb4b3075dec45f2277586208754d1f997cb1ef"
+    },
+    {
+      "id": "bz09",
+      "motif": "folded blanket",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz09-v1.webp",
+      "crop": [
+        9,
+        208,
+        164,
+        161
+      ],
+      "sha256": "b4bcea4ed68c485d849187a60db1b96fdce5b291398244095ff01e3c89e5e353"
+    },
+    {
+      "id": "bz10",
+      "motif": "breath spiral",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz10-v1.webp",
+      "crop": [
+        190,
+        208,
+        164,
+        161
+      ],
+      "sha256": "0683ac6d473d388f4e0d103afd97469705f87b76593b7b975730d45fc62a7641"
+    },
+    {
+      "id": "bz11",
+      "motif": "lowered fist",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz11-v1.webp",
+      "crop": [
+        372,
+        207,
+        164,
+        162
+      ],
+      "sha256": "f856c5309882fcca00b52a8133ff4a627f7a6a2dd0d3b1fb2476d723ce7ede1f"
+    },
+    {
+      "id": "bz12",
+      "motif": "poppy seed",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz12-v1.webp",
+      "crop": [
+        552,
+        207,
+        164,
+        162
+      ],
+      "sha256": "6c103a9102e7de6522a5d6227a216625e15c56c3dd2f8586da89d4227da58af1"
+    },
+    {
+      "id": "bz13",
+      "motif": "safe harbor",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz13-v1.webp",
+      "crop": [
+        734,
+        208,
+        164,
+        161
+      ],
+      "sha256": "2b9ca7cd2a7bdfb3569aee1fbd553bd0b8687362a8fe3886db9869c7684f1ea8"
+    },
+    {
+      "id": "bz14",
+      "motif": "pearl circle",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz14-v1.webp",
+      "crop": [
+        915,
+        208,
+        163,
+        161
+      ],
+      "sha256": "533ea6c367b5add5f1474a81d14a5ca6df87c0965edc2419d12424d718cddc74"
+    },
+    {
+      "id": "bz15",
+      "motif": "sleeping rose",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz15-v1.webp",
+      "crop": [
+        1095,
+        207,
+        164,
+        162
+      ],
+      "sha256": "de13dbffc0582f299a055de8b846e23b804a068b1c3fb4706b11d158c50f940f"
+    },
+    {
+      "id": "bz16",
+      "motif": "quiet clock",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz16-v1.webp",
+      "crop": [
+        1276,
+        207,
+        165,
+        162
+      ],
+      "sha256": "8f21c3c8c382c2508022304887fe2028840e4f62f5126096ece8ac7e9d06dfec"
+    },
+    {
+      "id": "bz17",
+      "motif": "gold feather",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz17-v1.webp",
+      "crop": [
+        9,
+        388,
+        164,
+        161
+      ],
+      "sha256": "32605da94670a0e1094d8d07f8673285217eb28deaac4a90ea52182823eb3855"
+    },
+    {
+      "id": "bz18",
+      "motif": "hand on rail",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz18-v1.webp",
+      "crop": [
+        190,
+        388,
+        165,
+        161
+      ],
+      "sha256": "6f56eafd33cf036f4d65bdb0af84ef5ebb62cda440b6b40da0ba41479f06c401"
+    },
+    {
+      "id": "bz19",
+      "motif": "twin hearts",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz19-v1.webp",
+      "crop": [
+        371,
+        388,
+        164,
+        161
+      ],
+      "sha256": "fcefa5c894f0f71a4b65bb952e75458d0855c7a5473a00aaebe29dd0e7e89e3c"
+    },
+    {
+      "id": "bz20",
+      "motif": "torch in darkness",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz20-v1.webp",
+      "crop": [
+        552,
+        388,
+        164,
+        161
+      ],
+      "sha256": "96b5b1f3189b26b1c6f7f9a3bdb00fe6593d80578234c8051132d275d7c47d13"
+    },
+    {
+      "id": "bz21",
+      "motif": "two profiles together",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz21-v1.webp",
+      "crop": [
+        734,
+        388,
+        164,
+        161
+      ],
+      "sha256": "c83fb375ca010261e91df9593707790aec43da9910a76d68f65f443a3a374cf6"
+    },
+    {
+      "id": "bz22",
+      "motif": "flame in wind",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz22-v1.webp",
+      "crop": [
+        915,
+        388,
+        164,
+        161
+      ],
+      "sha256": "0bbd4988b027cbc29e3fe44a0b174c3d25aad16d66d6859a1bf247a7335a5f98"
+    },
+    {
+      "id": "bz23",
+      "motif": "brave banner",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz23-v1.webp",
+      "crop": [
+        1095,
+        388,
+        164,
+        161
+      ],
+      "sha256": "0f708bab8e3661cc83ffe4de3d6c4fd92312ce34b4c41989967471947c7b38ed"
+    },
+    {
+      "id": "bz24",
+      "motif": "dawn gate",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz24-v1.webp",
+      "crop": [
+        1276,
+        388,
+        165,
+        161
+      ],
+      "sha256": "8a2510ba8a308fa607ab5d4c04938f5baed9aec4f4ab977ddee0567430c8adfb"
+    },
+    {
+      "id": "bz25",
+      "motif": "frozen iron",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz25-v1.webp",
+      "crop": [
+        10,
+        569,
+        163,
+        161
+      ],
+      "sha256": "0f4daaa7b42a9e241852d2638ce87123538551c6b2a31388817bcc7d3713b876"
+    },
+    {
+      "id": "bz26",
+      "motif": "sinister eye",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz26-v1.webp",
+      "crop": [
+        190,
+        569,
+        165,
+        161
+      ],
+      "sha256": "d9afa0c9a7c147b60b6ca212f8eb71bc7d86bb69cc49d3d8498aff4a98e5d6fd"
+    },
+    {
+      "id": "bz27",
+      "motif": "boot over gap",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz27-v1.webp",
+      "crop": [
+        371,
+        569,
+        164,
+        161
+      ],
+      "sha256": "9b332e7454412782322567fbce60c0a84a246995e887cd5b9564400df51f494b"
+    },
+    {
+      "id": "bz28",
+      "motif": "chill on neck",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz28-v1.webp",
+      "crop": [
+        552,
+        569,
+        164,
+        161
+      ],
+      "sha256": "36048936ea85c96b28b939ab7cf6f34b22e341c874445bea870774421b4354c7"
+    },
+    {
+      "id": "bz29",
+      "motif": "black hound",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz29-v1.webp",
+      "crop": [
+        734,
+        569,
+        163,
+        161
+      ],
+      "sha256": "01198299a36f0916ca5e523e623b63747b9c86a984dc3b575eebb39019a4bd5d"
+    },
+    {
+      "id": "bz30",
+      "motif": "dreadful door",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz30-v1.webp",
+      "crop": [
+        915,
+        569,
+        164,
+        161
+      ],
+      "sha256": "0e55cce043e0c1cb5eae52a4e9f9d3a6bd39fb797b6ce0cbb4e7b8b9521eb202"
+    },
+    {
+      "id": "bz31",
+      "motif": "panicked crowd",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz31-v1.webp",
+      "crop": [
+        1095,
+        568,
+        164,
+        162
+      ],
+      "sha256": "aecef31c6b619b104b64a7f09f537d4c9b29a6e71fd11b931d33019afc71ab61"
+    },
+    {
+      "id": "bz32",
+      "motif": "dark crown",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz32-v1.webp",
+      "crop": [
+        1276,
+        569,
+        165,
+        161
+      ],
+      "sha256": "6bff4650d20e3d2a81b2d941d2beb7034abb46a95ef5b9d530e374d733b0458f"
+    },
+    {
+      "id": "bz33",
+      "motif": "red thread",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz33-v1.webp",
+      "crop": [
+        10,
+        750,
+        163,
+        161
+      ],
+      "sha256": "5f9b1d4fab39558f2386564cf6702360b04f320ec882ae5004b93dfcf9045dcc"
+    },
+    {
+      "id": "bz34",
+      "motif": "falling counting beads",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz34-v1.webp",
+      "crop": [
+        190,
+        750,
+        164,
+        161
+      ],
+      "sha256": "47f8e52ebe7b8d268ccb460f503605694fabee9cd39d441bc0376463477043fa"
+    },
+    {
+      "id": "bz35",
+      "motif": "magpie",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz35-v1.webp",
+      "crop": [
+        371,
+        750,
+        164,
+        161
+      ],
+      "sha256": "5771be0149a038cecfedc09438a0772d34b863f95700bcba2367a37ba7c8042f"
+    },
+    {
+      "id": "bz36",
+      "motif": "portrait eye",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz36-v1.webp",
+      "crop": [
+        552,
+        750,
+        164,
+        161
+      ],
+      "sha256": "e1e07ab5c7d452fd2d54f11e3d8ccac6f2f3dc205d0f880eb7450b9f7f125699"
+    },
+    {
+      "id": "bz37",
+      "motif": "dice",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz37-v1.webp",
+      "crop": [
+        734,
+        750,
+        164,
+        161
+      ],
+      "sha256": "802f29f41169a60829709f7f3301161a23ac224c09a0bfc657f07ab271c3963f"
+    },
+    {
+      "id": "bz38",
+      "motif": "open bird cage",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz38-v1.webp",
+      "crop": [
+        915,
+        750,
+        164,
+        161
+      ],
+      "sha256": "4a7564237f8d829ebb11a37a7e51238a0f78bc52df1ca17ffdd48db43978ac50"
+    },
+    {
+      "id": "bz39",
+      "motif": "moth spiral",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz39-v1.webp",
+      "crop": [
+        1095,
+        750,
+        164,
+        161
+      ],
+      "sha256": "921bbaa08816c0e5ff8061522f3d78d2c2e55866b09c999286916492ab8d94fb"
+    },
+    {
+      "id": "bz40",
+      "motif": "pendulum",
+      "file": "Magie/assets/zauberzeichen/bezauberung/bz40-v1.webp",
+      "crop": [
+        1276,
+        750,
+        165,
+        161
+      ],
+      "sha256": "68ac5b4209f75cd88420fd4093dfb3e217207b075dcb2a1a538544f8f085b445"
+    }
+  ]
+}

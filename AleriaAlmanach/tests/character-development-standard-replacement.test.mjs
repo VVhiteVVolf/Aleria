@@ -1,3 +1,4 @@
+import { MAGIC_TRAIT_DEFINITIONS } from '../modules/character-development/development-magic-traits.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
@@ -20,7 +21,7 @@ test('thirty rejected choices are replaced by thirty new choices while all other
   assert.equal(retired.size, 30);
   assert.equal(replacements.length, 30);
   assert.ok(replacements.every(Boolean));
-  assert.equal(DEVELOPMENT_TRAITS.length, before.traits.length + SPIRITUAL_TRAIT_DEFINITIONS.length + ANIMAL_SPEECH_TRAIT_DEFINITIONS.length);
+  assert.equal(DEVELOPMENT_TRAITS.length, before.traits.length + SPIRITUAL_TRAIT_DEFINITIONS.length + ANIMAL_SPEECH_TRAIT_DEFINITIONS.length + MAGIC_TRAIT_DEFINITIONS.length);
   for (const id of retired) assert.equal(DEVELOPMENT_TRAITS.some(entry => entry.id === id), false, id);
   assertDevelopmentTraitSnapshotPreserved(before.traits.filter(entry => !retired.has(entry.id)));
 });

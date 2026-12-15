@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE landscape illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 3 rows = 12 emblems. Canvas aspect ratio 4:3. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 78% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. The eleven schools of scholarly magic and the grimoire, framing brushwork in rich aged copper with two elegantly tapered ends. Use a distinct signature color for each.\nRow 1 left to right: open grimoire golden spiral three stars; fire snowflake and rock as a whirl; crimson heart with ivory healing palms; amber stone morphs to teal butterfly wing.\nRow 2 left to right: blue knotted ribbon cut by starburst; turquoise archway holding a beckoning spirit; half pearl mask with second indigo shadow; gold signet ring bound by cobalt ribbons.\nRow 3 left to right: violet thorned branch around a garnet drop; gold lyre with three teal ripples; sapphire eye with gold star pupil; ivory profile surrounded by a rose spiral.\nCheck exact 4 columns in EACH of the 3 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberzeichen-20261215/originals/schulen-v1.png",
+    "sha256": "3df3dc35f264ddd9cc93fd4aae1df1a4375dcfa202609687c64297e4599c6655",
+    "width": 1448,
+    "height": 1086
+  },
+  "cols": 4,
+  "rows": 3,
+  "dimension": 320,
+  "files": [
+    {
+      "id": "magie",
+      "motif": "open grimoire golden spiral three stars",
+      "file": "Magie/assets/zauberzeichen/schulen/magie-v1.webp",
+      "crop": [
+        29,
+        33,
+        320,
+        316
+      ],
+      "sha256": "f13829f59c8ff8352acc5a30dc9b68fc71405352376c0fb54029ced545c19b8b"
+    },
+    {
+      "id": "elemente",
+      "motif": "fire snowflake and rock as a whirl",
+      "file": "Magie/assets/zauberzeichen/schulen/elemente-v1.webp",
+      "crop": [
+        384,
+        32,
+        321,
+        316
+      ],
+      "sha256": "95c0817328ef10d2de648ead1f732bd18ea73a6eac8642587afd6dfe6e617be0"
+    },
+    {
+      "id": "restitution",
+      "motif": "crimson heart with ivory healing palms",
+      "file": "Magie/assets/zauberzeichen/schulen/restitution-v1.webp",
+      "crop": [
+        737,
+        32,
+        321,
+        317
+      ],
+      "sha256": "a17acba0b0d83da854d27c76884d79d3d8c7dd246b1bc74036d0b0435d35c4e3"
+    },
+    {
+      "id": "verwandlung",
+      "motif": "amber stone morphs to teal butterfly wing",
+      "file": "Magie/assets/zauberzeichen/schulen/verwandlung-v1.webp",
+      "crop": [
+        1089,
+        32,
+        328,
+        317
+      ],
+      "sha256": "a9edd0ef535e49ef21741ef8f31852d2fbbe1827c40ac4e9a658abf05c1aa6ce"
+    },
+    {
+      "id": "entzauberung",
+      "motif": "blue knotted ribbon cut by starburst",
+      "file": "Magie/assets/zauberzeichen/schulen/entzauberung-v1.webp",
+      "crop": [
+        28,
+        380,
+        322,
+        318
+      ],
+      "sha256": "6ffc3095124dc98602a595002b8af0af6f4a1ae87f20b8ade6e3664bd16e0709"
+    },
+    {
+      "id": "beschwoerung",
+      "motif": "turquoise archway holding a beckoning spirit",
+      "file": "Magie/assets/zauberzeichen/schulen/beschwoerung-v1.webp",
+      "crop": [
+        382,
+        379,
+        323,
+        319
+      ],
+      "sha256": "ce5af12bafea5852878a229829b99d592ab017cf9e47c0d555b35cc950f68eb6"
+    },
+    {
+      "id": "illusion",
+      "motif": "half pearl mask with second indigo shadow",
+      "file": "Magie/assets/zauberzeichen/schulen/illusion-v1.webp",
+      "crop": [
+        739,
+        381,
+        318,
+        317
+      ],
+      "sha256": "b31ecb9b1aedb31f9260ff706c87faba8300c0fd2230e58e091632f594928701"
+    },
+    {
+      "id": "verzauberung",
+      "motif": "gold signet ring bound by cobalt ribbons",
+      "file": "Magie/assets/zauberzeichen/schulen/verzauberung-v1.webp",
+      "crop": [
+        1090,
+        381,
+        328,
+        318
+      ],
+      "sha256": "ac10ec492758ff4dd8291214d70741efe2bfeeae1afc24314c62da559d0c8e56"
+    },
+    {
+      "id": "schwarze-magie",
+      "motif": "violet thorned branch around a garnet drop",
+      "file": "Magie/assets/zauberzeichen/schulen/schwarze-magie-v1.webp",
+      "crop": [
+        28,
+        731,
+        323,
+        322
+      ],
+      "sha256": "7a9d046e41eb7c7cf3998c5df2915f6fe6653a9da2bf2f917e190720098be8c7"
+    },
+    {
+      "id": "toene",
+      "motif": "gold lyre with three teal ripples",
+      "file": "Magie/assets/zauberzeichen/schulen/toene-v1.webp",
+      "crop": [
+        381,
+        732,
+        322,
+        318
+      ],
+      "sha256": "9065c46bcbdeb26c8750c33481c62e9f22ad3a6e6767c0d60c11e9fe6f9ccdbb"
+    },
+    {
+      "id": "erkenntnis",
+      "motif": "sapphire eye with gold star pupil",
+      "file": "Magie/assets/zauberzeichen/schulen/erkenntnis-v1.webp",
+      "crop": [
+        735,
+        733,
+        324,
+        317
+      ],
+      "sha256": "18e20fd72688ed056f139be6bd110ccff5e7c4c92d2838151582544aa90b1df5"
+    },
+    {
+      "id": "bezauberung",
+      "motif": "ivory profile surrounded by a rose spiral",
+      "file": "Magie/assets/zauberzeichen/schulen/bezauberung-v1.webp",
+      "crop": [
+        1089,
+        733,
+        326,
+        318
+      ],
+      "sha256": "d0c4571fb3798485ea86553d7d55dc85f1f85fb84ab774b1ae7bc4e3f91b07b6"
+    }
+  ]
+}

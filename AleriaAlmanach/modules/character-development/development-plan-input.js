@@ -1,11 +1,52 @@
 import { updateDevelopmentSelection } from './development-ui.js';
+import { getDevelopmentAttackCatalog } from './development-purchases.js';
+
+function toggleChoice(values, value, checked) {
+  const selection = new Set(values);
+  if (checked) selection.add(value);
+  else selection.delete(value);
+  return [...selection];
+}
+
+function updateLearningChoice(plan, { dataset, checked, value }) {
+  const { developmentSpell, developmentAbility, developmentSchool, developmentSkill,
+    developmentPassive, developmentPurchase } = dataset;
+  if (developmentSchool) {
+    plan.development.schoolIds = toggleChoice(plan.development.schoolIds, developmentSchool, checked);
+  } else if (developmentSpell) {
+    plan.spellIds = toggleChoice(plan.spellIds, developmentSpell, checked);
+  } else if (developmentAbility) {
+    plan.abilityIds = toggleChoice(plan.abilityIds, developmentAbility, checked);
+  } else if (developmentPassive) {
+    updateDevelopmentSelection(plan, { dataset: { developmentTrait: developmentPassive }, checked });
+  } else if (developmentSkill) {
+    plan.skillRanks = { ...plan.skillRanks, [developmentSkill]: value };
+  } else if (developmentPurchase && checked) {
+    // Switching the curriculum of a shared technique replaces its offer.
+    const offers = getDevelopmentAttackCatalog();
+    const technique = offers.find(e => e.id === developmentPurchase)?.technique.id;
+    if (technique) {
+      const aliases = new Set(offers.filter(e => e.technique.id === technique).map(e => e.id));
+      plan.purchaseIds = plan.purchaseIds.filter(id => !aliases.has(id));
+    }
+    return false;
+  } else return false;
+  return true;
+}
 
 const valueOf = target => target.type === 'checkbox' ? target.checked
   : target.type === 'number' && target.value !== '' ? Number(target.value) : target.value;
 
+// Live searches already updated the plan on input. Rebuilding the list again
+// on blur removes the pressed result between pointerdown and click.
+export function isCommittedDevelopmentSearch(plan, target) {
+  const key = target.dataset.levelUpPath;
+  return ['traitSearch', 'purchaseSearch'].includes(key) && plan?.[key] === target.value;
+}
+
 // Shared delegated input boundary for creation and later level changes.
 export function updateDevelopmentPlan(plan, target) {
-  if (updateDevelopmentSelection(plan, target)) return true;
+  if (updateLearningChoice(plan, target) || updateDevelopmentSelection(plan, target)) return true;
   const { levelUpPath: path, levelUpAttribute: attribute, levelUpResource: resource,
     levelUpResourceProperty: property } = target.dataset;
   if (path) {

@@ -1,8 +1,10 @@
+import { MAGIC_TRAIT_GROUPS, getMagicTraitCategory, selectMagicTrait } from './development-magic-traits.js';
 import { DEVELOPMENT_TRAITS } from './development-traits.js';
-import { getDevelopmentAttackCatalog, getDevelopmentAttackCost, isOwnDevelopmentClass } from './development-purchases.js';
-import { renderDevelopmentSelections } from './development-overview.js';
+import { renderLearningBrowser, escapeLearningText as escape } from './learning-markup.js';
+import { refreshLearningBrowser } from './learning-browser.js';
+export { renderDevelopmentAttacks } from './learning-browser.js';
+import { getBalanceLabel, renderDevelopmentSelections } from './development-overview.js';
 import { findExistingDevelopmentTraitMatches } from './development-balance-review.js';
-import { getDevelopmentTechniqueId } from './development-entry-reference.js';
 import { getBloodlineTraitOrigin } from './development-bloodline-traits.js';
 import { getTransformationTraitOrigin } from './development-theriantrophie-traits.js';
 import { HEALTH_TRAIT_FILTERS, healthCategoryNote, healthTraitSourceMarkup } from '../character-health/health-development-ui.js';
@@ -10,30 +12,26 @@ import { selectHealthTrait } from '../character-health/health-trait-policy.js';
 import { getHealthTraitOrigin } from '../character-health/health-trait-catalog.js';
 import { getPsychologicalTraitOrigin, PSYCHOLOGICAL_TRAIT_NOTE } from './development-psychological-traits.js';
 import { selectPsychologicalTrait } from './development-psychological-policy.js';
-import { getCombatTechniqueIconSource } from '../combat-styles/combat-technique-icons.js';
 import { renderDevelopmentAttributePreview } from './development-attribute-preview.js';
 import { getFamilyTraitOrigin, FAMILY_TRAIT_NOTE } from './development-family-traits.js';
 import { selectFamilyTrait } from './development-family-policy.js';
 import { EXPANSION_TRAIT_GROUPS } from './development-expansion-categories.js';
 import { getRetiredDevelopmentTrait, getOwnedRetiredDevelopmentTraits } from './development-retired-traits.js';
 import { getSpiritualTraitOrigin, selectSpiritualTrait, SPIRITUAL_TRAIT_NOTE } from './development-spiritual-traits.js';
-const escape = value => String(value ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const sign = n => n > 0 ? `+${n}` : n;
-export function renderDevelopmentAttacks(profile, preview) {
-  const plan = preview.plan;
-  const known = new Set(profile.techniques.map(getDevelopmentTechniqueId));
-  const needle = String(plan.purchaseSearch || '').toLocaleLowerCase('de');
-  const choices = getDevelopmentAttackCatalog().filter(e => (e.minimumLevel <= plan.targetLevel || plan.purchaseIds.includes(e.id)) && !known.has(e.technique.id))
-    .filter(e => !plan.purchaseClass || (plan.purchaseClass === 'selected' ? plan.purchaseIds.includes(e.id) : plan.purchaseClass === 'own' ? isOwnDevelopmentClass(profile, e) : e.curriculumId === plan.purchaseClass))
-    .filter(e => !needle || `${e.technique.name} ${e.className} ${e.formName}`.toLocaleLowerCase('de').includes(needle));
-  return choices.length ? choices.map(e => {
-    const icon = e.technique.icon || getCombatTechniqueIconSource(e.technique);
-    return `<label class="development-attack"><input type="checkbox" data-development-purchase="${escape(e.id)}"${plan.purchaseIds.includes(e.id) ? ' checked' : ''}>${icon ? `<img class="development-attack-icon" src="${escape(icon)}" alt="" loading="lazy" decoding="async">` : ''}<span><b>${escape(e.technique.name)}</b><small>${escape(e.className)} · ${escape(e.formName)} · ab ${e.minimumLevel}</small>${e.minimumLevel>plan.targetLevel?'<small>Die Zielstufe ist für diesen Kauf zu niedrig. Auswahl hier abwählen oder Zielstufe erhöhen.</small>':''}<small>${escape(e.technique.description || e.technique.notes || '')}</small>${e.technique.requirements ? `<small>Voraussetzungen: ${escape(e.technique.requirements)}</small>` : ''}</span><strong>${getDevelopmentAttackCost(profile, e, plan.development)} P</strong></label>`;
-  }).join('') : '<p>Keine passenden neuen Attacken. Klasse oder Suche ändern.</p>';
-}
 export function renderDevelopmentBalance(preview) {
   const b = preview.balance;
-  return `<strong class="${b.remaining < 0 ? 'development-negative' : ''}">${b.remaining} Balancepunkte übrig</strong><span>${b.earned} verfügbar · ${b.spent} für Attacken · ${sign(b.traitCost)} für Traits</span>${b.adjustment?`<small>Einzelpreise ${sign(b.nominalCost)} P · Korrektur für nicht stapelnde Wirkungen ${sign(b.adjustment)} P.</small>`:''}<small>Ein negativer Stand ist erlaubt. Er verhindert weder Käufe noch das Speichern.</small>${renderDevelopmentWarnings(preview)}`;
+  const breakdown = [['Attacken', b.attackCost], ['Zauber', b.spellCost], ['Fähigkeiten', b.abilityCost],
+    ['Fertigkeiten', b.skillCost], ['Traits', b.traitCost]];
+  const total = b.earned - b.remaining;
+  const unit = Math.abs(b.remaining) === 1 ? 'Balancepunkt' : 'Balancepunkte';
+  return `<div class="learning-ledger">
+    <strong>${getBalanceLabel(b)}</strong><span>${total} von ${b.earned} Punkten eingesetzt</span>
+    <b>${b.remaining} ${unit} ${b.remaining < 0 ? '· über dem Richtwert' : 'übrig'}</b></div>
+    <div class="learning-breakdown">${breakdown.map(([title, amount]) => `<span>${title} <b>${amount ?? 0} P</b></span>`).join('')}</div>
+    <small>Der Richtwert ist freiwillig. Auch mit Plus oder Minus kannst du speichern.</small>
+    ${b.adjustment ? `<small>Einzelpreise ${sign(b.nominalCost)} P · Korrektur für nicht stapelnde Wirkungen ${sign(b.adjustment)} P.</small>` : ''}
+    ${renderDevelopmentWarnings(preview)}`;
 }
 function renderDevelopmentWarnings(preview) {
   return preview.balance.warnings?.length?`<ul class="development-advice">${preview.balance.warnings.map(warning=>`<li>${escape(warning)}</li>`).join('')}</ul>`:'';
@@ -54,6 +52,9 @@ function renderRetiredDevelopmentTraits(plan, profile) {
 function renderTraitCategoryNote(group) {
   if (EXPANSION_TRAIT_GROUPS[group]) return `<p class="development-advice">${escape(EXPANSION_TRAIT_GROUPS[group].note)}</p>`;
   const notes = {
+    'magic-school': 'Eine Affinität vergünstigt Zauber einer Schule. Welche Schulen du beherrschst, markierst du getrennt unter Zauber.',
+    'magic-element': 'Blitz und Donner teilen sich eine Affinität. Die Schulaffinität Elemente umfasst alle fünf Elemente und die gemischten Zauber.',
+    'magic-defense': 'Diese Eigenschaften verändern eingehenden Schaden. Entgegengesetzte Wirkungen derselben Schadensart heben sich auf.',
     spiritual: SPIRITUAL_TRAIT_NOTE,
     family: FAMILY_TRAIT_NOTE,
     general: 'Allgemeine Eigenschaften mit kleinen, dauerhaft geltenden Boni und Mali. Fertigkeitsmodifikatoren vergeben keine Ausbildung.',
@@ -79,6 +80,7 @@ function renderDevelopmentTraitOrigin(trait) {
   return `<small><img class="development-clan-emblem" src="${escape(transformation.clanEmblem)}" alt="Wappen ${escape(transformation.clanName)}" loading="lazy"> <a href="${escape(transformation.clanUrl)}" target="_blank" rel="noopener">${escape(transformation.clanName)} ↗</a> · ${escape(transformation.animal)} · Angeborenes Clanerbe · ${source}${transformation.confidence === 'rare-unconfirmed-tradition' ? ' · Seltene Clanüberlieferung' : ''}</small>`;
 }
 function matchesTraitGroup(trait, plan) {
+  if (Object.hasOwn(MAGIC_TRAIT_GROUPS, plan.traitGroup)) return getMagicTraitCategory(trait)?.id === plan.traitGroup;
   if (EXPANSION_TRAIT_GROUPS[plan.traitGroup]) return trait.tags.split(' · ').includes(EXPANSION_TRAIT_GROUPS[plan.traitGroup].tag);
   switch (plan.traitGroup) {
     case 'spiritual': return Boolean(getSpiritualTraitOrigin(trait));
@@ -102,22 +104,20 @@ function matchesTraitGroup(trait, plan) {
     default: return true;
   }
 }
+const rateLabel = plan => ['Stufe ' + plan.targetLevel, plan.development.pointsPerLevel + ' P je Aufstieg'].join(' · ');
+
 export function renderDevelopmentShop(profile, preview) {
   const p = preview.plan;
-  const classes = [...new Map(getDevelopmentAttackCatalog().map(e => [e.curriculumId, e.className])).entries()];
   const settings = [['startingPoints', 'Startpunkte', -9999, 9999], ['pointsPerLevel', 'Punkte je Stufe', 0, 999], ['ownClassCost', 'Grundpreis eigene Klasse', 0, 999], ['foreignMultiplier', 'Faktor fremde Klasse', 1, 20], ['levelSurcharge', 'Aufpreis je vier Lernstufen', 0, 99], ['adjustment', 'Freie Balancekorrektur', -99999, 99999]];
   return `<section class="cp-level-up-section development-shop" data-development-role="shop">
-    <div class="cp-level-up-section-head"><div><span>Individuelle Ausbildung</span><h4>Attacken kaufen</h4></div><small>Vorhandene Attacken bleiben erhalten. Neue Attacken werden ausschließlich gewählt.</small></div>
+    <div class="cp-level-up-section-head"><div><span>Individuelle Ausbildung</span><h4>Punktekauf</h4></div><small data-development-role="rate">${rateLabel(p)}</small></div>
     <div class="development-balance" data-development-role="balance" aria-live="polite">${renderDevelopmentBalance(preview)}</div>
+    ${renderLearningBrowser()}
     <details class="development-effective-attributes"><summary>Wirksame Attribute nach der Entwicklung</summary><p>Grundwerte enthalten die gewählten Steigerungen. Aktive Merkmale und ihre Obergrenzen bestimmen die wirksamen Werte.</p>${renderDevelopmentAttributePreview(preview.profile)}</details>
     ${renderDevelopmentSelections(p, profile)}
-    <details><summary>Balance und Preise anpassen</summary><div class="cp-level-up-fields">${settings.map(([key, label, min, max]) => `<label><span>${label}</span><input type="number" min="${min}" max="${max}" data-level-up-path="development.${key}" value="${p.development[key]}"></label>`).join('')}</div><p>Die Einstellungen gelten für diese Figur. Bereits bezahlte Käufe behalten ihren damaligen Preis. Bestehende Attacken kosten rückwirkend keine Punkte. Die Bilanz bewertet Käufe und hier gewählte Katalogtraits; persönliche Sondermerkmale und freie Grundausbildung werden nicht pauschal nachberechnet.</p></details>
-    <div class="cp-level-up-fields"><label><span>Klasse</span><select data-level-up-path="purchaseClass"><option value="own"${p.purchaseClass === 'own' ? ' selected' : ''}>Eigene Klasse</option><option value=""${p.purchaseClass === '' ? ' selected' : ''}>Alle Klassen</option><option value="selected"${p.purchaseClass==='selected'?' selected':''}>Gewählte Käufe (${p.purchaseIds.length})</option>${classes.map(([id, name]) => `<option value="${escape(id)}"${p.purchaseClass === id ? ' selected' : ''}>${escape(name)}</option>`).join('')}</select></label><label><span>Attacke suchen</span><input type="search" data-level-up-path="purchaseSearch" value="${escape(p.purchaseSearch)}" placeholder="Name oder Form"></label></div>
-    <div class="development-attacks" data-development-role="attacks">${renderDevelopmentAttacks(profile, preview)}</div>
-    ${!getDevelopmentAttackCatalog().some(entry=>isOwnDevelopmentClass(profile,entry))?'<p class="development-advice">Für die eigene Klasse ist noch kein freigegebener Kaufkatalog hinterlegt. Fremde Klassen kannst du über „Alle Klassen“ ansehen. Entwurfstechniken werden durch einen Kauf nicht freigeschaltet.</p>':''}
-    <p>Der Kauf bildet eine individuelle Einzelausbildung ab. Waffen-, Schild-, Reit- und Aktionsvoraussetzungen gelten beim Einsatz weiterhin; fremde Klassenpassiven werden nicht mitgekauft.</p>
+    <details><summary>Balance und Preise anpassen</summary><div class="cp-level-up-fields">${settings.map(([key, label, min, max]) => `<label><span>${label}</span><input type="number" min="${min}" max="${max}" data-level-up-path="development.${key}" value="${p.development[key]}"></label>`).join('')}</div><p>Die Einstellungen gelten für diese Figur. Bereits bezahlte Käufe behalten ihren damaligen Preis. Bestehende Einträge und freie Grundausbildung werden nicht nachberechnet. Zauber kosten 1 Punkt plus einen je zwei angefangene Grade. Neue Fertigkeitsränge kosten je 1 Punkt. Talente und passive Fähigkeiten zählen zur Traitbilanz.</p></details>
     <h4>${DEVELOPMENT_TRAITS.length} wählbare Traits</h4><p>Positive und negative Kosten zählen zur Balance. Traits können hier auch später geändert werden. Familienblut hat alternative Stufen; je Linie wirkt nur die höchste aktive. Zahlenboni verschiedener Merkmale können sich addieren; mehrfacher Vorteil, Expertise oder dieselbe Resistenz werden nicht vervielfacht.</p>
-    <div class="cp-level-up-fields"><label><span>Traits filtern</span><select data-level-up-path="traitGroup">${Object.entries({all:'Alle Traits',selected:'Gewählte Traits',normal:'Normale Traits',body:'Körpermerkmale',unique:'Besondere Eigenheiten',aptitude:'Begabungen',bloodline:'Blutträger · angeboren',family:'Familienblut · Nuadat und Arth',general:'Allgemeine Eigenschaften',spiritual:'Geistliche Zustände · Dissonanz und Eidbruch',...Object.fromEntries(Object.entries(EXPANSION_TRAIT_GROUPS).map(([id,group])=>[id,group.label])),therianthropy:'Zatracher Theriantrophie',symbiosis:'Silvanische Symbiose',...HEALTH_TRAIT_FILTERS,psychological:'Psychologische Prägungen',positive:'Positive Balancekosten',negative:'Negative Balancekosten'}).map(([id,label])=>`<option value="${id}"${p.traitGroup===id?' selected':''}>${label}</option>`).join('')}</select></label><label><span>Trait suchen</span><input type="search" data-level-up-path="traitSearch" value="${escape(p.traitSearch)}" placeholder="Name oder Wirkung"></label></div>
+    <div class="cp-level-up-fields development-trait-filters"><label><span>Traits filtern</span><select data-level-up-path="traitGroup">${Object.entries({all:'Alle Traits',selected:'Gewählte Traits',...MAGIC_TRAIT_GROUPS,normal:'Normale Traits',body:'Körpermerkmale',unique:'Besondere Eigenheiten',aptitude:'Begabungen',bloodline:'Blutträger · angeboren',family:'Familienblut · Nuadat und Arth',general:'Allgemeine Eigenschaften',spiritual:'Geistliche Zustände · Dissonanz und Eidbruch',...Object.fromEntries(Object.entries(EXPANSION_TRAIT_GROUPS).map(([id,group])=>[id,group.label])),therianthropy:'Zatracher Theriantrophie',symbiosis:'Silvanische Symbiose',...HEALTH_TRAIT_FILTERS,psychological:'Psychologische Prägungen',positive:'Positive Balancekosten',negative:'Negative Balancekosten'}).map(([id,label])=>`<option value="${id}"${p.traitGroup===id?' selected':''}>${label}</option>`).join('')}</select></label><label><span>Trait suchen</span><input type="search" data-level-up-path="traitSearch" value="${escape(p.traitSearch)}" placeholder="Name oder Wirkung"></label></div>
     <div class="development-traits" data-development-role="traits">${renderDevelopmentTraits(p,profile)}</div>
   </section>`;
 }
@@ -125,21 +125,43 @@ export function updateDevelopmentSelection(plan, target) {
   const id = target.dataset.developmentPurchase || target.dataset.developmentTrait;
   if (!id) return false;
   const key = target.dataset.developmentPurchase ? 'purchaseIds' : 'traitIds';
-  plan[key] = target.dataset.developmentTrait && target.checked ? selectSpiritualTrait(selectFamilyTrait(selectPsychologicalTrait(selectHealthTrait(plan[key] || [], id), id), id), id)
-    : [...new Set([...(plan[key] || []).filter(value => value !== id), ...(target.checked ? [id] : [])])];
+  const ids = plan[key] || [];
+  if (target.dataset.developmentTrait && target.checked) {
+    const selectors = [selectHealthTrait, selectPsychologicalTrait, selectFamilyTrait, selectSpiritualTrait, selectMagicTrait];
+    plan[key] = selectors.reduce((selection, select) => select(selection, id), ids);
+  } else {
+    plan[key] = [...new Set([...ids.filter(value => value !== id), ...(target.checked ? [id] : [])])];
+  }
   return true;
 }
 export function refreshDevelopmentShop(root, profile, preview, changedTarget = null) {
-  const attacks = root?.querySelector('[data-development-role="attacks"]');
+  refreshLearningBrowser(root, profile, preview.plan, changedTarget);
   const balance = root?.querySelector('[data-development-role="balance"]');
-  if (attacks && !changedTarget?.dataset.developmentPurchase) attacks.innerHTML = renderDevelopmentAttacks(profile, preview);
+  const rate = root?.querySelector('[data-development-role="rate"]');
+  if (rate) rate.textContent = rateLabel(preview.plan);
   if (balance) balance.innerHTML = renderDevelopmentBalance(preview);
   const attributes = root?.querySelector('[data-development-role="effective-attributes"]');
   if (attributes) attributes.outerHTML = renderDevelopmentAttributePreview(preview.profile);
   const selections = root?.querySelector('[data-development-role="selections"]');
-  if (selections) selections.outerHTML = renderDevelopmentSelections(preview.plan, profile);
-  const selected=root?.querySelector('[data-level-up-path="purchaseClass"] option[value="selected"]');
-  if(selected)selected.textContent=`Gewählte Käufe (${preview.plan.purchaseIds.length})`;
-  const traits=root?.querySelector('[data-development-role="traits"]');
-  if(traits&&(!changedTarget||['traitSearch','traitGroup'].includes(changedTarget.dataset.levelUpPath)||preview.plan.traitGroup==='selected'||getRetiredDevelopmentTrait(changedTarget?.dataset?.developmentTrait)||getHealthTraitOrigin(changedTarget?.dataset?.developmentTrait)||getPsychologicalTraitOrigin(changedTarget?.dataset?.developmentTrait)||getFamilyTraitOrigin(changedTarget?.dataset?.developmentTrait)||getSpiritualTraitOrigin(changedTarget?.dataset?.developmentTrait)||['development-trait-gross','development-trait-huenenhaft','development-trait-riesenblut'].includes(changedTarget?.dataset?.developmentTrait)))traits.innerHTML=renderDevelopmentTraits(preview.plan,profile);
+  if (selections) {
+    const open = selections.open;
+    selections.outerHTML = renderDevelopmentSelections(preview.plan, profile);
+    root.querySelector('[data-development-role="selections"]').open = open;
+  }
+  if (changedTarget?.dataset.developmentPassive) {
+    for (const box of root.querySelectorAll('[data-development-trait]')) {
+      box.checked = preview.plan.traitIds.includes(box.dataset.developmentTrait);
+    }
+  }
+  const traits = root?.querySelector('[data-development-role="traits"]');
+  if (!traits) return;
+  const id = changedTarget?.dataset.developmentTrait || '';
+  const filterChanged = ['traitSearch', 'traitGroup'].includes(changedTarget?.dataset.levelUpPath);
+  const alternatives = id && (getMagicTraitCategory(id)?.exclusiveGroup || getRetiredDevelopmentTrait(id)
+    || getHealthTraitOrigin(id) || getPsychologicalTraitOrigin(id) || getFamilyTraitOrigin(id)
+    || getSpiritualTraitOrigin(id) || ['development-trait-gross', 'development-trait-huenenhaft', 'development-trait-riesenblut'].includes(id));
+  if (!changedTarget || filterChanged || preview.plan.traitGroup === 'selected' || alternatives) {
+    traits.innerHTML = renderDevelopmentTraits(preview.plan, profile);
+    if (filterChanged) traits.scrollTop = 0;
+  }
 }

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <title>Barde</title>
+  <defs>
+    <linearGradient id="gold" x2=".7" y2="1">
+      <stop stop-color="#fedb8b"/><stop offset=".32" stop-color="#af7326"/>
+      <stop offset=".6" stop-color="#fddc8d"/><stop offset="1" stop-color="#86501f"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#543111" stroke-width="2.3" stroke-linejoin="round">
+    <path d="M21 22H75V28H21Z" fill="url(#gold)"/>
+    <path d="M33 18V69M43 18V75M53 18V75M63 18V69" stroke-width="2" stroke-linecap="round"/>
+    <g fill="url(#gold)">
+      <path d="M38 81Q4 76 17 42Q26 19 13 30Q4 21 15 13Q28 5 34 19Q28 16 26 19C42 37 2 65 48 69C94 65 54 37 70 19Q68 16 62 19Q68 5 81 13Q92 21 83 30Q70 19 79 42Q92 76 58 81Z"/>
+      <path d="M22 56Q47 67 74 56Q75 81 48 82Q21 81 22 56Z"/>
+      <path d="M33 80H63L69 87H27Z"/>
+      <path d="M48 61L54 69L48 78L42 69Z" fill="#834029"/>
+    </g>
+    <path d="M20 17Q28 24 20 40M75 17Q68 26 76 40M30 66L39 71M66 66L57 71" fill="none" stroke="#fae2ad"/>
+  </g>
+</svg>

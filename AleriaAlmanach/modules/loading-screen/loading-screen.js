@@ -60,7 +60,7 @@
       ? '„Aleria betreten“ beendet das Minispiel.' : 'Klicke in die Szene oder drücke Enter.';
     view.recovery.hidden = !(slow || failed) || ready;
     view.continue.hidden = failed || !milestones.get('shell').done;
-    view.pause.textContent = animationPaused ? '▷ Animation abspielen' : 'Ⅱ Animation pausieren';
+    view.pause.textContent = animationPaused ? 'Animation abspielen' : 'Animation pausieren';
     view.pause.setAttribute('aria-pressed', String(animationPaused));
     for (const step of view.steps) {
       step.dataset.complete = String(milestones.get(step.dataset.loadingStep)?.done === true);

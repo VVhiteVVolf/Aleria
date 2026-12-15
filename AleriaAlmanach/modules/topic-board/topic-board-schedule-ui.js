@@ -68,7 +68,7 @@ function renderTopicBoardScheduleCard(input = {}, options = {}) {
   const start = formatTopicBoardScheduleDate(schedule.startDate);
   if (!start) {
     return `<section class="topic-board-schedule-card is-unscheduled">
-      <div aria-hidden="true">▣</div><div><small>Kalendereintrag</small><strong>Termin noch nicht festgelegt</strong><span>Beim Bearbeiten kann ein fester Aleria-Tag gesetzt werden.</span></div>
+      <div data-topic-sign="calendar" aria-hidden="true"></div><div><small>Kalendereintrag</small><strong>Termin noch nicht festgelegt</strong><span>Beim Bearbeiten kann ein fester Aleria-Tag gesetzt werden.</span></div>
     </section>`;
   }
   const timing = options.archived ? { state: 'archived', label: 'Gespeicherter Spielwelttermin' } : getTopicBoardScheduleTimingCopy(input);
@@ -78,7 +78,7 @@ function renderTopicBoardScheduleCard(input = {}, options = {}) {
     ? `${duration} ${duration === 1 ? 'Tag' : 'Tage'}${input.durationSource === 'travel' ? ' laut Reiseplanung' : ''}`
     : 'Dauer noch offen';
   return `<section class="topic-board-schedule-card is-${timing.state}" data-topic-board-schedule-state="${timing.state}">
-    <div class="topic-board-schedule-card-icon" aria-hidden="true">▣</div>
+    <div class="topic-board-schedule-card-icon" data-topic-sign="calendar" aria-hidden="true"></div>
     <div><small>Beginnt / wird fällig</small><strong>${topicBoardScheduleEscape(start)}</strong><span>${topicBoardScheduleEscape(timing.label)}</span></div>
     <div><small>${input.durationSource === 'travel' ? 'Ankunft' : 'Geplantes Ende'}</small><strong>${topicBoardScheduleEscape(end || 'Noch offen')}</strong><span>${topicBoardScheduleEscape(durationCopy)}</span></div>
   </section>`;
@@ -110,7 +110,7 @@ function renderTopicBoardScheduleEditor(input = {}, travel = {}) {
   const currentLabel = formatTopicBoardScheduleDate(current) || 'Seitendatum nicht gesetzt';
   return `<section class="topic-board-form-section topic-board-field-wide topic-board-schedule-editor" data-topic-board-schedule-editor>
     <header>
-      <span class="topic-board-schedule-editor-icon" aria-hidden="true">▣</span>
+      <span class="topic-board-schedule-editor-icon" data-topic-sign="calendar" aria-hidden="true"></span>
       <div><small>Euer Kalendereintrag</small><strong>Wann beginnt oder wird das Thema relevant?</strong></div>
       <span class="topic-board-schedule-current" data-topic-board-schedule-current>Seitendatum: ${topicBoardScheduleEscape(currentLabel)}</span>
     </header>

@@ -1,6 +1,8 @@
 import { ELEMENTARISMUS_V1 } from './elementarismus-v1.js';
 import { ELEMENTE_V2 } from './elemente-v2/index.js';
 import { RESTITUTION_V1 } from './restitution-v1/index.js';
+import { scholarlyEditions } from './scholarly-editions.js';
+import { prepareScholarlySpell } from './scholarly-spell.js';
 import { getSpellCatalogSchool } from './spell-catalog-schools.js';
 import { getDefaultActivationCosts } from '../combat/combat-action-economy.js';
 import { getSpellManaCost } from '../combat/combat-resource-progression.js';
@@ -8,11 +10,22 @@ import { getSpellManaCost } from '../combat/combat-resource-progression.js';
 // Kept for older Elemente consumers. New consumers select a school explicitly.
 export const SPELL_CATALOG_SECTIONS = Object.freeze(getSpellCatalogSchool('elemente').sections);
 
+// Artwork follows the printed source number. An artwork update does not change learned rules.
+function illustrated(entries, catalog) {
+  return entries.map(entry => ({
+    ...entry, iconPath: `Magie/assets/zauberzeichen/${catalog}/${entry.sourceId.toLowerCase()}-v1.webp`
+  }));
+}
+
 // Revisions are immutable editions, not timestamps. Add a new edition instead
 // of silently changing the rules of an already learned character spell.
 const catalogs = new Map([
-  ['elemente', { current: 2, editions: new Map([[1, ELEMENTARISMUS_V1], [2, ELEMENTE_V2]]) }],
-  ['restitution', { current: 1, editions: new Map([[1, RESTITUTION_V1]]) }]
+  ['elemente', { current: 2, editions: new Map([[1, illustrated(ELEMENTARISMUS_V1, 'elemente')], [2, illustrated(ELEMENTE_V2, 'elemente')]]) }],
+  ['restitution', { current: 1, editions: new Map([[1, illustrated(RESTITUTION_V1, 'restitution')]]) }],
+  ...scholarlyEditions.map(({ school, spells }) => {
+    const entries = spells.map(spell => prepareScholarlySpell(school, spell));
+    return [school.id, { current: 1, editions: new Map([[1, illustrated(entries, school.id)]]) }];
+  })
 ]);
 const editions = new Map([...catalogs.values()].flatMap(catalog => [...catalog.editions.values()].flat())
   .map(spell => [`${spell.id}@${spell.revision}`, spell]));
@@ -57,8 +70,12 @@ function spellDescription(entry, form) {
     const pattern = entry.protectionRoll.toUpperCase().replaceAll('D', 'W').split('+').map(part => part.trim()).join('\\s*\\+\\s*');
     effect = effect.replace(new RegExp(pattern), form.protectionRoll.toUpperCase().replaceAll('D', 'W'));
   }
-  const changes = form.changes ? `Wirkungsgrad ${form.level}: ${form.changes}. Diese Werte ersetzen die entsprechenden Grundwerte.` : '';
-  return [effect, entry.limits, changes].filter(Boolean).join('\n');
+  const changes = form.changes ? `Wirkungsgrad ${form.level}: ${form.changes.replace(/[.!]+$/, '')}. Diese Werte ersetzen die entsprechenden Grundwerte.` : '';
+  const timing = [
+    entry.ritual && `Ritual · ${entry.ritual}`,
+    entry.trigger && `Auslöser · ${entry.trigger}`
+  ];
+  return [effect, entry.limits, ...timing, changes].filter(Boolean).join('\n');
 }
 
 export function createCatalogSpell(id, { revision, level, manaResourceId = 'mana-focus' } = {}) {
@@ -74,7 +91,8 @@ export function createCatalogSpell(id, { revision, level, manaResourceId = 'mana
     ...clone(effect), id: `${entry.id}-${effect.type}-${index + 1}`
   }));
   const manualResolution = form.manualResolution ?? entry.manualResolution;
-  const procedure = [manualResolution, !damageEffects.length ? spellDescription(entry, form) : '', form.changes].filter(Boolean).join('\n');
+  const description = spellDescription(entry, form);
+  const procedure = [manualResolution, damageEffects.length ? form.changes : description].filter(Boolean).join('\n');
   const effects = [...damageEffects, ...authoredEffects];
   // A narrated effect is a real, non-damaging combat action. Protection and
   // structure rolls are reported without applying them to a creature's HP.
@@ -96,8 +114,8 @@ export function createCatalogSpell(id, { revision, level, manaResourceId = 'mana
     resolutionType: entry.resolutionType, saveAttribute: entry.saveAttribute,
     halfDamageOnSave: entry.resolutionType === 'saving-throw' && damageEffects.length > 0,
     rollFormula: form.damage[0]?.formula || '', damageType: form.damage[0]?.damageType || '',
-    description: spellDescription(entry, form), effects,
-    range: form.range || entry.range, duration: form.duration || entry.duration, requirements: entry.requirements,
+    description, effects,
+    range: form.range || entry.range, duration: form.duration || entry.duration, requirements: form.requirements || entry.requirements,
     tags: `${entry.school}; ${getSpellCatalogSchool(entry.catalog || 'elemente')?.sections.find(section => section.id === entry.section)?.name || ''}; ${entry.role}`,
     concentration: entry.concentration, channelComments: entry.channelComments,
     upcast: { enabled: entry.forms.length > 0, formulaPerLevel: '', amountPerLevel: 0,

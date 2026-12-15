@@ -3,12 +3,13 @@ import { getCombatPhaseBoundary, getCombatPhaseClock, getCombatPhaseEvent } from
 import { replayPeriodicConditionDamage } from './combat-condition-periodic.js';
 import { getSegmentCombatStateReceipts } from './combat-resolution-tree.js';
 import { applySceneRegenerationToStateMap, isSilentSceneRegeneration } from '../scene-regeneration/scene-regeneration-model.js';
-import { advanceSceneConditionClock, sceneClockBeforeSegment } from '../scene-time/scene-condition-clock.js';
-import { advanceSubstanceStateMap } from '../character-health/substance-state.js';
+import { advanceSceneConditionClock } from '../scene-time/scene-condition-clock.js';
+import { advanceTimedCombatState } from './combat-scene-effects.js';
 import { getDroppedCombatWeapon } from './combat-weapon-availability.js';
 import { applyDismountSnapshots } from './combat-support-equipment.js';
 import { getLightAttackDamageModifier } from './combat-technique-damage.js';
 import { applyCombatDamage, normalizeCombatHitPointState } from './combat-hit-point-state.js';
+import { manaAfterVolumeChange } from './combat-mana-volume.js';
 import { resetCommentScopedResources, getActionPaymentCosts } from './combat-action-economy.js?v=20260905-resource-balance-v2';
 import { applyCriticalConsequencesForComment, capCriticalResources } from '../combat-critical/combat-critical-model.js';
 import { sceneItemEvents, applySceneItemEvent, applyDroppedWeaponsToStates } from '../scene-items/scene-items-model.js';
@@ -380,16 +381,27 @@ export function deriveCombatStateFromComments(comments = [], position = {}) {
     const entries = segments.length
       ? segments.flatMap((segment, index) => getSegmentCombatStateReceipts(segment).map(resolution => ({ index, resolution })))
       : getStoredResolutions(comment).map(resolution => ({ index: 0, resolution }));
+    // Replay the original contribution with its trust flags. All targets of
+    // the same action share the clock at the start of their segment.
+    const advanceToSegment = index => {
+      const { seconds } = advanceSceneConditionClock(conditionClock, comment, index);
+      advanceTimedCombatState(states, seconds, conditionSceneId);
+    };
+    let previousIndex = -1;
     for (const entry of entries) {
       if (isStopComment && stopSegmentIndex != null && entry.index >= stopSegmentIndex) break;
-      advanceSubstanceStateMap(states, sceneClockBeforeSegment(conditionClock, segments, entry.index), conditionSceneId);
+      if (previousIndex !== entry.index) advanceToSegment(entry.index);
+      previousIndex = entry.index;
       applyCombatResolutionState(states, entry.resolution, sceneItems);
     }
-    // A historical segment stops before the rest of its contribution. Its
-    // clocks and end-of-comment rest/encounter effects have not happened yet.
-    if (isStopComment) break;
+    // Include elapsed narrative segments even if none carried a receipt.
+    // Contribution counters, rests and encounters still wait for the end.
+    if (isStopComment) {
+      advanceToSegment(stopSegmentIndex);
+      break;
+    }
     conditionClock = advanceSceneConditionClock(conditionClock, comment);
-    advanceSubstanceStateMap(states, conditionClock.seconds, conditionSceneId);
+    advanceTimedCombatState(states, conditionClock.seconds, conditionSceneId);
     // All contribution kinds advance clocks. Conditions remain active for the
     // complete contribution and expire only after its final segment.
     expireCriticalTemporaryHitPoints(states, comment, conditionIdsBeforeComment, phaseClock);
@@ -406,7 +418,7 @@ export function deriveCombatStateFromComments(comments = [], position = {}) {
       }));
       sceneDay = nextDay;
     }
-    advanceSubstanceStateMap(states, conditionClock.seconds, conditionSceneId);
+    advanceTimedCombatState(states, conditionClock.seconds, conditionSceneId);
     reconcileConcentrationConditions(states, { pruneEmpty: true });
   }
   return states;
@@ -425,15 +437,18 @@ export function overlayCombatHitPointState(profile = {}, state = null) {
   let resources = storedResources
     ? normalizeCombatResources(profile.resources).map(resource => {
         const stored = storedResources.find(item => item.id === resource.id);
-        return stored ? {
+        if (!stored) return resource;
+        const volumeChanged = resource.id === 'mana-focus' && (resource.manaVolumeAdjustment || stored.manaVolumeAdjustment);
+        const actionResource = ['action', 'bonus-action', 'reaction', 'special-action', 'aura-focus'].includes(resource.id);
+        let current = stored.current;
+        if (volumeChanged) current = manaAfterVolumeChange(stored, resource.maximum);
+        else if (actionResource) current = Math.max(0, resource.maximum - Math.max(0, stored.maximum - stored.current));
+        return {
           ...resource,
-          current: ['action', 'bonus-action', 'reaction', 'special-action', 'aura-focus'].includes(resource.id)
-            ? Math.max(0, resource.maximum - Math.max(0, stored.maximum - stored.current))
-            : stored.current,
-          maximum: ['action', 'bonus-action', 'reaction', 'special-action', 'aura-focus'].includes(resource.id)
-            ? resource.maximum : stored.maximum,
+          current,
+          maximum: actionResource || volumeChanged ? resource.maximum : stored.maximum,
           ...(stored.recoveryDayKey ? { recoveryDayKey: String(stored.recoveryDayKey) } : {})
-        } : resource;
+        };
       })
     : profile.resources;
   const storedAbilities = Array.isArray(state.abilities) ? state.abilities : null;

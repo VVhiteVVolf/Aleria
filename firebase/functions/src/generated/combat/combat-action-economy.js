@@ -221,7 +221,8 @@ export function getActionPaymentCosts(action = {}, paymentMode = 'standard', pro
       }];
     }
     return explicit.map(cost => (cost.resourceId === 'mana-focus'
-      ? { ...cost, id: `${cost.id}-substitute`, resourceId: substituteResourceId, name: substituteResource.name || cost.name }
+      ? { ...cost, id: `${cost.id}-substitute`, resourceId: substituteResourceId, name: substituteResource.name || cost.name,
+        amount: action.manaDiscount ? action.baseManaCost : cost.amount }
       : cost));
   }
   const explicit = normalizeCombatResourceCosts(action?.costs).map(cost => action.spendAllRegularActions && COMMENT_SCOPED_ACTION_RESOURCE_IDS.has(cost.resourceId)

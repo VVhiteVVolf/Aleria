@@ -182,12 +182,67 @@ Attacken und historische Ausbildungsmetadaten bleiben erhalten. Ältere Profile
 ohne Kennung verwenden ihren bisherigen Abgleich. Keine Migration laufender
 Kämpfe, gespeicherter Ergebnisse oder persönlicher Inventare findet statt.
 
-## Kaufregeln
+## Gemeinsamer Punktekauf ab 15. Dezember 2026
 
-- Standard: 3 Startpunkte und 3 Punkte pro erreichtem Level über Stufe 1.
-- Eigene Klasse: 2 Punkte, zuzüglich 1 je vier Mindestlernlevel über Stufe 1.
-- Fremde Klasse: doppelter Preis. Alle Zahlen sind je Figur einstellbar.
-- Eine freie Balancekorrektur bildet persönliche Absprachen ab.
+Starthilfe und Stufenassistent verwenden dieselbe Vorschau. Die Figur erhält
+standardmäßig 3 Startpunkte und 3 weitere Punkte je Aufstieg, einschließlich
+Sonderstufen. Stufe 1 ergibt 3 Punkte, Stufe 5 ergibt 15 und Gesamtstufe 21
+ergibt 63. Bei einem Sprung über mehrere Stufen gilt das Budget der Zielstufe.
+Die Auswahl wird dort einmalig verbucht. Startpunkte, Zuwachs, Preise für
+Attacken und eine freie Korrektur lassen sich je Figur einstellen.
+
+| Bereich | Preis | Besonderheit |
+| --- | --- | --- |
+| Attacken der eigenen Klasse | 2 Punkte plus 1 je vier Mindestlernstufen über Stufe 1 | Stufe 1–4 kostet 2, Stufe 5–8 kostet 3. Weitere gewählte Klassen zählen als eigene Klassen. |
+| Attacken fremder Klassen | Doppelter Preis | Der Faktor gilt ausschließlich für Attacken. |
+| Zauber | 1 + aufgerundeter halber Grundgrad | Grad 0 kostet 1, Grad 1–2 kostet 2, Grad 9–10 kostet 6. Höhere Formen gehören zum Grundzauber. |
+| Übertragbare Fähigkeiten | 2 Punkte | Tierbegleiter, Vogelbegleiter und Durchschnaufen. Bereits erworbene Klassenleistungen bleiben kostenlos. |
+| Fertigkeiten | 1 Punkt je zusätzlichem Rang | Von ungeübt zu Expertise kosten beide Schritte zusammen 2 Punkte. Bei vorhandener Ausbildung kostet Expertise 1 Punkt. |
+| Talente, passive Fähigkeiten und weitere Merkmale | Preis des jeweiligen Traits | Die vorhandene Traitbewertung berücksichtigt Überlagerungen und zählt jede Auswahl nur einmal. |
+
+Die freie Grundausbildung in Schritt 3 bleibt erhalten. Der Punktekauf verbessert
+die dort bzw. im Bogen gewählten Fertigkeiten. Ein niedrigerer Rang im Plan
+stuft die Figur nicht zurück. Das verbleibende Budget ergibt sich aus den
+erworbenen Punkten abzüglich der gespeicherten Käufe und der aktuell wirksamen
+Traitkosten. Ein positiver Rest zeigt „Schwach“, null zeigt „Ausbalanciert“ und
+ein negativer Rest zeigt „Nicht ausbalanciert“. Alle drei Zustände erlauben die
+Übernahme. Die Anzeige bewertet allein die Punktbilanz.
+
+### Zauber und Fähigkeiten
+
+Die Schulwahl in `progression.development.schoolIds` hebt passende Einträge
+hervor. Alle elf gelehrten Schulen bleiben zur Auswahl verfügbar. Ein Kauf
+übernimmt die aktuelle Katalogfassung mit ihrer Revisionskennung. Frühere
+Fassungen, persönliche Anpassungen und individuelle gleichnamige Einträge
+bleiben erhalten. Die Figur kann sich auch auf einen späteren Magiezugang
+vorbereiten. Der Erwerb aktiviert keine Magie, erhöht keinen Manavorrat und
+schaltet keinen Wirkungsgrad frei. Für das Wirken gelten die vorhandenen
+Ressourcen- und Klassenregeln, einschließlich Paktpunkten.
+
+Die gemeinsamen Begleiter stammen aus den Klassenvorlagen. Tierbegleiter von
+Serf und Skytte gelten über dieselbe Archivzuordnung als eine Ausbildung.
+Durchschnaufen verwendet die bestehende Regel der Kampferholung. Persönliche
+Sonderfähigkeiten und Ausrüstungseffekte werden nicht als allgemeine Ausbildung
+vergeben.
+
+### Belege und Übernahme
+
+`development-learning.js` stellt die Kaufangebote zusammen und berechnet die
+Kosten der Fertigkeitsränge. Der temporäre Plan enthält `spellIds`, `abilityIds`
+und `skillRanks`, jeweils mit stabilen Kennungen. `development-learning-purchases.js`
+wendet die Auswahl auf die kopierte Zielstufe an. `development-state.js`
+bewahrt unter `progression.development.learningPurchases` je Kauf Art, Kennung,
+damaligen Preis, Gesamtstufe und gegebenenfalls den Fertigkeitsrang auf. Die
+bisherigen Technikbelege bleiben unter `purchases`. Ein gelöschter und später
+erneut erlernter Eintrag verbraucht für denselben Beleg keine weiteren Punkte.
+Wer die Auswahl verwirft, verliert keine bereits bezahlten Einträge.
+
+`node --test tests/character-development-learning.test.mjs` im Almanach-Ordner
+prüft beide Assistenten, Mehrstufenaufstiege, wiederholte Übernahme, bestehende
+Archivkopien und den Serverabgleich aller 598 Zauber mit Testprofilen.
+
+### Bestehende Regeln der Technikangebote
+
 - Bereits bezahlte Käufe behalten ihren damaligen Preis. Vorhandene Attacken
   werden nicht rückwirkend berechnet. Ein Kauf derselben Technik wird nicht
   doppelt eingetragen, auch wenn mehrere Klassen sie anbieten.

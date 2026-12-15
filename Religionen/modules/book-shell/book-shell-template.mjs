@@ -1,6 +1,6 @@
 import { escapeHtml as h, pageLinkFrom } from '../content/content-html.mjs';
 
-export const CONTENT_VERSION = '20260910-traditions-v1';
+export const CONTENT_VERSION = '20261215-handbook-v1';
 
 export function renderShell({ outputPath, title, description, main, sidebar = '', catalog = false, searchable = catalog, theme, extraStyles = [], extraScripts = [] }) {
   const link = pageLinkFrom(outputPath);
@@ -9,7 +9,7 @@ export function renderShell({ outputPath, title, description, main, sidebar = ''
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="${theme === 'infernal' ? '#382b2a' : '#263e35'}">
+  <meta name="theme-color" content="#2a1c1c">
   <meta name="description" content="${h(description)}">
   <title>${h(title)} · Religionen von Aleria</title>
   <link rel="icon" href="${link('IconOrdner/ReiterIcons/Religion.png')}">

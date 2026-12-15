@@ -1,0 +1,600 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE landscape illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 8 columns × 6 rows = 48 emblems. Canvas aspect ratio 8:6. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 74% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. Divination. Lapis blue and deep sapphire, opal and gold.\nRow 1 left to right: eye in needle; ear by bricks; salt crystals; dawn glow; falcon head; finger and wind; footprint; eye in rain.\nRow 2 left to right: paired rings; keyhole eye; floor boards; pulsing stone; thread to sack; missing brick; compass; desert caravan.\nRow 3 left to right: magnifying gem; two quills; wax seal; torn scroll; tired scholar; counting beads; elder hand; books on sand.\nRow 4 left to right: spark; arcane wand; fringed circle; double flame; silver seam; false star; carved runestone; constellation chart.\nRow 5 left to right: warm handprint; dusty door; notched table; singing jar; ring held in fingers; reflection in water; watchtower; amber sun.\nRow 6 left to right: smoke hills; floating eye; tower lookout; twin mirrors; ominous tide; forked road; mountain star; locked door.\nCheck exact 8 columns in EACH of the 6 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberzeichen-20261215/originals/erkenntnis-v1.png",
+    "sha256": "c6e3bdfe2ffda7a29a92d8767371163aa3b3612496eec0d8dfe8d75680dec012",
+    "width": 1448,
+    "height": 1086
+  },
+  "cols": 8,
+  "rows": 6,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "er01",
+      "motif": "eye in needle",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er01-v1.webp",
+      "crop": [
+        9,
+        19,
+        164,
+        165
+      ],
+      "sha256": "3f8df7d0e2ab4072c042e023d8a9dc47fc132778ece9c1cb419fb35243674a62"
+    },
+    {
+      "id": "er02",
+      "motif": "ear by bricks",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er02-v1.webp",
+      "crop": [
+        190,
+        19,
+        164,
+        165
+      ],
+      "sha256": "5342a1dddf6de9b037f3e8514fcfc30715f5f072ea88bc717324048769d805ca"
+    },
+    {
+      "id": "er03",
+      "motif": "salt crystals",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er03-v1.webp",
+      "crop": [
+        371,
+        19,
+        163,
+        165
+      ],
+      "sha256": "501279aae2884f6cde09642f8c1a86a259f20b15023a3d6e1e943eacbfd8c347"
+    },
+    {
+      "id": "er04",
+      "motif": "dawn glow",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er04-v1.webp",
+      "crop": [
+        552,
+        19,
+        163,
+        165
+      ],
+      "sha256": "175d058b17c5fe3daafb5a11a566eb6e4e9eeeb46c3375b4b93c160f19280c42"
+    },
+    {
+      "id": "er05",
+      "motif": "falcon head",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er05-v1.webp",
+      "crop": [
+        733,
+        19,
+        164,
+        165
+      ],
+      "sha256": "4fe2e0ed4c676e864e87b8dd8881c8218bea0914720eb626220cbb05c4b97bf4"
+    },
+    {
+      "id": "er06",
+      "motif": "finger and wind",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er06-v1.webp",
+      "crop": [
+        914,
+        19,
+        163,
+        165
+      ],
+      "sha256": "63002fc3b707ef11d98de0becfd31f617e8517ef7293818e409fd2ea5ad4a0a8"
+    },
+    {
+      "id": "er07",
+      "motif": "footprint",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er07-v1.webp",
+      "crop": [
+        1095,
+        19,
+        163,
+        165
+      ],
+      "sha256": "e7544e6e0f39639065a0649365bedce240d061a7524f1cf8151af0f77b76fd05"
+    },
+    {
+      "id": "er08",
+      "motif": "eye in rain",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er08-v1.webp",
+      "crop": [
+        1276,
+        19,
+        163,
+        165
+      ],
+      "sha256": "0f6b5386eff3115330ec91a416cf68b4f95f879fa020e758e720c3a57cc5e1b6"
+    },
+    {
+      "id": "er09",
+      "motif": "paired rings",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er09-v1.webp",
+      "crop": [
+        9,
+        200,
+        164,
+        165
+      ],
+      "sha256": "ee91138fcbdc766f332a8caf1d5efda3ecc45182bc7cf4dd99a6a58a483f3243"
+    },
+    {
+      "id": "er10",
+      "motif": "keyhole eye",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er10-v1.webp",
+      "crop": [
+        190,
+        200,
+        163,
+        165
+      ],
+      "sha256": "d74ecddd1149fbfb80d07f25fc2d45cdf77e2b05fa3fd68096abb56baff64f2c"
+    },
+    {
+      "id": "er11",
+      "motif": "floor boards",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er11-v1.webp",
+      "crop": [
+        371,
+        200,
+        163,
+        165
+      ],
+      "sha256": "fde9dbe2f4f15aeb3e903fec322562002910e98aad72be67b69552e0508046d7"
+    },
+    {
+      "id": "er12",
+      "motif": "pulsing stone",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er12-v1.webp",
+      "crop": [
+        552,
+        200,
+        163,
+        165
+      ],
+      "sha256": "ab9546016214c3485e0574c9481c112eca47b9e445d8f8bcc8f598fa71733ef2"
+    },
+    {
+      "id": "er13",
+      "motif": "thread to sack",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er13-v1.webp",
+      "crop": [
+        733,
+        200,
+        164,
+        165
+      ],
+      "sha256": "3a7db13d946341c4702d024fe873f3d2bb30b3eb6b52ad701e5452ec9ab06db1"
+    },
+    {
+      "id": "er14",
+      "motif": "missing brick",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er14-v1.webp",
+      "crop": [
+        914,
+        200,
+        163,
+        165
+      ],
+      "sha256": "641646227f95f6be565ea85050299afee1b8d6a1344cee3fba58b90f7e3aac9a"
+    },
+    {
+      "id": "er15",
+      "motif": "compass",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er15-v1.webp",
+      "crop": [
+        1095,
+        200,
+        163,
+        165
+      ],
+      "sha256": "0b7a6495da24a19d6b2b621d8a9be2cb906c24cff68f2263a770fb49c54e46d3"
+    },
+    {
+      "id": "er16",
+      "motif": "desert caravan",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er16-v1.webp",
+      "crop": [
+        1276,
+        200,
+        163,
+        165
+      ],
+      "sha256": "54604e4d017b2459fe2bb79161a9ed008127bb4b041f670fe6647189ead34871"
+    },
+    {
+      "id": "er17",
+      "motif": "magnifying gem",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er17-v1.webp",
+      "crop": [
+        9,
+        381,
+        164,
+        165
+      ],
+      "sha256": "899b35d74d7fb1dd05fdf05375463aa237ca4003a5a7245d95c28de443db4c6b"
+    },
+    {
+      "id": "er18",
+      "motif": "two quills",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er18-v1.webp",
+      "crop": [
+        190,
+        381,
+        164,
+        165
+      ],
+      "sha256": "3b0e9ea3e84ac73a454c9016845c2e3d88e7d480d31136b911ca2e4fd72ee20d"
+    },
+    {
+      "id": "er19",
+      "motif": "wax seal",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er19-v1.webp",
+      "crop": [
+        371,
+        381,
+        163,
+        165
+      ],
+      "sha256": "86c4d1d81dbc4efb5bc23e36dcf3e655d7e99327a40918aecb54f359999c3498"
+    },
+    {
+      "id": "er20",
+      "motif": "torn scroll",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er20-v1.webp",
+      "crop": [
+        552,
+        381,
+        164,
+        165
+      ],
+      "sha256": "35864c921dbf111d2d56bee14f676838535f46876e3aceda277afa5ee26b545b"
+    },
+    {
+      "id": "er21",
+      "motif": "tired scholar",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er21-v1.webp",
+      "crop": [
+        733,
+        381,
+        164,
+        165
+      ],
+      "sha256": "06cefb92dfc922e19be03bf26bdcad7c0957671493f7ce97eb96de4179da0055"
+    },
+    {
+      "id": "er22",
+      "motif": "counting beads",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er22-v1.webp",
+      "crop": [
+        914,
+        381,
+        163,
+        165
+      ],
+      "sha256": "9e6798a8425a2262797c261842abe752d39c328794f5087a650eda44546a241b"
+    },
+    {
+      "id": "er23",
+      "motif": "elder hand",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er23-v1.webp",
+      "crop": [
+        1095,
+        381,
+        163,
+        165
+      ],
+      "sha256": "35dc4cfea404cd53622e03876de60519b17aecbb1fd813a9a633614d8be16e68"
+    },
+    {
+      "id": "er24",
+      "motif": "books on sand",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er24-v1.webp",
+      "crop": [
+        1276,
+        381,
+        163,
+        165
+      ],
+      "sha256": "1b896c817e761b5bcfb4a36d5160d477607181d3c68b788ff789992243176485"
+    },
+    {
+      "id": "er25",
+      "motif": "spark",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er25-v1.webp",
+      "crop": [
+        9,
+        563,
+        164,
+        164
+      ],
+      "sha256": "3e867ec171a465c23f5469069c23a6f973381520c7d945631be59119f8a47ef3"
+    },
+    {
+      "id": "er26",
+      "motif": "arcane wand",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er26-v1.webp",
+      "crop": [
+        190,
+        562,
+        163,
+        165
+      ],
+      "sha256": "8936e66ac2f802e7f4a358d0e2a7b26462ddc4a82087a6b8855d74ebafef5127"
+    },
+    {
+      "id": "er27",
+      "motif": "fringed circle",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er27-v1.webp",
+      "crop": [
+        371,
+        562,
+        163,
+        165
+      ],
+      "sha256": "c596a749d517e7831d9c8af9643b23a8c19a65de4dad7dc2d207b474ca68cc2f"
+    },
+    {
+      "id": "er28",
+      "motif": "double flame",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er28-v1.webp",
+      "crop": [
+        552,
+        562,
+        163,
+        165
+      ],
+      "sha256": "4aa493ffcda732fb4e33cd825c03dbf52b0830d849094e56c019a219ee34a6e6"
+    },
+    {
+      "id": "er29",
+      "motif": "silver seam",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er29-v1.webp",
+      "crop": [
+        733,
+        563,
+        164,
+        164
+      ],
+      "sha256": "7a54f2804a567b1e587b6e20e74cfde4d65ea7ce2181a97f6e0d99eb49d80786"
+    },
+    {
+      "id": "er30",
+      "motif": "false star",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er30-v1.webp",
+      "crop": [
+        914,
+        562,
+        163,
+        165
+      ],
+      "sha256": "1ef51e53f5bbe7731d891ee6cd5d6c6ba0884b238aa3e0c88381cfbc9895e12e"
+    },
+    {
+      "id": "er31",
+      "motif": "carved runestone",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er31-v1.webp",
+      "crop": [
+        1095,
+        562,
+        163,
+        165
+      ],
+      "sha256": "1b2317b78b1147cb8f52fb469cbc30be1117d5fe6d64685bcf700749bb5b8309"
+    },
+    {
+      "id": "er32",
+      "motif": "constellation chart",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er32-v1.webp",
+      "crop": [
+        1276,
+        562,
+        163,
+        165
+      ],
+      "sha256": "602eca974f7d835175231d1f78b2deacc86242552574b2b9248c1c8ad1c6e216"
+    },
+    {
+      "id": "er33",
+      "motif": "warm handprint",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er33-v1.webp",
+      "crop": [
+        9,
+        743,
+        164,
+        164
+      ],
+      "sha256": "01d659988e20ac4287caa441ccb163823269d59e9f22d7928a05684ffdff5ef6"
+    },
+    {
+      "id": "er34",
+      "motif": "dusty door",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er34-v1.webp",
+      "crop": [
+        190,
+        743,
+        163,
+        164
+      ],
+      "sha256": "9d2f23578033368bf2bf7ffdb79e4463d1c681e3f73a411c7b589c13b3c18e31"
+    },
+    {
+      "id": "er35",
+      "motif": "notched table",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er35-v1.webp",
+      "crop": [
+        371,
+        743,
+        163,
+        164
+      ],
+      "sha256": "f9e3cbed2aec481e233409ea618ea657cc3d0059aaec04e9b79254a51dfb808c"
+    },
+    {
+      "id": "er36",
+      "motif": "singing jar",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er36-v1.webp",
+      "crop": [
+        552,
+        743,
+        163,
+        164
+      ],
+      "sha256": "61fd07a8e278f6907d3ab7c2ded448f3a54e8208c561aa210933b8949080f15f"
+    },
+    {
+      "id": "er37",
+      "motif": "ring held in fingers",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er37-v1.webp",
+      "crop": [
+        733,
+        743,
+        164,
+        164
+      ],
+      "sha256": "e19df1c58240f9c69e85185834123d60a1b46d91ed5be5832bbed4425bfb54b6"
+    },
+    {
+      "id": "er38",
+      "motif": "reflection in water",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er38-v1.webp",
+      "crop": [
+        914,
+        743,
+        163,
+        164
+      ],
+      "sha256": "01d306f64f15a41521f053aac05cc488201b6f9ca32c96a8b0fe00914b075a2f"
+    },
+    {
+      "id": "er39",
+      "motif": "watchtower",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er39-v1.webp",
+      "crop": [
+        1095,
+        743,
+        163,
+        164
+      ],
+      "sha256": "6e5c1593b266cddd926240614739c305e47007a066d83bd2a71a3909024a35f1"
+    },
+    {
+      "id": "er40",
+      "motif": "amber sun",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er40-v1.webp",
+      "crop": [
+        1276,
+        743,
+        163,
+        164
+      ],
+      "sha256": "7f3d454fbd5ab59b68cce6f21e0f158ea2436a896debf20f706f05af53639119"
+    },
+    {
+      "id": "er41",
+      "motif": "smoke hills",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er41-v1.webp",
+      "crop": [
+        9,
+        924,
+        163,
+        162
+      ],
+      "sha256": "446ad983399ac4c7ebb5136f886beca36578e3314dcf2fbff7a45f4114b55871"
+    },
+    {
+      "id": "er42",
+      "motif": "floating eye",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er42-v1.webp",
+      "crop": [
+        190,
+        924,
+        163,
+        162
+      ],
+      "sha256": "6bad4b2ff1c0ebe3cc720552a9be3569c58530a6139ff8caaf84ad42d33f345d"
+    },
+    {
+      "id": "er43",
+      "motif": "tower lookout",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er43-v1.webp",
+      "crop": [
+        371,
+        924,
+        163,
+        162
+      ],
+      "sha256": "c21d6395539b36d75a744fae262f0d758bd46857a1df1b7eb0719c8264e63b6a"
+    },
+    {
+      "id": "er44",
+      "motif": "twin mirrors",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er44-v1.webp",
+      "crop": [
+        552,
+        924,
+        163,
+        162
+      ],
+      "sha256": "65af234fc37e31777a3f0af40cbe000ea4c2a0b201375b9055e9c347b9c07968"
+    },
+    {
+      "id": "er45",
+      "motif": "ominous tide",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er45-v1.webp",
+      "crop": [
+        734,
+        924,
+        163,
+        162
+      ],
+      "sha256": "8b5f7e83933a48edba76d549e7560ac279f276e9ef371ec19c4cfe2046a35ff2"
+    },
+    {
+      "id": "er46",
+      "motif": "forked road",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er46-v1.webp",
+      "crop": [
+        914,
+        924,
+        163,
+        162
+      ],
+      "sha256": "2dae5ce8486c0991cd328b37b1b2085c0a344b314231c0bf71ddc7ab97209980"
+    },
+    {
+      "id": "er47",
+      "motif": "mountain star",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er47-v1.webp",
+      "crop": [
+        1095,
+        924,
+        163,
+        162
+      ],
+      "sha256": "afef0defab96e9a6f0d0e95b3e24e1993a435c3dcb9f94c3c1c9409201e40f48"
+    },
+    {
+      "id": "er48",
+      "motif": "locked door",
+      "file": "Magie/assets/zauberzeichen/erkenntnis/er48-v1.webp",
+      "crop": [
+        1276,
+        924,
+        163,
+        162
+      ],
+      "sha256": "8f6afe71f40d1cce71a6eba37eab1dad6f53cff165128565cbba16b4aecab1ef"
+    }
+  ]
+}

@@ -11,6 +11,7 @@ import {
   getCombatAttackNumbers, evaluateCombatAttackRoll, evaluateSavingThrowRoll, applyOutcome,
   getFirstHitDefenseRule, resolveFirstHitDefenseUse
 } from './combat-attack-evaluation.js?v=20261015-graded-challenges-v1';
+import { appliesCondition, bindActionDuration, createTimedActionMarker } from './combat-scene-effects.js';
 import { validateSpellCatalogTarget } from '../spell-catalog/spell-catalog-targets.js';
 import { buildAttackNotation, buildDamageNotation, combineDamageFormulas, evaluateAttackRoll } from './rules/combat-mvp-rules.js?v=20260905-party-combat-v1';
 import { rollProfileD20, naturalRollReceipt } from './combat-natural-roll-policy.js';
@@ -720,7 +721,14 @@ export class CombatResolutionService {
       effectResults.push({ effect, amount, roll, applied: effect.type !== 'narrative', recipient });
       }
     };
-    await applyEffectList(effectiveEffects);
+    const timedAction = bindActionDuration(actor.selectedAction, effectiveEffects, options);
+    await applyEffectList(timedAction.effects);
+    if (timedAction.markerDuration && attack.hit && effectiveEffects.length) {
+      const marker = createTimedActionMarker(actor, timedAction.markerDuration, createResolutionId(), concentrationInstanceId);
+      const onlySelf = effectiveEffects.every(effect => effect.target === 'self');
+      if (onlySelf && actor.characterId !== target.characterId) actorConditions = refreshRuntimeCondition(actorConditions, marker);
+      else targetConditions = refreshRuntimeCondition(targetConditions, marker);
+    }
     // Structured consequences from the attack phases share the same result
     // pipeline as late rules and are each applied once.
     await applyEffectList(triggeredResultEffects(allRuleApplications));
@@ -794,7 +802,7 @@ export class CombatResolutionService {
         actionName: actor.selectedAction?.name || actor.weapon?.name || 'Wirkung',
         ownerActorId: actor.characterId, instanceId: concentrationInstanceId,
         ...(channelingFocus ? { focusWeaponId: channelingFocus } : {}),
-        tracksConditions: effectiveEffects.some(effect => effect.condition && ['apply-condition', 'buff', 'debuff'].includes(effect.type)),
+        tracksConditions: Boolean(timedAction.markerDuration) || effectiveEffects.some(appliesCondition),
         startedAtResolution: true },
       reason: actor.concentration ? 'replaced' : 'started'
     } : null;

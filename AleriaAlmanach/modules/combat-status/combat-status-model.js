@@ -48,12 +48,23 @@ export function createManualCombatCondition(value = {}, { id, encounterId = '', 
   });
 }
 
+export function formatSceneDurationLeft(model) {
+  if (model?.kind !== 'scene-time') return '';
+  const seconds = Math.max(0, Math.floor(Number(model.remainingSeconds) || 0));
+  const parts = [[Math.floor(seconds / 86400), 'T'], [Math.floor(seconds / 3600) % 24, 'Std.'],
+    [Math.floor(seconds / 60) % 60, 'Min.'], [seconds % 60, 'Sek.']];
+  return parts.filter(([amount]) => amount).map(([amount, unit]) => amount + ' ' + unit).join(' ') || '0 Sek.';
+}
+
 export function formatStatusDuration(condition = {}) {
   if (condition.durationModel?.expiresAt === 'actor-start') return 'Bis zum Beginn des nächsten eigenen Beitrags';
   if (condition.usage) return condition.usage.scope === 'attack' ? 'Nächster passender Angriff' : 'Nächste passende Kampfaktion';
   if (condition.berserk) return `Bis Kampfende / ruhiger eigener Post · Rettung ${Number(condition.berserk.survivalCharges) > 0 ? '1/1' : '0/1'}`;
   const duration = normalizeRuntimeCondition(condition).durationModel;
-  if (duration.kind === 'scene-time') return `${Math.ceil(duration.remainingSeconds / 60)} Szenenminuten verbleibend`;
+  if (duration.kind === 'scene-time') {
+    if (!duration.label && duration.remainingSeconds >= 120 && duration.remainingSeconds % 60 === 0) return `${duration.remainingSeconds / 60} Szenenminuten verbleibend`;
+    return `${formatSceneDurationLeft(duration)} Szenenzeit verbleibend`;
+  }
   if (duration.kind === 'actor-comments') return duration.remainingActorComments === 1 ? '1 eigener Beitrag' : `${duration.remainingActorComments} eigene Beiträge`;
   if (duration.kind === 'scene-comments') return duration.remainingSceneComments === 1 ? '1 Szenenbeitrag' : `${duration.remainingSceneComments} Szenenbeiträge`;
   if (duration.kind === 'concentration') return 'Konzentration';

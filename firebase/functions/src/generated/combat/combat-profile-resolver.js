@@ -1,3 +1,4 @@
+import { affinityManaCost, spellManaDiscount } from '../character-development/spell-affinities.js';
 import { createCatalogSpell } from '../spell-catalog/spell-catalog.js';
 import {
   getAttributeModifier,
@@ -230,6 +231,7 @@ function buildCombatProfileActions(character, profile, options = {}) {
         kind: delivery,
         kindLabel: delivery === 'song' ? 'Gesang' : (delivery === 'prayer' ? 'Gebet' : (isSpell ? 'Magische Fähigkeit' : 'Fähigkeit')),
         name: ability.name,
+        ...(ability.duration ? { duration: ability.duration } : {}),
         formula: ability.rollFormula,
         ...(ability.maximumTargets ? { maximumTargets: ability.maximumTargets } : {}),
         ...(ability.forcedRollMode ? { forcedRollMode: ability.forcedRollMode } : {}),
@@ -266,12 +268,15 @@ function buildCombatProfileActions(character, profile, options = {}) {
         default: false
       };
     });
+  const discount = spellManaDiscount(profile);
   const spellActions = (profile.magic?.enabled ? profile.magic.spells : [])
     .filter(spell => spell.prepared && spell.name && (spell.rollFormula || spell.effects?.length))
     .map(spell => {
       const presentationKind = ['prayer', 'song'].includes(spell.presentationKind) ? spell.presentationKind : 'spell';
       const cantrip = Number(spell.level) === 0;
-      const manaCost = resourceCost(manaResource?.id || profile.magic?.manaResourceId || 'mana-focus', manaResource?.name || 'Mana', Number(spell.manaCost));
+      const manaDiscount = discount(spell);
+      const effectiveMana = affinityManaCost(Number(spell.manaCost), manaDiscount);
+      const manaCost = resourceCost(manaResource?.id || profile.magic?.manaResourceId || 'mana-focus', manaResource?.name || 'Mana', effectiveMana);
       const requiresSlot = !cantrip;
       const slotResource = requiresSlot
         ? profile.resources.find(resource => resource.id === spell.slotResourceId) || null
@@ -285,9 +290,12 @@ function buildCombatProfileActions(character, profile, options = {}) {
       return {
       id: `spell:${spell.id}`,
       sourceId: spell.id,
+      ...(manaDiscount ? { manaDiscount, baseManaCost: spell.manaCost } : {}),
       kind: presentationKind,
       kindLabel: presentationKind === 'prayer' ? 'Gebet' : (presentationKind === 'song' ? 'Gesang' : 'Zauber'),
       name: spell.name,
+      ...(spell.duration ? { duration: spell.duration } : {}),
+      ...(spell.icon ? { icon: spell.icon } : {}),
       ...(spell.catalogReference ? { catalogReference: { ...spell.catalogReference } } : {}),
       ...(spell.maximumTargets != null ? { maximumTargets: spell.maximumTargets } : {}),
       formula: spell.rollFormula,
@@ -298,7 +306,7 @@ function buildCombatProfileActions(character, profile, options = {}) {
         damageType: spell.damageType || 'Magie',
         attackAttribute: profile.magic.castingAttribute,
         range: spell.range || 'Zauber',
-        properties: `${getSpellLevelLabel(spell.level)} · ${spell.manaCost} ${manaResource?.name || 'Mana'}`,
+        properties: `${getSpellLevelLabel(spell.level)} · ${effectiveMana} ${manaResource?.name || 'Mana'}`,
         notes: spell.description,
         equipped: false
       },
@@ -415,9 +423,9 @@ function applySpellCastLevel(action, profile, requestedLevel) {
   });
   const dedicatedSlotIds = new Set(profile.resources.filter(resource => isSpellSlotResource(resource, profile.magic?.slotResourceIds)).map(resource => String(resource.id)));
   const manaResourceId = profile.magic?.manaResourceId || 'mana-focus';
-  let costs = (action.costs || [])
-    .filter(cost => !dedicatedSlotIds.has(String(cost.resourceId || '')))
-    .map(cost => cost.resourceId === manaResourceId ? { ...cost, amount: getSpellManaCost(castLevel) } : cost);
+  const baseManaCost = getSpellManaCost(castLevel);
+  const effectiveMana = affinityManaCost(baseManaCost, action.manaDiscount);
+  let costs = (action.costs || []).filter(cost => !dedicatedSlotIds.has(String(cost.resourceId || '')));
   let formula = combineFormulas(action.formula, scaleFormula, difference);
   const catalogSpell = action.catalogReference ? createCatalogSpell(action.catalogReference.id, {
     revision: action.catalogReference.revision, level: castLevel, manaResourceId
@@ -427,16 +435,18 @@ function applySpellCastLevel(action, profile, requestedLevel) {
     effects = catalogSpell.effects;
     costs = catalogSpell.costs;
   }
+  costs = costs.map(cost => cost.resourceId === manaResourceId ? { ...cost, amount: effectiveMana } : cost);
   const catalogFormMissing = Boolean(action.catalogReference && !catalogSpell);
   return {
     ...action,
+    ...(action.manaDiscount ? { baseManaCost } : {}),
     ...(catalogSpell ? { activationType: catalogSpell.activationType, maximumTargets: catalogSpell.maximumTargets,
       mechanicNotes: [catalogSpell.description, catalogSpell.aiInstructions].filter(Boolean),
       range: catalogSpell.range, duration: catalogSpell.duration } : {}),
     formula,
     weapon: { ...action.weapon, damageFormula: formula,
       ...(catalogSpell ? { damageType: catalogSpell.damageType, notes: catalogSpell.description, range: catalogSpell.range } : {}),
-      properties: `${getSpellLevelLabel(castLevel)} · ${getSpellManaCost(castLevel)} ${profile.resources.find(resource => resource.id === manaResourceId)?.name || 'Mana'}` },
+      properties: `${getSpellLevelLabel(castLevel)} · ${effectiveMana} ${profile.resources.find(resource => resource.id === manaResourceId)?.name || 'Mana'}` },
     effects,
     costs: normalizeCombatResourceCosts(costs),
     castLevel,

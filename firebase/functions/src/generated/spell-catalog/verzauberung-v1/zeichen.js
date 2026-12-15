@@ -1,0 +1,163 @@
+export const spells = [
+  {
+    "section": "zeichen",
+    "sourceId": "VZ01",
+    "slug": "gluehende-initiale",
+    "name": "Glühende Initiale",
+    "level": 0,
+    "actions": "B",
+    "role": "Licht",
+    "summary": "Eine Buchseite im Dunkeln finden und ohne Kerze lesen",
+    "range": "Berührung · eine beschriebene Seite",
+    "duration": "Eine Stunde.",
+    "effect": "Du streichst Tinte über den Anfangsbuchstaben. Drückst du das geschlossene Buch am Rücken, glüht am Schnitt ein goldener Strich genau auf Höhe des markierten Blatts. Wer das Buch dort aufschlägt, kann die ganze Seite ohne Kerze lesen.",
+    "limits": "Der Schein fällt nur auf dieses Blatt. Jeder, der den Rücken drückt, kann die Markierung finden. Wird das Blatt herausgetrennt, erlischt sie.",
+    "requirements": "Ein gebundenes Buch, eine beschriebene Seite und ein Tropfen frische Tinte.",
+    "manualResolution": "Beim Binden das Blatt festlegen. Schließen verbirgt das Licht, ein Druck auf den Rücken ruft es wieder hervor.",
+    "forms": []
+  },
+  {
+    "section": "zeichen",
+    "sourceId": "VZ02",
+    "slug": "die-zweite-glocke",
+    "name": "Die zweite Glocke",
+    "level": 1,
+    "actions": "A",
+    "role": "Zeitzeichen",
+    "summary": "Ein Weckruf binnen acht Stunden",
+    "range": "Berührung · eine kleine Glocke",
+    "duration": "Höchstens acht Stunden.",
+    "effect": "Die Glocke wartet eine gewählte Zahl voller Minuten und schlägt dann zweimal von selbst. Auf 12 m ist sie gut zu hören.",
+    "limits": "Ein festgehaltener Klöppel verhindert den Klang. Der Ruf wird nicht nachgeholt.",
+    "requirements": "Glocke mit beweglichem Klöppel.",
+    "manualResolution": "Zeitpunkt beim Binden festlegen und nach dem versuchten Schlag streichen.",
+    "forms": [
+      {
+        "level": 3,
+        "actions": "A+R",
+        "summary": "Weckruf binnen eines Tages",
+        "changes": "Die Wartezeit darf bis zu 24 Stunden betragen",
+        "duration": "Höchstens 24 Stunden."
+      }
+    ]
+  },
+  {
+    "section": "zeichen",
+    "sourceId": "VZ03",
+    "slug": "wachs-des-zeugen",
+    "name": "Wachs des Zeugen",
+    "level": 1,
+    "actions": "A+B",
+    "role": "Siegel",
+    "summary": "Erstes Öffnen anzeigen",
+    "range": "Berührung · ein Wachssiegel",
+    "duration": "Ein Tag.",
+    "effect": "Im Siegel erscheint ein schwarzer Faden, sobald das geschlossene Schriftstück erstmals geöffnet wird. Er bleibt bis zum Ablauf sichtbar.",
+    "limits": "Das Wachs kann entfernt werden. Weder Person noch Inhalt werden aufgezeichnet.",
+    "requirements": "Frisch aufgebrachtes Wachs und ein Siegelring.",
+    "manualResolution": "Zustand bei der Übergabe vermerken.",
+    "forms": [
+      {
+        "level": 4,
+        "actions": "A+R",
+        "summary": "Sieben Tage überwachen",
+        "changes": "Das Siegel wacht sieben Tage",
+        "duration": "Sieben Tage."
+      }
+    ]
+  },
+  {
+    "section": "zeichen",
+    "sourceId": "VZ04",
+    "slug": "tinte-fuer-einen-leser",
+    "name": "Tinte für einen Leser",
+    "level": 2,
+    "actions": "A+R",
+    "role": "Schrift",
+    "summary": "Ein Blatt für eine Hand",
+    "range": "Berührung · eine frisch beschriebene Seite",
+    "duration": "Eine Stunde.",
+    "effect": "Die Tinte zieht sich in die Fasern zurück. Nur unter der Hand des beim Wirken bestimmten Lesers tritt der Text wieder hervor.",
+    "limits": "Andere können währenddessen mitlesen. Nach Ablauf ist die Schrift für alle sichtbar.",
+    "requirements": "Der einwilligende Leser berührt den Rand.",
+    "manualResolution": "Leser bestimmen und die Hand am Blatt nachhalten.",
+    "forms": []
+  },
+  {
+    "section": "zeichen",
+    "sourceId": "VZ05",
+    "slug": "klingender-faden",
+    "name": "Klingender Faden",
+    "level": 2,
+    "actions": "A+R",
+    "role": "Wache",
+    "summary": "Eine Trennlinie von 3 m",
+    "range": "Berührung · gespannter Faden",
+    "duration": "Vier Stunden oder ein Klang.",
+    "effect": "Reißt der bis zu 3 m lange Faden, klingt an beiden Enden ein heller Akkord, der 9 m weit trägt.",
+    "limits": "Lockern ohne Reißen bleibt lautlos. Der Faden meldet keine Identität.",
+    "requirements": "Zwei feste Endpunkte und ein dünner Faden.",
+    "manualResolution": "Verlauf und Hörweite einzeichnen. Nach dem Klang endet die Bindung.",
+    "forms": []
+  },
+  {
+    "section": "zeichen",
+    "sourceId": "VZ06",
+    "slug": "die-abgezaehlte-kerze",
+    "name": "Die abgezählte Kerze",
+    "level": 3,
+    "actions": "A+R",
+    "role": "Zeitzeichen",
+    "summary": "Bis zu drei verabredete Lichtsignale teilen",
+    "range": "Berührung · eine Kerze und ein zweiter Docht",
+    "duration": "Höchstens sechs Stunden.",
+    "effect": "Du ritzt bis zu drei Kerben in eine Kerze und entzündest mit ihr einen zweiten Docht. Erreicht die Flamme eine Kerbe, leuchten beide Flammen gleichzeitig blau auf. So kann eine Wache weit vor dem Lager den vereinbarten Zeitpunkt ablesen.",
+    "limits": "Der zweite Docht darf bis zu 300 m entfernt sein. Zu große Entfernung oder ein erloschener Docht kosten das betreffende Signal. Erlischt die erste Kerze, endet der Zauber.",
+    "requirements": "Eine brennende Kerze mit Kerben und ein unentzündeter zweiter Docht mit eigenem Brennstoff.",
+    "manualResolution": "Die Bedeutung jeder Kerbe vorab vereinbaren. Beide Flammen sind für Umstehende sichtbar. Für den Zeitpunkt zählt allein das Abbrennen der ersten Kerze.",
+    "forms": [
+      {
+        "level": 5,
+        "actions": "A+R+B",
+        "summary": "Sechs Lichtsignale",
+        "changes": "Bis zu sechs Striche lösen je ein Signal aus",
+        "effect": "Du kannst bis zu sechs Kerben mit dem zweiten Docht verbinden. Erreicht die Flamme eine davon, leuchten beide Feuer gleichzeitig blau auf. So lässt sich ein ganzer Wachwechsel über die Entfernung abstimmen."
+      }
+    ]
+  },
+  {
+    "section": "zeichen",
+    "sourceId": "VZ07",
+    "slug": "zwei-haelften-eines-siegels",
+    "name": "Zwei Hälften eines Siegels",
+    "level": 4,
+    "actions": "A+R+B",
+    "role": "Siegel",
+    "summary": "Ein vereinbartes Signal über 300 m",
+    "range": "Berührung · zwei Scherben eines Siegels",
+    "duration": "Acht Stunden oder eine Meldung.",
+    "effect": "Bricht eine Hälfte, wird die andere handwarm und zeigt einen feinen goldenen Riss. Die Nachricht kennt nur diesen einen Zustand.",
+    "limits": "Jenseits von 300 m geht die Meldung verloren. Ein Versehen kann sie auslösen.",
+    "requirements": "Beide Scherben desselben Tonsiegels.",
+    "manualResolution": "Entfernung im Augenblick des Bruchs prüfen. Beide Zeichen danach streichen.",
+    "forms": []
+  },
+  {
+    "section": "zeichen",
+    "sourceId": "VZ08",
+    "slug": "der-waechter-im-tuersturz",
+    "name": "Der Wächter im Türsturz",
+    "level": 6,
+    "actions": "A+S",
+    "role": "Wache",
+    "summary": "Drei Durchgänge als Bilder im Türsturz festhalten",
+    "range": "Berührung · ein Türsturz bis 3 m",
+    "duration": "Eine Nacht.",
+    "effect": "Jedes der drei Augen hält einen Durchgang fest. Berührst du bei der Rückkehr eines der geöffneten Augen, siehst du die Gestalt im Augenblick des Übertritts und die Richtung ihres Schritts. Auch ein getragenes Bündel oder eine Laterne erscheint im Bild.",
+    "limits": "Nur Gestalten ab Katzengröße. Die Augen sehen von oben und brauchen Licht. Sie durchschauen weder Kapuzen noch Trugbilder. Dieselbe Person kann alle drei Bilder füllen.",
+    "requirements": "Drei geschnitzte Augen im Türsturz.",
+    "manualResolution": "Mit dem ersten Durchgang links beginnen. Die Spielleitung beschreibt nur, was von der Schwelle aus zu sehen war. Bei Tagesanbruch verblassen die Bilder.",
+    "ritual": "Zehn Minuten jedem Auge eine eigene Pupille mit Ruß und Öl geben.",
+    "forms": []
+  }
+];

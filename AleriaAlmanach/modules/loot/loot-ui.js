@@ -52,7 +52,7 @@ export function renderLootItems(items = []) {
   }
   host.innerHTML = items.map(item => `<label class="loot-item">
     <input type="checkbox" data-loot-field="item" value="${escapeMarkup(item.id)}">
-    <span class="loot-item-icon" aria-hidden="true">◆</span>
+    <span class="loot-item-icon" aria-hidden="true"></span>
     <span class="loot-item-copy"><strong>${escapeMarkup(item.name)}</strong>${item.quantity > 1 ? `<small>${escapeMarkup(item.quantity)}×</small>` : ''}${item.notes ? `<small>${escapeMarkup(item.notes)}</small>` : ''}</span>
   </label>`).join('');
 }

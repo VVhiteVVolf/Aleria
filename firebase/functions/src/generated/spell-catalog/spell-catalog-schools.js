@@ -1,3 +1,5 @@
+import { scholarlyEditions } from './scholarly-editions.js';
+
 // School metadata belongs to the catalogue, independently of edition numbers.
 const schools = [
   { id: 'elemente', name: 'Elemente', sections: [
@@ -16,7 +18,8 @@ const schools = [
     { id: 'lebenskraft', name: 'Erholung & Lebenskraft', subtitle: 'Den geschwächten Körper zu seiner eigenen Kraft zurückführen' },
     { id: 'wahrung', name: 'Lebenswahrung & heilendes Licht', subtitle: 'Vorsorge, Schutz und ein Licht für den nächsten Atemzug' },
     { id: 'gemeinschaft', name: 'Gemeinschaft & Meisterkunst', subtitle: 'Heilung teilen, größere Wunden versorgen' }
-  ] }
+  ] },
+  ...scholarlyEditions.map(({ school }) => school)
 ];
 
 export function listSpellCatalogSchools() { return structuredClone(schools); }

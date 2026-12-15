@@ -1,22 +1,20 @@
-@import url('./combat-arsenal-taxonomy.css?v=20261015-arsenal-v1');
-
-.combat-composer { container-type: inline-size; }
+@import url('./combat-arsenal-taxonomy.css?v=20261215-handbuch-v2');
 
 .combat-composer-profile { display: grid; gap: 0.15rem; text-align: right; }
-.combat-composer-profile small { color: #77654f; font: italic 0.72rem/1.3 "EB Garamond", Georgia, serif; }
+.combat-composer-profile small { color: var(--handbook-muted, #574630); font: italic 0.79rem/1.3 var(--handbook-text, Georgia, serif); }
 
 .combat-field-caption,
 .combat-composer-fields label,
 .combat-action-controls label {
   display: block;
   color: var(--composer-accent);
-  font: 700 0.65rem/1.3 "Cinzel", Georgia, serif;
+  font: 700 0.78rem/1.3 var(--handbook-display, Georgia, serif);
   letter-spacing: 0.05em;
   text-transform: uppercase;
 }
 
 .combat-field-caption { margin-bottom: 0.35rem; }
-.combat-field-caption small { color: #77654f; font: 400 0.76rem/1.3 "EB Garamond", Georgia, serif; letter-spacing: 0; text-transform: none; }
+.combat-field-caption small { color: var(--handbook-muted, #574630); font: 400 0.76rem/1.3 var(--handbook-text, Georgia, serif); letter-spacing: 0; text-transform: none; }
 
 .combat-weapon-loadout {
   display: grid;
@@ -28,23 +26,22 @@
 
 .combat-weapon-active,
 .combat-weapon-alternatives { min-width: 0; }
-.combat-weapon-slots { display: flex; gap: 0.45rem; flex-wrap: wrap; }
+.combat-weapon-slots { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: .45rem; }
 .combat-support-equipment { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 1rem; }
 .combat-support-group { flex: 1 1 18rem; min-width: 0; }
 .combat-support-slot[data-state="stowed"] .combat-weapon-slot-icon { filter: grayscale(1); opacity: 0.65; }
-.combat-support-slot[data-state="active"] { box-shadow: 0 0 0 2px #668f5e, 0 0 12px #668f5e40; }
-.combat-support-slot:disabled { opacity: 0.45; cursor: not-allowed; }
+.combat-support-slot:disabled { color: var(--composer-muted); border-style: dashed; cursor: not-allowed; }
 
-.combat-dual-toggle { display: flex; align-items: center; gap: 0.45rem; margin-bottom: 0.5rem; color: #543e26; font: 0.85rem/1.4 "EB Garamond", Georgia, serif; }
-.combat-dual-toggle input { accent-color: #526b42; width: 1rem; height: 1rem; }
+.combat-weapon-active .combat-dual-toggle { display: flex; align-items: center; gap: 0.45rem; margin-bottom: 0.5rem; color: #543e26; font: 0.85rem/1.4 var(--handbook-text, Georgia, serif); }
+.combat-dual-toggle input { accent-color: var(--composer-active); width: 1rem; height: 1rem; }
 .combat-active-hands { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: 0.5rem; }
-.combat-offhand-choice { display: flex; align-items: center; gap: 0.5rem; margin-top: 0.55rem; font-size: 0.8rem; color: #543e26; }
+.combat-weapon-active .combat-offhand-choice { display: flex; align-items: center; gap: 0.5rem; margin-top: 0.55rem; font-size: 0.8rem; color: #543e26; }
 .combat-offhand-choice select { min-width: 0; flex: 1; padding: 0.4rem; color: #352819; background: #fff8e6; border: 1px solid #c9b28a; }
-.combat-loadout-hint { display: block; margin-top: 0.35rem; color: #70593d; font: 0.75rem/1.35 "EB Garamond", Georgia, serif; }
+.combat-loadout-hint { display: block; margin-block: .35rem; color: var(--composer-muted); font: 0.8rem/1.35 var(--handbook-text, Georgia, serif); }
 .combat-weapon-grip .combat-loadout-hint { text-transform: none; letter-spacing: normal; }
 .combat-equipment-preparation { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: 0.6rem; color: #553e24; font-size: 0.8rem; }
-.combat-equipment-preparation button { background: #f8eed6; color: #803337; border: 1px solid #bd9964; padding: 0.35rem 0.6rem; cursor: pointer; }
-.combat-hit-chance { display: block; color: #48613b; font: 700 0.78rem/1.3 "EB Garamond", Georgia, serif; }
+.combat-equipment-preparation button { background: #f8eed6; color: var(--composer-ink); border: 1px solid #bd9964; padding: 0.35rem 0.6rem; cursor: pointer; }
+.combat-hit-chance { display: block; color: var(--composer-muted); font: 700 0.78rem/1.3 var(--handbook-text, Georgia, serif); }
 .combat-damage-average { border-left: 1px solid var(--composer-line); padding-left: 1rem; }
 
 .combat-weapon-slot {
@@ -55,6 +52,7 @@
   min-height: 3.45rem;
   max-width: 100%;
   padding: 0.4rem 0.55rem;
+  min-width: 0;
   border: 1px solid var(--composer-line);
   border-radius: 4px;
   background: rgba(255, 252, 241, 0.65);
@@ -63,15 +61,15 @@
   cursor: pointer;
 }
 
-.combat-weapon-slot:hover { border-color: var(--composer-accent); background-color: #fff8e3; }
+.combat-weapon-slot:hover:enabled { border-color: var(--composer-active); background-color: #fff8e3; }
 .combat-weapon-slot:focus-visible { outline: 2px solid var(--composer-accent); outline-offset: 3px; }
 .combat-weapon-slot[data-state="active"] {
   grid-template-columns: 3.35rem minmax(0, 1fr);
   width: 100%;
   min-height: 4.4rem;
-  border-color: #64845a;
-  box-shadow: inset 3px 0 #497349;
-  background: linear-gradient(115deg, #edf0db, #fff9e6);
+  border-color: var(--composer-line);
+  box-shadow: inset 2px 0 var(--composer-active);
+  background: #e9dbbc73;
 }
 
 .combat-weapon-slot[data-state="pending"] { border-color: #b48332; background: #f7e9c5; box-shadow: inset 3px 0 #b48332; }
@@ -91,13 +89,13 @@
   font: 700 1.45rem/1 Georgia, serif;
 }
 
-.combat-weapon-slot[data-state="active"] .combat-weapon-slot-icon { width: 3.35rem; height: 3.35rem; border-color: #96a27d; color: #497349; }
+.combat-weapon-slot[data-state="active"] .combat-weapon-slot-icon { width: 3.35rem; height: 3.35rem; border-color: var(--composer-line); color: var(--composer-accent); }
 .combat-weapon-slot-icon img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: contain; border-radius: inherit; background: #f8eed6; }
 .combat-weapon-slot-copy { display: grid; gap: 0.18rem; min-width: 0; }
-.combat-weapon-slot-copy strong { overflow-wrap: anywhere; font: 700 0.9rem/1.2 "EB Garamond", Georgia, serif; }
+.combat-weapon-slot-copy strong { overflow-wrap: anywhere; font: 700 0.9rem/1.2 var(--handbook-text, Georgia, serif); }
 .combat-weapon-slot[data-state="active"] strong { font-size: 1rem; }
-.combat-weapon-slot-copy small { color: #766047; font: 400 0.7rem/1.3 "EB Garamond", Georgia, serif; }
-.combat-weapon-slot[data-state="active"] small { color: #45673c; }
+.combat-weapon-slot-copy small { color: var(--handbook-muted, #574630); font: 400 0.78rem/1.3 var(--handbook-text, Georgia, serif); }
+.combat-weapon-slot[data-state="active"] small { color: var(--composer-muted); }
 .combat-weapon-slot[data-state="pending"] small { color: #85591d; }
 
 .combat-composer-fields { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 0.85rem 1.15rem; }
@@ -117,9 +115,9 @@
   padding: 0.5rem 0.6rem;
   border: 1px solid var(--composer-line);
   border-radius: 3px;
-  background: #fffbf0;
+  background: #fffaf0c9;
   color: var(--composer-ink);
-  font: 500 0.9rem/1.3 "EB Garamond", Georgia, serif;
+  font: 500 0.9rem/1.3 var(--handbook-text, Georgia, serif);
   letter-spacing: 0;
   text-transform: none;
 }
@@ -130,17 +128,21 @@
 .combat-composer-fields input:focus-visible { outline: 2px solid var(--composer-accent); outline-offset: 2px; }
 .combat-composer-fields optgroup { color: var(--composer-accent); font-weight: 700; }
 .combat-composer-fields option { color: var(--composer-ink); font-weight: 400; }
-.combat-composer-fields option:disabled { color: #86796a; }
-.combat-composer-fields input[type="search"] { min-height: 1.85rem; padding-block: 0.24rem; border-bottom: 0; border-radius: 3px 3px 0 0; font-size: 0.8rem; background: rgba(255, 252, 241, 0.65); }
-.combat-target-field input + select { margin-top: 0; border-radius: 0 0 3px 3px; }
-.combat-target-field > small { display: block; margin-top: 0.35rem; color: #77654f; font: 400 0.75rem/1.35 "EB Garamond", Georgia, serif; letter-spacing: 0; text-transform: none; }
+.combat-composer-fields option:disabled { color: #665038; }
+.combat-composer-fields input[type="search"] { min-height: 1.85rem; padding-block: 0.24rem; border-radius: 3px; font-size: 0.8rem; background: rgba(255, 252, 241, 0.65); }
+.combat-target-field input + select { margin-top: .35rem; text-overflow: ellipsis; }
+.combat-target-vitals { display: none; }
+@container combat-form (max-width: 860px) {
+  .combat-target-vitals { display: block; color: var(--composer-muted); font: .78rem/1.35 var(--composer-text); }
+}
+.combat-target-field > small { display: block; margin-top: 0.35rem; color: var(--handbook-muted, #574630); font: 400 0.8rem/1.35 var(--handbook-text, Georgia, serif); letter-spacing: 0; text-transform: none; }
 
-.combat-action-meta { display: flex; flex-wrap: wrap; gap: 0.1rem 0.6rem; margin-top: 0.4rem; color: #766047; font: 400 0.78rem/1.4 "EB Garamond", Georgia, serif; letter-spacing: 0; text-transform: none; }
+.combat-action-meta { display: flex; flex-wrap: wrap; gap: 0.1rem 0.6rem; margin-top: 0.4rem; color: var(--handbook-muted, #574630); font: 400 0.78rem/1.4 var(--handbook-text, Georgia, serif); letter-spacing: 0; text-transform: none; }
 .combat-action-meta span + span::before { content: "·"; margin-right: 0.6rem; color: #a2865e; }
 .combat-composer-field-static { display: grid; gap: 0.4rem; align-content: start; color: var(--composer-ink); }
-.combat-composer-field-static > span { color: var(--composer-accent); font: 700 0.65rem/1.3 "Cinzel", Georgia, serif; text-transform: uppercase; }
-.combat-composer-field-static strong { font: 600 0.94rem/1.3 "EB Garamond", Georgia, serif; }
-.combat-composer-field-static small { font: 400 0.8rem/1.35 "EB Garamond", Georgia, serif; color: #77654f; }
+.combat-composer-field-static > span { color: var(--composer-accent); font: 700 0.78rem/1.3 var(--handbook-display, Georgia, serif); text-transform: uppercase; }
+.combat-composer-field-static strong { font: 600 0.94rem/1.3 var(--handbook-text, Georgia, serif); }
+.combat-composer-field-static small { font: 400 0.8rem/1.35 var(--handbook-text, Georgia, serif); color: var(--handbook-muted, #574630); }
 
 .combat-action-resolution {
   display: flex;
@@ -155,74 +157,134 @@
   background: var(--composer-panel);
 }
 
-.combat-action-values { display: flex; flex-wrap: wrap; gap: 0.6rem 1.25rem; }
+.combat-action-resolution .combat-action-values {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem 1.25rem;
+  min-width: 0;
+  max-width: 100%;
+  width: 100%;
+  border-bottom: 1px solid var(--composer-line);
+  padding-bottom: .65rem;
+}
+.combat-action-resolution .combat-action-value > :is(strong, span) { color: var(--composer-ink); }
+.combat-action-resolution .combat-action-value > span { color: var(--composer-accent); }
 .combat-action-value { display: grid; align-content: center; gap: 0.15rem; min-width: 3.5rem; }
-.combat-action-value > span { color: var(--composer-accent); font: 700 0.62rem/1.3 "Cinzel", Georgia, serif; text-transform: uppercase; letter-spacing: 0.04em; }
-.combat-action-value strong { color: var(--composer-ink); font: 700 1.12rem/1.15 "EB Garamond", Georgia, serif; }
-.combat-action-value small { color: #77654f; font: italic 0.72rem/1.25 "EB Garamond", Georgia, serif; }
+.combat-action-value > span { color: var(--composer-accent); font: 700 0.78rem/1.3 var(--handbook-display, Georgia, serif); text-transform: uppercase; letter-spacing: 0.04em; }
+.combat-action-value strong { color: var(--composer-ink); font: 700 1.12rem/1.15 var(--handbook-text, Georgia, serif); }
+.combat-action-value small { color: var(--handbook-muted, #574630); font: italic 0.79rem/1.25 var(--handbook-text, Georgia, serif); }
 .combat-action-value--resolution strong { font-size: 0.92rem; }
-.combat-action-controls { display: flex; flex-wrap: wrap; gap: 0.6rem; min-width: 0; }
-.combat-action-controls label { min-width: 8rem; flex: 1; }
+.combat-action-controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: .75rem; min-width: 0; width: 100%; }
+.combat-action-controls label { min-width: 0; }
 .combat-action-controls select, .combat-action-controls input[type="number"] { min-height: 2.25rem; padding-block: 0.35rem; margin-top: 0.2rem; }
-.combat-action-notice { margin: 0; color: #77654f; font: italic 0.88rem/1.4 "EB Garamond", Georgia, serif; }
+.combat-action-notice { margin: 0; color: var(--handbook-muted, #574630); font: italic 0.88rem/1.4 var(--handbook-text, Georgia, serif); }
 
 .combat-action-details { margin-top: 0.75rem; border-top: 1px solid var(--composer-line); color: var(--composer-ink); }
-.combat-action-details summary { width: fit-content; padding: 0.6rem 0 0.15rem; color: var(--composer-accent); font: 600 0.84rem/1.3 "EB Garamond", Georgia, serif; cursor: pointer; }
+.combat-action-details summary { width: fit-content; padding: 0.6rem 0 0.15rem; color: var(--composer-accent); font: 600 0.84rem/1.3 var(--handbook-text, Georgia, serif); cursor: pointer; }
 .combat-action-details summary:focus-visible { outline: 2px solid var(--composer-accent); outline-offset: 3px; }
 .combat-action-details dl { display: grid; gap: 0.6rem; margin: 0.7rem 0 0.15rem; }
 .combat-action-details dl > div { display: grid; grid-template-columns: 8rem minmax(0, 1fr); gap: 0.5rem; }
-.combat-action-details dt { color: var(--composer-accent); font: 600 0.8rem/1.45 "EB Garamond", Georgia, serif; }
-.combat-action-details dd { margin: 0; white-space: pre-line; overflow-wrap: anywhere; font: 400 0.87rem/1.45 "EB Garamond", Georgia, serif; }
-.combat-composer-warning { margin-top: 0.7rem; font: 500 0.9rem/1.5 "EB Garamond", Georgia, serif; }
+.combat-action-details dt { color: var(--composer-accent); font: 600 0.8rem/1.45 var(--handbook-text, Georgia, serif); }
+.combat-action-details dd { margin: 0; white-space: pre-line; overflow-wrap: anywhere; font: 400 0.87rem/1.45 var(--handbook-text, Georgia, serif); }
+.combat-composer-warning { margin-top: 0.7rem; font: 500 0.9rem/1.5 var(--handbook-text, Georgia, serif); }
 .combat-composer-warning p { margin: 0 0 0.5rem; }
 .combat-composer-warning small { display: block; font-size: 0.85rem; }
-.combat-composer-warning [data-combat-select-action] { display: block; min-height: 2.5rem; margin-top: 0.45rem; padding: 0.5rem 0.85rem; border: 1px solid var(--composer-accent); border-radius: 4px; background: var(--composer-accent); color: #fff7e5; font: 700 0.9rem/1.3 "EB Garamond", Georgia, serif; cursor: pointer; }
+.combat-composer-warning [data-combat-select-action] { display: block; min-height: 2.5rem; margin-top: 0.45rem; padding: 0.5rem 0.85rem; border: 1px solid var(--composer-line); border-radius: 3px; background: var(--composer-panel); color: var(--composer-ink); font: 700 0.9rem/1.3 var(--handbook-text, Georgia, serif); cursor: pointer; }
 .combat-composer-warning [data-combat-select-action]:focus-visible { outline: 2px solid var(--composer-ink); outline-offset: 3px; }
-.combat-action-picker { position: relative; color: var(--composer-ink); font: 500 0.9rem/1.3 "EB Garamond", Georgia, serif; }
+.combat-action-picker-views {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .35rem .7rem;
+  margin-bottom: .4rem;
+}
+.combat-action-picker-views > span { color: var(--composer-muted); font: .82rem/1.3 var(--composer-text); }
+.combat-action-picker-views button {
+  min-height: 2rem;
+  padding: .3rem .6rem;
+  border: 1px solid var(--composer-line);
+  border-radius: 3px;
+  background: var(--composer-panel);
+  color: var(--composer-ink);
+  font: 600 .84rem/1.3 var(--composer-text);
+  cursor: pointer;
+}
+.combat-composer :is(.combat-action-picker-views button, .combat-equipment-preparation button, [data-combat-select-action]):enabled:hover,
+.combat-action-picker > summary:hover {
+  border-color: var(--composer-active);
+  background-color: #f5e4c5;
+}
+.combat-action-picker { position: relative; color: var(--composer-ink); font: 500 0.9rem/1.3 var(--handbook-text, Georgia, serif); }
 .combat-action-picker > summary { display: flex; align-items: center; gap: 0.5rem; min-height: 2.6rem; padding: 0.5rem 0.6rem; box-sizing: border-box; border: 1px solid var(--composer-line); border-radius: 3px; background: #fffbf0; cursor: pointer; list-style: none; }
 .combat-action-picker > summary::-webkit-details-marker { display: none; }
 .combat-action-picker > summary > span:first-child { flex: 1; min-width: 0; overflow-wrap: anywhere; }
-.combat-action-picker-panel { position: absolute; inset: 100% 0 auto; z-index: 15; padding: 0.6rem; box-sizing: border-box; background: #fffbf0; border: 1px solid #b49a70; border-radius: 3px; box-shadow: 0 6px 20px #49372035; }
+.combat-action-picker-panel {
+  margin-top: .35rem;
+  padding: .55rem;
+  box-sizing: border-box;
+  background: var(--hb-sheet, #fff9eb);
+  border: 1px solid var(--composer-line);
+  border-radius: 3px;
+}
+.combat-action-picker-panel .combat-weapon-badge { color: var(--composer-accent); }
+.combat-action-picker-panel .combat-action-picker-weapon {
+  background: #f5ebd6;
+  color: var(--composer-muted);
+  border-bottom-color: var(--composer-line);
+}
+.combat-action-picker-options button > :is(.combat-arsenal-technique-icon, .combat-arsenal-entry-icon) {
+  flex: none;
+  width: 2.25rem;
+  height: 2.25rem;
+  object-fit: contain;
+}
+.combat-action-picker-panel .combat-action-choice-copy { overflow-wrap: anywhere; }
+.combat-action-picker-panel [data-combat-action-empty] { display: block; padding: .5rem; }
 .combat-action-picker-options { max-height: min(26rem, 48vh); overflow-y: auto; overscroll-behavior: contain; scrollbar-gutter: stable; scroll-padding-top: 3.5rem; margin-top: 0.5rem; }
-.combat-action-picker-group { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; padding: 0.5rem; border-block: 1px solid #c5ac7c; background: linear-gradient(100deg, #e2cf9f, #f4e8ca); color: #613f29; font: 700 0.75rem/1.4 "Cinzel", Georgia, serif; }
+.combat-action-picker-group { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; padding: 0.5rem; border-block: 1px solid #c5ac7c; background: #ead9b9; color: #613f29; font: 700 0.8rem/1.4 var(--handbook-display, Georgia, serif); }
 .combat-action-group-count { flex: 0 0 auto; padding: 0.05rem 0.35rem; border: 1px solid #af9160; border-radius: 3px; background: #fffaea; font-variant-numeric: tabular-nums; }
 .combat-action-picker-options button { display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; width: 100%; min-height: 2.75rem; padding: 0.5rem; border: 1px solid transparent; border-bottom-color: #e6d9bc; border-radius: 3px; background: transparent; color: var(--composer-ink); text-align: left; font: inherit; cursor: pointer; }
 .combat-action-picker-options button > span:first-child { min-width: 0; overflow-wrap: anywhere; }
-.combat-action-picker-options button small { display: block; color: #6d5c47; font-size: 0.75rem; }
+.combat-action-picker-options button small { display: block; color: #584632; font-size: 0.75rem; }
 .combat-action-picker-options button[aria-selected="true"] { background: #eee5ca; border-color: #bca579; }
 .combat-action-picker-options button:hover:not(:disabled) { background: #f2ead3; }
 .combat-action-picker-options button:disabled { color: #756650; background: #f4efdf; cursor: default; }
-.combat-action-picker-options button:disabled .combat-mini-costs { opacity: 0.65; }
+.combat-action-picker-options button:disabled .combat-mini-costs { color: var(--composer-muted); }
 .combat-action-picker summary:focus-visible, .combat-action-picker-options button:focus-visible { outline: 2px solid var(--composer-accent); outline-offset: -2px; }
 .combat-action-picker [hidden] { display: none; }
-.combat-action-picker-hint { display: block; padding: 0.5rem 0.2rem 0; color: #77654f; font-size: 0.72rem; }
-.combat-mini-costs { display: inline-flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.2rem 0.35rem; max-width: 9rem; flex: 0 0 auto; color: #59452f; font: 600 0.75rem/1 "EB Garamond", Georgia, serif; }
+.combat-action-picker-hint { display: block; padding: 0.5rem 0.2rem 0; color: var(--handbook-muted, #574630); font-size: 0.78rem; }
+.combat-mini-costs { display: inline-flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.2rem 0.35rem; max-width: 9rem; flex: 0 0 auto; color: #59452f; font: 600 0.75rem/1 var(--handbook-text, Georgia, serif); }
 .combat-mini-cost { display: inline-flex; align-items: center; gap: 0.1rem; }
 .combat-mini-cost-icon { position: relative; display: inline-grid; place-items: center; width: 1.1rem; height: 1.1rem; }
-.combat-mini-cost-icon img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #fffbf0; }
+.combat-mini-cost-icon img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.combat-composer .combat-mini-cost-icon > b:has(+ img) { visibility: hidden; }
 .combat-selected-targets { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.5rem; }
-.combat-target-chip { display: inline-flex; align-items: center; gap: 0.4rem; max-width: 100%; padding: 0.2rem 0.5rem 0.2rem 0.2rem; border: 1px solid var(--composer-line); border-radius: 3px; background: #f5ecd7; color: var(--composer-ink); font: 600 0.85rem/1.3 "EB Garamond", Georgia, serif; letter-spacing: 0; text-transform: none; }
+.combat-target-chip { display: inline-flex; align-items: center; gap: 0.4rem; max-width: 100%; padding: 0.2rem 0.5rem 0.2rem 0.2rem; border: 1px solid var(--composer-line); border-radius: 3px; background: #f5ecd7; color: var(--composer-ink); font: 600 0.85rem/1.3 var(--handbook-text, Georgia, serif); letter-spacing: 0; text-transform: none; }
 .combat-target-chip > span:last-child { overflow-wrap: anywhere; min-width: 0; }
 .combat-target-portrait { position: relative; display: grid; place-items: center; flex: 0 0 1.8rem; width: 1.8rem; height: 1.8rem; border-radius: 2px; background: #dfd0ad; }
 .combat-target-portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
-.combat-rule-heading { display: flex; justify-content: space-between; gap: 0.5rem; color: var(--composer-accent); font: 600 0.75rem/1.3 "Cinzel", Georgia, serif; }
-.combat-rule-heading small { font: italic 0.75rem/1.3 "EB Garamond", Georgia, serif; }
+.combat-rule-heading { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem; color: var(--composer-accent); font: 600 0.8rem/1.3 var(--handbook-display, Georgia, serif); }
+.combat-rule-heading small { font: italic 0.8rem/1.3 var(--handbook-text, Georgia, serif); }
 
-@container (max-width: 620px) {
-  .combat-weapon-loadout { grid-template-columns: 1fr; gap: 0.75rem; }
-  .combat-composer-fields { grid-template-columns: 1fr; }
-  .combat-action-picker-panel { position: relative; inset: auto; margin-top: 0.2rem; box-shadow: 0 3px 10px #49372020; }
-  .combat-weapon-alternatives .combat-weapon-slot { grid-template-columns: 1fr; justify-items: center; text-align: center; width: 7rem; }
-  .combat-weapon-alternatives .combat-weapon-slot-copy small { display: none; }
-  .combat-weapon-alternatives .combat-weapon-slot[data-state="pending"] small { display: block; }
-  .combat-action-controls { width: 100%; }
+@container combat-form (max-width: 620px) {
+  .combat-weapon-loadout { grid-template-columns: minmax(0, 1fr); gap: 0.75rem; }
+  .combat-composer-fields { grid-template-columns: minmax(0, 1fr); }
+  .combat-weapon-slots { grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr)); }
+  .combat-weapon-alternatives .combat-weapon-slot { grid-template-columns: minmax(0, 1fr); justify-items: center; text-align: center; }
+  .combat-action-picker-panel .combat-action-picker-options { max-height: min(22rem, 40dvh); }
+  .combat-action-picker summary, .combat-action-picker .combat-action-picker-options button { flex-wrap: wrap; }
+  .combat-action-picker summary > span:first-child, .combat-action-picker .combat-action-choice-copy { flex-basis: min(100%, 8rem); }
+  .combat-action-picker .combat-mini-costs { margin-left: auto; }
   .combat-action-resolution { align-items: stretch; }
-  .combat-action-details dl > div { grid-template-columns: 1fr; gap: 0.1rem; }
-  .combat-rule-options { grid-template-columns: 1fr; }
+  .combat-action-details dl > div { grid-template-columns: minmax(0, 1fr); gap: 0.1rem; }
+  .combat-rule-options { grid-template-columns: minmax(0, 1fr); }
 }
 
-@container (max-width: 380px) {
-  .combat-action-controls label { flex-basis: 100%; }
+@container combat-form (max-width: 380px) {
+  .combat-target-field input + select { font-size: .82rem; padding-inline: .35rem; }
+  .combat-damage-average { border-left: none; padding-left: 0; }
+  .combat-action-picker-options button .combat-arsenal-technique-icon { width: 2rem; height: 2rem; }
   .combat-rule-option { grid-template-columns: auto minmax(0, 1fr) auto; }
   .combat-rule-option > label { grid-column: 2 / -1; }
   .combat-rule-option > label :is(strong, b, small) { white-space: normal; overflow-wrap: anywhere; }

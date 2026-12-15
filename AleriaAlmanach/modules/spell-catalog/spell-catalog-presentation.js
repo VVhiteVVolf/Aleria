@@ -1,3 +1,4 @@
+import { spellTableGuide } from './spell-table-guide.js';
 import { averageDamageFormula } from '../combat/combat-action-estimates.js?v=20260928-equipment-art-v4';
 
 const dice = value => String(value || '').toUpperCase().replaceAll('D', 'W');
@@ -5,7 +6,10 @@ const kindLabels = { healing: 'Heilung', 'temporary-hit-points': 'Temporäre TP'
 
 export function getCatalogOutcomePresentation(entry, form = entry) {
   const outcome = form?.outcome;
-  if (!outcome) return null;
+  if (!outcome) {
+    const { summary } = spellTableGuide(entry);
+    return summary ? { label: summary, formula: '', average: null, kind: 'utility', damageType: '', averageLabel: '' } : null;
+  }
   const formula = outcome.formula || '';
   const average = formula ? averageDamageFormula(formula) : outcome.amount;
   return { label: outcome.label, formula, average,

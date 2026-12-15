@@ -36,6 +36,10 @@ export function normalizeConditionDuration(value = {}, fallbackText = '') {
       : (remainingActorComments > 0 ? 'actor-comments' : (remainingSceneComments > 0 ? 'scene-comments' : 'permanent')),
     remainingActorComments,
     remainingSceneComments,
+    // Keep an implicit preset turn distinct from a deliberately authored
+    // single contribution while an action passes through profile and resolver.
+    ...(kind === 'actor-comments' && source.presetDefault === true && remainingActorComments === 1
+      ? { presetDefault: true } : {}),
     ...(kind === 'scene-time' ? {
       sceneId: text(source.sceneId, 240),
       startedAtSeconds: integer(source.startedAtSeconds, 0, 0, Number.MAX_SAFE_INTEGER),
@@ -71,6 +75,7 @@ export function normalizeRuntimeCondition(value = {}, index = 0) {
   const duration = normalizeConditionDuration(
     source.durationModel || {
       kind: legacyActorComments > 0 || defaultTurns ? 'actor-comments' : '',
+      presetDefault: Boolean(defaultTurns),
       remainingActorComments: legacyActorComments || defaultTurns,
       remainingSceneComments: legacySceneComments
     },

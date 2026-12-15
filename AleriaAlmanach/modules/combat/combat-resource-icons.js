@@ -1,3 +1,5 @@
+import { resolveCombatImageSource } from './combat-image-sources.js';
+
 export const COMBAT_RESOURCE_ICON_PRESENTATION = Object.freeze({
   action: { file: 'action.png', fallback: '●' },
   'bonus-action': { file: 'bonus-action.png', fallback: '▲' },
@@ -17,13 +19,13 @@ export function getCombatResourceIconPresentation(resource = {}, baseUrl = globa
       : (/mana|fokus/.test(resourceText) ? { file: 'mana.png', fallback: '✦' } : null));
   const configuredSource = definition
     ? (definition.file ? `./public/assets/combat-profile-icons/${definition.file}` : '')
-    : String(resource.icon || '').trim();
-  let source = configuredSource;
-  if (configuredSource && baseUrl) {
+    : resource.icon;
+  let source = resolveCombatImageSource(configuredSource);
+  if (source && baseUrl) {
     try {
-      source = new URL(configuredSource, baseUrl).href;
+      source = new URL(source, baseUrl).href;
     } catch {
-      source = configuredSource;
+      // Retain the validated, relative image path when the base URL is invalid.
     }
   }
   return {

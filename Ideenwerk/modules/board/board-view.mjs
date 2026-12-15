@@ -30,7 +30,7 @@ export function renderCard(module,view) {
   return `<article class="idea-card tone-${module.color} ${collapsed?'is-collapsed':''}" data-module="${h(module.id)}" style="--x:${module.x}px;--y:${module.y}px">
     <div class="card-top"><span class="card-type">${icon(template.icon)}<span>${h(template.short)}</span></span><div class="card-tools"><button class="icon-button card-drag" data-action="drag" title="Verschieben; mit den Pfeiltasten in der Pinnwand bewegen" aria-label="${h(module.title)} verschieben">${icon('grip')}</button><button class="icon-button" data-action="collapse" title="${collapsed?'Vorschau ausklappen':'Zur Miniatur einklappen'}" aria-label="${collapsed?'Vorschau ausklappen':'Zur Miniatur einklappen'}">${icon(collapsed?'expand':'fold')}</button></div></div>
     <button class="card-open" data-action="open-module" aria-label="${h(module.title)} öffnen"><span class="card-preview">${preview(module)}</span><span class="card-title">${h(module.title||'Unbenannte Idee')}</span>${module.subtitle&&!collapsed?`<span class="card-subtitle">${h(module.subtitle)}</span>`:''}</button>
-    <div class="card-bottom"><span class="status-label"><i class="status-${statusClass}"></i>${h(statusLabel)}</span><span>${module.pages.length} ${module.pages.length===1?'Seite':'Seiten'} <span class="card-arrow">↗</span></span></div>
+    <div class="card-bottom"><span class="status-label"><i class="status-${statusClass}"></i>${h(statusLabel)}</span><span>${module.pages.length} ${module.pages.length===1?'Seite':'Seiten'} <span class="card-arrow">${icon('arrow')}</span></span></div>
   </article>`;
 }
 export function renderBoard(root,board,{view,query,type,zoom}) {

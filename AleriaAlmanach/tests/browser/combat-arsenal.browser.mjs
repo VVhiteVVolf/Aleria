@@ -42,7 +42,15 @@ try{
  assert.match(await self.innerText(),/Konter vorbereitet/);assert.doesNotMatch(await self.innerText(),/1d20\+5|50 → 50/);
  await four.screenshot({path:output+'/four-strikes-desktop.png'});await self.screenshot({path:output+'/self-counter-desktop.png'});
  await four.locator('.combat-evaluation-ledger > summary').click();await four.screenshot({path:output+'/four-strikes-ledger-desktop.png'});await four.locator('.combat-evaluation-ledger > summary').click();
- await page.locator('.combat-evaluation-stat').first().focus();assert.equal(await page.locator('[role="tooltip"]').count(),1);assert.match(await page.locator('[role="tooltip"]').innerText(),/Trefferwurf/);await page.keyboard.press('Escape');assert.equal(await page.locator('[role="tooltip"]').count(),0);
+ // Returning from the expanded ledger can still dispatch a scroll that dismisses tooltips.
+ const firstStat = page.locator('.combat-evaluation-stat').first();
+ await page.mouse.move(0, 0);
+ await firstStat.scrollIntoViewIfNeeded();
+ await firstStat.evaluate(el => new Promise(resolve => {
+   el.scrollIntoView({ block: 'center', behavior: 'instant' });
+   requestAnimationFrame(() => requestAnimationFrame(() => resolve()));
+ }));
+ await firstStat.focus();assert.equal(await page.locator('[role="tooltip"]').count(),1);assert.match(await page.locator('[role="tooltip"]').innerText(),/Trefferwurf/);await page.keyboard.press('Escape');assert.equal(await page.locator('[role="tooltip"]').count(),0);
  for(let index=0;index<characters.length;index++){
   const name=await page.evaluate(index=>window.setActor(index),index);
   const expected=await page.evaluate(()=>actor.actions.filter(a=>a.kind!=='equipment-switch').length);
@@ -76,6 +84,16 @@ try{
  await page.locator('#results').screenshot({path:output+'/evaluation-mobile.png'});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
  await four.screenshot({path:output+'/four-strikes-mobile.png'});await self.screenshot({path:output+'/self-counter-mobile.png'});
  await page.locator('[data-action="open-action-table"]').click();await page.locator('.combat-action-table').screenshot({path:output+'/arsenal-mobile.png'});
+ const categories=page.locator('[data-action="toggle-arsenal-categories"]');
+ const mobileArea=page.locator('.combat-arsenal-nav-group button').first();
+ assert.ok(await categories.isVisible());
+ assert.ok(await mobileArea.isHidden());
+ await categories.click();
+ assert.ok(await mobileArea.isVisible());
+ await mobileArea.click();
+ assert.equal(await categories.getAttribute('aria-expanded'),'false');
+ assert.ok(await categories.evaluate(button=>button === document.activeElement));
+ assert.ok(await page.locator('.combat-action-table').evaluate(table=>table.scrollWidth<=table.clientWidth+1));
  await page.locator('.combat-action-table [data-combat-action-search]').fill('Schafthebel');await page.locator('[data-arsenal-card]:not([hidden]) [data-combat-action-option]').click();assert.ok(await page.locator('[data-action="back-to-arsenal"]').isVisible());await page.locator('.combat-action-table').screenshot({path:output+'/detail-mobile.png'});await page.locator('[data-action="back-to-arsenal"]').click();
  assert.deepEqual(errors,[]);assert.deepEqual(missing,[]);
  const report={characters:checked,desktop:true,mobile:true,tooltips:true,search:true,weaponFilters:true,noErrors:true};await writeFile(output+'/report.json',JSON.stringify(report,null,2));console.log(JSON.stringify(report));

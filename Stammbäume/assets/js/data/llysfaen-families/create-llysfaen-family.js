@@ -1,5 +1,5 @@
 import { createWorldPersonId } from '../../domain/family-schema.js';
-import { formatAge } from '../../domain/person-presentation.js';
+import { addPersonBiography, biographyStats } from '../family-chronicle-biography.js';
 import { createFounderTimeJumpPlaceholderHouseFamily } from '../blank-house-family-factory.js';
 import { createFamilyPerson, createMarriage, createMarriedAwayBranch, createParentages } from '../family-record-builders.js';
 import { LLYSFAEN_PORTRAITS, LLYSFAEN_PREVIOUS_PORTRAITS } from './portraits.js';
@@ -14,37 +14,6 @@ const KNOWN_PEOPLE = new Set([
   'iestin-blevis', 'malwyn-brogar', 'marve-brogar', 'tilly-brogar', 'nadya-brogar',
   'taliesin-jernigan', 'cadoc-glyn', 'eilian-talfryn', 'garan-blevis'
 ]);
-
-function biographyStats(person) {
-  return [
-    ['Vollständiger Name', person.name],
-    ['Tätigkeit', person.title],
-    ['Geboren', person.birth],
-    ['Gestorben', person.death || (person.status === 'dead' ? 'Jahr unbekannt' : '')],
-    ['Alter', person.status === 'dead' && !person.death ? '' : formatAge(person)]
-  ].filter(([, value]) => value).map(([label, value]) => ({ label, value }));
-}
-
-function addPersonBiography(person, attestation, portraitPages) {
-  if (!person.notes) return person;
-  return {
-    ...person,
-    extensions: {
-      ...person.extensions,
-      biographyModule: {
-        schema: 'aleria.biography-module',
-        schemaVersion: 1,
-        stats: biographyStats(person),
-        biography: {
-          ...portraitPages,
-          biographyTitle: 'Aus der Familienchronik',
-          biographyText: person.notes,
-          footer: attestation === 'source' ? 'Lebensdaten und ergänzte Verwandtschaft im Entwurf' : 'Genealogischer Entwurf'
-        }
-      }
-    }
-  };
-}
 
 function portraitBiography(personId, watchDuty) {
   if (watchDuty) {

@@ -2,7 +2,7 @@ import { weddingText as e } from './wedding-model.mjs';
 
 export function renderWeddingShell({ prefix = './', id = '', template = false, title = 'Hochzeiten von Aleria' } = {}) {
   return `<!doctype html>
-<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#243e33"><title>${e(title)}</title>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#2a1c1c"><title>${e(title)}</title>
 <link rel="icon" href="${prefix}assets/icons/hochzeit.png"><link rel="stylesheet" href="${prefix}modules/weddings/wedding-page.css"><link rel="stylesheet" href="${prefix}modules/weddings/wedding-guests.css"><link rel="stylesheet" href="${prefix}modules/weddings/wedding-editor.css">
 <script defer src="${prefix}../AleriaAlmanach/modules/core/aleria-calendar.js"></script><script type="module" src="${prefix}modules/weddings/wedding-page.mjs"></script></head>
 <body class="wedding-page"><a class="wedding-skip" href="#wedding-content">Zum Festbuch</a><header class="wedding-site-header"><a href="${prefix}../AleriaAlmanach/AleriaAlmanach.html">← ALERIA <span>/</span> ALMANACH</a><nav aria-label="Weitere Seiten"><a href="${prefix}index.html">Ereignisse</a><a href="${prefix}hochzeit.html">Hochzeiten</a><a href="${prefix}../AleriaAlmanach/kalender.html">Kalender ↗</a></nav></header>

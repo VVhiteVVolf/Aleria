@@ -1,0 +1,600 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE landscape illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 8 columns × 6 rows = 48 emblems. Canvas aspect ratio 8:6. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 74% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. Transfiguration. Turquoise, bright honey amber, pale green and silver.\nRow 1 left to right: feather bag; falling feather; anchored boot; walking on water; winged stairs; heavy boots; cloud steps; upside down arch.\nRow 2 left to right: long slender finger; webbed hand; gold cat eyes; bubble breath; slate skin; hand on wall; willow limb; eye in stone.\nRow 3 left to right: tailor scissors; short key; small wood log; thin profile; tiny cart; tall doorkeeper; needle with door; mini house.\nRow 4 left to right: melting wax; wet fabric; crystal letter; bending metal; bread stone; transparent boulder; anvil; molten glass.\nRow 5 left to right: mended mug; notched stair; stone blocks; hinged beam; cracked road; rock alcove; arched ceiling; stone bridge.\nRow 6 left to right: flat ring; smoke chain; twisting scroll; silver hand; figure in mirror; mist arch; stone sanctuary; hall on legs.\nCheck exact 8 columns in EACH of the 6 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberzeichen-20261215/originals/verwandlung-v1.png",
+    "sha256": "25a649ad037b50436609de15c2f2853238d833c660895fe0ceb13ca54d2e25d9",
+    "width": 1448,
+    "height": 1086
+  },
+  "cols": 8,
+  "rows": 6,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "vw01",
+      "motif": "feather bag",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw01-v1.webp",
+      "crop": [
+        20,
+        22,
+        165,
+        168
+      ],
+      "sha256": "34339ffd2bf397991720e45c01d7ca244ec91e6dc72e5406aaae3a8fc1b05688"
+    },
+    {
+      "id": "vw02",
+      "motif": "falling feather",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw02-v1.webp",
+      "crop": [
+        198,
+        22,
+        164,
+        168
+      ],
+      "sha256": "f51883e22a86980544498eb411bf804bba59abcbda11766887d2cffe60f7dde2"
+    },
+    {
+      "id": "vw03",
+      "motif": "anchored boot",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw03-v1.webp",
+      "crop": [
+        374,
+        22,
+        166,
+        168
+      ],
+      "sha256": "cae128ba6344c7f3fb66cc2e153da472c9518b9fdc11b2a0f7e481f70d7fb4c2"
+    },
+    {
+      "id": "vw04",
+      "motif": "walking on water",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw04-v1.webp",
+      "crop": [
+        551,
+        22,
+        166,
+        168
+      ],
+      "sha256": "3e4bc560dcb2b7bb7e4c2164ea09d292133f1f5a8230209d3df8223f7a6a4225"
+    },
+    {
+      "id": "vw05",
+      "motif": "winged stairs",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw05-v1.webp",
+      "crop": [
+        727,
+        22,
+        167,
+        168
+      ],
+      "sha256": "340baf9699882b625fbfc18f0d85b843fd47a855ebd0eef30e62296c70083f45"
+    },
+    {
+      "id": "vw06",
+      "motif": "heavy boots",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw06-v1.webp",
+      "crop": [
+        905,
+        22,
+        165,
+        168
+      ],
+      "sha256": "efb0aebbd690e5f0f32201f04510b0c8a5b1c6f796b2944ecf93686b173da5e3"
+    },
+    {
+      "id": "vw07",
+      "motif": "cloud steps",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw07-v1.webp",
+      "crop": [
+        1080,
+        22,
+        167,
+        168
+      ],
+      "sha256": "af61dba14ffaf628fc11c5050867324c02b8ba3e9b959e5c6f13ac8cf32b7225"
+    },
+    {
+      "id": "vw08",
+      "motif": "upside down arch",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw08-v1.webp",
+      "crop": [
+        1257,
+        22,
+        167,
+        168
+      ],
+      "sha256": "c16ff34ec0284a478905a60615b017efbf109d8483e21136fef20c6966ab8a52"
+    },
+    {
+      "id": "vw09",
+      "motif": "long slender finger",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw09-v1.webp",
+      "crop": [
+        21,
+        198,
+        164,
+        167
+      ],
+      "sha256": "af677bb6a54485e7ddb232da6d701de51d7ecbf312c341cdef3c66441149603d"
+    },
+    {
+      "id": "vw10",
+      "motif": "webbed hand",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw10-v1.webp",
+      "crop": [
+        198,
+        198,
+        164,
+        167
+      ],
+      "sha256": "b3989a6ac553f670e67378929fdcfcb2f7e201cce43a1c82264685bef96bc2b7"
+    },
+    {
+      "id": "vw11",
+      "motif": "gold cat eyes",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw11-v1.webp",
+      "crop": [
+        375,
+        198,
+        166,
+        167
+      ],
+      "sha256": "6ac1dde6c9dd62ae9ecc1af0d5e6bd54bac4ad6992ec90ac0bbcb2d4a48060fa"
+    },
+    {
+      "id": "vw12",
+      "motif": "bubble breath",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw12-v1.webp",
+      "crop": [
+        551,
+        199,
+        166,
+        166
+      ],
+      "sha256": "76d243e2ebfd96be490656bd4ab5eb6bd93aaa57d98c8e7970c362ed951e0664"
+    },
+    {
+      "id": "vw13",
+      "motif": "slate skin",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw13-v1.webp",
+      "crop": [
+        728,
+        198,
+        166,
+        167
+      ],
+      "sha256": "4dc517f682eb9b3104c4e7a96cf641bc0c51e9e57f9c3898cd6884d98db409c6"
+    },
+    {
+      "id": "vw14",
+      "motif": "hand on wall",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw14-v1.webp",
+      "crop": [
+        905,
+        198,
+        165,
+        167
+      ],
+      "sha256": "ddd8f8b8ac7abe9abf8a5e0dfd7097e1a2b7d4bf5fc671ad2020e6b2715fcecf"
+    },
+    {
+      "id": "vw15",
+      "motif": "willow limb",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw15-v1.webp",
+      "crop": [
+        1082,
+        198,
+        165,
+        167
+      ],
+      "sha256": "f0f88c2b247fbf3719c1e9d0a78924070db4532963dc7e6ca6f89367b18776d4"
+    },
+    {
+      "id": "vw16",
+      "motif": "eye in stone",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw16-v1.webp",
+      "crop": [
+        1259,
+        198,
+        165,
+        167
+      ],
+      "sha256": "be6471d6f6a1589f18e3bb21aec057c2523b7d3364337911e2d061d1f653c66d"
+    },
+    {
+      "id": "vw17",
+      "motif": "tailor scissors",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw17-v1.webp",
+      "crop": [
+        21,
+        375,
+        164,
+        167
+      ],
+      "sha256": "8901e3fb3b0fd75f964b9cb5bc313541b4f4f2bb89413ea6c70df3c10324531d"
+    },
+    {
+      "id": "vw18",
+      "motif": "short key",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw18-v1.webp",
+      "crop": [
+        198,
+        375,
+        164,
+        167
+      ],
+      "sha256": "4430ce7c2e430b04150281b525b1961305a2607cf89fc428170222a2366f98e4"
+    },
+    {
+      "id": "vw19",
+      "motif": "small wood log",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw19-v1.webp",
+      "crop": [
+        376,
+        375,
+        165,
+        167
+      ],
+      "sha256": "f7b5e86f0c02803716b4de095da8ed4047dee254de1a3c3db5850a6973a58e99"
+    },
+    {
+      "id": "vw20",
+      "motif": "thin profile",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw20-v1.webp",
+      "crop": [
+        552,
+        375,
+        165,
+        166
+      ],
+      "sha256": "b14a5517e256070887af27b2e77307b1eb220cc8d663830a33190075e39a3f1f"
+    },
+    {
+      "id": "vw21",
+      "motif": "tiny cart",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw21-v1.webp",
+      "crop": [
+        728,
+        375,
+        166,
+        167
+      ],
+      "sha256": "e282c8163f93e6de7f8123e4e2df14e186951c9277f77069ccc451cf5f833075"
+    },
+    {
+      "id": "vw22",
+      "motif": "tall doorkeeper",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw22-v1.webp",
+      "crop": [
+        904,
+        375,
+        166,
+        167
+      ],
+      "sha256": "fb9fd7fd46b1b4a5c71523c1428a24754dcf72564a8e6e46f108fb2bb82121e8"
+    },
+    {
+      "id": "vw23",
+      "motif": "needle with door",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw23-v1.webp",
+      "crop": [
+        1082,
+        375,
+        165,
+        167
+      ],
+      "sha256": "381f757ae9b2651712d9305aead5785c25af7a2aba07c101f30f47b74d907135"
+    },
+    {
+      "id": "vw24",
+      "motif": "mini house",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw24-v1.webp",
+      "crop": [
+        1259,
+        375,
+        165,
+        167
+      ],
+      "sha256": "9b0f4a610b496616ac2c44e7218d85f849f57c11bf86545912541462bd5037aa"
+    },
+    {
+      "id": "vw25",
+      "motif": "melting wax",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw25-v1.webp",
+      "crop": [
+        21,
+        552,
+        164,
+        167
+      ],
+      "sha256": "4d9daab2905db3b6a2dabe3fe95664b67804412896ae25424cbecc4313fdde96"
+    },
+    {
+      "id": "vw26",
+      "motif": "wet fabric",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw26-v1.webp",
+      "crop": [
+        199,
+        552,
+        163,
+        167
+      ],
+      "sha256": "13d6c696d6e74d15399b9b9a74f4c71a5537783497462a35e8ad306ca14e1db0"
+    },
+    {
+      "id": "vw27",
+      "motif": "crystal letter",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw27-v1.webp",
+      "crop": [
+        376,
+        552,
+        165,
+        167
+      ],
+      "sha256": "1005b3b6f0bb2b31407c1be113a219b8558b1d4b91a0a3bd7d7481aa0b836626"
+    },
+    {
+      "id": "vw28",
+      "motif": "bending metal",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw28-v1.webp",
+      "crop": [
+        552,
+        552,
+        165,
+        167
+      ],
+      "sha256": "d2df6d3b72f6c8885e5a58f278a52b9030b112cb659c3aaede1a040cf0cc4ecf"
+    },
+    {
+      "id": "vw29",
+      "motif": "bread stone",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw29-v1.webp",
+      "crop": [
+        728,
+        552,
+        166,
+        168
+      ],
+      "sha256": "b1610cc971e913ce5f7e40925f09558d3a4d6afda1a574394f7e5fb8e7417d1a"
+    },
+    {
+      "id": "vw30",
+      "motif": "transparent boulder",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw30-v1.webp",
+      "crop": [
+        905,
+        552,
+        166,
+        167
+      ],
+      "sha256": "718a0667362e486cf461318efb8c8a91ebc05e798ca9ad871c543e8f5b1e73cc"
+    },
+    {
+      "id": "vw31",
+      "motif": "anvil",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw31-v1.webp",
+      "crop": [
+        1083,
+        552,
+        164,
+        166
+      ],
+      "sha256": "666d5959752c001dcf832c497b40c1fe44734bf2697016180da567254b630bca"
+    },
+    {
+      "id": "vw32",
+      "motif": "molten glass",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw32-v1.webp",
+      "crop": [
+        1259,
+        552,
+        165,
+        167
+      ],
+      "sha256": "ba6bae2c2c4412515c2782b8d108a83d270f90e33ad12b68ae4f987616f60f1d"
+    },
+    {
+      "id": "vw33",
+      "motif": "mended mug",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw33-v1.webp",
+      "crop": [
+        21,
+        729,
+        164,
+        167
+      ],
+      "sha256": "20094e3b0abbd155a35848c7ae72dff3a4a0e863e7c3a5e44c5bca0834d80b49"
+    },
+    {
+      "id": "vw34",
+      "motif": "notched stair",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw34-v1.webp",
+      "crop": [
+        199,
+        729,
+        163,
+        167
+      ],
+      "sha256": "35e4a9fefcaf01b6dbb0d4fe54c3b3a559ee7961b0e7ec9bcfcf96199122b1a0"
+    },
+    {
+      "id": "vw35",
+      "motif": "stone blocks",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw35-v1.webp",
+      "crop": [
+        375,
+        729,
+        166,
+        167
+      ],
+      "sha256": "e54fa0da2544836daf092953913dbb8e0a257b264de6a2d568d9abfcaf783099"
+    },
+    {
+      "id": "vw36",
+      "motif": "hinged beam",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw36-v1.webp",
+      "crop": [
+        552,
+        729,
+        165,
+        167
+      ],
+      "sha256": "74527d4128f1243bcc60416acfa41f2c6d72502a516623aab560c374d9c4b7ef"
+    },
+    {
+      "id": "vw37",
+      "motif": "cracked road",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw37-v1.webp",
+      "crop": [
+        728,
+        730,
+        166,
+        166
+      ],
+      "sha256": "c8d0bd07620293fed16666564ded4928d580d61ecea82ba864034925df865470"
+    },
+    {
+      "id": "vw38",
+      "motif": "rock alcove",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw38-v1.webp",
+      "crop": [
+        905,
+        730,
+        166,
+        166
+      ],
+      "sha256": "b878a2303ca3ae6e233260c4bc9e367de21fe40f1b3cb8becdee0346c80b6cdd"
+    },
+    {
+      "id": "vw39",
+      "motif": "arched ceiling",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw39-v1.webp",
+      "crop": [
+        1083,
+        729,
+        165,
+        167
+      ],
+      "sha256": "2a84679b5a3f44eb25145e1f45d0b9a5939ce9a6dbfeacaf47d5956bdec7f729"
+    },
+    {
+      "id": "vw40",
+      "motif": "stone bridge",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw40-v1.webp",
+      "crop": [
+        1260,
+        730,
+        164,
+        166
+      ],
+      "sha256": "6f164fef425e6aae71023fcfaf8ba716326be6b42fea47f934a1f33d21d59de9"
+    },
+    {
+      "id": "vw41",
+      "motif": "flat ring",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw41-v1.webp",
+      "crop": [
+        21,
+        907,
+        163,
+        166
+      ],
+      "sha256": "1e98122aa982ef0c8067f6b31c7a5d89f007f74a84c42e7860573c67bac31749"
+    },
+    {
+      "id": "vw42",
+      "motif": "smoke chain",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw42-v1.webp",
+      "crop": [
+        199,
+        907,
+        163,
+        167
+      ],
+      "sha256": "c99df7e7ef8b1bf4cfed6fe1260703a5fd75cea9c0032d8ab7b23ec2edf7d5fa"
+    },
+    {
+      "id": "vw43",
+      "motif": "twisting scroll",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw43-v1.webp",
+      "crop": [
+        376,
+        907,
+        165,
+        167
+      ],
+      "sha256": "ef61b334f998fdac67343ef0ae2552e42944cc249d53d3933c84c047c78b3348"
+    },
+    {
+      "id": "vw44",
+      "motif": "silver hand",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw44-v1.webp",
+      "crop": [
+        552,
+        907,
+        165,
+        167
+      ],
+      "sha256": "f6a89bed481c4f22f966eded49235bbeb976b1f0327262c983f34dc2a4c1bb1d"
+    },
+    {
+      "id": "vw45",
+      "motif": "figure in mirror",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw45-v1.webp",
+      "crop": [
+        728,
+        907,
+        166,
+        167
+      ],
+      "sha256": "7c688e97b4be7c8bf57aca258d64f6d459eb28aacf3b8524ce9a754f93954ef2"
+    },
+    {
+      "id": "vw46",
+      "motif": "mist arch",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw46-v1.webp",
+      "crop": [
+        905,
+        907,
+        166,
+        167
+      ],
+      "sha256": "558a1221c4fd9294a7e1883469a4b2577c7d636d71b7cb4ee461ef78aac3e253"
+    },
+    {
+      "id": "vw47",
+      "motif": "stone sanctuary",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw47-v1.webp",
+      "crop": [
+        1083,
+        907,
+        165,
+        167
+      ],
+      "sha256": "1ba18830fed7accb062f5067d5fc99aff1ff48a7f3417fdd018570d57111b157"
+    },
+    {
+      "id": "vw48",
+      "motif": "hall on legs",
+      "file": "Magie/assets/zauberzeichen/verwandlung/vw48-v1.webp",
+      "crop": [
+        1260,
+        906,
+        165,
+        168
+      ],
+      "sha256": "acaee3d7ff54c51d1fde5773b21867317d2d35ee9c06723f5521af40d5f7b01f"
+    }
+  ]
+}

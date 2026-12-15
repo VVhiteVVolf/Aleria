@@ -16,7 +16,7 @@
 .clergy-section > p:not(.eyebrow), .clergy-local-community > p:not(.eyebrow) { font-size: 15px; line-height: 1.85; margin-bottom: 18px; }
 .clergy-section-intro { color: var(--faith-muted); }
 .caste-overview { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 17px; margin-top: 23px; }
-.caste-overview article { position: relative; padding: 25px 22px; border: 1px solid var(--faith-line); background: #fcf8ed77; }
+.caste-overview article { position: relative; padding: 25px 22px; border: 1px solid var(--faith-line); background: var(--hb-sheet); }
 .caste-numeral { color: var(--faith-gold); font-size: 28px; display: block; margin-bottom: 15px; }
 .caste-overview h3 { color: var(--faith-green); font-size: 24px; margin: 8px 0 14px; }
 .caste-overview p { font-size: 13px; line-height: 1.85; }
@@ -27,9 +27,9 @@
 .hierarchy-scroll { overflow: auto; max-height: 680px; border: 1px solid var(--faith-line); margin-top: 23px; }
 .hierarchy-table { border-collapse: separate; border-spacing: 0; min-width: 1000px; width: 100%; table-layout: fixed; font-size: 12px; }
 .hierarchy-table caption { text-align: left; padding: 14px 18px; font-size: 12px; color: var(--faith-muted); background: var(--faith-paper); }
-.hierarchy-table th { position: sticky; top: 0; padding: 17px 12px; text-align: left; background: var(--faith-green); color: var(--faith-light); font-weight: normal; font-size: 15px; border-right: 1px solid #f2ebda25; }
+.hierarchy-table th { position: sticky; top: 0; padding: 17px 12px; text-align: left; background: var(--hb-cover); color: var(--faith-light); font-weight: normal; font-size: 15px; border-right: 1px solid #f2ebda25; }
 .hierarchy-table th > span { display: block; color: #d2b477; font-size: 10px; margin-bottom: 5px; }
-.hierarchy-table td { padding: 18px 12px; vertical-align: top; border-right: 1px solid var(--faith-line); border-bottom: 1px solid var(--faith-line); background: #fcf8ed70; }
+.hierarchy-table td { padding: 18px 12px; vertical-align: top; border-right: 1px solid var(--faith-line); border-bottom: 1px solid var(--faith-line); background: var(--hb-sheet); }
 .hierarchy-table strong { font-size: 13px; font-weight: normal; color: var(--faith-green); }
 .hierarchy-table p { font-size: 11px; line-height: 1.75; margin-top: 8px; color: var(--faith-muted); }
 .hierarchy-table .rank-blank { background: transparent; color: var(--faith-line); }
@@ -38,7 +38,7 @@
 .hierarchy-notes summary, .clergy-community-list summary { cursor: pointer; color: var(--faith-green); font-size: 13px; }
 .hierarchy-notes p, .clergy-community-list p { color: var(--faith-muted); font-size: 13px; line-height: 1.85; margin-top: 12px; }
 .faculty-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; margin-top: 25px; }
-.faculty-card { display: block; text-decoration: none; border: 1px solid var(--faith-line); background: #fcf8ed70; }
+.faculty-card { display: block; text-decoration: none; border: 1px solid var(--faith-line); background: var(--hb-sheet); }
 .faculty-card:hover { border-color: var(--faith-gold); background: var(--faith-light); }
 .faculty-card > img { width: 100%; height: 310px; padding: 15px 15px 0; object-fit: contain; }
 .faculty-card > div { padding: 22px; }
@@ -64,14 +64,14 @@
 .clergy-caste-tabs a { display: flex; flex-direction: column; justify-content: center; text-align: center; text-decoration: none; padding: 14px 7px; font-size: 13px; border-right: 1px solid var(--faith-line); }
 .clergy-caste-tabs a:last-child { border-right: 0; }
 .clergy-caste-tabs a > span { font-size: 10px; color: var(--faith-gold); margin-bottom: 5px; }
-.clergy-caste-tabs a:hover { background: #d8c5a025; }
-.clergy-caste-tabs a[aria-selected="true"] { background: var(--faith-green); color: var(--faith-light); }
+.clergy-caste-tabs a:hover { background: var(--hb-paper); }
+.clergy-caste-tabs a[aria-selected="true"] { background: var(--hb-button-dark); color: var(--faith-light); border: 1px solid transparent; }
 .clergy-caste-tabs a[aria-selected="true"] > span { color: #e3c48e; }
 .clergy-switch-hint { font-size: 12px; color: var(--faith-muted); margin: 15px 0 24px; }
 .clergy-panel { padding-top: 20px; margin-bottom: 35px; scroll-margin-top: 25px; }
 .clergy-panel-heading { display: flex; align-items: center; justify-content: space-between; gap: 22px; margin-bottom: 25px; }
 .clergy-panel-heading h2 { color: var(--faith-green); font-size: clamp(26px,2.8vw,34px); margin-top: 6px; }
-.clergy-presence { flex: 0 0 auto; padding: 5px 10px; border: 1px solid var(--faith-line); font-size: 11px; color: var(--faith-green); background: #263e3509; }
+.clergy-presence { flex: 0 0 auto; padding: 5px 10px; border: 1px solid var(--faith-line); font-size: 11px; color: var(--faith-green); background: #ad864327; }
 .clergy-presence.is-special { color: var(--faith-muted); background: #99774309; }
 .clergy-caste-layout { display: grid; grid-template-columns: minmax(0,1fr) minmax(240px,.7fr); gap: 35px; align-items: start; }
 .clergy-caste-layout.has-no-portrait { display: block; }
@@ -137,7 +137,7 @@
 @media (max-width: 560px) {
   .clergy-cover h1 { font-size: 40px; }
   .clergy-cover > div > p:not(.eyebrow) { font-size: 15px; }
-  .clergy-cover .ink-button { gap: 13px; padding-inline: 13px; font-size: 12px; }
+  .clergy-cover .ink-button { gap: 8px; padding-inline: 2rem; font-size: 13px; }
   .clergy-triptych figcaption { font-size: 9px; }
   .clergy-prologue { padding-inline: 0; margin-bottom: 30px; }
   .caste-overview, .hierarchy-notes, .clergy-house-grid { grid-template-columns: 1fr; }

@@ -1,6 +1,6 @@
 // Scene-header control and transfer dialog.
 function buildSceneInventoryControl(threadId = '') {
-  return `<button class="scene-inventory-toggle" type="button" data-scene-inventory-action="open" data-comment-thread-id="${escapeHtml(threadId)}" aria-label="Inventar-Interaktion öffnen" title="Inventar-Interaktion"><img src="../IconOrdner/CK3 icons alt/Icon_loot.png" alt="" aria-hidden="true"></button>`;
+  return `<button class="scene-inventory-toggle" type="button" data-scene-inventory-action="open" data-comment-thread-id="${escapeHtml(threadId)}" aria-label="Inventar-Interaktion öffnen" title="Inventar-Interaktion"><img src="./public/assets/archive-handbook/werkzeuge/bag-v1.webp" alt="" aria-hidden="true"></button>`;
 }
 
 function ensureSceneInventoryDialog() {

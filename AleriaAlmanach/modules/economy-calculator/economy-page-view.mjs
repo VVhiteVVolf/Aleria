@@ -16,7 +16,7 @@ export function renderPageBody(page, calendar) {
       <details><summary>Rechenrahmen und Währung</summary><p>${escape(s.introduction)}</p><p>${calendar.daysPerMonth} Tage / Monat · 1 KT = 100 Eisenpfennig · 1 ST = 100 KT · 1 GT = 1.000 KT</p></details>
     </header>
     <details class="economy-controls"><summary>Auslastung und Kosten verändern</summary><div class="economy-fields">
-      ${input('occupancy', 'Schank- / Speisesaalauslastung', s.occupancy * 100, { max: 100, step: 1, suffix: '%' })}
+      ${input('occupancy', 'Auslastung der Plätze', s.occupancy * 100, { max: 100, step: 1, suffix: '%' })}
       ${input('openDays', 'Öffnungstage je Woche', s.openDays, { max: calendar.daysPerWeek, step: 1 })}
       ${input('priceFactor', 'Verkaufspreise · Modellfaktor', 1, { max: 10, step: 0.05 })}
       ${input('materialFactor', 'Einkaufspreise · Modellfaktor', 1, { max: 10, step: 0.05 })}
@@ -25,7 +25,7 @@ export function renderPageBody(page, calendar) {
     </div>${info('Änderungen gelten nur in dieser Ansicht und verändern weder Warenpreise noch Charaktergeld. Sozialer Richtwert: sechs Diensttage und drei freie Tage. Die bisherigen Lohnannahmen können davon abweichen; betriebliche Öffnung und persönliche Diensttage bleiben getrennt.')}
     <details><summary>Pacht, Abgaben und Finanzierung</summary><div class="economy-fields">
       ${input('rentWeekly', 'Pacht / Woche', s.rentWeekly, { suffix: 'KT' })}${input('levyRate', 'Betriebliche Geldabgabe · Test auf Einnahmen', s.levyRate * 100, { max: 100, suffix: '%' })}
-      ${input('badDebtRate', 'Nicht eingehende Zechen', s.badDebtRate * 100, { max: 100, suffix: '%' })}${input('churchRate', 'Optionaler Kirchenbeitrag', s.churchRate * 100, { max: 100, suffix: '%' })}
+      ${input('badDebtRate', 'Zahlungsausfälle', s.badDebtRate * 100, { max: 100, suffix: '%' })}${input('churchRate', 'Optionaler Kirchenbeitrag', s.churchRate * 100, { max: 100, suffix: '%' })}
       <label class="economy-field"><span>Grundlage des Kirchenbeitrags</span><select data-economy-field="churchBasis"><option value="surplus"${s.churchBasis === 'surplus' ? ' selected' : ''}>Positiver Überschuss vor Privatentnahmen</option><option value="receipts"${s.churchBasis === 'receipts' ? ' selected' : ''}>Tatsächliche Einnahmen</option></select></label>
       ${input('debt', 'Restschuld', s.debt, { suffix: 'KT' })}${input('annualInterestRate', 'Jahreszins', s.annualInterestRate * 100, { max: 100, suffix: '%' })}
       ${input('principalWeekly', 'Tilgung / Woche', s.principalWeekly, { suffix: 'KT' })}${input('replacementWeekly', 'Erneuerungsrücklage / Woche', s.replacementWeekly, { suffix: 'KT' })}

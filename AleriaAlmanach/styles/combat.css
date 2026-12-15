@@ -1,102 +1,97 @@
 @import url('./combat-presentation.css?v=20261015-ledger-layout-v3');
 
+/* One manuscript surface for all action types. Distinguish modes through
+   the heading, icon and available fields, not separate colour palettes. */
 .combat-composer {
-  --composer-accent: #7f3136;
-  --composer-accent-soft: rgba(127, 49, 54, 0.1);
-  --composer-line: rgba(112, 72, 35, 0.3);
-  --composer-panel: rgba(255, 251, 236, 0.58);
-  --composer-ink: #49331f;
+  --composer-accent: #64411f;
+  --composer-line: #9c7c5094;
+  --composer-panel: #fffaf0a3;
+  --composer-ink: var(--handbook-ink, #302619);
+  --composer-muted: var(--handbook-muted, #574630);
+  --composer-active: #8d5d29;
+  --composer-display: var(--handbook-display, Georgia, serif);
+  --composer-text: var(--handbook-text, Georgia, serif);
   position: relative;
-  margin: 0.75rem 0 0;
-  padding: clamp(0.75rem, 1.8vw, 1rem);
-  border: 1px solid var(--composer-line);
-  border-left: 4px solid var(--composer-accent);
-  border-radius: 5px;
-  background:
-    radial-gradient(circle at 100% 0, var(--composer-accent-soft), transparent 34%),
-    linear-gradient(105deg, rgba(255, 249, 224, 0.46), rgba(235, 213, 169, 0.2));
-  box-shadow: inset 0 0 0 1px rgba(255, 252, 236, 0.48), 0 7px 18px rgba(59, 34, 23, 0.07);
+  min-width: 0;
+  box-sizing: border-box;
+  container: combat-form / inline-size;
+  margin-top: .75rem;
+  padding: clamp(.65rem, 1.4vw, 1.2rem);
+  border: 5px solid transparent;
+  border-image: var(--hb-frame, none);
+  border-image-width: clamp(14px, 2vw, 22px);
+  background: var(--hb-sheet, #f8efdb);
+  color: var(--composer-ink);
+  font: .9rem/1.4 var(--composer-text);
+  overflow-wrap: anywhere;
 }
-
-.combat-composer--magic {
-  --composer-accent: #57518f;
-  --composer-accent-soft: rgba(75, 82, 148, 0.13);
-  --composer-line: rgba(74, 79, 137, 0.34);
-  --composer-panel: rgba(245, 246, 255, 0.47);
-  --composer-ink: #353455;
-  background:
-    radial-gradient(circle at 100% 0, rgba(76, 90, 164, 0.17), transparent 38%),
-    radial-gradient(circle at 0 100%, rgba(104, 59, 128, 0.08), transparent 42%),
-    linear-gradient(105deg, rgba(255, 250, 229, 0.52), rgba(223, 222, 242, 0.23));
-}
-
-.combat-composer-title {
-  display: flex;
-  justify-content: space-between;
-  gap: 1rem;
-  align-items: center;
-  margin-bottom: 0.75rem;
-  padding-bottom: 0.55rem;
-  border-bottom: 1px solid var(--composer-line);
-}
-
+.combat-composer-title,
 .combat-composer-heading {
   display: flex;
   align-items: center;
-  gap: 0.55rem;
+  gap: .55rem;
   min-width: 0;
 }
+.combat-composer-title {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: .85rem;
+  padding-bottom: .6rem;
+  border-bottom: 1px solid var(--composer-line);
+}
+.combat-composer-heading > span { display: grid; flex: none; place-items: center; }
+.combat-composer-heading img { width: 2rem; height: 2rem; object-fit: contain; }
+.combat-composer-heading b { font: 700 1.32rem/1.16 var(--composer-display); letter-spacing: .025em; }
+.combat-composer-title strong { font: 700 1rem/1.2 var(--composer-text); }
+.combat-composer-warning { color: #752c21; }
+.combat-composer :is(button, input, select, summary) {
+  max-width: 100%;
+  box-sizing: border-box;
+  accent-color: var(--composer-active);
+}
+.combat-composer :is(button, summary) {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-shadow: none;
+}
+.combat-composer :is(input, select, button, summary, [tabindex]):focus-visible {
+  outline: 2px solid #734519;
+  outline-offset: 2px;
+}
+.combat-composer input::placeholder { opacity: 1; color: #675337; }
+.combat-composer [hidden] { display: none; }
 
-.combat-composer-heading > span {
+.combat-rule-selection {
+  margin-top: .8rem;
+  padding: .7rem;
+  border: 1px solid var(--composer-line);
+  background: var(--composer-panel);
+}
+.combat-rule-selection > p { margin: 5px 0 9px; color: var(--composer-muted); font: italic .82rem/1.4 var(--composer-text); }
+.combat-rule-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: .45rem; }
+.combat-rule-option {
   display: grid;
-  flex: 0 0 auto;
-  place-items: center;
-  width: 2rem;
-  height: 2rem;
-  border: 1px solid color-mix(in srgb, var(--composer-accent) 58%, transparent);
-  border-radius: 50%;
-  background: rgba(255, 250, 231, 0.68);
-  box-shadow: inset 0 0 0 3px color-mix(in srgb, var(--composer-accent) 8%, transparent);
+  grid-template-columns: auto minmax(0, 1fr) 4.5rem auto;
+  align-items: center;
+  gap: .45rem;
+  padding: .45rem;
+  border: 1px solid var(--composer-line);
+  background: #fffcf373;
 }
-
-.combat-composer-heading img {
-  width: 1.4rem;
-  height: 1.4rem;
-  object-fit: contain;
+.combat-rule-option.selected { border-color: var(--composer-active); background: #ecddc188; }
+.combat-rule-option > label { display: grid; min-width: 0; gap: .12rem; }
+.combat-rule-option > label strong { color: var(--composer-accent); font: 600 .78rem/1.3 var(--composer-text); }
+.combat-rule-option > label b { color: var(--composer-ink); font: 600 .9rem/1.35 var(--composer-text); }
+.combat-rule-option > label small, .combat-rule-option > i { color: var(--composer-muted); font-size: .79rem; }
+.combat-rule-option input[type="number"] {
+  min-width: 0;
+  width: 100%;
+  border: 1px solid var(--composer-line);
+  background: #fffaf0;
+  color: var(--composer-ink);
+  padding: .4rem;
+  font: inherit;
 }
-
-.combat-composer-heading b {
-  color: var(--composer-accent);
-  font: 700 clamp(0.72rem, 1.3vw, 0.92rem)/1.2 "Cinzel", serif;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
-
-
-.combat-composer-title strong {
-  color: color-mix(in srgb, var(--composer-ink) 72%, transparent);
-  font: 600 0.75rem/1.2 "EB Garamond", serif;
-  text-align: right;
-}
-
-.combat-composer-warning {
-  margin: 0;
-  color: #87363a;
-  font-size: 0.82rem;
-}
-
-.combat-rule-selection { margin-top: 10px; padding: 10px; border: 1px solid rgba(124, 52, 55, .3); background: rgba(116, 38, 42, .05); }
-.combat-rule-selection > p { margin: 5px 0 9px; color: #7c6a55; font: italic 12px/1.4 Georgia, serif; }
-.combat-rule-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
-.combat-rule-option { display: grid; grid-template-columns: auto minmax(0, 1fr) 74px auto; align-items: center; gap: 8px; padding: 7px 8px; border: 1px solid rgba(132, 102, 48, .25); background: rgba(255,255,255,.2); }
-.combat-rule-option.selected { border-color: #8c343c; background: rgba(140, 52, 60, .08); }
-.combat-rule-option > label { display: grid; min-width: 0; }
-.combat-rule-option > label strong, .combat-rule-option > label b, .combat-rule-option > label small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.combat-rule-option > label strong { color: #73444a; font: 10px/1.2 Cinzel, Georgia, serif; letter-spacing: .08em; text-transform: uppercase; }
-.combat-rule-option > label b { color: #443426; font: 13px/1.35 Georgia, serif; }
-.combat-rule-option > label small { color: #87745d; font-size: 10px; }
-.combat-rule-option input[type="number"] { min-width: 0; width: 100%; }
-.combat-rule-option > i { color: #8b7556; font-size: 11px; }
 .combat-rule-option > label:last-child { grid-column: 2 / -1; }
 
 .combat-resolution-overlay {

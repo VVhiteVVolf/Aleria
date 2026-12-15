@@ -1,0 +1,312 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE landscape illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 8 columns × 3 rows = 24 emblems. Canvas aspect ratio 8:3. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 74% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. Earth ochre and moss green, complex weather in blue grey, golden lightning, scarlet flame.\nRow 1 left to right: stone spike; stone foot; stone wall; rockfall; stone barricade; great stone spire; earth lifting; earthquake.\nRow 2 left to right: dew web; fog veil; steam geyser; mud bonds; bursting ice; ash cloud; burning mud; great lightning storm.\nRow 3 left to right: great hail; eye of storm; storm front; sky calling; magma river; flame whirling around snow; rising mountain; sun cloud balance.\nCheck exact 8 columns in EACH of the 3 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberzeichen-20261215/originals/elemente-3-v1.png",
+    "sha256": "8d7f7552f6163dbb8cfc28ebf8251de87e960efa772fb96dd9206e3fddc028f6",
+    "width": 2048,
+    "height": 768
+  },
+  "cols": 8,
+  "rows": 3,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "e15",
+      "motif": "stone spike",
+      "file": "Magie/assets/zauberzeichen/elemente/e15-v1.webp",
+      "crop": [
+        19,
+        33,
+        230,
+        220
+      ],
+      "sha256": "4df8c98e7807640e7d44026b01978b6814585a699c7320e799232fe51ef839d6"
+    },
+    {
+      "id": "e19",
+      "motif": "stone foot",
+      "file": "Magie/assets/zauberzeichen/elemente/e19-v1.webp",
+      "crop": [
+        275,
+        33,
+        229,
+        220
+      ],
+      "sha256": "cddae81c5d3c1110c469457bcb3cf3214e83d996206cb297ff66402d20ea03a1"
+    },
+    {
+      "id": "e12",
+      "motif": "stone wall",
+      "file": "Magie/assets/zauberzeichen/elemente/e12-v1.webp",
+      "crop": [
+        531,
+        33,
+        230,
+        220
+      ],
+      "sha256": "6ef3753e8e89bc25316b09f7c7d3d055aa7cb6d4939e97fefe7dae66d7860a0a"
+    },
+    {
+      "id": "e17",
+      "motif": "rockfall",
+      "file": "Magie/assets/zauberzeichen/elemente/e17-v1.webp",
+      "crop": [
+        787,
+        33,
+        229,
+        220
+      ],
+      "sha256": "3e213df289047b8aaab90ff9978d49a987e19950f0b177c3e2fa4d2ef9eaa072"
+    },
+    {
+      "id": "e20",
+      "motif": "stone barricade",
+      "file": "Magie/assets/zauberzeichen/elemente/e20-v1.webp",
+      "crop": [
+        1043,
+        33,
+        230,
+        220
+      ],
+      "sha256": "504599e9aa68a4e863c32e88b53e119dd955c978bd1ac16c375e3f306cf7fb93"
+    },
+    {
+      "id": "e11",
+      "motif": "great stone spire",
+      "file": "Magie/assets/zauberzeichen/elemente/e11-v1.webp",
+      "crop": [
+        1299,
+        33,
+        230,
+        220
+      ],
+      "sha256": "3727060242d2a2ba72dd8c139bb35ac3bbb7c425537061f83e62736fcbf07cd4"
+    },
+    {
+      "id": "e13",
+      "motif": "earth lifting",
+      "file": "Magie/assets/zauberzeichen/elemente/e13-v1.webp",
+      "crop": [
+        1556,
+        33,
+        229,
+        220
+      ],
+      "sha256": "741d1002b3c597451861754d892da8958be3f75f220c1f8cdad16de1b91c382e"
+    },
+    {
+      "id": "e14",
+      "motif": "earthquake",
+      "file": "Magie/assets/zauberzeichen/elemente/e14-v1.webp",
+      "crop": [
+        1811,
+        33,
+        231,
+        220
+      ],
+      "sha256": "6c995541f8ff31acde1085ef2820eed61c9f290a390dace7746ba6b66acfbc18"
+    },
+    {
+      "id": "z01",
+      "motif": "dew web",
+      "file": "Magie/assets/zauberzeichen/elemente/z01-v1.webp",
+      "crop": [
+        19,
+        288,
+        229,
+        220
+      ],
+      "sha256": "823250eab3da44db481cf00ecfab438a7eb578392475c22a6eae0226dc1c24e4"
+    },
+    {
+      "id": "z02",
+      "motif": "fog veil",
+      "file": "Magie/assets/zauberzeichen/elemente/z02-v1.webp",
+      "crop": [
+        275,
+        288,
+        229,
+        220
+      ],
+      "sha256": "f0501bfc39205308cbdaae04806f6de54bf106069552992badcac37fa83fda3a"
+    },
+    {
+      "id": "z03",
+      "motif": "steam geyser",
+      "file": "Magie/assets/zauberzeichen/elemente/z03-v1.webp",
+      "crop": [
+        531,
+        288,
+        230,
+        220
+      ],
+      "sha256": "e6bae6cf5fdf37b017fdcc190ae272c79261d1076605cfb029fd6ca9dd2a67df"
+    },
+    {
+      "id": "z04",
+      "motif": "mud bonds",
+      "file": "Magie/assets/zauberzeichen/elemente/z04-v1.webp",
+      "crop": [
+        787,
+        288,
+        229,
+        220
+      ],
+      "sha256": "235aee2f1fec7aa977e3c59fcec69dfdb419a3c5ba6348379abbd4d821d9c538"
+    },
+    {
+      "id": "z05",
+      "motif": "bursting ice",
+      "file": "Magie/assets/zauberzeichen/elemente/z05-v1.webp",
+      "crop": [
+        1043,
+        288,
+        230,
+        220
+      ],
+      "sha256": "cdeefb8a92327fcb7cc0d5d963ccc1b1280b99c5e95448b115529999aa9b5dac"
+    },
+    {
+      "id": "z07",
+      "motif": "ash cloud",
+      "file": "Magie/assets/zauberzeichen/elemente/z07-v1.webp",
+      "crop": [
+        1300,
+        288,
+        229,
+        220
+      ],
+      "sha256": "c37500f8fb50a807053b44421626dad842e4df2f247a799e214895af3ff3c2d7"
+    },
+    {
+      "id": "z08",
+      "motif": "burning mud",
+      "file": "Magie/assets/zauberzeichen/elemente/z08-v1.webp",
+      "crop": [
+        1556,
+        288,
+        229,
+        220
+      ],
+      "sha256": "e59f3f593b88c0879cc868f7130edc320a793241f992e8714646fdb9d478ab7f"
+    },
+    {
+      "id": "z06",
+      "motif": "great lightning storm",
+      "file": "Magie/assets/zauberzeichen/elemente/z06-v1.webp",
+      "crop": [
+        1812,
+        288,
+        229,
+        220
+      ],
+      "sha256": "70fdf3e0e891d5a16b7cdb43f3e0dff5ba6d333a1764468b87231c36a8e09f1a"
+    },
+    {
+      "id": "z09",
+      "motif": "great hail",
+      "file": "Magie/assets/zauberzeichen/elemente/z09-v1.webp",
+      "crop": [
+        19,
+        544,
+        229,
+        220
+      ],
+      "sha256": "92eeac7237fbba8c75fdc40fac1879ca234762eededae3d84928785e0be3f8e1"
+    },
+    {
+      "id": "z12",
+      "motif": "eye of storm",
+      "file": "Magie/assets/zauberzeichen/elemente/z12-v1.webp",
+      "crop": [
+        275,
+        544,
+        229,
+        220
+      ],
+      "sha256": "54347a6676c3a6c05f4c400fc8c86bbe0a2cea02a0cd8b249eaec7c7886d2ed9"
+    },
+    {
+      "id": "z10",
+      "motif": "storm front",
+      "file": "Magie/assets/zauberzeichen/elemente/z10-v1.webp",
+      "crop": [
+        531,
+        544,
+        230,
+        220
+      ],
+      "sha256": "fe993782e3c92d9078c11bf52b9d96dc242cfa62542de161a11df2ba506f3ea5"
+    },
+    {
+      "id": "z13",
+      "motif": "sky calling",
+      "file": "Magie/assets/zauberzeichen/elemente/z13-v1.webp",
+      "crop": [
+        787,
+        544,
+        229,
+        220
+      ],
+      "sha256": "3a59d436fc79c1f4fe6312b4a6e712e2c79744e743fca50671c7661a4d16c443"
+    },
+    {
+      "id": "z11",
+      "motif": "magma river",
+      "file": "Magie/assets/zauberzeichen/elemente/z11-v1.webp",
+      "crop": [
+        1043,
+        544,
+        230,
+        220
+      ],
+      "sha256": "a276014696ba4bb18058d6d7b2da65dcc1e4aec9256b907b9f12a1d0c2357801"
+    },
+    {
+      "id": "z14",
+      "motif": "flame whirling around snow",
+      "file": "Magie/assets/zauberzeichen/elemente/z14-v1.webp",
+      "crop": [
+        1299,
+        544,
+        230,
+        220
+      ],
+      "sha256": "6a351a3d13114f456cdf1563e1fffad4e9777e7eaaae5928e87e75e85fc5de3b"
+    },
+    {
+      "id": "z15",
+      "motif": "rising mountain",
+      "file": "Magie/assets/zauberzeichen/elemente/z15-v1.webp",
+      "crop": [
+        1555,
+        544,
+        230,
+        220
+      ],
+      "sha256": "cd9c02545bde1f789a99db08e021b109688f9b40d01c35eceef46c59ee1daf86"
+    },
+    {
+      "id": "z16",
+      "motif": "sun cloud balance",
+      "file": "Magie/assets/zauberzeichen/elemente/z16-v1.webp",
+      "crop": [
+        1811,
+        544,
+        231,
+        220
+      ],
+      "sha256": "0dfd91a342f0c2d5f2011bb074debece1452b232bf67ba7a3465aa6f71188129"
+    }
+  ]
+}

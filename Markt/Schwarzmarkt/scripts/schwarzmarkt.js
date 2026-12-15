@@ -55,12 +55,6 @@
     return String(value || '').toLowerCase();
   }
 
-  function iconFor(unit) {
-    if (unit === 'G') return data.currency.goldIcon;
-    if (unit === 'S') return data.currency.silverIcon;
-    return data.currency.copperIcon;
-  }
-
   function unitName(unit) {
     if (unit === 'G') return 'Gold';
     if (unit === 'S') return 'Silber';
@@ -87,7 +81,7 @@
     return `
       <span class="price">
         <b>${escapeHtml(amount)}</b>
-        <img src="${iconFor(unit)}" alt="${unitName(unit)}">
+        <span class="currency" data-unit="${escapeHtml(unit)}" aria-hidden="true"></span>
         <i>${unitName(unit)}${note ? ` ${escapeHtml(note)}` : ''}</i>
       </span>
     `;

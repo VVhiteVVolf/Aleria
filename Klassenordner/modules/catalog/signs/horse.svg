@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <title>Reiter</title>
+  <defs>
+    <linearGradient id="bronze" x2=".28" y2="1">
+      <stop stop-color="#f8d999"/><stop offset=".46" stop-color="#b7792a"/>
+      <stop offset=".75" stop-color="#f9d786"/><stop offset="1" stop-color="#9d5b1d"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#452710" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M37 24Q56 5 76 25L67 23Q82 30 88 49L79 42Q90 62 81 79Q78 64 68 61" fill="#6c3b19"/>
+    <path d="M27 81Q49 59 42 46L24 56Q16 68 8 57V46L20 30Q18 22 31 16L26 5Q38 7 42 16L49 7Q56 13 52 21C78 29 69 60 81 81Z" fill="url(#bronze)"/>
+    <path d="M9 49Q17 50 16 59M28 34Q30 29 36 31L31 35Z" fill="#42240d"/>
+    <path d="M22 30L36 46M30 40L49 26M42 46Q56 44 55 31M47 48Q40 67 72 77" fill="none" stroke="#734421"/>
+    <path d="M32 79Q52 70 53 53M51 23Q70 29 69 52" stroke="#ffdfa1" fill="none"/>
+    <path d="M21 81H85L82 89H18Z" fill="url(#bronze)"/>
+    <circle cx="30" cy="40" r="3" fill="#ffd691"/>
+  </g>
+</svg>

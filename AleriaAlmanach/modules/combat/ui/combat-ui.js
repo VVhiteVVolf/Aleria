@@ -3,16 +3,17 @@ import { getSpellCatalogEntry } from '../../spell-catalog/spell-catalog.js';
 import {
   aggregateCosts, buildPaymentResourceCards, classifyPaymentResourceCards,
   isMagicSegmentKind, isSpellSlotResource, renderPaymentPanel
-} from './combat-payment-ui.js?v=20260905-resource-balance-v2';
+} from './combat-payment-ui.js?v=20261215-combat-icons-v1';
 import {
   activationLabel, getCombatDisplayStats, getMagicDisplayStats, renderWeaponLoadout, bindWeaponImageFallback,
   getActionGroups, renderActionOptions, renderActionMetadata, renderActionDetails, renderCombatValueStrip, renderMagicValueStrip
-} from './combat-action-card.js?v=20261015-scenarios-v2';
-import { captureComposerViewState, restoreComposerViewState } from './combat-composer-view-state.js?v=20260928-equipment-art-v4';
+} from './combat-action-card.js?v=20261215-combat-icons-v1';
+import { combatHandbookIcon } from './combat-presentation-icons.js?v=20261215-combat-icons-v1';
+import { captureComposerViewState, restoreComposerViewState } from './combat-composer-view-state.js?v=20261215-combat-icons-v1';
 import { getActiveRollModes } from '../combat-profile-model.js?v=20260928-equipment-art-v4';
 import { renderAutomaticRollMode } from './combat-roll-mode-view.js?v=20260906-effect-rolls-v1';
-import { bindActionPicker, renderActionPicker } from './combat-action-picker.js?v=20261015-scenarios-v2';
-import { bindTargetPortraitFallback, optionLabel, renderSelectedTargetPortraits, renderTargetOptions } from './combat-target-picker.js?v=20260928-equipment-art-v4';
+import { bindActionPicker, renderActionPicker } from './combat-action-picker.js?v=20261215-combat-icons-v1';
+import { bindTargetPortraitFallback, optionLabel, renderSelectedTargetPortraits, renderTargetOptions } from './combat-target-picker.js?v=20261215-handbuch-v2';
 import { renderCombatWeaponGrip } from './combat-weapon-grip-view.js';
 import { isSelfTargetAction } from '../combat-action-targeting.js';
 import { renderCounterConsequences } from './combat-counter-view.js?v=20261015-scenarios-v2';
@@ -53,6 +54,9 @@ export function mountCombatComposer({ card, segment, actor, freeEquipment = fals
   const composer = document.createElement('section');
   bindWeaponImageFallback(composer);
   bindTargetPortraitFallback(composer);
+  composer.addEventListener('error', ({ target }) => {
+    if (target.matches?.('.combat-composer-heading img, .combat-payment-icon img, img.combat-stat-icon')) target.remove();
+  }, true);
   composer.className = 'combat-composer';
   composer.dataset.combatComposer = '';
   composer.dataset.combatSegmentId = String(segment?.id || '');
@@ -96,7 +100,7 @@ export function mountCombatComposer({ card, segment, actor, freeEquipment = fals
   }).join('') : '';
   const composerLabel = segmentKind === 'spell' ? 'Zauberhandlung' : (segmentKind === 'prayer' ? 'Gebetshandlung' : (segmentKind === 'song' ? 'Gesangshandlung' : 'Kampfhandlung'));
   const actionFieldLabel = equipmentSwitch ? 'Waffenwechsel' : (segmentKind === 'spell' ? 'Zauber' : (segmentKind === 'prayer' ? 'Gebet' : (segmentKind === 'song' ? 'Gesang' : 'Angriff')));
-  const composerIcon = magic ? 'magic-action.png' : 'combat-action.png';
+  const composerIcon = combatHandbookIcon(magic);
   const resourceCards = buildPaymentResourceCards({ actor, paymentOptions, paymentMode, paymentConfirmed, segmentKind });
   const resourceGroups = classifyPaymentResourceCards(resourceCards, actor, magic);
   const paymentPanel = renderPaymentPanel({
@@ -124,7 +128,7 @@ export function mountCombatComposer({ card, segment, actor, freeEquipment = fals
 
   composer.innerHTML = `
     <div class="combat-composer-title">
-      <div class="combat-composer-heading"><span aria-hidden="true"><img src="./public/assets/combat-profile-icons/${composerIcon}" alt=""></span><b>${composerLabel}</b></div>
+      <div class="combat-composer-heading"><span aria-hidden="true"><img src="${escapeHtml(composerIcon)}" alt="" width="32" height="32"></span><b>${composerLabel}</b></div>
       <div class="combat-composer-profile"><strong>${escapeHtml(actor.name)}</strong><small>${composerHint}</small></div>
     </div>
     ${magic ? '' : renderWeaponLoadout(actor, { freeEquipment, requestedLoadout: segment.combatLoadout })}

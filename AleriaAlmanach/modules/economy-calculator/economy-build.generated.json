@@ -1,7 +1,7 @@
 {
   "version": 1,
   "inputs": {
-    "modules/economy-calculator/economy-catalog.generated.mjs": "493fafb09ff953ab8e374d0a593048692490e27a3697adbeb33cfbd1ed0b1d0b",
+    "modules/economy-calculator/economy-catalog.generated.mjs": "1fa3ecd31f8545d216c8679aa5b4008634db0f50eed5f524a5aaf9a38987d436",
     "modules/economy-calculator/economy-classic-api.mjs": "745cd84bbfa8635667f65a1f8b6cdd9d357c1fc54c5c3ce7cfbda80cefcb02ce",
     "modules/economy-calculator/economy-editor.mjs": "4fcda4e2cbfdbdd53d98b9d79fefeeefa00876e3cbcca6e5f6a23863c6afcca0",
     "modules/economy-calculator/economy-engine.mjs": "45ee3bfe2891fd1bd703b2c7ca2effdcecc46607975e9a2c9449e72cb2981d1b",
@@ -10,9 +10,9 @@
     "modules/economy-calculator/economy-format.mjs": "f0a2b85cf4171ff2c002a6d10423f4a07bb1c0befceceef71cedf1ce78b12658",
     "modules/economy-calculator/economy-household-view.mjs": "973a947ccb137ec954355c60f406dca8dd4023c14be0618ee3086b34a5148ccf",
     "modules/economy-calculator/economy-households.mjs": "334163a49d268066f113f48c6b37b053d7d4e4381fecaf884b5fea67c1d081f8",
-    "modules/economy-calculator/economy-ledger-view.mjs": "34719a7ce643cd071b64596c7e077c78bcc1d642f99c1a6ef01f849122730ce7",
+    "modules/economy-calculator/economy-ledger-view.mjs": "dbb51ce7fe7ff7f78cc0fd49dddcfd2c504a2414cb810ba39e1dfbb90951510f",
     "modules/economy-calculator/economy-model.mjs": "df42a7d61327190b9ff0179e11445075cdfb5c548ffec58a55b5d047483b4503",
-    "modules/economy-calculator/economy-page-view.mjs": "e06d5470cfc83e5b2e2702ea146f11070fce78f87b676b3b41c80fde6212e52f",
+    "modules/economy-calculator/economy-page-view.mjs": "b88007fc713b347f4da4b000a4a9efa6394dc710e4ca64b08a8f181f25ecce66",
     "modules/economy-calculator/economy-payroll-view.mjs": "f2a878a0a57e36ffa4a3ac202db3917226ddc3cf22f1ecbbf1f00537aaad2943",
     "modules/economy-calculator/economy-purchasing-power.mjs": "c3f9a629a1c531a6ec0b13aa7fc88bb0dd8f8c368561775c76a7e97d3f7856c0",
     "modules/economy-calculator/economy-purchasing-view.mjs": "dcfd67ea9937f0d86614b7300cbc25e1635d662238de69fa2a10d3a98c39e0c3",
@@ -23,7 +23,7 @@
     "modules/economy-calculator/economy-venue-offers.mjs": "d81fc484301f2d8d18c8592e08f5bbcbb01f41ccfdde74bcfcdaa0c8a217b530",
     "modules/economy-calculator/economy-venue-profiles.mjs": "b5f8666a163baf4a766e9d308f61cd343596fb90f39a041322c8f6dee59f555b",
     "modules/economy-calculator/economy-venue-scenario.mjs": "a0c00f35e67397b6abfd00a0cb299e1730be1cea81c7bb120b70ca330ab63d91",
-    "modules/economy-calculator/economy-venue-scope.mjs": "f8a77b5bc39468aa899a063c8801828b80d8c5f3319c10180abe697da964649c",
+    "modules/economy-calculator/economy-venue-scope.mjs": "1e9fd4860f14233a84f7626c682abf542854eb7aa146e6d8451bd7e4f5e7061c",
     "modules/economy-calculator/economy-venue-workforce.mjs": "0a9bcac515ba1d94937cb65fc8eaf7f561e59da608f9d2046a32237a6f15106c",
     "modules/economy-calculator/economy-watch-service.mjs": "d0d349ebcdbb76bd77c58a7daef71e7e0d8e17dfcc258e7abd97db3afac2abc5",
     "modules/economy-calculator/economy-workforce.mjs": "aae76de7e04cd3e78cf201d5f7da925c3f50ac1d6cca1ecdf1e48b5d94ba363b",
@@ -39,5 +39,5 @@
     "modules/letzte-rast/rast-people.mjs": "f0e5c0ac101ffe7cb826364514efe9a41d4128fcd134643c841c4e0c262dca82",
     "modules/letzte-rast/rast-staff.mjs": "db5a5c456d27e5bba6bf2e0ceab28749b05668b8b9dd45166346394e03133540"
   },
-  "output": "ec4eb340f49abc25c60f761b596746e34d4b2583906830480e40430f71c5288c"
+  "output": "56dac99f0aae367a67661383fc0c839b07172b4be6eb1eec08344e9c36447683"
 }

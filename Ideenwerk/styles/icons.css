@@ -1,0 +1,39 @@
+.icon {
+  display:inline-block;
+  flex:none;
+  width:20px;
+  height:20px;
+  vertical-align:middle;
+  background:var(--idea-icon, var(--hb-icon-scroll)) center / contain no-repeat;
+  pointer-events:none;
+}
+.icon-plus { --idea-icon:var(--hb-icon-plus); }
+.icon-minus { --idea-icon:var(--hb-icon-minus); }
+.icon-character { --idea-icon:var(--hb-icon-people); }
+.icon-story { --idea-icon:var(--hb-icon-book); }
+.icon-mindmap { --idea-icon:url("../assets/mindmap.svg"); }
+.icon-place { --idea-icon:var(--hb-icon-map); }
+.icon-moodboard { --idea-icon:url("../../shared/handbook/authoring/image.svg"); }
+.icon-note { --idea-icon:var(--hb-icon-scroll); }
+.icon-board { --idea-icon:url("../assets/board.svg"); }
+.icon-grid { --idea-icon:url("../assets/grid.svg"); }
+.icon-list { --idea-icon:url("../assets/list.svg"); }
+.icon-search { --idea-icon:var(--hb-icon-search); }
+.icon-import { --idea-icon:url("../../shared/handbook/authoring/import.svg"); }
+.icon-export { --idea-icon:var(--hb-icon-save); }
+.icon-github { --idea-icon:url("../assets/github.svg"); }
+.icon-edit { --idea-icon:var(--hb-icon-quill); }
+.icon-undo { --idea-icon:var(--hb-icon-undo); }
+.icon-redo { --idea-icon:var(--hb-icon-redo); }
+.icon-arrange { --idea-icon:url("../assets/grid.svg"); }
+.icon-link { --idea-icon:url("../assets/link.svg"); }
+.icon-image { --idea-icon:url("../../shared/handbook/authoring/image.svg"); }
+.icon-trash { --idea-icon:url("../../shared/handbook/authoring/discard.svg"); }
+.icon-copy { --idea-icon:url("../../shared/handbook/authoring/copy.svg"); }
+.icon-fold { --idea-icon:var(--hb-icon-minus); }
+.icon-expand { --idea-icon:var(--hb-icon-plus); }
+.icon-check { --idea-icon:var(--hb-icon-check); }
+.icon-grip { --idea-icon:url("../assets/grip.svg"); }
+.icon-arrow { --idea-icon:var(--hb-icon-arrow); }
+.icon-close { --idea-icon:var(--hb-icon-close); }
+.icon-book { --idea-icon:var(--hb-icon-book); }

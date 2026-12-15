@@ -1,0 +1,600 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE landscape illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 8 columns × 6 rows = 48 emblems. Canvas aspect ratio 8:6. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 74% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. First row pearl and sky blue wind, next two violet thunder, fourth and fifth golden electric sparks. Fifth row turns to earth ochre brown and moss green in final row.\nRow 1 left to right: wind crescent; winged foot; flight on storm; air impact; wind umbrella; dark storm front; air tunnel; crowned tornado.\nRow 2 left to right: crackle; thunderclap; tuning fork; sound bolt; echoing shield; thunder dome; counter boom; sound breaking.\nRow 3 left to right: vibrating beam; echo path; cloak of pressure; storm dome; circle of thunder; shattered resonating stone; spark on finger; electric hand.\nRow 4 left to right: electric arrow; lightning beam; grasping thunderbolt; circle of sparks; reversed lightning; calling storm; forked lightning; earth anchor.\nRow 5 left to right: electric spike; great lightning beam; chain lightning; lightning rain; hand touching earth; pebble; hand of earth; clay bowl.\nRow 6 left to right: earth shield; wave of rocks; path of gravel; stone fist; shard fan; pebbled palm; rock skin; hand shaping stone.\nCheck exact 8 columns in EACH of the 6 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberzeichen-20261215/originals/elemente-2-v1.png",
+    "sha256": "b6de5e23503b5ccd5d5a37b3b49befb4141bd3669f49317ff5dde3055c5403c7",
+    "width": 1448,
+    "height": 1086
+  },
+  "cols": 8,
+  "rows": 6,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "l11",
+      "motif": "wind crescent",
+      "file": "Magie/assets/zauberzeichen/elemente/l11-v1.webp",
+      "crop": [
+        17,
+        25,
+        160,
+        163
+      ],
+      "sha256": "2fb6a8efe7392876205cb4f77840558375a9cac49cca101159be6cbbf9ed84bc"
+    },
+    {
+      "id": "l14",
+      "motif": "winged foot",
+      "file": "Magie/assets/zauberzeichen/elemente/l14-v1.webp",
+      "crop": [
+        196,
+        25,
+        161,
+        163
+      ],
+      "sha256": "5d227649bb62a16d8d789a4a0027196f12bf58b096622fa1e35b6fa7343e8c8f"
+    },
+    {
+      "id": "l09",
+      "motif": "flight on storm",
+      "file": "Magie/assets/zauberzeichen/elemente/l09-v1.webp",
+      "crop": [
+        375,
+        26,
+        160,
+        162
+      ],
+      "sha256": "1d4e03b2b9601712629ca3d767bae9adf49df41fbc5d3c68107ec099baee0941"
+    },
+    {
+      "id": "l12",
+      "motif": "air impact",
+      "file": "Magie/assets/zauberzeichen/elemente/l12-v1.webp",
+      "crop": [
+        553,
+        26,
+        161,
+        162
+      ],
+      "sha256": "d70576a8c358f3e326ad2d4e030eb3f20a350f606c2c29280d02c72b4532c8d7"
+    },
+    {
+      "id": "l15",
+      "motif": "wind umbrella",
+      "file": "Magie/assets/zauberzeichen/elemente/l15-v1.webp",
+      "crop": [
+        732,
+        26,
+        160,
+        162
+      ],
+      "sha256": "c7448c6f1c2a0edeebbd7cee7aa3c17865228bf00fb90bafd5537be51a46c950"
+    },
+    {
+      "id": "l13",
+      "motif": "dark storm front",
+      "file": "Magie/assets/zauberzeichen/elemente/l13-v1.webp",
+      "crop": [
+        911,
+        26,
+        161,
+        161
+      ],
+      "sha256": "5e9305c6d59253af3ca595c89e828a2a23688ad27d58c26452f19c3e6fc124d0"
+    },
+    {
+      "id": "l16",
+      "motif": "air tunnel",
+      "file": "Magie/assets/zauberzeichen/elemente/l16-v1.webp",
+      "crop": [
+        1091,
+        26,
+        161,
+        160
+      ],
+      "sha256": "96140105e1a3f91080271948b0bc8420d3c0a04a2c0b162cccc5f6a608f4c168"
+    },
+    {
+      "id": "l10",
+      "motif": "crowned tornado",
+      "file": "Magie/assets/zauberzeichen/elemente/l10-v1.webp",
+      "crop": [
+        1270,
+        26,
+        160,
+        161
+      ],
+      "sha256": "43962f7a726d9ac29ceb2b1b6ab54dcddcb3ab8b815c1dd783a78937443aea3e"
+    },
+    {
+      "id": "dn03",
+      "motif": "crackle",
+      "file": "Magie/assets/zauberzeichen/elemente/dn03-v1.webp",
+      "crop": [
+        17,
+        204,
+        161,
+        162
+      ],
+      "sha256": "d2275b29059af97cb4e3b6a9f5a6a8740171f652aa1317686b10352688f7febb"
+    },
+    {
+      "id": "dn01",
+      "motif": "thunderclap",
+      "file": "Magie/assets/zauberzeichen/elemente/dn01-v1.webp",
+      "crop": [
+        196,
+        203,
+        162,
+        162
+      ],
+      "sha256": "e9fb1e08974845b27b876d201b5b19bf15381b2a17cd1a4c7994609e56bd262a"
+    },
+    {
+      "id": "dn04",
+      "motif": "tuning fork",
+      "file": "Magie/assets/zauberzeichen/elemente/dn04-v1.webp",
+      "crop": [
+        375,
+        205,
+        162,
+        160
+      ],
+      "sha256": "961b9f31852b1ef0a12665e1c74dedb75df3b344328c343698a011189ca619d4"
+    },
+    {
+      "id": "dn05",
+      "motif": "sound bolt",
+      "file": "Magie/assets/zauberzeichen/elemente/dn05-v1.webp",
+      "crop": [
+        555,
+        205,
+        159,
+        161
+      ],
+      "sha256": "3e1d5fe2bbdce93cd38aac9ebeed6a2a2a567a8b18f4950e3cd92275dce4ad0a"
+    },
+    {
+      "id": "dn07",
+      "motif": "echoing shield",
+      "file": "Magie/assets/zauberzeichen/elemente/dn07-v1.webp",
+      "crop": [
+        732,
+        205,
+        163,
+        161
+      ],
+      "sha256": "e1c296cde8554bd3ef08523eb9ca241085082757ceb0c7391637753656be995b"
+    },
+    {
+      "id": "dn06",
+      "motif": "thunder dome",
+      "file": "Magie/assets/zauberzeichen/elemente/dn06-v1.webp",
+      "crop": [
+        912,
+        204,
+        161,
+        161
+      ],
+      "sha256": "b22138270840494c3f30a851f83c8419808fde96e878c42a18c01de0aa525706"
+    },
+    {
+      "id": "dn08",
+      "motif": "counter boom",
+      "file": "Magie/assets/zauberzeichen/elemente/dn08-v1.webp",
+      "crop": [
+        1091,
+        205,
+        162,
+        161
+      ],
+      "sha256": "e1f1e895eac4126114f49951dee756948fe168eedd84cfa01b7ff375f408b413"
+    },
+    {
+      "id": "dn09",
+      "motif": "sound breaking",
+      "file": "Magie/assets/zauberzeichen/elemente/dn09-v1.webp",
+      "crop": [
+        1271,
+        204,
+        160,
+        162
+      ],
+      "sha256": "24f4a1715277326e20fdcad8cfae3bcd2c463074558c26e09db546b1b9b94d9d"
+    },
+    {
+      "id": "dn10",
+      "motif": "vibrating beam",
+      "file": "Magie/assets/zauberzeichen/elemente/dn10-v1.webp",
+      "crop": [
+        17,
+        384,
+        160,
+        160
+      ],
+      "sha256": "40a8ac8a91199ce9efd04dcdb19f533392eacab318dc9b339ce12b13b1283cd1"
+    },
+    {
+      "id": "dn11",
+      "motif": "echo path",
+      "file": "Magie/assets/zauberzeichen/elemente/dn11-v1.webp",
+      "crop": [
+        196,
+        384,
+        161,
+        160
+      ],
+      "sha256": "08cec5b6279b36e75a26edf744a118c4ff79f372a8db332d717ef85cc732c51b"
+    },
+    {
+      "id": "dn12",
+      "motif": "cloak of pressure",
+      "file": "Magie/assets/zauberzeichen/elemente/dn12-v1.webp",
+      "crop": [
+        376,
+        385,
+        160,
+        159
+      ],
+      "sha256": "018bdfffa73e2dbae25b08292aca694fd139fdcc7cd6ddd3b81e375b573b90f5"
+    },
+    {
+      "id": "dn02",
+      "motif": "storm dome",
+      "file": "Magie/assets/zauberzeichen/elemente/dn02-v1.webp",
+      "crop": [
+        554,
+        384,
+        161,
+        160
+      ],
+      "sha256": "8d9a8e14cb8d524f11bc4b3975665daa7205d98474776d8e89221dd55e69cf97"
+    },
+    {
+      "id": "dn13",
+      "motif": "circle of thunder",
+      "file": "Magie/assets/zauberzeichen/elemente/dn13-v1.webp",
+      "crop": [
+        734,
+        385,
+        160,
+        159
+      ],
+      "sha256": "f324824e3abab5ed08525785f6b529ce0aa74a2cce9cb39b9b4599b16cb85717"
+    },
+    {
+      "id": "dn14",
+      "motif": "shattered resonating stone",
+      "file": "Magie/assets/zauberzeichen/elemente/dn14-v1.webp",
+      "crop": [
+        912,
+        383,
+        160,
+        160
+      ],
+      "sha256": "859c456893fe86361308b6ad7816d5b8ad11a1c9582d12b9bf8dc86e27d29e63"
+    },
+    {
+      "id": "bl03",
+      "motif": "spark on finger",
+      "file": "Magie/assets/zauberzeichen/elemente/bl03-v1.webp",
+      "crop": [
+        1091,
+        384,
+        161,
+        160
+      ],
+      "sha256": "5a36626e5db055e27edb9aed971cc12d26736d1df4ed40c008a7cc277775dcb4"
+    },
+    {
+      "id": "bl04",
+      "motif": "electric hand",
+      "file": "Magie/assets/zauberzeichen/elemente/bl04-v1.webp",
+      "crop": [
+        1271,
+        384,
+        161,
+        160
+      ],
+      "sha256": "158b124c2c0a447c68ee73f287f1bb297c6971bd51d2a6ef8c2de072ac4738a5"
+    },
+    {
+      "id": "bl05",
+      "motif": "electric arrow",
+      "file": "Magie/assets/zauberzeichen/elemente/bl05-v1.webp",
+      "crop": [
+        17,
+        562,
+        161,
+        161
+      ],
+      "sha256": "622ff673bf34701ece1b848f7e8f80385c1dedc218813608c0ce10ec2ebda5f2"
+    },
+    {
+      "id": "bl06",
+      "motif": "lightning beam",
+      "file": "Magie/assets/zauberzeichen/elemente/bl06-v1.webp",
+      "crop": [
+        197,
+        563,
+        160,
+        159
+      ],
+      "sha256": "5450f2b60cd9f8cfc6bac13b15f3efd87b57c916e8cd913962324d102be3fce7"
+    },
+    {
+      "id": "bl02",
+      "motif": "grasping thunderbolt",
+      "file": "Magie/assets/zauberzeichen/elemente/bl02-v1.webp",
+      "crop": [
+        375,
+        563,
+        161,
+        159
+      ],
+      "sha256": "8117fd8c14c2be804c79b5444512782f37e3572753bfd2e39f03da9d0f9bed79"
+    },
+    {
+      "id": "bl07",
+      "motif": "circle of sparks",
+      "file": "Magie/assets/zauberzeichen/elemente/bl07-v1.webp",
+      "crop": [
+        554,
+        563,
+        161,
+        160
+      ],
+      "sha256": "772db3a1c088e673ece806241d3b7d7231551cc3994eb1719747afe27fa878d6"
+    },
+    {
+      "id": "bl08",
+      "motif": "reversed lightning",
+      "file": "Magie/assets/zauberzeichen/elemente/bl08-v1.webp",
+      "crop": [
+        734,
+        563,
+        161,
+        160
+      ],
+      "sha256": "130d713a41582cce205bce7e3ea5de9946ca96d177d1924ee66c7eba504f9f3a"
+    },
+    {
+      "id": "bl09",
+      "motif": "calling storm",
+      "file": "Magie/assets/zauberzeichen/elemente/bl09-v1.webp",
+      "crop": [
+        913,
+        563,
+        161,
+        159
+      ],
+      "sha256": "b5c40b86b8d59fc599b98f589ef326ca34b3a34aa1bb35af4a62b8e1db41faf2"
+    },
+    {
+      "id": "bl10",
+      "motif": "forked lightning",
+      "file": "Magie/assets/zauberzeichen/elemente/bl10-v1.webp",
+      "crop": [
+        1092,
+        564,
+        161,
+        159
+      ],
+      "sha256": "3a34562acef2fdbcc6bbdcce6f7c53232730d04ca2fc4b7a283ed249f898dd32"
+    },
+    {
+      "id": "bl11",
+      "motif": "earth anchor",
+      "file": "Magie/assets/zauberzeichen/elemente/bl11-v1.webp",
+      "crop": [
+        1271,
+        563,
+        159,
+        160
+      ],
+      "sha256": "4bf13395e30ba789f13c15636ebcaaf2cc4b0c8387a449d5faf00499063a5e74"
+    },
+    {
+      "id": "bl12",
+      "motif": "electric spike",
+      "file": "Magie/assets/zauberzeichen/elemente/bl12-v1.webp",
+      "crop": [
+        18,
+        740,
+        160,
+        159
+      ],
+      "sha256": "bf39d737715513fa064b9a456e91eb9d04cd5b267ba2f2678c72ce6a5d40d9ee"
+    },
+    {
+      "id": "bl01",
+      "motif": "great lightning beam",
+      "file": "Magie/assets/zauberzeichen/elemente/bl01-v1.webp",
+      "crop": [
+        197,
+        741,
+        160,
+        157
+      ],
+      "sha256": "1da15dd94c92ef043e103c11699f1a31908e2e870a193c362f59de4dcaa4ab62"
+    },
+    {
+      "id": "bl13",
+      "motif": "chain lightning",
+      "file": "Magie/assets/zauberzeichen/elemente/bl13-v1.webp",
+      "crop": [
+        374,
+        741,
+        163,
+        157
+      ],
+      "sha256": "56cc0b1209faa91808d30238423505f7350daa367647c25454552808eaa0daf3"
+    },
+    {
+      "id": "bl14",
+      "motif": "lightning rain",
+      "file": "Magie/assets/zauberzeichen/elemente/bl14-v1.webp",
+      "crop": [
+        554,
+        742,
+        161,
+        157
+      ],
+      "sha256": "6acd9c7ef95bc5a1f9fc2c2ba9e07f64b156c5d13aa5c2cc630ad6739372afa3"
+    },
+    {
+      "id": "e01",
+      "motif": "hand touching earth",
+      "file": "Magie/assets/zauberzeichen/elemente/e01-v1.webp",
+      "crop": [
+        733,
+        742,
+        161,
+        157
+      ],
+      "sha256": "b03a7307925ca4740225ff2804e3f58e92a9d7e2c23b3f94745c65acf07cb9ac"
+    },
+    {
+      "id": "e02",
+      "motif": "pebble",
+      "file": "Magie/assets/zauberzeichen/elemente/e02-v1.webp",
+      "crop": [
+        914,
+        742,
+        160,
+        157
+      ],
+      "sha256": "fda13f708637fd3a8d1617ef46c271a05a7e9f3da2b4b4321b07aa652b3904a7"
+    },
+    {
+      "id": "e03",
+      "motif": "hand of earth",
+      "file": "Magie/assets/zauberzeichen/elemente/e03-v1.webp",
+      "crop": [
+        1092,
+        743,
+        161,
+        156
+      ],
+      "sha256": "f97dfa76e78a6a55d463eeede178a1f8fe9cbd27762256509fc21bcedb921255"
+    },
+    {
+      "id": "e04",
+      "motif": "clay bowl",
+      "file": "Magie/assets/zauberzeichen/elemente/e04-v1.webp",
+      "crop": [
+        1270,
+        742,
+        160,
+        157
+      ],
+      "sha256": "ae957d7fff087321ec10f9b675a8816236824468a81718aa72928a68f8f15946"
+    },
+    {
+      "id": "e05",
+      "motif": "earth shield",
+      "file": "Magie/assets/zauberzeichen/elemente/e05-v1.webp",
+      "crop": [
+        17,
+        913,
+        160,
+        159
+      ],
+      "sha256": "26e5370b6c241fdf5029954ce116e6949a410a4e542ab5e723839dd12ca38947"
+    },
+    {
+      "id": "e06",
+      "motif": "wave of rocks",
+      "file": "Magie/assets/zauberzeichen/elemente/e06-v1.webp",
+      "crop": [
+        196,
+        914,
+        162,
+        158
+      ],
+      "sha256": "72da29cab2df5925fc3527ac0303b9829b9bdffec8dc37f04aee187169059d9b"
+    },
+    {
+      "id": "e07",
+      "motif": "path of gravel",
+      "file": "Magie/assets/zauberzeichen/elemente/e07-v1.webp",
+      "crop": [
+        376,
+        914,
+        160,
+        159
+      ],
+      "sha256": "42307cba71681fbe6743594577668f64d30592ad3176b8518c90f3d81cb9db2b"
+    },
+    {
+      "id": "e08",
+      "motif": "stone fist",
+      "file": "Magie/assets/zauberzeichen/elemente/e08-v1.webp",
+      "crop": [
+        555,
+        914,
+        161,
+        159
+      ],
+      "sha256": "d261ee4ce1c0420d342766c7ac32977a69526f8d7e66c4e61fb1864f98c4d4c4"
+    },
+    {
+      "id": "e16",
+      "motif": "shard fan",
+      "file": "Magie/assets/zauberzeichen/elemente/e16-v1.webp",
+      "crop": [
+        734,
+        914,
+        161,
+        159
+      ],
+      "sha256": "4e7f9ef7ca2e19014a8131fc1f70d4d975b3ec2610deab33bcc92444bf91bc16"
+    },
+    {
+      "id": "e18",
+      "motif": "pebbled palm",
+      "file": "Magie/assets/zauberzeichen/elemente/e18-v1.webp",
+      "crop": [
+        913,
+        913,
+        161,
+        159
+      ],
+      "sha256": "91bd3aa3f6537a5ec6b1c3c413c0f48cc92a195c2951922c6af80998ebc7cafe"
+    },
+    {
+      "id": "e09",
+      "motif": "rock skin",
+      "file": "Magie/assets/zauberzeichen/elemente/e09-v1.webp",
+      "crop": [
+        1092,
+        915,
+        162,
+        158
+      ],
+      "sha256": "c0cd31c16bb6f932132d75f5af9978e0695136c88c58a6b12f0c5841a6aabaf4"
+    },
+    {
+      "id": "e10",
+      "motif": "hand shaping stone",
+      "file": "Magie/assets/zauberzeichen/elemente/e10-v1.webp",
+      "crop": [
+        1271,
+        915,
+        160,
+        158
+      ],
+      "sha256": "82f126c1b2b74f0f349bb600f1006e423d2a8cf9f5c3ee146bc067f99a660dd4"
+    }
+  ]
+}

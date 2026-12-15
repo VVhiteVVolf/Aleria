@@ -1,5 +1,5 @@
 import { getStatusIcon } from './combat-status-catalog.js?v=20260906-effect-rolls-v1';
-import { formatStatusDuration } from './combat-status-model.js?v=20260906-effect-rolls-v1';
+import { formatSceneDurationLeft, formatStatusDuration } from './combat-status-model.js?v=20260906-effect-rolls-v1';
 import { describeCombatTriggerRule } from '../combat/ui/combat-rule-presentation.js';
 import { getCombatDamageTypeLabel, summarizeCombatMechanics } from '../combat/ui/combat-mechanics-presentation.js';
 import { getActionBlockingCondition } from '../combat/combat-wait-action.js';
@@ -23,7 +23,7 @@ export function renderCombatStatusChips(conditions = [], label = 'Aktive Zustän
   const visible = conditions.filter(condition => condition?.active !== false && condition?.name);
   if (!visible.length) return '';
   return `<ul class="combat-status-chips" aria-label="${e(label)}">${visible.map(condition =>
-    `<li data-condition-emblem="${e(getCombatConditionIconId(condition))}" title="${e(formatStatusDuration(condition))}">${renderCombatIcon(getCombatConditionIconSource(condition), '◆')}<span>${e(condition.name)}</span></li>`).join('')}</ul>`;
+    `<li data-condition-emblem="${e(getCombatConditionIconId(condition))}" title="${e(formatStatusDuration(condition))}">${renderCombatIcon(getCombatConditionIconSource(condition), '◆')}<span>${e(condition.name)}${condition.durationModel?.kind === 'scene-time' ? ' · ' + e(formatSceneDurationLeft(condition.durationModel)) : ''}</span></li>`).join('')}</ul>`;
 }
 
 export function renderCombatCondition(condition, { removable = false, temporary = false, controls = '', diamond = temporary } = {}) {
