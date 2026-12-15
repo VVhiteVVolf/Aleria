@@ -1058,6 +1058,9 @@ export const SITE_BUILD_TASKS = [
   {
     id: 'family-charts', label: 'Family chart release and browser geometry',
     inputs: ['Stammbäume/assets/js/', 'Stammbäume/assets/css/', 'Stammbäume/assets/data/',
+      'AleriaAlmanach/modules/spell-catalog/', 'AleriaAlmanach/modules/combat/combat-action-economy.js',
+      'AleriaAlmanach/modules/combat/combat-action-progression.js',
+      'AleriaAlmanach/modules/combat/combat-resource-progression.js',
       'AleriaAlmanach/modules/einion-biography/', 'AleriaAlmanach/modules/rheinallt-biography/', 'AleriaAlmanach/assets/einion-biography/',
       'AleriaAlmanach/modules/ysabel-biography/', 'AleriaAlmanach/assets/ysabel-bronnor/',
       'AleriaAlmanach/tests/einion-biography.test.mjs', 'AleriaAlmanach/tests/rheinallt-biography.test.mjs', 'AleriaAlmanach/assets/rheinallt-biography/',
