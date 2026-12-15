@@ -93,6 +93,7 @@ export const WORLD_CONTENT_TASKS = [
   {
     id: 'territory-pages', label: 'Realm hierarchies, territory pages and heraldry',
     inputs: ['Kontinente/', 'Orte/', 'shared/world-directory/', 'shared/cenyr-administration/', 'Stammbäume/assets/js/domain/house-profile.js', 'Karten/karten.registry.js', 'Karten/modules/regions/', 'Karten/Uathneach/',
+      'Stammbäume/tests/fixtures/gwyllach-revision-4.json', 'Stammbäume/assets/js/modules/house-biography/',
       'Stammbäume/assets/js/data/', 'Stammbäume/assets/js/services/family-registry-upgrade.js', 'Familien Häuser und Clans/', ...albicTerritoryInputs],
     commands: [['shared/world-directory/build-house-directories.mjs', '--check'],
       tests('shared/world-directory/tests'),

@@ -24,6 +24,10 @@ import { applyFamilyMetadataReview } from './apply-family-metadata-review.mjs';
 import { projectReviewedTailoringSource } from './tailoring-family-baseline-projection.mjs';
 import { getReviewedCenyrSourceMetadataProvenance } from './reviewed-later-family-source-projection.mjs';
 import { projectReviewedHouseCorrections } from './reviewed-house-correction-projection.mjs';
+import gwyllachRevision4 from '../../../Stammbäume/tests/fixtures/gwyllach-revision-4.json' with { type: 'json' };
+import { withoutInheritedBiographyMaps } from '../../../Stammbäume/assets/js/data/source-family-metadata-provenance.js';
+import { withHouseBiographyDefault } from '../../../Stammbäume/assets/js/modules/house-biography/house-biography-registry-default.js';
+import { HOUSE_BIOGRAPHY_DEFAULT_CATALOG } from '../../../Stammbäume/assets/js/modules/house-biography/house-biography-default-catalog.js';
 
 export const reviewHash = value => createHash('sha256').update(JSON.stringify(value)).digest('hex');
 
@@ -90,14 +94,30 @@ function restoreTlawdBeforeHyfrydMarriage(record) {
   return record;
 }
 
+// The Brânwydd marriage update changes graph edges as well as fields.
+// Check the complete registered graph on both sides before projecting the
+// existing revision-4 fixture back to its source metadata for the older proof.
+function projectGwyllachBeforeBranwydd(record) {
+  const label = 'haus-gwyllach/approved-metadata/branwydd-marriages';
+  assert.equal(reviewHash(record), '7fdd193a06eae62aa0bb8949ff1e8e901f8e3f2d18ff01ab82af1f7d535f2559', label + '/current');
+  const family = withHouseBiographyDefault(gwyllachRevision4, HOUSE_BIOGRAPHY_DEFAULT_CATALOG);
+  const previous = { ...record, family };
+  assert.equal(reviewHash(previous), '3f5076620403aa1b52bf9047089109368962f2c9f405240b4b83bfc5ba37052f', label + '/predecessor');
+  return structuredClone({ ...previous, family: withoutInheritedBiographyMaps(gwyllachRevision4, family) });
+}
+
 export function protectedAlbicFamilies(records, prepare = projectReviewedCenyrSource) {
   return records.map(record => {
     let copy = structuredClone(prepare(record));
     // Migration versions remain source-owned. Admit only the exact metadata
     // produced by the canonical wrapper pipeline, then retain the explicit
     // pre-existing versions for the historical content proof.
-    const provenance = getReviewedCenyrSourceMetadataProvenance(record.id);
-    if (provenance.fields.length) applyFamilyMetadataReview(copy, { familyId: record.id, ...provenance });
+    if (record.id === 'haus-gwyllach') {
+      copy = projectGwyllachBeforeBranwydd(copy);
+    } else {
+      const provenance = getReviewedCenyrSourceMetadataProvenance(record.id);
+      if (provenance.fields.length) applyFamilyMetadataReview(copy, { familyId: record.id, ...provenance });
+    }
     copy = projectReviewedTailoringSource(copy);
     // Restore only the exact source7 portrait/view correction to its reviewed
     // source6 predecessor before the existing source6-to4 metadata proof.
