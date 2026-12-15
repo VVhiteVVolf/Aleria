@@ -155,6 +155,7 @@ test('Almanach navigation exposes one working faction link in place of the five 
     }
   };
   vm.runInNewContext(source, {
+    archiveThumbnailUrl: value => value,
     escapeHtml: value => String(value),
     document: { querySelector: selector => selector === '[data-almanach-register-disclosure]' ? disclosure : null },
     window: { matchMedia: () => ({ matches: false, addEventListener() {} }) },

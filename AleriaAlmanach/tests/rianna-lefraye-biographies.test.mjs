@@ -49,7 +49,12 @@ test('the authored family and training histories use the correct people and orde
 test('biography enrichment preserves existing combat state and each original possession', () => {
   for (const character of selected) {
     const old = before.characters.find(entry => entry.id === character.id);
-    assert.deepEqual(character.combatProfile, withPublishedEquipmentArtwork(old.combatProfile), character.name);
+    const expected = withPublishedEquipmentArtwork(old.combatProfile);
+    // The historical snapshot predates school selection and learning purchases.
+    // Only the two empty defaults may be added to these characters.
+    const { development } = expected.progression;
+    expected.progression.development = { schoolIds: [], learningPurchases: [], ...development };
+    assert.deepEqual(character.combatProfile, expected, character.name);
     for (const item of old.inventory.items) assert.deepEqual(character.inventory.items.find(entry => entry.id === item.id), withPublishedEquipmentArtwork(item), item.id);
     assert.equal(character.inventory.items.length, old.inventory.items.length + 2);
     assert.deepEqual(character.identity, old.identity);
