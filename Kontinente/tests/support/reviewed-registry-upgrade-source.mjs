@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import originHouseReview from './gwniwr-maerllys-registry-upgrade-source-review-20261108.json' with { type: 'json' };
 import celtigernsReview from './celtigerns-registry-upgrade-source-review-20261204.json' with { type: 'json' };
+import houseProfileReview from './house-profile-registry-upgrade-source-review-20261220.json' with { type: 'json' };
 import llysfaenReview from './llysfaen-registry-upgrade-source-review-20261206.json' with { type: 'json' };
 import llysfaenExtensionReview from './llysfaen-extension-corrections-source-review-20261206.json' with { type: 'json' };
 import {reviewedParentageSourceHash} from './reviewed-parentage-source.mjs';
@@ -11,7 +12,7 @@ const predecessorSha256 = 'cf920821519a469452e7f54db3b82dba93504861c6aacdec23f5b
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 
 // Trace the reviewed source revisions before comparing the historical receipt.
-export function assertReviewedArgallSourceFile(source, bytes, review = llysfaenReview) {
+export function assertReviewedArgallSourceFile(source, bytes, review = houseProfileReview) {
   const reviewedParentage=reviewedParentageSourceHash(source,bytes);
   if(reviewedParentage)return reviewedParentage;
   if (source.path === llysfaenExtensionReview.path) {
@@ -25,7 +26,8 @@ export function assertReviewedArgallSourceFile(source, bytes, review = llysfaenR
   }
   const label = `${sourcePath}/reviewed-source-successor`;
   assert.equal(source.sha256, predecessorSha256, `${label}/historical-hash`);
-  const beforeLlysfaen = restoreReviewedSource(bytes, review, celtigernsReview.currentSha256, 2, label);
+  const beforeHouseProfiles = restoreReviewedSource(bytes, review, llysfaenReview.currentSha256, 2, label);
+  const beforeLlysfaen = restoreReviewedSource(beforeHouseProfiles, llysfaenReview, celtigernsReview.currentSha256, 2, label + '/llysfaen');
   const beforeCeltigerns = restoreReviewedSource(beforeLlysfaen, celtigernsReview, originHouseReview.currentSha256, 7, label + '/celtigerns');
   const historical = restoreReviewedSource(beforeCeltigerns, originHouseReview, predecessorSha256, 2, `${label}/origin-house`);
   return hash(historical);

@@ -1,0 +1,18 @@
+{
+  "schema": "aleria.reviewed-source-successor",
+  "schemaVersion": 1,
+  "path": "Stammbäume/assets/js/services/family-registry-upgrade.js",
+  "scope": "Zwei Änderungen übernehmen die bekannten Vorwerte im Hausprofil und behalten sie beim Registerwechsel.",
+  "predecessorSha256": "1632aa3daaa889305b2eca37b31d5585592ec692dfe512be15bce39d381adc7b",
+  "currentSha256": "bc3007a1fb98b14fa20eef960d2eefb0878f7272e17e878d89b359af27457d88",
+  "hunks": [
+    {
+      "after": "    local.document.houseProfile,\n    metadataFieldsForUpgrade(registered, localRevision, 'registryManagedHouseProfileFields'),\n    registered.extensions?.registryManagedHouseProfileFieldPreviousValues\n  );",
+      "before": "    local.document.houseProfile,\n    metadataFieldsForUpgrade(registered, localRevision, 'registryManagedHouseProfileFields')\n  );"
+    },
+    {
+      "after": "    'registryManagedHouseProfileFieldRevisions',\n    'registryManagedHouseProfileFieldPreviousValues',\n    'registryManagedLineageFields',",
+      "before": "    'registryManagedHouseProfileFieldRevisions',\n    'registryManagedLineageFields',"
+    }
+  ]
+}
